@@ -206,5 +206,13 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "art-3",
       "Artículo 3. Asignación de la administración de las inst"
     ]
+  ],
+  "ugena": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
   ]
 };

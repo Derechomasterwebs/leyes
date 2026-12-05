@@ -1,0 +1,12 @@
+// Fragmento de índice invertido (ez).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["ez"] = {
+  "ezcaray": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ]
+};

@@ -755,6 +755,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title5",
       "art-60",
       "Artículo 60. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Comercio e Inversiones"
     ]
   ],
   "icom": [
@@ -1161,6 +1167,18 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Turismo y Comercio."
     ]
   ],
   "icts": [
@@ -1203,6 +1221,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Inteligencia Económic"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Turismo y Comercio."
     ]
   ],
   "ices": [
@@ -1597,6 +1621,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title7",
       "art-86",
       "Artículo 86. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-70",
+      "Artículo 70. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-71",
+      "Artículo 71. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "icei": [
@@ -1887,6 +1935,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "icona": [

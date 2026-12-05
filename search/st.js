@@ -239,6 +239,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title6",
       "art-78",
       "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "stock": [
@@ -975,6 +981,24 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title5",
       "art-21",
       "Artículo 21. La Dirección de Usuarios, Servicios y Apli"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguimiento del cumplimiento del servicio d"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-16",
+      "Artículo 16. Transmisión de la información relativa a d"
     ]
   ],
   "stabilizer": [

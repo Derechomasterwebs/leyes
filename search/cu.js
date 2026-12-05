@@ -20639,6 +20639,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones específicas en materia de difu"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-13",
+      "Artículo 13. Informes durante la ejecución."
     ]
   ],
   "cuadro": [
@@ -26005,6 +26011,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-35",
       "Artículo 35. Causas de denegación, suspensión o revocac"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-10",
+      "Artículo 10. Mutuas y cooperativas a prima variable."
     ]
   ],
   "cultura": [
@@ -31951,6 +31963,48 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro general de explotaciones cunícolas"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-7",
+      "Artículo 7. Libro de registro de explotación."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de los titulares de las explot"
     ]
   ],
   "cumplimentado": [
@@ -44553,6 +44607,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos para la inscripción en el Regist"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-14",
+      "Artículo 14. Socios."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Evaluación de la adquisición de partic"
     ]
   ],
   "cursadas": [
@@ -47509,6 +47575,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-4",
       "Artículo 4. Cupo para personas con discapacidad."
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title2",
+      "art-2",
+      "Artículo 2. Reserva de plazas para personas con discapa"
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title2",
+      "art-3",
+      "Artículo 3. Convocatorias ordinarias con reserva de pla"
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title2",
+      "art-4",
+      "Artículo 4. Convocatorias en turno independiente para p"
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title2",
+      "art-5",
+      "Artículo 5. Reserva de plazas en promoción interna."
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title2",
+      "art-6",
+      "Artículo 6. Reserva de plazas en las convocatorias de p"
     ]
   ],
   "cursar": [
@@ -51883,6 +51979,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Informes de situación."
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitud y emisión del certificado acredit"
     ]
   ],
   "cuantificables": [
@@ -53419,6 +53521,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-30",
       "Artículo 30. Requisitos del personal sanitario."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios de graduación de las sanciones."
     ]
   ],
   "cumpliran": [
@@ -58207,6 +58315,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido mínimo del Reglamento técnico y d"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "cubrira": [
@@ -64487,6 +64613,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios de graduación de las sanciones."
     ]
   ],
   "cuantias": [
@@ -65541,6 +65679,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title15",
       "art-497-bis",
       "Artículo 497 bis. Derecho a identificar a los beneficia"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-63",
+      "Artículo 63. Faltas graves."
     ]
   ],
   "custodiar": [
@@ -66955,6 +67099,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "cuantitativos": [
@@ -70337,6 +70499,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "custodiara": [
@@ -71301,6 +71469,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Elementos de la supervisión adicional."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-93",
+      "Artículo 93. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-66",
+      "Artículo 66. Ampliación de prestaciones."
     ]
   ],
   "culmina": [
@@ -73633,6 +73813,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-3",
+      "Artículo 3. Modo de llevar a cabo la detención del meno"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones del Bibliotecario y de los Deleg"
     ]
   ],
   "cuestionar": [
@@ -74681,6 +74873,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-62",
       "Artículo 62. Disolución del colegio."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-91",
+      "Artículo 91. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-13",
+      "Artículo 13. Capital social y fondo mutual."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-18",
+      "Artículo 18. Fondo de garantía."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-67",
+      "Artículo 67. Fondo mutual y garantías financieras."
     ]
   ],
   "curador": [
@@ -76411,6 +76627,60 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-96",
       "Artículo 96. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-13",
+      "Artículo 13. Capital social y fondo mutual."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-18",
+      "Artículo 18. Fondo de garantía."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Condiciones para el ejercicio de la ac"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-67",
+      "Artículo 67. Fondo mutual y garantías financieras."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-82",
+      "Artículo 82. Tributos y afiliación obligatoria."
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitud y emisión del certificado acredit"
+    ],
+    [
+      "BOE-A-2004-14245",
+      "title1",
+      "art-7",
+      "Artículo 7. Contratos."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-4",
+      "Artículo 4. Pólizas con recargo obligatorio a favor del"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-5",
+      "Artículo 5. Extensión de la cobertura."
     ]
   ],
   "cuantifique": [
@@ -78059,6 +78329,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-11",
       "Artículo 11. Presentación del discurso."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-4",
+      "Artículo 4. Pólizas con recargo obligatorio a favor del"
     ]
   ],
   "curva": [
@@ -79273,6 +79549,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Definición."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-45",
+      "Artículo 45. Permisos de salida ordinarios."
     ]
   ],
   "cumplimente": [
@@ -80501,6 +80783,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-14",
       "Artículo 14. Urbanización de frentes de parcela."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas del patrimonio histórico español."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones del Bibliotecario y de los Deleg"
     ]
   ],
   "cumpliendose": [
@@ -81347,6 +81641,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-83",
       "Artículo 83. Farmacia hospitalaria."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-56",
+      "Artículo 56. Actividades en régimen de libre prestación"
     ]
   ],
   "cuidar": [
@@ -81805,6 +82105,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-25",
+      "Artículo 25. Secretario General."
     ]
   ],
   "cumpliera": [
@@ -83469,6 +83775,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-72",
       "Artículo 72. Importaciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-65",
+      "Artículo 65. Ámbito de cobertura y prestaciones."
     ]
   ],
   "cuerdas": [
@@ -84253,6 +84565,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-65",
+      "Artículo 65. Ámbito de cobertura y prestaciones."
     ]
   ],
   "cuarter": [
@@ -88013,6 +88331,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-32",
       "Artículo 32. Provisión en los supuestos de ceses o vaca"
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-6",
+      "Artículo 6. Límites de cobertura."
     ]
   ],
   "cubre": [
@@ -88411,6 +88735,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-25",
       "Artículo 25. Suspensión del acto impugnado."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-6",
+      "Artículo 6. Ramos de seguro."
     ]
   ],
   "custodiaran": [
@@ -91167,6 +91497,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Gestión y control de la Cuenta de Depósitos"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones del Bibliotecario y de los Deleg"
     ]
   ],
   "cuantificado": [
@@ -91693,6 +92029,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-21-2001-de-27-de-dici",
       "Artículo cuarto. Modificación de la Ley 21/2001, de 27 "
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cubico": [
@@ -92239,6 +92581,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-100",
       "Artículo 100. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-93",
+      "Artículo 93. Información a suministrar por las Corporac"
     ]
   ],
   "cumplirla": [
@@ -92625,6 +92973,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-18",
       "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-7",
+      "Artículo 7. Gastos complementarios."
     ]
   ],
   "cubas": [
@@ -92681,6 +93035,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Sede."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "cuantificada": [
@@ -92788,6 +93148,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios Generales."
+    ],
+    [
+      "BOE-A-2004-21688",
       "title1",
       "art-8",
       "Artículo 8. Principios Generales."
@@ -93375,6 +93741,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-11",
       "Artículo 11. Métodos de ensayo."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-10",
+      "Artículo 10. Mutuas y cooperativas a prima variable."
     ]
   ],
   "cumplimentarlo": [
@@ -93653,6 +94025,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-9",
       "Artículo 9. Presentación y publicidad."
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
     ]
   ],
   "culpas": [
@@ -95255,6 +95633,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Valoración del suelo de los inmuebles de ca"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cuantificable": [
@@ -96623,6 +97007,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-9",
       "Artículo 9. Documentos e información objeto de derechos"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-3",
+      "Artículo 3. Modo de llevar a cabo la detención del meno"
     ]
   ],
   "cumplirlo": [
@@ -97019,6 +97409,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Vocalías y Secretaría."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "cuantificara": [
@@ -97733,6 +98129,66 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-3",
+      "Artículo 3. Acuerdo de emisión."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-6",
+      "Artículo 6. Reparto de la prima de emisión."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-7",
+      "Artículo 7. Sindicato de cuotapartícipes."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-8",
+      "Artículo 8. Participación de los cuotapartícipes en los"
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-9",
+      "Artículo 9. Retribución."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-10",
+      "Artículo 10. Derecho de suscripción preferente."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-11",
+      "Artículo 11. Límites a la tenencia, comunicación de par"
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-12",
+      "Artículo 12. Supuestos de amortización."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-13",
+      "Artículo 13. Fusión de cajas de ahorros."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-14",
+      "Artículo 14. Movimientos en los fondos de reserva."
     ]
   ],
   "cuidadores": [
@@ -98099,6 +98555,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
       "Artículo segundo. Modificación del Real Decreto 225/200"
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
     ]
   ],
   "cumplia": [
@@ -98355,6 +98817,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. No tributación en el Impuesto sobre la Rent"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "cuatrienio": [
@@ -98707,6 +99175,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-47",
       "Artículo 47. Tramitación de las solicitudes de exención"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-44",
+      "Artículo 44. Requisitos y práctica de las modificacione"
     ]
   ],
   "cuchara": [
@@ -99495,6 +99969,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-20",
       "Artículo 20. Seguridad del plasma."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "cultivando": [
@@ -100483,6 +100963,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-17",
       "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones para los intercambios intracomu"
     ]
   ],
   "cum": [
@@ -100527,6 +101013,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos para la inscripción en el Regist"
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Comisión de coordinación de políticas de ca"
     ]
   ],
   "cubrieran": [
@@ -101395,6 +101887,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title12",
       "art-82",
       "Artículo 82. Subvenciones de concesión directa a las en"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "custodio": [
@@ -102667,6 +103165,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-10",
+      "Artículo 10. Valoración de los daños."
     ]
   ],
   "cubiletes": [
@@ -102757,6 +103261,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "cuestionara": [
@@ -102937,6 +103447,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Registro nacional de organizaciones y asoci"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "cuadruple": [
@@ -103743,6 +104271,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "culminar": [
@@ -104245,6 +104779,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-11",
       "Artículo 11. Inspección de la sujeción de la carga."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "culaton": [
@@ -104507,6 +105047,102 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-101",
       "Artículo 101. Formulación de reclamaciones."
+    ]
+  ],
+  "cugat": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cudillero": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "culleredo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cuacos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cudeyo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cuarte": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cunit": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cullar": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cubelles": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cualedro": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cuotaparticipe": [
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-7",
+      "Artículo 7. Sindicato de cuotapartícipes."
+    ]
+  ],
+  "cumulonimbo": [
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -50,5 +50,21 @@ window.BOE_SEARCH_SHARDS["zi"] = {
       "art-6-2",
       "Artículo 6. Condiciones de almacenamiento."
     ]
+  ],
+  "zierbena": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "zizur": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
   ]
 };

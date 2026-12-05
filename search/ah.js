@@ -1671,6 +1671,36 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title6",
       "art-38",
       "Artículo 38. Fuentes de información."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-7",
+      "Artículo 7. Sindicato de cuotapartícipes."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-11",
+      "Artículo 11. Límites a la tenencia, comunicación de par"
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-13",
+      "Artículo 13. Fusión de cajas de ahorros."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-15",
+      "Artículo 15. Cuotas participativas de asociación de la "
     ]
   ],
   "ahorradores": [
@@ -1875,6 +1905,22 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ]
+  ],
+  "ahillones": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ahi": [
+    [
+      "BOE-A-2004-5191",
+      "title2",
+      "art-2",
+      "Artículo 2. Retribuciones especiales por sustituciones "
     ]
   ]
 };

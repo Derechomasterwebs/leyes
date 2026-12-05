@@ -3717,6 +3717,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro general de explotaciones cunícolas"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de los titulares de las explot"
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro general de explotaciones ganaderas"
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los titulares de explotació"
     ]
   ],
   "herramientas": [
@@ -5215,6 +5245,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-43",
       "Artículo 43. Otras fuentes de financiación."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title3",
+      "art-5",
+      "Artículo 5. El Real Patronato."
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title4",
+      "art-15",
+      "Artículo 15. Recursos económicos."
     ]
   ],
   "helipuertos": [
@@ -10167,6 +10215,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-9",
       "Artículo 9. Delimitación del concepto de hijo o menor a"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-47",
+      "Artículo 47. Permisos extraordinarios."
     ]
   ],
   "hepatitis": [
@@ -10683,6 +10737,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
       "Artículo segundo. Modificación de los tipos impositivos"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-65",
+      "Artículo 65. Actualización de los tipos impositivos esp"
     ]
   ],
   "hectolitro": [
@@ -10811,6 +10871,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
       "Artículo segundo. Modificación de los tipos impositivos"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-65",
+      "Artículo 65. Actualización de los tipos impositivos esp"
     ]
   ],
   "heredero": [
@@ -12759,6 +12825,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "heterogenea": [
@@ -13693,6 +13765,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title8",
       "art-110",
       "Artículo 110. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title8",
+      "art-100",
+      "Artículo 100. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "hermosura": [
@@ -14483,6 +14561,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "henares": [
@@ -14551,6 +14635,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "herrera": [
@@ -14565,6 +14655,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-6",
       "Artículo 6. Determinación de agrupación de partidos jud"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "hembra": [
@@ -15415,6 +15511,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-61",
       "Artículo 61. Cuantía mínima del margen de solvencia en "
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-6",
+      "Artículo 6. Ramos de seguro."
     ]
   ],
   "herbosas": [
@@ -15443,6 +15545,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-65",
       "Artículo 65. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "herrerias": [
@@ -16223,6 +16331,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-7",
       "Artículo 7. Requisitos zootécnicos, sanitarios y de tra"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "hermandades": [
@@ -16293,6 +16407,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-25",
       "Artículo 25. Presidente/a."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "hemeroteca": [
@@ -16931,6 +17051,22 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title8",
       "art-41",
       "Artículo 41. Sistema de hemovigilancia."
+    ]
+  ],
+  "hermigua": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "hernani": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

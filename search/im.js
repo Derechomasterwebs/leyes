@@ -3349,6 +3349,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-7",
       "Artículo 7. Expropiaciones."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-9",
+      "Artículo 9. Asignación de fecha de presentación."
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title4",
+      "art-13",
+      "Artículo 13. Régimen patrimonial."
     ]
   ],
   "impacto": [
@@ -9129,6 +9141,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-8",
       "Artículo 8. Validez de la inscripción."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Comercio Exterior."
     ]
   ],
   "importe": [
@@ -27919,6 +27937,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-52",
       "Artículo 52. Envío del expediente administrativo objeto"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-30",
+      "Artículo 30. Publicación de la resolución de las oposic"
     ]
   ],
   "impiden": [
@@ -28347,6 +28371,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-19",
       "Artículo 19. Causas que impiden el ejercicio profesiona"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-15",
+      "Artículo 15. Motivos de denegación de registro."
     ]
   ],
   "impugnacion": [
@@ -29419,6 +29449,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-6",
       "Artículo 6. Prácticas externas."
+    ],
+    [
+      "BOE-A-2004-19120",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "implementar": [
@@ -38755,6 +38791,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-102",
       "Artículo 102. Sanciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-2",
+      "Artículo 2. Actuación de la Policía Judicial."
     ]
   ],
   "impulsado": [
@@ -42945,6 +42987,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-52",
       "Artículo 52. Propiedad intelectual de los trabajos."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-6",
+      "Artículo 6. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title5",
+      "art-32",
+      "Artículo 32. Presentación y contenido de la solicitud d"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title6",
+      "art-39",
+      "Artículo 39. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-47",
+      "Artículo 47. Solicitud y procedimiento."
     ]
   ],
   "imprevisible": [
@@ -44531,6 +44603,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-52",
       "Artículo 52. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title5",
+      "art-52",
+      "Artículo 52. Avales para garantizar valores de renta fi"
     ]
   ],
   "implicando": [
@@ -44961,6 +45039,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-14",
+      "Artículo 14. Alcance del examen de oficio."
     ]
   ],
   "impugnarla": [
@@ -45867,6 +45951,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-18",
       "Artículo 18. Resolución."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-48",
+      "Artículo 48. Petición de restablecimiento."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-12",
+      "Artículo 12. Plazo de toma de posesión."
     ]
   ],
   "impugnada": [
@@ -57931,6 +58027,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones de los Jefes de Distritos Maríti"
+    ],
+    [
+      "BOE-A-2004-2651",
+      "title1",
+      "art-2",
+      "Artículo 2. Equivalencia."
     ]
   ],
   "impulsara": [
@@ -61531,6 +61633,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
       "Artículo vigésimo segundo. Creación del Mercado Ibérico"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-36",
+      "Artículo 36. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Comercio Exterior."
     ]
   ],
   "impusiere": [
@@ -62023,6 +62137,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-61",
       "Artículo 61. Recursos corporativos."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Obligaciones relativas a las participa"
     ]
   ],
   "imperativo": [
@@ -64439,6 +64559,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y objeto."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-12",
+      "Artículo 12. Secretaría General de Industria."
     ]
   ],
   "impositivo": [
@@ -69901,6 +70027,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-15",
       "Artículo 15. Utilización de preembriones con fines de i"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General de Política Energética y"
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "imputada": [
@@ -70287,6 +70425,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-105",
       "Artículo 105. Aplicación de la garantía de financiación"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-97",
+      "Artículo 97. Aplicación de la garantía de financiación "
     ]
   ],
   "imputadas": [
@@ -72193,6 +72337,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito y obligatoriedad del Plan."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracción tributaria por determinar o acr"
     ]
   ],
   "imputados": [
@@ -73041,6 +73191,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-56",
       "Artículo 56. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-72",
+      "Artículo 72. Instrucción y pliego de cargos."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-73",
+      "Artículo 73. Tramitación."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-75",
+      "Artículo 75. Acuerdo sancionador."
     ]
   ],
   "implantada": [
@@ -73615,6 +73783,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-9",
       "Artículo 9. Causas de reintegro."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-21",
+      "Artículo 21. Aplazamiento de la publicación."
     ]
   ],
   "impugnadas": [
@@ -74275,6 +74449,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Contrato para el fomento de la contratación"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-72",
+      "Artículo 72. Instrucción y pliego de cargos."
     ]
   ],
   "impediran": [
@@ -77755,6 +77935,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-6",
       "Artículo 6. El ejercicio del poder de dirección de los "
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-66",
+      "Artículo 66. Ampliación de prestaciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-81",
+      "Artículo 81. Deber de información al tomador del seguro"
     ]
   ],
   "impresa": [
@@ -82355,6 +82547,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-72",
       "Artículo 72. Importaciones."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-8",
+      "Artículo 8. Condiciones para la importación."
     ]
   ],
   "impresas": [
@@ -83323,6 +83521,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-13",
       "Artículo 13. Cartas de servicios electrónicos."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligación de registro."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-52",
+      "Artículo 52. Certificaciones."
     ]
   ],
   "importadores": [
@@ -85365,6 +85575,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones por tratamientos terapéuticos."
     ]
   ],
   "imputaran": [
@@ -86051,6 +86267,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
       "Artículo vigésimo quinto. Fondo para la financiación de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-94",
+      "Artículo 94. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2004-21496",
+      "title1",
+      "art-6-quater",
+      "Artículo 6 quater. Procedimiento para recaudación de mu"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-10",
+      "Artículo 10. Examen de forma y legitimación."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-14",
+      "Artículo 14. Movimientos en los fondos de reserva."
     ]
   ],
   "imposiciones": [
@@ -88839,6 +89079,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-9",
       "Artículo 9. Mantenimiento a título personal del derecho"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-52",
+      "Artículo 52. Suspensión y revocación de permisos y sali"
     ]
   ],
   "imposibilitare": [
@@ -89109,6 +89355,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-12",
       "Artículo 12. Tribunales."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de cobertura de vacantes."
     ]
   ],
   "imputa": [
@@ -90821,6 +91073,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-2",
       "Artículo 2. El sistema de información del Ministerio Fi"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-5",
+      "Artículo 5. Seguimiento de los buques que penetren en l"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguimiento del cumplimiento del servicio d"
     ]
   ],
   "impugnarlo": [
@@ -91079,6 +91343,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Dominio público."
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title4",
+      "art-13",
+      "Artículo 13. Régimen patrimonial."
     ]
   ],
   "imputan": [
@@ -91219,6 +91489,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-57",
       "Artículo 57. Ejecución del presupuesto."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-3",
+      "Artículo 3. Modo de llevar a cabo la detención del meno"
     ]
   ],
   "imputen": [
@@ -92857,6 +93133,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-17",
       "Artículo 17. Otros aspectos técnicos."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "improbable": [
@@ -93029,6 +93311,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-23",
       "Artículo 23. Instalaciones híbridas."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones administrativas."
     ]
   ],
   "imperantes": [
@@ -93679,6 +93967,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-16",
       "Artículo 16. Aplicación de normas imperativas en proced"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones administrativas."
     ]
   ],
   "imputara": [
@@ -95035,6 +95329,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-14",
       "Articulo 14. Concesión de créditos extraordinarios."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-6",
+      "Artículo 6. Ramos de seguro."
     ]
   ],
   "impropio": [
@@ -95133,6 +95433,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracción tributaria por determinar o acr"
     ]
   ],
   "imputaron": [
@@ -95403,6 +95709,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-190",
       "Artículo 190. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-75",
+      "Artículo 75. Deber de secreto profesional."
     ]
   ],
   "imponiendose": [
@@ -95863,6 +96175,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-65",
       "Artículo 65. Exención del pago de la multa."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas relativas a los incidentes o accid"
     ]
   ],
   "impertinente": [
@@ -95971,6 +96289,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas relativas a la ordenación del perso"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title5",
+      "art-36",
+      "Artículo 36. Elecciones."
     ]
   ],
   "impertinentes": [
@@ -99091,6 +99415,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-17",
       "Artículo 17. Registros."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title6",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "impositores": [
@@ -99813,6 +100143,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-13",
       "Artículo 13. Imputaciones de crédito."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracción tributaria por determinar o acr"
     ]
   ],
   "imd": [
@@ -100715,6 +101051,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-16",
       "Artículo 16. Tratamiento de los cadáveres no identifica"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-2",
+      "Artículo 2. Actuación de la Policía Judicial."
     ]
   ],
   "imperativa": [
@@ -102061,6 +102403,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-10",
       "Artículo 10. Gestión de estiércoles de la explotación."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "impermeabilizadas": [
@@ -103989,6 +104337,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-19",
       "Artículo 19. Responsabilidad de los autores de las obra"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsabilidad de los autores de las obra"
     ]
   ],
   "iml": [
@@ -104067,6 +104421,14 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-16",
       "Artículo 16. Defectos específicos importantes de los co"
+    ]
+  ],
+  "imposibilitaran": [
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos necesarios para la publicación."
     ]
   ]
 };

@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title1",
       "art-4-2",
       "Artículo 4. Calidad de servicio."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-7",
+      "Artículo 7. Coordinación internacional."
     ]
   ],
   "uimp": [
@@ -303,6 +309,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title15",
       "art-18-11",
       "Artículo 18. Sistema Mijares-Plana de Castellón."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "uip": [

@@ -3839,6 +3839,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fermentacion": [
@@ -6421,6 +6427,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Domingos y festivos."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-48",
+      "Artículo 48. Salidas programadas."
     ]
   ],
   "fenomenos": [
@@ -6933,6 +6945,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-52",
       "Artículo 52. Medidas para prevenir o reducir las reperc"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-1",
+      "Artículo 1. Riesgos cubiertos."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-3",
+      "Artículo 3. Pérdida de beneficios."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-6",
+      "Artículo 6. Daños excluidos."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-8",
+      "Artículo 8. Plazo de carencia."
     ]
   ],
   "fechadas": [
@@ -12307,6 +12349,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-130",
       "Artículo 130. La Sección de licencias de empresa ferrov"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "fedatarios": [
@@ -14763,6 +14811,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 6/198"
+    ],
+    [
+      "BOE-A-2004-13905",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipologías fisiopatológicas."
     ]
   ],
   "fedatario": [
@@ -15219,6 +15273,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2004-13905",
+      "title1",
+      "art-3",
+      "Artículo 3. Número de ovocitos."
     ]
   ],
   "ferricos": [
@@ -16755,6 +16815,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-86",
       "Artículo 86. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-71",
+      "Artículo 71. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "feto": [
@@ -18597,6 +18669,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Domingos y festivos."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-46",
+      "Artículo 46. Salidas de fin de semana."
     ]
   ],
   "ferreas": [
@@ -19493,6 +19571,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos-de-la-real-academ",
+      "Artículo único. Aprobación de los Estatutos de la Real "
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title3",
+      "art-5",
+      "Artículo 5. El Real Patronato."
     ]
   ],
   "feminista": [
@@ -22469,6 +22577,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-91",
       "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "fecharla": [
@@ -22629,6 +22743,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "fernandez": [
@@ -23967,6 +24087,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2004-13905",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ferrosos": [
@@ -24241,6 +24367,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-23",
       "Artículo 23. Evaluación del estado de salud."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones por tratamientos terapéuticos."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-4",
+      "Artículo 4. Excepciones por tratamiento zootécnico."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones para los intercambios intracomu"
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-8",
+      "Artículo 8. Condiciones para la importación."
+    ],
+    [
+      "BOE-A-2004-13905",
+      "title1",
+      "art-2",
+      "Artículo 2. Asunción por la pareja."
     ]
   ],
   "ferreos": [
@@ -24447,6 +24603,70 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "fecundidad": [
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ]
+  ],
+  "ferez": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "felanitx": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "felices": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "fernan": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "fene": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ferreries": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "fernamental": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

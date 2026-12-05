@@ -165,6 +165,18 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title3",
       "art-11",
       "Artículo 11. Equipos de respuesta a incidentes de segur"
+    ],
+    [
+      "BOE-A-2004-5051",
+      "title1",
+      "art-1",
+      "Artículo 1. Del Director del Centro Criptológico Nacion"
+    ],
+    [
+      "BOE-A-2004-5051",
+      "title1",
+      "art-2",
+      "Artículo 2. Del ámbito de actuación y funciones del Cen"
     ]
   ],
   "ccsc": [

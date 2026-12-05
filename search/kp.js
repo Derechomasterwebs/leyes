@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["kp"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "kpv": [

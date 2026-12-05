@@ -5321,6 +5321,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-40",
+      "Artículo 40. Comunicaciones y visitas de familiares y d"
     ]
   ],
   "necesario": [
@@ -10993,6 +10999,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-42",
+      "Artículo 42. Responsabilidad de los que ejercen cargos "
     ]
   ],
   "negarse": [
@@ -11583,6 +11595,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-11",
       "Artículo 11. Situaciones posteriores a la extensión."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-55",
+      "Artículo 55. Establecimiento de sucursales."
     ]
   ],
   "negra": [
@@ -11923,6 +11941,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Matrícula de los buques y embarcaciones."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-4",
+      "Artículo 4. Representación gráfica del diseño."
     ]
   ],
   "negociaciones": [
@@ -15189,6 +15213,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "negociacion": [
@@ -17637,6 +17667,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
       "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title6",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "negociar": [
@@ -22327,6 +22363,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-38",
       "Artículo 38. Acceso o uso de las redes de comunicacione"
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-2",
+      "Artículo 2. Representación y negociación."
     ]
   ],
   "negociador": [
@@ -23161,6 +23203,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-2",
       "Artículo 2. Definición, finalidad y normativa aplicable"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-20",
+      "Artículo 20. Autoridad competente para la acogida de bu"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-21",
+      "Artículo 21. Planes de acogida de buques necesitados de"
     ]
   ],
   "negociara": [
@@ -24011,6 +24071,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-11",
+      "Artículo 11. Límites a la tenencia, comunicación de par"
     ]
   ],
   "neta": [
@@ -27911,6 +27977,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-51",
+      "Artículo 51. Domicilio durante las salidas y permisos."
     ]
   ],
   "negada": [
@@ -28979,6 +29051,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-35",
       "Artículo 35. Cuantía de la reclamación."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracción tributaria por determinar o acr"
     ]
   ],
   "negare": [
@@ -29817,6 +29895,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-4",
       "Artículo 4. Participación."
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
     ]
   ],
   "negociadas": [
@@ -30391,6 +30475,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "negros": [
@@ -31059,6 +31149,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-23",
       "Artículo 23. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-51",
+      "Artículo 51. Domicilio durante las salidas y permisos."
     ]
   ],
   "neutros": [
@@ -31847,6 +31943,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-46",
       "Artículo 46. Deuda Pública."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title5",
+      "art-46",
+      "Artículo 46. Deuda Pública."
     ]
   ],
   "necesitase": [
@@ -32399,6 +32501,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-21",
+      "Artículo 21. Planes de acogida de buques necesitados de"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-22",
+      "Artículo 22. Constitución de la garantía."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-24",
+      "Artículo 24. Procedimiento de actuación."
     ]
   ],
   "necesitare": [
@@ -32749,6 +32869,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-16",
       "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "neutrodetergente": [
@@ -33769,6 +33895,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "negatoria": [
@@ -34189,6 +34321,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistemas registradores de datos de la trav"
     ]
   ],
   "nervios": [
@@ -34615,6 +34753,22 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "neda": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "neves": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

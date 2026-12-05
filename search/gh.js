@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["gh"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ]
 };

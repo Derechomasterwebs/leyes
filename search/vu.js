@@ -1009,6 +1009,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-14",
       "Artículo 14. Control según el artículo VI del Convenio "
+    ],
+    [
+      "BOE-A-2004-12181",
+      "title1",
+      "art-6",
+      "Artículo 6. Control de las ayudas."
     ]
   ],
   "vulnera": [
@@ -7799,6 +7805,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
     ]
   ],
   "vuelquen": [

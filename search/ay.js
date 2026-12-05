@@ -3309,6 +3309,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title7",
       "art-40",
       "Artículo 40. Comités de transfusión."
+    ],
+    [
+      "BOE-A-2004-21496",
+      "title1",
+      "art-5",
+      "Artículo 5. Toma de declaraciones y realización de veri"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas relativas a los incidentes o accid"
     ]
   ],
   "ayuntamiento": [
@@ -4603,6 +4615,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title8",
+      "art-100",
+      "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2004-12010",
+      "title2",
+      "art-5",
+      "Artículo 5. Bases mínimas de cotización de los regímene"
     ]
   ],
   "ayudarse": [
@@ -4977,6 +5001,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-11",
       "Artículo 11. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2004-12181",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas socioeconómicas y condiciones de es"
     ]
   ],
   "ayudando": [
@@ -5035,6 +5065,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ayudandolas": [
@@ -5157,6 +5193,14 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "ayegui": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

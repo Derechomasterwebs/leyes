@@ -2213,6 +2213,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones del Capitán Marítimo."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas relativas a los incidentes o accid"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-21",
+      "Artículo 21. Planes de acogida de buques necesitados de"
     ]
   ],
   "soberania": [
@@ -32375,6 +32399,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-54",
+      "Artículo 54. Vigilancia y seguridad."
     ]
   ],
   "software": [
@@ -34377,6 +34407,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-16",
+      "Artículo 16. Infracción tributaria por incumplir obliga"
     ]
   ],
   "solvencia": [
@@ -37279,6 +37315,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-32",
       "Artículo 32. Ayudas para la organización de festivales "
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Evaluación de la adquisición de partic"
     ]
   ],
   "solucion": [
@@ -38411,6 +38453,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Articulo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title5",
+      "art-46",
+      "Artículo 46. Deuda Pública."
     ]
   ],
   "solicitaran": [
@@ -43891,6 +43939,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-16",
       "Artículo 16. Conservación y utilización de los preembri"
+    ],
+    [
+      "BOE-A-2004-18573",
+      "title1",
+      "art-3",
+      "Artículo 3. Informe de los proyectos."
+    ],
+    [
+      "BOE-A-2004-18573",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de los proyectos."
+    ],
+    [
+      "BOE-A-2004-13905",
+      "title1",
+      "art-3",
+      "Artículo 3. Número de ovocitos."
     ]
   ],
   "sola": [
@@ -45443,6 +45509,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-18",
       "Artículo 18. Competencias y funcionamiento de la Asambl"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-16",
+      "Artículo 16. Tratamiento ambulatorio."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-26",
+      "Artículo 26. Censor."
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title3",
+      "art-4",
+      "Artículo 4. El Presidente del Museo Nacional del Prado."
     ]
   ],
   "solucionado": [
@@ -52869,6 +52953,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-18",
       "Artículo 18. Condiciones de funcionamiento de los centr"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-91",
+      "Artículo 91. Entidades reaseguradoras domiciliadas en o"
     ]
   ],
   "sostenidos": [
@@ -53707,6 +53797,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2004-12181",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-12181",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas socioeconómicas y condiciones de es"
     ]
   ],
   "sordera": [
@@ -54113,6 +54215,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-34",
       "Artículo 34. La línea límite de edificación."
+    ],
+    [
+      "BOE-A-2004-12181",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-12181",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas socioeconómicas y condiciones de es"
     ]
   ],
   "sostenimiento": [
@@ -58573,6 +58687,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "socavar": [
@@ -60131,6 +60251,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-85",
       "Artículo 85. Suspensión y revocación de la habilitación"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-3",
+      "Artículo 3. Pérdida de beneficios."
     ]
   ],
   "sobrevaloracion": [
@@ -62519,6 +62645,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-10",
+      "Artículo 10. Mutuas y cooperativas a prima variable."
     ]
   ],
   "soportado": [
@@ -66387,6 +66525,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-42",
       "Artículo 42. Derecho de defensa."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-80",
+      "Artículo 80. Medidas de intervención."
     ]
   ],
   "solicitarla": [
@@ -67467,6 +67611,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-decimotercero-salvaguarda-de-los-intereses-de-las-p",
       "Artículo decimotercero. Salvaguarda de los intereses de"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
     ]
   ],
   "soportaron": [
@@ -69417,6 +69567,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "soporto": [
@@ -70115,6 +70277,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "solicitare": [
@@ -72231,6 +72399,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-15",
       "Artículo 15. Medidas por razones de orden público, segu"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto de la ley y definiciones."
     ]
   ],
   "socializacion": [
@@ -72347,6 +72521,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-20",
       "Artículo 20. Alumnado con altas capacidades intelectual"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-19",
+      "Artículo 19. Convivencia con otra persona, familia o gr"
     ]
   ],
   "societario": [
@@ -73393,6 +73573,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-39",
       "Artículo 39. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-5",
+      "Artículo 5. Seguimiento de los buques que penetren en l"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-6-ter",
+      "Artículo 6 ter. Uso de sistemas de identificación y seg"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-7",
+      "Artículo 7. Utilización de los sistemas de organización"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-18",
+      "Artículo 18. Medidas en casos de condiciones meteorológ"
     ]
   ],
   "sod": [
@@ -73589,6 +73799,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sobrepresiones": [
@@ -74627,6 +74849,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Evaluación de la adquisición de partic"
     ]
   ],
   "sospechosa": [
@@ -77051,6 +77279,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2004-12996",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones."
     ]
   ],
   "sordociegas": [
@@ -78191,6 +78425,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-6",
+      "Artículo 6. Productos hormonales y sustancias betaagoni"
     ]
   ],
   "solapa": [
@@ -79415,6 +79655,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-28",
+      "Artículo 28. Liquidación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-34",
+      "Artículo 34. Procedimiento de liquidación."
     ]
   ],
   "sobresaliente": [
@@ -79749,6 +80001,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-10",
       "Artículo 10. Currículo."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencia funcional."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-21",
+      "Artículo 21. Realización de tareas socioeducativas."
     ]
   ],
   "sofia": [
@@ -80125,6 +80389,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-5",
+      "Artículo 5. Modo de llevar a cabo las soluciones extraj"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-10",
+      "Artículo 10. Inicio de la ejecución."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-18",
+      "Artículo 18. Libertad vigilada."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-21",
+      "Artículo 21. Realización de tareas socioeducativas."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-28",
+      "Artículo 28. Permanencia de fin de semana."
     ]
   ],
   "socia": [
@@ -80905,6 +81199,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-quinto-modificacion-del-real-decreto-ley-1-1998-de-",
       "Artículo quinto. Modificación del Real Decreto-Ley 1/19"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General para el Desarrollo de la "
     ]
   ],
   "sostenido": [
@@ -81097,6 +81403,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-15",
       "Artículo 15. Condiciones para el arrendamiento de inmue"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-16",
+      "Artículo 16. Tratamiento ambulatorio."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-27",
+      "Artículo 27. Internamiento terapéutico."
     ]
   ],
   "soportando": [
@@ -82029,6 +82347,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-84",
       "Artículo 84. Información segmentada."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-4",
+      "Artículo 4. Pólizas con recargo obligatorio a favor del"
     ]
   ],
   "sobrevenidamente": [
@@ -84569,6 +84893,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-9",
       "Artículo 9. Cancelación, rectificación y acceso a los d"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "so2": [
@@ -84613,6 +84943,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-37",
       "Artículo 37. Periodicidad de las mediciones a la atmósf"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores límite de emisión y Plan nacional d"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title3",
+      "art-16",
+      "Artículo 16. Emisiones de dióxido de azufre de la regen"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title3",
+      "art-17",
+      "Artículo 17. Niveles de emisión."
     ]
   ],
   "sox": [
@@ -84805,6 +85153,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-28",
       "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "sobordo": [
@@ -85767,6 +86121,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-25",
       "Artículo 25. Requisitos de información alimentaria y de"
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "sobrepoblacion": [
@@ -85943,6 +86303,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-10",
+      "Artículo 10. Inicio de la ejecución."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-27",
+      "Artículo 27. Internamiento terapéutico."
     ]
   ],
   "sobrepeso": [
@@ -86655,6 +87027,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "sosten": [
@@ -87455,6 +87833,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "sopalmo": [
@@ -87477,6 +87861,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "sobreexplotadas": [
@@ -87641,6 +88031,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento para garantizar que no se sob"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-14",
+      "Artículo 14. Valoración de los resultados de las medici"
     ]
   ],
   "sobrepasarlos": [
@@ -87759,6 +88155,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-37",
       "Artículo 37. Objeto del programa."
+    ],
+    [
+      "BOE-A-2004-5191",
+      "title3",
+      "art-4",
+      "Artículo 4. Programas de actuación por objetivos y comi"
     ]
   ],
   "sobreprecios": [
@@ -89031,6 +89433,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "somiedo": [
@@ -90667,6 +91075,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title12",
       "art-8-3",
       "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title3",
+      "art-17",
+      "Artículo 17. Niveles de emisión."
     ]
   ],
   "sobrellenado": [
@@ -91079,6 +91493,118 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "sorvilan": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sopelana": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "solosancho": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sober": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sort": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sonseca": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "somontin": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "soraluze": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "soutomaior": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sorihuela": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "solit": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sonsierra": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "soller": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "solsona": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

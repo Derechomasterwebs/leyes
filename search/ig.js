@@ -4055,6 +4055,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title7",
       "art-46",
       "Artículo 46. Incumplimiento de condiciones y graduación"
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-6",
+      "Artículo 6. Reparto de la prima de emisión."
     ]
   ],
   "igualitario": [
@@ -5481,6 +5487,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Evaluación de la adquisición de partic"
     ]
   ],
   "igd": [
@@ -6019,6 +6031,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ignoren": [
@@ -6483,6 +6501,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas relativas a los incidentes o accid"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title5",
+      "art-28",
+      "Artículo 28. Inspecciones, sanciones y transmisión de l"
     ]
   ],
   "ignifuga": [
@@ -6623,6 +6659,22 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-74",
       "Artículo 74. Complemento para DOP e IGP"
+    ]
+  ],
+  "iguzquiza": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "iguna": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

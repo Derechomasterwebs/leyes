@@ -360,5 +360,19 @@ window.BOE_SEARCH_SHARDS["lr"] = {
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
     ]
+  ],
+  "lrit": [
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-6-ter",
+      "Artículo 6 ter. Uso de sistemas de identificación y seg"
+    ]
   ]
 };

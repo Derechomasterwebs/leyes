@@ -21351,6 +21351,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-105",
       "Artículo 105. Aplicación de la garantía de financiación"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-97",
+      "Artículo 97. Aplicación de la garantía de financiación "
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-73",
+      "Artículo 73. Tramitación."
     ]
   ],
   "ejercitarse": [
@@ -22461,6 +22473,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Cómputo de los derechos de voto."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios inspiradores de la ejecución de "
     ]
   ],
   "ejercerla": [
@@ -22589,6 +22607,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-26",
+      "Artículo 26. Causas de la revocación y sus efectos."
     ]
   ],
   "ejecutarse": [
@@ -23419,6 +23443,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-51",
       "Artículo 51. Procedimiento de otorgamiento de la autori"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejecución de varias medidas."
     ]
   ],
   "ejecutivos": [
@@ -25933,6 +25963,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-25",
       "Artículo 25. El Vicepresidente."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "ejemplo": [
@@ -29263,6 +29299,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-12",
       "Artículo 12. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Obligaciones relativas a las participa"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-60",
+      "Artículo 60. Principios de la potestad disciplinaria."
     ]
   ],
   "ejecuten": [
@@ -32661,6 +32715,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-28",
+      "Artículo 28. Permanencia de fin de semana."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-36",
+      "Artículo 36. Adopción y cumplimiento de la decisión sob"
     ]
   ],
   "ejecutarla": [
@@ -32965,6 +33031,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-70",
       "Artículo 70. Ejecución de resoluciones judiciales."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejecución de varias medidas."
     ]
   ],
   "ejecutase": [
@@ -33653,6 +33725,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-33",
       "Artículo 33. Obras autorizadas."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencia funcional."
     ]
   ],
   "ejecutarlas": [
@@ -35461,6 +35539,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-66",
       "Artículo 66. Ejecución de las resoluciones administrati"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-35",
+      "Artículo 35. Contratación de personal laboral con cargo"
     ]
   ],
   "ejercitadas": [
@@ -35787,6 +35871,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-57",
       "Artículo 57. Pruebas e informes."
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-9",
+      "Artículo 9. Cláusulas y prácticas abusivas."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-29",
+      "Artículo 29. Acciones frente a entidades aseguradoras s"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-34",
+      "Artículo 34. Procedimiento de liquidación."
     ]
   ],
   "ejercio": [
@@ -37197,6 +37299,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-21",
       "Artículo 21. Prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-10",
+      "Artículo 10. Inicio de la ejecución."
     ]
   ],
   "ejecutorias": [
@@ -40125,6 +40233,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-23",
       "Artículo 23. Deducción por doble imposición internacion"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title4",
+      "art-24",
+      "Artículo 24. Resolución del procedimiento sancionador."
     ]
   ],
   "ejercitandose": [
@@ -42079,6 +42193,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-13",
       "Artículo 13. El Ejército de Tierra, la Armada y el Ejér"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "ejercieren": [
@@ -42291,6 +42411,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-20",
       "Artículo 20. Documentación, puesta en servicio y manten"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-81",
+      "Artículo 81. Ejecución y cumplimiento de las sanciones."
     ]
   ],
   "ejercito": [
@@ -43213,6 +43339,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ejercitarlos": [
@@ -43591,6 +43723,14 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios de valoración."
+    ]
+  ],
+  "ejea": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

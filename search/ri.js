@@ -433,6 +433,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito geográfico de competencias de las Ca"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "rias": [
@@ -555,6 +561,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-29",
       "Artículo 29. Costes cubiertos."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ria": [
@@ -1597,6 +1609,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "riesgo": [
@@ -2543,6 +2567,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-64",
+      "Artículo 64. Faltas leves."
     ]
   ],
   "rigiendose": [
@@ -2947,6 +2977,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-63",
+      "Artículo 63. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2004-3277",
+      "title2",
+      "art-8",
+      "Artículo 8. Relaciones laborales en el enclave."
     ]
   ],
   "rinones": [
@@ -6927,6 +6969,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-36",
       "Artículo 36. Régimen electoral."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-77",
+      "Artículo 77. Deber de colaboración con los Estados miem"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-80",
+      "Artículo 80. Medidas de intervención."
     ]
   ],
   "riego": [
@@ -8295,6 +8349,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen jurídico de la contratación en el "
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-29",
+      "Artículo 29. Acciones frente a entidades aseguradoras s"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-77",
+      "Artículo 77. Deber de colaboración con los Estados miem"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-80",
+      "Artículo 80. Medidas de intervención."
     ]
   ],
   "rite": [
@@ -9559,6 +9631,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-11",
       "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "riadas": [
@@ -10643,6 +10721,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "riberenos": [
@@ -10729,6 +10813,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Establecimiento de una zona económica exclu"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title3",
+      "art-15",
+      "Artículo 15. Exenciones."
     ]
   ],
   "rigurosos": [
@@ -11437,6 +11527,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8",
       "Artículo 8. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2004-21762",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
+      "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ritmos": [
@@ -11687,6 +11789,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-10",
       "Artículo 10. Libertad de pensamiento, de conciencia y d"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-39",
+      "Artículo 39. Asistencia religiosa."
     ]
   ],
   "riia": [
@@ -12043,6 +12151,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "rinden": [
@@ -12999,6 +13113,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-28",
       "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2004-12898",
+      "title1",
+      "art-1",
+      "Artículo 1. Criterios para la adaptación de los reglame"
+    ],
+    [
+      "BOE-A-2004-12898",
+      "title1",
+      "art-2",
+      "Artículo 2. Remisión de propuestas de adaptación de los"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "rico": [
@@ -13115,6 +13247,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-16",
       "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ribadavia": [
@@ -13443,6 +13581,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-41",
       "Artículo 41. Supresión de títulos nobiliarios."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "rica": [
@@ -13531,6 +13675,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "rigida": [
@@ -13707,6 +13857,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "riberena": [
@@ -14003,6 +14159,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "riosa": [
@@ -14077,6 +14239,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-16",
       "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ricina": [
@@ -14253,6 +14421,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-6",
       "Artículo 6. Creación de nueva plaza."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ripoll": [
@@ -14261,6 +14435,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito territorial, sede y relación adminis"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ribase": [
@@ -14331,6 +14511,94 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Informes de situación."
+    ]
+  ],
+  "ribamontan": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ribatejada": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ribaforada": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ribes": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "riudoms": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ripollet": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ricla": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "riells": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "rinconada": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ricote": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ribadedeva": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

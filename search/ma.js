@@ -20877,6 +20877,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-78",
       "Artículo 78. Contenido de la licencia de empresa ferrov"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-10",
+      "Artículo 10. Mutuas y cooperativas a prima variable."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-67",
+      "Artículo 67. Fondo mutual y garantías financieras."
     ]
   ],
   "maquinas": [
@@ -25263,6 +25275,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-7",
       "Artículo 7. Residencia superior a tres meses de ciudada"
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitud y emisión del certificado acredit"
     ]
   ],
   "marcadas": [
@@ -37963,6 +37981,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro general de explotaciones cunícolas"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de los titulares de las explot"
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los titulares de explotació"
     ]
   ],
   "matadero": [
@@ -38703,6 +38739,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Comunicación de movimientos de ganado por l"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro general de explotaciones ganaderas"
     ]
   ],
   "marca": [
@@ -43743,6 +43791,42 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los titulares de explotació"
     ]
   ],
   "mantendran": [
@@ -46543,6 +46627,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-124",
       "Artículo 124. Facultades de los servicios de inspección"
+    ],
+    [
+      "BOE-A-2004-21496",
+      "title1",
+      "art-5",
+      "Artículo 5. Toma de declaraciones y realización de veri"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-31",
+      "Artículo 31. Ingreso en el centro."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-36",
+      "Artículo 36. Adopción y cumplimiento de la decisión sob"
     ]
   ],
   "matriz": [
@@ -49189,6 +49291,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Fechas de aplicación."
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitud y emisión del certificado acredit"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-11",
+      "Artículo 11. Investigación de accidentes."
     ]
   ],
   "masteres": [
@@ -55557,6 +55671,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Estroma."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-15",
+      "Artículo 15. Revisión de la medida por conciliación."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-57",
+      "Artículo 57. Peticiones, quejas y tramitación de recurs"
     ]
   ],
   "manana": [
@@ -58621,6 +58747,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10. Participación en beneficios y pérdidas."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de cobertura de vacantes."
     ]
   ],
   "mayoritariamente": [
@@ -68373,6 +68505,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-36",
       "Artículo 36. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Condiciones para el ejercicio de la ac"
     ]
   ],
   "manifestadas": [
@@ -70615,6 +70753,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-10",
       "Artículo 10. Tramitación y aprobación del estudio infor"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-5",
+      "Artículo 5. Modo de llevar a cabo las soluciones extraj"
     ]
   ],
   "manifestado": [
@@ -71475,6 +71619,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-17",
       "Artículo 17. Competencias del órgano de representación "
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-7",
+      "Artículo 7. Conformidad del obligado tributario."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title4",
+      "art-27",
+      "Artículo 27. Tramitación y resolución del procedimiento"
     ]
   ],
   "mantienen": [
@@ -73131,6 +73287,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-15",
       "Artículo 15. Declaraciones y estadísticas."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-34",
+      "Artículo 34. Internamiento de madres con hijos menores."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-55",
+      "Artículo 55. Medios de contención."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-66",
+      "Artículo 66. Sanción de separación."
     ]
   ],
   "mandatos": [
@@ -76867,6 +77041,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-2-2006-de-3",
       "Artículo segundo. Modificación de la Ley Orgánica 2/200"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-4",
+      "Artículo 4. Pólizas con recargo obligatorio a favor del"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-5",
+      "Artículo 5. Extensión de la cobertura."
     ]
   ],
   "marginal": [
@@ -77667,6 +77853,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8",
       "Artículo 8. Publicidad registral."
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-7",
+      "Artículo 7. Interés de demora."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-29",
+      "Artículo 29. Acciones frente a entidades aseguradoras s"
     ]
   ],
   "materialice": [
@@ -78019,6 +78217,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Conceptos de inversión incentivables."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto de la ley y definiciones."
     ]
   ],
   "malversacion": [
@@ -78141,6 +78345,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Vocales representantes de las infraestructu"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-15",
+      "Artículo 15. Dirección efectiva de las entidades asegur"
     ]
   ],
   "matematica": [
@@ -78419,6 +78629,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Incapacidad permanente."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-4",
+      "Artículo 4. Pólizas con recargo obligatorio a favor del"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-5",
+      "Artículo 5. Extensión de la cobertura."
     ]
   ],
   "materializacion": [
@@ -78961,6 +79183,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Financiación."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
     ]
   ],
   "magnitud": [
@@ -80417,6 +80651,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-4",
+      "Artículo 4. Circunstancias determinantes de la califica"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-15",
+      "Artículo 15. Infracción tributaria por presentar incorr"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-16",
+      "Artículo 16. Infracción tributaria por incumplir obliga"
     ]
   ],
   "materializan": [
@@ -83431,6 +83683,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-14",
       "Artículo 14. Transferencias a la Cuenta de Fondos Provi"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-29",
+      "Artículo 29. Acciones frente a entidades aseguradoras s"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de control especial."
     ]
   ],
   "materialmente": [
@@ -84095,6 +84359,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-162",
       "Artículo 162. Supuestos de modificación de las autoriza"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-1",
+      "Artículo 1. Riesgos cubiertos."
     ]
   ],
   "malas": [
@@ -84253,6 +84523,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "manuales": [
@@ -86501,6 +86777,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "magnetofonicas": [
@@ -89465,6 +89747,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-30",
       "Artículo 30. Adopción simple o no plena legalmente cons"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-33",
+      "Artículo 33. Grupos de separación interior."
     ]
   ],
   "marginacion": [
@@ -89579,6 +89867,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-28",
       "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2004-13061",
+      "title1",
+      "art-2",
+      "Artículo 2. Denominación de los planes de emergencia nu"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "manutencion": [
@@ -90265,6 +90565,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-89",
       "Artículo 89. Indemnización a los viajeros."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-20",
+      "Artículo 20. Prestaciones en beneficio de la comunidad."
     ]
   ],
   "manifestase": [
@@ -91141,6 +91447,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Formatos disponibles para la reutilización."
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "materializar": [
@@ -91533,6 +91845,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-99",
       "Artículo 99. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-92",
+      "Artículo 92. Normas de gestión presupuestaria de determ"
     ]
   ],
   "materialicen": [
@@ -94177,6 +94495,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2590",
+      "title1",
+      "art-6",
+      "Artículo 6. Acuerdos."
     ]
   ],
   "mantenida": [
@@ -94449,6 +94773,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-71",
       "Artículo 71. Verificación de la variedad."
+    ],
+    [
+      "BOE-A-2004-2591",
+      "title1",
+      "art-5",
+      "Artículo 5. Base de datos de población protegida del Si"
     ]
   ],
   "mancomunen": [
@@ -94681,6 +95011,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-23",
       "Artículo 23. Especialidades del procedimiento aplicable"
+    ],
+    [
+      "BOE-A-2004-21762",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
+      "Artículo único. Modificación de la Ley Orgánica 3/1980,"
     ]
   ],
   "mancomunarse": [
@@ -95299,6 +95635,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-28",
       "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "marisco": [
@@ -96649,6 +96991,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos de información para el transpor"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-16",
+      "Artículo 16. Transmisión de la información relativa a d"
     ]
   ],
   "magnetico": [
@@ -96859,6 +97219,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Ordenación del personal del Cuerpo de Ayuda"
+    ],
+    [
+      "BOE-A-2004-13905",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipologías fisiopatológicas."
     ]
   ],
   "masculinos": [
@@ -99799,6 +100165,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-11",
       "Artículo 11. Pluralidad de responsables de un mismo dañ"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-10",
+      "Artículo 10. Mutuas y cooperativas a prima variable."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de control especial."
     ]
   ],
   "materializaciones": [
@@ -101245,6 +101623,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-10",
       "Artículo 10. Exigencias básicas de seguridad estructura"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "manifestando": [
@@ -104811,6 +105195,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-14",
       "Artículo 14. Coordinación de Seguridad."
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "maeztu": [
@@ -105761,6 +106151,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Maestros de Taller y asimilados, en régimen"
+    ],
+    [
+      "BOE-A-2004-5190",
+      "title1",
+      "art-2",
+      "Artículo 2. Declaración de equivalencia de titulaciones"
     ]
   ],
   "mamparas": [
@@ -105971,6 +106367,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación cartográfica."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "maquina": [
@@ -106621,6 +107023,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-21",
       "Artículo 21. Personas responsables."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "manipulaciones": [
@@ -107533,6 +107941,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-29",
       "Artículo 29. Aportación de otros recursos."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-91",
+      "Artículo 91. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "marginales": [
@@ -108624,6 +109038,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2004-21688",
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
@@ -109859,6 +110279,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-49",
       "Artículo 49. Aplicación de los haberes."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones del Bibliotecario y de los Deleg"
     ]
   ],
   "mandos": [
@@ -111425,6 +111857,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-28",
       "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "marismas": [
@@ -113131,6 +113569,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-11",
       "Artículo 11. Excepciones."
+    ],
+    [
+      "BOE-A-2004-2591",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos básicos comunes y especificaciones té"
     ]
   ],
   "martas": [
@@ -113189,6 +113633,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Apoyo a la producción de electricidad a par"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "madura": [
@@ -115537,6 +115987,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-28",
       "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-99",
+      "Artículo 99. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-17",
+      "Artículo 17. Notificación de incidentes y accidentes en"
     ]
   ],
   "mazonado": [
@@ -115949,6 +116417,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8",
       "Artículo 8. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mamparos": [
@@ -116681,6 +117155,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación y titularidad de los centros."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "masia": [
@@ -116817,6 +117297,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "maculaturas": [
@@ -117099,6 +117585,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "manresa": [
@@ -117113,6 +117605,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "manzanares": [
@@ -117133,6 +117631,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mataro": [
@@ -117147,6 +117651,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "majadahonda": [
@@ -117161,6 +117671,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "manacor": [
@@ -117181,6 +117697,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "marmoleria": [
@@ -117805,6 +118327,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Manipuladores de las placas."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "manantial": [
@@ -118589,6 +119117,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "matea": [
@@ -119347,6 +119881,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "matizandolos": [
@@ -119875,6 +120415,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title16",
       "art-5-6",
       "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-17",
+      "Artículo 17. Notificación de incidentes y accidentes en"
     ]
   ],
   "mayusculas": [
@@ -119925,6 +120471,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Especificaciones de la receta oficial de es"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-6",
+      "Artículo 6. Miembros de la Academia."
     ]
   ],
   "manta": [
@@ -120249,6 +120801,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "malaguide": [
@@ -120803,6 +121361,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-35",
       "Artículo 35. Derogación parcial de las normas de calida"
+    ],
+    [
+      "BOE-A-2004-14245",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de participación en el régimen "
+    ],
+    [
+      "BOE-A-2004-14245",
+      "title1",
+      "art-6",
+      "Artículo 6. Subumbrales de pequeños cítricos."
     ]
   ],
   "maltosa": [
@@ -121679,6 +122249,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6. Formación y orientación del personal a carg"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mantillos": [
@@ -122411,6 +122993,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mabab": [
@@ -123535,6 +124123,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. El Comité de Honor."
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, clasificación y régimen jurídic"
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title3",
+      "art-5",
+      "Artículo 5. El Real Patronato."
     ]
   ],
   "malformaciones": [
@@ -124613,6 +125213,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "maspalomas": [
@@ -124629,6 +125235,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "malogramiento": [
@@ -125259,6 +125871,318 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-16",
       "Artículo 16. Defectos específicos importantes de los co"
+    ]
+  ],
+  "maracena": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mateo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "marta": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "maestre": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "malpica": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "malpartida": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mairena": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "marmolejo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "markina": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "manilva": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "maside": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "madarcos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mazo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "macharaviaya": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "masnou": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "malon": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "manlleu": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "marchamalo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "maluenda": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "margalida": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "manzanilla": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "maguilla": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mazcuerras": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "martorell": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "marinaleda": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "madrigalejo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "matadepera": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "madronera": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "maella": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "macael": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "malgrat": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "martorelles": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "maimona": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "masquefa": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "margarida": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "madridejos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mames": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "masies": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "maremoto": [
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

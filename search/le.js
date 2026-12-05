@@ -343,6 +343,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Competencias autonómicas."
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-9",
+      "Artículo 9. Cláusulas y prácticas abusivas."
     ]
   ],
   "lecho": [
@@ -675,6 +681,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title3",
+      "art-16",
+      "Artículo 16. Emisiones de dióxido de azufre de la regen"
     ]
   ],
   "les": [
@@ -12353,6 +12365,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-15",
       "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2004-2591",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos básicos comunes y especificaciones té"
     ]
   ],
   "legitimo": [
@@ -13629,6 +13653,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-84",
+      "Artículo 84. Prescripción de faltas y sanciones."
     ]
   ],
   "lenguaje": [
@@ -14851,6 +14881,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Actos de encuadramiento."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-45",
+      "Artículo 45. Permisos de salida ordinarios."
     ]
   ],
   "lectiva": [
@@ -15767,6 +15803,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "articulo-vigesimo-tercero-modificacion-de-los-limites-maximo",
       "Artículo vigésimo tercero. Modificación de los límites "
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Obligaciones relativas a las participa"
+    ],
+    [
+      "BOE-A-2004-15816",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación de la retribución."
     ]
   ],
   "lesiona": [
@@ -23693,6 +23741,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Contenido mínimo de la información objeto d"
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title4",
+      "art-17",
+      "Artículo 17. Criterios de asignación."
     ]
   ],
   "legislador": [
@@ -25013,6 +25067,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-9",
       "Artículo 9. Resolución."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-11",
+      "Artículo 11. Secretaría General Técnica."
     ]
   ],
   "legados": [
@@ -29451,6 +29511,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Cooperación entre autoridades competentes."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-11",
+      "Artículo 11. Incumplimiento."
     ]
   ],
   "leve": [
@@ -32589,6 +32655,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-61",
       "Artículo 61. Recurso de alzada ordinario, recurso extra"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-34",
+      "Artículo 34. Procedimiento de liquidación."
     ]
   ],
   "leyendas": [
@@ -34223,6 +34295,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-21",
       "Artículo 21. Inspección."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-72",
+      "Artículo 72. Inspección de Seguros."
     ]
   ],
   "letrada": [
@@ -37621,6 +37699,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-49",
       "Artículo 49. Apertura de curso académico."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-23",
+      "Artículo 23. Memoria anual."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title5",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "legitimas": [
@@ -39203,6 +39293,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-20",
       "Artículo 20. Acreditación del nombramiento de las perso"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-28",
+      "Artículo 28. Liquidación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-80",
+      "Artículo 80. Medidas de intervención."
     ]
   ],
   "leerse": [
@@ -40588,6 +40690,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2004-21688",
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
@@ -42593,6 +42701,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-43",
+      "Artículo 43. Comunicaciones escritas."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-44",
+      "Artículo 44. Paquetes y encargos."
     ]
   ],
   "legitiman": [
@@ -45383,6 +45503,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-6",
       "Artículo 6. Tipo del Impuesto sobre el Valor Añadido ap"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ley38": [
@@ -45957,6 +46083,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "lemos": [
@@ -45977,6 +46109,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "lechon": [
@@ -47189,6 +47327,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-62",
       "Artículo 62. Recompra y reembolso."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-20",
+      "Artículo 20. Prestaciones en beneficio de la comunidad."
     ]
   ],
   "legitimaban": [
@@ -47231,6 +47375,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "legitimaciones": [
@@ -47285,6 +47435,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title5",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "leerla": [
@@ -47489,6 +47645,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-47",
       "Artículo 47. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-64",
+      "Artículo 64. Faltas leves."
     ]
   ],
   "levedad": [
@@ -48811,6 +48973,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-2",
       "Artículo 2. Régimen jurídico de la investigación técnic"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "levadura": [
@@ -48959,6 +49127,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo quinto. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-64",
+      "Artículo 64. Actualización de las tarifas por transmisi"
     ]
   ],
   "letter": [
@@ -49061,6 +49235,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "lego": [
@@ -49199,6 +49397,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "levening": [
@@ -49255,6 +49459,54 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "lebrija": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "legazpi": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lezo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "leioa": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lekeitio": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lerma": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

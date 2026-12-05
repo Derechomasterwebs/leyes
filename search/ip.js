@@ -891,6 +891,18 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas alternativas."
+    ],
+    [
+      "BOE-A-2004-12010",
+      "title1",
+      "art-2",
+      "Artículo 2. Establecimiento de un indicador público de "
+    ],
+    [
+      "BOE-A-2004-12010",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de protección por desempleo."
     ]
   ],
   "ipeem": [
@@ -1081,6 +1093,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-79",
       "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-72",
+      "Artículo 72. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipp": [
@@ -1179,6 +1197,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-87",
       "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-80",
+      "Artículo 80. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipsi": [

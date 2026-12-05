@@ -13399,6 +13399,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-62",
+      "Artículo 62. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-63",
+      "Artículo 63. Faltas graves."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-64",
+      "Artículo 64. Faltas leves."
     ]
   ],
   "salvaguardar": [
@@ -21517,6 +21535,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación social."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "sala": [
@@ -24279,6 +24303,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-15",
       "Artículo 15. Usos especiales en alimentación animal."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "sanitaria": [
@@ -30789,6 +30819,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-12",
       "Artículo 12. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracción tributaria por determinar o acr"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title4",
+      "art-24",
+      "Artículo 24. Resolución del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones administrativas."
     ]
   ],
   "satisfaga": [
@@ -31613,6 +31661,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-51",
       "Artículo 51. Costas del procedimiento."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal de la Seguridad"
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-7",
+      "Artículo 7. Duración de la cobertura."
     ]
   ],
   "satisfechas": [
@@ -33405,6 +33471,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-decimotercero-salvaguarda-de-los-intereses-de-las-p",
       "Artículo decimotercero. Salvaguarda de los intereses de"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-33",
+      "Artículo 33. Beneficios de la liquidación."
     ]
   ],
   "satisfechos": [
@@ -35825,6 +35897,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-63",
       "Artículo 63. Criterios para valorar la cobertura de la "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-35",
+      "Artículo 35. Plan de liquidación."
     ]
   ],
   "sancionarse": [
@@ -36405,6 +36489,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8",
       "Artículo 8. Emplazamiento de las estaciones transmisora"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-5",
+      "Artículo 5. Número de programas en cada canal múltiple."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-6",
+      "Artículo 6. Servicios adicionales de datos."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-1-2",
+      "Artículo 1. Zona de servicio."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-3-2",
+      "Artículo 3. Polarización de las emisiones."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-4-2",
+      "Artículo 4. Instalación de estaciones en red de frecuen"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-5-2",
+      "Artículo 5. Emplazamiento de las estaciones transmisora"
     ]
   ],
   "sancionaran": [
@@ -38217,6 +38337,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "salga": [
@@ -39693,6 +39819,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-23",
+      "Artículo 23. Cuantía y ejecución de la garantía."
     ]
   ],
   "satisfactorio": [
@@ -40157,6 +40289,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-55",
       "Artículo 55. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title6",
+      "art-23",
+      "Artículo 23. Valoración del informe verificado."
+    ],
+    [
+      "BOE-A-2004-12996",
+      "title1",
+      "art-9",
+      "Artículo 9. Oficina Económica del Presidente del Gobier"
     ]
   ],
   "salvaguardando": [
@@ -41021,6 +41165,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-12",
       "Artículo 12. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-14",
+      "Artículo 14. Socios."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Obligaciones relativas a las participa"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Evaluación de la adquisición de partic"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones administrativas."
     ]
   ],
   "saldos": [
@@ -45001,6 +45175,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-12",
       "Artículo 12. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "salgan": [
@@ -46493,6 +46673,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracción tributaria por determinar o acr"
     ]
   ],
   "satisfara": [
@@ -47255,6 +47441,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
       "Artículo vigésimo quinto. Fondo para la financiación de"
+    ],
+    [
+      "BOE-A-2004-13061",
+      "title1",
+      "art-2",
+      "Artículo 2. Denominación de los planes de emergencia nu"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "salvoconductos": [
@@ -48171,6 +48369,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos-de-la-real-academ",
+      "Artículo único. Aprobación de los Estatutos de la Real "
     ]
   ],
   "sancionar": [
@@ -49001,6 +49211,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-18",
       "Artículo 18. Competencias y funcionamiento de la Asambl"
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title8",
+      "art-34",
+      "Artículo 34. Medidas de carácter provisional."
     ]
   ],
   "sabados": [
@@ -51099,6 +51315,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-10",
       "Artículo 10. Prescripción de infracciones."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-8",
+      "Artículo 8. Cálculo de la base de la sanción en los sup"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-10",
+      "Artículo 10. Cálculo de la incidencia de la ocultación."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la incidencia de la llevanza in"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo de la incidencia de la utilización"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracción tributaria por determinar o acr"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title4",
+      "art-24",
+      "Artículo 24. Resolución del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-47",
+      "Artículo 47. Normas complementarias para el ejercicio d"
     ]
   ],
   "salvado": [
@@ -51305,6 +51563,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-63",
       "Artículo 63. Sanciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-42",
+      "Artículo 42. Responsabilidad de los que ejercen cargos "
     ]
   ],
   "saneen": [
@@ -51417,6 +51681,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-14",
       "Artículo 14. Composición de los órganos de coordinación"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "saludable": [
@@ -52327,6 +52597,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-quinto-modificacion-del-real-decreto-ley-1-1998-de-",
       "Artículo quinto. Modificación del Real Decreto-Ley 1/19"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "saludables": [
@@ -52993,6 +53269,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-19",
       "Artículo 19. Subsecretaría de Asuntos Exteriores, Unión"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "satisfizo": [
@@ -53015,6 +53297,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title41",
       "art-33-11",
       "Artículo 33. Perímetros de protección de captaciones pa"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "salinas": [
@@ -53653,6 +53941,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-28",
       "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "santidad": [
@@ -55527,6 +55821,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-44",
       "Artículo 44. Valores límite de emisión."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-9",
+      "Artículo 9. Expulsión de gases residuales por chimenea."
     ]
   ],
   "satisfactorias": [
@@ -57595,6 +57895,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Apoyo a la producción de electricidad a par"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "safety": [
@@ -57759,6 +58065,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "santiago": [
@@ -57941,6 +58253,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. La colección."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "salamanca": [
@@ -58177,6 +58495,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. El Patronato."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "satisfaciendose": [
@@ -59057,6 +59381,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del límite de altura de sobrev"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "sahagun": [
@@ -60229,6 +60559,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "articulo-doce-cuantia-de-las-prestaciones",
       "Artículo doce. Cuantía de las prestaciones."
+    ],
+    [
+      "BOE-A-2004-12010",
+      "title2",
+      "art-4",
+      "Artículo 4. Nueva cuantía del salario mínimo interprofe"
     ]
   ],
   "salino": [
@@ -60275,6 +60611,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "saja": [
@@ -60543,6 +60885,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "sangonera": [
@@ -60661,6 +61009,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "safor": [
@@ -60677,6 +61031,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title15",
       "art-24-11",
       "Artículo 24. Sistema Marina Baja."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "sabinar": [
@@ -62109,6 +62469,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-17",
+      "Artículo 17. Notificación de incidentes y accidentes en"
     ]
   ],
   "salinetas": [
@@ -62145,6 +62517,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-28",
       "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "salobrena": [
@@ -62153,6 +62531,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "sagra": [
@@ -62161,6 +62545,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "sarinena": [
@@ -62753,6 +63143,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title20",
       "art-418",
       "Artículo 418."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "sado": [
@@ -63067,6 +63463,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Intercambio de datos."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title3",
+      "art-14",
+      "Artículo 14. Intercambio electrónico de datos entre los"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-25",
+      "Artículo 25. Sistema de seguimiento e información del t"
     ]
   ],
   "satisfaciere": [
@@ -63659,6 +64073,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-3-3",
       "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sacarlos": [
@@ -63717,6 +64137,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-369",
       "Artículo 369. Supuestos de aplicación y relación con el"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-22",
+      "Artículo 22. Constitución de la garantía."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-23",
+      "Artículo 23. Cuantía y ejecución de la garantía."
     ]
   ],
   "saldados": [
@@ -63769,6 +64201,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-362",
       "Artículo 362. Derecho a premio."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "salvaren": [
@@ -63843,6 +64281,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Vocalías y Secretaría."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "salvia": [
@@ -63967,6 +64411,340 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-5",
       "Artículo 5. Servicio activo."
+    ]
+  ],
+  "satsumas": [
+    [
+      "BOE-A-2004-14245",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de participación en el régimen "
+    ],
+    [
+      "BOE-A-2004-14245",
+      "title1",
+      "art-6",
+      "Artículo 6. Subumbrales de pequeños cítricos."
+    ]
+  ],
+  "sallent": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sada": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "saro": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "salou": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sadurnino": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sabiote": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "salt": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "salar": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sax": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "salines": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "santorcaz": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "santiponce": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "santpedor": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "salvaterra": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sauzal": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sancti": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sadurni": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "santurtzi": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sagunt": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sasamon": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "salteras": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "santisteban": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "santanyi": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sarria": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sauces": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "santovenia": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "santomera": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sadaba": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "salvanes": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sabinan": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "savinao": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sariego": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sanxenxo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "santaella": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "saz": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "santullan": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "santiurde": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sabinanigo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sariegos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "salceda": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

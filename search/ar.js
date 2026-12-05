@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "artificiales": [
@@ -6839,6 +6845,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-76",
       "Artículo 76. Tesorería Municipal."
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-6",
+      "Artículo 6. Límites de cobertura."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-23",
+      "Artículo 23. Cuantía y ejecución de la garantía."
     ]
   ],
   "armador": [
@@ -9711,6 +9741,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Comisión de Colaboración Interadministrativ"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-11",
+      "Artículo 11. Secretaría General Técnica."
     ]
   ],
   "articulara": [
@@ -10521,6 +10557,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Mesa general: composición y funciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-58",
+      "Artículo 58. Inspección de centros."
     ]
   ],
   "arbolada": [
@@ -17091,6 +17133,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Comisión Permanente. Composición. Sesiones."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title8",
+      "art-100",
+      "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "artes": [
@@ -21505,6 +21559,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "arancel": [
@@ -23583,6 +23643,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Turismo y Comercio."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Comercio Exterior."
     ]
   ],
   "arriben": [
@@ -25051,6 +25123,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "articulo-segundo",
       "Artículo segundo"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "aranes": [
@@ -27077,6 +27155,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
       "Artículo segundo. Modificación de los tipos impositivos"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-65",
+      "Artículo 65. Actualización de los tipos impositivos esp"
     ]
   ],
   "archiveros": [
@@ -27238,6 +27322,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2004-21688",
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
@@ -28653,6 +28743,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-25",
       "Artículo 25. Sanción de prohibición de acceso."
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title8",
+      "art-32",
+      "Artículo 32. Graduación de las sanciones."
     ]
   ],
   "arbitrara": [
@@ -33003,6 +33099,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-37",
+      "Artículo 37. Asistencia escolar y formativa."
     ]
   ],
   "arquitectura": [
@@ -33857,6 +33959,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Pleno."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-7",
+      "Artículo 7. Secciones de la Academia."
     ]
   ],
   "art": [
@@ -36479,6 +36599,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-49",
       "Artículo 49. Convocatoria de concursos específicos para"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de cobertura de vacantes."
     ]
   ],
   "arriendo": [
@@ -40771,6 +40897,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los Académicos de Número."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-26",
+      "Artículo 26. Censor."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones del Bibliotecario y de los Deleg"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title6",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "arroz": [
@@ -42567,6 +42717,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-110",
       "Artículo 110. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title8",
+      "art-100",
+      "Artículo 100. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "arancelarios": [
@@ -42977,6 +43133,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-10",
       "Artículo 10. Cálculo de los costes arancelarios."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Comercio Exterior."
     ]
   ],
   "archivada": [
@@ -43840,6 +44002,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
     ],
     [
       "BOE-A-2008-18546",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitud y emisión del certificado acredit"
+    ],
+    [
+      "BOE-A-2004-16317",
       "title1",
       "art-8",
       "Artículo 8. Solicitud y emisión del certificado acredit"
@@ -45671,6 +45839,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-88",
+      "Artículo 88. Subvenciones a las Entidades locales por s"
     ]
   ],
   "armonizar": [
@@ -47821,6 +47995,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-12",
       "Artículo 12. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-35",
+      "Artículo 35. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-69",
+      "Artículo 69. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-86",
+      "Artículo 86. Participación de las entidades locales de "
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-20",
+      "Artículo 20. Contabilidad y deber de consolidación."
     ]
   ],
   "armonizado": [
@@ -48229,6 +48433,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-12",
+      "Artículo 12. Secretaría General de Industria."
     ]
   ],
   "arroje": [
@@ -50615,6 +50825,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-14",
+      "Artículo 14. Valoración de los resultados de las medici"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title3",
+      "art-17",
+      "Artículo 17. Niveles de emisión."
     ]
   ],
   "armonizara": [
@@ -53463,6 +53691,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de presentación."
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "arrendadora": [
@@ -54129,6 +54363,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-23",
       "Artículo séptimo. Modificación del artículo 23 de la Le"
+    ],
+    [
+      "BOE-A-2004-15816",
+      "title2",
+      "art-4",
+      "Artículo 4. Reglas generales."
+    ],
+    [
+      "BOE-A-2004-15816",
+      "title2",
+      "art-5",
+      "Artículo 5. Cese o suspensión de la actividad profesion"
     ]
   ],
   "arrojaren": [
@@ -56657,6 +56903,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Límites a la participación del Fondo para O"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "arrendar": [
@@ -57645,6 +57897,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Apoyo a la producción de electricidad a par"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "arbitrario": [
@@ -57873,6 +58131,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-11",
       "Artículo 11. Obligaciones de la entidad organizadora y "
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-1",
+      "Artículo 1. Cobertura de la responsabilidad civil por d"
     ]
   ],
   "argelia": [
@@ -58089,6 +58353,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-15",
       "Artículo 15. Formación a bordo."
+    ],
+    [
+      "BOE-A-2004-12181",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la obtención de ayudas."
     ]
   ],
   "aritmeticamente": [
@@ -58839,6 +59109,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Consejo de Defensa Nacional."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-6",
+      "Artículo 6. Daños excluidos."
     ]
   ],
   "armazon": [
@@ -59051,6 +59333,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "arrumaje": [
@@ -59813,6 +60101,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-105",
       "Artículo 105. Aplicación de la garantía de financiación"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-97",
+      "Artículo 97. Aplicación de la garantía de financiación "
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "arreglados": [
@@ -59939,6 +60239,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "arona": [
@@ -59959,6 +60265,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "arzua": [
@@ -59993,6 +60305,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "archivadas": [
@@ -61825,6 +62143,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "arriar": [
@@ -62151,6 +62475,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "arquitecturas": [
@@ -62503,6 +62833,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "arido": [
@@ -63249,6 +63585,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-26",
       "Artículo 26. Dirección de los campus del Instituto Naci"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "arrojara": [
@@ -63883,6 +64225,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-77",
       "Artículo 77. Expedientes de regulación temporal de empl"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "arosa": [
@@ -64011,6 +64359,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-47",
       "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "aromatizacion": [
@@ -64057,6 +64411,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ard": [
@@ -64355,6 +64715,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "argecilla": [
@@ -64371,6 +64737,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "aranda": [
@@ -64379,6 +64751,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "archivase": [
@@ -64537,6 +64915,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "araviana": [
@@ -64923,6 +65307,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "arbitrando": [
@@ -65135,6 +65525,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-2",
       "Artículo 2. Accesos a los edificios."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "arnes": [
@@ -65909,6 +66305,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "armeria": [
@@ -66129,6 +66531,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "aravaca": [
@@ -66151,6 +66559,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "arrak": [
@@ -66227,6 +66641,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Nomenclatura normalizada en la clasificació"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-2",
+      "Artículo 2. Solicitudes múltiples."
     ]
   ],
   "arriandose": [
@@ -66485,6 +66905,254 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-112",
       "Artículo 112. Servicio de atención a los consumidores o"
+    ]
+  ],
+  "articulo19": [
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-21",
+      "Artículo 21. Personal del sector público estatal someti"
+    ]
+  ],
+  "articulo1": [
+    [
+      "BOE-A-2004-12010",
+      "title2",
+      "art-5",
+      "Artículo 5. Bases mínimas de cotización de los regímene"
+    ]
+  ],
+  "argonos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "arroyomolinos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "arico": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "arnedo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "arino": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "arriate": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "aracena": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "artajona": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "argentona": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "arafo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "arahal": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "arucas": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "arnuero": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "arjonilla": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "arboleas": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "arquillos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "argamasilla": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ares": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ariza": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "arjona": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "arteixo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "aretxabaleta": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ariscal": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "aranguren": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "archidona": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "arga": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "arges": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "arrigorriaga": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "artenara": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

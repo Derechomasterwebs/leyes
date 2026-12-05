@@ -4361,6 +4361,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-88",
       "Artículo 88. Requisitos y compromisos."
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los titulares de explotació"
     ]
   ],
   "cesion": [
@@ -10549,6 +10555,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-23",
       "Artículo 23. Ejercicio de acciones individuales y colec"
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-9",
+      "Artículo 9. Cláusulas y prácticas abusivas."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de control especial."
     ]
   ],
   "certificado": [
@@ -13129,6 +13147,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-11",
       "Artículo 11. Organización básica."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto de la ley y definiciones."
     ]
   ],
   "cerdas": [
@@ -15103,6 +15127,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
     ]
   ],
   "censo": [
@@ -18055,6 +18085,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-29",
       "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-43",
+      "Artículo 43. Comunicaciones escritas."
     ]
   ],
   "certificara": [
@@ -19849,6 +19885,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title5",
+      "art-37",
+      "Artículo 37. Consecuencias de la falta de asistencia a "
     ]
   ],
   "cedidas": [
@@ -20433,6 +20475,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-vigesimo-primero-racionalizacion-de-los-costes-del-",
       "Artículo vigésimo primero. Racionalización de los coste"
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligación de registro."
     ]
   ],
   "celebrar": [
@@ -25919,6 +25967,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-8",
       "Artículo 8. Supervisión del cumplimiento de los códigos"
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title2",
+      "art-6",
+      "Artículo 6. Reserva de plazas en las convocatorias de p"
+    ],
+    [
+      "BOE-A-2004-5192",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de los objetivos."
     ]
   ],
   "cesionaria": [
@@ -26269,6 +26329,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación del Estatuto de los Trabajado"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-23",
+      "Artículo 23. Cesión de cartera."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-49",
+      "Artículo 49. Entidades aseguradoras autorizadas."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-50",
+      "Artículo 50. Cesión de cartera y fusión transfronteriza"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Condiciones para el ejercicio de la ac"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-79",
+      "Artículo 79. Cesión de cartera."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-88",
+      "Artículo 88. Condiciones para el ejercicio de la activi"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-91",
+      "Artículo 91. Entidades reaseguradoras domiciliadas en o"
     ]
   ],
   "cedente": [
@@ -33757,6 +33859,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-17",
       "Artículo 17. Cotitularidad."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-58",
+      "Artículo 58. Acceso a la actividad de las entidades rea"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-88",
+      "Artículo 88. Condiciones para el ejercicio de la activi"
     ]
   ],
   "cesionarias": [
@@ -33927,6 +34041,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Revisión de los costes y tarifas a partir d"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-88",
+      "Artículo 88. Condiciones para el ejercicio de la activi"
     ]
   ],
   "cerrada": [
@@ -35617,6 +35737,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-34",
       "Artículo 34. Moción de censura."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-43",
+      "Artículo 43. Comunicaciones escritas."
     ]
   ],
   "cesara": [
@@ -38867,6 +38993,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10. Participación en el Fondo para Operaciones"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-91",
+      "Artículo 91. Entidades reaseguradoras domiciliadas en o"
     ]
   ],
   "certificaran": [
@@ -41205,6 +41337,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-14245",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones de participación en el régim"
     ]
   ],
   "certificarse": [
@@ -45831,6 +45969,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisiones nacionales de especialidad."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-48",
+      "Artículo 48. Ejercicio de actividades y uso de denomina"
     ]
   ],
   "cerramientos": [
@@ -46909,6 +47053,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-105",
       "Artículo 105. Aplicación de la garantía de financiación"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-71",
+      "Artículo 71. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-97",
+      "Artículo 97. Aplicación de la garantía de financiación "
     ]
   ],
   "ceremonias": [
@@ -47825,6 +47987,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-137",
       "Artículo 137. Sección de centros de mantenimiento de ma"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-23",
+      "Artículo 23. Expedición del certificado de registro."
     ]
   ],
   "cesionarios": [
@@ -48363,6 +48531,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Aparatos y material."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22",
+      "Artículo 22. Participaciones significativas en entidade"
     ]
   ],
   "cero": [
@@ -49557,6 +49731,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-quinto-modificacion-del-real-decreto-ley-1-1998-de-",
       "Artículo quinto. Modificación del Real Decreto-Ley 1/19"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Condiciones para el ejercicio de la ac"
     ]
   ],
   "certifique": [
@@ -51027,6 +51207,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-49",
       "Artículo 49. Convenios relativos a la conexión de las i"
+    ],
+    [
+      "BOE-A-2004-14245",
+      "title1",
+      "art-7",
+      "Artículo 7. Contratos."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title5",
+      "art-30",
+      "Artículo 30. Juntas extraordinarias."
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de funcionamiento del Real Patronat"
+    ],
+    [
+      "BOE-A-2004-2224",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento."
     ]
   ],
   "censal": [
@@ -52802,6 +53006,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title1",
+      "art-5",
+      "Artículo 5. De la cuenta de operaciones comerciales."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2004-21688",
       "title1",
       "art-5",
       "Artículo 5. De la cuenta de operaciones comerciales."
@@ -54729,6 +54945,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2004-18573",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de los proyectos."
     ]
   ],
   "cesce": [
@@ -56185,6 +56407,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios finales."
+    ],
+    [
+      "BOE-A-2004-3277",
+      "title2",
+      "art-6",
+      "Artículo 6. Trabajadores destinados al enclave."
     ]
   ],
   "ceso": [
@@ -56475,6 +56703,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-110",
       "Artículo 110. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title8",
+      "art-100",
+      "Artículo 100. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "cercas": [
@@ -58499,6 +58733,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-24",
       "Artículo 24. Respondedores de radar de 9 GHz."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-10",
+      "Artículo 10. Inicio de la ejecución."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-16",
+      "Artículo 16. Tratamiento ambulatorio."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-17",
+      "Artículo 17. Asistencia a un centro de día."
     ]
   ],
   "cerramiento": [
@@ -59295,6 +59547,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasas."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-10",
+      "Artículo 10. Inicio de la ejecución."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-56",
+      "Artículo 56. Informaciones."
     ]
   ],
   "certificable": [
@@ -59935,6 +60205,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-423",
       "Artículo 423. Declaración del riesgo."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-27",
+      "Artículo 27. Disolución."
     ]
   ],
   "certidumbre": [
@@ -60599,6 +60875,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-94",
       "Artículo 94. Límite de responsabilidad."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
     ]
   ],
   "centralizando": [
@@ -62353,6 +62635,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-18",
       "Artículo 18. Pruebas en la sangre del receptor."
+    ],
+    [
+      "BOE-A-2004-18573",
+      "title1",
+      "art-3",
+      "Artículo 3. Informe de los proyectos."
+    ],
+    [
+      "BOE-A-2004-18573",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de los proyectos."
     ]
   ],
   "ceguera": [
@@ -62543,6 +62837,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "certifican": [
@@ -63003,6 +63303,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "cerrandose": [
@@ -63501,6 +63807,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-7",
+      "Artículo 7. Coordinación internacional."
     ]
   ],
   "ceramistas": [
@@ -63543,6 +63855,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-41",
       "Artículo 41. Supresión de títulos nobiliarios."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "centimetro": [
@@ -63737,6 +64055,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-54",
       "Artículo 54. Requisitos."
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro general de explotaciones ganaderas"
     ]
   ],
   "censado": [
@@ -64229,6 +64553,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-95",
       "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-88",
+      "Artículo 88. Subvenciones a las Entidades locales por s"
     ]
   ],
   "cerradura": [
@@ -64753,6 +65083,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-66",
       "Artículo 66. Moción de censura."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Condiciones para el ejercicio de la ac"
     ]
   ],
   "cesase": [
@@ -64977,6 +65313,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title16",
       "art-15-8",
       "Artículo 15. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "cemento": [
@@ -66099,6 +66441,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-53",
       "Artículo 53. Objeto, importes y dotación."
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro general de explotaciones ganaderas"
     ]
   ],
   "cepa": [
@@ -67091,6 +67439,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "centroide": [
@@ -67265,6 +67619,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-118",
       "Artículo 118. Declaración de interés general de obras h"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ceguilla": [
@@ -67462,6 +67822,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2008-15366",
+      "title1",
+      "art-6",
+      "Artículo 6. Departamento de Protocolo."
+    ],
+    [
+      "BOE-A-2004-12996",
       "title1",
       "art-6",
       "Artículo 6. Departamento de Protocolo."
@@ -68183,6 +68549,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-35",
       "Artículo 35. Censor."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-20",
+      "Artículo 20. Mesa de la Academia."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-26",
+      "Artículo 26. Censor."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title5",
+      "art-35",
+      "Artículo 35. Escrutinio."
     ]
   ],
   "cesi": [
@@ -68235,6 +68619,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-54",
       "Artículo 54. Aprovisionamiento."
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "cebras": [
@@ -68659,6 +69049,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-46",
       "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "cediesen": [
@@ -69167,6 +69563,86 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-16",
       "Artículo 16. Defectos específicos importantes de los co"
+    ]
+  ],
+  "celoni": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cercedilla": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cenes": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cella": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cehegin": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cerdanyola": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cervo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cerrato": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cenicientos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "cederle": [
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-13",
+      "Artículo 13. Fusión de cajas de ahorros."
     ]
   ]
 };

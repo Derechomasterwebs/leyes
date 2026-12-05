@@ -877,6 +877,24 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title7",
       "art-85",
       "Artículo 85. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-70",
+      "Artículo 70. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-97",
+      "Artículo 97. Aplicación de la garantía de financiación "
     ]
   ],
   "ive": [

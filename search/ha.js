@@ -26321,6 +26321,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-19",
       "Artículo 19. Emisión de ruido de los vehículos de motor"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-65",
+      "Artículo 65. Ámbito de cobertura y prestaciones."
     ]
   ],
   "habilitantes": [
@@ -31927,6 +31933,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-66",
+      "Artículo 66. Ampliación de prestaciones."
     ]
   ],
   "habil": [
@@ -40949,6 +40961,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Habilitación de zonas para fumar."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-30",
+      "Artículo 30. Normativa de funcionamiento interno."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-34",
+      "Artículo 34. Internamiento de madres con hijos menores."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-55",
+      "Artículo 55. Medios de contención."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-66",
+      "Artículo 66. Sanción de separación."
     ]
   ],
   "habilitarse": [
@@ -49379,6 +49415,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-16",
       "Artículo 16. Comunicación de variaciones de los percept"
+    ],
+    [
+      "BOE-A-2004-14245",
+      "title1",
+      "art-5",
+      "Artículo 5. Transformadores y organizaciones de product"
     ]
   ],
   "habria": [
@@ -50535,6 +50577,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-82",
       "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-75",
+      "Artículo 75. Participación de los municipios en los tri"
     ]
   ],
   "hallada": [
@@ -50731,6 +50779,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
     ]
   ],
   "habla": [
@@ -51227,6 +51281,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-10",
       "Artículo 10. Naturaleza y Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-80",
+      "Artículo 80. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-5",
+      "Artículo 5. Extensión de la cobertura."
     ]
   ],
   "habitan": [
@@ -54153,6 +54219,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "articulo-vigesimo-transparencia-de-la-informacion-en-el-merc",
       "Artículo vigésimo. Transparencia de la información en e"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-20",
+      "Artículo 20. Prestaciones en beneficio de la comunidad."
     ]
   ],
   "hablantes": [
@@ -54229,6 +54301,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-6",
       "Artículo 6. Régimen de participaciones significativas."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Obligaciones relativas a las participa"
     ]
   ],
   "habitaria": [
@@ -54543,6 +54621,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-38",
       "Artículo 38. Traslado de actuaciones practicadas en per"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-34",
+      "Artículo 34. Procedimiento de liquidación."
     ]
   ],
   "habilito": [
@@ -57073,6 +57157,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-11",
       "Artículo 11. Denegación de solicitudes de autorización "
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-66",
+      "Artículo 66. Ampliación de prestaciones."
     ]
   ],
   "hangar": [
@@ -57211,6 +57301,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-9",
       "Artículo 9. Consideraciones sobre la subvencionabilidad"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-83",
+      "Artículo 83. Determinación de condiciones de ejercicio."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "habitaculo": [
@@ -57565,6 +57667,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "hayase": [
@@ -58157,6 +58265,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a la traducción e interpretación."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-72",
+      "Artículo 72. Instrucción y pliego de cargos."
     ]
   ],
   "habas": [
@@ -58887,6 +59001,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "halofila": [
@@ -58949,6 +59069,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-12",
       "Artículo 12. Condiciones básicas de accesibilidad de la"
+    ]
+  ],
+  "habi": [
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-88",
+      "Artículo 88. Subvenciones a las Entidades locales por s"
     ]
   ]
 };

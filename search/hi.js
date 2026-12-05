@@ -2717,6 +2717,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-54",
       "Artículo 54. Ensayos de identificación."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
     ]
   ],
   "higher": [
@@ -7845,6 +7851,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "historicos": [
@@ -9947,6 +9959,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "higiene": [
@@ -17857,6 +17875,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-32",
+      "Artículo 32. Normas generales de liquidación."
     ]
   ],
   "hidrologicos": [
@@ -21389,6 +21413,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-16",
+      "Artículo 16. Provisiones técnicas."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-25",
+      "Artículo 25. Estatutos, pólizas y tarifas."
     ]
   ],
   "hipotecados": [
@@ -21883,6 +21919,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-11",
       "Artículo 11. Modificación de la Ley Hipotecaria de 8 de"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-34",
+      "Artículo 34. Procedimiento de liquidación."
     ]
   ],
   "historial": [
@@ -27387,6 +27429,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-8-2",
       "Artículo 8. Equipos de protección individual."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-30",
+      "Artículo 30. Normativa de funcionamiento interno."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-44",
+      "Artículo 44. Paquetes y encargos."
     ]
   ],
   "hidrologico": [
@@ -31435,6 +31489,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-13",
       "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "hibridada": [
@@ -32271,6 +32331,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-54",
       "Artículo 54. Ensayos de identificación."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
     ]
   ],
   "hibridaciones": [
@@ -32871,6 +32937,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "higienica": [
@@ -32975,6 +33047,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-24",
       "Artículo 24. Comercialización de carne de reses lidiada"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "hidrogeno": [
@@ -33247,6 +33325,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "historias": [
@@ -33941,6 +34025,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-10",
       "Artículo 10. Caracterización de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General de Política Energética y"
     ]
   ],
   "hispano": [
@@ -36325,6 +36415,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "hidrodinamico": [
@@ -38129,6 +38225,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-8",
       "Artículo 8. Plantas de biogás."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones por tratamientos terapéuticos."
     ]
   ],
   "hidroplaneador": [
@@ -38309,6 +38411,38 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-10",
       "Artículo 10. Caracterización de las masas de agua subte"
+    ]
+  ],
+  "hinojos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "hinojosa": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "hip": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "hiruela": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

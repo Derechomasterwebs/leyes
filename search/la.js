@@ -7447,6 +7447,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-15",
       "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-50",
+      "Artículo 50. Inscripciones en el Registro de diseños."
     ]
   ],
   "laudos": [
@@ -10803,6 +10809,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-81",
       "Artículo 81. Estructura formal del plan hidrológico de "
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lagunas": [
@@ -12485,6 +12497,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-15",
       "Artículo 15. Medidas de protección de la maternidad."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-55",
+      "Artículo 55. Medios de contención."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-66",
+      "Artículo 66. Sanción de separación."
     ]
   ],
   "laser": [
@@ -13029,6 +13053,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas extraordinarias para la dinamizaci"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "lanzamientos": [
@@ -13929,6 +13959,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "laminados": [
@@ -15865,6 +15901,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro general de explotaciones ganaderas"
     ]
   ],
   "largos": [
@@ -15989,6 +16031,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-5",
       "Artículo 5. Comisiones y gastos."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-4",
+      "Artículo 4. Cálculo del valor económico de la caja."
     ]
   ],
   "latina": [
@@ -17023,6 +17071,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Cobertura de la responsabilidad civil media"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-6",
+      "Artículo 6. Ramos de seguro."
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-4",
+      "Artículo 4. Certificado acreditativo de un seguro."
     ]
   ],
   "largado": [
@@ -17313,6 +17373,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos específicos para la autorización"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "lapiz": [
@@ -17690,6 +17756,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2004-21688",
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
@@ -18489,6 +18561,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-101",
       "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "lanos": [
@@ -19203,6 +19281,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-33",
       "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-6",
+      "Artículo 6. Daños excluidos."
     ]
   ],
   "lagar": [
@@ -19801,6 +19885,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "laredo": [
@@ -19809,6 +19899,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "laviana": [
@@ -19817,6 +19913,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "lagrored": [
@@ -20053,6 +20155,134 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-16",
       "Artículo 16. Defectos específicos importantes de los co"
+    ]
+  ],
+  "laminitis": [
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ]
+  ],
+  "lagartera": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "labritja": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lantejuela": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lalin": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lahiguera": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lanjaron": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lastrilla": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lasarte": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "laracha": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "laxe": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lancha": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lachar": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lardero": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "laza": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "larraga": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

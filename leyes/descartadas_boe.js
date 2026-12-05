@@ -2575,5 +2575,85 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2004-21216": {
     "fechaAct": "20251218T204033Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-20119": {
+    "fechaAct": "20251218T204024Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-20022": {
+    "fechaAct": "20251218T204023Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-19488": {
+    "fechaAct": "20251218T204022Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-19309": {
+    "fechaAct": "20251218T204021Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-18571": {
+    "fechaAct": "20251218T204019Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-18166": {
+    "fechaAct": "20251218T204018Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-18167": {
+    "fechaAct": "20251218T204018Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-17702": {
+    "fechaAct": "20251218T204005Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-16935": {
+    "fechaAct": "20251218T204003Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-17234": {
+    "fechaAct": "20251218T204003Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-16316": {
+    "fechaAct": "20251218T204001Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-14600": {
+    "fechaAct": "20251218T203949Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-13468": {
+    "fechaAct": "20251218T203941Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-4673": {
+    "fechaAct": "20251218T203916Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-4774": {
+    "fechaAct": "20251218T203916Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-4220": {
+    "fechaAct": "20251218T203914Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-4456": {
+    "fechaAct": "20251218T203914Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-3949": {
+    "fechaAct": "20251218T203913Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-3065": {
+    "fechaAct": "20251218T203908Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2004-2316": {
+    "fechaAct": "20251218T203902Z",
+    "motivo": "sin fecha informada"
   }
 };

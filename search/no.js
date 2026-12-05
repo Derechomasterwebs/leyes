@@ -13147,6 +13147,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Delegaciones de Defensa."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22",
+      "Artículo 22. Participaciones significativas en entidade"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Evaluación de la adquisición de partic"
     ]
   ],
   "notorio": [
@@ -18497,6 +18509,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-17",
       "Artículo 17. Presentación de la oferta."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title6",
+      "art-41",
+      "Artículo 41. Procedimiento de inscripción."
     ]
   ],
   "notificacion": [
@@ -24469,6 +24487,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-28",
       "Artículo 28. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-56",
+      "Artículo 56. Informaciones."
     ]
   ],
   "notaria": [
@@ -26685,6 +26709,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-53",
+      "Artículo 53. Trabajo."
     ]
   ],
   "noventa": [
@@ -27889,6 +27919,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Articulo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-30",
+      "Artículo 30. Normativa de funcionamiento interno."
     ]
   ],
   "noche": [
@@ -35289,6 +35325,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-undecimo-ejecucion-de-las-garantias",
       "Artículo undécimo. Ejecución de las garantías."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-31",
+      "Artículo 31. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-12",
+      "Artículo 12. Secretaría General de Industria."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-15",
+      "Artículo 15. Secretaría General de Energía."
+    ],
+    [
+      "BOE-A-2004-5051",
+      "title1",
+      "art-2",
+      "Artículo 2. Del ámbito de actuación y funciones del Cen"
     ]
   ],
   "nombraran": [
@@ -38751,6 +38811,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones del Director."
     ]
   ],
   "nombrarle": [
@@ -42029,6 +42095,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-117",
       "Artículo 117. Sustitución de títulos."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-13",
+      "Artículo 13. Capital social y fondo mutual."
     ]
   ],
   "notablemente": [
@@ -42193,6 +42265,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-54",
       "Artículo 54. Competencia."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-35",
+      "Artículo 35. Plan de liquidación."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de control especial."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones administrativas."
     ]
   ],
   "notificarlo": [
@@ -43873,6 +43963,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title8",
+      "art-100",
+      "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nominados": [
@@ -46691,6 +46793,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-19",
       "Artículo 19. Condiciones."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Comercio e Inversiones"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "noches": [
@@ -47837,6 +47951,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-82",
       "Artículo 82. Requisitos para la obtención de la habilit"
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y régimen jurídico."
     ]
   ],
   "noniesdecies": [
@@ -48885,6 +49005,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-30",
       "Artículo 30. Ayudas para la conservación del patrimonio"
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title3",
+      "art-6",
+      "Artículo 6. Coordinación."
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title3",
+      "art-6",
+      "Artículo 6. Coordinación."
     ]
   ],
   "notorias": [
@@ -50329,6 +50461,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-19",
+      "Artículo 19. Formación de las comisiones."
     ]
   ],
   "noticias": [
@@ -50763,6 +50901,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-55",
       "Artículo 55. Relaciones con otras Academias."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los Académicos de Número."
     ]
   ],
   "nombro": [
@@ -53977,6 +54121,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-10",
       "Artículo 10. Verificación de las donaciones."
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title3",
+      "art-6",
+      "Artículo 6. Coordinación."
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title3",
+      "art-6",
+      "Artículo 6. Coordinación."
     ]
   ],
   "notifica": [
@@ -55423,6 +55579,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-65",
       "Artículo 65. Actualización de las tarifas por transmisi"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-64",
+      "Artículo 64. Actualización de las tarifas por transmisi"
     ]
   ],
   "novaciones": [
@@ -55895,6 +56057,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2004-3279",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-3279",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización de la nómina."
     ]
   ],
   "notifico": [
@@ -57105,6 +57291,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-31",
       "Artículo 31. Modificación de la Ley 37/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "novedad": [
@@ -57329,6 +57521,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-59",
       "Artículo 59. Oposiciones a la concesión del título de o"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-1",
+      "Artículo 1. Contenido de la solicitud de registro."
     ]
   ],
   "novedosas": [
@@ -57859,6 +58057,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-15",
       "Artículo 15. Prevención de la contaminación."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores límite de emisión y Plan nacional d"
     ]
   ],
   "noroeste": [
@@ -58571,6 +58775,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-110",
       "Artículo 110. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title8",
+      "art-100",
+      "Artículo 100. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "noia": [
@@ -58591,6 +58801,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "noticiables": [
@@ -59107,6 +59323,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title21",
       "art-14-11",
       "Artículo 14. Restricciones ambientales al uso de caudal"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "nora": [
@@ -60619,6 +60841,70 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos para la importación y exportació"
+    ]
+  ],
+  "noain": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "noves": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "nol": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "nou": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "norena": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "noja": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "novallas": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "nonaspe": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

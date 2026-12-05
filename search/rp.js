@@ -199,6 +199,18 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-85",
       "Artículo 85. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-70",
+      "Artículo 70. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "rpiiee": [
@@ -585,6 +597,30 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-87",
       "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-71",
+      "Artículo 71. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-72",
+      "Artículo 72. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-80",
+      "Artículo 80. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "rpm": [

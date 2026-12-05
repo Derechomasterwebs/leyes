@@ -621,6 +621,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-10",
       "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title5",
+      "art-28",
+      "Artículo 28. Inspecciones, sanciones y transmisión de l"
     ]
   ],
   "abril": [
@@ -5313,6 +5319,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Comprobación de las condiciones operativas "
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis. Uso de los sistemas de identificación a"
     ]
   ],
   "abastecimiento": [
@@ -6525,6 +6537,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-90",
       "Artículo 90. Exclusión de viajeros."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-16",
+      "Artículo 16. Tratamiento ambulatorio."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-27",
+      "Artículo 27. Internamiento terapéutico."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-4",
+      "Artículo 4. Notificación previa a la entrada en los pue"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title3",
+      "art-13",
+      "Artículo 13. Notificación de mercancías peligrosas o co"
     ]
   ],
   "abandonado": [
@@ -8103,6 +8139,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-29",
       "Artículo 29. Inspección de buques pesqueros con pabelló"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-22",
+      "Artículo 22. Constitución de la garantía."
     ]
   ],
   "abusiva": [
@@ -8483,6 +8525,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-9",
+      "Artículo 9. Cláusulas y prácticas abusivas."
     ]
   ],
   "abono": [
@@ -18359,6 +18407,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
     ]
   ],
   "abandonar": [
@@ -19159,6 +19213,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-63",
       "Artículo 63. Traslado por causa de violencia sobre la m"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title3",
+      "art-13",
+      "Artículo 13. Notificación de mercancías peligrosas o co"
     ]
   ],
   "abuso": [
@@ -23513,6 +23573,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "abogacia": [
@@ -26321,6 +26387,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-6",
       "Artículo 6. Denominación social."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title4",
+      "art-23",
+      "Artículo 23. Instrucción del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2004-15816",
+      "title2",
+      "art-4",
+      "Artículo 4. Reglas generales."
     ]
   ],
   "abiotica": [
@@ -26667,6 +26745,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-9",
+      "Artículo 9. Cláusulas y prácticas abusivas."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-62",
+      "Artículo 62. Protección administrativa."
     ]
   ],
   "absolutos": [
@@ -26903,6 +26999,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-35",
       "Artículo 35. Cuantía de la reclamación."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-15",
+      "Artículo 15. Infracción tributaria por presentar incorr"
     ]
   ],
   "abarcar": [
@@ -29625,6 +29727,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
       "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-24",
+      "Artículo 24. Transformación, fusión, escisión y agrupac"
     ]
   ],
   "abonos": [
@@ -31245,6 +31353,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-22",
       "Artículo 22. Confidencialidad y reserva."
+    ],
+    [
+      "BOE-A-2004-19120",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos temporales."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-66",
+      "Artículo 66. Ampliación de prestaciones."
     ]
   ],
   "abran": [
@@ -31825,6 +31951,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-90",
       "Artículo 90. Exclusión de viajeros."
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos para que el acreedor pueda exigi"
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
     ]
   ],
   "abstractas": [
@@ -32715,6 +32853,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-43",
       "Artículo 43. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
     ]
   ],
   "abonables": [
@@ -33329,6 +33473,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-25",
       "Artículo 25. Determinación del beneficiario."
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "abstractos": [
@@ -34255,6 +34405,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-65",
       "Artículo 65. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-70",
+      "Artículo 70. Necesidad de procedimientos sancionadores."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-79",
+      "Artículo 79. Procedimiento abreviado."
     ]
   ],
   "abusivo": [
@@ -34533,6 +34695,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-9",
       "Artículo 9. Supuestos de inadmisión."
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-9",
+      "Artículo 9. Cláusulas y prácticas abusivas."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-64",
+      "Artículo 64. Faltas leves."
     ]
   ],
   "absolucion": [
@@ -35753,6 +35927,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title5",
+      "art-32",
+      "Artículo 32. Actuaciones en supuestos de los delitos pr"
     ]
   ],
   "absolutoria": [
@@ -37355,6 +37535,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7. Cuantía de la ayuda a la reestructuración."
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-5",
+      "Artículo 5. Justificante del pago de la tasa de solicit"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "abonandose": [
@@ -37651,6 +37849,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-13",
       "Artículo 13. Justificación y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-45",
+      "Artículo 45. Corrección de errores."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-46",
+      "Artículo 46. Cambio de nombre o dirección del interesad"
     ]
   ],
   "abarque": [
@@ -38085,6 +38295,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-16",
       "Artículo 16. Competencias del Consejo de Administración"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores límite de emisión y Plan nacional d"
     ]
   ],
   "abreviados": [
@@ -39379,6 +39595,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos del Fondo y principios que lo ins"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "abonasen": [
@@ -39529,6 +39751,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-60",
       "Artículo 60. Grados y concesión."
+    ],
+    [
+      "BOE-A-2004-19120",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarios."
     ]
   ],
   "abastecimientos": [
@@ -42699,6 +42927,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-42",
       "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-24",
+      "Artículo 24. Transformación, fusión, escisión y agrupac"
     ]
   ],
   "abandonaron": [
@@ -43681,6 +43927,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title5",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "abogacias": [
@@ -44336,6 +44588,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
     ],
     [
       "BOE-A-2008-18546",
+      "title1",
+      "art-8",
+      "Artículo 8. Solicitud y emisión del certificado acredit"
+    ],
+    [
+      "BOE-A-2004-16317",
       "title1",
       "art-8",
       "Artículo 8. Solicitud y emisión del certificado acredit"
@@ -45131,6 +45389,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
     ]
   ],
   "abocadas": [
@@ -45661,6 +45925,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-17",
+      "Artículo 17. Notificación de incidentes y accidentes en"
     ]
   ],
   "abordada": [
@@ -46467,6 +46737,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "abastiment": [
@@ -46839,6 +47115,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-109",
       "Artículo 109. Fusión de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-24",
+      "Artículo 24. Transformación, fusión, escisión y agrupac"
     ]
   ],
   "abuela": [
@@ -47795,6 +48077,86 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-9",
       "Artículo 9. Preparación de la muestra."
+    ]
+  ],
+  "abegondo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "abrera": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "abanto": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "abadesses": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "abad": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "abdalajis": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "abarzuza": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "abadin": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "abadino": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "abanilla": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

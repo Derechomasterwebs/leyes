@@ -6119,6 +6119,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-23",
       "Artículo 23. Evaluación del estado de salud."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-34",
+      "Artículo 34. Internamiento de madres con hijos menores."
     ]
   ],
   "nivelacion": [
@@ -6373,6 +6379,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-4",
       "Artículo 4. Sistema de Referencia Altimétrico."
+    ],
+    [
+      "BOE-A-2004-2651",
+      "title1",
+      "art-2",
+      "Artículo 2. Equivalencia."
     ]
   ],
   "niquel": [
@@ -7911,6 +7923,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-9",
       "Artículo 9. Delimitación del concepto de hijo o menor a"
+    ],
+    [
+      "BOE-A-2004-19120",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarios."
     ]
   ],
   "ninas": [
@@ -10437,6 +10455,36 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y estructura."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-4",
+      "Artículo 4. Programa de reducción de emisiones en insta"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores límite de emisión y Plan nacional d"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-10",
+      "Artículo 10. Valores límite de emisión en caso de modif"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-14",
+      "Artículo 14. Valoración de los resultados de las medici"
     ]
   ],
   "niif": [
@@ -10817,6 +10865,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas de prevención contra la colisión."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "nieblas": [
@@ -11175,6 +11229,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "nivelaciones": [
@@ -11263,6 +11323,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-174",
       "Artículo 174."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "nizacion": [
@@ -11585,6 +11651,38 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "nitarias": [
+    [
+      "BOE-A-2004-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Comisión de coordinación de políticas de ca"
+    ]
+  ],
+  "nia": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "nigran": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "nicolas": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

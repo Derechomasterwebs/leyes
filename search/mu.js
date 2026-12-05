@@ -9021,6 +9021,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-28",
       "Artículo 28. Donación de embriones y fetos humanos."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "muladares": [
@@ -12893,6 +12899,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-21",
       "Artículo 21. Otras excepciones para fabricantes, import"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "mutuo": [
@@ -16345,6 +16357,108 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-22-1999-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 22/1999, de 7 de"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-2",
+      "Artículo 2. Solicitudes múltiples."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-13",
+      "Artículo 13. Remisión de la solicitud."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-16",
+      "Artículo 16. Clasificación de productos y posibilidad d"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido del escrito de oposición."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-28",
+      "Artículo 28. Examen y resolución de las oposiciones."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title5",
+      "art-32",
+      "Artículo 32. Presentación y contenido de la solicitud d"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title6",
+      "art-38",
+      "Artículo 38. Transmisión parcial."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title6",
+      "art-43",
+      "Artículo 43. Renuncia al diseño registrado."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-47",
+      "Artículo 47. Solicitud y procedimiento."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-50",
+      "Artículo 50. Inscripciones en el Registro de diseños."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-2",
+      "Artículo 2. Reserva provisional de frecuencias."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-5",
+      "Artículo 5. Número de programas en cada canal múltiple."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-6",
+      "Artículo 6. Servicios adicionales de datos."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-1-2",
+      "Artículo 1. Zona de servicio."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-4-2",
+      "Artículo 4. Instalación de estaciones en red de frecuen"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "muerte": [
@@ -22217,6 +22331,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "multilaterales": [
@@ -24593,6 +24713,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-14",
       "Artículo 14. Colaboración con los órganos competentes d"
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Comisión de coordinación de políticas de ca"
     ]
   ],
   "mutua": [
@@ -27635,6 +27761,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "mutual": [
@@ -27901,6 +28033,72 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-12",
       "Artículo 12. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-9",
+      "Artículo 9. Mutuas y cooperativas a prima fija."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-10",
+      "Artículo 10. Mutuas y cooperativas a prima variable."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-13",
+      "Artículo 13. Capital social y fondo mutual."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-24",
+      "Artículo 24. Transformación, fusión, escisión y agrupac"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-27",
+      "Artículo 27. Disolución."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de control especial."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-64",
+      "Artículo 64. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-66",
+      "Artículo 66. Ampliación de prestaciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-67",
+      "Artículo 67. Fondo mutual y garantías financieras."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-87",
+      "Artículo 87. Establecimiento de sucursales."
     ]
   ],
   "mutualidad": [
@@ -29487,6 +29685,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-71",
       "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-18",
+      "Artículo 18. Fondo de garantía."
     ]
   ],
   "multimedia": [
@@ -30369,6 +30579,60 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-105",
       "Artículo 105. Aplicación de la garantía de financiación"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-75",
+      "Artículo 75. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-88",
+      "Artículo 88. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-97",
+      "Artículo 97. Aplicación de la garantía de financiación "
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-8",
+      "Artículo 8. Cálculo de la base de la sanción en los sup"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-10",
+      "Artículo 10. Cálculo de la incidencia de la ocultación."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la incidencia de la llevanza in"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo de la incidencia de la utilización"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracción tributaria por determinar o acr"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-8",
+      "Artículo 8. Instalaciones equipadas con caldera mixta."
     ]
   ],
   "mutilacion": [
@@ -30881,6 +31145,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-16",
       "Artículo 16. Licencia por asuntos propios."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
     ]
   ],
   "mutualismo": [
@@ -31459,6 +31735,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2004-2591",
+      "title1",
+      "art-5",
+      "Artículo 5. Base de datos de población protegida del Si"
     ]
   ],
   "multisectoriales": [
@@ -34799,6 +35081,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Jubilación."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-9",
+      "Artículo 9. Mutuas y cooperativas a prima fija."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-10",
+      "Artículo 10. Mutuas y cooperativas a prima variable."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-64",
+      "Artículo 64. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-65",
+      "Artículo 65. Ámbito de cobertura y prestaciones."
     ]
   ],
   "mugeju": [
@@ -35059,6 +35365,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-111",
       "Artículo 111. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title8",
+      "art-101",
+      "Artículo 101. Cotización a las Mutualidades Generales d"
     ]
   ],
   "mutilaciones": [
@@ -35675,6 +35987,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-111",
       "Artículo 111. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title8",
+      "art-101",
+      "Artículo 101. Cotización a las Mutualidades Generales d"
     ]
   ],
   "multiplicara": [
@@ -36109,6 +36427,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-13",
       "Artículo 13. Distribución de la cuantía de la asignació"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-75",
+      "Artículo 75. Participación de los municipios en los tri"
     ]
   ],
   "mueran": [
@@ -36649,6 +36973,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-82",
       "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-75",
+      "Artículo 75. Participación de los municipios en los tri"
     ]
   ],
   "multigrupo": [
@@ -37317,6 +37653,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title32",
       "art-14-6",
       "Artículo 14. Distancias entre recipientes."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "muelle": [
@@ -38281,6 +38623,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "multiplicados": [
@@ -38331,6 +38691,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-45",
       "Artículo 45. Instalaciones con potencia superior a 50 M"
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "muestral": [
@@ -39603,6 +39969,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "museisticos": [
@@ -39707,6 +40079,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional de Escultura."
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-2",
+      "Artículo 2. La colección."
     ]
   ],
   "museistico": [
@@ -39763,6 +40141,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y adscripción del Museo Naval y "
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos, fines y funciones."
     ]
   ],
   "museograficos": [
@@ -40418,6 +40802,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2004-21688",
       "title4",
       "art-45",
       "Artículo 45. Pensiones no concurrentes del extinguido S"
@@ -42557,6 +42953,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-12",
       "Artículo 12. Condiciones de aplicación de la ayuda para"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-13",
+      "Artículo 13. Capital social y fondo mutual."
     ]
   ],
   "mucho": [
@@ -43571,6 +43973,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "multiprovincial": [
@@ -44701,6 +45109,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mutxamel": [
@@ -44715,6 +45129,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title15",
       "art-25-11",
       "Artículo 25. Sistema Vinalopó-Alacantí."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "multicapa": [
@@ -46273,6 +46693,70 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-16",
       "Artículo 16. Beneficios generales en materia de viviend"
+    ]
+  ],
+  "mungia": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mugardos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "muxia": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "muras": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "munt": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "muskiz": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mudela": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "murchante": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

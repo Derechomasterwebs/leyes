@@ -3583,6 +3583,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-quinto-contenido-de-los-acuerdos-de-compensacion-co",
       "Artículo quinto. Contenido de los acuerdos de compensac"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-88",
+      "Artículo 88. Subvenciones a las Entidades locales por s"
     ]
   ],
   "identificara": [
@@ -10691,6 +10697,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-12",
       "Artículo 12. Contenido del proyecto básico."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-9",
+      "Artículo 9. Asignación de fecha de presentación."
     ]
   ],
   "idioma": [
@@ -13963,6 +13975,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "ideas": [
@@ -15709,6 +15727,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-13",
       "Artículo 13. Participación del Ayuntamiento de Barcelon"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-55",
+      "Artículo 55. Medios de contención."
     ]
   ],
   "identica": [
@@ -17255,6 +17279,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-12",
       "Artículo 12. Toma de posesión."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-71",
+      "Artículo 71. Procedimiento ordinario: inicio."
     ]
   ],
   "identificativa": [
@@ -18333,6 +18363,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-78",
       "Artículo 78. Contenido de la licencia de empresa ferrov"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-19",
+      "Artículo 19. Convivencia con otra persona, familia o gr"
     ]
   ],
   "ideologicas": [
@@ -18437,6 +18473,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto y finalidad de procedimiento."
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "idae": [
@@ -19509,6 +19551,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-31",
       "Artículo 31. Locales, material e instrumental."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-14",
+      "Artículo 14. Socios."
     ]
   ],
   "identifique": [
@@ -23541,6 +23589,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-14",
       "Artículo 14. Personal militar reservista voluntario."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-88",
+      "Artículo 88. Subvenciones a las Entidades locales por s"
     ]
   ],
   "idoneamente": [
@@ -24927,6 +24981,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos para la inscripción en el Regist"
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-5",
+      "Artículo 5. Asignación del código de identificación a c"
     ]
   ],
   "identificandose": [
@@ -25723,6 +25783,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Inclusión en el Registro de Contratos de Se"
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-5",
+      "Artículo 5. Asignación del código de identificación a c"
     ]
   ],
   "identification": [

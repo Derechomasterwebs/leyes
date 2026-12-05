@@ -292,5 +292,13 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "art-1",
       "Artículo 1. Concesión de la nacionalidad española por c"
     ]
+  ],
+  "egues": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
   ]
 };

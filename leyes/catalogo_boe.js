@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-05T21:06:22.357177+00:00",
-  "totalNormas": 2730,
+  "actualizado": "2026-12-05T21:36:21.765975+00:00",
+  "totalNormas": 2780,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -338631,6 +338631,5040 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "2395/2004"
+      ]
+    },
+    "BOE-A-2004-21762": {
+      "idBoe": "BOE-A-2004-21762",
+      "titulo": "Ley Orgánica 3/2004, de 28 de diciembre, por la que se modifica la Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20041228",
+      "fechaPublicacion": "20041229",
+      "fechaActualizacionBoe": "20251218T204029Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20041230",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2004/12/28/3",
+      "indiceScript": "leyes/BOE-A-2004-21762/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
+          "titulo": "Artículo único. Modificación de la Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado.",
+          "nota": "Redactados los apartados 4 y 19 conforme a la corrección de errores publicada en BOE núm. 46, de 23 de febrero de 2005. Ref. BOE-A-2005-2974",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "3/2004",
+        "3/1980"
+      ]
+    },
+    "BOE-A-2004-21830": {
+      "idBoe": "BOE-A-2004-21830",
+      "titulo": "Ley 3/2004, de 29 de diciembre, por la que se establecen medidas de lucha contra la morosidad en las operaciones comerciales.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20041229",
+      "fechaPublicacion": "20041230",
+      "fechaActualizacionBoe": "20251218T204029Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20041231",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2004/12/29/3",
+      "indiceScript": "leyes/BOE-A-2004-21830/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-21830 (vigencia 2004-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica por el art. 1.1 de la Ley 15/2010, de 5 de julio. Ref. BOE-A-2010-10708.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Se modifica por el art. 1.2 de la Ley 15/2010, de 5 de julio. Ref. BOE-A-2010-10708",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Determinación del plazo de pago.",
+          "nota": "Se modifica por el art. 33.1 de la Ley 11/2013, de 26 de julio. Ref. BOE-A-2013-8187.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Devengo de intereses de demora.",
+          "nota": "Ref. BOE-A-2004-21830 (vigencia 2004-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos para que el acreedor pueda exigir los intereses de demora.",
+          "nota": "Se añade un párrafo nuevo por el art. 33.2 de la Ley 11/2013, de 26 de julio. Ref. BOE-A-2013-8187.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Interés de demora.",
+          "nota": "Se modifica el párrafo primero del apartado 2 por el art. 33.3 de la Ley 11/2013, de 26 de julio. Ref. BOE-A-2013-8187.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Indemnización por costes de cobro.",
+          "nota": "Se modifica el apartado 1 por el art. 33.4 de la Ley 11/2013, de 26 de julio. Ref. BOE-A-2013-8187.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cláusulas y prácticas abusivas.",
+          "nota": "Se modifica el último párrafo del apartado 1 por la disposición final 6 de la Ley 17/2014, de 30 de septiembre. Ref. BOE-A-2014-9896.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Cláusula de reserva de dominio.",
+          "nota": "Ref. BOE-A-2004-21830 (vigencia 2004-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Transparencia en las buenas prácticas comerciales.",
+          "nota": "Se añade por el art. 1.7 de la Ley 15/2010, de 5 de julio. Ref. BOE-A-2010-10708.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "3/2004"
+      ]
+    },
+    "BOE-A-2004-21688": {
+      "idBoe": "BOE-A-2004-21688",
+      "titulo": "Ley 2/2004, de 27 de diciembre, de Presupuestos Generales del Estado para el año 2005.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20041227",
+      "fechaPublicacion": "20041228",
+      "fechaActualizacionBoe": "20251218T204028Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2004/12/27/2",
+      "indiceScript": "leyes/BOE-A-2004-21688/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 101,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 101,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de los Presupuestos Generales del Estado.",
+          "nota": "Redactado el apartado d) conforme a la corrección de errores publicada en BOE núm. 50, de 28 de febrero de 2005. Ref. BOE-A-2005-3287.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. De la aprobación de los estados de gastos e ingresos de los Entes referidos en las letras a) a d) del artículo 1 de la presente Ley.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. De los beneficios fiscales.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. De la financiación de los créditos aprobados en el artículo 2 de la presente Ley.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. De la cuenta de operaciones comerciales.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. De los presupuestos de los Entes referidos en las letras e), f), g) y h) del artículo 1 de esta Ley.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Presupuesto del Banco de España.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Principios Generales.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Créditos vinculantes.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencias específicas en materia de modificaciones presupuestarias.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. De las limitaciones presupuestarias.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De las ampliaciones e incorporaciones de crédito.",
+          "nota": "Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 50, de 28 de febrero de 2005. Ref. BOE-A-2005-3287.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. De la Seguridad Social.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Módulo económico de distribución de fondos públicos para sostenimiento de centros concertados.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Autorización de los costes de personal de la Universidad Nacional de Educación a Distancia (UNED).",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Competencias específicas en materia de modificaciones presupuestarias del Instituto Nacional de Gestión Sanitaria y del Instituto de Mayores y Servicios Sociales.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Aplicación de remanentes de tesorería en el Presupuesto del Instituto de Mayores y Servicios Sociales.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Agencia Estatal de Administración Tributaria.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Bases y coordinación de la planificación general de la actividad económica en materia de gastos de personal al servicio del sector público.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Oferta de empleo público.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Personal del sector público estatal sometido a régimen administrativo y estatutario.",
+          "nota": "Redactado el apartado 1.d) conforme a la corrección de errores publicada en BOE núm. 50, de 28 de febrero de 2005. Ref. BOE-A-2005-3287.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Personal laboral del sector público estatal.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Retribuciones de los Altos Cargos del Gobierno de la Nación, de sus Órganos consultivos y de la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Retribuciones de los miembros del Consejo General del Poder Judicial, del Tribunal Constitucional y del Tribunal de Cuentas.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Retribuciones de los funcionarios del Estado incluidos en el ámbito de aplicación de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública.",
+          "nota": "Ref. BOE-A-2004-21688 (vigencia 2005-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "2/2004"
+      ]
+    },
+    "BOE-A-2004-21221": {
+      "idBoe": "BOE-A-2004-21221",
+      "titulo": "Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20041203",
+      "fechaPublicacion": "20041217",
+      "fechaActualizacionBoe": "20251218T204027Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20041218",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/12/03/2271",
+      "indiceScript": "leyes/BOE-A-2004-21221/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación y principios inspiradores.",
+          "nota": "Ref. BOE-A-2004-21221 (vigencia 2004-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Reserva de plazas para personas con discapacidad en las ofertas de empleo público.",
+          "nota": "Ref. BOE-A-2004-21221 (vigencia 2004-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Convocatorias ordinarias con reserva de plazas para personas con discapacidad.",
+          "nota": "Ref. BOE-A-2004-21221 (vigencia 2004-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Convocatorias en turno independiente para personas con discapacidad.",
+          "nota": "Ref. BOE-A-2004-21221 (vigencia 2004-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Reserva de plazas en promoción interna.",
+          "nota": "Ref. BOE-A-2004-21221 (vigencia 2004-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Reserva de plazas en las convocatorias de personal temporal.",
+          "nota": "Ref. BOE-A-2004-21221 (vigencia 2004-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Admisión de los aspirantes con discapacidad.",
+          "nota": "Ref. BOE-A-2004-21221 (vigencia 2004-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Adaptaciones y ajustes razonables.",
+          "nota": "Ref. BOE-A-2004-21221 (vigencia 2004-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Adjudicación de puestos de trabajo.",
+          "nota": "Ref. BOE-A-2004-21221 (vigencia 2004-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Adaptación de puestos.",
+          "nota": "Ref. BOE-A-2004-21221 (vigencia 2004-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Formación.",
+          "nota": "Ref. BOE-A-2004-21221 (vigencia 2004-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Colaboración y cooperación con otras entidades.",
+          "nota": "Ref. BOE-A-2004-21221 (vigencia 2004-12-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Sistema de indicadores e informe balance anual.",
+          "nota": "Ref. BOE-A-2004-21221 (vigencia 2004-12-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2271/2004"
+      ]
+    },
+    "BOE-A-2004-21496": {
+      "idBoe": "BOE-A-2004-21496",
+      "titulo": "Real Decreto 2295/2004, de 10 de diciembre, relativo a la aplicación en España de las normas comunitarias de competencia.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20041210",
+      "fechaPublicacion": "20041223",
+      "fechaActualizacionBoe": "20251218T204027Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20041224",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/12/10/2295",
+      "indiceScript": "leyes/BOE-A-2004-21496/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Atribución de competencias de resolución o dictamen.",
+          "nota": "Ref. BOE-A-2004-21496 (vigencia 2004-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Atribución de competencias de instrucción.",
+          "nota": "Ref. BOE-A-2004-21496 (vigencia 2004-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Atribución de competencias de información.",
+          "nota": "Ref. BOE-A-2004-21496 (vigencia 2004-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Atribución de competencias a los efectos de la colaboración con las autoridades comunitarias.",
+          "nota": "Ref. BOE-A-2004-21496 (vigencia 2004-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Toma de declaraciones y realización de verificaciones o investigaciones en colaboración con la Comisión Europea.",
+          "nota": "Ref. BOE-A-2004-21496 (vigencia 2004-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Colaboración con las autoridades nacionales de competencia de otros Estados miembros de la Unión Europea.",
+          "nota": "Ref. BOE-A-2004-21496 (vigencia 2004-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-bis",
+          "titulo": "Artículo 6 bis. Procedimiento para la asistencia mutua en notificaciones y cobro de multas o multas coercitivas.",
+          "nota": "Se añade por la disposición final 2.1 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-ter",
+          "titulo": "Artículo 6 ter. Costes vinculados a la colaboración y asistencia mutua a Autoridades Nacionales de Competencia de otros Estados miembros de la Unión Europea.",
+          "nota": "Se añade por la disposición final 2.2 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-quater",
+          "titulo": "Artículo 6 quater. Procedimiento para recaudación de multas y multas coercitivas en procedimientos de asistencia mutua.",
+          "nota": "Se añade por la disposición final 2.3 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Deber de secreto y tratamiento de la información confidencial.",
+          "nota": "Ref. BOE-A-2004-21496 (vigencia 2004-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cooperación con los órganos jurisdiccionales nacionales.",
+          "nota": "Ref. BOE-A-2004-21496 (vigencia 2004-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Reglas de procedimiento.",
+          "nota": "Ref. BOE-A-2004-21496 (vigencia 2004-12-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modificaciones de los reglamentos comunitarios.",
+          "nota": "Ref. BOE-A-2004-21496 (vigencia 2004-12-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2295/2004"
+      ]
+    },
+    "BOE-A-2004-19312": {
+      "idBoe": "BOE-A-2004-19312",
+      "titulo": "Real Decreto 2178/2004, de 12 de noviembre, por el que se prohíbe utilizar determinadas sustancias de efecto hormonal y tireostático y sustancias beta-agonistas de uso en la cría de ganado.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20041112",
+      "fechaPublicacion": "20041113",
+      "fechaActualizacionBoe": "20251218T204021Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20041114",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/11/12/2178",
+      "indiceScript": "leyes/BOE-A-2004-19312/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Definiciones.",
+          "nota": "Se modifica el apartado 2.b) por el art. único.1 del Real Decreto 562/2009, de 8 de abril. Ref. BOE-A-2009-5927.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Prohibiciones.",
+          "nota": "Se modifican los apartados 1 y 2.b) por el art. único.2 del Real Decreto 562/2009, de 8 de abril. Ref. BOE-A-2009-5927.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Excepciones por tratamientos terapéuticos.",
+          "nota": "Se modifica el apartado 1.b).1º por el art. único.3 del Real Decreto 562/2009, de 8 de abril. Ref. BOE-A-2009-5927.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Excepciones por tratamiento zootécnico.",
+          "nota": "Ref. BOE-A-2004-19312 (vigencia 2004-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Prohibición de tenencia en explotación.",
+          "nota": "Se modifica por el art. único.4 del Real Decreto 562/2009, de 8 de abril. Ref. BOE-A-2009-5927.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Productos hormonales y sustancias betaagonistas.",
+          "nota": "Se modifica el apartado 1 por el art. único.5 del Real Decreto 562/2009, de 8 de abril. Ref. BOE-A-2009-5927.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Condiciones para los intercambios intracomunitarios.",
+          "nota": "Se modifica el apartado 1 por el art. único.6 del Real Decreto 562/2009, de 8 de abril. Ref. BOE-A-2009-5927.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Condiciones para la importación.",
+          "nota": "Se modifica el apartado 2.a).2º por el art. único.7 del Real Decreto 562/2009, de 8 de abril. Ref. BOE-A-2009-5927.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligación de registro.",
+          "nota": "Ref. BOE-A-2004-19312 (vigencia 2004-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Controles.",
+          "nota": "Ref. BOE-A-2004-19312 (vigencia 2004-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Incumplimiento.",
+          "nota": "Ref. BOE-A-2004-19312 (vigencia 2004-11-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Información.",
+          "nota": "Se añade por el art. único.8 del Real Decreto 562/2009, de 8 de abril. Ref. BOE-A-2009-5927",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2178/2004"
+      ]
+    },
+    "BOE-A-2004-19120": {
+      "idBoe": "BOE-A-2004-19120",
+      "titulo": "Real Decreto-ley 8/2004, de 5 de noviembre, sobre indemnizaciones a los participantes en operaciones internacionales de paz y seguridad.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20041105",
+      "fechaPublicacion": "20041110",
+      "fechaActualizacionBoe": "20251218T204020Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20041110",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2004/11/05/8",
+      "indiceScript": "leyes/BOE-A-2004-19120/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica el primer párrafo por la disposición adicional única.1 de la Ley Orgánica 7/2007, de 2 de julio. Ref. BOE-A-2007-12868",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito personal.",
+          "nota": "Se modifica por la disposición adicional única.2 de la Ley Orgánica 7/2007, de 2 de julio. Ref. BOE-A-2007-12868",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Otras ayudas y resarcimiento de gastos.",
+          "nota": "Ref. BOE-A-2004-19120 (vigencia 2004-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos temporales.",
+          "nota": "Ref. BOE-A-2004-19120 (vigencia 2004-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Beneficiarios.",
+          "nota": "Ref. BOE-A-2004-19120 (vigencia 2004-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Compatibilidades.",
+          "nota": "Ref. BOE-A-2004-19120 (vigencia 2004-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Exenciones tributarias.",
+          "nota": "Téngase en cuenta que este artículo conserva su vigencia, en lo que se refiere al Impuesto sobre la renta de las personas físicas, según establece la disposición derogatoria primera, apartado 2.16º de la Ley 35/2006, de 28 de noviembre de 2006. Ref. BOE-A-2006-20764#ddprimera",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tramitación de expedientes.",
+          "nota": "Ref. BOE-A-2004-19120 (vigencia 2004-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Empleos honoríficos.",
+          "nota": "Ref. BOE-A-2004-19120 (vigencia 2004-11-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2004"
+      ]
+    },
+    "BOE-A-2004-16360": {
+      "idBoe": "BOE-A-2004-16360",
+      "titulo": "Real Decreto 1891/2004, de 10 de septiembre, por el que se crea la Comisión Interministerial para el estudio de la situación de las víctimas de la guerra civil y del franquismo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040910",
+      "fechaPublicacion": "20040920",
+      "fechaActualizacionBoe": "20251218T204012Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040921",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/09/10/1891",
+      "indiceScript": "leyes/BOE-A-2004-16360/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2004-16360 (vigencia 2004-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones.",
+          "nota": "Ref. BOE-A-2004-16360 (vigencia 2004-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición.",
+          "nota": "Redactado el apartado 1.e) conforme a la corrección de erratas publicada en BOE núm. 228, de 21 de septiembre de 2004. Ref. BOE-A-2004-16383.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Grupos de trabajo.",
+          "nota": "Ref. BOE-A-2004-16360 (vigencia 2004-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funcionamiento.",
+          "nota": "Ref. BOE-A-2004-16360 (vigencia 2004-09-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1891/2004"
+      ]
+    },
+    "BOE-A-2004-16361": {
+      "idBoe": "BOE-A-2004-16361",
+      "titulo": "Real Decreto 1893/2004, de 10 de septiembre, por el que se crea la Comisión Interministerial para la coordinación del uno por cien cultural.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040910",
+      "fechaPublicacion": "20040920",
+      "fechaActualizacionBoe": "20251218T204012Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040921",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/09/10/1893",
+      "indiceScript": "leyes/BOE-A-2004-16361/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-16361 (vigencia 2004-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones.",
+          "nota": "Ref. BOE-A-2004-16361 (vigencia 2004-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición.",
+          "nota": "Ref. BOE-A-2004-16361 (vigencia 2004-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Grupos de trabajo.",
+          "nota": "Ref. BOE-A-2004-16361 (vigencia 2004-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funcionamiento.",
+          "nota": "Ref. BOE-A-2004-16361 (vigencia 2004-09-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Colaboración con las comunidades autónomas y las entidades locales.",
+          "nota": "Ref. BOE-A-2004-16361 (vigencia 2004-09-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1893/2004"
+      ]
+    },
+    "BOE-A-2004-15567": {
+      "idBoe": "BOE-A-2004-15567",
+      "titulo": "Real Decreto-ley 5/2004, de 27 de agosto, por el que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040827",
+      "fechaPublicacion": "20040828",
+      "fechaActualizacionBoe": "20251218T204011Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040829",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2004/08/27/5",
+      "indiceScript": "leyes/BOE-A-2004-15567/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 35,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 35,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Comisión de coordinación de políticas de cambio climático.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Instalaciones sometidas a autorización de emisión.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Solicitud de autorización de emisión.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cambios en la instalación.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Extinción de la autorización.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comunicaciones al Registro nacional de derechos de emisión.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de la agrupación de instalaciones.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contenido de la autorización.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Solicitud de autorización de agrupación de instalaciones.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Procedimiento.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones del administrador fiduciario.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Naturaleza y contenido del Plan nacional de asignación.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Vigencia del Plan nacional de asignación.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Método de asignación.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Criterios de asignación.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Reserva para nuevos entrantes.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Asignación individualizada de derechos de emisión.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Naturaleza jurídica de los derechos de emisión.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Transmisión de los derechos de emisión.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Remisión de información.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Valoración del informe verificado.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Suspensión de las operaciones de transmisión de derechos de emisión.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. El Registro nacional de derechos de emisión.",
+          "nota": "Ref. BOE-A-2004-15567 (vigencia 2004-08-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2004"
+      ]
+    },
+    "BOE-A-2004-14653": {
+      "idBoe": "BOE-A-2004-14653",
+      "titulo": "Real Decreto 1778/2004, de 30 de julio, por el que se establecen obligaciones de información respecto de las participaciones preferentes y otros instrumentos de deuda y de determinadas rentas obtenidas por personas físicas residentes en la Unión Europea.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040730",
+      "fechaPublicacion": "20040807",
+      "fechaActualizacionBoe": "20251218T204009Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040808",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/07/30/1778",
+      "indiceScript": "leyes/BOE-A-2004-14653/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+          "titulo": "Artículo único. Modificación del Real Decreto 2281/1998, de 23 de octubre, por el que se desarrollan las disposiciones aplicables a determinadas obligaciones de suministro de información a la Administración tributaria y se modifica el Reglamento de planes y fondos de pensiones, aprobado por el Real Decreto 1307/1988, de 30 de septiembre, y el Real Decreto 2027/1995, de 22 de diciembre, por el que se regula la declaración anual de operaciones con terceras personas.",
+          "nota": "Los apartados 3, 4 y 6 entran en vigor el 1 de julio de 2005, según establece la disposición final única.2",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1778/2004"
+      ]
+    },
+    "BOE-A-2004-18398": {
+      "idBoe": "BOE-A-2004-18398",
+      "titulo": "Real Decreto 2063/2004, de 15 de octubre, por el que se aprueba el Reglamento general del régimen sancionador tributario.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20041015",
+      "fechaPublicacion": "20041028",
+      "fechaActualizacionBoe": "20251218T204007Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20041029",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/10/15/2063",
+      "indiceScript": "leyes/BOE-A-2004-18398/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 34,
+      "totalBloques": 5,
+      "articulosConHistorial": 14,
+      "modificadosUltimaPasada": 34,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-general-del-regimen",
+          "titulo": "Artículo único. Aprobación del Reglamento general del régimen sancionador tributario.",
+          "nota": "Ref. BOE-A-2004-18398 (vigencia 2004-10-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2004-18398 (vigencia 2004-10-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Regularización voluntaria en el orden sancionador.",
+          "nota": "Ref. BOE-A-2004-18398 (vigencia 2004-10-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Calificación unitaria de la infracción.",
+          "nota": "Se modifica el apartado 3 por la disposición final 1.1 del Real Decreto 1065/2007, de 27 de julio. Ref. BOE-A-2007-15984",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Circunstancias determinantes de la calificación de una infracción.",
+          "nota": "Ref. BOE-A-2004-18398 (vigencia 2004-10-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Comisión repetida de infracciones tributarias.",
+          "nota": "Ref. BOE-A-2004-18398 (vigencia 2004-10-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Incumplimiento sustancial de la obligación de facturación o documentación.",
+          "nota": "Ref. BOE-A-2004-18398 (vigencia 2004-10-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Conformidad del obligado tributario.",
+          "nota": "Se añade el apartado 3 por el art. único.1 del Real Decreto 1072/2017, de 29 de diciembre. Ref. BOE-A-2017-15840",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cálculo de la base de la sanción en los supuestos de infracciones previstas en los artículos 191, 192 y 193 de la Ley 58/2003, de 17 de diciembre, General Tributaria.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 del Real Decreto 1072/2017, de 29 de diciembre. Ref. BOE-A-2017-15840",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cálculo de la incidencia sobre la base de la sanción de las circunstancias determinantes de la calificación de una infracción.",
+          "nota": "Ref. BOE-A-2004-18398 (vigencia 2004-10-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Cálculo de la incidencia de la ocultación.",
+          "nota": "Se modifica el apartado 1 por el art. único.3 del Real Decreto 1072/2017, de 29 de diciembre. Ref. BOE-A-2017-15840",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Cálculo de la incidencia de la llevanza incorrecta de libros o registros.",
+          "nota": "Se modifica el apartado 1 por el art. único.4 del Real Decreto 1072/2017, de 29 de diciembre. Ref. BOE-A-2017-15840",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cálculo de la incidencia de la utilización de facturas, justificantes o documentos falsos o falseados.",
+          "nota": "Se modifica el apartado 1 por el art. único.5 del Real Decreto 1072/2017, de 29 de diciembre. Ref. BOE-A-2017-15840",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Infracción tributaria por determinar o acreditar improcedentemente partidas positivas o negativas o créditos tributarios aparentes.",
+          "nota": "Ref. BOE-A-2004-18398 (vigencia 2004-10-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Infracción tributaria por no presentar en plazo autoliquidaciones o declaraciones sin que se produzca perjuicio económico.",
+          "nota": "Ref. BOE-A-2004-18398 (vigencia 2004-10-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Infracción tributaria por presentar incorrectamente autoliquidaciones o declaraciones sin que se produzca perjuicio económico o contestaciones a requerimientos individualizados de información.",
+          "nota": "Se añade el apartado 7 por el art. único.6 del Real Decreto 1072/2017, de 29 de diciembre. Ref. BOE-A-2017-15840",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Infracción tributaria por incumplir obligaciones contables y registrales.",
+          "nota": "Se modifica el apartado 3 y se añade el 4 por el art. único.7 del Real Decreto 1072/2017, de 29 de diciembre. Ref. BOE-A-2017-15840",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Infracción tributaria por incumplir obligaciones de facturación o documentación.",
+          "nota": "Ref. BOE-A-2004-18398 (vigencia 2004-10-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Infracción tributaria por resistencia, obstrucción, excusa o negativa a las actuaciones de la Administración tributaria.",
+          "nota": "Ref. BOE-A-2004-18398 (vigencia 2004-10-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Infracción tributaria por incumplir la obligación de entregar el certificado de retenciones o ingresos a cuenta.",
+          "nota": "Ref. BOE-A-2004-18398 (vigencia 2004-10-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Atribución de las competencias en el procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2004-18398 (vigencia 2004-10-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Procedimiento para la imposición de sanciones tributarias.",
+          "nota": "Ref. BOE-A-2004-18398 (vigencia 2004-10-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Iniciación del procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2004-18398 (vigencia 2004-10-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Instrucción del procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2004-18398 (vigencia 2004-10-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Resolución del procedimiento sancionador.",
+          "nota": "Se suprime el apartado 4 por el art. único.8 del Real Decreto 1072/2017, de 29 de diciembre. Ref. BOE-A-2017-15840",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2063/2004"
+      ]
+    },
+    "BOE-A-2004-18573": {
+      "idBoe": "BOE-A-2004-18573",
+      "titulo": "Real Decreto 2132/2004, de 29 de octubre, por el que se establecen los requisitos y procedimientos para solicitar el desarrollo de proyectos de investigación con células troncales obtenidas de preembriones sobrantes.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20041029",
+      "fechaPublicacion": "20041030",
+      "fechaActualizacionBoe": "20251218T204007Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20041031",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/10/29/2132",
+      "indiceScript": "leyes/BOE-A-2004-18573/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-18573 (vigencia 2004-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Consentimiento de los progenitores para la utilización de preembriones con fines de investigación.",
+          "nota": "Ref. BOE-A-2004-18573 (vigencia 2004-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Informe de los proyectos.",
+          "nota": "Ref. BOE-A-2004-18573 (vigencia 2004-10-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones de los proyectos.",
+          "nota": "Ref. BOE-A-2004-18573 (vigencia 2004-10-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2132/2004"
+      ]
+    },
+    "BOE-A-2004-18908": {
+      "idBoe": "BOE-A-2004-18908",
+      "titulo": "Real Decreto Legislativo 6/2004, de 29 de octubre, por el que se aprueba el texto refundido de la Ley de ordenación y supervisión de los seguros privados.",
+      "rango": "Real Decreto Legislativo",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20041029",
+      "fechaPublicacion": "20041105",
+      "fechaActualizacionBoe": "20251218T204007Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20041106",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdlg/2004/10/29/6",
+      "indiceScript": "leyes/BOE-A-2004-18908/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 100,
+      "totalBloques": 4,
+      "articulosConHistorial": 28,
+      "modificadosUltimaPasada": 100,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-texto-refundido-de-la-ley-de-o",
+          "titulo": "Artículo único. Aprobación del texto refundido de la Ley de ordenación y supervisión de los seguros privados.",
+          "nota": "Ref. BOE-A-2004-18908 (vigencia 2004-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley y definiciones.",
+          "nota": "Se añaden las letras i), j), k) y l) al apartado 3, por el art. único.1 de la Ley 13/2007, de 2 de julio. Ref. BOE-A-2007-12870",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo y principio de reciprocidad.",
+          "nota": "Ref. BOE-A-2004-18908 (vigencia 2004-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito objetivo y territorial.",
+          "nota": "Ref. BOE-A-2004-18908 (vigencia 2004-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Operaciones prohibidas y sanción de nulidad.",
+          "nota": "Ref. BOE-A-2004-18908 (vigencia 2004-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Necesidad de autorización administrativa.",
+          "nota": "Se modifica el apartado 2.e) por el art. 3 de la Ley 5/2009, de 29 de junio. Ref. BOE-A-2009-10751",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ramos de seguro.",
+          "nota": "Se modifican los apartados 1.a), 2.A) y 2.B) por la disposición final segunda de la Ley 41/2007, de 7 de diciembre. Ref. BOE-A-2007-21086",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Naturaleza, forma y denominación de las entidades aseguradoras.",
+          "nota": "Ref. BOE-A-2004-18908 (vigencia 2004-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Vínculos estrechos.",
+          "nota": "Ref. BOE-A-2004-18908 (vigencia 2004-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Mutuas y cooperativas a prima fija.",
+          "nota": "Ref. BOE-A-2004-18908 (vigencia 2004-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Mutuas y cooperativas a prima variable.",
+          "nota": "Ref. BOE-A-2004-18908 (vigencia 2004-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Objeto social.",
+          "nota": "Se añade un apartado 4 por el art. único.2 de la Ley 13/2007, de 2 de julio. Ref. BOE-A-2007-12870",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Programa de actividades.",
+          "nota": "Se modifica el apartado 2 por el art. único.3 de la Ley 13/2007, de 2 de julio. Ref. BOE-A-2007-12870",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Capital social y fondo mutual.",
+          "nota": "Ref. BOE-A-2004-18908 (vigencia 2004-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Socios.",
+          "nota": "Ref. BOE-A-2004-18908 (vigencia 2004-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Dirección efectiva de las entidades aseguradoras.",
+          "nota": "Se modifica el apartado 1 por el art. 12.2 de la Ley 5/2005, de 22 de abril. Ref. BOE-A-2005-6561",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Provisiones técnicas.",
+          "nota": "Se modifica el párrafo 2 del apartado 1 por el art. único.4 de la Ley 13/2007, de 2 de julio. Ref. BOE-A-2007-12870",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Margen de solvencia.",
+          "nota": "Ref. BOE-A-2004-18908 (vigencia 2004-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Fondo de garantía.",
+          "nota": "Se modifica el apartado 1 por el artículo único.5 de la Ley 13/2007, de 2 de julio. Ref. BOE-A-2007-12870",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Limitación de distribución de excedentes y de actividades.",
+          "nota": "Ref. BOE-A-2004-18908 (vigencia 2004-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Contabilidad y deber de consolidación.",
+          "nota": "Se modifica el apartado 3.a) por la disposición final 6.1 de la Ley 10/2014, de 26 de junio. Ref. BOE-A-2014-6726.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Cuentas consolidadas de los grupos consolidables de entidades aseguradoras.",
+          "nota": "Ref. BOE-A-2004-18908 (vigencia 2004-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Participaciones significativas en entidades aseguradoras.",
+          "nota": "Se modifica por el art. 3 de la Ley 5/2009, de 9 de junio. Ref. BOE-A-2009-10751",
+          "derogado": false
+        },
+        {
+          "slug": "art-22-bis",
+          "titulo": "Artículo 22 bis. Obligaciones relativas a las participaciones en entidades aseguradoras.",
+          "nota": "Se añade por el art. 3.3 de la Ley 5/2009, de 9 de junio. Ref. BOE-A-2009-10751",
+          "derogado": false
+        },
+        {
+          "slug": "art-22-ter",
+          "titulo": "Artículo 22 ter. Evaluación de la adquisición de participaciones significativas.",
+          "nota": "Se añade por el art. 3.4 de la Ley 5/2009, de 9 de junio. Ref. BOE-A-2009-10751",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "6/2004"
+      ]
+    },
+    "BOE-A-2004-17826": {
+      "idBoe": "BOE-A-2004-17826",
+      "titulo": "Real Decreto 1937/2004, de 27 de septiembre, por el que se aprueba el Reglamento de ejecución de la Ley 20/2003, de 7 de julio, de protección jurídica del diseño industrial.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040927",
+      "fechaPublicacion": "20041016",
+      "fechaActualizacionBoe": "20251218T204005Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20041017",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/09/27/1937",
+      "indiceScript": "leyes/BOE-A-2004-17826/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 55,
+      "totalBloques": 7,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 55,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-ejecucion-de-la-",
+          "titulo": "Artículo único. Aprobación del Reglamento de ejecución de la Ley 20/2003, de 7 de julio, de protección jurídica del diseño industrial.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Contenido de la solicitud de registro.",
+          "nota": "Se modifica el apartado 1.c) por el art. 5.1 del Real Decreto 1431/2008, de 29 de agosto. Ref. BOE-A-2008-14979",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Solicitudes múltiples.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Clasificación e indicación de los productos.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Representación gráfica del diseño.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Justificante del pago de la tasa de solicitud.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Presentación de la solicitud.",
+          "nota": "Se modifica el apartado 5 por la disposición final 2.1 del Real Decreto 316/2017, de 31 de marzo. Ref. BOE-A-2017-3550#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reivindicación de prioridad unionista.",
+          "nota": "Se añade el apartado 3 por la disposición final 2.2 del Real Decreto 316/2017, de 31 de marzo. Ref. BOE-A-2017-3550#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Reivindicación de prioridad de exposición.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Asignación de fecha de presentación.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Examen de forma y legitimación.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Notificación conjunta de defectos y plazo de subsanación.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Confidencialidad.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Remisión de la solicitud.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Alcance del examen de oficio.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Motivos de denegación de registro.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Clasificación de productos y posibilidad de dividir la solicitud.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Requisitos necesarios para la publicación.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Notificación y subsanación conjunta.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Resolución del procedimiento de concesión.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Inscripción y publicación del diseño registrado.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Aplazamiento de la publicación.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Publicación al término del aplazamiento.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Expedición del certificado de registro.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Presentación y fundamento de las oposiciones.",
+          "nota": "Ref. BOE-A-2004-17826 (vigencia 2004-10-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1937/2004",
+        "20/2003"
+      ]
+    },
+    "BOE-A-2004-17233": {
+      "idBoe": "BOE-A-2004-17233",
+      "titulo": "Real Decreto 1938/2004, de 27 de septiembre, por el que se establece el Programa nacional de control de los insectos vectores de los virus de los cultivos hortícolas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040927",
+      "fechaPublicacion": "20041007",
+      "fechaActualizacionBoe": "20251218T204003Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20041008",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/09/27/1938",
+      "indiceScript": "leyes/BOE-A-2004-17233/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-17233 (vigencia 2004-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2004-17233 (vigencia 2004-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Obligaciones de los particulares.",
+          "nota": "Ref. BOE-A-2004-17233 (vigencia 2004-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prospecciones.",
+          "nota": "Ref. BOE-A-2004-17233 (vigencia 2004-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Medidas obligatorias.",
+          "nota": "Ref. BOE-A-2004-17233 (vigencia 2004-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Coordinación.",
+          "nota": "Ref. BOE-A-2004-17233 (vigencia 2004-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comunicación al Ministerio de Agricultura, Pesca y Alimentación.",
+          "nota": "Ref. BOE-A-2004-17233 (vigencia 2004-10-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Colaboración financiera.",
+          "nota": "Ref. BOE-A-2004-17233 (vigencia 2004-10-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1938/2004"
+      ]
+    },
+    "BOE-A-2004-16317": {
+      "idBoe": "BOE-A-2004-16317",
+      "titulo": "Real Decreto 1892/2004, de 10 de septiembre, por el que se dictan normas para la ejecución del Convenio Internacional sobre la responsabilidad civil derivada de daños debidos a la contaminación de las aguas del mar por hidrocarburos.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040910",
+      "fechaPublicacion": "20040918",
+      "fechaActualizacionBoe": "20251218T204001Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040919",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/09/10/1892",
+      "indiceScript": "leyes/BOE-A-2004-16317/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Cobertura de la responsabilidad civil por daños causados por la contaminación de las aguas del mar por hidrocarburos.",
+          "nota": "Se modifica el apartado 3 por la disposición final 1.1 del Real Decreto 1795/2008, de 3 de noviembre. Ref. BOE-A-2008-18546.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2004-16317 (vigencia 2004-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Normativa aplicable al certificado.",
+          "nota": "Ref. BOE-A-2004-16317 (vigencia 2004-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Certificado acreditativo de un seguro.",
+          "nota": "Se modifica por la disposición final 1.2 del Real Decreto 1795/2008, de 3 de noviembre. Ref. BOE-A-2008-18546.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Certificado acreditativo de una garantía financiera.",
+          "nota": "Ref. BOE-A-2004-16317 (vigencia 2004-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Límites de cobertura.",
+          "nota": "Ref. BOE-A-2004-16317 (vigencia 2004-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Duración de la cobertura.",
+          "nota": "Ref. BOE-A-2004-16317 (vigencia 2004-09-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Solicitud y emisión del certificado acreditativo de la existencia del seguro o de la garantía financiera.",
+          "nota": "Se modifica por la disposición final 1.3 del Real Decreto 1795/2008, de 3 de noviembre. Ref. BOE-A-2008-18546.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificaciones de la cobertura durante la vigencia del certificado.",
+          "nota": "Ref. BOE-A-2004-16317 (vigencia 2004-09-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1892/2004"
+      ]
+    },
+    "BOE-A-2004-15601": {
+      "idBoe": "BOE-A-2004-15601",
+      "titulo": "Real Decreto 1774/2004, de 30 de julio, por el que se aprueba el Reglamento de la Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040730",
+      "fechaPublicacion": "20040830",
+      "fechaActualizacionBoe": "20251218T204000Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050228",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/07/30/1774",
+      "indiceScript": "leyes/BOE-A-2004-15601/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 86,
+      "totalBloques": 2,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 86,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-la-ley-organica-",
+          "titulo": "Artículo único. Aprobación del Reglamento de la Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Actuación de la Policía Judicial.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modo de llevar a cabo la detención del menor.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Actuación del equipo técnico.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modo de llevar a cabo las soluciones extrajudiciales.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Principios inspiradores de la ejecución de las medidas.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derechos de los menores durante la ejecución de las medidas.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencia funcional.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Punto de conexión para determinar la Administración competente en la ejecución de las medidas.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Inicio de la ejecución.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ejecución de varias medidas.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Expediente personal del menor en la ejecución de la medida.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Informes durante la ejecución.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Incumplimientos.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Revisión de la medida por conciliación.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Tratamiento ambulatorio.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Asistencia a un centro de día.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Libertad vigilada.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Convivencia con otra persona, familia o grupo educativo.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Prestaciones en beneficio de la comunidad.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Realización de tareas socioeducativas.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Medidas cautelares.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Regímenes de internamiento.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Internamiento en régimen cerrado.",
+          "nota": "Ref. BOE-A-2004-15601 (vigencia 2005-02-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1774/2004",
+        "5/2000"
+      ]
+    },
+    "BOE-A-2004-15816": {
+      "idBoe": "BOE-A-2004-15816",
+      "titulo": "Real Decreto 1860/2004, de 6 de septiembre, por el que se establece el arancel de derechos de los administradores concursales.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040906",
+      "fechaPublicacion": "20040907",
+      "fechaActualizacionBoe": "20251218T204000Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040908",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/09/06/1860",
+      "indiceScript": "leyes/BOE-A-2004-15816/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2004-15816 (vigencia 2004-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Regla de la identidad.",
+          "nota": "Ref. BOE-A-2004-15816 (vigencia 2004-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Regla de la exclusividad.",
+          "nota": "Ref. BOE-A-2004-15816 (vigencia 2004-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Reglas generales.",
+          "nota": "Ref. BOE-A-2004-15816 (vigencia 2004-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cese o suspensión de la actividad profesional o empresarial.",
+          "nota": "Ref. BOE-A-2004-15816 (vigencia 2004-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Previsible complejidad del concurso.",
+          "nota": "Ref. BOE-A-2004-15816 (vigencia 2004-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Convenio anticipado.",
+          "nota": "Ref. BOE-A-2004-15816 (vigencia 2004-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Plazos para la percepción de la retribución.",
+          "nota": "Ref. BOE-A-2004-15816 (vigencia 2004-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Reglas generales.",
+          "nota": "Ref. BOE-A-2004-15816 (vigencia 2004-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Plazos para la percepción de la retribución.",
+          "nota": "Ref. BOE-A-2004-15816 (vigencia 2004-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Cantidades complementarias.",
+          "nota": "Ref. BOE-A-2004-15816 (vigencia 2004-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificación de la retribución.",
+          "nota": "Ref. BOE-A-2004-15816 (vigencia 2004-09-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1860/2004"
+      ]
+    },
+    "BOE-A-2004-13905": {
+      "idBoe": "BOE-A-2004-13905",
+      "titulo": "Real Decreto 1720/2004, de 23 de julio, por el que se establecen las tipologías fisiopatólogicas que permiten la superación de los límites generales establecidos para la fecundación de ovocitos en procesos de reproducción asistida.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040723",
+      "fechaPublicacion": "20040727",
+      "fechaActualizacionBoe": "20251218T203955Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040728",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/07/23/1720",
+      "indiceScript": "leyes/BOE-A-2004-13905/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-13905 (vigencia 2004-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Asunción por la pareja.",
+          "nota": "Ref. BOE-A-2004-13905 (vigencia 2004-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Número de ovocitos.",
+          "nota": "Ref. BOE-A-2004-13905 (vigencia 2004-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Tipologías fisiopatológicas.",
+          "nota": "Ref. BOE-A-2004-13905 (vigencia 2004-07-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1720/2004"
+      ]
+    },
+    "BOE-A-2004-14245": {
+      "idBoe": "BOE-A-2004-14245",
+      "titulo": "Real Decreto 1780/2004, de 30 de julio, sobre el desarrollo y seguimiento de las campañas de determinados cítricos enviados a la transformación.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040730",
+      "fechaPublicacion": "20040731",
+      "fechaActualizacionBoe": "20251218T203955Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040801",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/07/30/1780",
+      "indiceScript": "leyes/BOE-A-2004-14245/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-14245 (vigencia 2004-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Autoridad competente.",
+          "nota": "Ref. BOE-A-2004-14245 (vigencia 2004-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Solicitudes de participación en el régimen de ayudas de los transformadores.",
+          "nota": "Ref. BOE-A-2004-14245 (vigencia 2004-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Comunicaciones de participación en el régimen de ayudas por parte de las organizaciones de productores.",
+          "nota": "Ref. BOE-A-2004-14245 (vigencia 2004-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Transformadores y organizaciones de productores que hayan participado con anterioridad en el régimen de ayudas.",
+          "nota": "Ref. BOE-A-2004-14245 (vigencia 2004-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Subumbrales de pequeños cítricos.",
+          "nota": "Ref. BOE-A-2004-14245 (vigencia 2004-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Contratos.",
+          "nota": "Ref. BOE-A-2004-14245 (vigencia 2004-08-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Informaciones y comunicaciones.",
+          "nota": "Ref. BOE-A-2004-14245 (vigencia 2004-08-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1780/2004"
+      ]
+    },
+    "BOE-A-2004-12996": {
+      "idBoe": "BOE-A-2004-12996",
+      "titulo": "Real Decreto 1689/2004, de 12 de julio, por el que se desarrolla la estructura orgánica de la Presidencia del Gobierno.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040712",
+      "fechaPublicacion": "20040713",
+      "fechaActualizacionBoe": "20251218T203952Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040713",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/07/12/1689",
+      "indiceScript": "leyes/BOE-A-2004-12996/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Gabinete de la Presidencia del Gobierno.",
+          "nota": "Ref. BOE-A-2004-12996 (vigencia 2004-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Director y estructura del Gabinete de la Presidencia del Gobierno.",
+          "nota": "Se modifica, añadiendo la Oficina del Alto Comisionado, en los términos de la disposición final 1 y art. 3 del Real Decreto 2317/2004, de 17 de diciembre. Ref. BOE-A-2004-21392.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Secretaría General de la Presidencia del Gobierno.",
+          "nota": "Ref. BOE-A-2004-12996 (vigencia 2004-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Departamentos.",
+          "nota": "Ref. BOE-A-2004-12996 (vigencia 2004-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Vicesecretaría General.",
+          "nota": "Ref. BOE-A-2004-12996 (vigencia 2004-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Departamento de Protocolo.",
+          "nota": "Ref. BOE-A-2004-12996 (vigencia 2004-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Departamento de Seguridad.",
+          "nota": "Ref. BOE-A-2004-12996 (vigencia 2004-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Departamento de Infraestructura y Seguimiento para Situaciones de Crisis.",
+          "nota": "Ref. BOE-A-2004-12996 (vigencia 2004-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Oficina Económica del Presidente del Gobierno.",
+          "nota": "Ref. BOE-A-2004-12996 (vigencia 2004-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones.",
+          "nota": "Ref. BOE-A-2004-12996 (vigencia 2004-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Unidades orgánicas.",
+          "nota": "Ref. BOE-A-2004-12996 (vigencia 2004-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Subdirección de la Oficina Económica del Presidente del Gobierno.",
+          "nota": "Ref. BOE-A-2004-12996 (vigencia 2004-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Departamento de Política Económica.",
+          "nota": "Ref. BOE-A-2004-12996 (vigencia 2004-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Departamento de Sociedad del Bienestar.",
+          "nota": "Ref. BOE-A-2004-12996 (vigencia 2004-07-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1689/2004"
+      ]
+    },
+    "BOE-A-2004-12898": {
+      "idBoe": "BOE-A-2004-12898",
+      "titulo": "Real Decreto 1651/2004, de 9 de julio, por el que se establecen normas de desarrollo para la adaptación de los reglamentos y órganos de gestión de los vinos de calidad producidos en regiones determinadas a la Ley 24/2003, de 10 de julio, de la Viña y del Vino.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040709",
+      "fechaPublicacion": "20040710",
+      "fechaActualizacionBoe": "20251218T203940Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040711",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/07/09/1651",
+      "indiceScript": "leyes/BOE-A-2004-12898/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Criterios para la adaptación de los reglamentos de los vinos de calidad producidos en regiones determinadas.",
+          "nota": "Ref. BOE-A-2004-12898 (vigencia 2004-07-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Remisión de propuestas de adaptación de los reglamentos de los vinos de calidad producidos en regiones determinadas.",
+          "nota": "Ref. BOE-A-2004-12898 (vigencia 2004-07-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1651/2004",
+        "24/2003"
+      ]
+    },
+    "BOE-A-2004-13061": {
+      "idBoe": "BOE-A-2004-13061",
+      "titulo": "Real Decreto 1546/2004, de 25 de junio, por el que se aprueba el Plan Básico de Emergencia Nuclear.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040625",
+      "fechaPublicacion": "20040714",
+      "fechaActualizacionBoe": "20251218T203940Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040803",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/06/25/1546",
+      "indiceScript": "leyes/BOE-A-2004-13061/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Aprobación del Plan Básico de Emergencia Nuclear.",
+          "nota": "Ref. BOE-A-2004-13061 (vigencia 2004-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Denominación de los planes de emergencia nuclear del nivel de respuesta exterior.",
+          "nota": "Ref. BOE-A-2004-13061 (vigencia 2004-08-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del Plan Básico de Emergencia Nuclear.",
+          "nota": "Ref. BOE-A-2004-13061 (vigencia 2004-08-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1546/2004"
+      ]
+    },
+    "BOE-A-2004-12181": {
+      "idBoe": "BOE-A-2004-12181",
+      "titulo": "Real Decreto 1473/2004, de 18 de junio, por el que se establecen medidas de carácter socioeconómico en el sector pesquero y se modifica el Real Decreto 3448/2000, de 22 de diciembre, por el que se establece la normativa básica de las ayudas estructurales en el sector pesquero en materia de acuicultura y comercialización.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040618",
+      "fechaPublicacion": "20040630",
+      "fechaActualizacionBoe": "20251218T203938Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/06/18/1473",
+      "indiceScript": "leyes/BOE-A-2004-12181/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-12181 (vigencia 2004-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2004-12181 (vigencia 2004-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Medidas socioeconómicas y condiciones de estas.",
+          "nota": "Se modifica por el art. 3.1 del Real Decreto 518/2005, de 6 de mayo Ref. BOE-A-2005-8386.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos para la obtención de ayudas.",
+          "nota": "Ref. BOE-A-2004-12181 (vigencia 2004-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órgano competente.",
+          "nota": "Ref. BOE-A-2004-12181 (vigencia 2004-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Control de las ayudas.",
+          "nota": "Se modifica el apartado 1.d) por el art. 3.2 del Real Decreto 518/2005, de 6 de mayo Ref. BOE-A-2005-8386.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Distribución territorial de créditos.",
+          "nota": "Ref. BOE-A-2004-12181 (vigencia 2004-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1473/2004",
+        "3448/2000"
+      ]
+    },
+    "BOE-A-2004-12010": {
+      "idBoe": "BOE-A-2004-12010",
+      "titulo": "Real Decreto-ley 3/2004, de 25 de junio, para la racionalización de la regulación del salario mínimo interprofesional y para el incremento de su cuantía.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040625",
+      "fechaPublicacion": "20040626",
+      "fechaActualizacionBoe": "20251218T203937Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2004/06/25/3",
+      "indiceScript": "leyes/BOE-A-2004-12010/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Desvinculación del salario mínimo interprofesional de otros efectos distintos de los laborales.",
+          "nota": "Ref. BOE-A-2004-12010 (vigencia 2004-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Establecimiento de un indicador público de renta de efectos múltiples.",
+          "nota": "Ref. BOE-A-2004-12010 (vigencia 2004-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Sistema de protección por desempleo.",
+          "nota": "Ref. BOE-A-2004-12010 (vigencia 2004-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Nueva cuantía del salario mínimo interprofesional.",
+          "nota": "Ref. BOE-A-2004-12010 (vigencia 2004-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Bases mínimas de cotización de los regímenes de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2004-12010 (vigencia 2004-07-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2004"
+      ]
+    },
+    "BOE-A-2004-12011": {
+      "idBoe": "BOE-A-2004-12011",
+      "titulo": "Real Decreto 1547/2004, de 25 de junio, por el que se establecen normas de ordenación de las explotaciones cunícolas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040625",
+      "fechaPublicacion": "20040626",
+      "fechaActualizacionBoe": "20251218T203937Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040716",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/06/25/1547",
+      "indiceScript": "leyes/BOE-A-2004-12011/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 159, de 2 de julio de 2004. Ref. BOE-A-2004-12395.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2004-12011 (vigencia 2004-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Clasificación zootécnica de las explotaciones cunícolas.",
+          "nota": "Ref. BOE-A-2004-12011 (vigencia 2004-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones mínimas que deben reunir las explotaciones cunícolas.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Identificación de los animales de la especie cunícola.",
+          "nota": "Téngase en cuenta que esta derogación establecida por la disposición derogatoria única.h) del Real Decreto 787/2023, de 17 de octubre, Ref. BOE-A-2023-22499#dd, entra en vigor el 2 de enero de 2024, según determina su disposición final 8.",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Registro general de explotaciones cunícolas.",
+          "nota": "Ref. BOE-A-2004-12011 (vigencia 2004-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Libro de registro de explotación.",
+          "nota": "Ref. BOE-A-2004-12011 (vigencia 2004-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tratamientos medicamentosos.",
+          "nota": "Ref. BOE-A-2004-12011 (vigencia 2004-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones de los titulares de las explotaciones.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2004-12011 (vigencia 2004-07-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1547/2004"
+      ]
+    },
+    "BOE-A-2004-12016": {
+      "idBoe": "BOE-A-2004-12016",
+      "titulo": "Real Decreto 1554/2004, de 25 de junio, por el se desarrolla la estructura orgánica básica del Ministerio de Industria, Turismo y Comercio.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040625",
+      "fechaPublicacion": "20040626",
+      "fechaActualizacionBoe": "20251218T203937Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040626",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/06/25/1554",
+      "indiceScript": "leyes/BOE-A-2004-12016/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 1,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Organización general del departamento.",
+          "nota": "Ref. BOE-A-2004-12016 (vigencia 2004-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Secretaría de Estado de Turismo y Comercio.",
+          "nota": "Se modifica el apartado 3 por el art. único.1 del Real Decreto 254/2006, de 3 de marzo. Ref. BOE-A-2006-4878.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Secretaría General de Turismo.",
+          "nota": "Ref. BOE-A-2004-12016 (vigencia 2004-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Secretaría General de Comercio Exterior.",
+          "nota": "Se modifica el apartado 1.k) por la disposición final 1 del Real Decreto 330/2008, de 29 de febrero. Ref. BOE-A-2008-4730.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Dirección General de Comercio e Inversiones.",
+          "nota": "Se modifican los apartados 1.c) y 2.d) por el art. único.5 del Real Decreto 254/2006, de 3 de marzo. Ref. BOE-A-2006-4878.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Dirección General de Política Comercial.",
+          "nota": "Ref. BOE-A-2004-12016 (vigencia 2004-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Secretaría de Estado de Telecomunicaciones y para la Sociedad de la Información.",
+          "nota": "Ref. BOE-A-2004-12016 (vigencia 2004-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Dirección General de Telecomunicaciones y Tecnologías de la Información.",
+          "nota": "Ref. BOE-A-2004-12016 (vigencia 2004-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Dirección General para el Desarrollo de la Sociedad de la Información.",
+          "nota": "Ref. BOE-A-2004-12016 (vigencia 2004-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Subsecretaría de Industria, Turismo y Comercio.",
+          "nota": "Ref. BOE-A-2004-12016 (vigencia 2004-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Secretaría General Técnica.",
+          "nota": "Ref. BOE-A-2004-12016 (vigencia 2004-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Secretaría General de Industria.",
+          "nota": "Se modifica el apartado 7 por el art. único.7 del Real Decreto 254/2006, de 3 de marzo. Ref. BOE-A-2006-4878.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Dirección General de Desarrollo Industrial.",
+          "nota": "Ref. BOE-A-2004-12016 (vigencia 2004-06-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Dirección General de Política de la Pequeña y Mediana Empresa.",
+          "nota": "Se modifica por el art. único.8 y 9 del Real Decreto 254/2006, de 3 de marzo. Ref. BOE-A-2006-4878.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Secretaría General de Energía.",
+          "nota": "Se modifica por el art. único.10 del Real Decreto 254/2006, de 3 de marzo. Ref. BOE-A-2006-4878.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Dirección General de Política Energética y Minas.",
+          "nota": "Se modifica por el art. único.10 del Real Decreto 254/2006, de 3 de marzo. Ref. BOE-A-2006-4878.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1554/2004"
+      ]
+    },
+    "BOE-A-2004-9434": {
+      "idBoe": "BOE-A-2004-9434",
+      "titulo": "Real Decreto 542/2004, de 13 de abril, por el que se aprueban los Estatutos de la Real Academia de Bellas Artes de San Fernando.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040413",
+      "fechaPublicacion": "20040521",
+      "fechaActualizacionBoe": "20251218T203930Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040522",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/04/13/542",
+      "indiceScript": "leyes/BOE-A-2004-9434/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 48,
+      "totalBloques": 6,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 48,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-de-los-estatutos-de-la-real-academ",
+          "titulo": "Artículo único. Aprobación de los Estatutos de la Real Academia de Bellas Artes de San Fernando.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Consultas y dictámenes.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normas del patrimonio histórico español.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Formación de su reglamento.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Miembros de la Academia.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Secciones de la Academia.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Académicos de Número por sección.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Nombramiento de Académico Honorario.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Concesión del título de Académico Correspondiente.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Procedimiento de cobertura de vacantes.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Plazo de toma de posesión.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones de los Académicos de Número.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Gratificaciones por asistencia.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Retribución por participación en obras de la Academia.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Responsabilidad de los autores de las obras.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Secciones.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisiones.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 858/2022, de 11 de octubre. Ref. BOE-A-2022-16587",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Formación de las comisiones.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Mesa de la Academia.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 858/2022, de 11 de octubre. Ref. BOE-A-2022-16587",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funciones del Director.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Memoria anual.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Vicedirector-Tesorero.",
+          "nota": "Ref. BOE-A-2004-9434 (vigencia 2004-05-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "542/2004"
+      ]
+    },
+    "BOE-A-2004-6759": {
+      "idBoe": "BOE-A-2004-6759",
+      "titulo": "Real Decreto 492/2004, de 1 de abril, por el que se designan las autoridades del Ministerio de Defensa facultadas para dirigirse a los órganos de la Fiscalía Jurídico Militar.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040401",
+      "fechaPublicacion": "20040416",
+      "fechaActualizacionBoe": "20251218T203923Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040417",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/04/01/492",
+      "indiceScript": "leyes/BOE-A-2004-6759/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Designación de autoridades.",
+          "nota": "Ref. BOE-A-2004-6759 (vigencia 2004-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Asesoramiento jurídico.",
+          "nota": "Ref. BOE-A-2004-6759 (vigencia 2004-04-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "492/2004"
+      ]
+    },
+    "BOE-A-2004-6292": {
+      "idBoe": "BOE-A-2004-6292",
+      "titulo": "Real Decreto 439/2004, de 12 de marzo, por el que se aprueba el Plan técnico nacional de la televisión digital local.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040312",
+      "fechaPublicacion": "20040408",
+      "fechaActualizacionBoe": "20251218T203922Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040409",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/03/12/439",
+      "indiceScript": "leyes/BOE-A-2004-6292/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Aprobación del Plan técnico nacional de la televisión digital local.",
+          "nota": "Ref. BOE-A-2004-6292 (vigencia 2004-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Reserva provisional de frecuencias.",
+          "nota": "Ref. BOE-A-2004-6292 (vigencia 2004-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Características técnicas.",
+          "nota": "Ref. BOE-A-2004-6292 (vigencia 2004-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Instalación de más de una estación.",
+          "nota": "Ref. BOE-A-2004-6292 (vigencia 2004-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Número de programas en cada canal múltiple.",
+          "nota": "Ref. BOE-A-2004-6292 (vigencia 2004-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Servicios adicionales de datos.",
+          "nota": "Ref. BOE-A-2004-6292 (vigencia 2004-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Coordinación internacional.",
+          "nota": "Ref. BOE-A-2004-6292 (vigencia 2004-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tasa por reserva de dominio público radioeléctrico.",
+          "nota": "Ref. BOE-A-2004-6292 (vigencia 2004-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Cálculo de la tasa.",
+          "nota": "Ref. BOE-A-2004-6292 (vigencia 2004-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Inspección técnica de las instalaciones.",
+          "nota": "Ref. BOE-A-2004-6292 (vigencia 2004-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1-2",
+          "titulo": "Artículo 1. Zona de servicio.",
+          "nota": "Ref. BOE-A-2004-6292 (vigencia 2004-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2-2",
+          "titulo": "Artículo 2. Potencia radiada aparente.",
+          "nota": "Ref. BOE-A-2004-6292 (vigencia 2004-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-2",
+          "titulo": "Artículo 3. Polarización de las emisiones.",
+          "nota": "Ref. BOE-A-2004-6292 (vigencia 2004-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4-2",
+          "titulo": "Artículo 4. Instalación de estaciones en red de frecuencia única.",
+          "nota": "Ref. BOE-A-2004-6292 (vigencia 2004-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5-2",
+          "titulo": "Artículo 5. Emplazamiento de las estaciones transmisoras.",
+          "nota": "Ref. BOE-A-2004-6292 (vigencia 2004-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-2",
+          "titulo": "Artículo 6. Intensidad de campo máxima permitida.",
+          "nota": "Ref. BOE-A-2004-6292 (vigencia 2004-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7-2",
+          "titulo": "Artículo 7. Especificaciones técnicas de los transmisores.",
+          "nota": "Ref. BOE-A-2004-6292 (vigencia 2004-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8-2",
+          "titulo": "Artículo 8. Canales múltiples adjudicados en cada demarcación.",
+          "nota": "Se modifica por la disposición final 1 del Real Decreto 944/2005, de 29 de julio. Ref. BOE-A-2005-13113.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "439/2004"
+      ]
+    },
+    "BOE-A-2004-6426": {
+      "idBoe": "BOE-A-2004-6426",
+      "titulo": "Real Decreto 479/2004, de 26 de marzo, por el que se establece y regula el Registro general de explotaciones ganaderas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040326",
+      "fechaPublicacion": "20040413",
+      "fechaActualizacionBoe": "20251218T203922Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040414",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/03/26/479",
+      "indiceScript": "leyes/BOE-A-2004-6426/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1.1 del Real Decreto 804/2011, de 10 de junio. Ref. BOE-A-2011-11344.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2004-6426 (vigencia 2004-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Registro general de explotaciones ganaderas (REGA).",
+          "nota": "Se modifica el apartado 4.b) por el art. 1.1 Real Decreto 1307/2024, de 23 de diciembre. Ref. BOE-A-2024-26927",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligaciones de los titulares de explotación.",
+          "nota": "Se modifica el apartado 3 por el art. 1.2 Real Decreto 1307/2024, de 23 de diciembre. Ref. BOE-A-2024-26927",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Asignación del código de identificación a cada explotación.",
+          "nota": "Ref. BOE-A-2004-6426 (vigencia 2004-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Inscripción en el registro.",
+          "nota": "Ref. BOE-A-2004-6426 (vigencia 2004-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Controles.",
+          "nota": "Ref. BOE-A-2004-6426 (vigencia 2004-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comité nacional de coordinación de identificación del ganado y registro de explotación de las especies de interés ganadero.",
+          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 577/2014, de 4 de julio. Ref. BOE-A-2014-8061.",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2004-6426 (vigencia 2004-04-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "479/2004"
+      ]
+    },
+    "BOE-A-2004-5823": {
+      "idBoe": "BOE-A-2004-5823",
+      "titulo": "Real Decreto 461/2004, de 18 de marzo, por el que se establece el Programa nacional de control de la mosca mediterránea de la fruta.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040318",
+      "fechaPublicacion": "20040401",
+      "fechaActualizacionBoe": "20251218T203921Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040402",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/03/18/461",
+      "indiceScript": "leyes/BOE-A-2004-5823/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-5823 (vigencia 2004-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2004-5823 (vigencia 2004-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Obligaciones de los particulares.",
+          "nota": "Ref. BOE-A-2004-5823 (vigencia 2004-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prospecciones.",
+          "nota": "Ref. BOE-A-2004-5823 (vigencia 2004-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Medidas obligatorias.",
+          "nota": "Ref. BOE-A-2004-5823 (vigencia 2004-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Coordinación.",
+          "nota": "Ref. BOE-A-2004-5823 (vigencia 2004-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comunicación al Ministerio de Agricultura, Pesca y Alimentación.",
+          "nota": "Ref. BOE-A-2004-5823 (vigencia 2004-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Colaboración financiera.",
+          "nota": "Ref. BOE-A-2004-5823 (vigencia 2004-04-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "461/2004"
+      ]
+    },
+    "BOE-A-2004-5190": {
+      "idBoe": "BOE-A-2004-5190",
+      "titulo": "Real Decreto 363/2004, de 5 de marzo, por el que se declara la equivalencia de determinadas titulaciones, a efectos de docencia, a las exigidas con carácter general para el ingreso y adquisición de especialidades de los Cuerpos de Profesores y Maestros de Taller de Artes Plásticas y Diseño.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040305",
+      "fechaPublicacion": "20040323",
+      "fechaActualizacionBoe": "20251218T203919Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040324",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/03/05/363",
+      "indiceScript": "leyes/BOE-A-2004-5190/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Declaración de equivalencia de titulaciones, a efectos de docencia, para el ingreso y adquisición de especialidades del Cuerpo de Profesores de Artes Plásticas y Diseño.",
+          "nota": "Ref. BOE-A-2004-5190 (vigencia 2004-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Declaración de equivalencia de titulaciones, a efectos de docencia, para el ingreso y adquisición de especialidades del Cuerpo de Maestros de Taller de Artes Plásticas y Diseño.",
+          "nota": "Se modifica por la disposición final 2.1 del Real Decreto 286/2023, de 18 de abril. Ref. BOE-A-2023-9553#df-2",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "363/2004"
+      ]
+    },
+    "BOE-A-2004-5191": {
+      "idBoe": "BOE-A-2004-5191",
+      "titulo": "Real Decreto 431/2004, de 12 de marzo, por el que se regulan las retribuciones previstas en la disposición transitoria tercera de la Ley 15/2003, de 26 de mayo, reguladora del régimen retributivo de las carreras judicial y fiscal.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040312",
+      "fechaPublicacion": "20040323",
+      "fechaActualizacionBoe": "20251218T203919Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040324",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/03/12/431",
+      "indiceScript": "leyes/BOE-A-2004-5191/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 4,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-5191 (vigencia 2004-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Retribuciones especiales por sustituciones en la carrera judicial.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 700/2013, de 20 de septiembre. Ref. BOE-A-2013-10076.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2-bis",
+          "titulo": "Artículo 2 bis. Retribuciones especiales por sustituciones en la carrera fiscal.",
+          "nota": "Se añade por el art. único.2 del Real Decreto 700/2013, de 20 de septiembre. Ref. BOE-A-2013-10076.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Retribuciones especiales por servicios extraordinarios.",
+          "nota": "Ref. BOE-A-2004-5191 (vigencia 2004-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Programas de actuación por objetivos y comisiones de servicio sin relevación de funciones.",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 700/2013, de 20 de septiembre. Ref. BOE-A-2013-10076.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Retribuciones de magistrados suplentes y jueces sustitutos.",
+          "nota": "Se modifican los apartados 3 y 4 por el art. único.4 del Real Decreto 700/2013, de 20 de septiembre. Ref. BOE-A-2013-10076.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Retribuciones de los fiscales sustitutos.",
+          "nota": "Se modifica por el art. único.5 del Real Decreto 700/2013, de 20 de septiembre. Ref. BOE-A-2013-10076.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Incompatibilidades retributivas.",
+          "nota": "Ref. BOE-A-2004-5191 (vigencia 2004-03-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "431/2004",
+        "15/2003"
+      ]
+    },
+    "BOE-A-2004-5192": {
+      "idBoe": "BOE-A-2004-5192",
+      "titulo": "Real Decreto 432/2004, de 12 de marzo, por el que se regula el complemento variable por objetivos de los miembros de la carrera fiscal.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040312",
+      "fechaPublicacion": "20040323",
+      "fechaActualizacionBoe": "20251218T203919Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040324",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/03/12/432",
+      "indiceScript": "leyes/BOE-A-2004-5192/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2004-5192 (vigencia 2004-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Determinación de los objetivos.",
+          "nota": "Ref. BOE-A-2004-5192 (vigencia 2004-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cuantificación y procedimiento de asignación de las retribuciones.",
+          "nota": "Ref. BOE-A-2004-5192 (vigencia 2004-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Informe al Consejo Fiscal.",
+          "nota": "Ref. BOE-A-2004-5192 (vigencia 2004-03-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "432/2004"
+      ]
+    },
+    "BOE-A-2004-5051": {
+      "idBoe": "BOE-A-2004-5051",
+      "titulo": "Real Decreto 421/2004, de 12 de marzo, por el que se regula el Centro Criptológico Nacional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040312",
+      "fechaPublicacion": "20040319",
+      "fechaActualizacionBoe": "20251218T203918Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040320",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/03/12/421",
+      "indiceScript": "leyes/BOE-A-2004-5051/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Del Director del Centro Criptológico Nacional.",
+          "nota": "Ref. BOE-A-2004-5051 (vigencia 2004-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Del ámbito de actuación y funciones del Centro Criptológico Nacional.",
+          "nota": "Ref. BOE-A-2004-5051 (vigencia 2004-03-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "421/2004"
+      ]
+    },
+    "BOE-A-2004-5117": {
+      "idBoe": "BOE-A-2004-5117",
+      "titulo": "Real Decreto 430/2004, de 12 de marzo, por el que se establecen nuevas normas sobre limitación de emisiones a la atmósfera de determinados agentes contaminantes procedentes de grandes instalaciones de combustión, y se fijan ciertas condiciones para el control de las emisiones a la atmósfera de las refinerías de petróleo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040312",
+      "fechaPublicacion": "20040320",
+      "fechaActualizacionBoe": "20251218T203918Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040321",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/03/12/430",
+      "indiceScript": "leyes/BOE-A-2004-5117/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 4,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y estructura.",
+          "nota": "Ref. BOE-A-2004-5117 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se añade el apartado 3 por la disposición final 3 del Real Decreto 815/2013, de 18 de octubre. Ref. BOE-A-2013-10949.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2004-5117 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Programa de reducción de emisiones en instalaciones existentes.",
+          "nota": "Ref. BOE-A-2004-5117 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Valores límite de emisión y Plan nacional de reducción de emisiones de las grandes instalaciones de combustión existentes.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 del Real Decreto 687/2011, de 13 de mayo. Ref. BOE-A-2011-9139.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Excepciones para valores límite de emisión de dióxido de azufre.",
+          "nota": "Ref. BOE-A-2004-5117 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimientos relativos al mal funcionamiento o avería del equipo de reducción.",
+          "nota": "Ref. BOE-A-2004-5117 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Instalaciones equipadas con caldera mixta.",
+          "nota": "Ref. BOE-A-2004-5117 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Expulsión de gases residuales por chimenea.",
+          "nota": "Ref. BOE-A-2004-5117 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Valores límite de emisión en caso de modificaciones de las instalaciones de combustión.",
+          "nota": "Ref. BOE-A-2004-5117 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Instalaciones cuyas emisiones puedan afectar a otro Estado miembro.",
+          "nota": "Ref. BOE-A-2004-5117 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Medición y evaluación de las emisiones.",
+          "nota": "Ref. BOE-A-2004-5117 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Información que debe suministrarse a la Administración.",
+          "nota": "Ref. BOE-A-2004-5117 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Valoración de los resultados de las mediciones de las emisiones.",
+          "nota": "Ref. BOE-A-2004-5117 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Información a la Comisión Europea.",
+          "nota": "Ref. BOE-A-2004-5117 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Emisiones de dióxido de azufre de la regeneración de catalizadores de las unidades de craqueo catalítico en lecho fluido.",
+          "nota": "Ref. BOE-A-2004-5117 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Niveles de emisión.",
+          "nota": "Ref. BOE-A-2004-5117 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Rendimiento de las nuevas plantas de recuperación de azufre.",
+          "nota": "Ref. BOE-A-2004-5117 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2004-5117 (vigencia 2004-03-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "430/2004"
+      ]
+    },
+    "BOE-A-2004-5118": {
+      "idBoe": "BOE-A-2004-5118",
+      "titulo": "Real Decreto 433/2004, de 12 de marzo, por el que se aprueba el Estatuto del Museo Nacional del Prado.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040312",
+      "fechaPublicacion": "20040320",
+      "fechaActualizacionBoe": "20251218T203918Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040321",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/03/12/433",
+      "indiceScript": "leyes/BOE-A-2004-5118/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-estatuto-del-museo-nacional-de",
+          "titulo": "Artículo único. Aprobación del Estatuto del Museo Nacional del Prado.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza, clasificación y régimen jurídico.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos, fines y funciones.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Órganos rectores.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. El Presidente del Museo Nacional del Prado.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. El Real Patronato.",
+          "nota": "Se modifican los apartados 2 y 4 por el art. único.1 y 2 del Real Decreto 1713/2011, de 18 de noviembre. Ref. BOE-A-2011-18918.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen de funcionamiento del Real Patronato.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Director del Museo Nacional del Prado.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Estructura orgánica.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Personal del Museo Nacional del Prado.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Personal directivo.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Marco de actuación en materia de personal.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen patrimonial.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen de contratación.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Recursos económicos.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Ingresos por acceso a las colecciones y cesión de espacios.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Participación en sociedades y fundaciones.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Control económico financiero.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Contabilidad.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Régimen presupuestario.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Variaciones del presupuesto.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Asistencia jurídica.",
+          "nota": "Ref. BOE-A-2004-5118 (vigencia 2004-03-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "433/2004"
+      ]
+    },
+    "BOE-A-2004-3877": {
+      "idBoe": "BOE-A-2004-3877",
+      "titulo": "Real Decreto 302/2004, de 20 de febrero, sobre cuotas participativas de las cajas de ahorros.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040220",
+      "fechaPublicacion": "20040303",
+      "fechaActualizacionBoe": "20251218T203913Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040304",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/02/20/302",
+      "indiceScript": "leyes/BOE-A-2004-3877/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Concepto y régimen jurídico.",
+          "nota": "Ref. BOE-A-2004-3877 (vigencia 2004-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Representación y negociación.",
+          "nota": "Ref. BOE-A-2004-3877 (vigencia 2004-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Acuerdo de emisión.",
+          "nota": "Ref. BOE-A-2004-3877 (vigencia 2004-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cálculo del valor económico de la caja.",
+          "nota": "Ref. BOE-A-2004-3877 (vigencia 2004-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Determinación del precio de emisión.",
+          "nota": "Ref. BOE-A-2004-3877 (vigencia 2004-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Reparto de la prima de emisión.",
+          "nota": "Ref. BOE-A-2004-3877 (vigencia 2004-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sindicato de cuotapartícipes.",
+          "nota": "Ref. BOE-A-2004-3877 (vigencia 2004-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Participación de los cuotapartícipes en los excedentes y pérdidas de la caja.",
+          "nota": "Ref. BOE-A-2004-3877 (vigencia 2004-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Retribución.",
+          "nota": "Ref. BOE-A-2004-3877 (vigencia 2004-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derecho de suscripción preferente.",
+          "nota": "Se declara la nulidad del apartado 2.c) por Sentencia del TS de 26 de octubre de 2005. Ref. BOE-A-2006-2346.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Límites a la tenencia, comunicación de participaciones y obligaciones de información de los administradores.",
+          "nota": "Ref. BOE-A-2004-3877 (vigencia 2004-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Supuestos de amortización.",
+          "nota": "Téngase en cuenta que se anula el inciso destacado por Sentencia del TS de 26 de octubre de 2005. Ref. BOE-A-2006-2346.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Fusión de cajas de ahorros.",
+          "nota": "Ref. BOE-A-2004-3877 (vigencia 2004-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Movimientos en los fondos de reserva.",
+          "nota": "Ref. BOE-A-2004-3877 (vigencia 2004-03-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Cuotas participativas de asociación de la Confederación Española de Cajas de Ahorros.",
+          "nota": "Ref. BOE-A-2004-3877 (vigencia 2004-03-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "302/2004"
+      ]
+    },
+    "BOE-A-2004-3277": {
+      "idBoe": "BOE-A-2004-3277",
+      "titulo": "Real Decreto 290/2004, de 20 de febrero, por el que se regulan los enclaves laborales como medida de fomento del empleo de las personas con discapacidad.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040220",
+      "fechaPublicacion": "20040221",
+      "fechaActualizacionBoe": "20251218T203909Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040222",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/02/20/290",
+      "indiceScript": "leyes/BOE-A-2004-3277/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 3,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Concepto y régimen jurídico.",
+          "nota": "Ref. BOE-A-2004-3277 (vigencia 2004-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos de los enclaves laborales.",
+          "nota": "Ref. BOE-A-2004-3277 (vigencia 2004-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos de los centros especiales de empleo.",
+          "nota": "Ref. BOE-A-2004-3277 (vigencia 2004-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos de las empresas colaboradoras.",
+          "nota": "Ref. BOE-A-2004-3277 (vigencia 2004-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Contrato entre el centro especial de empleo y la empresa colaboradora.",
+          "nota": "Ref. BOE-A-2004-3277 (vigencia 2004-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Trabajadores destinados al enclave.",
+          "nota": "Ref. BOE-A-2004-3277 (vigencia 2004-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Información al servicio público de empleo.",
+          "nota": "Ref. BOE-A-2004-3277 (vigencia 2004-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Relaciones laborales en el enclave.",
+          "nota": "Ref. BOE-A-2004-3277 (vigencia 2004-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Prevención de riesgos laborales en el enclave.",
+          "nota": "Ref. BOE-A-2004-3277 (vigencia 2004-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Otros derechos de los trabajadores y de sus representantes.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 84, de 7 de abril de 2004. Ref. BOE-A-2004-6226",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Incorporación a la empresa colaboradora.",
+          "nota": "Ref. BOE-A-2004-3277 (vigencia 2004-02-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Incentivos para la contratación por la empresa colaboradora de trabajadores con discapacidad que presentan especiales dificultades para el acceso al mercado ordinario de trabajo.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto 818/2021, de 28 de septiembre. Ref. BOE-A-2021-15771#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Incentivos para la contratación por la empresa colaboradora de otros trabajadores con discapacidad del enclave.",
+          "nota": "Se deroga por la disposición derogatoria única.b) del Real Decreto 818/2021, de 28 de septiembre. Ref. BOE-A-2021-15771#dd",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "290/2004"
+      ]
+    },
+    "BOE-A-2004-3279": {
+      "idBoe": "BOE-A-2004-3279",
+      "titulo": "Real Decreto 256/2004, de 13 de febrero, por el que se centraliza en la Dirección General de Relaciones con la Administración de Justicia la autorización de la nómina del personal de la Administración de Justicia.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040213",
+      "fechaPublicacion": "20040221",
+      "fechaActualizacionBoe": "20251218T203909Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040301",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/02/13/256",
+      "indiceScript": "leyes/BOE-A-2004-3279/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2004-3279 (vigencia 2004-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Autorización de la nómina.",
+          "nota": "Ref. BOE-A-2004-3279 (vigencia 2004-03-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Habilitado central.",
+          "nota": "Ref. BOE-A-2004-3279 (vigencia 2004-03-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "256/2004"
+      ]
+    },
+    "BOE-A-2004-3373": {
+      "idBoe": "BOE-A-2004-3373",
+      "titulo": "Real Decreto 300/2004, de 20 de febrero, por el que se aprueba el Reglamento del seguro de riesgos extraordinarios.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040220",
+      "fechaPublicacion": "20040224",
+      "fechaActualizacionBoe": "20251218T203909Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040225",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/02/20/300",
+      "indiceScript": "leyes/BOE-A-2004-3373/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 2,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-del-seguro-de-riesg",
+          "titulo": "Artículo único. Aprobación del Reglamento del seguro de riesgos extraordinarios.",
+          "nota": "Ref. BOE-A-2004-3373 (vigencia 2004-02-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Riesgos cubiertos.",
+          "nota": "Se modifica los apartados 2 y 3 por el art. único.1 del Real Decreto 1265/2006, de 8 de noviembre. Ref. BOE-A-2006-20266",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica el apartado 1.e) 4º por el art. único.1 del Real Decreto 1386/2011, de 14 de octubre. Ref. BOE-A-2011-16818.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Pérdida de beneficios.",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 1265/2006, de 8 de noviembre. Ref. BOE-A-2006-20266",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Pólizas con recargo obligatorio a favor del Consorcio de Compensación de Seguros.",
+          "nota": "Se modifica el apartado 1.a) por la disposición final 3.1 del Real Decreto 1060/2015, de 20 de noviembre. Ref. BOE-A-2015-13057#dftercera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Extensión de la cobertura.",
+          "nota": "Se modifican los apartados 1 y 4 por la disposición final 3.2 del Real Decreto 1060/2015, de 20 de noviembre. Ref. BOE-A-2015-13057#dftercera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Daños excluidos.",
+          "nota": "Ref. BOE-A-2004-3373 (vigencia 2004-02-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Gastos complementarios.",
+          "nota": "Se modifica por el art. único.6 del Real Decreto 1265/2006, de 8 de noviembre. Ref. BOE-A-2006-20266",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Plazo de carencia.",
+          "nota": "Ref. BOE-A-2004-3373 (vigencia 2004-02-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Franquicia.",
+          "nota": "Se modifica por la disposición final 3.3 del Real Decreto 1060/2015, de 20 de noviembre. Ref. BOE-A-2015-13057#dftercera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Valoración de los daños.",
+          "nota": "Ref. BOE-A-2004-3373 (vigencia 2004-02-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Cartas de garantía.",
+          "nota": "Ref. BOE-A-2004-3373 (vigencia 2004-02-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cláusula de cobertura.",
+          "nota": "Ref. BOE-A-2004-3373 (vigencia 2004-02-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tarifa de recargos del seguro de riesgos extraordinarios.",
+          "nota": "Ref. BOE-A-2004-3373 (vigencia 2004-02-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Información que debe facilitarse al Consorcio de Compensación de Seguros.",
+          "nota": "Ref. BOE-A-2004-3373 (vigencia 2004-02-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "300/2004"
+      ]
+    },
+    "BOE-A-2004-2651": {
+      "idBoe": "BOE-A-2004-2651",
+      "titulo": "Real Decreto 168/2004, de 30 de enero, por el que se regulan las condiciones para la declaración de la equivalencia entre determinados títulos en materia de educación social y el título oficial de Diplomado en Educación Social establecido por el Real Decreto 1420/1991, de 30 de agosto.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040130",
+      "fechaPublicacion": "20040213",
+      "fechaActualizacionBoe": "20251218T203907Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040214",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/01/30/168",
+      "indiceScript": "leyes/BOE-A-2004-2651/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-2651 (vigencia 2004-02-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Equivalencia.",
+          "nota": "Se modifica la letra d) por el art. único.1 del Real Decreto 1339/2007, de 11 de octubre. Ref. BOE-A-2007-18912.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "168/2004",
+        "1420/1991"
+      ]
+    },
+    "BOE-A-2004-2752": {
+      "idBoe": "BOE-A-2004-2752",
+      "titulo": "Real Decreto 210/2004, de 6 de febrero, por el que se establece un sistema de seguimiento y de información sobre el tráfico marítimo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040206",
+      "fechaPublicacion": "20040214",
+      "fechaActualizacionBoe": "20251218T203907Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040215",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/02/06/210",
+      "indiceScript": "leyes/BOE-A-2004-2752/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 31,
+      "totalBloques": 5,
+      "articulosConHistorial": 13,
+      "modificadosUltimaPasada": 31,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-2752 (vigencia 2004-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica el apartado 4 por el art. único.1 del Real Decreto 201/2012, de 23 de enero. Ref. BOE-A-2012-1678.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Se modifica por el art. único.3 a 6 del Real Decreto 1593/2010, de 26 de noviembre. Ref. BOE-A-2010-18370.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Notificación previa a la entrada en los puertos españoles.",
+          "nota": "Ref. BOE-A-2004-2752 (vigencia 2004-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Seguimiento de los buques que penetren en la zona de sistemas obligatorios de notificación de buques.",
+          "nota": "Ref. BOE-A-2004-2752 (vigencia 2004-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Uso de los sistemas de identificación automática.",
+          "nota": "Ref. BOE-A-2004-2752 (vigencia 2004-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-bis",
+          "titulo": "Artículo 6 bis. Uso de los sistemas de identificación automática (SIA) por los buques pesqueros.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 201/2012, de 23 de enero. Ref. BOE-A-2012-1678.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-ter",
+          "titulo": "Artículo 6 ter. Uso de sistemas de identificación y seguimiento de largo alcance de los buques (LRIT).",
+          "nota": "Se añade por el art. único.7 del Real Decreto 1593/2010, de 26 de noviembre. Ref. BOE-A-2010-18370.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Utilización de los sistemas de organización del tráfico.",
+          "nota": "Ref. BOE-A-2004-2752 (vigencia 2004-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Seguimiento del cumplimiento del servicio de tráfico por parte de los buques.",
+          "nota": "Ref. BOE-A-2004-2752 (vigencia 2004-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Infraestructura para los sistemas de notificación de buques, los sistemas de organización del tráfico y los servicios de tráfico de buques.",
+          "nota": "Ref. BOE-A-2004-2752 (vigencia 2004-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Sistemas registradores de datos de la travesía (RDT) o \"cajas negras\".",
+          "nota": "Ref. BOE-A-2004-2752 (vigencia 2004-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Investigación de accidentes.",
+          "nota": "Ref. BOE-A-2004-2752 (vigencia 2004-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Requisitos de información para el transporte de mercancías peligrosas.",
+          "nota": "Se modifica el apartado 1.b) por el art. único.3 del Real Decreto 201/2012, de 23 de enero. Ref. BOE-A-2012-1678.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Notificación de mercancías peligrosas o contaminantes transportadas a bordo.",
+          "nota": "Ref. BOE-A-2004-2752 (vigencia 2004-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Intercambio electrónico de datos entre los Estados miembros.",
+          "nota": "Se modifica la letra c) por el art. único.9 del Real Decreto 1593/2010, de 26 de noviembre. Ref. BOE-A-2010-18370.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Exenciones.",
+          "nota": "Se modifica por el art. único.10 del Real Decreto 1593/2010, de 26 de noviembre. Ref. BOE-A-2010-18370.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Transmisión de la información relativa a determinados buques.",
+          "nota": "Se añaden las letras d) y e) al apartado 1 por el art. único.11 del Real Decreto 1593/2010, de 26 de noviembre. Ref. BOE-A-2010-18370.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Notificación de incidentes y accidentes en el mar.",
+          "nota": "Ref. BOE-A-2004-2752 (vigencia 2004-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Medidas en casos de condiciones meteorológicas excepcionalmente desfavorables.",
+          "nota": "Ref. BOE-A-2004-2752 (vigencia 2004-02-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Medidas relativas a los incidentes o accidentes en el mar.",
+          "nota": "Se modifica el apartado 3 y se añade el apartado 5 por el art. único.12 y 13 del Real Decreto 1593/2010, de 26 de noviembre. Ref. BOE-A-2010-18370.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Autoridad competente para la acogida de buques necesitados de asistencia.",
+          "nota": "Se modifica por el art. único.14 del Real Decreto 1593/2010, de 26 de noviembre. Ref. BOE-A-2010-18370.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Planes de acogida de buques necesitados de asistencia.",
+          "nota": "Se modifica por el art. único.15 del Real Decreto 1593/2010, de 26 de noviembre. Ref. BOE-A-2010-18370.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Constitución de la garantía.",
+          "nota": "Se modifica por el art. único.16 del Real Decreto 1593/2010, de 26 de noviembre. Ref. BOE-A-2010-18370.",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Cuantía y ejecución de la garantía.",
+          "nota": "Ref. BOE-A-2004-2752 (vigencia 2004-02-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "210/2004"
+      ]
+    },
+    "BOE-A-2004-2590": {
+      "idBoe": "BOE-A-2004-2590",
+      "titulo": "Real Decreto 182/2004, de 30 de enero, por el que se determina la composición de la Comisión de Recursos Humanos del Sistema Nacional de Salud.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040130",
+      "fechaPublicacion": "20040212",
+      "fechaActualizacionBoe": "20251218T203906Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040213",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/01/30/182",
+      "indiceScript": "leyes/BOE-A-2004-2590/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-2590 (vigencia 2004-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Composición.",
+          "nota": "Se añade el último párrafo al apartado 1 por la disposición final 3 del Real Decreto 704/2020, de 28 de julio. Ref. BOE-A-2020-8682#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2004-2590 (vigencia 2004-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Reglamento interno.",
+          "nota": "Ref. BOE-A-2004-2590 (vigencia 2004-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Comisión Técnica Delegada y grupos de trabajo.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 892/2006, de 21 de julio. Ref. BOE-A-2006-14404.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Acuerdos.",
+          "nota": "Se modifican los apartados 2 y 3 por el art. único.3 del Real Decreto 892/2006, de 21 de julio. Ref. BOE-A-2006-14404.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sede y apoyo técnico y administrativo.",
+          "nota": "Se modifica el apartado 2 por el art. único.4 del Real Decreto 892/2006, de 21 de julio. Ref. BOE-A-2006-14404.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Órganos adscritos.",
+          "nota": "Ref. BOE-A-2004-2590 (vigencia 2004-02-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "182/2004"
+      ]
+    },
+    "BOE-A-2004-2591": {
+      "idBoe": "BOE-A-2004-2591",
+      "titulo": "Real Decreto 183/2004, de 30 de enero, por el que se regula la tarjeta sanitaria individual.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040130",
+      "fechaPublicacion": "20040212",
+      "fechaActualizacionBoe": "20251218T203906Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040213",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/01/30/183",
+      "indiceScript": "leyes/BOE-A-2004-2591/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-2591 (vigencia 2004-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Emisión y validez de la tarjeta sanitaria individual.",
+          "nota": "Se modifica por el art. único.1 del Real Decreto 922/2024, de 17 de septiembre. Ref. BOE-A-2024-18620",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Datos básicos comunes y especificaciones técnicas de la tarjeta sanitaria individual.",
+          "nota": "Se modifica por el art. único.2 del Real Decreto 922/2024, de 17 de septiembre. Ref. BOE-A-2024-18620",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Código de identificación personal del Sistema Nacional de Salud.",
+          "nota": "Ref. BOE-A-2004-2591 (vigencia 2004-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Base de datos de población protegida del Sistema Nacional de Salud.",
+          "nota": "Ref. BOE-A-2004-2591 (vigencia 2004-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Seguridad y accesos.",
+          "nota": "Ref. BOE-A-2004-2591 (vigencia 2004-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Cesión de datos.",
+          "nota": "Ref. BOE-A-2004-2591 (vigencia 2004-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Colectivos asegurados a través de regímenes especiales.",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 922/2024, de 17 de septiembre. Ref. BOE-A-2024-18620",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "183/2004"
+      ]
+    },
+    "BOE-A-2004-2589": {
+      "idBoe": "BOE-A-2004-2589",
+      "titulo": "Real Decreto 180/2004, de 30 de enero, por el que se adoptan medidas para la conciliación de la vida laboral y familiar en relación con el disfrute a tiempo parcial de los permisos incluidos en el artículo 30.3 de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040130",
+      "fechaPublicacion": "20040212",
+      "fechaActualizacionBoe": "20251218T203905Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040213",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/01/30/180",
+      "indiceScript": "leyes/BOE-A-2004-2589/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-2589 (vigencia 2004-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios generales.",
+          "nota": "Ref. BOE-A-2004-2589 (vigencia 2004-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Reglas para el disfrute de los permisos a tiempo parcial.",
+          "nota": "Ref. BOE-A-2004-2589 (vigencia 2004-02-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2004-2589 (vigencia 2004-02-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "180/2004",
+        "30/1984"
+      ]
+    },
+    "BOE-A-2004-2224": {
+      "idBoe": "BOE-A-2004-2224",
+      "titulo": "Real Decreto 177/2004, de 30 de enero, por el que se determina la composición, funcionamiento y funciones de la Comisión de protección patrimonial de las personas con discapacidad.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040130",
+      "fechaPublicacion": "20040206",
+      "fechaActualizacionBoe": "20251218T203902Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040207",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/01/30/177",
+      "indiceScript": "leyes/BOE-A-2004-2224/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica el apartado 2 por el art. 3.1 del Real Decreto 369/2021, de 25 de mayo. Ref. BOE-A-2021-8750",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones.",
+          "nota": "Se modifica la letra j) por el art. 3.4.a) del Real Decreto 369/2021, de 25 de mayo. Ref. BOE-A-2021-8750",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición.",
+          "nota": "Se modifica por el art. 3.2 del Real Decreto 369/2021, de 25 de mayo. Ref. BOE-A-2021-8750",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funcionamiento.",
+          "nota": "Se modifica el apartado 4.a) por el art. 3.4.a) y b) del Real Decreto 369/2021, de 25 de mayo. Ref. BOE-A-2021-8750",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Sesiones.",
+          "nota": "Ref. BOE-A-2004-2224 (vigencia 2004-02-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Sitio oficial de Internet.",
+          "nota": "Se modifica por el art. 3.4.a) del Real Decreto 369/2021, de 25 de mayo. Ref. BOE-A-2021-8750",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Legislación supletoria.",
+          "nota": "Se modifica por el art. único.6 del Real Decreto 1853/2009, de 4 de diciembre. Ref. BOE-A-2009-20158.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "177/2004"
+      ]
+    },
+    "BOE-A-2004-2124": {
+      "idBoe": "BOE-A-2004-2124",
+      "titulo": "Real Decreto 120/2004, de 23 de enero, por el que se crea el Museo del Traje, Centro de Investigación del Patrimonio Etnológico.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20040123",
+      "fechaPublicacion": "20040205",
+      "fechaActualizacionBoe": "20251218T203901Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040206",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2004/01/23/120",
+      "indiceScript": "leyes/BOE-A-2004-2124/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Definición y funciones.",
+          "nota": "Ref. BOE-A-2004-2124 (vigencia 2004-02-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. La colección.",
+          "nota": "Ref. BOE-A-2004-2124 (vigencia 2004-02-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Consejo Asesor.",
+          "nota": "Se deroga por la disposición derogatoria única y anexo del Real Decreto 776/2011, de 3 de junio. Ref. BOE-A-2011-9736.",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "120/2004"
       ]
     }
   }

@@ -686,5 +686,21 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "art-2",
       "Artículo 2. Ámbito de aplicación."
     ]
+  ],
+  "xermade": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "xemein": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
   ]
 };

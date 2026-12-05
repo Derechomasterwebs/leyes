@@ -1143,6 +1143,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-11",
       "Artículo 11. Activación de terminales de Inmarsat."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-5",
+      "Artículo 5. Extensión de la cobertura."
     ]
   ],
   "fletes": [
@@ -3597,6 +3603,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-20",
+      "Artículo 20. Prestaciones en beneficio de la comunidad."
     ]
   ],
   "flexible": [
@@ -4193,6 +4205,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-25",
+      "Artículo 25. Internamiento en régimen semiabierto."
     ]
   ],
   "flora": [
@@ -4957,6 +4975,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Comercio Exterior."
     ]
   ],
   "flagrante": [
@@ -6993,6 +7017,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-6",
+      "Artículo 6. Ramos de seguro."
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-4",
+      "Artículo 4. Certificado acreditativo de un seguro."
     ]
   ],
   "fletamento": [
@@ -7609,6 +7645,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-6",
+      "Artículo 6. Daños excluidos."
     ]
   ],
   "fletamiento": [
@@ -9279,6 +9321,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-quinto-definicion-de-las-instalaciones-del-subgrupo",
       "Artículo quinto. Definición de las instalaciones del su"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title3",
+      "art-16",
+      "Artículo 16. Emisiones de dióxido de azufre de la regen"
     ]
   ],
   "flexibilizarse": [
@@ -9915,6 +9969,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-60",
+      "Artículo 60. Deber de información al tomador."
     ]
   ],
   "fluctuacion": [

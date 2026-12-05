@@ -117,6 +117,18 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title7",
       "art-84",
       "Artículo 84. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-69",
+      "Artículo 69. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ia2018": [
@@ -151,6 +163,12 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title7",
       "art-91",
       "Artículo 91. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2004-12010",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de protección por desempleo."
     ]
   ],
   "iain": [

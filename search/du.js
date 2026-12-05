@@ -6543,6 +6543,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-5",
       "Artículo 5. Estabilidad."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "duren": [
@@ -8657,6 +8663,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-8",
       "Artículo 8. Aprobación de contenedores existentes que n"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido del escrito de oposición."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-27",
+      "Artículo 27. Traslado y contestación a las oposiciones "
     ]
   ],
   "duodecimo": [
@@ -10031,6 +10049,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-8",
+      "Artículo 8. Vínculos estrechos."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Evaluación de la adquisición de partic"
     ]
   ],
   "dudar": [
@@ -10141,6 +10171,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-26-1988-de-29-de-juli",
       "Artículo cuarto. Modificación de la Ley 26/1988, de 29 "
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-55",
+      "Artículo 55. Establecimiento de sucursales."
     ]
   ],
   "dulce": [
@@ -10891,6 +10927,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-36",
+      "Artículo 36. Junta general de acreedores."
     ]
   ],
   "duplicaran": [
@@ -12073,6 +12115,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "dunares": [
@@ -12429,6 +12477,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2004-14245",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de participación en el régimen "
     ]
   ],
   "duelas": [
@@ -12609,6 +12663,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-68",
       "Artículo 68. Centros docentes de formación."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "duran": [
@@ -13315,6 +13375,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-78",
       "Artículo 78. Contenido de la solicitud de inscripción d"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-2",
+      "Artículo 2. Actuación de la Policía Judicial."
     ]
   ],
   "dunar": [
@@ -13419,6 +13485,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "dunas": [
@@ -13477,6 +13549,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ]
+  ],
+  "duden": [
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-45",
+      "Artículo 45. Corrección de errores."
+    ]
+  ],
+  "dumbria": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "duenas": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

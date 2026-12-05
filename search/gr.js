@@ -5899,6 +5899,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-39-bis",
       "Artículo 39 bis. Entrevistas."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones del Bibliotecario y de los Deleg"
     ]
   ],
   "gravemente": [
@@ -15463,6 +15469,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-21",
       "Artículo 21. Devengo de retribuciones."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "gratificaciones": [
@@ -16329,6 +16341,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-5",
       "Artículo 5. Servicio activo."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-14",
+      "Artículo 14. Gratificaciones por asistencia."
     ]
   ],
   "gran": [
@@ -18969,6 +18999,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-8",
       "Artículo 8. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title8",
+      "art-32",
+      "Artículo 32. Graduación de las sanciones."
     ]
   ],
   "graduaran": [
@@ -22103,6 +22139,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-1",
+      "Artículo 1. Cobertura de la responsabilidad civil por d"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gracia": [
@@ -25901,6 +25949,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-tercero-modificacion-de-los-tipos-impositivos-del-i",
       "Artículo tercero. Modificación de los tipos impositivos"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-65",
+      "Artículo 65. Actualización de los tipos impositivos esp"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "grasas": [
@@ -28345,6 +28405,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-59",
       "Artículo 59. Escala autonómica o complementaria del Imp"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-58",
+      "Artículo 58. Escala general del Impuesto."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-59",
+      "Artículo 59. Escala autonómica o complementaria del Imp"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-8",
+      "Artículo 8. Cálculo de la base de la sanción en los sup"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-10",
+      "Artículo 10. Cálculo de la incidencia de la ocultación."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la incidencia de la llevanza in"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo de la incidencia de la utilización"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracción tributaria por determinar o acr"
     ]
   ],
   "grandeza": [
@@ -28503,6 +28605,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-65",
       "Artículo 65. Actualización de las tarifas por transmisi"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-64",
+      "Artículo 64. Actualización de las tarifas por transmisi"
     ]
   ],
   "gravoso": [
@@ -29341,6 +29449,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Declaración de contratos."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones del Bibliotecario y de los Deleg"
     ]
   ],
   "graduandose": [
@@ -29927,6 +30041,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-65",
       "Artículo 65. Actualización de las tarifas por transmisi"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-64",
+      "Artículo 64. Actualización de las tarifas por transmisi"
     ]
   ],
   "gravaran": [
@@ -30323,6 +30443,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
     ]
   ],
   "gravan": [
@@ -30649,6 +30775,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-53",
       "Artículo 53. Resoluciones del Consejo de la Comisión Na"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-55",
+      "Artículo 55. Medios de contención."
     ]
   ],
   "gravosas": [
@@ -31261,6 +31393,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-71",
       "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "graneles": [
@@ -31849,6 +31987,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-28",
       "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "graciable": [
@@ -32597,6 +32741,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "graciosa": [
@@ -32655,6 +32817,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios de graduación de las sanciones."
     ]
   ],
   "grosores": [
@@ -32801,6 +32969,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-6",
+      "Artículo 6. Ramos de seguro."
     ]
   ],
   "grasos": [
@@ -33401,6 +33575,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "gradualidad": [
@@ -33435,6 +33615,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "gramenet": [
@@ -33443,6 +33629,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "grunerita": [
@@ -33713,6 +33905,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-21",
       "Artículo 21. Línea de ayudas directas a empresas y prof"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "grupal": [
@@ -34313,6 +34511,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "granen": [
@@ -35327,6 +35531,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-16",
       "Artículo 16. Defectos específicos importantes de los co"
+    ]
+  ],
+  "grove": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "graena": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "grinon": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

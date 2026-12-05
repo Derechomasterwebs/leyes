@@ -8295,6 +8295,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-98",
       "Artículo 98. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-91",
+      "Artículo 91. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2004-2591",
+      "title1",
+      "art-2",
+      "Artículo 2. Emisión y validez de la tarjeta sanitaria i"
     ]
   ],
   "emitir": [
@@ -15747,6 +15759,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-40",
       "Artículo 40. Recurso potestativo de reposición."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones administrativas."
     ]
   ],
   "emanadas": [
@@ -16301,6 +16319,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-32",
       "Artículo 32. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Desarrollo Industrial"
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title3",
+      "art-7",
+      "Artículo 7. El Director del Museo Nacional del Prado."
     ]
   ],
   "embargo": [
@@ -24017,6 +24047,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-110",
       "Artículo 110. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title8",
+      "art-100",
+      "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-53",
+      "Artículo 53. Trabajo."
     ]
   ],
   "empresarios": [
@@ -26679,6 +26721,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-29",
       "Artículo 29. Designación de los representantes de los t"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-65",
+      "Artículo 65. Ámbito de cobertura y prestaciones."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "empleadas": [
@@ -29345,6 +29399,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-47",
       "Artículo 47. Capacidad de infraestructura ferroviaria."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-8",
+      "Artículo 8. Tratamientos medicamentosos."
     ]
   ],
   "emplean": [
@@ -29605,6 +29665,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "empleado": [
@@ -37627,6 +37693,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación y evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-66",
+      "Artículo 66. Sanción de separación."
     ]
   ],
   "embriaguez": [
@@ -40705,6 +40777,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-12",
       "Artículo 12. Instalación y desmontaje de equipos radioe"
+    ],
+    [
+      "BOE-A-2004-12181",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas socioeconómicas y condiciones de es"
     ]
   ],
   "emita": [
@@ -44463,6 +44541,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Tramitación del Documento Único Electrónico"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-12",
+      "Artículo 12. Secretaría General de Industria."
     ]
   ],
   "emprendedores": [
@@ -44873,6 +44957,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-7",
       "Artículo 7. Personas y empresas usuarias de los servici"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Política de la Pequeñ"
     ]
   ],
   "embalaje": [
@@ -46631,6 +46721,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Comercio Exterior."
     ]
   ],
   "emplazamientos": [
@@ -47365,6 +47461,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Articulo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title8",
+      "art-29",
+      "Artículo 29. Tipificación de las infracciones."
     ]
   ],
   "empieza": [
@@ -47433,6 +47535,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas y entidades obligadas."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-84",
+      "Artículo 84. Prescripción de faltas y sanciones."
     ]
   ],
   "emiten": [
@@ -49295,6 +49403,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
       "Artículo tercero. Modificación de la Ley 41/1995, de 22"
+    ],
+    [
+      "BOE-A-2004-2591",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos básicos comunes y especificaciones té"
+    ],
+    [
+      "BOE-A-2004-2591",
+      "title1",
+      "art-5",
+      "Artículo 5. Base de datos de población protegida del Si"
     ]
   ],
   "emisor": [
@@ -52111,6 +52231,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-34",
       "Artículo 34. Emplazamiento de las partes ante los órgan"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas relativas a los incidentes o accid"
     ]
   ],
   "emanaron": [
@@ -52175,6 +52301,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-60",
       "Artículo 60. Confidencialidad y deber de secreto."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-75",
+      "Artículo 75. Deber de secreto profesional."
     ]
   ],
   "empleadora": [
@@ -53807,6 +53939,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-23",
       "Artículo 23. Dirección."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones del Director."
     ]
   ],
   "eminentemente": [
@@ -54209,6 +54347,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las personas embarcadas."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas relativas a los incidentes o accid"
     ]
   ],
   "embarquen": [
@@ -55285,6 +55429,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-14",
       "Artículo 14. Presentación de propuestas."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-41",
+      "Artículo 41. Comunicaciones con el juez, el Ministerio "
     ]
   ],
   "empresaria": [
@@ -55857,6 +56007,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-66",
       "Artículo 66. Ejecución de las resoluciones administrati"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-34",
+      "Artículo 34. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title6",
+      "art-40",
+      "Artículo 40. Inscripción de otros derechos."
     ]
   ],
   "empezando": [
@@ -58565,6 +58727,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "articulo-vigesimo-transparencia-de-la-informacion-en-el-merc",
       "Artículo vigésimo. Transparencia de la información en e"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-7",
+      "Artículo 7. Gastos complementarios."
     ]
   ],
   "embalse": [
@@ -61525,6 +61693,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-213",
       "Artículo 213. Prohibiciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-2",
+      "Artículo 2. Actuación de la Policía Judicial."
     ]
   ],
   "emplazando": [
@@ -63011,6 +63185,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Dependencia."
+    ],
+    [
+      "BOE-A-2004-21762",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
+      "Artículo único. Modificación de la Ley Orgánica 3/1980,"
     ]
   ],
   "empatia": [
@@ -63455,6 +63635,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-29",
       "Artículo 29. Requisitos relativos a la donación."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-40",
+      "Artículo 40. Comunicaciones y visitas de familiares y d"
     ]
   ],
   "empeorado": [
@@ -64797,6 +64983,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-4",
+      "Artículo 4. Excepciones por tratamiento zootécnico."
     ]
   ],
   "empiricas": [
@@ -65607,6 +65805,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "emprendan": [
@@ -67437,6 +67641,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-18573",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de los proyectos."
     ]
   ],
   "emih": [
@@ -67717,6 +67927,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ]
+  ],
+  "emi": [
+    [
+      "BOE-A-2004-15567",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "empuries": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "empord": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

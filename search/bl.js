@@ -751,6 +751,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-11",
       "Artículo 11. Métodos de ensayo."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-4",
+      "Artículo 4. Representación gráfica del diseño."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de cobertura de vacantes."
     ]
   ],
   "blanqueo": [
@@ -2481,6 +2493,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "bloqueo": [
@@ -4415,6 +4433,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "bloqueados": [
@@ -4981,6 +5005,22 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido del estudio informativo."
+    ]
+  ],
+  "blecer": [
+    [
+      "BOE-A-2004-15567",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "blanques": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

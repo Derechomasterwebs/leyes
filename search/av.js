@@ -7279,6 +7279,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-94",
       "Artículo 94. Límite de responsabilidad."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-73",
+      "Artículo 73. Junta Consultiva de Seguros y Fondos de Pe"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-17",
+      "Artículo 17. Notificación de incidentes y accidentes en"
     ]
   ],
   "aviones": [
@@ -9341,6 +9353,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title2",
+      "art-3",
+      "Artículo 3. Convocatorias ordinarias con reserva de pla"
     ]
   ],
   "averiguacion": [
@@ -11383,6 +11407,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-14",
       "Artículo 14. Acceso por los ciudadanos a los servicios "
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría de Estado de Telecomunicaciones "
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "avisar": [
@@ -12162,6 +12198,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
     ],
     [
       "BOE-A-2008-6244",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones."
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones."
+    ],
+    [
+      "BOE-A-2004-5823",
       "title2",
       "art-4",
       "Artículo 4. Prospecciones."
@@ -13063,6 +13111,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-16",
       "Artículo 16. Participación del público en la elaboració"
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificaciones de la cobertura durante la v"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-25-bis",
+      "Artículo 25 bis. Información a las partes interesadas."
     ]
   ],
   "avisado": [
@@ -13937,6 +13997,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-26",
       "Artículo 26. Normas particulares de la zona de protecci"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimientos relativos al mal funcionamie"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-3",
+      "Artículo 3. Pérdida de beneficios."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-22",
+      "Artículo 22. Constitución de la garantía."
     ]
   ],
   "avanzaran": [
@@ -14943,6 +15021,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Zona Periférica de Protección."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "avocarlas": [
@@ -15239,6 +15323,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
     ]
   ],
   "avise": [
@@ -15511,6 +15601,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-28",
       "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "averiguando": [
@@ -16187,6 +16283,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-91",
       "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "avod": [
@@ -17323,6 +17425,22 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ]
+  ],
+  "avisarles": [
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-21",
+      "Artículo 21. Aplazamiento de la publicación."
+    ]
+  ],
+  "averiarse": [
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -9737,6 +9737,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title2",
+      "art-6",
+      "Artículo 6. Cambios en la instalación."
     ]
   ],
   "motor": [
@@ -24719,6 +24725,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasas."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-15",
+      "Artículo 15. Infracción tributaria por presentar incorr"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-16",
+      "Artículo 16. Infracción tributaria por incumplir obliga"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Evaluación de la adquisición de partic"
     ]
   ],
   "modificar": [
@@ -31667,6 +31697,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-16",
       "Artículo 16. Oferta motivada de indemnización."
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-5",
+      "Artículo 5. Devengo de intereses de demora."
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-8",
+      "Artículo 8. Indemnización por costes de cobro."
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "motivaran": [
@@ -36853,6 +36907,48 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de las rentas."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-73",
+      "Artículo 73. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-75",
+      "Artículo 75. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-81",
+      "Artículo 81. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-36",
+      "Artículo 36. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-23",
+      "Artículo 23. Cuantía y ejecución de la garantía."
     ]
   ],
   "modificarse": [
@@ -38177,6 +38273,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-26",
       "Artículo 26. Contenido del acuerdo de incoación y su no"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title4",
+      "art-22",
+      "Artículo 22. Iniciación del procedimiento sancionador."
     ]
   ],
   "motivarlo": [
@@ -38335,6 +38437,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-10",
       "Artículo 10. Tramitación de las quejas."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-5",
+      "Artículo 5. Modo de llevar a cabo las soluciones extraj"
     ]
   ],
   "modifique": [
@@ -42771,6 +42879,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-60",
       "Artículo 60. Coeficientes de corrección monetaria."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-57",
+      "Artículo 57. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-60",
+      "Artículo 60. Coeficiente de corrección monetaria."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-16",
+      "Artículo 16. Infracción tributaria por incumplir obliga"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-16",
+      "Artículo 16. Provisiones técnicas."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Comercio Exterior."
     ]
   ],
   "moral": [
@@ -43619,6 +43763,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-30",
       "Artículo 30. Competencias del Ayuntamiento de Barcelona"
+    ],
+    [
+      "BOE-A-2004-16360",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "movimiento": [
@@ -46673,6 +46823,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-cuarto-sujetos",
       "Artículo cuarto. Sujetos."
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
     ]
   ],
   "motivados": [
@@ -47167,6 +47323,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-56",
       "Artículo 56. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Desarrollo Industrial"
     ]
   ],
   "motivara": [
@@ -49211,6 +49373,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-cuarto-sujetos",
       "Artículo cuarto. Sujetos."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-15",
+      "Artículo 15. Infracción tributaria por presentar incorr"
     ]
   ],
   "mostrando": [
@@ -50117,6 +50285,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7. Baja colegial por morosidad."
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "motiven": [
@@ -50727,6 +50907,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Evaluación de la adquisición de partic"
     ]
   ],
   "monte": [
@@ -51035,6 +51221,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "monaco": [
@@ -52183,6 +52375,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-18",
+      "Artículo 18. Comisiones."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-19",
+      "Artículo 19. Formación de las comisiones."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mobiliario": [
@@ -53871,6 +54087,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-29",
       "Artículo 29. Las funciones generales del equipo «ante m"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones del Bibliotecario y de los Deleg"
     ]
   ],
   "moleculares": [
@@ -54533,6 +54755,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-41",
       "Artículo 41. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-27",
+      "Artículo 27. Traslado y contestación a las oposiciones "
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-28",
+      "Artículo 28. Examen y resolución de las oposiciones."
     ]
   ],
   "monopolisticas": [
@@ -57013,6 +57247,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-7-2",
+      "Artículo 7. Especificaciones técnicas de los transmisor"
     ]
   ],
   "motivaba": [
@@ -59721,6 +59967,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
     ]
   ],
   "modificandola": [
@@ -60697,6 +60949,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-69",
       "Artículo 69. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "montilla": [
@@ -60717,6 +60975,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "molecular": [
@@ -62237,6 +62501,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-12",
       "Artículo 12. Modificación de la Ley 2/1981, de 25 de ma"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title6",
+      "art-40",
+      "Artículo 40. Inscripción de otros derechos."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-50",
+      "Artículo 50. Inscripciones en el Registro de diseños."
     ]
   ],
   "molestia": [
@@ -63137,6 +63413,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "monodosis": [
@@ -63293,6 +63575,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-12",
       "Artículo 12. Condiciones y requisitos del patrocinio pa"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-19",
+      "Artículo 19. Convivencia con otra persona, familia o gr"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-67",
+      "Artículo 67. Graduación de las sanciones"
     ]
   ],
   "mostraran": [
@@ -65315,6 +65609,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-81",
       "Artículo 81. Estado de flujos de efectivo consolidado."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-15",
+      "Artículo 15. Infracción tributaria por presentar incorr"
     ]
   ],
   "monitorizables": [
@@ -65673,6 +65973,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-173",
       "Artículo 173. Sanción pecuniaria."
+    ],
+    [
+      "BOE-A-2004-21762",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
+      "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "modifico": [
@@ -66499,6 +66811,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Entidades."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto de la ley y definiciones."
     ]
   ],
   "monotonamente": [
@@ -66699,6 +67017,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "monitoreo": [
@@ -67675,6 +67999,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-40",
       "Artículo 40. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-40",
+      "Artículo 40. Revalorización y modificación de los valor"
     ]
   ],
   "monofonicos": [
@@ -67773,6 +68103,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "monocanales": [
@@ -67871,6 +68207,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "motril": [
@@ -68017,6 +68359,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-91",
       "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mortales": [
@@ -68387,6 +68735,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "monforte": [
@@ -68413,6 +68767,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title21",
       "art-14-11",
       "Artículo 14. Restricciones ambientales al uso de caudal"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mondonedo": [
@@ -68435,6 +68795,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "montijo": [
@@ -68461,6 +68827,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "monta": [
@@ -69535,6 +69907,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-41",
       "Artículo 41. Supresión de títulos nobiliarios."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "moreno": [
@@ -69927,6 +70305,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mou": [
@@ -70259,6 +70643,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-32",
       "Artículo 32. Limitaciones del ámbito temporal de la gar"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-62",
+      "Artículo 62. Faltas muy graves."
     ]
   ],
   "morfologicas": [
@@ -70365,6 +70755,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title22",
       "art-45-2",
       "Artículo 45. Limitaciones a los usos en la zona de poli"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "modelaciones": [
@@ -70393,6 +70789,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title15",
       "art-12-7",
       "Artículo 12. Orden de preferencia entre diferentes usos"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "monachil": [
@@ -70415,6 +70817,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title18",
       "art-48-4",
       "Artículo 48. Principales determinaciones de los program"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mojon": [
@@ -70485,6 +70893,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title15",
       "art-20-11",
       "Artículo 20. Sistema Turia."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "motilla": [
@@ -70499,6 +70913,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "motilleja": [
@@ -70607,6 +71027,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title18",
       "art-42-7",
       "Artículo 42. Directrices de las actuaciones de depuraci"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "moratilla": [
@@ -71847,6 +72273,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-92",
       "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mojonera": [
@@ -71855,6 +72287,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "montesusin": [
@@ -71939,6 +72377,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-89",
       "Artículo 89. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-74",
+      "Artículo 74. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-82",
+      "Artículo 82. Liquidación definitiva."
     ]
   ],
   "mondas": [
@@ -72101,6 +72551,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "molis": [
@@ -72373,6 +72829,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Título de Graduado o Graduada en Diseño y e"
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "mollina": [
@@ -72381,6 +72843,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-22",
       "Artículo 22. El Centro Eurolatinoamericano de Juventud."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "moldeado": [
@@ -72673,6 +73141,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-418",
       "Artículo 418. Exclusión de algunos riesgos."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-1",
+      "Artículo 1. Riesgos cubiertos."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "motivaren": [
@@ -72936,6 +73416,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2008-15366",
+      "title1",
+      "art-7",
+      "Artículo 7. Departamento de Seguridad."
+    ],
+    [
+      "BOE-A-2004-12996",
       "title1",
       "art-7",
       "Artículo 7. Departamento de Seguridad."
@@ -73577,6 +74063,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mondragon": [
@@ -73585,6 +74077,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "moguer": [
@@ -73593,6 +74091,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mol": [
@@ -73781,6 +74285,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-9",
+      "Artículo 9. Cláusulas y prácticas abusivas."
     ]
   ],
   "modelista": [
@@ -73813,6 +74323,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-106",
       "Artículo 106. Resoluciones y pago."
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "monoclonales": [
@@ -73931,6 +74453,350 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones empresariales."
+    ]
+  ],
+  "mojacar": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "molinicos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "montmelo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "molledo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "morcin": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "montorn": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "molvizar": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "montehermoso": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "moraleja": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "montemayor": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "montalt": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "montejo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mon": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "montblanc": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "monjos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "molares": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "montbui": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mondariz": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mogan": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "morella": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "monovar": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "monfero": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mont": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "monterrei": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "morata": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "montellano": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "monreal": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mocejon": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "moclinejo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "montgat": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "moralzarzal": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "moya": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "montgri": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "moana": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "montu": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "monzon": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "montcada": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "montejicar": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "monturque": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mollerussa": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "molins": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mogoda": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

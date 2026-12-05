@@ -4289,6 +4289,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-22",
       "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-6",
+      "Artículo 6. Ramos de seguro."
     ]
   ],
   "hundido": [
@@ -9057,6 +9063,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "humeral": [
@@ -11045,6 +11057,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-18",
       "Artículo 18. Personal militar que participe en operacio"
+    ],
+    [
+      "BOE-A-2004-19120",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "huelgas": [
@@ -11197,6 +11215,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-6",
+      "Artículo 6. Daños excluidos."
     ]
   ],
   "humanitarias": [
@@ -12791,6 +12815,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "humedales": [
@@ -13593,6 +13623,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-25",
       "Artículo 25. Determinación del beneficiario."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
     ]
   ],
   "humanizacion": [
@@ -14371,6 +14413,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-21",
       "Artículo 21. Determinación del beneficiario."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
     ]
   ],
   "huerfanas": [
@@ -15311,6 +15359,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "huella": [
@@ -15949,6 +16003,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "hurones": [
@@ -16491,6 +16551,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-65",
       "Artículo 65. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "huso": [
@@ -16671,6 +16737,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title3",
+      "art-7",
+      "Artículo 7. Comunicación al Ministerio de Agricultura, "
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los particulares."
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title3",
+      "art-7",
+      "Artículo 7. Comunicación al Ministerio de Agricultura, "
     ]
   ],
   "huellas": [
@@ -16939,6 +17029,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-15",
       "Artículo 15. Derivados cárnicos no sometidos a tratamie"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "huanglongbing": [
@@ -17043,6 +17139,62 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado común."
+    ]
+  ],
+  "huerva": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "huarte": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "humosa": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "huevar": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "humilladero": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "huetor": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "humanes": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

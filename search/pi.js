@@ -3811,6 +3811,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-52",
       "Artículo 52. Valoración de las inversiones de las provi"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-32",
+      "Artículo 32. Normas generales de liquidación."
     ]
   ],
   "pignorar": [
@@ -4667,6 +4673,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-7",
+      "Artículo 7. Secciones de la Academia."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title5",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "pinturas": [
@@ -5451,6 +5475,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-124",
       "Artículo 124. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "pirateria": [
@@ -5977,6 +6007,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-64",
       "Artículo 64. Votaciones."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title6",
+      "art-38",
+      "Artículo 38. Transmisión parcial."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-47",
+      "Artículo 47. Solicitud y procedimiento."
     ]
   ],
   "pidieren": [
@@ -6525,6 +6567,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-2",
       "Artículo 2. Emblema."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "piezometros": [
@@ -6757,6 +6805,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-97",
       "Artículo 97. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-90",
+      "Artículo 90. Otras subvenciones a las Entidades locales"
     ]
   ],
   "piscinas": [
@@ -8829,6 +8883,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-15",
+      "Artículo 15. Información a la Comisión Europea."
     ]
   ],
   "pilas": [
@@ -9215,6 +9281,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-17",
       "Artículo 17. Planes y programas relacionados con el med"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "pidan": [
@@ -9415,6 +9487,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-41",
       "Artículo 41. Votaciones."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title5",
+      "art-34",
+      "Artículo 34. Votación."
     ]
   ],
   "pide": [
@@ -9907,6 +9985,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-segundo-objeto",
       "Artículo segundo. Objeto."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-34",
+      "Artículo 34. Procedimiento de liquidación."
     ]
   ],
   "pidiere": [
@@ -10811,6 +10895,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "pirotecnia": [
@@ -11053,6 +11143,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-168",
       "Artículo 168. Inspección."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General de Política Energética y"
     ]
   ],
   "pistas": [
@@ -12421,6 +12517,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
     ]
   ],
   "picadas": [
@@ -12829,6 +12931,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-6",
       "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "piratas": [
@@ -12881,6 +12989,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "pilotes": [
@@ -13989,6 +14103,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "pinedo": [
@@ -14035,6 +14155,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "pirotecnica": [
@@ -14135,6 +14261,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title15",
       "art-14-4",
       "Artículo 14. Otras reservas."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "piezometrico": [
@@ -14269,6 +14401,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "pinatar": [
@@ -14283,6 +14421,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "piezometricos": [
@@ -14395,6 +14539,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "piezometro": [
@@ -14543,6 +14693,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "piezometrica": [
@@ -15579,6 +15735,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-23",
       "Artículo 23. Bajas."
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificaciones de la cobertura durante la v"
     ]
   ],
   "piadosas": [
@@ -15825,6 +15987,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "piernas": [
@@ -17163,6 +17331,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "pinar": [
@@ -17183,6 +17357,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-10",
       "Artículo 10. Beneficios fiscales para la isla de El Hie"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "piperita": [
@@ -17545,6 +17725,62 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ]
+  ],
+  "pielagos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "pitillas": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "pinseque": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "pinor": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "pineda": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "piera": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "pinuecar": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

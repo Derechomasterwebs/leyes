@@ -31489,6 +31489,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "ter": [
@@ -34911,6 +34917,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-11",
       "Artículo 11. Crioconservación de gametos y preembriones"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Política de la Pequeñ"
     ]
   ],
   "tendones": [
@@ -42295,6 +42307,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Formación de los funcionarios."
+    ],
+    [
+      "BOE-A-2004-2651",
+      "title1",
+      "art-2",
+      "Artículo 2. Equivalencia."
     ]
   ],
   "tematicamente": [
@@ -42581,6 +42599,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "tercio": [
@@ -44911,6 +44935,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "tenido": [
@@ -53723,6 +53753,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-8",
       "Artículo 8. Características de las pruebas selectivas."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-16",
+      "Artículo 16. Clasificación de productos y posibilidad d"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title6",
+      "art-41",
+      "Artículo 41. Procedimiento de inscripción."
     ]
   ],
   "testigo": [
@@ -57987,6 +58035,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-42",
+      "Artículo 42. Comunicaciones telefónicas."
     ]
   ],
   "terminando": [
@@ -63725,6 +63779,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "articulo-decimoctavo-definicion-de-operador-principal",
       "Artículo decimoctavo. Definición de operador principal."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tenerse": [
@@ -65087,6 +65147,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-9",
       "Artículo 9. Estructura y contenido de las cartas de ser"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Política de la Pequeñ"
+    ],
+    [
+      "BOE-A-2004-2591",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguridad y accesos."
     ]
   ],
   "telematicamente": [
@@ -65895,6 +65967,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tendranla": [
@@ -71419,6 +71497,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-7",
       "Artículo 7. Riesgos extraordinarios."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-1",
+      "Artículo 1. Riesgos cubiertos."
     ]
   ],
   "terminadas": [
@@ -73827,6 +73911,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General de Política Energética y"
     ]
   ],
   "terapeuticas": [
@@ -74661,6 +74751,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-9",
       "Artículo 9. Pequeños agricultores."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Comercio Exterior."
     ]
   ],
   "tema": [
@@ -75907,6 +76003,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "articulo-trigesimo-tercero-modificacion-de-la-ley-1-2005-de-",
       "Artículo trigésimo tercero. Modificación de la Ley 1/20"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores límite de emisión y Plan nacional d"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-6",
+      "Artículo 6. Excepciones para valores límite de emisión "
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-8",
+      "Artículo 8. Instalaciones equipadas con caldera mixta."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-10",
+      "Artículo 10. Valores límite de emisión en caso de modif"
     ]
   ],
   "termico": [
@@ -76593,6 +76725,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
       "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tesorero": [
@@ -77237,6 +77381,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-34",
       "Artículo 34. Otros cargos de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-20",
+      "Artículo 20. Mesa de la Academia."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-24",
+      "Artículo 24. Vicedirector-Tesorero."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "terdecies": [
@@ -78329,6 +78491,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-14",
       "Artículo 14. Condiciones de conservación y transporte."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "temperatura": [
@@ -82089,6 +82257,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-56",
       "Artículo 56. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "temporero": [
@@ -82579,6 +82753,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-13",
+      "Artículo 13. Remisión de la solicitud."
     ]
   ],
   "testamentaria": [
@@ -84309,6 +84489,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-3",
       "Artículo 3. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
     ]
   ],
   "telepresencia": [
@@ -84540,6 +84726,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-21",
+      "Artículo 21. Personal del sector público estatal someti"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-33",
+      "Artículo 33. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2004-21688",
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
@@ -85123,6 +85327,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "teatral": [
@@ -85457,6 +85667,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-15",
       "Artículo 15. Los Tenientes de Alcalde."
+    ],
+    [
+      "BOE-A-2004-5191",
+      "title2",
+      "art-2-bis",
+      "Artículo 2 bis. Retribuciones especiales por sustitucio"
     ]
   ],
   "teruel": [
@@ -85525,6 +85741,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "tendente": [
@@ -85911,6 +86133,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-11",
       "Artículo 11. Explotación de la infraestructura ferrovia"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-4",
+      "Artículo 4. Programa de reducción de emisiones en insta"
+    ],
+    [
+      "BOE-A-2004-2651",
+      "title1",
+      "art-2",
+      "Artículo 2. Equivalencia."
     ]
   ],
   "terrenales": [
@@ -86785,6 +87019,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-11",
       "Artículo 11. Principios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "teledeteccion": [
@@ -88629,6 +88869,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2004-12181",
+      "title1",
+      "art-6",
+      "Artículo 6. Control de las ayudas."
     ]
   ],
   "telegrafica": [
@@ -89323,6 +89569,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones por tratamientos terapéuticos."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-59",
+      "Artículo 59. Fundamento y ámbito de aplicación."
     ]
   ],
   "telefonico": [
@@ -93289,6 +93547,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "temer": [
@@ -94513,6 +94777,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-1",
+      "Artículo 1. Contenido de la solicitud de registro."
     ]
   ],
   "terciarios": [
@@ -95401,6 +95671,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-9",
       "Artículo 9. Estructura y contenido de las cartas de ser"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-41",
+      "Artículo 41. Comunicaciones con el juez, el Ministerio "
     ]
   ],
   "telegestion": [
@@ -96517,6 +96793,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Desarrollo Industrial"
     ]
   ],
   "tejas": [
@@ -97167,6 +97449,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones por tratamientos terapéuticos."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-27",
+      "Artículo 27. Internamiento terapéutico."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-50",
+      "Artículo 50. Salidas y permisos de menores en internami"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-59",
+      "Artículo 59. Fundamento y ámbito de aplicación."
     ]
   ],
   "teorias": [
@@ -98057,6 +98369,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-28",
       "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "termia": [
@@ -101877,6 +102195,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Ayudas excepcionales por daños materiales."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "terminantemente": [
@@ -102473,6 +102797,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-22-1999-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 22/1999, de 7 de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación del Plan técnico nacional de la "
     ]
   ],
   "telemandos": [
@@ -102571,6 +102907,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "temporanea": [
@@ -102593,6 +102935,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "tecnicidad": [
@@ -103273,6 +103621,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-8",
       "Artículo 8. Retribuciones."
+    ],
+    [
+      "BOE-A-2004-12010",
+      "title2",
+      "art-4",
+      "Artículo 4. Nueva cuantía del salario mínimo interprofe"
     ]
   ],
   "territorializaran": [
@@ -105177,6 +105531,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-16",
       "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "tejuelo": [
@@ -105673,6 +106033,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-42",
       "Artículo 42. Informe anual."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-66",
+      "Artículo 66. Ampliación de prestaciones."
     ]
   ],
   "teschen": [
@@ -105769,6 +106135,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-84",
       "Artículo 84. Disposición por la Administración del domi"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-6",
+      "Artículo 6. Ramos de seguro."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-1",
+      "Artículo 1. Riesgos cubiertos."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tetraplejias": [
@@ -106055,6 +106439,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del límite de altura de sobrev"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "telefo": [
@@ -106341,6 +106731,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "telegrafia": [
@@ -106643,6 +107039,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "teratogenicidad": [
@@ -106723,6 +107125,70 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-11",
       "Artículo 11. Métodos de ensayo."
+    ]
+  ],
+  "testosterona": [
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones por tratamientos terapéuticos."
+    ]
+  ],
+  "tei": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "teror": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "terradillos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "teulada": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "tejeda": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "tegueste": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "teguise": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

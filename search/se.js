@@ -6591,6 +6591,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-15",
       "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-5",
+      "Artículo 5. Seguimiento de los buques que penetren en l"
     ]
   ],
   "sector": [
@@ -37489,6 +37495,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-80",
+      "Artículo 80. Medidas de intervención."
     ]
   ],
   "separar": [
@@ -56063,6 +56075,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Libertad de horarios."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "semestral": [
@@ -57435,6 +57453,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Pequeños agricultores."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-1",
+      "Artículo 1. Contenido de la solicitud de registro."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimientos relativos al mal funcionamie"
     ]
   ],
   "sesgos": [
@@ -59277,6 +59307,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-53",
+      "Artículo 53. Trabajo."
     ]
   ],
   "senalar": [
@@ -62095,6 +62131,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-11",
       "Artículo 11. Daños sufridos accidentalmente por los con"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-70",
+      "Artículo 70. Necesidad de procedimientos sancionadores."
     ]
   ],
   "secreto": [
@@ -63359,6 +63401,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-17",
       "Artículo 17. Funcionamiento de la Comisión de seguridad"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "secretos": [
@@ -64201,6 +64249,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-33",
       "Artículo 33. Acceso de los miembros de la Comisión al s"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-15",
+      "Artículo 15. Dirección efectiva de las entidades asegur"
     ]
   ],
   "setecientos": [
@@ -65875,6 +65929,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-51",
       "Artículo 51. Competencia disciplinaria."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title5",
+      "art-34",
+      "Artículo 34. Votación."
     ]
   ],
   "senale": [
@@ -74193,6 +74253,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Secretaría de las Subcomisiones."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Comercio Exterior."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-11",
+      "Artículo 11. Secretaría General Técnica."
     ]
   ],
   "selectivas": [
@@ -77615,6 +77687,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-7",
       "Artículo 7. Sistemas selectivos."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-19",
+      "Artículo 19. Convivencia con otra persona, familia o gr"
     ]
   ],
   "serle": [
@@ -78481,6 +78559,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-82",
       "Artículo 82. Requisitos para la obtención de la habilit"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-78",
+      "Artículo 78. Ordenación y supervisión de entidades aseg"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-32",
+      "Artículo 32. Trámites después del ingreso."
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title4",
+      "art-15",
+      "Artículo 15. Recursos económicos."
     ]
   ],
   "seleccionan": [
@@ -79825,6 +79921,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-24",
+      "Artículo 24. Transformación, fusión, escisión y agrupac"
     ]
   ],
   "separase": [
@@ -79985,6 +80087,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-24",
+      "Artículo 24. Transformación, fusión, escisión y agrupac"
     ]
   ],
   "servido": [
@@ -80815,6 +80923,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-63",
+      "Artículo 63. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "sextuplo": [
@@ -81053,6 +81173,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "senalizadas": [
@@ -89579,6 +89705,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios finales."
+    ],
+    [
+      "BOE-A-2004-3277",
+      "title2",
+      "art-6",
+      "Artículo 6. Trabajadores destinados al enclave."
     ]
   ],
   "sensibilidad": [
@@ -91279,6 +91411,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-72",
       "Artículo 72. Conservación de eficacia de la licencia de"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-47",
+      "Artículo 47. Solicitud y procedimiento."
     ]
   ],
   "secundario": [
@@ -93219,6 +93357,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-23",
       "Artículo 23. El Presidente."
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-7",
+      "Artículo 7. Interés de demora."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la concesión de microcréditos p"
     ]
   ],
   "sensibles": [
@@ -97971,6 +98127,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-19",
       "Artículo 19. Régimen de personal."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-19",
+      "Artículo 19. Convivencia con otra persona, familia o gr"
     ]
   ],
   "seguidos": [
@@ -100851,6 +101013,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "servirles": [
@@ -104117,6 +104285,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "sensoriales": [
@@ -105687,6 +105861,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-5",
       "Artículo 5. Devoluciones."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-97",
+      "Artículo 97. Aplicación de la garantía de financiación "
     ]
   ],
   "septimo": [
@@ -106699,6 +106885,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Medidas para facilitar la ejecución del Re"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "sellada": [
@@ -107187,6 +107379,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-1",
+      "Artículo 1. Riesgos cubiertos."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "semanalmente": [
@@ -107679,6 +107883,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-39",
       "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2004-5191",
+      "title2",
+      "art-2",
+      "Artículo 2. Retribuciones especiales por sustituciones "
     ]
   ],
   "servidos": [
@@ -109015,6 +109231,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2004-5191",
+      "title3",
+      "art-4",
+      "Artículo 4. Programas de actuación por objetivos y comi"
     ]
   ],
   "senalizados": [
@@ -110175,6 +110397,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-36",
       "Artículo 36. Comisión de Transparencia y Buen Gobierno."
+    ],
+    [
+      "BOE-A-2004-21762",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
+      "Artículo único. Modificación de la Ley Orgánica 3/1980,"
     ]
   ],
   "severidad": [
@@ -113725,6 +113953,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sepa": [
@@ -115273,6 +115507,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "semestres": [
@@ -115317,6 +115557,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-8",
       "Artículo 8. Retribuciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-45",
+      "Artículo 45. Permisos de salida ordinarios."
     ]
   ],
   "seglares": [
@@ -115793,6 +116039,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-9",
       "Artículo 9. Gestión de aceites usados mediante regenera"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "seco": [
@@ -116715,6 +116967,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-6-8",
       "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-2004-12898",
+      "title1",
+      "art-1",
+      "Artículo 1. Criterios para la adaptación de los reglame"
     ]
   ],
   "sentenciar": [
@@ -116971,6 +117229,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-13",
+      "Artículo 13. Informes durante la ejecución."
     ]
   ],
   "serias": [
@@ -117033,6 +117297,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Precio equitativo."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-4",
+      "Artículo 4. Programa de reducción de emisiones en insta"
     ]
   ],
   "sentenciador": [
@@ -120791,6 +121061,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-1",
+      "Artículo 1. Contenido de la solicitud de registro."
     ]
   ],
   "seriacion": [
@@ -121693,6 +121969,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-28",
       "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "senas": [
@@ -122955,6 +123237,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-6",
       "Artículo 6. Apoyo a la producción de electricidad a par"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "senalaba": [
@@ -124087,6 +124375,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-61",
       "Artículo 61. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-61",
+      "Artículo 61. Pago fraccionado del Impuesto sobre Socied"
     ]
   ],
   "segrega": [
@@ -124907,6 +125201,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-28",
       "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "semaforico": [
@@ -125279,6 +125579,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "serch": [
@@ -125541,6 +125847,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "seu": [
@@ -125549,6 +125861,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "senalizaciones": [
@@ -126041,6 +126359,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-11",
       "Artículo 11. Crioconservación de gametos y preembriones"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
     ]
   ],
   "senalizarse": [
@@ -127349,6 +127673,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "semirrefinados": [
@@ -127817,6 +128147,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title15",
       "art-19-11",
       "Artículo 19. Sistema Palancia-Los Valles."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "sellent": [
@@ -131181,6 +131517,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-51",
       "Artículo 51. Sustitución de las medidas."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-25",
+      "Artículo 25. Internamiento en régimen semiabierto."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-45",
+      "Artículo 45. Permisos de salida ordinarios."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-46",
+      "Artículo 46. Salidas de fin de semana."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-48",
+      "Artículo 48. Salidas programadas."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-59",
+      "Artículo 59. Fundamento y ámbito de aplicación."
     ]
   ],
   "sec": [
@@ -132823,6 +133189,94 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "sesrovires": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "serranillos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "servera": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "selaya": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sentmenat": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "setenil": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "servan": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "sencelles": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "segur": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "serna": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "segurilla": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

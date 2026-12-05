@@ -15245,6 +15245,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title4",
+      "art-21",
+      "Artículo 21. Variaciones del presupuesto."
     ]
   ],
   "afiliado": [
@@ -15821,6 +15827,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-49",
+      "Artículo 49. Entidades aseguradoras autorizadas."
     ]
   ],
   "afirmativo": [
@@ -17677,6 +17689,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-25",
       "Artículo 25. El Secretario."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-97",
+      "Artículo 97. Aplicación de la garantía de financiación "
     ]
   ],
   "afectaran": [
@@ -23573,6 +23591,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
       "Artículo vigésimo segundo. Creación del Mercado Ibérico"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "afianzar": [
@@ -24319,6 +24343,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-54",
       "Artículo 54. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Comercio e Inversiones"
     ]
   ],
   "aflore": [
@@ -24649,6 +24679,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-27",
       "Artículo 27. Otras prácticas engañosas."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-1",
+      "Artículo 1. Contenido de la solicitud de registro."
     ]
   ],
   "afirmativa": [

@@ -3651,6 +3651,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-44",
       "Artículo 44. Aprobación de la liquidación."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-28",
+      "Artículo 28. Liquidación de entidades aseguradoras."
     ]
   ],
   "ultimada": [
@@ -6187,6 +6193,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-3",
       "Artículo 3. Sujetos."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ultimados": [
@@ -6475,6 +6487,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-80",
+      "Artículo 80. Medidas de intervención."
     ]
   ],
   "ultraperiferica": [
@@ -7949,6 +7967,14 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "ulea": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

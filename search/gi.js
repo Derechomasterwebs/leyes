@@ -447,6 +447,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-11",
       "Artículo 11. Accesibilidad en los itinerarios peatonale"
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-6",
+      "Artículo 6. Límites de cobertura."
     ]
   ],
   "girar": [
@@ -691,6 +697,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title7",
       "art-32",
       "Artículo 32. Medidas para evitar la contaminación puntu"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gitana": [
@@ -1693,6 +1705,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-7",
+      "Artículo 7. Coordinación internacional."
     ]
   ],
   "ginecologicas": [
@@ -1945,6 +1963,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "giran": [
@@ -2191,6 +2215,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-28",
       "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "gibraltar": [
@@ -2843,6 +2873,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "girados": [
@@ -2895,6 +2931,38 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-5",
       "Artículo 5. Vocales."
+    ]
+  ],
+  "gibraleon": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "gironella": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "gines": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "gilena": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

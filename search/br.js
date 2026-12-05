@@ -4595,6 +4595,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
       "Artículo vigésimo quinto. Fondo para la financiación de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-75",
+      "Artículo 75. Participación de los municipios en los tri"
     ]
   ],
   "bruta": [
@@ -5293,6 +5299,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-73",
       "Artículo 73. Tasas y precios públicos por servicios pre"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title2",
+      "art-18",
+      "Artículo 18. Agencia Estatal de Administración Tributar"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal laboral del sector público estata"
     ]
   ],
   "brinda": [
@@ -6075,6 +6093,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title10",
       "art-109",
       "Artículo 109. Exenciones."
+    ],
+    [
+      "BOE-A-2004-2591",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos básicos comunes y especificaciones té"
     ]
   ],
   "brea": [
@@ -6089,6 +6113,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "brigadistas": [
@@ -6257,6 +6287,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-92",
       "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "brusco": [
@@ -6837,6 +6873,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-212",
       "Artículo 212. Situaciones adversas excepcionales y cont"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bruscamente": [
@@ -7339,6 +7381,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-16",
       "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "brasas": [
@@ -7655,6 +7703,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Denominación, naturaleza jurídica y sede."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "brindando": [
@@ -7785,6 +7839,54 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-10",
       "Artículo 10. Tratamiento de datos de carácter personal."
+    ]
+  ],
+  "brenes": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "brollon": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "brunete": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "brazatortas": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "braojos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "briviesca": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

@@ -11943,6 +11943,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title10",
       "art-62",
       "Artículo 62. Disolución del colegio."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-36",
+      "Artículo 36. Junta general de acreedores."
     ]
   ],
   "volviendo": [
@@ -12251,6 +12257,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-104",
       "Artículo 104. Prescripción."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-84",
+      "Artículo 84. Prescripción de faltas y sanciones."
     ]
   ],
   "votado": [
@@ -12871,6 +12883,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-43",
       "Artículo 43. Procedimiento de votación."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-24",
+      "Artículo 24. Transformación, fusión, escisión y agrupac"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-42",
+      "Artículo 42. Responsabilidad de los que ejercen cargos "
     ]
   ],
   "vote": [
@@ -15429,6 +15453,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-1",
+      "Artículo 1. Riesgos cubiertos."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "voluntariedad": [
@@ -15921,6 +15957,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
       "Artículo segundo. Modificación de los tipos impositivos"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-65",
+      "Artículo 65. Actualización de los tipos impositivos esp"
     ]
   ],
   "volvera": [
@@ -16235,6 +16277,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-18",
       "Artículo 18. Prescripción de las faltas y cómputo de pl"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-45",
+      "Artículo 45. Prescripción de infracciones y sanciones."
     ]
   ],
   "voluntarios": [
@@ -17735,6 +17783,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-30",
       "Artículo 30. Los tribunales económico-administrativos r"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los Académicos de Número."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-17",
+      "Artículo 17. Secciones."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title5",
+      "art-37",
+      "Artículo 37. Consecuencias de la falta de asistencia a "
     ]
   ],
   "votarse": [
@@ -18365,6 +18431,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-41",
       "Artículo 41. Mesa electoral."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-36",
+      "Artículo 36. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "volantes": [
@@ -18605,6 +18683,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-26",
       "Artículo 26. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "volumenes": [
@@ -19947,6 +20031,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
       "Artículo segundo. Modificación de los tipos impositivos"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-65",
+      "Artículo 65. Actualización de los tipos impositivos esp"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vocalia": [
@@ -20531,6 +20627,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-14",
       "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2004-2224",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "voluminosos": [
@@ -21029,6 +21131,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title3",
+      "art-17",
+      "Artículo 17. Niveles de emisión."
     ]
   ],
   "vota": [
@@ -21731,6 +21839,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. No tributación en el Impuesto sobre la Rent"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "volcanico": [
@@ -22381,6 +22495,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-33",
       "Artículo 33. Devolución del saludo a la voz y al cañón."
+    ]
+  ],
+  "voltreg": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

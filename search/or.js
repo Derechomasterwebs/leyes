@@ -15219,6 +15219,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-34",
+      "Artículo 34. Internamiento de madres con hijos menores."
     ]
   ],
   "organizativos": [
@@ -22219,6 +22225,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-12",
       "Artículo 12. El Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2004-2651",
+      "title1",
+      "art-2",
+      "Artículo 2. Equivalencia."
     ]
   ],
   "orientara": [
@@ -24421,6 +24433,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-3",
       "Artículo 3. Contenido del CTE."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencia funcional."
     ]
   ],
   "ordenados": [
@@ -24915,6 +24933,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-19",
       "Artículo 19. Condiciones."
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title2",
+      "art-3",
+      "Artículo 3. Convocatorias ordinarias con reserva de pla"
     ]
   ],
   "orientadores": [
@@ -29739,6 +29763,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-14",
       "Artículo 14. Alcalde."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-24",
+      "Artículo 24. Vicedirector-Tesorero."
     ]
   ],
   "ordenado": [
@@ -34335,6 +34365,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-17",
+      "Artículo 17. Infracción tributaria por incumplir obliga"
     ]
   ],
   "organizados": [
@@ -35953,6 +35989,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-13",
       "Artículo 13. Adopción de medidas."
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title5",
+      "art-12",
+      "Artículo 12. Colaboración y cooperación con otras entid"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Política de la Pequeñ"
     ]
   ],
   "ordinariamente": [
@@ -36673,6 +36727,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-61",
       "Artículo 61. Recurso de alzada ordinario, recurso extra"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-44",
+      "Artículo 44. Medidas inherentes a la imposición de sanc"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-31",
+      "Artículo 31. Ingreso en el centro."
     ]
   ],
   "origino": [
@@ -37589,6 +37655,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo décimo. Modificación del primer párrafo del ar"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-48",
+      "Artículo 48. Salidas programadas."
+    ],
+    [
+      "BOE-A-2004-12996",
+      "title1",
+      "art-4",
+      "Artículo 4. Departamentos."
     ]
   ],
   "organicas": [
@@ -38431,6 +38509,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-65",
       "Artículo 65. Redistribución de efectivos."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2004-12996",
+      "title1",
+      "art-11",
+      "Artículo 11. Unidades orgánicas."
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title3",
+      "art-8",
+      "Artículo 8. Estructura orgánica."
     ]
   ],
   "organicamente": [
@@ -40357,6 +40453,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-11",
       "Artículo 11. Organización básica."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-12",
+      "Artículo 12. Información."
     ]
   ],
   "originaria": [
@@ -41115,6 +41217,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-45-bis",
       "Artículo 45 bis. Medidas para aplicar el planteamiento "
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title5",
+      "art-20",
+      "Artículo 20. Naturaleza jurídica de los derechos de emi"
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-47",
+      "Artículo 47. Solicitud y procedimiento."
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title4",
+      "art-13",
+      "Artículo 13. Régimen patrimonial."
     ]
   ],
   "organizativa": [
@@ -42499,6 +42625,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-40",
       "Artículo 40. Ensayos clínicos con medicamentos de uso v"
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title3",
+      "art-7",
+      "Artículo 7. El Director del Museo Nacional del Prado."
     ]
   ],
   "orientar": [
@@ -43362,6 +43494,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
     ],
     [
       "BOE-A-2005-654",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-19",
+      "Artículo 19. Convivencia con otra persona, familia o gr"
+    ],
+    [
+      "BOE-A-2004-2224",
       "title1",
       "art-2",
       "Artículo 2. Funciones."
@@ -47641,6 +47785,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Cumplimiento alternativo de la obligación d"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-11",
+      "Artículo 11. Secretaría General Técnica."
     ]
   ],
   "ordenadores": [
@@ -47853,6 +48003,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-4",
+      "Artículo 4. Pólizas con recargo obligatorio a favor del"
     ]
   ],
   "originar": [
@@ -48350,6 +48506,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2004-21688",
       "title3",
       "art-25",
       "Artículo 25. Retribuciones de los funcionarios del Esta"
@@ -50085,6 +50247,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-14",
       "Artículo 14. Cómputo de los ingresos."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-65",
+      "Artículo 65. Ámbito de cobertura y prestaciones."
+    ],
+    [
+      "BOE-A-2004-12010",
+      "title1",
+      "art-1",
+      "Artículo 1. Desvinculación del salario mínimo interprof"
     ]
   ],
   "ordene": [
@@ -51457,6 +51643,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-57",
       "Artículo 57. Ejecución del presupuesto."
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
     ]
   ],
   "ordenandose": [
@@ -52047,6 +52239,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-52",
       "Artículo 52. Envío del expediente administrativo objeto"
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
     ]
   ],
   "ordenaran": [
@@ -53283,6 +53481,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de control especial."
     ]
   ],
   "originan": [
@@ -55955,6 +56159,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-15",
       "Artículo 15. Presiones sobre las masas de agua superfic"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la incidencia de la llevanza in"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo de la incidencia de la utilización"
     ]
   ],
   "originadas": [
@@ -56740,6 +56956,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2004-21688",
       "title4",
       "art-42",
       "Artículo 42. Limitación del importe de la revalorizació"
@@ -59775,6 +60009,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
     ]
   ],
   "orense": [
@@ -59839,6 +60079,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Separación de juzgados de primera instancia"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "orales": [
@@ -60811,6 +61057,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-29",
       "Artículo 29. Contenido del pliego de cargos y proposici"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-3",
+      "Artículo 3. Modo de llevar a cabo la detención del meno"
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro general de explotaciones ganaderas"
     ]
   ],
   "originaran": [
@@ -61182,6 +61440,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2004-21688",
       "title3",
       "art-26",
       "Artículo 26. Retribuciones del personal de las Fuerzas "
@@ -63197,6 +63467,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-9",
       "Artículo 9. Estructura del Plan Cartográfico Nacional."
+    ],
+    [
+      "BOE-A-2004-5191",
+      "title3",
+      "art-4",
+      "Artículo 4. Programas de actuación por objetivos y comi"
     ]
   ],
   "ortogonal": [
@@ -63329,6 +63605,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas para prevenir o limitar las entrada"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "originalmente": [
@@ -63855,6 +64137,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-85-bis",
       "Artículo 85 bis. Sistemas de información para apoyo a l"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Comercio e Inversiones"
     ]
   ],
   "ortopedica": [
@@ -64524,6 +64812,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
     ],
     [
       "BOE-A-2008-6244",
+      "title3",
+      "art-8",
+      "Artículo 8. Colaboración financiera."
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title3",
+      "art-8",
+      "Artículo 8. Colaboración financiera."
+    ],
+    [
+      "BOE-A-2004-5823",
       "title3",
       "art-8",
       "Artículo 8. Colaboración financiera."
@@ -65973,6 +66273,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ortedo": [
@@ -66223,6 +66529,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría de Estado de Telecomunicaciones "
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Telecomunicaciones y T"
     ]
   ],
   "orbitales": [
@@ -66573,6 +66891,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "orina": [
@@ -66981,6 +67305,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos, fines y funciones."
     ]
   ],
   "ordenarte": [
@@ -67387,6 +67717,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos, fines y funciones."
     ]
   ],
   "ordenarlo": [
@@ -67605,6 +67947,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "orbigo": [
@@ -67619,6 +67967,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title15",
       "art-14-4",
       "Artículo 14. Otras reservas."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ordas": [
@@ -67647,6 +68001,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-15",
       "Artículo 15. Exención del canon de regulación y de la t"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "oropesa": [
@@ -67661,6 +68021,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title15",
       "art-18-11",
       "Artículo 18. Sistema Mijares-Plana de Castellón."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "orgegia": [
@@ -68495,6 +68861,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen de protección preventiva."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ordenarles": [
@@ -68823,6 +69195,78 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "orisoain": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "orusco": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "orio": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "orce": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ortuella": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ordizia": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "orgiva": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ormaiztegi": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "orgaz": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

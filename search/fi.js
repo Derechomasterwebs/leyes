@@ -45583,6 +45583,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones de referencia de los tipos de m"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de control especial."
     ]
   ],
   "fiel": [
@@ -48813,6 +48819,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Contenedores fabricados en otros Estados mi"
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title5",
+      "art-21",
+      "Artículo 21. Transmisión de los derechos de emisión."
     ]
   ],
   "firmado": [
@@ -53067,6 +53079,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-15",
       "Artículo 15. Descansos, vacaciones, fiestas y permisos."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-39",
+      "Artículo 39. Asistencia religiosa."
     ]
   ],
   "fijen": [
@@ -56757,6 +56775,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-77",
       "Artículo 77. Tramitación."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-10",
+      "Artículo 10. Inspección técnica de las instalaciones."
     ]
   ],
   "finiquito": [
@@ -57034,6 +57058,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title1",
+      "art-13",
+      "Artículo 13. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2004-21688",
       "title1",
       "art-13",
       "Artículo 13. De la Seguridad Social."
@@ -58043,6 +58073,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-40",
       "Artículo 40. Solicitud de suspensión."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de cobertura de vacantes."
     ]
   ],
   "finaliza": [
@@ -58429,6 +58465,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-19120",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos temporales."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title4",
+      "art-28",
+      "Artículo 28. Tramitación conjunta en el supuesto de act"
     ]
   ],
   "fijando": [
@@ -59564,6 +59612,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2004-21688",
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
@@ -62607,6 +62661,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-duodecimo-procedimiento-de-ejecucion-de-las-garanti",
       "Artículo duodécimo. Procedimiento de ejecución de las g"
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación del plazo de pago."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-87",
+      "Artículo 87. Establecimiento de sucursales."
     ]
   ],
   "fiscalizacion": [
@@ -64071,6 +64143,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-107",
       "Artículo 107. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-99",
+      "Artículo 99. Fondos de Compensación Interterritorial."
     ]
   ],
   "financie": [
@@ -64307,6 +64385,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto de la ley y definiciones."
     ]
   ],
   "firmara": [
@@ -65403,6 +65487,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2004-2224",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "figuras": [
@@ -73199,6 +73295,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-10",
+      "Artículo 10. Cláusula de reserva de dominio."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
     ]
   ],
   "figurando": [
@@ -73725,6 +73833,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Apertura de cuenta."
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title7",
+      "art-27",
+      "Artículo 27. Entrega y cancelación de derechos de emisi"
     ]
   ],
   "fincas": [
@@ -79097,6 +79211,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-10",
       "Artículo 10. Reintegro."
+    ],
+    [
+      "BOE-A-2004-16361",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-16361",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "finca": [
@@ -81041,6 +81167,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-6",
       "Artículo 6. Coordinación."
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title3",
+      "art-6",
+      "Artículo 6. Coordinación."
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title3",
+      "art-6",
+      "Artículo 6. Coordinación."
     ]
   ],
   "fiscalmente": [
@@ -82401,6 +82539,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-12",
       "Artículo 12. Laboratorios oficiales."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de cobertura de vacantes."
     ]
   ],
   "filatelico": [
@@ -84435,6 +84579,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-20",
       "Artículo 20. Hijos que dan derecho a la prestación."
+    ],
+    [
+      "BOE-A-2004-19120",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarios."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-34",
+      "Artículo 34. Internamiento de madres con hijos menores."
     ]
   ],
   "finalizadora": [
@@ -85149,6 +85305,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-73",
       "Artículo 73. Comisiones de servicio."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuación del equipo técnico."
+    ],
+    [
+      "BOE-A-2004-5191",
+      "title2",
+      "art-2-bis",
+      "Artículo 2 bis. Retribuciones especiales por sustitucio"
+    ],
+    [
+      "BOE-A-2004-5191",
+      "title3",
+      "art-4",
+      "Artículo 4. Programas de actuación por objetivos y comi"
+    ],
+    [
+      "BOE-A-2004-5192",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de los objetivos."
+    ],
+    [
+      "BOE-A-2004-5192",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantificación y procedimiento de asignació"
     ]
   ],
   "finalizare": [
@@ -87005,6 +87197,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "filatelica": [
@@ -87331,6 +87529,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones de referencia de los tipos de m"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos de información para el transpor"
     ]
   ],
   "fideicomiso": [
@@ -87760,6 +87964,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title1",
+      "art-13",
+      "Artículo 13. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2004-21688",
       "title1",
       "art-13",
       "Artículo 13. De la Seguridad Social."
@@ -88871,6 +89081,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones del Bibliotecario y de los Deleg"
     ]
   ],
   "fiadores": [
@@ -90453,6 +90669,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-13",
       "Artículo 13. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title1",
+      "art-13",
+      "Artículo 13. De la Seguridad Social."
     ]
   ],
   "fisionables": [
@@ -91001,6 +91223,54 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Cierre de cuentas."
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos de la agrupación de instalacione"
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de la autorización."
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title3",
+      "art-11",
+      "Artículo 11. Solicitud de autorización de agrupación de"
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones del administrador fiduciario."
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title7",
+      "art-25",
+      "Artículo 25. El Registro nacional de derechos de emisió"
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title7",
+      "art-26",
+      "Artículo 26. Expedición de derechos de emisión."
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title8",
+      "art-30",
+      "Artículo 30. Sanciones."
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title8",
+      "art-31",
+      "Artículo 31. Responsabilidad del administrador fiduciar"
     ]
   ],
   "fideicomitente": [
@@ -92889,6 +93159,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Administración del Fondo para Inversiones e"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Turismo y Comercio."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Comercio e Inversiones"
     ]
   ],
   "fitosanitarias": [
@@ -93251,6 +93533,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Controles por los productores."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Comercio Exterior."
     ]
   ],
   "ficticia": [
@@ -93915,6 +94203,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "fiduciaria": [
@@ -94529,6 +94823,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "filtrantes": [
@@ -97507,6 +97807,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2004-13905",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-13905",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipologías fisiopatológicas."
     ]
   ],
   "fisiopatias": [
@@ -97591,6 +97903,38 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "fisiopatologica": [
+    [
+      "BOE-A-2004-13905",
+      "title1",
+      "art-3",
+      "Artículo 3. Número de ovocitos."
+    ]
+  ],
+  "firgas": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "figueruelas": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "fisterra": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

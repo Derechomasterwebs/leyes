@@ -21379,6 +21379,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
       "Artículo segundo. Modificación de los tipos impositivos"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-65",
+      "Artículo 65. Actualización de los tipos impositivos esp"
     ]
   ],
   "publicitarias": [
@@ -28603,6 +28609,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-45",
       "Artículo 45. Desistimiento y modificación de las oferta"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
     ]
   ],
   "puntual": [
@@ -29295,6 +29307,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-11",
       "Artículo 11. Accesibilidad en los itinerarios peatonale"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-26",
+      "Artículo 26. Censor."
     ]
   ],
   "puestas": [
@@ -30615,6 +30633,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-31",
       "Artículo 31. Modificación de las características de la "
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-19",
+      "Artículo 19. Resolución del procedimiento de concesión."
     ]
   ],
   "publicaciones": [
@@ -33923,6 +33947,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-tercero-principios-rectores-de-la-politica-espanola",
       "Artículo tercero. Principios rectores de la política es"
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "pueblo": [
@@ -35569,6 +35599,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-61",
       "Artículo 61. Recurso de alzada ordinario, recurso extra"
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title8",
+      "art-33",
+      "Artículo 33. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-27",
+      "Artículo 27. Disolución."
     ]
   ],
   "publicarlas": [
@@ -35837,6 +35879,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-6",
       "Artículo 6. Integración de la prevención de riesgos lab"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-72",
+      "Artículo 72. Inspección de Seguros."
     ]
   ],
   "publicarlo": [
@@ -37349,6 +37397,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-74",
       "Artículo 74. Expediente de revocación de la licencia."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
     ]
   ],
   "publicandolos": [
@@ -37925,6 +37979,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-25",
       "Artículo 25. Normas particulares de la zona de dominio "
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "publicitarios": [
@@ -40863,6 +40923,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-14",
       "Artículo 14. Intercambio de datos con el administrador "
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-55",
+      "Artículo 55. Medios de contención."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-60",
+      "Artículo 60. Principios de la potestad disciplinaria."
     ]
   ],
   "pudiere": [
@@ -43139,6 +43211,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividades del Instituto Nacional de Estad"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-8",
+      "Artículo 8. Académicos de Número por sección."
     ]
   ],
   "purificado": [
@@ -43597,6 +43681,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
       "Artículo tercero. Modificación del Real Decreto 1164/20"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "publiciten": [
@@ -43955,6 +44045,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento y criterios objetivos de conc"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
     ]
   ],
   "puntualmente": [
@@ -45339,6 +45435,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "pusieren": [
@@ -46017,6 +46119,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title15",
       "art-12-7",
       "Artículo 12. Orden de preferencia entre diferentes usos"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "puntuadas": [
@@ -46181,6 +46289,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "publicitarlos": [
@@ -46401,6 +46515,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-35",
       "Artículo 35. Objetivos medioambientales."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimientos relativos al mal funcionamie"
     ]
   ],
   "pubicas": [
@@ -46661,6 +46781,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "purisima": [
@@ -46695,6 +46821,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title19",
       "art-59-3",
       "Artículo 59. Organización y procedimiento para hacer ef"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "pulpa": [
@@ -46757,6 +46889,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-44",
       "Artículo 44. Valores límite de emisión."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "putrefaccion": [
@@ -47839,6 +47977,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "purse": [
@@ -47911,6 +48055,70 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ]
+  ],
+  "puigcerd": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "puigpunyent": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "purchena": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "puig": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "purullena": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "pueyo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "puntagorda": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "puntallana": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

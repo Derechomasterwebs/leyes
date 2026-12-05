@@ -65,6 +65,30 @@ window.BOE_SEARCH_SHARDS["nm"] = {
       "title16",
       "art-6-6",
       "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-6",
+      "Artículo 6. Excepciones para valores límite de emisión "
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-8",
+      "Artículo 8. Instalaciones equipadas con caldera mixta."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title3",
+      "art-16",
+      "Artículo 16. Emisiones de dióxido de azufre de la regen"
     ]
   ],
   "nmax": [

@@ -3571,6 +3571,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title8",
       "art-111",
       "Artículo 111. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title8",
+      "art-101",
+      "Artículo 101. Cotización a las Mutualidades Generales d"
     ]
   ],
   "isciii": [
@@ -4379,6 +4385,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title5",
       "art-79",
       "Artículo 79. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "isotropica": [
@@ -4865,6 +4877,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "iscar": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

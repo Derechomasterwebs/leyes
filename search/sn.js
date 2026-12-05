@@ -201,6 +201,12 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "title1",
       "art-6",
       "Artículo 6. Historia Clínica Digital."
+    ],
+    [
+      "BOE-A-2004-2591",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos básicos comunes y especificaciones té"
     ]
   ],
   "sng": [
@@ -299,6 +305,12 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "snl": [

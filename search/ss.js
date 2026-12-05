@@ -169,6 +169,12 @@ window.BOE_SEARCH_SHARDS["ss"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen de protección preventiva."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ssii": [

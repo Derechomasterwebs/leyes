@@ -235,6 +235,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title5",
       "art-15",
       "Artículo 15. Comisiones de servicio en puestos vacantes"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-3",
+      "Artículo 3. Calificación unitaria de la infracción."
     ]
   ],
   "globales": [
@@ -3109,6 +3115,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-9",
       "Artículo 9. Tramitación preferente."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "glacial": [

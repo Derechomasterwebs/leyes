@@ -12563,6 +12563,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-22",
       "Artículo 22. Información."
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title5",
+      "art-11",
+      "Artículo 11. Formación."
     ]
   ],
   "ofertadas": [
@@ -14491,6 +14497,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2",
       "Artículo 2. Marco general para la mejora de la calidad "
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-19",
+      "Artículo 19. Convivencia con otra persona, familia o gr"
     ]
   ],
   "ofensas": [
@@ -19199,6 +19211,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-1",
       "Artículo 1. Cumplimiento alternativo de la obligación d"
+    ],
+    [
+      "BOE-A-2004-12181",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas socioeconómicas y condiciones de es"
     ]
   ],
   "oficinales": [
@@ -19661,6 +19679,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-7",
       "Artículo 7. Acceso a la información contenida en el Reg"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-60",
+      "Artículo 60. Principios de la potestad disciplinaria."
     ]
   ],
   "ofertaran": [
@@ -20655,6 +20679,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación del Estatuto de los Trabajado"
+    ],
+    [
+      "BOE-A-2004-12010",
+      "title1",
+      "art-1",
+      "Artículo 1. Desvinculación del salario mínimo interprof"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ofimaticos": [
@@ -20827,6 +20863,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-8",
       "Artículo 8. Subsecretaría de Sanidad, Servicios Sociale"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-10",
+      "Artículo 10. Subsecretaría de Industria, Turismo y Come"
     ]
   ],
   "oferente": [
@@ -21817,6 +21859,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-20",
+      "Artículo 20. Prestaciones en beneficio de la comunidad."
     ]
   ],
   "ofrecerles": [
@@ -21891,6 +21939,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-33",
+      "Artículo 33. Beneficios de la liquidación."
     ]
   ],
   "ofenda": [
@@ -22419,6 +22473,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-22",
       "Artículo 22. Oficina Española de Aseguradores de Automó"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-82",
+      "Artículo 82. Tributos y afiliación obligatoria."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-85",
+      "Artículo 85. Inicio y modificación de la actividad."
     ]
   ],
   "oficiaran": [
@@ -22605,6 +22671,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-7",
       "Artículo 7. Comprobaciones e inspecciones de la Comisió"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General de Política Energética y"
     ]
   ],
   "oficiante": [
@@ -23109,6 +23181,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-36",
       "Artículo 36. Personación de la acusación particular."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-61",
+      "Artículo 61. Clasificación de las faltas disciplinarias"
     ]
   ],
   "ofensores": [

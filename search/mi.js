@@ -12619,6 +12619,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-81",
       "Artículo 81. Clases de habilitación."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Condiciones para el ejercicio de la ac"
     ]
   ],
   "mientras": [
@@ -22717,6 +22723,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-12",
       "Artículo 12. Resolución."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-15",
+      "Artículo 15. Secretaría General de Energía."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General de Política Energética y"
     ]
   ],
   "minerales": [
@@ -24919,6 +24937,54 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Cumplimiento alternativo de la obligación d"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-2004-12010",
+      "title1",
+      "art-1",
+      "Artículo 1. Desvinculación del salario mínimo interprof"
+    ],
+    [
+      "BOE-A-2004-3277",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2004-3277",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de los enclaves laborales."
+    ],
+    [
+      "BOE-A-2004-3277",
+      "title2",
+      "art-8",
+      "Artículo 8. Relaciones laborales en el enclave."
+    ],
+    [
+      "BOE-A-2004-3277",
+      "title2",
+      "art-10",
+      "Artículo 10. Otros derechos de los trabajadores y de su"
     ]
   ],
   "mineros": [
@@ -25341,6 +25407,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-37",
       "Artículo 37. Operadores exentos de constituir garantía "
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General de Política Energética y"
     ]
   ],
   "mixtos": [
@@ -27599,6 +27671,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-10",
       "Artículo 10. Colegiados ejercientes, no ejercientes y h"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-90",
+      "Artículo 90. Otras subvenciones a las Entidades locales"
     ]
   ],
   "minusvalias": [
@@ -30175,6 +30253,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-110",
       "Artículo 110. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title8",
+      "art-100",
+      "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-15",
+      "Artículo 15. Secretaría General de Energía."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General de Política Energética y"
     ]
   ],
   "minusvalia": [
@@ -30711,6 +30807,60 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-28",
       "Artículo 28. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación y principios inspirado"
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title2",
+      "art-2",
+      "Artículo 2. Reserva de plazas para personas con discapa"
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title2",
+      "art-3",
+      "Artículo 3. Convocatorias ordinarias con reserva de pla"
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title2",
+      "art-4",
+      "Artículo 4. Convocatorias en turno independiente para p"
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title2",
+      "art-5",
+      "Artículo 5. Reserva de plazas en promoción interna."
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title2",
+      "art-6",
+      "Artículo 6. Reserva de plazas en las convocatorias de p"
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title3",
+      "art-8",
+      "Artículo 8. Adaptaciones y ajustes razonables."
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title5",
+      "art-11",
+      "Artículo 11. Formación."
+    ],
+    [
+      "BOE-A-2004-3277",
+      "title2",
+      "art-6",
+      "Artículo 6. Trabajadores destinados al enclave."
     ]
   ],
   "minorias": [
@@ -31853,6 +32003,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "mineralogia": [
@@ -33617,6 +33773,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Productos de gran consumo no alimentarios."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Política Comercial."
     ]
   ],
   "milesima": [
@@ -34833,6 +34995,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-3",
+      "Artículo 3. Calificación unitaria de la infracción."
     ]
   ],
   "migracion": [
@@ -35713,6 +35881,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-2",
+      "Artículo 2. Actuación de la Policía Judicial."
     ]
   ],
   "miras": [
@@ -39097,6 +39271,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
       "Artículo vigésimo quinto. Fondo para la financiación de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title8",
+      "art-100",
+      "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2004-12010",
+      "title2",
+      "art-5",
+      "Artículo 5. Bases mínimas de cotización de los regímene"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-15",
+      "Artículo 15. Secretaría General de Energía."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General de Política Energética y"
     ]
   ],
   "minoritarios": [
@@ -39643,6 +39841,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-31",
       "Artículo 31. Modificación de las características de la "
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-8",
+      "Artículo 8. Cálculo de la base de la sanción en los sup"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-10",
+      "Artículo 10. Cálculo de la incidencia de la ocultación."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-11",
+      "Artículo 11. Cálculo de la incidencia de la llevanza in"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo de la incidencia de la utilización"
     ]
   ],
   "miradores": [
@@ -42011,6 +42233,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-57",
       "Artículo 57. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-57",
+      "Artículo 57. Coeficientes de actualización del valor de"
     ]
   ],
   "miercoles": [
@@ -42677,6 +42911,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-43",
       "Artículo 43. Precedencia de una solicitud."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-6",
+      "Artículo 6. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title6",
+      "art-41",
+      "Artículo 41. Procedimiento de inscripción."
     ]
   ],
   "minimicen": [
@@ -43777,6 +44023,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-19",
       "Artículo 19. La Junta de Gobierno del Colegio."
+    ],
+    [
+      "BOE-A-2004-19120",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarios."
     ]
   ],
   "milimetro": [
@@ -44319,6 +44571,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del departamento."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-15",
+      "Artículo 15. Secretaría General de Energía."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General de Política Energética y"
     ]
   ],
   "mino": [
@@ -44615,6 +44891,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "minusvaloren": [
@@ -44684,6 +44966,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la concesión de microcréditos p"
+    ],
+    [
+      "BOE-A-2004-21688",
       "title5",
       "art-56",
       "Artículo 56. Fondo para la concesión de microcréditos p"
@@ -44971,6 +45259,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-24",
       "Artículo 24. Criterios generales."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-97",
+      "Artículo 97. Aplicación de la garantía de financiación "
+    ],
+    [
+      "BOE-A-2004-5192",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantificación y procedimiento de asignació"
     ]
   ],
   "midad": [
@@ -47531,6 +47831,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mira": [
@@ -47789,6 +48095,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "milagros": [
@@ -48377,6 +48689,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mijas": [
@@ -48391,6 +48709,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mixomatosis": [
@@ -48405,6 +48729,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "mitira": [
@@ -49485,6 +49815,86 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "micoticas": [
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ]
+  ],
+  "migjorn": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mieres": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "miguelturra": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "miengo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mitacion": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mijaran": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "miajadas": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "minaya": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "miraflores": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

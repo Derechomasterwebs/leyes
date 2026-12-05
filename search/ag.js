@@ -3327,6 +3327,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-16",
       "Artículo 16. Convocatorias."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-46",
+      "Artículo 46. Cambio de nombre o dirección del interesad"
     ]
   ],
   "agente": [
@@ -6125,6 +6131,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-40",
       "Artículo 40. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios de graduación de las sanciones."
     ]
   ],
   "agencias": [
@@ -9159,6 +9171,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-29",
       "Artículo 29. Infraestructura de Datos Espaciales de Esp"
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación del plazo de pago."
     ]
   ],
   "agroalimentaria": [
@@ -10761,6 +10779,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-41",
       "Artículo 41. Usuarios de la información."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-75",
+      "Artículo 75. Deber de secreto profesional."
     ]
   ],
   "agroalimentario": [
@@ -21291,6 +21315,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-20",
       "Artículo 20. Definición y objeto."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Desarrollo Industrial"
     ]
   ],
   "agravamiento": [
@@ -22165,6 +22195,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-3",
       "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-20",
+      "Artículo 20. Inscripción y publicación del diseño regis"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido del escrito de oposición."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-50",
+      "Artículo 50. Inscripciones en el Registro de diseños."
     ]
   ],
   "agiles": [
@@ -27219,6 +27267,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-16",
       "Artículo 16. Tipos de operaciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-40",
+      "Artículo 40. Comunicaciones y visitas de familiares y d"
     ]
   ],
   "agotaren": [
@@ -31845,6 +31899,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios de graduación de las sanciones."
     ]
   ],
   "agotar": [
@@ -33087,6 +33147,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-10",
       "Artículo 10. Nivel de remuneración."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-65",
+      "Artículo 65. Ámbito de cobertura y prestaciones."
     ]
   ],
   "agroturismo": [
@@ -33277,6 +33343,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-12",
       "Artículo 12. Condiciones y requisitos del patrocinio pa"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
     ]
   ],
   "agraviada": [
@@ -34753,6 +34825,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-20",
       "Artículo 20. Diversificación Económica."
+    ],
+    [
+      "BOE-A-2004-14245",
+      "title1",
+      "art-7",
+      "Artículo 7. Contratos."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Comercio Exterior."
     ]
   ],
   "agrifish": [
@@ -35491,6 +35575,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Controles sobre el terreno. Selección de la"
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones por tratamientos terapéuticos."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-6",
+      "Artículo 6. Productos hormonales y sustancias betaagoni"
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones para los intercambios intracomu"
     ]
   ],
   "agricultoras": [
@@ -35767,6 +35875,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-4",
+      "Artículo 4. Pólizas con recargo obligatorio a favor del"
     ]
   ],
   "agotando": [
@@ -35885,6 +35999,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-53",
       "Artículo 53. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title5",
+      "art-53",
+      "Artículo 53. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "agotase": [
@@ -35959,6 +36079,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "agujero": [
@@ -36139,6 +36265,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-10",
       "Artículo 10. Actuaciones en relación con el coste del a"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "agujas": [
@@ -36355,6 +36487,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title15",
       "art-529-ter-3",
       "Artículo 529 tervicies. Reglas de cálculo."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "agronomicos": [
@@ -36669,6 +36807,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-110",
       "Artículo 110. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación del plazo de pago."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title8",
+      "art-100",
+      "Artículo 100. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "aglutina": [
@@ -36755,6 +36905,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-60",
       "Artículo 60. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-65",
+      "Artículo 65. Sanciones disciplinarias."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-66",
+      "Artículo 66. Sanción de separación."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-67",
+      "Artículo 67. Graduación de las sanciones"
     ]
   ],
   "agredirlos": [
@@ -37459,6 +37627,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "agarrar": [
@@ -37493,6 +37667,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-62",
+      "Artículo 62. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-63",
+      "Artículo 63. Faltas graves."
     ]
   ],
   "aglutinarse": [
@@ -37769,6 +37955,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8",
       "Artículo 8. Emplazamiento de las estaciones transmisora"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-5-2",
+      "Artículo 5. Emplazamiento de las estaciones transmisora"
     ]
   ],
   "agrios": [
@@ -37817,6 +38009,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "aguilar": [
@@ -37831,6 +38029,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "aguardarse": [
@@ -38079,6 +38283,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "aglutinara": [
@@ -39445,6 +39655,38 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ]
+  ],
+  "agulo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "agramunt": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "aguiar": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "aguadulce": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

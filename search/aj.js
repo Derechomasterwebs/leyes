@@ -11513,6 +11513,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-51",
       "Artículo 51. Inspección de las cogeneraciones."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-7",
+      "Artículo 7. Sindicato de cuotapartícipes."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ajusten": [
@@ -14081,6 +14093,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-96",
       "Artículo 96. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-36",
+      "Artículo 36. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-87",
+      "Artículo 87. Establecimiento de sucursales."
     ]
   ],
   "ajeno": [
@@ -14893,6 +14917,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-c",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-8",
+      "Artículo 8. Vínculos estrechos."
     ]
   ],
   "ajuar": [
@@ -15545,6 +15575,22 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ]
+  ],
+  "ajofrin": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ajalvir": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

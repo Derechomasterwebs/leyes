@@ -2979,6 +2979,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-137",
       "Artículo 137. Sección de centros de mantenimiento de ma"
+    ],
+    [
+      "BOE-A-2004-14245",
+      "title1",
+      "art-7",
+      "Artículo 7. Contratos."
     ]
   ],
   "hospital": [
@@ -7739,6 +7745,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-11",
       "Artículo 11. Crioconservación de gametos y preembriones"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "homologado": [
@@ -17755,6 +17767,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-15",
       "Artículo 15. De la Comisión de seguridad y salud labora"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-69",
+      "Artículo 69. Distribución de competencias."
     ]
   ],
   "hoteles": [
@@ -20373,6 +20391,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-40",
       "Artículo 40. Comités de transfusión."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-35",
+      "Artículo 35. Traslados."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-38",
+      "Artículo 38. Asistencia sanitaria."
     ]
   ],
   "honorables": [
@@ -24561,6 +24591,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-68",
       "Artículo 68. Denominaciones."
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los particulares."
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "homenaje": [
@@ -25493,6 +25541,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Comercio Exterior."
     ]
   ],
   "hospedaje": [
@@ -27013,6 +27067,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-47",
       "Artículo 47. Capacidad de infraestructura ferroviaria."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2004-12010",
+      "title2",
+      "art-5",
+      "Artículo 5. Bases mínimas de cotización de los regímene"
     ]
   ],
   "honorifica": [
@@ -27613,6 +27679,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Mesa general: composición y funciones."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Comercio Exterior."
     ]
   ],
   "honorario": [
@@ -27771,6 +27843,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-15",
       "Artículo 15. Elección."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-9",
+      "Artículo 9. Nombramiento de Académico Honorario."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title5",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "homologas": [
@@ -28799,6 +28883,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-13",
       "Artículo 13. Personal militar médico y sanitario."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-83",
+      "Artículo 83. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-84",
+      "Artículo 84. Liquidación definitiva."
     ]
   ],
   "hospederia": [
@@ -28955,6 +29057,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-33",
       "Artículo 33. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "horticultura": [
@@ -29263,6 +29371,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-16",
       "Artículo 16. Títulos honoríficos."
+    ],
+    [
+      "BOE-A-2004-19120",
+      "title1",
+      "art-9",
+      "Artículo 9. Empleos honoríficos."
     ]
   ],
   "homologo": [
@@ -29561,6 +29675,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-27",
       "Artículo 27. Destino."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "homologar": [
@@ -30221,6 +30341,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-128",
       "Artículo 128. Menciones honoríficas y títulos."
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title3",
+      "art-5",
+      "Artículo 5. El Real Patronato."
     ]
   ],
   "honorifico": [
@@ -30625,6 +30751,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-24",
       "Artículo 24. Identificación de la donación autóloga."
+    ],
+    [
+      "BOE-A-2004-21496",
+      "title1",
+      "art-6",
+      "Artículo 6. Colaboración con las autoridades nacionales"
     ]
   ],
   "homofobico": [
@@ -31465,6 +31597,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-83",
       "Artículo 83. Farmacia hospitalaria."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-56",
+      "Artículo 56. Informaciones."
     ]
   ],
   "homonimas": [
@@ -31519,6 +31657,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "homogeneamente": [
@@ -32127,6 +32271,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "hondo": [
@@ -32759,6 +32909,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "honoris": [
@@ -33317,6 +33473,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-20",
       "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-6",
+      "Artículo 6. Productos hormonales y sustancias betaagoni"
     ]
   ],
   "honorificamente": [
@@ -33489,6 +33651,54 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "hornachuelos": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "horcajo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "horche": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "horts": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "horcajuelo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "hondarribia": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

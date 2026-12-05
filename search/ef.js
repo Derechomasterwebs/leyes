@@ -12249,6 +12249,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-28",
       "Artículo 28. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-98",
+      "Artículo 98. Transferencias a Comunidades Autónomas cor"
     ]
   ],
   "efectuara": [
@@ -17843,6 +17855,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
     ]
   ],
   "efectue": [
@@ -23645,6 +23663,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2004-21496",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Procedimiento para la asistencia mutua "
     ]
   ],
   "eficientes": [
@@ -24343,6 +24367,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-2",
       "Artículo 2. Constitución, cometidos y funcionamiento de"
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title4",
+      "art-18",
+      "Artículo 18. Reserva para nuevos entrantes."
     ]
   ],
   "efectuando": [
@@ -24783,6 +24813,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-5",
       "Artículo 5. Integración de la prevención de riesgos lab"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Evaluación de la adquisición de partic"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-47",
+      "Artículo 47. Solicitud y procedimiento."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuación del equipo técnico."
     ]
   ],
   "efectuarlas": [
@@ -25377,6 +25425,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento de compensación de los ingres"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-94",
+      "Artículo 94. Retenciones a practicar a las Entidades lo"
     ]
   ],
   "efluente": [

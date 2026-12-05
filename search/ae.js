@@ -13163,6 +13163,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-14",
       "Artículo 14. Actualización del Programa Nacional de Seg"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-5-2",
+      "Artículo 5. Emplazamiento de las estaciones transmisora"
     ]
   ],
   "aeroespaciales": [
@@ -16775,6 +16781,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "aeronavegabilidad": [
@@ -19313,6 +19325,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-6",
       "Artículo 6. En relación con los riesgos extraordinarios"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-1",
+      "Artículo 1. Riesgos cubiertos."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aerotaxi": [

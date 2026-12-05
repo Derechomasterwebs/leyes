@@ -5363,6 +5363,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
       "Artículo vigésimo quinto. Fondo para la financiación de"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistemas registradores de datos de la trav"
     ]
   ],
   "llevarse": [
@@ -7799,6 +7805,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-42",
+      "Artículo 42. Comunicaciones telefónicas."
     ]
   ],
   "llevando": [
@@ -8353,6 +8365,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-26",
       "Artículo 26. Tesorero y Contador."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-24",
+      "Artículo 24. Vicedirector-Tesorero."
     ]
   ],
   "llevan": [
@@ -9875,6 +9893,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-13",
       "Artículo 13. Información a los acreedores de los Estado"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-28",
+      "Artículo 28. Liquidación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2004-5191",
+      "title4",
+      "art-5",
+      "Artículo 5. Retribuciones de magistrados suplentes y ju"
     ]
   ],
   "llegue": [
@@ -10723,6 +10753,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-18",
       "Artículo 18. Solicitudes."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Obligaciones relativas a las participa"
     ]
   ],
   "llevadas": [
@@ -12913,6 +12949,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-12",
       "Artículo 12. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones administrativas."
     ]
   ],
   "llegasen": [
@@ -14077,6 +14119,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-59",
       "Artículo 59. Garantías de idoneidad."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-21",
+      "Artículo 21. Aplazamiento de la publicación."
     ]
   ],
   "llegado": [
@@ -14805,6 +14853,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-15",
       "Artículo 15. Constitución del órgano de representación "
+    ],
+    [
+      "BOE-A-2004-3277",
+      "title2",
+      "art-5",
+      "Artículo 5. Contrato entre el centro especial de empleo"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-25-bis",
+      "Artículo 25 bis. Información a las partes interesadas."
     ]
   ],
   "llevaron": [
@@ -15481,6 +15541,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-19",
       "Artículo 19. Beneficiarios."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-21",
+      "Artículo 21. Aplazamiento de la publicación."
     ]
   ],
   "llegaren": [
@@ -16655,6 +16721,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-62",
       "Artículo 62. Buques de carga y de servicios de puerto d"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-42",
+      "Artículo 42. Comunicaciones telefónicas."
+    ],
+    [
+      "BOE-A-2004-3277",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y régimen jurídico."
     ]
   ],
   "llamamientos": [
@@ -16789,6 +16867,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2004-21221",
+      "title2",
+      "art-3",
+      "Artículo 3. Convocatorias ordinarias con reserva de pla"
     ]
   ],
   "llevados": [
@@ -17825,6 +17909,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2004-5191",
+      "title4",
+      "art-5",
+      "Artículo 5. Retribuciones de magistrados suplentes y ju"
+    ],
+    [
+      "BOE-A-2004-5191",
+      "title4",
+      "art-6",
+      "Artículo 6. Retribuciones de los fiscales sustitutos."
     ]
   ],
   "llamando": [
@@ -18975,6 +19071,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-11",
       "Artículo 11. Criterios de asignación e imputación de lo"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Obligaciones relativas a las participa"
     ]
   ],
   "llevarlos": [
@@ -20831,6 +20933,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title10",
       "art-55",
       "Artículo 55. La plataforma electrónica de gestión de RA"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de control especial."
     ]
   ],
   "llegan": [
@@ -20967,6 +21075,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-6",
       "Artículo 6. Apoyo a la producción de electricidad a par"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "lloseta": [
@@ -20975,6 +21089,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-6",
       "Artículo 6. Apoyo a la producción de electricidad a par"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "llana": [
@@ -21483,6 +21603,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "llobregat": [
@@ -21515,6 +21641,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "llanes": [
@@ -21541,6 +21673,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "llerena": [
@@ -21555,6 +21693,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-6",
       "Artículo 6. Determinación de agrupación de partidos jud"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "lliria": [
@@ -21581,6 +21725,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "lluvia": [
@@ -21823,6 +21973,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-10",
       "Artículo 10. Caracterización de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-6",
+      "Artículo 6. Daños excluidos."
     ]
   ],
   "llevandolas": [
@@ -21899,6 +22067,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "llenador": [
@@ -22611,6 +22785,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "llenables": [
@@ -22627,6 +22807,110 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-9",
       "Artículo 9. Preparación de la muestra."
+    ]
+  ],
+  "lle": [
+    [
+      "BOE-A-2004-15567",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "lli": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "llagostera": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lluis": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lloren": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "llucmajor": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lloret": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "llanera": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "llavaneres": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lloredo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "llagosta": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "llinars": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "llevarle": [
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ]
 };

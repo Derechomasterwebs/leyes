@@ -3231,6 +3231,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-13",
       "Artículo 13. Participación del Ayuntamiento de Barcelon"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title3",
+      "art-18",
+      "Artículo 18. Rendimiento de las nuevas plantas de recup"
     ]
   ],
   "optimizacion": [
@@ -10219,6 +10225,48 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-18",
+      "Artículo 18. Fondo de garantía."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-87",
+      "Artículo 87. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-91",
+      "Artículo 91. Entidades reaseguradoras domiciliadas en o"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Política de la Pequeñ"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-16",
+      "Artículo 16. Dirección General de Política Energética y"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-9",
+      "Artículo 9. Infraestructura para los sistemas de notifi"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title3",
+      "art-15",
+      "Artículo 15. Exenciones."
     ]
   ],
   "operador": [
@@ -13385,6 +13433,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "opciones": [
@@ -17749,6 +17803,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-82",
       "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-75",
+      "Artículo 75. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-79",
+      "Artículo 79. Procedimiento abreviado."
     ]
   ],
   "optara": [
@@ -17949,6 +18015,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-tercero-principios-rectores-de-la-politica-espanola",
       "Artículo tercero. Principios rectores de la política es"
+    ],
+    [
+      "BOE-A-2004-2591",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos básicos comunes y especificaciones té"
     ]
   ],
   "optar": [
@@ -21209,6 +21281,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas alternativas."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title8",
+      "art-100",
+      "Artículo 100. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "opte": [
@@ -26285,6 +26363,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-62",
       "Artículo 62. Resolución de las oposiciones."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-24",
+      "Artículo 24. Presentación y fundamento de las oposicion"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-27",
+      "Artículo 27. Traslado y contestación a las oposiciones "
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-28",
+      "Artículo 28. Examen y resolución de las oposiciones."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-29",
+      "Artículo 29. Anotación de la resolución e inscripciones"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-30",
+      "Artículo 30. Publicación de la resolución de las oposic"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-50",
+      "Artículo 50. Inscripciones en el Registro de diseños."
     ]
   ],
   "operaran": [
@@ -27267,6 +27381,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-80",
       "Artículo 80. Título habilitante necesario para solicita"
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-26",
+      "Artículo 26. Causas de la revocación y sus efectos."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-27",
+      "Artículo 27. Disolución."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-51",
+      "Artículo 51. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-80",
+      "Artículo 80. Medidas de intervención."
     ]
   ],
   "operar": [
@@ -30543,6 +30693,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-26",
+      "Artículo 26. Causas de la revocación y sus efectos."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-27",
+      "Artículo 27. Disolución."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-86",
+      "Artículo 86. Representante a efectos fiscales y en el s"
     ]
   ],
   "operarse": [
@@ -33157,6 +33331,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-19",
       "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-68",
+      "Artículo 68. Normas aplicables."
     ]
   ],
   "oponga": [
@@ -33915,6 +34101,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-70",
       "Artículo 70. Ejecución de resoluciones judiciales."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-24",
+      "Artículo 24. Transformación, fusión, escisión y agrupac"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-27",
+      "Artículo 27. Disolución."
     ]
   ],
   "oponen": [
@@ -35405,6 +35609,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-20",
       "Artículo 20. Definición y objeto."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title5",
+      "art-53",
+      "Artículo 53. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "operatividad": [
@@ -36493,6 +36703,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-4",
       "Artículo 4. Convenios o contratos-programa."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
     ]
   ],
   "optima": [
@@ -37025,6 +37241,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Subvención extraordinaria para el fomento d"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguimiento del cumplimiento del servicio d"
     ]
   ],
   "opis": [
@@ -37609,6 +37831,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-7",
       "Artículo 7. Bonificaciones a las trabajadoras autónomas"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-33",
+      "Artículo 33. Beneficios de la liquidación."
     ]
   ],
   "oponibles": [
@@ -38477,6 +38705,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-19",
       "Artículo 19. Presencia del inspeccionado en las actuaci"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Evaluación de la adquisición de partic"
     ]
   ],
   "optare": [
@@ -39751,6 +39985,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido del escrito de oposición."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-26",
+      "Artículo 26. Inadmisión y desistimiento de la oposición"
     ]
   ],
   "operabilidad": [
@@ -41087,6 +41333,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-62",
       "Artículo 62. Examen de las oposiciones."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-29",
+      "Artículo 29. Anotación de la resolución e inscripciones"
     ]
   ],
   "open": [

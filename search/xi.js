@@ -709,6 +709,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title6",
       "art-130",
       "Artículo 130. La Sección de licencias de empresa ferrov"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-6",
+      "Artículo 6. Límites de cobertura."
     ]
   ],
   "xiv": [
@@ -1939,6 +1951,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "xilophilus": [
@@ -1967,6 +1985,22 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title2",
       "art-13",
       "Artículo 13. Normas para la valoración de bienes inmueb"
+    ]
+  ],
+  "xixona": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "xivert": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

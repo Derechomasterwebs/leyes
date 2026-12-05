@@ -6491,6 +6491,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-4",
+      "Artículo 4. Circunstancias determinantes de la califica"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-9",
+      "Artículo 9. Cálculo de la incidencia sobre la base de l"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-10",
+      "Artículo 10. Cálculo de la incidencia de la ocultación."
     ]
   ],
   "ocupada": [
@@ -7051,6 +7069,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-34",
       "Artículo 34. La línea límite de edificación."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
     ]
   ],
   "ocasione": [
@@ -7899,6 +7929,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-89",
       "Artículo 89. Indemnización a los viajeros."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-8",
+      "Artículo 8. Instalaciones equipadas con caldera mixta."
     ]
   ],
   "ocupabilidad": [
@@ -8419,6 +8455,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-53",
+      "Artículo 53. Trabajo."
     ]
   ],
   "ocupaciones": [
@@ -9983,6 +10025,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Destino y ocupación de las viviendas. Limit"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-8",
+      "Artículo 8. Académicos de Número por sección."
     ]
   ],
   "octies": [
@@ -12613,6 +12667,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-7",
       "Artículo 7. La Comisión de Metrología Legal."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-30",
+      "Artículo 30. Normativa de funcionamiento interno."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-12",
+      "Artículo 12. Plazo de toma de posesión."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-21",
+      "Artículo 21. Planes de acogida de buques necesitados de"
     ]
   ],
   "ocupe": [
@@ -15371,6 +15443,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-11",
       "Artículo 11. Presentación del discurso."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-12",
+      "Artículo 12. Plazo de toma de posesión."
     ]
   ],
   "octavo": [
@@ -18987,6 +19071,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title2",
+      "art-4",
+      "Artículo 4. Operaciones prohibidas y sanción de nulidad"
     ]
   ],
   "ocurridas": [
@@ -22947,6 +23037,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-12",
       "Artículo 12. Tratamiento y reciclaje."
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Comercio e Inversiones"
     ]
   ],
   "ocurrencia": [
@@ -23171,6 +23273,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
       "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-3",
+      "Artículo 3. Pérdida de beneficios."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-5",
+      "Artículo 5. Extensión de la cobertura."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-6",
+      "Artículo 6. Daños excluidos."
     ]
   ],
   "ocultas": [
@@ -24221,6 +24341,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-25",
       "Artículo 25. Ayudas selectivas para la producción de la"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2004-2224",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento."
     ]
   ],
   "ocasionan": [
@@ -24673,6 +24805,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-8",
       "Artículo 8. Obligaciones del coordinador de seguridad."
+    ],
+    [
+      "BOE-A-2004-3277",
+      "title2",
+      "art-5",
+      "Artículo 5. Contrato entre el centro especial de empleo"
     ]
   ],
   "ocuparen": [
@@ -25313,6 +25451,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-6",
+      "Artículo 6. Ramos de seguro."
     ]
   ],
   "ocasionadas": [
@@ -25899,6 +26043,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-9",
       "Artículo 9. Amenaza inminente para la salud humana o el"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ocultando": [
@@ -26669,6 +26819,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-20",
       "Artículo 20. Relación nacional de productores y laborat"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-86",
+      "Artículo 86. Representante a efectos fiscales y en el s"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-87",
+      "Artículo 87. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-11",
+      "Artículo 11. Investigación de accidentes."
     ]
   ],
   "ocean": [
@@ -27433,6 +27607,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-58",
       "Artículo 58. Empresa ferroviaria."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-8",
+      "Artículo 8. Plazo de carencia."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistemas registradores de datos de la trav"
     ]
   ],
   "octanaje": [
@@ -27725,6 +27911,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-101",
       "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title8",
+      "art-29",
+      "Artículo 29. Tipificación de las infracciones."
     ]
   ],
   "ocasionara": [
@@ -28085,6 +28277,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-22",
       "Artículo 22. Medida de seguridad de los productos del t"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-54",
+      "Artículo 54. Vigilancia y seguridad."
     ]
   ],
   "ocuparse": [
@@ -28385,6 +28583,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-24",
       "Artículo 24. Composición del Comité del FIEM."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Comercio e Inversiones"
     ]
   ],
   "ocelote": [
@@ -29751,6 +29955,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-38",
       "Artículo 38. Sanciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-23",
+      "Artículo 23. Cuantía y ejecución de la garantía."
     ]
   ],
   "ocasionarle": [

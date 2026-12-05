@@ -6051,6 +6051,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-13",
       "Artículo 13. Aprobación de los proyectos. Expropiación."
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title4",
+      "art-13",
+      "Artículo 13. Régimen patrimonial."
     ]
   ],
   "aprobar": [
@@ -15493,6 +15499,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "articulo-vigesimo-primero-racionalizacion-de-los-costes-del-",
       "Artículo vigésimo primero. Racionalización de los coste"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-86-bis",
+      "Artículo 86 bis. Agencias de suscripción."
     ]
   ],
   "aprecie": [
@@ -33589,6 +33601,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-26",
       "Artículo 26. Normas particulares de la zona de protecci"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
     ]
   ],
   "aparezca": [
@@ -37548,6 +37566,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title3",
+      "art-33",
+      "Artículo 33. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2004-21688",
       "title3",
       "art-33",
       "Artículo 33. Otras normas comunes."
@@ -44615,6 +44645,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-23",
       "Artículo 23. Cancelación de las inscripciones de rebeld"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-10",
+      "Artículo 10. Cálculo de la incidencia de la ocultación."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title5",
+      "art-32",
+      "Artículo 32. Actuaciones en supuestos de los delitos pr"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title5",
+      "art-33",
+      "Artículo 33. Actuaciones en supuestos de otros delitos "
     ]
   ],
   "aprendizajes": [
@@ -52951,6 +52999,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-8",
       "Artículo 8. Actuación ante situaciones de contaminación"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-6",
+      "Artículo 6. Presentación de la solicitud."
     ]
   ],
   "aplicativa": [
@@ -58279,6 +58333,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-decimoquinto-efectos-sobre-las-garantias",
       "Artículo decimoquinto. Efectos sobre las garantías."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-9",
+      "Artículo 9. Mutuas y cooperativas a prima fija."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-28",
+      "Artículo 28. Examen y resolución de las oposiciones."
     ]
   ],
   "apoderado": [
@@ -58839,6 +58905,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-55",
+      "Artículo 55. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-80",
+      "Artículo 80. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-87",
+      "Artículo 87. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-89",
+      "Artículo 89. Normas especiales de intervención de sucur"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-90",
+      "Artículo 90. Régimen especial de las entidades asegurad"
     ]
   ],
   "aplicandolos": [
@@ -64441,6 +64537,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-32",
+      "Artículo 32. Normas generales de liquidación."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de control especial."
     ]
   ],
   "apoderadas": [
@@ -66365,6 +66473,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-58",
       "Artículo 58. Entrega de la persona reclamada."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-51",
+      "Artículo 51. Publicidad."
     ]
   ],
   "aplazado": [
@@ -68585,6 +68699,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-13",
       "Artículo 13. Requisitos de calidad de la sangre y compo"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-41",
+      "Artículo 41. Comunicaciones con el juez, el Ministerio "
     ]
   ],
   "apta": [
@@ -68929,6 +69049,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-68",
       "Artículo 68. Documentación justificativa de la competen"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-9",
+      "Artículo 9. Asignación de fecha de presentación."
     ]
   ],
   "apreciada": [
@@ -69713,6 +69839,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-13",
       "Artículo 13. Justificación y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-60",
+      "Artículo 60. Principios de la potestad disciplinaria."
     ]
   ],
   "apreciaran": [
@@ -71977,6 +72109,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "aprobando": [
@@ -73013,6 +73151,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-249",
       "Artículo 249. Delegación de facultades del consejo de a"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-32",
+      "Artículo 32. Normas generales de liquidación."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de control especial."
     ]
   ],
   "aparejador": [
@@ -74055,6 +74205,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-53",
       "Artículo 53. Servicios adicionales."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimientos relativos al mal funcionamie"
     ]
   ],
   "aperitivos": [
@@ -77009,6 +77165,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-58",
       "Artículo 58. Empresa ferroviaria."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title1",
+      "art-13",
+      "Artículo 13. De la Seguridad Social."
     ]
   ],
   "apreciados": [
@@ -77173,6 +77335,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-45",
       "Artículo 45. Las comunicaciones orales, escritas o tele"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title4",
+      "art-25",
+      "Artículo 25. Especialidades en la tramitación separada "
     ]
   ],
   "aparentemente": [
@@ -77709,6 +77877,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-57",
       "Artículo 57. Pliego de cargos."
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-9",
+      "Artículo 9. Cláusulas y prácticas abusivas."
     ]
   ],
   "aparatado": [
@@ -78075,6 +78249,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-21",
+      "Artículo 21. Aplazamiento de la publicación."
     ]
   ],
   "aporten": [
@@ -80633,6 +80813,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-3",
       "Artículo 3. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "apartandose": [
@@ -83053,6 +83245,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-23",
       "Artículo 23. Aportación de documentación."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-93",
+      "Artículo 93. Información a suministrar por las Corporac"
     ]
   ],
   "apoyaran": [
@@ -84383,6 +84581,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-10",
       "Artículo 10. Pérdida o renuncia de la condición militar"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "aproxime": [
@@ -84499,6 +84709,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-62",
       "Artículo 62. Conversión a euros de cuentas anuales con "
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-11",
+      "Artículo 11. Cartas de garantía."
     ]
   ],
   "apoyando": [
@@ -85085,6 +85301,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-9",
+      "Artículo 9. Retribución."
     ]
   ],
   "aplazarse": [
@@ -87167,6 +87389,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-31",
       "Artículo 31. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Política de la Pequeñ"
     ]
   ],
   "apresamiento": [
@@ -88365,6 +88593,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-333",
       "Artículo 333. Fundamento de la responsabilidad del mani"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-13",
+      "Artículo 13. Infracción tributaria por determinar o acr"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-16",
+      "Artículo 16. Transmisión de la información relativa a d"
     ]
   ],
   "aportarla": [
@@ -89381,6 +89621,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-16",
       "Artículo 16. Solicitudes de pago y documentación a pres"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-26",
+      "Artículo 26. Censor."
     ]
   ],
   "apostilla": [
@@ -91315,6 +91561,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-13",
       "Artículo 13. Gestión indirecta por las Corporaciones Lo"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-3",
+      "Artículo 3. Características técnicas."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Potencia radiada aparente."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-4-2",
+      "Artículo 4. Instalación de estaciones en red de frecuen"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "apareceran": [
@@ -92691,6 +92961,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "aplicarla": [
@@ -93315,6 +93591,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro general de explotaciones ganaderas"
     ]
   ],
   "apicultoras": [
@@ -94335,6 +94617,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro general de explotaciones ganaderas"
     ]
   ],
   "apagar": [
@@ -94683,6 +94971,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-26",
       "Artículo 26. Escritura reguladora."
+    ],
+    [
+      "BOE-A-2004-14245",
+      "title1",
+      "art-5",
+      "Artículo 5. Transformadores y organizaciones de product"
     ]
   ],
   "aportables": [
@@ -97317,6 +97611,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
     ]
   ],
   "apostillada": [
@@ -98341,6 +98641,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-51",
       "Artículo 51. Procedimientos relativos al mal funcionami"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimientos relativos al mal funcionamie"
     ]
   ],
   "apostol": [
@@ -99705,6 +100011,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-14",
       "Artículo 14. Condiciones generales para el cumplimiento"
+    ],
+    [
+      "BOE-A-2004-21762",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
+      "Artículo único. Modificación de la Ley Orgánica 3/1980,"
     ]
   ],
   "aprobaren": [

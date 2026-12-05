@@ -4925,6 +4925,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-14",
       "Artículo 14. Inspección de las instalaciones fotovoltai"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de control especial."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-10",
+      "Artículo 10. Examen de forma y legitimación."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title5",
+      "art-34",
+      "Artículo 34. Procedimiento de renovación."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title6",
+      "art-41",
+      "Artículo 41. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-49",
+      "Artículo 49. Examen y resolución de la solicitud."
     ]
   ],
   "irrevocable": [
@@ -5287,6 +5317,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-48",
       "Artículo 48. Procedimiento para las compraventas forzos"
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-11",
+      "Artículo 11. Límites a la tenencia, comunicación de par"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-22",
+      "Artículo 22. Constitución de la garantía."
     ]
   ],
   "irse": [
@@ -5809,6 +5851,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-6",
       "Artículo 6. Régimen de participaciones significativas."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Obligaciones relativas a las participa"
     ]
   ],
   "irrecurribles": [
@@ -6525,6 +6573,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-8",
       "Artículo 8. De la prescripción en la receta médica elec"
+    ],
+    [
+      "BOE-A-2004-2591",
+      "title1",
+      "art-4",
+      "Artículo 4. Código de identificación personal del Siste"
     ]
   ],
   "irrepetibilidad": [
@@ -6921,6 +6975,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-84",
       "Artículo 84. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-69",
+      "Artículo 69. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "irrogase": [
@@ -7215,6 +7281,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "irnportacion": [
@@ -7293,6 +7365,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-12",
       "Artículo 12. Otras obligaciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "irav": [
@@ -7695,6 +7773,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-118",
       "Artículo 118. Declaración de interés general de obras h"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "iri": [
@@ -8035,6 +8119,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "iruela": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "iruna": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "irixo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

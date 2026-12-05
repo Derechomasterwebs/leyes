@@ -3801,6 +3801,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioelectronico": [
@@ -6389,6 +6395,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios objetivos de otorgamiento de la s"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
     ]
   ],
   "raza": [
@@ -15379,6 +15391,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-24",
       "Artículo 24. Adopción excepcional de acuerdos."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos de los menores durante la ejecució"
     ]
   ],
   "razonablemente": [
@@ -17521,6 +17539,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Artículo 7. Programas de formación."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-34",
+      "Artículo 34. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-36",
+      "Artículo 36. Junta general de acreedores."
     ]
   ],
   "ratificar": [
@@ -21977,6 +22007,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-27",
       "Artículo 27. Aprobación de las actas."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de control especial."
     ]
   ],
   "ratifican": [
@@ -23343,6 +23379,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radiofonica": [
@@ -24237,6 +24279,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Equivalencias y exenciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-40",
+      "Artículo 40. Comunicaciones y visitas de familiares y d"
     ]
   ],
   "ratio": [
@@ -24836,6 +24884,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2004-21688",
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
@@ -25769,6 +25823,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-11",
       "Artículo 11. Presencia de organismos nocivos."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistemas registradores de datos de la trav"
     ]
   ],
   "racionalizar": [
@@ -26517,6 +26577,138 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Contabilidad separada para el ramo de vida "
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-6",
+      "Artículo 6. Ramos de seguro."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-11",
+      "Artículo 11. Objeto social."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-12",
+      "Artículo 12. Programa de actividades."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-13",
+      "Artículo 13. Capital social y fondo mutual."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-18",
+      "Artículo 18. Fondo de garantía."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-19",
+      "Artículo 19. Limitación de distribución de excedentes y"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-20",
+      "Artículo 20. Contabilidad y deber de consolidación."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-23",
+      "Artículo 23. Cesión de cartera."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-26",
+      "Artículo 26. Causas de la revocación y sus efectos."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-27",
+      "Artículo 27. Disolución."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de control especial."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-41",
+      "Artículo 41. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-56",
+      "Artículo 56. Actividades en régimen de libre prestación"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-57",
+      "Artículo 57. Entidades reaseguradoras."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-66",
+      "Artículo 66. Ampliación de prestaciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-67",
+      "Artículo 67. Fondo mutual y garantías financieras."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-86-bis",
+      "Artículo 86 bis. Agencias de suscripción."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-87",
+      "Artículo 87. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-4",
+      "Artículo 4. Certificado acreditativo de un seguro."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-14",
+      "Artículo 14. Información que debe facilitarse al Consor"
     ]
   ],
   "radiologicas": [
@@ -29755,6 +29947,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Evaluación de la adquisición de partic"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-73",
+      "Artículo 73. Tramitación."
     ]
   ],
   "razonar": [
@@ -30596,6 +30800,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2004-21688",
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
@@ -33605,6 +33839,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-38",
       "Artículo 38. Deterioro temporal del estado de las masas"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-47",
+      "Artículo 47. Normas complementarias para el ejercicio d"
     ]
   ],
   "ratificando": [
@@ -37231,6 +37477,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-quinto-definicion-de-las-instalaciones-del-subgrupo",
       "Artículo quinto. Definición de las instalaciones del su"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Potencia radiada aparente."
     ]
   ],
   "rastreo": [
@@ -39667,6 +39925,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Telecomunicaciones y T"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Potencia radiada aparente."
     ]
   ],
   "rasantes": [
@@ -40203,6 +40479,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-14",
       "Artículo 14. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-36",
+      "Artículo 36. Junta general de acreedores."
     ]
   ],
   "raspadura": [
@@ -40869,6 +41151,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-3",
+      "Artículo 3. Características técnicas."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-3-2",
+      "Artículo 3. Polarización de las emisiones."
     ]
   ],
   "radiocomunicaciones": [
@@ -41555,6 +41855,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría de Estado de Telecomunicaciones "
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-3",
+      "Artículo 3. Características técnicas."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-10",
+      "Artículo 10. Inspección técnica de las instalaciones."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-3-2",
+      "Artículo 3. Polarización de las emisiones."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-5-2",
+      "Artículo 5. Emplazamiento de las estaciones transmisora"
     ]
   ],
   "ralentizaran": [
@@ -41779,6 +42115,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Telecomunicaciones y T"
     ]
   ],
   "radioaficionado": [
@@ -41903,6 +42245,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radiolocalizacion": [
@@ -42007,6 +42355,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioenlace": [
@@ -42105,6 +42459,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioelectricamente": [
@@ -42361,6 +42721,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioenlaces": [
@@ -42459,6 +42825,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radiobusqueda": [
@@ -42569,6 +42941,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "ram": [
@@ -44523,6 +44901,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-32",
       "Artículo 32. Vertido de desechos u otras materias desde"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "radionucleidos": [
@@ -44761,6 +45145,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "rafael": [
@@ -44807,6 +45197,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title15",
       "art-25-11",
       "Artículo 25. Sistema Vinalopó-Alacantí."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ramblas": [
@@ -46855,6 +47251,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-13",
       "Artículo 13. Gestión indirecta por las Corporaciones Lo"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-3",
+      "Artículo 3. Características técnicas."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Potencia radiada aparente."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-4-2",
+      "Artículo 4. Instalación de estaciones en red de frecuen"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "radiotelevisivo": [
@@ -48893,6 +49313,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-3",
+      "Artículo 3. Características técnicas."
     ]
   ],
   "radiancia": [
@@ -49277,6 +49703,38 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ]
+  ],
+  "rados": [
+    [
+      "BOE-A-2004-15567",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "rabanedo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "racha": [
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "rachas": [
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

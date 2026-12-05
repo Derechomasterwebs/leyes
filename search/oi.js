@@ -4369,6 +4369,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-41",
       "Artículo 41. Adopción y régimen jurídico de las medidas"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-5",
+      "Artículo 5. Modo de llevar a cabo las soluciones extraj"
     ]
   ],
   "oiran": [
@@ -4513,6 +4519,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del Real Decreto-Ley 1/1986, d"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "oirse": [
@@ -4639,6 +4651,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-septimo-modificacion-de-los-valores-de-las-primas-d",
       "Artículo séptimo. Modificación de los valores de las pr"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-6",
+      "Artículo 6. Daños excluidos."
     ]
   ],
   "oirles": [
@@ -4693,6 +4711,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "oiartzun": [
@@ -4707,6 +4731,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "oie": [
@@ -4853,6 +4883,14 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title6",
       "art-40",
       "Artículo 40. Base de datos de tráfico ilícito de materi"
+    ]
+  ],
+  "oibar": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

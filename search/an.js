@@ -8259,6 +8259,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2004-21762",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
+      "Artículo único. Modificación de la Ley Orgánica 3/1980,"
     ]
   ],
   "anuales": [
@@ -18887,6 +18893,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-21",
       "Artículo 21. Desarrollo."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Comercio e Inversiones"
     ]
   ],
   "anticipar": [
@@ -19513,6 +19525,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-98",
       "Artículo 98. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-91",
+      "Artículo 91. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-37",
+      "Artículo 37. Anticipo de gastos de liquidación y satisf"
     ]
   ],
   "animales": [
@@ -22455,6 +22479,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-12",
       "Artículo 12. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-16",
+      "Artículo 16. Transmisión de la información relativa a d"
     ]
   ],
   "anuncios": [
@@ -24567,6 +24603,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-28",
       "Artículo 28. Anotación de título de protección europeo."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-29",
+      "Artículo 29. Acciones frente a entidades aseguradoras s"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de control especial."
     ]
   ],
   "anotadas": [
@@ -24863,6 +24911,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-41",
       "Artículo 41. Anotación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-16",
+      "Artículo 16. Infracción tributaria por incumplir obliga"
     ]
   ],
   "anuncio": [
@@ -33415,6 +33469,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "anulabilidad": [
@@ -33907,6 +33967,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-22-1999-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 22/1999, de 7 de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación del Plan técnico nacional de la "
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-6-2",
+      "Artículo 6. Intensidad de campo máxima permitida."
     ]
   ],
   "anormal": [
@@ -41851,6 +41929,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-39",
       "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
     ]
   ],
   "antiguo": [
@@ -42531,6 +42615,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-15",
       "Articulo 15. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-2",
+      "Artículo 2. La colección."
     ]
   ],
   "analoga": [
@@ -44795,6 +44885,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-31",
       "Artículo 31. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-33",
+      "Artículo 33. Beneficios de la liquidación."
     ]
   ],
   "analogo": [
@@ -47837,6 +47933,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios técnicos de adecuación de capita"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "anticipo": [
@@ -49455,6 +49557,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-77",
       "Artículo 77. Ejecutividad de la resolución de suspensió"
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones por tratamientos terapéuticos."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-4",
+      "Artículo 4. Excepciones por tratamiento zootécnico."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-29",
+      "Artículo 29. Anotación de la resolución e inscripciones"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-44",
+      "Artículo 44. Requisitos y práctica de las modificacione"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-50",
+      "Artículo 50. Inscripciones en el Registro de diseños."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-75",
+      "Artículo 75. Acuerdo sancionador."
     ]
   ],
   "anejas": [
@@ -49721,6 +49859,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-2",
       "Artículo 2. Retribuciones básicas."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "anotaciones": [
@@ -50985,6 +51129,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-8",
       "Artículo 8. Condiciones del edificio."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-27",
+      "Artículo 27. Internamiento terapéutico."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-59",
+      "Artículo 59. Fundamento y ámbito de aplicación."
     ]
   ],
   "analizadas": [
@@ -51671,6 +51827,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-34",
       "Artículo 34. Ofertas anormalmente bajas o desproporcion"
+    ],
+    [
+      "BOE-A-2004-5192",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantificación y procedimiento de asignació"
     ]
   ],
   "anunciara": [
@@ -52105,6 +52267,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento de cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-12",
+      "Artículo 12. Plazo de toma de posesión."
     ]
   ],
   "anadido": [
@@ -53497,6 +53671,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "anormales": [
@@ -54871,6 +55051,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Tramitación."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-5",
+      "Artículo 5. Comisión repetida de infracciones tributari"
     ]
   ],
   "anonimato": [
@@ -55597,6 +55783,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Mesas sectoriales: composición y funciones."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title4",
+      "art-21",
+      "Artículo 21. Procedimiento para la imposición de sancio"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title4",
+      "art-27",
+      "Artículo 27. Tramitación y resolución del procedimiento"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title4",
+      "art-28",
+      "Artículo 28. Tramitación conjunta en el supuesto de act"
     ]
   ],
   "antiguedades": [
@@ -56449,6 +56653,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-33",
+      "Artículo 33. Beneficios de la liquidación."
     ]
   ],
   "anticipadas": [
@@ -57847,6 +58057,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-20",
+      "Artículo 20. Contabilidad y deber de consolidación."
     ]
   ],
   "anatomia": [
@@ -58697,6 +58913,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. Cómputo de los ingresos."
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-8",
+      "Artículo 8. Indemnización por costes de cobro."
     ]
   ],
   "anadirla": [
@@ -59447,6 +59669,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-52",
       "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2004-2591",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos básicos comunes y especificaciones té"
     ]
   ],
   "andorra": [
@@ -59539,6 +59767,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-20",
       "Artículo 20. Cooperación internacional."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "anularan": [
@@ -60553,6 +60787,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-53",
       "Artículo 53. Sanciones."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligación de registro."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-50",
+      "Artículo 50. Inscripciones en el Registro de diseños."
     ]
   ],
   "anotada": [
@@ -62753,6 +62999,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Servicios de transporte especial."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "anteiglesias": [
@@ -62795,6 +63047,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-47",
       "Art. 47."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "analogamente": [
@@ -65079,6 +65337,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-83-quater",
       "Artículo 83 quater. Elaboración y aprobación de los pla"
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "anticipen": [
@@ -66423,6 +66687,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-43",
       "Artículo 43. Procedimiento de votación."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-30",
+      "Artículo 30. Publicación de la resolución de las oposic"
     ]
   ],
   "antecesor": [
@@ -67531,6 +67801,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-35",
       "Artículo 35. Procedimiento de determinación de la línea"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistemas registradores de datos de la trav"
     ]
   ],
   "anticipaciones": [
@@ -69267,6 +69543,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-42",
       "Artículo 42. Variedades modificadas genéticamente."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-93",
+      "Artículo 93. Información a suministrar por las Corporac"
     ]
   ],
   "analcoholica": [
@@ -69969,6 +70251,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-78",
       "Artículo 78. Contenido de la licencia de empresa ferrov"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "anclajes": [
@@ -70195,6 +70483,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Evaluación de la adquisición de partic"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimientos relativos al mal funcionamie"
     ]
   ],
   "antedicho": [
@@ -71689,6 +71989,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-38",
+      "Artículo 38. Asistencia sanitaria."
     ]
   ],
   "anestesia": [
@@ -73895,6 +74201,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de información de los estable"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "anunciantes": [
@@ -74139,6 +74451,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-4",
+      "Artículo 4. Circunstancias determinantes de la califica"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "anzuelos": [
@@ -74547,6 +74871,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-25",
       "Artículo 25. Departamento de Ciencia, Innovación y Cali"
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-2",
+      "Artículo 2. La colección."
     ]
   ],
   "anualizados": [
@@ -74999,6 +75329,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-15",
       "Artículo 15. Mención Internacional en el título de Doct"
+    ],
+    [
+      "BOE-A-2004-2591",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos básicos comunes y especificaciones té"
     ]
   ],
   "anotandolo": [
@@ -75667,6 +76003,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "antedicha": [
@@ -75843,6 +76185,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-107",
       "Artículo 107. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-99",
+      "Artículo 99. Fondos de Compensación Interterritorial."
     ]
   ],
   "analogias": [
@@ -77121,6 +77469,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "anticlinal": [
@@ -78325,6 +78679,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-13",
       "Artículo 13. Gestión indirecta por las Corporaciones Lo"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-3",
+      "Artículo 3. Características técnicas."
     ]
   ],
   "antefirma": [
@@ -80143,6 +80503,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "andujar": [
@@ -80151,6 +80517,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "angel": [
@@ -80275,6 +80647,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-3",
+      "Artículo 3. Pérdida de beneficios."
     ]
   ],
   "anexar": [
@@ -80449,6 +80833,138 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-undecimo-ejecucion-de-las-garantias",
       "Artículo undécimo. Ejecución de las garantías."
+    ]
+  ],
+  "androgenico": [
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-4",
+      "Artículo 4. Excepciones por tratamiento zootécnico."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones para los intercambios intracomu"
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligación de registro."
+    ]
+  ],
+  "anoia": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "andres": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "andoain": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "antoni": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ansoain": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "aninon": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "antas": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "anora": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "andratx": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "anchuelo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "andreu": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "anievas": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "anoeta": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "antropologica": [
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ]
 };

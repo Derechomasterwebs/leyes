@@ -730,5 +730,13 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "art-17",
       "Artículo 17. La autopsia judicial."
     ]
+  ],
+  "odon": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
   ]
 };

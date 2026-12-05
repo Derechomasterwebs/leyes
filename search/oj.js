@@ -81,6 +81,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "oja": [
@@ -141,6 +147,14 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title16",
       "art-5-6",
       "Artículo 5. Características generales de los almacenes."
+    ]
+  ],
+  "ojen": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

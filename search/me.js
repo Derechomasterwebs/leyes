@@ -4517,6 +4517,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-15",
       "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-22",
+      "Artículo 22. Constitución de la garantía."
     ]
   ],
   "medio": [
@@ -7705,6 +7711,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "medidas": [
@@ -21819,6 +21831,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-25",
       "Artículo 25. Normas particulares de la zona de dominio "
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-53",
+      "Artículo 53. Trabajo."
     ]
   ],
   "mecanismos": [
@@ -35663,6 +35681,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-22",
       "Artículo 22. Tramitación de las licencias obligatorias "
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-86-bis",
+      "Artículo 86 bis. Agencias de suscripción."
     ]
   ],
   "mejorara": [
@@ -36411,6 +36435,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-73",
       "Artículo 73. Garantías cuyo coste es objeto de reembols"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-75",
+      "Artículo 75. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-80",
+      "Artículo 80. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-47",
+      "Artículo 47. Solicitud y procedimiento."
     ]
   ],
   "metodos": [
@@ -41025,6 +41067,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-12",
       "Artículo 12. Plan anual de publicidad y comunicación in"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title3",
+      "art-14",
+      "Artículo 14. Intercambio electrónico de datos entre los"
     ]
   ],
   "meces": [
@@ -44531,6 +44579,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-20",
       "Artículo 20. Información oficial."
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-5",
+      "Artículo 5. Devengo de intereses de demora."
     ]
   ],
   "mensuales": [
@@ -49219,6 +49273,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-70",
       "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-24",
+      "Artículo 24. Procedimiento de actuación."
     ]
   ],
   "mecanismo": [
@@ -51885,6 +51951,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-85",
       "Artículo 85. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-3",
+      "Artículo 3. Calificación unitaria de la infracción."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-36",
+      "Artículo 36. Junta general de acreedores."
     ]
   ],
   "meteorologicos": [
@@ -53005,6 +53083,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Mesas sectoriales: composición y funciones."
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title4",
+      "art-14",
+      "Artículo 14. Naturaleza y contenido del Plan nacional d"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mediara": [
@@ -53181,6 +53271,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-22",
       "Artículo 22. Procedimiento de inscripción de las Delimi"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Obligaciones relativas a las participa"
     ]
   ],
   "meras": [
@@ -54745,6 +54841,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-9",
       "Artículo 9. Limitaciones de la publicidad, promoción y "
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones para los intercambios intracomu"
     ]
   ],
   "merindades": [
@@ -54761,6 +54863,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mercaderias": [
@@ -55407,6 +55515,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-quinto-contenido-de-los-acuerdos-de-compensacion-co",
       "Artículo quinto. Contenido de los acuerdos de compensac"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-54",
+      "Artículo 54. Vigilancia y seguridad."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "medicos": [
@@ -58083,6 +58203,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Especialidades de Enfermería."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-66",
+      "Artículo 66. Sanción de separación."
+    ],
+    [
+      "BOE-A-2004-3277",
+      "title2",
+      "art-6",
+      "Artículo 6. Trabajadores destinados al enclave."
     ]
   ],
   "metropolitanas": [
@@ -60603,6 +60735,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-68",
       "Artículo 68. Equipamiento radioeléctrico prescrito."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-18",
+      "Artículo 18. Medidas en casos de condiciones meteorológ"
     ]
   ],
   "meteorologia": [
@@ -60917,6 +61055,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-32",
       "Artículo 32. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-18",
+      "Artículo 18. Medidas en casos de condiciones meteorológ"
     ]
   ],
   "medido": [
@@ -67659,6 +67809,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Contrato de agencia de seguros."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-73",
+      "Artículo 73. Junta Consultiva de Seguros y Fondos de Pe"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-76",
+      "Artículo 76. Aseguramiento en terceros países."
     ]
   ],
   "metricas": [
@@ -70317,6 +70479,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-9",
       "Artículo 9. Publicidad de la adopción de las medidas de"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-81",
+      "Artículo 81. Deber de información al tomador del seguro"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-86-bis",
+      "Artículo 86 bis. Agencias de suscripción."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-1",
+      "Artículo 1. Contenido de la solicitud de registro."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-3",
+      "Artículo 3. Clasificación e indicación de los productos"
     ]
   ],
   "mensurables": [
@@ -70483,6 +70669,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación del nivel mínimo de protección a"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "merma": [
@@ -71115,6 +71307,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-17",
       "Artículo 17. Personal que disfrute de permiso por mater"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
     ]
   ],
   "mencionaran": [
@@ -73247,6 +73445,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Métodos de evaluación de los índices de rui"
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
     ]
   ],
   "medicamentos": [
@@ -74595,6 +74799,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-52",
       "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mentalmente": [
@@ -74953,6 +75163,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-6",
+      "Artículo 6. Miembros de la Academia."
     ]
   ],
   "mecenazgo": [
@@ -75525,6 +75747,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-48",
       "Artículo 48. Beneficios fiscales por razón de mecenazgo"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-8",
+      "Artículo 8. Académicos de Número por sección."
     ]
   ],
   "mediado": [
@@ -77927,6 +78155,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de las campañas institucionales "
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-17",
+      "Artículo 17. Notificación de incidentes y accidentes en"
     ]
   ],
   "mencione": [
@@ -78893,6 +79127,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-55",
       "Artículo 55. Clases de recompensas."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-6",
+      "Artículo 6. Miembros de la Academia."
     ]
   ],
   "merecer": [
@@ -80433,6 +80679,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "menoscabe": [
@@ -80705,6 +80957,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios finales."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-24",
+      "Artículo 24. Transformación, fusión, escisión y agrupac"
     ]
   ],
   "merman": [
@@ -80959,6 +81217,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-102",
       "Artículo 102. Financiación de instituciones del Municip"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-88",
+      "Artículo 88. Subvenciones a las Entidades locales por s"
     ]
   ],
   "menosprecien": [
@@ -81655,6 +81919,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-14",
       "Artículo 14. Incumplimiento y reintegro."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Desarrollo Industrial"
     ]
   ],
   "medibles": [
@@ -84295,6 +84565,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
     ]
   ],
   "mecanizacion": [
@@ -89061,6 +89337,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
     ]
   ],
   "meros": [
@@ -90417,6 +90699,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "medical": [
@@ -90567,6 +90855,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-20",
       "Artículo 20. Contabilidad e información."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mencionando": [
@@ -91387,6 +91681,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-13",
       "Artículo 13. Modificación de la medida impuesta."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-67",
+      "Artículo 67. Graduación de las sanciones"
     ]
   ],
   "mermado": [
@@ -92181,6 +92481,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8",
       "Artículo 8. La Secretaría Técnica."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-12",
+      "Artículo 12. Secretaría General de Industria."
     ]
   ],
   "metrologica": [
@@ -93231,6 +93537,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-88",
       "Artículo 88. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-73",
+      "Artículo 73. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-74",
+      "Artículo 74. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-75",
+      "Artículo 75. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-76",
+      "Artículo 76. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-81",
+      "Artículo 81. Determinación de las entregas a cuenta."
     ]
   ],
   "mediateca": [
@@ -93571,6 +93907,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Comercio e Inversiones"
     ]
   ],
   "mejorase": [
@@ -94261,6 +94603,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "medallones": [
@@ -95191,6 +95545,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-42",
       "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "mecanizado": [
@@ -95415,6 +95787,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "medina": [
@@ -95435,6 +95813,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mereciesen": [
@@ -96373,6 +96757,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-38",
       "Artículo 38. Distribución y dispensación de medicamento"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-8",
+      "Artículo 8. Tratamientos medicamentosos."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de los titulares de las explot"
     ]
   ],
   "metabolica": [
@@ -96761,6 +97163,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-24",
       "Artículo 24. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsabilidad de los autores de las obra"
     ]
   ],
   "mediatico": [
@@ -97205,6 +97613,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title26",
       "art-11-12",
       "Artículo 11. Asignación y reserva de recursos."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "mesenterio": [
@@ -98663,6 +99077,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos para la importación y exportació"
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title1",
+      "art-3",
+      "Artículo 3. Comisión de coordinación de políticas de ca"
     ]
   ],
   "membresia": [
@@ -100139,6 +100559,78 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ]
+  ],
+  "mesia": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mercadal": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "meco": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "melgar": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "metauten": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mencia": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mengibar": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "meruelo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "membrilla": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

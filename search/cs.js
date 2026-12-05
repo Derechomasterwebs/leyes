@@ -776,5 +776,13 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "art-6",
       "Artículo 6. Secretaría."
     ]
+  ],
+  "cst": [
+    [
+      "BOE-A-2004-2752",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos de información para el transpor"
+    ]
   ]
 };

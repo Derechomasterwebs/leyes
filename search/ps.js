@@ -613,6 +613,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-40",
       "Artículo 40. Competencias en materia de seguridad vial."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-16",
+      "Artículo 16. Tratamiento ambulatorio."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-27",
+      "Artículo 27. Internamiento terapéutico."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-30",
+      "Artículo 30. Normativa de funcionamiento interno."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-62",
+      "Artículo 62. Faltas muy graves."
     ]
   ],
   "psicologicos": [
@@ -1905,6 +1929,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "art-52",
       "Artículo 52. Infracciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-27",
+      "Artículo 27. Internamiento terapéutico."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-59",
+      "Artículo 59. Fundamento y ámbito de aplicación."
     ]
   ],
   "psicologos": [
@@ -1997,6 +2033,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-4",
+      "Artículo 4. Actuación del equipo técnico."
     ]
   ],
   "psicologico": [
@@ -3305,6 +3347,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Vocales."
+    ],
+    [
+      "BOE-A-2004-19120",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "psicotecnicas": [
@@ -5087,6 +5135,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-90",
       "Artículo 90. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-83",
+      "Artículo 83. Determinación de las entregas a cuenta."
     ]
   ],
   "psicosocial": [
@@ -6769,6 +6823,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-77",
       "Artículo 77. Datos que han de figurar en el Registro."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-66",
+      "Artículo 66. Sanción de separación."
     ]
   ],
   "psicometricas": [

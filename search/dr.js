@@ -1591,6 +1591,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-7",
+      "Artículo 7. Gastos complementarios."
     ]
   ],
   "dragados": [
@@ -1725,6 +1731,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-165",
       "Artículo 165. Supuestos de caducidad de las autorizacio"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-7",
+      "Artículo 7. Gastos complementarios."
     ]
   ],
   "dramaticas": [

@@ -24607,6 +24607,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-37",
       "Artículo 37. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas relativas a los incidentes o accid"
     ]
   ],
   "justifican": [
@@ -30407,6 +30425,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. Solicitud de informe a las organizaciones s"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-7",
+      "Artículo 7. Reivindicación de prioridad unionista."
     ]
   ],
   "juntas": [
@@ -35945,6 +35969,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-decimoquinto-efectos-sobre-las-garantias",
       "Artículo decimoquinto. Efectos sobre las garantías."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
     ]
   ],
   "jueces": [
@@ -38447,6 +38477,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-77",
       "Artículo 77. Tramitación."
+    ],
+    [
+      "BOE-A-2004-21762",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
+      "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-10",
+      "Artículo 10. Concesión del título de Académico Correspo"
     ]
   ],
   "juvenil": [
@@ -43553,6 +43601,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-99",
       "Artículo 99. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-92",
+      "Artículo 92. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2004-14245",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de participación en el régimen "
     ]
   ],
   "justificandose": [
@@ -47227,6 +47287,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2004-21496",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Procedimiento para la asistencia mutua "
+    ],
+    [
+      "BOE-A-2004-13905",
+      "title1",
+      "art-3",
+      "Artículo 3. Número de ovocitos."
     ]
   ],
   "justificaciones": [
@@ -47925,6 +47997,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-79",
       "Artículo 79. Instrucción."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title4",
+      "art-23",
+      "Artículo 23. Instrucción del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-12",
+      "Artículo 12. Programa de actividades."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-38",
+      "Artículo 38. Medidas de garantía de la solvencia futura"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-58",
+      "Artículo 58. Acceso a la actividad de las entidades rea"
     ]
   ],
   "justificase": [
@@ -49395,6 +49497,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-55",
       "Artículo 55. Relaciones con otras Academias."
+    ],
+    [
+      "BOE-A-2004-21762",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
+      "Artículo único. Modificación de la Ley Orgánica 3/1980,"
     ]
   ],
   "juicios": [
@@ -50279,6 +50387,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-4",
       "Artículo 4. Consultas y dictámenes."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title2",
+      "art-3",
+      "Artículo 3. Consultas y dictámenes."
     ]
   ],
   "jubilados": [
@@ -50861,6 +50975,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-141",
       "Artículo 141. Jubilación voluntaria y anticipada."
+    ],
+    [
+      "BOE-A-2004-12181",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para la obtención de ayudas."
     ]
   ],
   "juntos": [
@@ -52133,6 +52253,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-29",
       "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "juan": [
@@ -52219,6 +52345,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. El Comité de Honor."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "jubilaciones": [
@@ -53603,6 +53735,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "judicatura": [
@@ -54857,6 +54995,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title18",
       "art-48-4",
       "Artículo 48. Principales determinaciones de los program"
+    ],
+    [
+      "BOE-A-2004-12898",
+      "title1",
+      "art-1",
+      "Artículo 1. Criterios para la adaptación de los reglame"
+    ],
+    [
+      "BOE-A-2004-12898",
+      "title1",
+      "art-2",
+      "Artículo 2. Remisión de propuestas de adaptación de los"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "jurasico": [
@@ -55591,6 +55747,22 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos."
+    ]
+  ],
+  "juarros": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "just": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

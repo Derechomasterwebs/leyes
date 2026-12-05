@@ -8231,6 +8231,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-1",
       "Artículo 1. Condiciones de la familia numerosa."
+    ],
+    [
+      "BOE-A-2004-2589",
+      "title1",
+      "art-3",
+      "Artículo 3. Reglas para el disfrute de los permisos a t"
     ]
   ],
   "ambientales": [
@@ -10907,6 +10913,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-74",
       "Artículo 74. Expediente de revocación de la licencia."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-28",
+      "Artículo 28. Liquidación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-4",
+      "Artículo 4. Pólizas con recargo obligatorio a favor del"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-6",
+      "Artículo 6. Daños excluidos."
     ]
   ],
   "ampliar": [
@@ -12171,6 +12207,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-31",
       "Artículo 31. Locales, material e instrumental."
+    ],
+    [
+      "BOE-A-2004-12181",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas socioeconómicas y condiciones de es"
     ]
   ],
   "ampliando": [
@@ -12948,6 +12990,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title1",
+      "art-12",
+      "Artículo 12. De las ampliaciones e incorporaciones de c"
+    ],
+    [
+      "BOE-A-2004-21688",
       "title1",
       "art-12",
       "Artículo 12. De las ampliaciones e incorporaciones de c"
@@ -14565,6 +14613,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title4",
+      "art-24",
+      "Artículo 24. Resolución del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title4",
+      "art-25",
+      "Artículo 25. Especialidades en la tramitación separada "
     ]
   ],
   "amarillo": [
@@ -16975,6 +17035,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "ampliado": [
@@ -18201,6 +18267,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-4",
       "Artículo 4. Condiciones básicas de accesibilidad al ser"
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-4",
+      "Artículo 4. Determinación del plazo de pago."
     ]
   ],
   "amortizaciones": [
@@ -18959,6 +19031,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-60",
       "Artículo 60. Coeficientes de corrección monetaria."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title5",
+      "art-48",
+      "Artículo 48. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-57",
+      "Artículo 57. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-60",
+      "Artículo 60. Coeficiente de corrección monetaria."
     ]
   ],
   "ampliada": [
@@ -21769,6 +21859,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "amueblados": [
@@ -22531,6 +22627,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-74",
       "Artículo 74. Empleo de medios electrónicos, informático"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title2",
+      "art-4",
+      "Artículo 4. Operaciones prohibidas y sanción de nulidad"
     ]
   ],
   "amparara": [
@@ -22677,6 +22779,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-9",
       "Artículo 9. Licencia previa de funcionamiento de instal"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-4",
+      "Artículo 4. Pólizas con recargo obligatorio a favor del"
     ]
   ],
   "amortizado": [
@@ -25323,6 +25431,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-53",
       "Artículo 53. Sanciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-41",
+      "Artículo 41. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-42",
+      "Artículo 42. Responsabilidad de los que ejercen cargos "
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-11",
+      "Artículo 11. Ejecución de varias medidas."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-65",
+      "Artículo 65. Sanciones disciplinarias."
     ]
   ],
   "amparada": [
@@ -26089,6 +26221,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Instalación subterránea de las redes de se"
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-12",
+      "Artículo 12. Supuestos de amortización."
     ]
   ],
   "amparadas": [
@@ -26637,6 +26775,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-decimosexto-liquidacion-anticipada",
       "Artículo decimosexto. Liquidación anticipada."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-9",
+      "Artículo 9. Expulsión de gases residuales por chimenea."
     ]
   ],
   "amplios": [
@@ -26783,6 +26927,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Iniciativas subvencionables."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-87",
+      "Artículo 87. Establecimiento de sucursales."
     ]
   ],
   "ambulatorio": [
@@ -26899,6 +27049,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-120",
       "Artículo 120. Concepto de ayuda de tercera persona."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-10",
+      "Artículo 10. Inicio de la ejecución."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-16",
+      "Artículo 16. Tratamiento ambulatorio."
     ]
   ],
   "amistosos": [
@@ -27725,6 +27887,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-23",
       "Artículo 23. Infracciones de otros sujetos."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas relativas a los incidentes o accid"
     ]
   ],
   "amigo": [
@@ -27997,6 +28165,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-27",
       "Artículo 27. La zona de obtención de datos «ante mortem"
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title3",
+      "art-5",
+      "Artículo 5. El Real Patronato."
     ]
   ],
   "amiotrofica": [
@@ -29085,6 +29259,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Excepciones a las garantías que deben prese"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Comercio Exterior."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-21",
+      "Artículo 21. Planes de acogida de buques necesitados de"
     ]
   ],
   "america": [
@@ -29273,6 +29459,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. El Pleno."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección General de Comercio e Inversiones"
     ]
   ],
   "amperios": [
@@ -30877,6 +31069,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-16",
       "Artículo 16. Aplicación del principio de defensa en pro"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-62",
+      "Artículo 62. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-63",
+      "Artículo 63. Faltas graves."
     ]
   ],
   "amonestaciones": [
@@ -31575,6 +31779,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "amiga": [
@@ -31755,6 +31965,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "amortizaran": [
@@ -33011,6 +33227,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-16",
       "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "amorticen": [
@@ -33727,6 +33949,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "amperio": [
@@ -33863,6 +34091,62 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7. Apoyo organizativo."
+    ]
+  ],
+  "amorebieta": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "amaro": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "amalia": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "amunt": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ambite": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ametlla": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ampuero": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

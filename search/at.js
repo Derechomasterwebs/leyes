@@ -13559,6 +13559,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones de las Unidades de Apoyo a la Act"
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-9",
+      "Artículo 9. Retribución."
     ]
   ],
   "atribuir": [
@@ -15415,6 +15421,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-62",
       "Artículo 62. Disolución del colegio."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-6",
+      "Artículo 6. Reparto de la prima de emisión."
     ]
   ],
   "atribuyen": [
@@ -16721,6 +16733,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-19",
       "Artículo 19. La Junta de Gobierno del Colegio."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-60",
+      "Artículo 60. Principios de la potestad disciplinaria."
     ]
   ],
   "atendera": [
@@ -20279,6 +20297,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-52",
       "Artículo 52. Infracciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-40",
+      "Artículo 40. Comunicaciones y visitas de familiares y d"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-55",
+      "Artículo 55. Medios de contención."
     ]
   ],
   "atmosferico": [
@@ -20407,6 +20437,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones en relación con el almacenamie"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title4",
+      "art-19",
+      "Artículo 19. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atestigua": [
@@ -22373,6 +22421,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-12",
       "Artículo 12. Planes de emergencia interior o de autopro"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-87",
+      "Artículo 87. Establecimiento de sucursales."
     ]
   ],
   "atiende": [
@@ -22977,6 +23031,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
       "Artículo vigésimo quinto. Fondo para la financiación de"
+    ],
+    [
+      "BOE-A-2004-5192",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantificación y procedimiento de asignació"
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-8",
+      "Artículo 8. Participación de los cuotapartícipes en los"
     ]
   ],
   "atenuantes": [
@@ -23797,6 +23863,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-82",
       "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-75",
+      "Artículo 75. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
     ]
   ],
   "atribuyera": [
@@ -24639,6 +24717,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2004-2224",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "atribuyendola": [
@@ -25291,6 +25375,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-10",
+      "Artículo 10. Valores límite de emisión en caso de modif"
     ]
   ],
   "athos": [
@@ -26523,6 +26613,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-71",
       "Artículo 71. Modificación de la licencia de empresa fer"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-2",
+      "Artículo 2. Actuación de la Policía Judicial."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro general de explotaciones cunícolas"
+    ],
+    [
+      "BOE-A-2004-2591",
+      "title1",
+      "art-7",
+      "Artículo 7. Cesión de datos."
     ]
   ],
   "atribuyese": [
@@ -27617,6 +27725,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. El Informe del Servicio Público de Empleo."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-86-bis",
+      "Artículo 86 bis. Agencias de suscripción."
     ]
   ],
   "atribuyendoles": [
@@ -28345,6 +28459,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-117",
       "Artículo 117. La inspección de los servicios ferroviari"
+    ],
+    [
+      "BOE-A-2004-2591",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguridad y accesos."
     ]
   ],
   "atenuando": [
@@ -29739,6 +29859,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-58",
+      "Artículo 58. Acceso a la actividad de las entidades rea"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-66",
+      "Artículo 66. Ampliación de prestaciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-86-bis",
+      "Artículo 86 bis. Agencias de suscripción."
     ]
   ],
   "atentar": [
@@ -29979,6 +30123,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
     [
       "BOE-A-2007-13408",
       "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-20",
+      "Artículo 20. Prestaciones en beneficio de la comunidad."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-30",
+      "Artículo 30. Normativa de funcionamiento interno."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
       "art-2",
       "Artículo 2. Definiciones."
     ]
@@ -30507,6 +30669,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-31",
       "Artículo 31. Modificación de la Ley 3/1995, de 23 de ma"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "atlantic": [
@@ -31341,6 +31509,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-11",
       "Artículo 11. Presentación, tramitación y resolución ini"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones administrativas."
     ]
   ],
   "atrasadas": [
@@ -31717,6 +31891,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-16",
       "Artículo 16. Medidas aplicables en las zonas en que se "
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-3",
+      "Artículo 3. Pérdida de beneficios."
     ]
   ],
   "atenderlo": [
@@ -32277,6 +32463,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-9",
       "Artículo 9. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-43",
+      "Artículo 43. Criterios de graduación de las sanciones."
     ]
   ],
   "atenderlas": [
@@ -32847,6 +33039,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-210",
       "Artículo 210. Modos de organizar la administración."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-6",
+      "Artículo 6. Reparto de la prima de emisión."
     ]
   ],
   "ataque": [
@@ -33041,6 +33239,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-11",
       "Artículo 11. Métodos de ensayo."
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title3",
+      "art-8",
+      "Artículo 8. Colaboración financiera."
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title3",
+      "art-8",
+      "Artículo 8. Colaboración financiera."
     ]
   ],
   "aterrizaje": [
@@ -33587,6 +33797,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-8",
       "Artículo 8. Colaboración financiera."
+    ],
+    [
+      "BOE-A-2004-17233",
+      "title3",
+      "art-8",
+      "Artículo 8. Colaboración financiera."
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title3",
+      "art-8",
+      "Artículo 8. Colaboración financiera."
     ]
   ],
   "atuneros": [
@@ -34057,6 +34279,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-8",
       "Artículo 8. Información de carácter general contenida e"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-2",
+      "Artículo 2. Actuación de la Policía Judicial."
     ]
   ],
   "atraso": [
@@ -35129,6 +35357,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "atentara": [
@@ -35348,6 +35582,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title3",
+      "art-31",
+      "Artículo 31. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2004-21688",
       "title3",
       "art-31",
       "Artículo 31. Prohibición de ingresos atípicos."
@@ -36373,6 +36613,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-5823",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "atenderle": [
@@ -37105,6 +37351,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-4",
       "Artículo 4. Homogeneidad."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-1",
+      "Artículo 1. Riesgos cubiertos."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atestaciones": [
@@ -38533,6 +38791,62 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "atenuaciones": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-3",
+      "Artículo 3. Características técnicas."
+    ]
+  ],
+  "atazar": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "atarfe": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "atarrabia": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ataun": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ateca": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "atracadero": [
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

@@ -523,6 +523,18 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-102",
       "Artículo 102. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-73",
+      "Artículo 73. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-75",
+      "Artículo 75. Participación de los municipios en los tri"
     ]
   ],
   "942n": [
@@ -759,6 +771,18 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-102",
       "Artículo 102. Financiación de instituciones del Municip"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-90",
+      "Artículo 90. Otras subvenciones a las Entidades locales"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-92",
+      "Artículo 92. Normas de gestión presupuestaria de determ"
     ]
   ],
   "941m": [
@@ -1007,6 +1031,12 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-105",
       "Artículo 105. Aplicación de la garantía de financiación"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-95",
+      "Artículo 95. Entregas a cuenta del Fondo de suficiencia"
     ]
   ],
   "941o": [

@@ -8099,6 +8099,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-62",
       "Artículo 62. Conversión a euros de cuentas anuales con "
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Política de la Pequeñ"
     ]
   ],
   "eco": [
@@ -12923,6 +12929,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-76",
       "Artículo 76. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-69",
+      "Artículo 69. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivam": [
@@ -13021,6 +13033,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-77",
       "Artículo 77. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-70",
+      "Artículo 70. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "eciiee": [
@@ -13413,6 +13431,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-87",
       "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-71",
+      "Artículo 71. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-72",
+      "Artículo 72. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-80",
+      "Artículo 80. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ecirpfp": [
@@ -13511,6 +13553,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-84",
       "Artículo 84. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivap": [
@@ -13609,6 +13657,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-85",
       "Artículo 85. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "ecd": [
@@ -14193,6 +14247,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2004-15816",
+      "title1",
+      "art-3",
+      "Artículo 3. Regla de la exclusividad."
     ]
   ],
   "ece": [
@@ -14329,6 +14389,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "eclesiastico": [

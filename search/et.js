@@ -5669,6 +5669,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-19",
       "Artículo 19. Destino del Factor de Insularidad."
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-2",
+      "Artículo 2. La colección."
     ]
   ],
   "eticos": [
@@ -7895,6 +7907,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-14",
       "Artículo 14. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2004-18573",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de los proyectos."
     ]
   ],
   "etnicas": [
@@ -10497,6 +10515,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "etologicas": [
@@ -11259,6 +11283,22 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-68",
       "Artículo 68. Equipamiento radioeléctrico prescrito."
+    ]
+  ],
+  "etxano": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "etxebarri": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

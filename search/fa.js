@@ -6237,6 +6237,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos, fines y funciones."
+    ],
+    [
+      "BOE-A-2004-3277",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de los enclaves laborales."
     ]
   ],
   "favorables": [
@@ -8721,6 +8739,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-78",
       "Artículo 78. Contenido de la licencia de empresa ferrov"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de control especial."
     ]
   ],
   "facultada": [
@@ -9287,6 +9311,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-90",
       "Artículo 90. Exclusión de viajeros."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-7",
+      "Artículo 7. Sindicato de cuotapartícipes."
     ]
   ],
   "facturar": [
@@ -14527,6 +14557,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-41",
       "Artículo 41. Administración de las infraestructuras fer"
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title8",
+      "art-29",
+      "Artículo 29. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2004-14653",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
+      "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-26",
+      "Artículo 26. Causas de la revocación y sus efectos."
     ]
   ],
   "faciliten": [
@@ -28631,6 +28679,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Compromisos adicionales."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-14",
+      "Artículo 14. Información que debe facilitarse al Consor"
     ]
   ],
   "facilitado": [
@@ -32409,6 +32463,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-47",
       "Artículo 47. Designación de Delegados."
+    ],
+    [
+      "BOE-A-2004-21762",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
+      "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-5",
+      "Artículo 5. Extensión de la cobertura."
     ]
   ],
   "facultadas": [
@@ -35047,6 +35113,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-88",
       "Artículo 88. Presentación de declaraciones falsas, inco"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-4",
+      "Artículo 4. Circunstancias determinantes de la califica"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-9",
+      "Artículo 9. Cálculo de la incidencia sobre la base de l"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-12",
+      "Artículo 12. Cálculo de la incidencia de la utilización"
     ]
   ],
   "falsos": [
@@ -43743,6 +43827,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-8",
       "Artículo 8. Aprobación de contenedores existentes que n"
+    ],
+    [
+      "BOE-A-2004-21496",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Procedimiento para la asistencia mutua "
     ]
   ],
   "favoritismo": [
@@ -47111,6 +47201,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos en materia de medio ambiente."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-18",
+      "Artículo 18. Infracción tributaria por resistencia, obs"
     ]
   ],
   "facilitadas": [
@@ -54083,6 +54179,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-45",
+      "Artículo 45. Permisos de salida ordinarios."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-46",
+      "Artículo 46. Salidas de fin de semana."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-48",
+      "Artículo 48. Salidas programadas."
     ]
   ],
   "falsificacion": [
@@ -56057,6 +56171,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-85",
       "Artículo 85. Suspensión y revocación de la habilitación"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-15",
+      "Artículo 15. Infracción tributaria por presentar incorr"
     ]
   ],
   "farmaceuticas": [
@@ -57343,6 +57463,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
       "Artículo vigésimo segundo. Creación del Mercado Ibérico"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-17",
+      "Artículo 17. Notificación de incidentes y accidentes en"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-22",
+      "Artículo 22. Constitución de la garantía."
     ]
   ],
   "facilitados": [
@@ -58435,6 +58567,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-63",
+      "Artículo 63. Faltas graves."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-64",
+      "Artículo 64. Faltas leves."
     ]
   ],
   "facultativos": [
@@ -59839,6 +59983,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-aprobacion-del-protocolo",
       "Artículo único. Aprobación del Protocolo."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2004-19120",
+      "title1",
+      "art-3",
+      "Artículo 3. Otras ayudas y resarcimiento de gastos."
     ]
   ],
   "falsedades": [
@@ -61333,6 +61489,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-60",
       "Artículo 60. Garantías de respeto a los postulados étic"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-8",
+      "Artículo 8. Tratamientos medicamentosos."
     ]
   ],
   "falseen": [
@@ -61383,6 +61545,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-23",
       "Artículo 23. Impedimentos."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title5",
+      "art-27",
+      "Artículo 27. Medidas de policía administrativa."
     ]
   ],
   "falsea": [
@@ -62351,6 +62519,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-13",
       "Artículo 13. Expedición de certificado por el Registro."
+    ],
+    [
+      "BOE-A-2004-19120",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarios."
     ]
   ],
   "fallecido": [
@@ -64921,6 +65095,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-segundo-modificacion-de-los-tipos-impositivos-de-lo",
       "Artículo segundo. Modificación de los tipos impositivos"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-65",
+      "Artículo 65. Actualización de los tipos impositivos esp"
     ]
   ],
   "fallido": [
@@ -65183,6 +65363,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-52",
       "Artículo 52. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title5",
+      "art-52",
+      "Artículo 52. Avales para garantizar valores de renta fi"
     ]
   ],
   "falso": [
@@ -65419,6 +65605,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-88",
       "Artículo 88. Presentación de declaraciones falsas, inco"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-15",
+      "Artículo 15. Infracción tributaria por presentar incorr"
     ]
   ],
   "fallezca": [
@@ -67501,6 +67693,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "fabrique": [
@@ -69599,6 +69797,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-101",
       "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-6",
+      "Artículo 6. Productos hormonales y sustancias betaagoni"
     ]
   ],
   "farmacoepidemiologia": [
@@ -70091,6 +70295,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "facilitadores": [
@@ -70727,6 +70937,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Solicitudes de información ambiental."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-12",
+      "Artículo 12. Expediente personal del menor en la ejecuc"
     ]
   ],
   "facilitarle": [
@@ -70933,6 +71149,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-21",
+      "Artículo 21. Realización de tareas socioeducativas."
     ]
   ],
   "facilitarlos": [
@@ -71387,6 +71609,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-47",
       "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis. Uso de los sistemas de identificación a"
     ]
   ],
   "faenar": [
@@ -71875,6 +72103,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-72",
+      "Artículo 72. Inspección de Seguros."
+    ],
+    [
+      "BOE-A-2004-12181",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas socioeconómicas y condiciones de es"
     ]
   ],
   "facto": [
@@ -72513,6 +72753,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Criterios generales."
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "facultando": [
@@ -74525,6 +74771,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "farmacodimanicos": [
@@ -75667,6 +75919,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-primero-objeto-de-la-ley-concepto-de-deuda-externa",
       "Artículo primero. Objeto de la ley. Concepto de deuda e"
+    ]
+  ],
+  "fadrique": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "fabero": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "fabara": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

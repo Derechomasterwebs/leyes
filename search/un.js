@@ -14329,6 +14329,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-octavo-formalidades",
       "Artículo octavo. Formalidades."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
     ]
   ],
   "unilaterales": [
@@ -16575,6 +16581,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-98",
       "Artículo 98. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-68",
+      "Artículo 68. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-83",
+      "Artículo 83. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-84",
+      "Artículo 84. Liquidación definitiva."
     ]
   ],
   "universalmente": [
@@ -18803,6 +18827,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-64",
       "Artículo 64. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "universalidad": [
@@ -22159,6 +22189,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-3",
+      "Artículo 3. Calificación unitaria de la infracción."
     ]
   ],
   "unida": [
@@ -27465,6 +27501,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-15",
       "Artículo 15. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title2",
+      "art-15",
+      "Artículo 15. Autorización de los costes de personal de "
     ]
   ],
   "universales": [
@@ -27817,6 +27859,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title4",
+      "art-23",
+      "Artículo 23. Instrucción del procedimiento sancionador."
     ]
   ],
   "uniforme": [
@@ -29527,6 +29575,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencia e información a las autoridades"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title8",
+      "art-100",
+      "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-65",
+      "Artículo 65. Sanciones disciplinarias."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-80",
+      "Artículo 80. Medidas cautelares durante el procedimient"
     ]
   ],
   "unificar": [
@@ -30727,6 +30793,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-97",
       "Artículo 97. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-90",
+      "Artículo 90. Otras subvenciones a las Entidades locales"
     ]
   ],
   "unificadas": [
@@ -32269,6 +32341,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-11",
       "Artículo 11. La Dirección General de Política Comercial"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Comercio Exterior."
     ]
   ],
   "uniformemente": [
@@ -32725,6 +32803,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "unifica": [
@@ -33003,6 +33087,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Artículo 9. Relaciones interprofesionales y trabajo en "
+    ],
+    [
+      "BOE-A-2004-15567",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "uniese": [
@@ -33317,6 +33407,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-13",
       "Artículo 13. Normas para la valoración de bienes inmueb"
+    ]
+  ],
+  "unionista": [
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-7",
+      "Artículo 7. Reivindicación de prioridad unionista."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-20",
+      "Artículo 20. Inscripción y publicación del diseño regis"
+    ]
+  ],
+  "unionistas": [
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-50",
+      "Artículo 50. Inscripciones en el Registro de diseños."
+    ]
+  ],
+  "unx": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

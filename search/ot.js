@@ -6679,6 +6679,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-15",
       "Artículo 15. Constitución del órgano de representación "
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-6",
+      "Artículo 6. Ramos de seguro."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-69",
+      "Artículo 69. Distribución de competencias."
     ]
   ],
   "otorgue": [
@@ -10305,6 +10317,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-4",
       "Artículo 4. Acceso al Registro nacional de instruccione"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title6",
+      "art-39",
+      "Artículo 39. Contenido de la solicitud de inscripción d"
     ]
   ],
   "otorgandole": [
@@ -10421,6 +10439,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-12",
       "Artículo 12. Propuesta y comunicación de candidaturas."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-10",
+      "Artículo 10. Examen de forma y legitimación."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title6",
+      "art-41",
+      "Artículo 41. Procedimiento de inscripción."
     ]
   ],
   "otorgantes": [
@@ -11747,6 +11777,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title14",
       "art-377",
       "Artículo 377."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría de Estado de Telecomunicaciones "
     ]
   ],
   "otorga": [
@@ -12935,6 +12971,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-19",
       "Artículo 19. Condiciones."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "otpce": [
@@ -13387,6 +13429,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-41",
       "Artículo 41. Administración de las infraestructuras fer"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-13",
+      "Artículo 13. Capital social y fondo mutual."
     ]
   ],
   "otorgaren": [
@@ -13779,6 +13827,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-16",
       "Artículo 16. Reconocimiento de una distinción de la efi"
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretaría General de Comercio Exterior."
     ]
   ],
   "otorgarlo": [
@@ -14137,6 +14191,14 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ]
+  ],
+  "otivar": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

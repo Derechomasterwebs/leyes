@@ -2931,6 +2931,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2591",
+      "title1",
+      "art-4",
+      "Artículo 4. Código de identificación personal del Siste"
     ]
   ],
   "localizacion": [
@@ -4833,6 +4839,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-1",
+      "Artículo 1. Cobertura de la responsabilidad civil por d"
     ]
   ],
   "lomo": [
@@ -10859,6 +10871,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-39",
       "Artículo 39. Información sobre rectificaciones del suje"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-82",
+      "Artículo 82. Tributos y afiliación obligatoria."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-88",
+      "Artículo 88. Condiciones para el ejercicio de la activi"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-36",
+      "Artículo 36. Adopción y cumplimiento de la decisión sob"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-51",
+      "Artículo 51. Domicilio durante las salidas y permisos."
     ]
   ],
   "localizadas": [
@@ -11291,6 +11327,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-37",
       "Artículo 37. Objetivos medioambientales menos rigurosos"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-27",
+      "Artículo 27. Disolución."
     ]
   ],
   "logisticas": [
@@ -11966,6 +12008,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title3",
+      "art-33",
+      "Artículo 33. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2004-21688",
       "title3",
       "art-33",
       "Artículo 33. Otras normas comunes."
@@ -13697,6 +13751,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "locomocion": [
@@ -14055,6 +14115,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-44",
       "Artículo 44. Práctica de notificaciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto de la ley y definiciones."
     ]
   ],
   "longitud": [
@@ -15571,6 +15637,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-7",
+      "Artículo 7. Gastos complementarios."
     ]
   ],
   "logran": [
@@ -16137,6 +16209,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-29",
       "Artículo 29. Prescripciones relativas al mantenimiento."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-10",
+      "Artículo 10. Mutuas y cooperativas a prima variable."
     ]
   ],
   "logo": [
@@ -16769,6 +16847,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-28",
       "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "longitudes": [
@@ -16939,6 +17023,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "localmente": [
@@ -17223,6 +17313,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "lorca": [
@@ -17423,6 +17519,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "loteria": [
@@ -17905,6 +18007,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-13",
       "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-51",
+      "Artículo 51. Domicilio durante las salidas y permisos."
     ]
   ],
   "lobon": [
@@ -18037,6 +18145,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "loreto": [
@@ -18137,6 +18251,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "lodon": [
@@ -18161,6 +18281,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-16",
       "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "lor": [
@@ -18765,6 +18891,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "loco": [
@@ -19033,6 +19165,76 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-110",
       "Artículo 110. Bases y tipos de cotización a la Segurida"
+    ]
+  ],
+  "locarno": [
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-1",
+      "Artículo 1. Contenido de la solicitud de registro."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-3",
+      "Artículo 3. Clasificación e indicación de los productos"
+    ]
+  ],
+  "loja": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "loeches": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "losar": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lopera": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "locubin": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lozoyuela": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lozoya": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

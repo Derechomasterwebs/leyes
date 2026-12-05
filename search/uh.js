@@ -76,5 +76,13 @@ window.BOE_SEARCH_SHARDS["uh"] = {
       "art-8",
       "Artículo 8. Fase 2. Condiciones e indicadores para su e"
     ]
+  ],
+  "uharte": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
   ]
 };

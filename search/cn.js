@@ -1977,6 +1977,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "cni": [
@@ -2585,6 +2591,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title5",
       "art-21",
       "Artículo 21. Junta de Inversiones Exteriores."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cnpa": [

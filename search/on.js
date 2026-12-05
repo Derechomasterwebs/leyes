@@ -2717,6 +2717,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "onr": [
@@ -3265,6 +3277,42 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
       "Artículo tercero. Modificación de la Ley 41/1995, de 22"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación del Plan técnico nacional de la "
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-2",
+      "Artículo 2. Reserva provisional de frecuencias."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-3",
+      "Artículo 3. Características técnicas."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-4",
+      "Artículo 4. Instalación de más de una estación."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-5",
+      "Artículo 5. Número de programas en cada canal múltiple."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-10",
+      "Artículo 10. Inspección técnica de las instalaciones."
     ]
   ],
   "ondeara": [
@@ -3351,6 +3399,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ongd": [
@@ -3585,6 +3639,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ondara": [
@@ -3593,6 +3653,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title15",
       "art-23-11",
       "Artículo 23. Sistema Marina Alta."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "onil": [
@@ -3601,6 +3667,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title15",
       "art-25-11",
       "Artículo 25. Sistema Vinalopó-Alacantí."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ontur": [
@@ -3609,6 +3681,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title18",
       "art-48-4",
       "Artículo 48. Principales determinaciones de los program"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "oncologicos": [
@@ -3907,6 +3985,30 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-16",
       "Artículo 16. Defectos específicos importantes de los co"
+    ]
+  ],
+  "onati": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ondarroa": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ona": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

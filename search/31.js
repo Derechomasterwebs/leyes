@@ -54,5 +54,13 @@ window.BOE_SEARCH_SHARDS["31"] = {
       "art-1",
       "Artículo 1. Concesión de un crédito extraordinario en e"
     ]
+  ],
+  "31db": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-6-2",
+      "Artículo 6. Intensidad de campo máxima permitida."
+    ]
   ]
 };

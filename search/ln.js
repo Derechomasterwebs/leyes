@@ -87,6 +87,12 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title3",
       "art-6",
       "Artículo 6. Proyectos de investigación y actividades su"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-99",
+      "Artículo 99. Fondos de Compensación Interterritorial."
     ]
   ],
   "lnstituciones": [
@@ -189,6 +195,12 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title1",
       "art-5",
       "Artículo 5. Cobertura de la responsabilidad civil media"
+    ],
+    [
+      "BOE-A-2004-16317",
+      "title1",
+      "art-4",
+      "Artículo 4. Certificado acreditativo de un seguro."
     ]
   ],
   "lnternacional": [
@@ -202,6 +214,12 @@ window.BOE_SEARCH_SHARDS["ln"] = {
   "lnterministerial": [
     [
       "BOE-A-2005-21525",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2004-21688",
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"

@@ -667,6 +667,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-5",
       "Artículo 5. Inclusión y exclusión de la Red Ferroviaria"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
     ]
   ],
   "evaluacion": [
@@ -11103,6 +11109,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-10",
       "Artículo 10. Exigencias básicas de seguridad estructura"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-3",
+      "Artículo 3. Pérdida de beneficios."
     ]
   ],
   "evaluado": [
@@ -15949,6 +15961,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-80",
+      "Artículo 80. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evaluada": [
@@ -17709,6 +17733,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-20",
       "Artículo 20. Definición y objeto."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-9",
+      "Artículo 9. Cálculo de la tasa."
     ]
   ],
   "evaluables": [
@@ -18163,6 +18193,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-16",
       "Artículo 16. Competencias del Consejo de Administración"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones del Bibliotecario y de los Deleg"
     ]
   ],
   "evacuara": [
@@ -18731,6 +18767,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-38",
       "Artículo 38. Interesados."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-45",
+      "Artículo 45. Corrección de errores."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-65",
+      "Artículo 65. Sanciones disciplinarias."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-66",
+      "Artículo 66. Sanción de separación."
     ]
   ],
   "evaporada": [
@@ -19845,6 +19899,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-78",
       "Artículo 78. Adaptación de la Ley del Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-62",
+      "Artículo 62. Faltas muy graves."
     ]
   ],
   "eviten": [
@@ -20453,6 +20513,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-7",
       "Artículo 7. Descontaminación de suelos."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "evitarse": [
@@ -20707,6 +20773,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-16",
       "Artículo 16. Aparcamiento y elementos de control y prot"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "evaluarle": [
@@ -25261,6 +25333,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-129",
       "Artículo 129. Cesión de cartera."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-50",
+      "Artículo 50. Cesión de cartera y fusión transfronteriza"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-79",
+      "Artículo 79. Cesión de cartera."
     ]
   ],
   "evidenciar": [
@@ -27077,6 +27161,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-50",
       "Artículo 50. Quebrantamiento de la ejecución."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-31",
+      "Artículo 31. Ingreso en el centro."
     ]
   ],
   "evacuandose": [
@@ -27297,6 +27387,14 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "evadidos": [
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-31",
+      "Artículo 31. Ingreso en el centro."
     ]
   ]
 };

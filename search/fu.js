@@ -7909,6 +7909,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
     ]
   ],
   "funcionarios": [
@@ -22907,6 +22913,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-19",
       "Artículo 19. Convocatoria y quórum del Consejo de Admin"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-35",
+      "Artículo 35. Traslados."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-38",
+      "Artículo 38. Asistencia sanitaria."
     ]
   ],
   "fundamentada": [
@@ -25355,6 +25373,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title3",
+      "art-15",
+      "Artículo 15. Motivos de denegación de registro."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-26",
+      "Artículo 26. Inadmisión y desistimiento de la oposición"
     ]
   ],
   "funcionalmente": [
@@ -29451,6 +29481,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-10",
       "Artículo 10. Informe de seguridad."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-24",
+      "Artículo 24. Transformación, fusión, escisión y agrupac"
     ]
   ],
   "futuros": [
@@ -32323,6 +32359,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Consejo de Defensa Nacional."
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-5",
+      "Artículo 5. Valores límite de emisión y Plan nacional d"
     ]
   ],
   "fumando": [
@@ -33751,6 +33793,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-29",
       "Artículo 29. El Tribunal Económico-administrativo Centr"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-73",
+      "Artículo 73. Junta Consultiva de Seguros y Fondos de Pe"
+    ],
+    [
+      "BOE-A-2004-2590",
+      "title1",
+      "art-5",
+      "Artículo 5. Comisión Técnica Delegada y grupos de traba"
+    ],
+    [
+      "BOE-A-2004-2224",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento."
     ]
   ],
   "fuesen": [
@@ -37349,6 +37409,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-24",
+      "Artículo 24. Procedimiento de actuación."
     ]
   ],
   "funde": [
@@ -38663,6 +38729,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-4",
       "Artículo 4. Procedimiento de colegiación."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-25",
+      "Artículo 25. Contenido del escrito de oposición."
     ]
   ],
   "fundacionales": [
@@ -38947,6 +39019,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-33",
       "Artículo 33. Otros instrumentos."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-8",
+      "Artículo 8. Participación de los cuotapartícipes en los"
     ]
   ],
   "fusionadas": [
@@ -40723,6 +40807,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-37",
       "Artículo 37. Obras y actividades ilegales."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title2",
+      "art-1",
+      "Artículo 1. Contenido de la solicitud de registro."
     ]
   ],
   "fundamentara": [
@@ -44463,6 +44553,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-29",
       "Artículo 29. Procedimiento de otorgamiento de las autor"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-ter",
+      "Artículo 22 ter. Evaluación de la adquisición de partic"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-36",
+      "Artículo 36. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title4",
+      "art-24",
+      "Artículo 24. Presentación y fundamento de las oposicion"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-49",
+      "Artículo 49. Examen y resolución de la solicitud."
     ]
   ],
   "funcionado": [
@@ -44599,6 +44713,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title11",
       "art-509",
       "Artículo 509. Impugnaciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-80",
+      "Artículo 80. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-35",
+      "Artículo 35. Traslados."
     ]
   ],
   "fusionado": [
@@ -46141,6 +46267,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Obligaciones relativas a las participa"
     ]
   ],
   "funcionariado": [
@@ -46751,6 +46883,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-87",
       "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-72",
+      "Artículo 72. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-80",
+      "Artículo 80. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "fueloleo": [
@@ -47369,6 +47513,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Obras financiables."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-6",
+      "Artículo 6. Ramos de seguro."
     ]
   ],
   "fuertes": [
@@ -48737,6 +48887,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas extraordinarias para la dinamizaci"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "fundador": [
@@ -49301,6 +49457,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-14",
+      "Artículo 14. Incumplimientos."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-55",
+      "Artículo 55. Medios de contención."
     ]
   ],
   "fuerte": [
@@ -49489,6 +49657,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-57",
       "Artículo 57. Formulario abreviado de notificación."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "fundadora": [
@@ -49773,6 +49947,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Instalación y comprobación del funcionamien"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-6-2",
+      "Artículo 6. Intensidad de campo máxima permitida."
     ]
   ],
   "fusiona": [
@@ -49923,6 +50103,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-septimo-modificacion-de-los-valores-de-las-primas-d",
       "Artículo séptimo. Modificación de los valores de las pr"
+    ],
+    [
+      "BOE-A-2004-3373",
+      "title2",
+      "art-6",
+      "Artículo 6. Daños excluidos."
     ]
   ],
   "fueleu": [
@@ -51001,6 +51187,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "funcionamientos": [
@@ -51257,6 +51449,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "fundiendo": [
@@ -51421,6 +51619,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-92",
       "Artículo 92. Declaración de urgente ocupación de determ"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "fusionada": [
@@ -51979,6 +52183,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "fuencarral": [
@@ -52151,6 +52361,22 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-12",
       "Artículo 12. Insignia y logotipo."
+    ]
+  ],
+  "fuentiduena": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "fuencaliente": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

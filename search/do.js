@@ -1127,6 +1127,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Orgánica 3/2007, de "
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-18",
+      "Artículo 18. Fondo de garantía."
     ]
   ],
   "dominio": [
@@ -6041,6 +6047,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
       "Artículo vigésimo segundo. Creación del Mercado Ibérico"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-39",
+      "Artículo 39. Medidas de control especial."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-40",
+      "Artículo 40. Infracciones administrativas."
     ]
   ],
   "documentos": [
@@ -8063,6 +8081,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-5",
       "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2004-18573",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de los proyectos."
     ]
   ],
   "donaciones": [
@@ -12447,6 +12471,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-18",
+      "Artículo 18. Fondo de garantía."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Condiciones para el ejercicio de la ac"
     ]
   ],
   "domicilio": [
@@ -14053,6 +14089,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-43",
       "Artículo 43. Aplicación de resultados."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "dotaran": [
@@ -14457,6 +14499,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-106",
       "Artículo 106. Transferencias a Comunidades Autónomas co"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-98",
+      "Artículo 98. Transferencias a Comunidades Autónomas cor"
     ]
   ],
   "doctorado": [
@@ -22035,6 +22083,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones en la ejecución de las obras."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-72",
+      "Artículo 72. Inspección de Seguros."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-79",
+      "Artículo 79. Procedimiento abreviado."
     ]
   ],
   "domingos": [
@@ -22441,6 +22501,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Domingos y festivos."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-46",
+      "Artículo 46. Salidas de fin de semana."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "domiciliario": [
@@ -24169,6 +24241,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-22",
       "Artículo 22. Los Distritos."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
     ]
   ],
   "dota": [
@@ -24471,6 +24549,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-96",
       "Artículo 96. Compensación a los Ayuntamientos de los be"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-89",
+      "Artículo 89. Compensación a los Ayuntamientos de los be"
     ]
   ],
   "dotada": [
@@ -25881,6 +25965,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "doctrina": [
@@ -26417,6 +26513,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-61",
       "Artículo 61. Recurso de alzada ordinario, recurso extra"
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsabilidad de los autores de las obra"
     ]
   ],
   "documentales": [
@@ -27755,6 +27857,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "articulo-vigesimo-primero-racionalizacion-de-los-costes-del-",
       "Artículo vigésimo primero. Racionalización de los coste"
+    ],
+    [
+      "BOE-A-2004-3877",
+      "title1",
+      "art-9",
+      "Artículo 9. Retribución."
     ]
   ],
   "documentar": [
@@ -28869,6 +28977,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-quinto-contenido-de-los-acuerdos-de-compensacion-co",
       "Artículo quinto. Contenido de los acuerdos de compensac"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-50",
+      "Artículo 50. Cesión de cartera y fusión transfronteriza"
     ]
   ],
   "domiciliados": [
@@ -30305,6 +30419,60 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-10",
       "Artículo 10. Órgano competente para la concesión y reti"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto de la ley y definiciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-53",
+      "Artículo 53. Deber de información al tomador del seguro"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-77",
+      "Artículo 77. Deber de colaboración con los Estados miem"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-79",
+      "Artículo 79. Cesión de cartera."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-80",
+      "Artículo 80. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-83",
+      "Artículo 83. Determinación de condiciones de ejercicio."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-88",
+      "Artículo 88. Condiciones para el ejercicio de la activi"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-89",
+      "Artículo 89. Normas especiales de intervención de sucur"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title4",
+      "art-91",
+      "Artículo 91. Entidades reaseguradoras domiciliadas en o"
     ]
   ],
   "documentaran": [
@@ -31607,6 +31775,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Grupo de sociedades."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-5",
+      "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-20",
+      "Artículo 20. Contabilidad y deber de consolidación."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-77",
+      "Artículo 77. Deber de colaboración con los Estados miem"
     ]
   ],
   "documentados": [
@@ -32793,6 +32979,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2004-2124",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "dotar": [
@@ -34671,6 +34863,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-13",
       "Artículo 13. Excepción por técnicas innovadoras o por o"
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-17",
+      "Artículo 17. Infracción tributaria por incumplir obliga"
     ]
   ],
   "dolosa": [
@@ -35045,6 +35243,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-41",
       "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-42",
+      "Artículo 42. Responsabilidad de los que ejercen cargos "
     ]
   ],
   "dotandola": [
@@ -38411,6 +38615,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-50",
       "Artículo 50. Notificaciones."
+    ],
+    [
+      "BOE-A-2004-21496",
+      "title1",
+      "art-5",
+      "Artículo 5. Toma de declaraciones y realización de veri"
     ]
   ],
   "doctrinal": [
@@ -40699,6 +40909,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "articulo-vigesimo-tercero-modificacion-de-los-limites-maximo",
       "Artículo vigésimo tercero. Modificación de los límites "
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-8",
+      "Artículo 8. Vínculos estrechos."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-20",
+      "Artículo 20. Contabilidad y deber de consolidación."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-77",
+      "Artículo 77. Deber de colaboración con los Estados miem"
     ]
   ],
   "doctorados": [
@@ -45301,6 +45529,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-41",
       "Artículo 41. Sistema de hemovigilancia."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-4",
+      "Artículo 4. Excepciones por tratamiento zootécnico."
+    ],
+    [
+      "BOE-A-2004-18573",
+      "title1",
+      "art-2",
+      "Artículo 2. Consentimiento de los progenitores para la "
     ]
   ],
   "dote": [
@@ -48089,6 +48335,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-20",
       "Artículo 20. Plataformas de validación de certificados "
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Telecomunicaciones y T"
     ]
   ],
   "dorso": [
@@ -48559,6 +48811,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-99",
       "Artículo 99. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-73",
+      "Artículo 73. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-76",
+      "Artículo 76. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-81",
+      "Artículo 81. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-83",
+      "Artículo 83. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-92",
+      "Artículo 92. Normas de gestión presupuestaria de determ"
     ]
   ],
   "dotan": [
@@ -48669,6 +48951,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-107",
       "Artículo 107. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-99",
+      "Artículo 99. Fondos de Compensación Interterritorial."
     ]
   ],
   "donasen": [
@@ -48757,6 +49045,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "domiciliaciones": [
@@ -49065,6 +49359,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-6",
       "Artículo 6. Alojamiento a bordo de los buques pesqueros"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-30",
+      "Artículo 30. Normativa de funcionamiento interno."
     ]
   ],
   "donada": [
@@ -50363,6 +50663,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-109",
       "Artículo 109. Dotación de Compensación de Insularidad."
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-69",
+      "Artículo 69. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-70",
+      "Artículo 70. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-71",
+      "Artículo 71. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-72",
+      "Artículo 72. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-80",
+      "Artículo 80. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "dosificaciones": [
@@ -50521,6 +50869,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-6",
       "Artículo 6. No discriminación."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title5",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "donador": [
@@ -50569,6 +50923,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio de altruismo."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "donarse": [
@@ -50895,6 +51255,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "documen": [
@@ -51473,6 +51839,14 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-56",
       "Artículo 56. Recursos económicos."
+    ]
+  ],
+  "doneztebeko": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

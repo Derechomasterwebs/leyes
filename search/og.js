@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["og"] = {
       "art-153",
       "Artículo 153. Requisitos de los operadores de gestión i"
     ]
+  ],
+  "ogijares": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
   ]
 };

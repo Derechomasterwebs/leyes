@@ -3621,6 +3621,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-12",
       "Artículo 12. Resolución."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-71",
+      "Artículo 71. Procedimiento ordinario: inicio."
     ]
   ],
   "jefatura": [
@@ -6403,6 +6409,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-14",
       "Artículo 14. De los Delegados de prevención."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Telecomunicaciones y T"
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title3",
+      "art-8",
+      "Artículo 8. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2004-5118",
+      "title4",
+      "art-10",
+      "Artículo 10. Personal directivo."
     ]
   ],
   "jerez": [
@@ -6567,6 +6591,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-28",
       "Artículo 28. Organización."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "jerarquizados": [
@@ -6765,6 +6795,22 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones empresariales."
+    ]
+  ],
+  "jerica": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "jete": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

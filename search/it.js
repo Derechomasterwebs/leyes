@@ -2123,6 +2123,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title7",
       "art-105",
       "Artículo 105. Aplicación de la garantía de financiación"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title7",
+      "art-97",
+      "Artículo 97. Aplicación de la garantía de financiación "
     ]
   ],
   "itc": [
@@ -3975,6 +3981,22 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-7",
       "Artículo 7. Diseño y personalización gráfica."
+    ]
+  ],
+  "itsasondo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "itrabo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

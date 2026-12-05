@@ -2207,6 +2207,84 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-14",
       "Artículo 14. Control según el artículo VI del Convenio "
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-5",
+      "Artículo 5. Seguimiento de los buques que penetren en l"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-6",
+      "Artículo 6. Uso de los sistemas de identificación autom"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis. Uso de los sistemas de identificación a"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-6-ter",
+      "Artículo 6 ter. Uso de sistemas de identificación y seg"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-7",
+      "Artículo 7. Utilización de los sistemas de organización"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-8",
+      "Artículo 8. Seguimiento del cumplimiento del servicio d"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-9",
+      "Artículo 9. Infraestructura para los sistemas de notifi"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-11",
+      "Artículo 11. Investigación de accidentes."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos de información para el transpor"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-17",
+      "Artículo 17. Notificación de incidentes y accidentes en"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas relativas a los incidentes o accid"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title4",
+      "art-21",
+      "Artículo 21. Planes de acogida de buques necesitados de"
     ]
   ],
   "omitidos": [
@@ -2323,6 +2401,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-85",
       "Artículo 85. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2004-18398",
+      "title3",
+      "art-4",
+      "Artículo 4. Circunstancias determinantes de la califica"
     ]
   ],
   "omitir": [
@@ -3053,6 +3137,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-88",
       "Artículo 88. Presentación de declaraciones falsas, inco"
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-48",
+      "Artículo 48. Petición de restablecimiento."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-49",
+      "Artículo 49. Examen y resolución de la solicitud."
     ]
   ],
   "omitida": [
@@ -4071,6 +4167,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-70",
       "Artículo 70. Solicitud de restablecimiento de derechos."
+    ],
+    [
+      "BOE-A-2004-17826",
+      "title7",
+      "art-48",
+      "Artículo 48. Petición de restablecimiento."
     ]
   ],
   "omel": [

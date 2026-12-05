@@ -2403,6 +2403,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-52",
       "Artículo 52. Infracciones."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-54",
+      "Artículo 54. Vigilancia y seguridad."
     ]
   ],
   "ilicito": [
@@ -5881,6 +5887,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-40",
       "Artículo 40. Plazo de resolución y efectos del silencio"
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-59",
+      "Artículo 59. Fundamento y ámbito de aplicación."
     ]
   ],
   "ilegitimos": [
@@ -6465,6 +6477,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-17",
       "Artículo 17. Reconocimiento de empresas catalogadoras."
+    ],
+    [
+      "BOE-A-2004-14245",
+      "title1",
+      "art-3",
+      "Artículo 3. Solicitudes de participación en el régimen "
+    ],
+    [
+      "BOE-A-2004-14245",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicaciones de participación en el régim"
     ]
   ],
   "iluminadores": [
@@ -6939,6 +6963,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "iliquida": [
@@ -7075,6 +7105,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ilustrisimo": [
@@ -7305,6 +7341,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "ileso": [

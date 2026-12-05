@@ -294,5 +294,13 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "art-535-bis",
       "Artículo 535 bis. Sociedad cotizada con propósito para "
     ]
+  ],
+  "spiritus": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
   ]
 };

@@ -56,5 +56,21 @@ window.BOE_SEARCH_SHARDS["rr"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "rrillos": [
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-65",
+      "Artículo 65. Actualización de los tipos impositivos esp"
+    ]
+  ],
+  "rrega": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
   ]
 };

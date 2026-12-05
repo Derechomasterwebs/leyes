@@ -12339,6 +12339,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Ejecución."
+    ],
+    [
+      "BOE-A-2004-21830",
+      "title1",
+      "art-10",
+      "Artículo 10. Cláusula de reserva de dominio."
     ]
   ],
   "utilizadas": [
@@ -16905,6 +16911,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-12",
       "Artículo 12. Mantenimiento de la eficiencia energética "
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-48",
+      "Artículo 48. Ejercicio de actividades y uso de denomina"
     ]
   ],
   "utilizarlas": [
@@ -17015,6 +17027,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "utilidades": [
@@ -17173,6 +17191,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-48",
       "Artículo 48. Caudales de la Academia."
+    ],
+    [
+      "BOE-A-2004-9434",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "utilizable": [
@@ -17591,6 +17615,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de las tasas por reserva de"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2004-18573",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de los proyectos."
     ]
   ],
   "uti": [
@@ -17845,6 +17881,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2004-12011",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "uterinos": [
@@ -17919,6 +17961,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-24",
       "Artículo 24. Obligaciones del interno."
+    ],
+    [
+      "BOE-A-2004-15601",
+      "title2",
+      "art-30",
+      "Artículo 30. Normativa de funcionamiento interno."
     ]
   ],
   "utillajes": [
@@ -18023,6 +18071,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ],
   "utilizaria": [
@@ -18295,6 +18349,22 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ]
+  ],
+  "utebo": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "utrera": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-8-2",
+      "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
   ]
 };

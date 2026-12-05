@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["40"] = {
       "art-153",
       "Artículo 153. Normas básicas de circulación de biciclet"
     ]
+  ],
+  "40db": [
+    [
+      "BOE-A-2004-6292",
+      "title1",
+      "art-6-2",
+      "Artículo 6. Intensidad de campo máxima permitida."
+    ]
   ]
 };

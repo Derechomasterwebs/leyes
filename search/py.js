@@ -643,6 +643,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title6",
       "art-41",
       "Artículo 41. Incidencias de la titularidad posteriores "
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Turismo y Comercio."
+    ],
+    [
+      "BOE-A-2004-12016",
+      "title1",
+      "art-14",
+      "Artículo 14. Dirección General de Política de la Pequeñ"
     ]
   ],
   "pymes": [
@@ -1182,6 +1194,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
     ],
     [
       "BOE-A-2005-21525",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2004-21688",
       "title1",
       "art-2",
       "Artículo 2. De la aprobación de los estados de gastos e"

@@ -5641,6 +5641,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto del procedimiento."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo y principio de reciprocida"
     ]
   ],
   "equidad": [
@@ -9873,6 +9879,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-99",
       "Artículo 99. Acceso de los usuarios."
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-6",
+      "Artículo 6. Ramos de seguro."
     ]
   ],
   "equipamiento": [
@@ -12481,6 +12493,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2004-21688",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
     ]
   ],
   "equitativo": [
@@ -13263,6 +13287,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-4",
       "Artículo 4. Clases de permiso de conducción y edad requ"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-6",
+      "Artículo 6. Uso de los sistemas de identificación autom"
     ]
   ],
   "equivalent": [
@@ -15349,6 +15385,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-123",
       "Artículo 123. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2004-18908",
+      "title3",
+      "art-26",
+      "Artículo 26. Causas de la revocación y sus efectos."
     ]
   ],
   "equiparados": [
@@ -16473,6 +16515,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-21-2001-de-27-de-dici",
       "Artículo cuarto. Modificación de la Ley 21/2001, de 27 "
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-6",
+      "Artículo 6. Uso de los sistemas de identificación autom"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis. Uso de los sistemas de identificación a"
+    ],
+    [
+      "BOE-A-2004-2752",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistemas registradores de datos de la trav"
     ]
   ],
   "equipar": [
@@ -17267,6 +17327,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "equilibrios": [
@@ -17933,6 +17999,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-3",
       "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2004-5117",
+      "title2",
+      "art-8",
+      "Artículo 8. Instalaciones equipadas con caldera mixta."
     ]
   ],
   "equiparse": [
@@ -18401,6 +18473,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-23",
       "Artículo 23. Beneficiarios."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-3",
+      "Artículo 3. Excepciones por tratamientos terapéuticos."
+    ],
+    [
+      "BOE-A-2004-19312",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones para los intercambios intracomu"
     ]
   ],
   "equidistribucion": [
@@ -19025,6 +19115,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-22",
       "Artículo 22. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2004-6426",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los titulares de explotació"
     ]
   ],
   "equina": [

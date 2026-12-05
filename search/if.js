@@ -33,6 +33,12 @@ window.BOE_SEARCH_SHARDS["if"] = {
       "title3",
       "art-36",
       "Artículo 36. Financiación de medidas del sector de la p"
+    ],
+    [
+      "BOE-A-2004-12181",
+      "title1",
+      "art-7",
+      "Artículo 7. Distribución territorial de créditos."
     ]
   ],
   "ifva": [
