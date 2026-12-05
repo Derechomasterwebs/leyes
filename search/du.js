@@ -5689,6 +5689,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-12",
+      "Artículo 12. Beneficios fiscales."
     ]
   ],
   "duda": [
@@ -8975,6 +8981,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "duplicadas": [
@@ -10841,6 +10853,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-67",
+      "Artículo 67. Medidas cautelares."
     ]
   ],
   "dura": [
@@ -11205,6 +11223,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-108",
       "Artículo 108. Homologación."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-10",
+      "Artículo 10. Métodos aplicables."
     ]
   ],
   "durase": [
@@ -11571,6 +11595,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-3",
+      "Artículo 3. Características mínimas."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-4",
+      "Artículo 4. Nomenclatura normalizada en la clasificació"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-7",
+      "Artículo 7. Grupos y grados establecidos para los trigo"
     ]
   ],
   "duques": [
@@ -11831,6 +11879,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-11",
       "Artículo 11. Criterios generales de capitalización de l"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
     ]
   ],
   "duplicar": [
@@ -12091,6 +12145,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-210",
       "Artículo 210."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-66",
+      "Artículo 66. Porcentajes de reducción aplicables a dete"
     ]
   ],
   "duchar": [
@@ -12323,6 +12383,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-6-5",
       "Artículo 6. Certificado de conformidad."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-3",
+      "Artículo 3. Características mínimas."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-4",
+      "Artículo 4. Nomenclatura normalizada en la clasificació"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-5",
+      "Artículo 5. Asignación de las diferentes partidas de tr"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-8",
+      "Artículo 8. Métodos de análisis de referencia."
     ]
   ],
   "dudarse": [
@@ -12559,6 +12649,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-5",
+      "Artículo 5. Asignación de las diferentes partidas de tr"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-8",
+      "Artículo 8. Métodos de análisis de referencia."
     ]
   ],
   "durango": [

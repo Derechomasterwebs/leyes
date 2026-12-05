@@ -409,6 +409,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "fcas": [

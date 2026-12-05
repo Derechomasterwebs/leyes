@@ -31631,6 +31631,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-7",
+      "Artículo 7. Creación de la sociedad «Aena Aeropuertos, "
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-9",
+      "Artículo 9. Patrimonio aeroportuario."
     ]
   ],
   "aceptables": [
@@ -35843,6 +35855,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-8",
+      "Artículo 8. Evaluación."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-13",
+      "Artículo 13. Comités de Coordinación Aeroportuaria"
     ]
   ],
   "aceptacion": [
@@ -46513,6 +46537,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-5",
       "Artículo 5. El Servicio Público de Empleo Estatal."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title4",
+      "art-24",
+      "Artículo 24. Planes de mejora de calidad del aire."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
     ]
   ],
   "acordes": [
@@ -47409,6 +47445,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-8",
       "Artículo 8. Acceso de las personas usuarias a los servi"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
     ]
   ],
   "activamente": [
@@ -48203,6 +48245,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-8",
       "Artículo 8. Acceso de las personas usuarias a los servi"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-16",
+      "Artículo 16. Adaptación de la legislación de Seguridad "
     ]
   ],
   "actuar": [
@@ -57267,6 +57321,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-50",
+      "Artículo 50. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-26",
+      "Artículo 26. Fondo de comercio de consolidación y difer"
     ]
   ],
   "actue": [
@@ -58561,6 +58639,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-19",
       "Artículo 19. Acceso a la formación."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-12",
+      "Artículo 12. Garantía financiera."
     ]
   ],
   "accesible": [
@@ -61093,6 +61177,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-12",
       "Artículo 12. Formación profesional para el empleo."
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-5",
+      "Artículo 5. Ampliación del alcance de la acreditación a"
+    ],
+    [
+      "BOE-A-2011-398",
+      "title1",
+      "articulo-unico-designacion-de-la-entidad-nacional-de-acredit",
+      "Artículo único. Designación de la Entidad Nacional de A"
     ]
   ],
   "actas": [
@@ -62585,6 +62681,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-22",
       "Artículo 22. Fecha de efectividad, fecha de cese y tiem"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-1",
+      "Artículo 1. Contratos temporales."
     ]
   ],
   "aceptado": [
@@ -63537,6 +63639,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-17575",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "acumulados": [
@@ -63905,6 +64013,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-66",
+      "Artículo 66. Enajenación u otra forma de disposición de"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-72",
+      "Artículo 72. Diferencias entre el valor consolidado de "
     ]
   ],
   "acotado": [
@@ -64179,6 +64299,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
     ]
   ],
   "acorde": [
@@ -75759,6 +75885,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-98",
       "Artículo 98. Procedimiento para la inscripción."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title4",
+      "art-41",
+      "Artículo 41. Contenido de la declaración."
     ]
   ],
   "academicos": [
@@ -79253,6 +79391,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-primero-modificacion-real-decreto-1631-2006-de-29-d",
       "Artículo primero. Modificación Real Decreto 1631/2006, "
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de la situación legal de cese "
     ]
   ],
   "aceptada": [
@@ -81272,6 +81416,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
     ],
     [
       "BOE-A-2011-6230",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-15357",
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
@@ -87421,6 +87571,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de fiscalización e intervención li"
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-10",
+      "Artículo 10. Requisitos generales de participación."
     ]
   ],
   "acumular": [
@@ -93165,6 +93321,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-26",
+      "Artículo 26. Fondo de comercio de consolidación y difer"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-66",
+      "Artículo 66. Enajenación u otra forma de disposición de"
     ]
   ],
   "acogido": [
@@ -97193,6 +97361,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-24",
       "Artículo 24. Funciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones del Registro estatal."
     ]
   ],
   "acusar": [
@@ -99507,6 +99681,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-17",
       "Artículo 17. Emisión y reembolso."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-60",
+      "Artículo 60. Reducción por obtención de rendimientos de"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-11",
+      "Artículo 11. Concesión de servicios aeroportuarios."
     ]
   ],
   "accederse": [
@@ -102541,6 +102727,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones del Secretario General."
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las empresas inscritas en e"
     ]
   ],
   "aceptaciones": [
@@ -103989,6 +104181,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "acatamiento": [
@@ -107401,6 +107599,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-34",
       "Artículo 34. Precio de la cobertura."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "acogerse": [
@@ -108485,6 +108689,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-17",
       "Artículo 17. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-55",
+      "Artículo 55. Lugar de realización de las actuaciones in"
     ]
   ],
   "actuarios": [
@@ -109447,6 +109657,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen jurídico de la contratación en ADI"
+    ],
+    [
+      "BOE-A-1979-21590",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "acompanando": [
@@ -111679,6 +111895,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3",
       "Artículo 3. Fondo de capitalización."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-72",
+      "Artículo 72. Diferencias entre el valor consolidado de "
     ]
   ],
   "acoger": [
@@ -115313,6 +115547,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-21",
       "Artículo 21. Limitaciones para ocupar determinados dest"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Plan General de Contabilid"
     ]
   ],
   "acojan": [
@@ -116065,6 +116311,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-7",
       "Artículo 7. Solicitud de vacantes."
+    ],
+    [
+      "BOE-A-2011-2701",
+      "title1",
+      "art-1",
+      "Artículo 1. Programa excepcional de empleo para la tran"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-10",
+      "Artículo 10. Bonificaciones de cuotas por la contrataci"
     ]
   ],
   "actualizables": [
@@ -116945,6 +117203,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Materias primas."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-17",
+      "Artículo 17. Manual de la dependencia AFIS."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y normas de contabilidad general"
     ]
   ],
   "acumulaciones": [
@@ -117371,6 +117647,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-25",
       "Artículo 25. Criterios para la determinación de los pag"
+    ],
+    [
+      "BOE-A-2010-19958",
+      "title2",
+      "art-21",
+      "Artículo 21. Adopción de acuerdos. Acta del Consejo."
     ]
   ],
   "actor": [
@@ -118989,6 +119271,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-21",
       "Artículo 21. Garantía por daños a las personas, a los b"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-62",
+      "Artículo 62. Sanciones."
     ]
   ],
   "acreditando": [
@@ -124181,6 +124469,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-18",
       "Artículo 18. Revisión."
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de inclusión de productos die"
     ]
   ],
   "acudira": [
@@ -124773,6 +125067,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "acopio": [
@@ -125581,6 +125887,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición del umbral de exclusión."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-129",
+      "Artículo 129. Liquidación definitiva de los recursos de"
     ]
   ],
   "acogidas": [
@@ -126435,6 +126747,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-8",
       "Artículo 8. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
+    ],
+    [
+      "BOE-A-2010-12622",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-12622",
+      "title1",
+      "art-3",
+      "Artículo 3. Acreditación de la instalación de los equip"
+    ],
+    [
+      "BOE-A-2010-12622",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos de la acreditación y falta de acred"
     ]
   ],
   "acepta": [
@@ -130801,6 +131137,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-8",
+      "Artículo 8. Métodos de análisis de referencia."
     ]
   ],
   "aceitunas": [
@@ -131477,6 +131819,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-13",
       "Artículo 13. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "acreditasen": [
@@ -132793,6 +133141,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Exención parcial de la obligación de cotiza"
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-8",
+      "Artículo 8. Organización y contenido del Registro estat"
     ]
   ],
   "acceden": [
@@ -133339,6 +133693,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-211",
       "Artículo 211. Tramitación del procedimiento sancionador"
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificación de los períodos de actividad "
     ]
   ],
   "acompanen": [
@@ -134519,6 +134879,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-24",
       "Artículo 24. Empleos."
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitudes de información e inteligencia."
     ]
   ],
   "acumulando": [
@@ -134763,6 +135129,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-25",
       "Artículo 25. Criterios para la determinación de los pag"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
     ]
   ],
   "actualizaran": [
@@ -135431,6 +135803,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-77",
+      "Artículo 77. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
     ]
   ],
   "activaran": [
@@ -135575,6 +135965,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-88",
+      "Artículo 88. Tasa de Seguridad aeroportuaria."
     ]
   ],
   "accione": [
@@ -136261,6 +136657,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-125",
+      "Artículo 125. Retenciones a practicar a las Entidades l"
     ]
   ],
   "acusacion": [
@@ -137987,6 +138389,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-297",
       "Artículo 297. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title3",
+      "art-9",
+      "Artículo 9. Iniciación de procedimiento."
     ]
   ],
   "aceptarse": [
@@ -138775,6 +139183,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-118",
       "Artículo 118. Sustitución."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-84",
+      "Artículo 84. Información segmentada."
     ]
   ],
   "aceptable": [
@@ -140981,6 +141395,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
     ]
   ],
   "accidental": [
@@ -142005,6 +142425,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-11",
       "Artículo 11. Medidas laborales y de Seguridad Social pa"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-14",
+      "Artículo 14. Medidas laborales y de Seguridad Social."
     ]
   ],
   "actuante": [
@@ -144555,6 +144981,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-35",
       "Artículo 35. Desplazamientos para consulta médica o ing"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-55",
+      "Artículo 55. Lugar de realización de las actuaciones in"
     ]
   ],
   "acuiferos": [
@@ -145609,6 +146041,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-3",
+      "Artículo 3. Declaración y autorización de aprovechamien"
     ]
   ],
   "acomodan": [
@@ -147071,6 +147515,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-43",
       "Artículo 43. Acta de inspección."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "accidentados": [
@@ -149115,6 +149565,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-29",
       "Artículo 29. Presidencia del Consejo General."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-8",
+      "Artículo 8. De la prescripción en la receta médica elec"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title5",
+      "art-14",
+      "Artículo 14. Receta médica privada electrónica."
     ]
   ],
   "acogiendo": [
@@ -149677,6 +150139,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-15",
       "Artículo 15. Condiciones de dispensación."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15",
+      "Artículo 15. Actuaciones del farmacéutico de oficina de"
     ]
   ],
   "actora": [
@@ -151799,6 +152267,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Financiación de los desguaces."
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title4",
+      "art-18",
+      "Artículo 18. Objeto y contenido de los convenios."
     ]
   ],
   "acometidas": [
@@ -152637,6 +153111,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-15",
       "Artículo 15. Protección de la maternidad durante la for"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-7",
+      "Artículo 7. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado y publicidad."
     ]
   ],
   "active": [
@@ -152759,6 +153245,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-10",
       "Artículo 10. Protocolo de comunicación de activación de"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title4",
+      "art-25",
+      "Artículo 25. Planes de acción a corto plazo."
     ]
   ],
   "activaciones": [
@@ -154065,6 +154557,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-9",
       "Artículo 9. Criterios de otorgamiento y ponderación."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-8",
+      "Artículo 8. Evaluación."
     ]
   ],
   "acuses": [
@@ -154673,6 +155171,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios éticos profesionales."
+    ],
+    [
+      "BOE-A-2011-2701",
+      "title1",
+      "art-3",
+      "Artículo 3. Acciones de mejora de la empleabilidad que "
     ]
   ],
   "acepto": [
@@ -154809,6 +155313,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-3",
+      "Artículo 3. Ayudas excepcionales por daños materiales."
+    ],
+    [
+      "BOE-A-2010-19757",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2010, de 22 de di"
     ]
   ],
   "acumulativo": [
@@ -156799,6 +157315,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-20",
       "Artículo 20. Instrucciones de justificación."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-7",
+      "Artículo 7. Solicitudes de informe."
     ]
   ],
   "actuasen": [
@@ -158033,6 +158555,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-8",
       "Artículo 8. Otorgamiento del título de Traductor Jurado"
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-12",
+      "Artículo 12. Participación obligatoria."
     ]
   ],
   "accionamiento": [
@@ -158217,6 +158745,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-40",
       "Artículo 40. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-6",
+      "Artículo 6. Concurrencia de derechos."
     ]
   ],
   "aceleracion": [
@@ -158781,6 +159315,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "acidos": [
@@ -159303,6 +159849,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-44",
       "Artículo 44. Notificación a través de la Dirección Elec"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas."
     ]
   ],
   "accediera": [
@@ -162011,6 +162563,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-17",
       "Artículo 17. Toma de muestras."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-3",
+      "Artículo 3. Características mínimas."
     ]
   ],
   "acoplada": [
@@ -162673,6 +163231,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-59",
       "Artículo 59. Patrimonio propio no comprometido."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title5",
+      "art-28",
+      "Artículo 28. Información al público."
     ]
   ],
   "accionara": [
@@ -163023,6 +163587,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-135",
       "Artículo 135. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-4",
+      "Articulo 4. Criterios para la acreditación de los verif"
     ]
   ],
   "acaeciera": [
@@ -164503,6 +165073,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "activarlos": [
@@ -165269,6 +165845,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-39",
       "Artículo 39. Incorporación para prestar servicio en uni"
+    ]
+  ],
+  "acata": [
+    [
+      "BOE-A-2010-20139",
+      "title4",
+      "art-41",
+      "Artículo 41. Contenido de la declaración."
+    ]
+  ],
+  "acunamiento": [
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "acomodandolo": [
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-16",
+      "Artículo 16. Homogeneización temporal."
     ]
   ]
 };

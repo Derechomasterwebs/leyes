@@ -75,6 +75,18 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title7",
       "art-119",
       "Artículo 119. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-131",
+      "Artículo 131. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-6",
+      "Artículo 6. Proyectos de investigación y actividades su"
     ]
   ],
   "lnstituciones": [

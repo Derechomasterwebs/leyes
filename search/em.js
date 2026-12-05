@@ -8211,6 +8211,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-15",
       "Artículo 15. Contenido."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-19",
+      "Artículo 19. Formación inicial."
     ]
   ],
   "emitir": [
@@ -10689,6 +10695,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-12",
       "Artículo 12. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-16",
+      "Artículo 16. Derecho preferente a centro."
     ]
   ],
   "emergencias": [
@@ -17307,6 +17319,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-7",
       "Artículo 7. Acreditación profesional de la formación im"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-14",
+      "Artículo 14. Evaluación y defensa de la tesis doctoral."
     ]
   ],
   "empleados": [
@@ -18391,6 +18409,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
     ]
   ],
   "embarque": [
@@ -20737,6 +20761,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias que debe adquirir la doctorand"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "empleabilidad": [
@@ -22079,6 +22115,42 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-10",
       "Artículo 10. Concepto y principios generales de las pol"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title4",
+      "art-14",
+      "Artículo 14. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title1",
+      "art-3",
+      "Artículo 3. Acción protectora."
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el nacimiento del derecho a"
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title3",
+      "art-14",
+      "Artículo 14. Financiación, base y tipo de cotización."
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de los trabajadores autónomos"
     ]
   ],
   "emprendedoras": [
@@ -23435,6 +23507,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Apoyo a los empleadores de reservistas."
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de las agencias de colocación."
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de las agencias de colocación"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title8",
+      "art-132",
+      "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-14",
+      "Artículo 14. Políticas de empleo y Agencias de colocaci"
     ]
   ],
   "empresarios": [
@@ -24345,6 +24441,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-15123",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "embuchado": [
@@ -25237,6 +25339,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Revocación."
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-25",
+      "Artículo 25. Certificación y supervisión continuada."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-26",
+      "Artículo 26. Modificación del certificado."
     ]
   ],
   "empleen": [
@@ -28813,6 +28933,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "empleado": [
@@ -30943,6 +31069,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-8",
       "Artículo 8. Modalidades de puesta a disposición de los "
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title4",
+      "art-18",
+      "Artículo 18. Objeto y contenido de los convenios."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-107",
+      "Artículo 107. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-34",
+      "Artículo 34. Adquisición del control sin transferir con"
     ]
   ],
   "emitidos": [
@@ -32513,6 +32657,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "empleando": [
@@ -33109,6 +33259,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-41",
       "Artículo 41. Incorporación de reservistas voluntarios e"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios adicionales para las partículas P"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-61",
+      "Artículo 61. Conversión de estados financieros en moned"
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitudes de información e inteligencia."
     ]
   ],
   "emitio": [
@@ -36505,6 +36679,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
     ]
   ],
   "embriaguez": [
@@ -45185,6 +45371,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "emplazamientos": [
@@ -45865,6 +46063,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-16",
       "Artículo 16. Propaganda y actos de campaña electoral."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "empieza": [
@@ -45927,6 +46137,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2010-17575",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas y entidades obligadas."
     ]
   ],
   "emiten": [
@@ -47085,6 +47301,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-11",
       "Artículo 11. Identificación y ámbitos de las políticas "
+    ],
+    [
+      "BOE-A-2011-2701",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de recualificación profesional de "
     ]
   ],
   "emisoras": [
@@ -47705,6 +47927,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "emisor": [
@@ -52261,6 +52489,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Formación continua de los mediadores."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-15-bis",
+      "Artículo 15 bis. Mención Industrial en el título de Doc"
     ]
   ],
   "emprestitos": [
@@ -55697,6 +55931,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-33",
+      "Artículo 33. Garantías."
     ]
   ],
   "emprestito": [
@@ -59607,6 +59847,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-59",
+      "Artículo 59. Moneda funcional."
     ]
   ],
   "empoderamiento": [
@@ -60321,6 +60573,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-12535",
+      "title1",
+      "art-3",
+      "Artículo 3. Dependencia de las Oficinas de Extranjeros."
     ]
   ],
   "ema": [
@@ -60465,6 +60723,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title5",
+      "art-28",
+      "Artículo 28. Información al público."
     ]
   ],
   "embajador": [
@@ -61363,6 +61627,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-11",
+      "Artículo 11. Concesión de servicios aeroportuarios."
+    ],
+    [
+      "BOE-A-2010-17575",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas y entidades obligadas."
     ]
   ],
   "empalme": [
@@ -63277,6 +63553,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "embotellar": [
@@ -63313,6 +63595,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-5",
+      "Artículo 5. Indemnización de daños en producciones e in"
     ]
   ],
   "empeoradas": [
@@ -63413,6 +63701,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-10-3",
       "Artículo 10. Aptitud."
+    ],
+    [
+      "BOE-A-2010-12622",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos de la acreditación y falta de acred"
     ]
   ],
   "embellecimiento": [
@@ -64291,6 +64585,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-6",
       "Artículo 6. Elaboración y aprobación del Programa nacio"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones de las Administraciones pública"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios adicionales para las partículas P"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios adicionales para arsénico, cadmio"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-11",
+      "Artículo 11. Mediciones de ozono y de las sustancias pr"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-12",
+      "Artículo 12. Mediciones de las concentraciones de amoni"
     ]
   ],
   "emanacion": [
@@ -64509,6 +64833,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-33",
       "Artículo 33. Trazabilidad."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-6",
+      "Artículo 6. Proyectos de investigación y actividades su"
     ]
   ],
   "emih": [
@@ -64573,6 +64909,64 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-20",
       "Artículo 20. Condiciones para la recuperación y conserv"
+    ]
+  ],
+  "emergen": [
+    [
+      "BOE-A-2011-971",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "embrionaria": [
+    [
+      "BOE-A-2010-18654",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza, adscripción y fines de la Comis"
+    ]
+  ],
+  "embrionario": [
+    [
+      "BOE-A-2010-18654",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-6",
+      "Artículo 6. Proyectos de investigación y actividades su"
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-8",
+      "Artículo 8. Evaluación de los proyectos de investigació"
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title4",
+      "art-10",
+      "Artículo 10. Registro de Proyectos de Investigación."
+    ]
+  ],
+  "embriologica": [
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-6",
+      "Artículo 6. Proyectos de investigación y actividades su"
+    ]
+  ],
+  "embrionarios": [
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-6",
+      "Artículo 6. Proyectos de investigación y actividades su"
     ]
   ]
 };

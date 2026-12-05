@@ -121,6 +121,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title4",
+      "art-32",
+      "Artículo 32. Vertido de desechos u otras materias desde"
     ]
   ],
   "drogas": [
@@ -957,6 +963,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-4",
       "Artículo 4. Reconocimiento de la consideración de estup"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
     ]
   ],
   "dramaticos": [

@@ -1317,6 +1317,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-82",
+      "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-86",
+      "Artículo 86. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-8",
+      "Artículo 8. Operaciones en el espacio aéreo asociado al"
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-8",
+      "Artículo 8. Unidades con períodos de baja densidad de t"
     ]
   ],
   "apoyado": [
@@ -5859,6 +5889,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-15",
       "Artículo 15. Bienes propios."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-11",
+      "Artículo 11. Concesión de servicios aeroportuarios."
     ]
   ],
   "aprobar": [
@@ -20047,6 +20083,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-34",
       "Artículo 34. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo para la Promoción del Desarrollo (FO"
     ]
   ],
   "aprobara": [
@@ -24437,6 +24479,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado de los disolventes de extracción"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligación de llevanza de contabilidad ana"
+    ],
+    [
+      "BOE-A-2010-19335",
+      "title1",
+      "art-3",
+      "Artículo 3. Lista positiva de materias básicas."
     ]
   ],
   "apresar": [
@@ -30147,6 +30201,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-14",
+      "Artículo 14. Políticas de empleo y Agencias de colocaci"
     ]
   ],
   "aplicara": [
@@ -33915,6 +33975,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado y publicidad."
     ]
   ],
   "aparecera": [
@@ -36903,6 +36969,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-35",
+      "Artículo 35. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-14",
+      "Artículo 14. Reordenación de la actividad de Loterías y"
     ]
   ],
   "apuesta": [
@@ -39871,6 +39955,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15",
+      "Artículo 15. Actuaciones del farmacéutico de oficina de"
     ]
   ],
   "aparejada": [
@@ -45437,6 +45527,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
     ]
   ],
   "aprecien": [
@@ -50631,6 +50727,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-27",
       "Artículo 27. Tránsito de personas por territorio españo"
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title3",
+      "art-10",
+      "Artículo 10. Plazos para el suministro de información e"
     ]
   ],
   "aportacion": [
@@ -52033,6 +52135,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-11",
       "Artículo 11. Forma y contenido del contrato."
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "aplicativa": [
@@ -53131,6 +53239,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-57",
+      "Artículo 57. Responsabilidad solidaria."
     ]
   ],
   "aplicarse": [
@@ -57169,6 +57283,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-12",
       "Artículo 12. Fuentes de información y su carácter públi"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de la situación legal de cese "
     ]
   ],
   "apoderado": [
@@ -63907,6 +64033,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-192",
       "Artículo 192. Zona de carga y descarga."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "aplicandose": [
@@ -67091,6 +67223,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-9",
       "Artículo 9. Informe anual nacional del estado de aplica"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-4",
+      "Artículo 4. Nomenclatura normalizada en la clasificació"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "apta": [
@@ -70279,6 +70429,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-41",
       "Artículo 41. Incorporación de reservistas voluntarios e"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title7",
+      "art-17",
+      "Artículo 17. Formatos, prescripción y dispensación."
     ]
   ],
   "aprobando": [
@@ -71279,6 +71435,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2010-17575",
+      "title1",
+      "art-6",
+      "Artículo 6. Práctica de notificaciones."
     ]
   ],
   "aparejador": [
@@ -75029,6 +75191,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-15",
       "Artículo 15. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-15",
+      "Artículo 15. De la Seguridad Social."
     ]
   ],
   "apreciados": [
@@ -78509,6 +78677,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "apartandose": [
@@ -80767,6 +80947,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-124",
+      "Artículo 124. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-74",
+      "Artículo 74. Documentos que integran las cuentas anuale"
     ]
   ],
   "apoyaran": [
@@ -81613,6 +81805,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-5",
       "Artículo 5. Materias obligatorias de la especialidad, c"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-63",
+      "Artículo 63. Tipos de gravamen del ahorro."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-16",
+      "Artículo 16. Derecho preferente a centro."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-77",
+      "Artículo 77. Normas comunes al balance, la cuenta de pé"
     ]
   ],
   "aportarlos": [
@@ -81935,6 +82145,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-62",
+      "Artículo 62. Sanciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title4",
+      "art-42",
+      "Artículo 42. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "aproxime": [
@@ -82045,6 +82273,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-28",
       "Artículo 28. Reintegro de subvenciones."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
     ]
   ],
   "apoyando": [
@@ -83207,6 +83441,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-11",
       "Artículo 11. Medidas laborales y de Seguridad Social pa"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-14",
+      "Artículo 14. Medidas laborales y de Seguridad Social."
     ]
   ],
   "aplicabilidad": [
@@ -83631,6 +83871,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "apoyarse": [
@@ -84041,6 +84287,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-5",
       "Artículo 5. Enajenación de activos."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Plan General de Contabilid"
     ]
   ],
   "apostolico": [
@@ -84338,6 +84596,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
     ],
     [
       "BOE-A-2011-6230",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2010-15357",
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
@@ -85357,6 +85621,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligación de registrar el tiempo de trabaj"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-4",
+      "Artículo 4. Distribución y venta."
     ]
   ],
   "aprovechada": [
@@ -88133,6 +88403,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15-bis",
+      "Artículo 15 bis. Dispensación de recetas extendidas en "
     ]
   ],
   "aparente": [
@@ -88327,6 +88603,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-332",
       "Artículo 332. Documentación."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-24",
+      "Artículo 24. Transferencia de responsabilidad."
     ]
   ],
   "apareceran": [
@@ -88605,6 +88887,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-14",
+      "Artículo 14. Clasificación y valoración."
     ]
   ],
   "aprendera": [
@@ -88695,6 +88983,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2010-19757",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
     ]
   ],
   "aplicandosele": [
@@ -88745,6 +89039,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-22",
       "Artículo 22. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title4",
+      "art-13",
+      "Artículo 13. Infracciones y sanciones."
     ]
   ],
   "apicultura": [
@@ -89105,6 +89405,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title3",
+      "art-23",
+      "Artículo 23. Prórroga de los plazos de cumplimiento y e"
     ]
   ],
   "aprendido": [
@@ -89589,6 +89895,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-5",
       "Artículo 5. Autopromociones de productos."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "aplicarla": [
@@ -92235,6 +92547,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-9",
       "Artículo 9. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "aplanados": [
@@ -97189,6 +97507,22 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ]
+  ],
+  "aplastamiento": [
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-5",
+      "Artículo 5. Indemnización de daños en producciones e in"
+    ]
+  ],
+  "apenas": [
+    [
+      "BOE-A-2010-14621",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Presunción de control."
     ]
   ]
 };

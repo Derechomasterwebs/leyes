@@ -5611,6 +5611,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-16",
       "Artículo 16. Planes de inversión y autorización del vol"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-11",
+      "Artículo 11. Supervisión y seguimiento del Doctorado."
     ]
   ],
   "libremente": [
@@ -17153,6 +17159,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "libertades": [
@@ -20639,6 +20651,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-9",
+      "Artículo 9. Escuelas de Doctorado."
     ]
   ],
   "ligados": [
@@ -22417,6 +22435,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-6",
       "Artículo 6. Riesgos políticos."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "liquidacion": [
@@ -24259,6 +24283,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-236",
       "Artículo 236. De las operaciones de salida de la zona f"
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title3",
+      "art-15",
+      "Artículo 15. Recaudación."
     ]
   ],
   "lista": [
@@ -25835,6 +25865,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-10",
       "Artículo 10. Limitación del número de organizaciones au"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title3",
+      "art-11",
+      "Artículo 11. Intercambio intracomunitario de las aguas "
     ]
   ],
   "librar": [
@@ -26337,6 +26379,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-18",
       "Artículo 18. Contenido."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios adicionales para las partículas P"
     ]
   ],
   "litigios": [
@@ -28493,6 +28541,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-4",
       "Artículo 4. Autopromociones relativas a la programación"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title2",
+      "art-19",
+      "Artículo 19. Derechos a la información y presentación d"
     ]
   ],
   "liquidador": [
@@ -29001,6 +29055,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-9",
       "Artículo 9. Instituto para la Diversificación y Ahorro "
+    ],
+    [
+      "BOE-A-2010-12622",
+      "title1",
+      "art-6",
+      "Artículo 6. Inaplicación del régimen económico."
     ]
   ],
   "liquidado": [
@@ -30127,6 +30187,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones, denominaciones y característi"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
     ]
   ],
   "limitara": [
@@ -33271,6 +33337,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-13",
+      "Artículo 13. Participación del personal funcionario en "
     ]
   ],
   "linguistica": [
@@ -33837,6 +33909,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-18",
+      "Artículo 18. Condiciones del personal AFIS."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-21",
+      "Artículo 21. Edad, aptitud psicofísica, competencia lin"
     ]
   ],
   "linguisticos": [
@@ -37261,6 +37345,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de rendimientos recaudatorios del "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-108",
+      "Artículo 108. Cesión de rendimientos recaudatorios del "
     ]
   ],
   "liquidadores": [
@@ -41149,6 +41245,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title10",
       "art-150",
       "Artículo 150. Obligaciones de información sobre la ejec"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-65",
+      "Artículo 65. Tributación de los socios o partícipes de "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-75",
+      "Artículo 75. Regla de valoración en las reducciones de "
     ]
   ],
   "litigio": [
@@ -41961,6 +42069,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-12",
       "Artículo 12. Fuentes de información y su carácter públi"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-8",
+      "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "ligada": [
@@ -42539,6 +42659,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-42",
       "Artículo 42. Suspensión de la incorporación."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-9",
+      "Artículo 9. Escuelas de Doctorado."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-11",
+      "Artículo 11. Supervisión y seguimiento del Doctorado."
     ]
   ],
   "licitaciones": [
@@ -45447,6 +45579,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-2",
       "Artículo 2. Composición del Colegio."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
     ]
   ],
   "libranzas": [
@@ -48921,6 +49059,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-11",
       "Artículo 11. Criterios generales de capitalización de l"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title8",
+      "art-132",
+      "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
     ]
   ],
   "lienzos": [
@@ -49447,6 +49597,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-82",
+      "Artículo 82. Adecuación al ordenamiento comunitario de "
     ]
   ],
   "liquidadas": [
@@ -50363,6 +50519,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-72",
       "Artículo 72. Exención para vehículos matriculados en ot"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas urgentes."
     ]
   ],
   "limitados": [
@@ -50923,6 +51085,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-4",
       "Artículo 4. Reconocimientos limitados."
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-11",
+      "Artículo 11. Período de actividad aeronáutica de madrug"
     ]
   ],
   "limitativas": [
@@ -53459,6 +53627,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-100",
       "Artículo 100. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-114",
+      "Artículo 114. Determinación de las entregas a cuenta."
     ]
   ],
   "liquidas": [
@@ -54007,6 +54181,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Importe máximo de endeudamiento."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de rendimientos recaudatorios del "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-108",
+      "Artículo 108. Cesión de rendimientos recaudatorios del "
     ]
   ],
   "liberado": [
@@ -54363,6 +54549,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado y publicidad."
     ]
   ],
   "libramientos": [
@@ -57787,6 +57979,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1991-de-6-de-junio-",
       "Artículo único. Modificación de la Ley 19/1991, de 6 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-62",
+      "Artículo 62. Escalas general y autonómica del Impuesto."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-63",
+      "Artículo 63. Tipos de gravamen del ahorro."
     ]
   ],
   "liquidaran": [
@@ -58203,6 +58407,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-115",
       "Artículo 115. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "litigiosos": [
@@ -58617,6 +58827,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-9",
+      "Artículo 9. Definición del buen estado ambiental."
     ]
   ],
   "lisboa": [
@@ -59047,6 +59263,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "liquidatoria": [
@@ -59471,6 +59693,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de la reestructuración y resoluc"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-88",
+      "Artículo 88. Tasa de Seguridad aeroportuaria."
     ]
   ],
   "liquidatorias": [
@@ -61025,6 +61253,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-115",
       "Artículo 115. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-59",
+      "Artículo 59. Moneda funcional."
     ]
   ],
   "liar": [
@@ -61183,6 +61417,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title4",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "ligaduras": [
@@ -62023,6 +62269,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title4",
+      "art-32",
+      "Artículo 32. Vertido de desechos u otras materias desde"
     ]
   ],
   "litisconsorcio": [
@@ -63511,6 +63763,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-60",
       "Artículo 60. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-59",
+      "Artículo 59. Coeficientes de actualización del valor de"
     ]
   ],
   "liberaliza": [
@@ -64783,6 +65041,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Acreditación de los requisitos exigidos en "
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15",
+      "Artículo 15. Actuaciones del farmacéutico de oficina de"
     ]
   ],
   "liberalista": [
@@ -65009,6 +65273,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-105",
       "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones de las Administraciones pública"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title3",
+      "art-23",
+      "Artículo 23. Prórroga de los plazos de cumplimiento y e"
     ]
   ],
   "licitadas": [
@@ -65573,6 +65849,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Activación y relación entre los distintos p"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title3",
+      "art-28",
+      "Artículo 28. Funciones de la Administración General del"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title3",
+      "art-29",
+      "Artículo 29. Plan Director de la Red de Áreas Marinas P"
     ]
   ],
   "life": [
@@ -65909,6 +66197,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-108",
       "Artículo 108. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-122",
+      "Artículo 122. Anticipos a favor de los Ayuntamientos po"
     ]
   ],
   "libretas": [
@@ -66527,6 +66821,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-3",
       "Artículo 3. Regla de gasto de las administraciones públ"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-61",
+      "Artículo 61. Conversión de estados financieros en moned"
     ]
   ],
   "lince": [
@@ -67215,6 +67521,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-23",
       "Artículo 23. Alimentos para animales de compañía y otro"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "lideradas": [
@@ -67971,6 +68289,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title16",
       "art-18-3",
       "Artículo 18. Zonas de protección especial de determinad"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lixiviados": [
@@ -70269,6 +70593,22 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos."
+    ]
+  ],
+  "litoestratigrafica": [
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "liguen": [
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
     ]
   ]
 };

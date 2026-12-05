@@ -719,6 +719,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title6",
       "art-73",
       "Artículo 73. Tasas."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas."
     ]
   ],
   "azucares": [
@@ -1027,6 +1033,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-3",
       "Artículo 3. Materias primas."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-7",
+      "Artículo 7. Manipulaciones prohibidas."
     ]
   ],
   "azul": [
@@ -1725,6 +1737,36 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-6",
+      "Artículo 6. Evaluación de la calidad del aire ambiente."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-7",
+      "Artículo 7. Mediciones."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title5",
+      "art-28",
+      "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-7",
+      "Artículo 7. Manipulaciones permitidas."
     ]
   ],
   "azulejos": [

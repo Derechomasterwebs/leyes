@@ -11913,6 +11913,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-57",
+      "Artículo 57. Responsabilidad solidaria."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-82",
+      "Artículo 82. Adecuación al ordenamiento comunitario de "
     ]
   ],
   "solicitudes": [
@@ -36243,6 +36255,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 5/200"
+    ],
+    [
+      "BOE-A-2010-19958",
+      "title2",
+      "art-11",
+      "Artículo 11. Naturaleza, funciones, ámbito y adscripció"
     ]
   ],
   "solidarias": [
@@ -37841,6 +37859,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-49",
       "Artículo 49. Deuda Pública."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-46",
+      "Artículo 46. Deuda Pública."
     ]
   ],
   "solicitaran": [
@@ -44681,6 +44705,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Auditorías de la OMI."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación requerida para el abanderami"
     ]
   ],
   "solucionado": [
@@ -45081,6 +45111,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Flexibilidad interna negociada."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de los convenios colectivos."
     ]
   ],
   "sometan": [
@@ -45881,6 +45923,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-19",
       "Artículo 19. Operaciones sometidas a autorización previ"
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-8",
+      "Artículo 8. Normas procedimentales."
     ]
   ],
   "soportar": [
@@ -50953,6 +51001,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-65",
       "Artículo 65. Solicitudes de colegiación."
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "solicitan": [
@@ -51813,6 +51867,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-47",
       "Artículo 47. Régimen del reservista de especial disponi"
+    ],
+    [
+      "BOE-A-2010-19335",
+      "title1",
+      "art-3",
+      "Artículo 3. Lista positiva de materias básicas."
     ]
   ],
   "sostenidos": [
@@ -54863,6 +54923,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "sonido": [
@@ -55967,6 +56033,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Autorización y registro."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-65",
+      "Artículo 65. Tributación de los socios o partícipes de "
     ]
   ],
   "societarias": [
@@ -56443,6 +56515,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-119",
       "Artículo 119. Operaciones societarias de las SGIIC."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-14",
+      "Artículo 14. Reordenación de la actividad de Loterías y"
     ]
   ],
   "soportaran": [
@@ -59325,6 +59403,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-5",
       "Artículo 5. Comisiones y gastos."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-79",
+      "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-82",
+      "Artículo 82. Adecuación al ordenamiento comunitario de "
     ]
   ],
   "someterlas": [
@@ -59917,6 +60007,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-7",
+      "Artículo 7. Dispensa de la obligación de consolidar."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-8",
+      "Artículo 8. Dispensa de la obligación de consolidar por"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
     ]
   ],
   "sobrepasara": [
@@ -60599,6 +60707,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-3",
+      "Artículo 3. Características mínimas."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-4",
+      "Artículo 4. Del abanderamiento y matriculación de las e"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-14",
+      "Artículo 14. Actuaciones derivadas de la resolución de "
     ]
   ],
   "soportado": [
@@ -61315,6 +61453,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-79",
+      "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
     ]
   ],
   "solicitarlo": [
@@ -61815,6 +61959,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-28",
       "Artículo 28. Concesión de los ascensos."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-9",
+      "Artículo 9. Documentación requerida para el abanderamie"
     ]
   ],
   "societarios": [
@@ -62015,6 +62165,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
       "Artículo único. Modificación de la Ley 60/2003, de 23 d"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-6",
+      "Artículo 6. Reducción de cargas administrativas en los "
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-10",
+      "Artículo 10. Bonificaciones de cuotas por la contrataci"
     ]
   ],
   "solucionar": [
@@ -62609,6 +62771,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
     ]
   ],
   "solitario": [
@@ -63033,6 +63201,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-27",
       "Artículo 27. Papeletas."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "solicito": [
@@ -63449,6 +63623,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-24",
       "Artículo 24. Tratamiento excepcional de muestras biológ"
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-8",
+      "Artículo 8. Evaluación de los proyectos de investigació"
     ]
   ],
   "sondeos": [
@@ -63751,6 +63931,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Desarrollo del programa en materia de activ"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
     ]
   ],
   "solicitase": [
@@ -64573,6 +64759,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-12622",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "sobrante": [
@@ -66473,6 +66671,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-57",
+      "Artículo 57. Responsabilidad solidaria."
     ]
   ],
   "soportarlo": [
@@ -66783,6 +66987,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title4",
+      "art-32",
+      "Artículo 32. Vertido de desechos u otras materias desde"
     ]
   ],
   "soporto": [
@@ -66821,6 +67031,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-79",
+      "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
     ]
   ],
   "soporten": [
@@ -67409,6 +67625,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "solicitare": [
@@ -68287,6 +68509,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Recursos propios."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title3",
+      "art-11",
+      "Artículo 11. Autocontroles."
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de las agencias de colocación."
     ]
   ],
   "sostuvieren": [
@@ -70345,6 +70579,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-7",
+      "Artículo 7. Estrategias marinas. Naturaleza."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title4",
+      "art-41",
+      "Artículo 41. Límite máximo de percepción y otros precep"
     ]
   ],
   "sod": [
@@ -71385,6 +71631,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-9",
       "Artículo 9. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-3",
+      "Artículo 3. Declaración y autorización de aprovechamien"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title3",
+      "art-11",
+      "Artículo 11. Intercambio intracomunitario de las aguas "
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de la situación legal de cese "
     ]
   ],
   "sobrepasarse": [
@@ -71489,6 +71753,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-2",
       "Artículo 2. Definición, finalidad y normativa aplicable"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sospechosa": [
@@ -73751,6 +74021,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipología y contenido de los contratos terr"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sordociegas": [
@@ -74759,6 +75035,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-13",
       "Artículo 13. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones de las Administraciones pública"
     ]
   ],
   "solapa": [
@@ -75741,6 +76023,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-8",
       "Artículo 8. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title2",
+      "art-6",
+      "Artículo 6. Inviolabilidad de los envíos postales."
     ]
   ],
   "someterlo": [
@@ -75919,6 +76207,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-26",
       "Artículo 26. Actas de evaluación."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-14",
+      "Artículo 14. Evaluación y defensa de la tesis doctoral."
     ]
   ],
   "solemnidad": [
@@ -77125,6 +77419,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "sostenido": [
@@ -78195,6 +78495,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-84",
+      "Artículo 84. Información segmentada."
     ]
   ],
   "sobrevenidamente": [
@@ -78445,6 +78751,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-10",
       "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de planificación en el medio mari"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación requerida para el abanderami"
     ]
   ],
   "soportarlos": [
@@ -79327,6 +79645,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-32",
       "Artículo 32. Supervisión de los operadores de servicios"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones para otorgar las concesiones d"
     ]
   ],
   "sobrevuelo": [
@@ -79607,6 +79931,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "someterlos": [
@@ -79725,6 +80055,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-52-bis",
       "Artículo 52 bis. Avales para garantizar emisiones de bo"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-10",
+      "Artículo 10. Verificación, seguimiento y renovación de "
     ]
   ],
   "sobrepescas": [
@@ -79815,6 +80151,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-33",
       "Artículo 33. De las embarcaciones de las escuelas."
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de inclusión de productos dietéti"
     ]
   ],
   "soltas": [
@@ -80489,6 +80831,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Baremos de indemnización."
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "so2": [
@@ -82343,6 +82691,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones relativas a las materias prima"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "solicitaciones": [
@@ -84443,6 +84797,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Proceso de declaración."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-12",
+      "Artículo 12. Garantía financiera."
     ]
   ],
   "sobresale": [
@@ -86545,6 +86905,14 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-22",
       "Artículo 22. Fecha de efectividad, fecha de cese y tiem"
+    ]
+  ],
+  "sobrepasaran": [
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-3",
+      "Artículo 3. Características mínimas."
     ]
   ]
 };

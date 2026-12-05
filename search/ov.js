@@ -585,6 +585,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-15123",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ovalos": [
@@ -1069,6 +1075,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-6",
+      "Artículo 6. Proyectos de investigación y actividades su"
     ]
   ],
   "ovoproductos": [
@@ -1225,6 +1237,14 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-7",
       "Artículo 7. Diseño y personalización gráfica."
+    ]
+  ],
+  "overnight": [
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
     ]
   ]
 };

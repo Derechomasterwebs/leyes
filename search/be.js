@@ -10339,6 +10339,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-7",
       "Artículo 7. Consecuencias de la aplicación indebida por"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-82",
+      "Artículo 82. Adecuación al ordenamiento comunitario de "
     ]
   ],
   "beneficencia": [
@@ -10721,6 +10727,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones, denominaciones y característi"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-8",
+      "Artículo 8. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title4",
+      "art-14",
+      "Artículo 14. Autocontroles."
     ]
   ],
   "belico": [
@@ -10887,6 +10923,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección de tesis."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "becada": [
@@ -12703,6 +12751,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-38",
       "Artículo 38. Programas de formación."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title8",
+      "art-132",
+      "Artículo 132. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "benefica": [
@@ -13555,6 +13609,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "beneficiase": [
@@ -13997,6 +14063,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-6",
+      "Artículo 6. Evaluación de la calidad del aire ambiente."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-7",
+      "Artículo 7. Mediciones."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title3",
+      "art-23",
+      "Artículo 23. Prórroga de los plazos de cumplimiento y e"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title5",
+      "art-28",
+      "Artículo 28. Información al público."
     ]
   ],
   "berma": [
@@ -14587,6 +14683,76 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitud de las subvenciones."
+    ]
+  ],
+  "benzo": [
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-6",
+      "Artículo 6. Evaluación de la calidad del aire ambiente."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-7",
+      "Artículo 7. Mediciones."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios adicionales para arsénico, cadmio"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title3",
+      "art-18",
+      "Artículo 18. Medidas aplicables en las zonas en que se "
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title3",
+      "art-19",
+      "Artículo 19. Medidas aplicables en las zonas en que no "
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title4",
+      "art-24",
+      "Artículo 24. Planes de mejora de calidad del aire."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title5",
+      "art-28",
+      "Artículo 28. Información al público."
+    ]
+  ],
+  "besatz": [
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-8",
+      "Artículo 8. Métodos de análisis de referencia."
     ]
   ]
 };

@@ -2919,6 +2919,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-19",
       "Artículo 19. Medios y recursos para posibilitar el ejer"
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza del Registro estatal."
     ]
   ],
   "aviso": [
@@ -4365,6 +4371,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-52-bis",
       "Artículo 52 bis. Avales para garantizar emisiones de bo"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-8",
+      "Artículo 8. Programas de doctorado."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-9",
+      "Artículo 9. Escuelas de Doctorado."
     ]
   ],
   "avalados": [
@@ -4899,6 +4917,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-12",
       "Artículo 12. Presentación de candidatos."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-15",
+      "Artículo 15. Mención Internacional en el título de Doct"
     ]
   ],
   "avalar": [
@@ -5469,6 +5493,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
     ]
   ],
   "avances": [
@@ -7233,6 +7263,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
     ]
   ],
   "avion": [
@@ -7445,6 +7481,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
     ]
   ],
   "aviacion": [
@@ -9571,6 +9613,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencias de los cursos de formación pa"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a la protección de los envíos no e"
     ]
   ],
   "avenidas": [
@@ -10583,6 +10631,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión Delegada del Gobierno para Asuntos"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias que debe adquirir la doctorand"
     ]
   ],
   "avanzados": [
@@ -14127,6 +14181,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-15",
       "Artículo 15. Usos especiales en alimentación animal."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title3",
+      "art-26",
+      "Artículo 26. Tipos de áreas incluidas en la Red."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title3",
+      "art-28",
+      "Artículo 28. Funciones de la Administración General del"
+    ],
+    [
+      "BOE-A-2010-15123",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "avocarlas": [
@@ -14375,6 +14447,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-52",
       "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title3",
+      "art-12",
+      "Artículo 12. Importe mínimo del seguro de responsabilid"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-11",
+      "Artículo 11. Supervisión y seguimiento del Doctorado."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
     ]
   ],
   "avise": [
@@ -15281,6 +15371,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-5",
       "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-91",
+      "Artículo 91. Coeficientes correctores de aplicación a l"
     ]
   ],
   "avod": [
@@ -15393,6 +15489,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2010-19335",
+      "title1",
+      "art-3",
+      "Artículo 3. Lista positiva de materias básicas."
     ]
   ],
   "avd": [
@@ -16193,6 +16295,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2010-15123",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "avancarga": [
@@ -16255,6 +16363,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-52-bis",
       "Artículo 52 bis. Avales para garantizar emisiones de bo"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
     ]
   ]
 };

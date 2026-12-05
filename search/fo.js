@@ -13557,6 +13557,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "formulados": [
@@ -25977,6 +25983,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-28",
       "Artículo 28. Concepto y motivos de las comisiones de se"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-25",
+      "Artículo 25. Reconocimiento y valoración de los activos"
     ]
   ],
   "folletos": [
@@ -26309,6 +26321,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones y competencias del Consejo Gener"
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones del Registro estatal."
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las empresas inscritas en e"
     ]
   ],
   "formados": [
@@ -26731,6 +26755,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "foro": [
@@ -27477,6 +27507,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1136/2008, de"
+    ],
+    [
+      "BOE-A-2010-15786",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "fomentaran": [
@@ -38941,6 +38977,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-22",
+      "Artículo 22. Aplicación del método de adquisición."
     ]
   ],
   "formalizarse": [
@@ -44229,6 +44271,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1136/2008, de"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-5",
+      "Artículo 5. Asignación de las diferentes partidas de tr"
     ]
   ],
   "formal": [
@@ -45523,6 +45571,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-33",
       "Artículo 33. Obtención de muestras biológicas de origen"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title3",
+      "art-14",
+      "Artículo 14. Financiación, base y tipo de cotización."
     ]
   ],
   "formularan": [
@@ -46329,6 +46389,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-54",
       "Artículo 54. Constitución, funcionamiento y funciones."
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-77",
+      "Artículo 77. Normas comunes al balance, la cuenta de pé"
     ]
   ],
   "formulan": [
@@ -46499,6 +46571,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-138",
       "Artículo 138. Seguridad del producto."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-60",
+      "Artículo 60. Moneda de presentación."
     ]
   ],
   "fomente": [
@@ -48937,6 +49015,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-9",
       "Artículo 9. Régimen fiscal de la titularidad compartida"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-116",
+      "Artículo 116. Participación de los Territorios Históric"
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "forestales": [
@@ -50081,6 +50171,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-42",
       "Artículo 42. Deberes de información de las IIC."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "forense": [
@@ -54823,6 +54919,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Banda de frecuencias de 1.800 MHz"
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen jurídico."
     ]
   ],
   "formalizaran": [
@@ -55343,6 +55445,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-50",
+      "Artículo 50. Definición del método."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-52",
+      "Artículo 52. Descripción del procedimiento."
     ]
   ],
   "fotografias": [
@@ -59355,6 +59475,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-27-ter",
       "Artículo 27 ter. Asignación de destinos a las víctimas "
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title2",
+      "art-4",
+      "Artículo 4. Movilidad por razón de violencia de género."
     ]
   ],
   "fotocopias": [
@@ -59561,6 +59687,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-4",
+      "Artículo 4. Del abanderamiento y matriculación de las e"
     ]
   ],
   "formaciones": [
@@ -60265,6 +60397,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 5/200"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-3",
+      "Artículo 3. Dominio público."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-10",
+      "Artículo 10. Concesión de almacenamiento."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "forzado": [
@@ -61855,6 +62011,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
     ]
   ],
   "formasen": [
@@ -61875,6 +62037,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-23",
       "Artículo 23. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "forzosos": [
@@ -63887,6 +64055,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-33",
       "Artículo 33. Modificación del Real Decreto-ley 13/2010,"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-13",
+      "Artículo 13. Comités de Coordinación Aeroportuaria"
     ]
   ],
   "fortalezas": [
@@ -64859,6 +65033,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2010-12622",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "fotovoltaico": [
@@ -64965,6 +65145,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Suspensión del procedimiento de preasignaci"
+    ],
+    [
+      "BOE-A-2010-12622",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "fortuita": [
@@ -65577,6 +65763,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title8",
+      "art-132",
+      "Artículo 132. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "formulare": [
@@ -67905,6 +68097,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-51",
       "Artículo 51. Información de las administraciones públic"
+    ],
+    [
+      "BOE-A-2010-12622",
+      "title1",
+      "art-3",
+      "Artículo 3. Acreditación de la instalación de los equip"
     ]
   ],
   "focal": [
@@ -68384,6 +68582,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
     ],
     [
       "BOE-A-2012-8745",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo para la Promoción del Desarrollo (FO"
+    ],
+    [
+      "BOE-A-2010-19703",
       "title5",
       "art-55",
       "Artículo 55. Fondo para la Promoción del Desarrollo (FO"
@@ -69035,6 +69239,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title4",
+      "art-42",
+      "Artículo 42. Reconocimiento de complementos para mínimo"
     ]
   ],
   "focit": [
@@ -69527,6 +69737,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "formalizarlos": [
@@ -69547,6 +69763,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-11",
       "Artículo 11. Criterios y requisitos formales."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-18",
+      "Artículo 18. Adaptación de la legislación sobre infracc"
     ]
   ],
   "fortalecera": [
@@ -70267,6 +70489,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-16",
       "Artículo 16. Competencia lingüística."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación requerida para el abanderami"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación requerida para el abanderami"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-18",
+      "Artículo 18. Condiciones del personal AFIS."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-25",
+      "Artículo 25. Certificación y supervisión continuada."
     ]
   ],
   "fosfatasa": [
@@ -70487,6 +70733,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "foraneas": [
@@ -70539,6 +70791,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-118",
       "Artículo 118. Forma, adquisición de la propiedad y efic"
+    ],
+    [
+      "BOE-A-2010-14479",
+      "title2",
+      "art-3",
+      "Artículo 3. Constitución."
     ]
   ],
   "fonacion": [
@@ -71421,6 +71679,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Concesión de un suplemento de crédito en el"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-27",
+      "Artículo 27. Participación de socios externos."
     ]
   ],
   "fogasa": [
@@ -71463,6 +71727,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fotofragmentable": [

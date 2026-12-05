@@ -10895,6 +10895,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-14",
+      "Artículo 14. Imputaciones de crédito."
     ]
   ],
   "anteproyecto": [
@@ -15759,6 +15765,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Jubilación."
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-14479",
+      "title2",
+      "art-9",
+      "Artículo 9. Convocatorias y celebración de sesiones."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-10",
+      "Artículo 10. Bonificaciones de cuotas por la contrataci"
     ]
   ],
   "analizar": [
@@ -18557,6 +18581,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-27-bis",
       "Artículo 27 bis. Asignación temporal de destinos por ci"
+    ],
+    [
+      "BOE-A-2010-14479",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias."
     ]
   ],
   "anticipar": [
@@ -19141,6 +19171,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-122",
+      "Artículo 122. Anticipos a favor de los Ayuntamientos po"
     ]
   ],
   "animales": [
@@ -21969,6 +22005,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title3",
+      "art-11",
+      "Artículo 11. Autocontroles."
     ]
   ],
   "anuncios": [
@@ -26349,6 +26391,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios adicionales para arsénico, cadmio"
     ]
   ],
   "anexos": [
@@ -30229,6 +30277,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-14",
       "Artículo 14. Imputaciones de crédito."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-14",
+      "Artículo 14. Imputaciones de crédito."
     ]
   ],
   "anticipos": [
@@ -32743,6 +32797,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2010-14199",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentos clínicos."
     ]
   ],
   "anulabilidad": [
@@ -33459,6 +33519,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Servicios de telecomunicaciones para la def"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title2",
+      "art-6",
+      "Artículo 6. Inviolabilidad de los envíos postales."
     ]
   ],
   "anualidades": [
@@ -41571,6 +41637,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-84",
+      "Artículo 84. Información segmentada."
     ]
   ],
   "analoga": [
@@ -48345,6 +48423,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Actuación en España de entidades de dinero"
+    ],
+    [
+      "BOE-A-2010-12622",
+      "title1",
+      "art-6",
+      "Artículo 6. Inaplicación del régimen económico."
     ]
   ],
   "anejas": [
@@ -48593,6 +48677,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title2",
+      "art-4",
+      "Artículo 4. Confección, edición y distribución."
     ]
   ],
   "anotaciones": [
@@ -49821,6 +49911,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-15",
       "Artículo 15. Externalización de funciones."
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones del Registro estatal."
     ]
   ],
   "analizadas": [
@@ -50111,6 +50207,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-13",
       "Artículo 13. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Presunción de control."
     ]
   ],
   "antieconomica": [
@@ -52135,6 +52243,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-19",
       "Artículo 19. Remisión a la Agencia «Boletín Oficial del"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-82",
+      "Artículo 82. Adecuación al ordenamiento comunitario de "
     ]
   ],
   "anormales": [
@@ -52419,6 +52533,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-11",
       "Artículo 11. Forma y contenido del contrato."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-3",
+      "Artículo 3. Características mínimas."
     ]
   ],
   "anadirse": [
@@ -52613,6 +52733,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición de la corriente de dióxido de "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-77",
+      "Artículo 77. Normas comunes al balance, la cuenta de pé"
     ]
   ],
   "anunciados": [
@@ -53591,6 +53729,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-5",
       "Artículo 5. Modificación de la Ley 18/2014, de 15 de oc"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
     ]
   ],
   "analizaran": [
@@ -54721,6 +54865,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-17",
       "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-25",
+      "Artículo 25. Seguimiento de lugares de almacenamiento d"
     ]
   ],
   "anticipadas": [
@@ -55993,6 +56143,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-3",
+      "Artículo 3. Declaración y autorización de aprovechamien"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-105",
+      "Artículo 105. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-106",
+      "Artículo 106. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cómputo de los derechos de voto."
     ]
   ],
   "anatomia": [
@@ -56741,6 +56915,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-3",
       "Artículo 3. Regla de gasto de las administraciones públ"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-104",
+      "Artículo 104. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-107",
+      "Artículo 107. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-112",
+      "Artículo 112. Determinación de las entregas a cuenta."
     ]
   ],
   "anadirla": [
@@ -57237,6 +57429,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title3",
+      "art-11",
+      "Artículo 11. Autocontroles."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-7",
+      "Artículo 7. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title4",
+      "art-14",
+      "Artículo 14. Autocontroles."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligación de llevanza de contabilidad ana"
     ]
   ],
   "angulo": [
@@ -58399,6 +58621,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-25",
       "Artículo 25. Registros de transacciones con productos f"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-5",
+      "Artículo 5. De la hoja de asiento."
     ]
   ],
   "anotada": [
@@ -58871,6 +59099,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-33",
+      "Artículo 33. Adquisición inversa."
     ]
   ],
   "andalucia": [
@@ -61725,6 +61959,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title8",
+      "art-18",
+      "Artículo 18. Conservación y custodia de la receta médic"
     ]
   ],
   "ancianidad": [
@@ -62113,6 +62353,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "analizando": [
@@ -62412,6 +62658,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
     ],
     [
       "BOE-A-2011-6230",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-15357",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -63373,6 +63625,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "anotado": [
@@ -64153,6 +64411,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-96",
+      "Artículo 96. Tasas de la Propiedad Industrial: Patentes"
     ]
   ],
   "anatomicas": [
@@ -64759,6 +65023,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-13",
       "Artículo 13. Planes de emergencia exterior."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title3",
+      "art-13",
+      "Artículo 13. Métodos de análisis y toma de muestras."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title4",
+      "art-16",
+      "Artículo 16. Métodos de análisis y toma de muestras."
     ]
   ],
   "anticipaciones": [
@@ -65655,6 +65931,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-2-2006-de-3",
       "Artículo segundo. Modificación de la Ley Orgánica 2/200"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-7",
+      "Artículo 7. Del nombre e indicativo de matrícula de la "
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-26",
+      "Artículo 26. Fondo de comercio de consolidación y difer"
     ]
   ],
   "antieconomicos": [
@@ -66321,6 +66615,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-4",
+      "Articulo 4. Criterios para la acreditación de los verif"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones generales en relación con el "
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title3",
+      "art-11",
+      "Artículo 11. Autocontroles."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibiciones generales en relación con el"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title4",
+      "art-14",
+      "Artículo 14. Autocontroles."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-8",
+      "Artículo 8. Métodos de análisis de referencia."
     ]
   ],
   "analcoholica": [
@@ -66367,6 +66697,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones, denominaciones y característi"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-7",
+      "Artículo 7. Manipulaciones permitidas."
     ]
   ],
   "anhidrido": [
@@ -66429,6 +66765,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Materias primas."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-5",
+      "Artículo 5. Especificaciones."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-8",
+      "Artículo 8. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-6",
+      "Artículo 6. Especificaciones."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-7",
+      "Artículo 7. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado y publicidad."
     ]
   ],
   "anhidrico": [
@@ -66927,6 +67293,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-8",
+      "Artículo 8. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "anclajes": [
@@ -68027,6 +68411,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-5",
       "Artículo 5. Actividades de la Academia."
+    ],
+    [
+      "BOE-A-2010-15786",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión de Becas y Ayudas al Estudio y Ren"
     ]
   ],
   "anticompetitivas": [
@@ -68201,6 +68591,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-32",
       "Artículo 32. Aspectos económicos del ensayo clínico."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición de la corriente de dióxido de "
     ]
   ],
   "analiticas": [
@@ -68479,6 +68875,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligación de llevanza de contabilidad ana"
     ]
   ],
   "anestesia": [
@@ -69073,6 +69475,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-6",
+      "Artículo 6. Reducción de cargas administrativas en los "
     ]
   ],
   "anunciandola": [
@@ -69773,6 +70181,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15",
+      "Artículo 15. Actuaciones del farmacéutico de oficina de"
     ]
   ],
   "ancla": [
@@ -70105,6 +70519,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-27",
       "Artículo 27. Elaboración del inventario de emisiones, v"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "anunciadas": [
@@ -70883,6 +71303,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-9",
+      "Artículo 9. Definición del buen estado ambiental."
     ]
   ],
   "anularlas": [
@@ -71561,6 +71987,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-46",
       "Artículo 46. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-15",
+      "Artículo 15. Mención Internacional en el título de Doct"
     ]
   ],
   "anotandolo": [
@@ -71971,6 +72403,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Proceso de evaluación."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
     ]
   ],
   "anodos": [
@@ -72053,6 +72491,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "analogicos": [
@@ -72175,6 +72619,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "antedicha": [
@@ -72333,6 +72783,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-119",
       "Artículo 119. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-131",
+      "Artículo 131. Fondos de Compensación Interterritorial."
     ]
   ],
   "analogias": [
@@ -74747,6 +75203,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-195-bis",
       "Artículo 195 bis. Cancelación de inscripciones."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-70",
+      "Artículo 70. Homogeneización, eliminaciones de resultad"
     ]
   ],
   "anastomosado": [
@@ -75457,6 +75919,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8. Resultado de las actuaciones de control."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-7",
+      "Artículo 7. Del nombre e indicativo de matrícula de la "
     ]
   ],
   "anularen": [
@@ -76425,6 +76893,44 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-6",
       "Artículo 6. Publicación de vacantes."
+    ]
+  ],
+  "antraceno": [
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios adicionales para arsénico, cadmio"
+    ]
+  ],
+  "antibacterianos": [
+    [
+      "BOE-A-2011-1013",
+      "title3",
+      "art-5",
+      "Artículo 5. Características de la receta médica oficial"
+    ]
+  ],
+  "antialergicas": [
+    [
+      "BOE-A-2011-1013",
+      "title3",
+      "art-5",
+      "Artículo 5. Características de la receta médica oficial"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-10",
+      "Artículo 10. Plazo de validez de la receta médica elect"
+    ]
+  ],
+  "aniones": [
+    [
+      "BOE-A-2011-971",
+      "title4",
+      "art-14",
+      "Artículo 14. Autocontroles."
     ]
   ]
 };

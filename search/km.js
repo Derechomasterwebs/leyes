@@ -147,6 +147,36 @@ window.BOE_SEARCH_SHARDS["km"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios adicionales para las partículas P"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios adicionales para arsénico, cadmio"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-11",
+      "Artículo 11. Mediciones de ozono y de las sustancias pr"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ]
 };

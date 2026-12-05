@@ -4517,6 +4517,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "datos": [
@@ -6637,6 +6649,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-12",
+      "Artículo 12. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-16",
+      "Artículo 16. Líneas preferenciales de crédito."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-18",
+      "Artículo 18. Convenios de colaboración con otras Admini"
     ]
   ],
   "dato": [
@@ -15421,6 +15451,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. Ayudas al comercio de Lorca."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-3",
+      "Artículo 3. Ayudas excepcionales por daños materiales."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "danado": [
@@ -15513,6 +15555,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-13",
       "Artículo 13. Otros requisitos que deben cumplirse duran"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-3",
+      "Artículo 3. Ayudas excepcionales por daños materiales."
     ]
   ],
   "damasquinados": [
@@ -15719,6 +15767,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-334",
       "Artículo 334. Limitación de la responsabilidad."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de los convenios colectivos."
     ]
   ],
   "data": [
@@ -17167,6 +17221,14 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones generales de puesta a disposici"
+    ]
+  ],
+  "dast": [
+    [
+      "BOE-A-2011-1013",
+      "title3",
+      "art-5",
+      "Artículo 5. Características de la receta médica oficial"
     ]
   ]
 };

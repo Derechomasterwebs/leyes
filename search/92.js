@@ -151,6 +151,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title5",
       "art-59",
       "Artículo 59. Adquisición de acciones y participaciones "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-12",
+      "Artículo 12. De las limitaciones presupuestarias."
     ]
   ],
   "923m": [

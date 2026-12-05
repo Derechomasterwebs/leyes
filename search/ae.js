@@ -2279,6 +2279,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-9",
+      "Artículo 9. Patrimonio aeroportuario."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-11",
+      "Artículo 11. Concesión de servicios aeroportuarios."
     ]
   ],
   "aereas": [
@@ -5455,6 +5473,42 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-88",
+      "Artículo 88. Tasa de Seguridad aeroportuaria."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-7",
+      "Artículo 7. Creación de la sociedad «Aena Aeropuertos, "
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-9",
+      "Artículo 9. Patrimonio aeroportuario."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión individualizada de aeropuertos."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-11",
+      "Artículo 11. Concesión de servicios aeroportuarios."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-13",
+      "Artículo 13. Comités de Coordinación Aeroportuaria"
     ]
   ],
   "aeroportuarias": [
@@ -6045,6 +6099,48 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-88",
+      "Artículo 88. Tasa de Seguridad aeroportuaria."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen jurídico de «Aena, S.A.»."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-9",
+      "Artículo 9. Patrimonio aeroportuario."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión individualizada de aeropuertos."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-11",
+      "Artículo 11. Concesión de servicios aeroportuarios."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-13",
+      "Artículo 13. Comités de Coordinación Aeroportuaria"
     ]
   ],
   "aespj": [
@@ -7617,6 +7713,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-88",
+      "Artículo 88. Tasa de Seguridad aeroportuaria."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-9",
+      "Artículo 9. Patrimonio aeroportuario."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-13",
+      "Artículo 13. Comités de Coordinación Aeroportuaria"
     ]
   ],
   "aeronave": [
@@ -9367,6 +9487,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de notificación y modelos electr"
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-4",
+      "Articulo 4. Criterios para la acreditación de los verif"
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento de los verificadores de avia"
     ]
   ],
   "aeronautica": [
@@ -10035,6 +10179,132 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-82",
+      "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-7",
+      "Artículo 7. Prestación de servicios de control y AFIS e"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-8",
+      "Artículo 8. Operaciones en el espacio aéreo asociado al"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-14",
+      "Artículo 14. Proveedor designado AFIS."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsabilidades del proveedor designado "
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de los proveedores civiles de "
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-5",
+      "Artículo 5. Período de actividad aeronáutica diaria, me"
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-6",
+      "Artículo 6. Períodos consecutivos de actividad aeronáut"
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-8",
+      "Artículo 8. Unidades con períodos de baja densidad de t"
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-9",
+      "Artículo 9. Relevos."
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-10",
+      "Artículo 10. Período de actividad aeronáutica nocturna."
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-11",
+      "Artículo 11. Período de actividad aeronáutica de madrug"
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-12",
+      "Artículo 12. Período de actividad aeronáutica matinal."
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-13",
+      "Artículo 13. Imaginaria."
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-14",
+      "Artículo 14. Simuladores."
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificación de los períodos de actividad "
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title3",
+      "art-17",
+      "Artículo 17. Modificación de los períodos de actividad "
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title3",
+      "art-18",
+      "Artículo 18. Límites a las modificaciones de los períod"
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones de información."
     ]
   ],
   "aerodromo": [
@@ -10595,6 +10865,120 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-7",
+      "Artículo 7. Creación de la sociedad «Aena Aeropuertos, "
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-9",
+      "Artículo 9. Patrimonio aeroportuario."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-5",
+      "Artículo 5. Necesidad y suficiencia del servicio AFIS."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Excepciones a la provisión obligatoria "
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-7",
+      "Artículo 7. Prestación de servicios de control y AFIS e"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-8",
+      "Artículo 8. Operaciones en el espacio aéreo asociado al"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-9",
+      "Artículo 9. Estudios aeronáuticos de seguridad."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-10",
+      "Artículo 10. Factores que deben tenerse en cuenta en la"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del estudio aeronáutico de segur"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-13",
+      "Artículo 13. Responsabilidad del gestor del aeródromo."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-14",
+      "Artículo 14. Proveedor designado AFIS."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-15",
+      "Artículo 15. Atribuciones y vigencia de la designación."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsabilidades del proveedor designado "
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-17",
+      "Artículo 17. Manual de la dependencia AFIS."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones del personal AFIS."
     ]
   ],
   "aerodromos": [
@@ -11335,6 +11719,60 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-5",
+      "Artículo 5. Necesidad y suficiencia del servicio AFIS."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Excepciones a la provisión obligatoria "
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-6",
+      "Artículo 6. Insuficiencia del servicio AFIS."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-9",
+      "Artículo 9. Estudios aeronáuticos de seguridad."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del estudio aeronáutico de segur"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-14",
+      "Artículo 14. Proveedor designado AFIS."
     ]
   ],
   "aesa": [
@@ -12035,6 +12473,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-13",
+      "Artículo 13. Comités de Coordinación Aeroportuaria"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-8",
+      "Artículo 8. Operaciones en el espacio aéreo asociado al"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del estudio aeronáutico de segur"
     ]
   ],
   "aeroespaciales": [
@@ -12087,6 +12543,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aerosoles": [
@@ -12221,6 +12683,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title11",
       "art-48",
       "Artículo 48. Condicionamientos para los usos no profesi"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aeepp": [
@@ -12631,6 +13099,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-50",
       "Artículo 50. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-47",
+      "Artículo 47. Operaciones de crédito autorizadas a Organ"
     ]
   ],
   "aerotermica": [
@@ -13765,6 +14239,54 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-7",
+      "Artículo 7. Creación de la sociedad «Aena Aeropuertos, "
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen jurídico de «Aena, S.A.»."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-9",
+      "Artículo 9. Patrimonio aeroportuario."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión individualizada de aeropuertos."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-11",
+      "Artículo 11. Concesión de servicios aeroportuarios."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-12",
+      "Artículo 12. Sociedades filiales gestoras de aeropuerto"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-13",
+      "Artículo 13. Comités de Coordinación Aeroportuaria"
     ]
   ],
   "aede": [
@@ -14673,6 +15195,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-9",
+      "Artículo 9. Estudios aeronáuticos de seguridad."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-10",
+      "Artículo 10. Factores que deben tenerse en cuenta en la"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-13",
+      "Artículo 13. Responsabilidad del gestor del aeródromo."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-29",
+      "Artículo 29. Programa de instrucción."
     ]
   ],
   "aeronautico": [
@@ -15233,6 +15785,72 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-5",
+      "Artículo 5. Necesidad y suficiencia del servicio AFIS."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Excepciones a la provisión obligatoria "
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-6",
+      "Artículo 6. Insuficiencia del servicio AFIS."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-9",
+      "Artículo 9. Estudios aeronáuticos de seguridad."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-10",
+      "Artículo 10. Factores que deben tenerse en cuenta en la"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del estudio aeronáutico de segur"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-13",
+      "Artículo 13. Responsabilidad del gestor del aeródromo."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsabilidades del proveedor designado "
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-18",
+      "Artículo 18. Condiciones del personal AFIS."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-29",
+      "Artículo 29. Programa de instrucción."
     ]
   ],
   "aeronavegabilidad": [
@@ -17501,6 +18119,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-12",
       "Artículo 12. Normas de referencia."
+    ],
+    [
+      "BOE-A-2010-19335",
+      "title1",
+      "art-3",
+      "Artículo 3. Lista positiva de materias básicas."
     ]
   ],
   "aerospacial": [
@@ -17879,6 +18503,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-5",
+      "Artículo 5. Asignación de las diferentes partidas de tr"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-8",
+      "Artículo 8. Métodos de análisis de referencia."
     ]
   ],
   "aeronauticamente": [
@@ -17915,6 +18551,20 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-4",
       "Artículo 4. Tiempos de descanso."
+    ]
+  ],
+  "aerotaxis": [
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Excepciones a la provisión obligatoria "
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-9",
+      "Artículo 9. Estudios aeronáuticos de seguridad."
     ]
   ]
 };

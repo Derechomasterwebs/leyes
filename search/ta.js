@@ -3717,6 +3717,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación de la Ley 3/2013, de 4 de jun"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title5",
+      "art-47",
+      "Artículo 47. Acceso a otras infraestructuras."
     ]
   ],
   "tarifario": [
@@ -6245,6 +6251,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-12",
       "Artículo 12. Prórroga de los contratos que hubiesen ago"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-1",
+      "Artículo 1. Contratos temporales."
     ]
   ],
   "tareas": [
@@ -8461,6 +8473,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-22",
       "Artículo 22. El escrutinio electrónico y el acta del mi"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-10",
+      "Artículo 10. Período de actividad aeronáutica nocturna."
     ]
   ],
   "tacita": [
@@ -11841,6 +11865,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-6",
       "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-82",
+      "Artículo 82. Adecuación al ordenamiento comunitario de "
     ]
   ],
   "tabaquica": [
@@ -14419,6 +14449,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos obligatorios mínimos de venta o c"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-82",
+      "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "taxonomia": [
@@ -14799,6 +14847,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-24",
       "Artículo 24. Tasación conjunta del suelo y la edificaci"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
     ]
   ],
   "tarifa": [
@@ -16259,6 +16313,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-18",
       "Artículo 18. Coordinación de las Administraciones."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title2",
+      "art-4",
+      "Artículo 4. Confección, edición y distribución."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title8",
+      "art-18",
+      "Artículo 18. Conservación y custodia de la receta médic"
     ]
   ],
   "tanques": [
@@ -17541,6 +17607,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-10",
       "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-21",
+      "Artículo 21. Ámbito."
     ]
   ],
   "talones": [
@@ -18581,6 +18659,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de la compensación equitativa"
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de inclusión de productos dietéti"
     ]
   ],
   "tala": [
@@ -19241,6 +19325,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title8",
+      "art-132",
+      "Artículo 132. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "tarjeta": [
@@ -20897,6 +20987,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
     ]
   ],
   "tableros": [
@@ -23021,6 +23123,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones generales en relación con el "
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibiciones generales en relación con el"
     ]
   ],
   "tarragona": [
@@ -23233,6 +23347,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-91",
+      "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2010-12137",
+      "title1",
+      "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
+      "Artículo único. Determinación del número máximo de fisc"
     ]
   ],
   "taximetro": [
@@ -25717,6 +25843,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-9",
       "Artículo 9. Determinación del coste de producción de la"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-16",
+      "Artículo 16. Líneas preferenciales de crédito."
     ]
   ],
   "tasadoras": [
@@ -25939,6 +26071,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-16",
       "Artículo 16. Validez de la receta."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title2",
+      "art-3",
+      "Artículo 3. Formatos y datos comunes de las recetas méd"
     ]
   ],
   "talon": [
@@ -26543,6 +26681,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-6",
       "Artículo 6. Riesgos políticos."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-55",
+      "Artículo 55. Ajustes al valor inicial de la participaci"
     ]
   ],
   "tangones": [
@@ -27781,6 +27925,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "tabulados": [
@@ -27867,6 +28017,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "tabulacion": [
@@ -27947,6 +28103,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "talavera": [

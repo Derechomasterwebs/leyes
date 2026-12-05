@@ -5581,6 +5581,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-18",
       "Artículo 18. Contratos necesarios para el suministro de"
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitudes de información e inteligencia."
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title2",
+      "art-8",
+      "Artículo 8. Tratamiento de la información e inteligenci"
     ]
   ],
   "utiles": [
@@ -8457,6 +8469,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-15",
       "Artículo 15. Procedimientos."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-3",
+      "Artículo 3. Declaración y autorización de aprovechamien"
     ]
   ],
   "utilizan": [
@@ -16603,6 +16621,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-53",
+      "Artículo 53. Homogeneización de la información."
     ]
   ],
   "utilizandolas": [
@@ -17291,6 +17321,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "uti": [

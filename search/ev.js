@@ -637,6 +637,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
     ]
   ],
   "evaluacion": [
@@ -5261,6 +5267,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-13",
       "Artículo 13. Protección."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibiciones generales en relación con el"
     ]
   ],
   "eventualmente": [
@@ -7517,6 +7529,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Criterios de normalización organizativa."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-19",
+      "Artículo 19. Inexistencia de riesgos significativos o c"
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-13",
+      "Artículo 13. Imaginaria."
     ]
   ],
   "evaluara": [
@@ -10863,6 +10887,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-12",
       "Artículo 12. Condiciones y requisitos del patrocinio pa"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-8",
+      "Artículo 8. De la prescripción en la receta médica elec"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "evaluado": [
@@ -11633,6 +11669,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-21",
       "Artículo 21. Limitaciones para ocupar determinados dest"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-16",
+      "Artículo 16. Líneas preferenciales de crédito."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-19",
+      "Artículo 19. Seguimiento."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title4",
+      "art-32",
+      "Artículo 32. Vertido de desechos u otras materias desde"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title4",
+      "art-35",
+      "Artículo 35. Colocación de materias sobre el fondo mari"
     ]
   ],
   "evaluativo": [
@@ -13387,6 +13447,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-26",
+      "Artículo 26. Fondo de comercio de consolidación y difer"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-32",
+      "Artículo 32. Socios externos en consolidaciones posteri"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-59",
+      "Artículo 59. Moneda funcional."
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title3",
+      "art-17",
+      "Artículo 17. Modificación de los períodos de actividad "
     ]
   ],
   "evaluaran": [
@@ -15433,6 +15523,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-26-1988-de-29-de-juli",
       "Artículo cuarto. Modificación de la Ley 26/1988, de 29 "
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "evaluada": [
@@ -15795,6 +15897,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-7",
       "Artículo 7. Solicitud de vacantes."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-7",
+      "Artículo 7. Manipulaciones permitidas."
     ]
   ],
   "evita": [
@@ -16313,6 +16421,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-26",
+      "Artículo 26. Fondo de comercio de consolidación y difer"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-54",
+      "Artículo 54. Primera aplicación del procedimiento de pu"
     ]
   ],
   "evacuar": [
@@ -16687,6 +16807,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-8",
+      "Artículo 8. Normas procedimentales."
     ]
   ],
   "evaluadas": [
@@ -17969,6 +18095,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-9",
+      "Artículo 9. De la dispensación farmacéutica en la recet"
     ]
   ],
   "evaporada": [
@@ -19077,6 +19209,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-59",
       "Artículo 59. Entrega de objetos."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-78",
+      "Artículo 78. Adaptación de la Ley del Impuesto sobre el"
     ]
   ],
   "eviten": [
@@ -19631,6 +19769,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-106-quater",
       "Artículo 106 quater. Valoración."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "evitarse": [
@@ -20541,6 +20685,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-12",
       "Artículo 12. Derechos y deberes del tutor académico de "
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-15",
+      "Artículo 15. Mención Internacional en el título de Doct"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-15-bis",
+      "Artículo 15 bis. Mención Industrial en el título de Doc"
     ]
   ],
   "evitable": [
@@ -21599,6 +21755,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-12",
       "Artículo 12. Fuentes de información y su carácter públi"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-23",
+      "Artículo 23. Obligaciones relativas al cierre y al peri"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title6",
+      "art-35",
+      "Artículo 35. Sanciones."
     ]
   ],
   "evacuen": [
@@ -21931,6 +22099,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-20",
       "Artículo 20. Calificación de la evaluación."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evaluadores": [
@@ -22717,6 +22891,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-2701",
+      "title1",
+      "art-3",
+      "Artículo 3. Acciones de mejora de la empleabilidad que "
+    ],
+    [
+      "BOE-A-2010-14479",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias."
     ]
   ],
   "evacue": [
@@ -23125,6 +23311,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-31",
       "Artículo 31. Utilización de muestras biológicas de orig"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-13",
+      "Artículo 13. Tesis doctoral."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-14",
+      "Artículo 14. Evaluación y defensa de la tesis doctoral."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evaluadoras": [
@@ -23979,6 +24183,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento para el pago."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Sociedades asociadas."
     ]
   ],
   "evidenciase": [
@@ -24419,6 +24629,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-18",
       "Artículo 18. Procedimiento para la evaluación del estad"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-9",
+      "Artículo 9. Dispensa de la obligación de consolidar de "
     ]
   ],
   "evisceracion": [
@@ -25519,6 +25735,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title11",
       "art-515",
       "Artículo 515. Oposición al pago."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title5",
+      "art-46",
+      "Artículo 46. Tarifas de acceso a la red postal por los "
     ]
   ],
   "eventulaes": [
@@ -25709,6 +25931,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-6",
       "Artículo 6. Elaboración y aprobación del Programa nacio"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios adicionales para arsénico, cadmio"
     ]
   ],
   "evapore": [
@@ -25803,6 +26031,22 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-baremo-de-valoracion-de-los-grados-y-niveles-",
       "Artículo único. Baremo de valoración de los grados y ni"
+    ]
+  ],
+  "evolucionando": [
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-24",
+      "Artículo 24. Transferencia de responsabilidad."
+    ]
+  ],
+  "evolucionado": [
+    [
+      "BOE-A-2010-17568",
+      "title1",
+      "articulo-cuarto-informacion-y-documentacion",
+      "Artículo cuarto. Información y documentación."
     ]
   ]
 };

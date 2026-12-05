@@ -8991,6 +8991,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8",
       "Artículo 8. Activación y relación entre los distintos p"
+    ],
+    [
+      "BOE-A-2010-17808",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Comité Estatal de Coordinación"
     ]
   ],
   "modificara": [
@@ -9635,6 +9641,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-13",
       "Artículo 13. Cuantía de la prestación económica por ces"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificación de la participación sin pérdi"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-30",
+      "Artículo 30. Inversión adicional o reducción de la inve"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-42",
+      "Artículo 42. Eliminación de resultados por operaciones "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-55",
+      "Artículo 55. Ajustes al valor inicial de la participaci"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-56",
+      "Artículo 56. Modificación de la participación."
     ]
   ],
   "motor": [
@@ -20019,6 +20055,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-4",
+      "Artículo 4. Del abanderamiento y matriculación de las e"
     ]
   ],
   "mortalidad": [
@@ -20845,6 +20899,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios marco para garantizar tiempos máx"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "modulos": [
@@ -24407,6 +24467,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-22",
       "Artículo 22. Información y secreto profesional."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-51",
+      "Artículo 51. Criterios aplicables."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-63",
+      "Artículo 63. Diferencias de cambio derivadas de partida"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-64",
+      "Artículo 64. Partidas monetarias que formen parte de la"
     ]
   ],
   "modificar": [
@@ -29075,6 +29165,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-21",
       "Artículo 21. El ejercicio del sufragio activo mediante "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-28",
+      "Artículo 28. Consolidaciones posteriores."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificación de la participación sin pérdi"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-31",
+      "Artículo 31. Pérdida del control."
     ]
   ],
   "motivaron": [
@@ -31639,6 +31753,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-4",
+      "Artículo 4. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
     ]
   ],
   "motivadora": [
@@ -31773,6 +31905,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
     ]
   ],
   "monoparentalidad": [
@@ -33581,6 +33719,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Legitimación para la negociación de los con"
+    ],
+    [
+      "BOE-A-2010-19958",
+      "title2",
+      "art-15",
+      "Artículo 15. Presidencia."
+    ],
+    [
+      "BOE-A-2010-15786",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones de la Presidencia del Observatori"
+    ],
+    [
+      "BOE-A-2010-15786",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones de las Vicepresidencias del Obser"
+    ],
+    [
+      "BOE-A-2010-14479",
+      "title2",
+      "art-7",
+      "Artículo 7. Atribuciones del Presidente."
     ]
   ],
   "motivar": [
@@ -35399,6 +35561,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-4",
       "Artículo 4. Autorización y registro."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title4",
+      "art-26",
+      "Artículo 26. Acceso a la red de transporte y a los luga"
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-74",
+      "Artículo 74. Documentos que integran las cuentas anuale"
     ]
   ],
   "montante": [
@@ -35923,6 +36103,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-26",
       "Artículo 26. Remanentes."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-126",
+      "Artículo 126. Financiación de instituciones del municip"
     ]
   ],
   "modificarse": [
@@ -38969,6 +39155,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-55",
       "Artículo 55. Moción de censura."
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "mociones": [
@@ -39451,6 +39643,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-12",
       "Artículo 12. Asamblea General."
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "monumental": [
@@ -41607,6 +41805,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Reserva de actividad."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-59",
+      "Artículo 59. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-72",
+      "Artículo 72. Coeficientes de corrección monetaria."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-64",
+      "Artículo 64. Partidas monetarias que formen parte de la"
     ]
   ],
   "moral": [
@@ -44901,6 +45123,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-58",
       "Artículo 58. Contenido de las normas internas de ejerci"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-79",
+      "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-61",
+      "Artículo 61. Conversión de estados financieros en moned"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
     ]
   ],
   "mobiliarios": [
@@ -45371,6 +45611,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-32",
       "Artículo 32. Distribución de resultados."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-65",
+      "Artículo 65. Tributación de los socios o partícipes de "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-75",
+      "Artículo 75. Regla de valoración en las reducciones de "
     ]
   ],
   "motivados": [
@@ -46179,6 +46431,48 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-17",
+      "Artículo 17. Homogeneización valorativa."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-27",
+      "Artículo 27. Participación de socios externos."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificación de la participación sin pérdi"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-30",
+      "Artículo 30. Inversión adicional o reducción de la inve"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-59",
+      "Artículo 59. Moneda funcional."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-66",
+      "Artículo 66. Enajenación u otra forma de disposición de"
     ]
   ],
   "movilizarlo": [
@@ -47729,6 +48023,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-17",
       "Artículo 17. Emisión y reembolso."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-65",
+      "Artículo 65. Contabilidad de coberturas de transaccione"
     ]
   ],
   "mostrando": [
@@ -47869,6 +48169,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
       "Artículo tercero. Modificación del Real Decreto 1159/20"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "montadas": [
@@ -48883,6 +49189,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-19958",
+      "title2",
+      "art-20",
+      "Artículo 20. Orden del día."
     ]
   ],
   "motivando": [
@@ -52551,6 +52863,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-16",
+      "Artículo 16. Líneas preferenciales de crédito."
     ]
   ],
   "modificase": [
@@ -53401,6 +53719,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "mostrado": [
@@ -53559,6 +53883,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-39",
       "Artículo 39. Incorporación para prestar servicio en uni"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición de la corriente de dióxido de "
     ]
   ],
   "monitores": [
@@ -54847,6 +55177,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "motivaba": [
@@ -58675,6 +59011,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación requerida para el abanderami"
     ]
   ],
   "moto": [
@@ -60461,6 +60809,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Sistema de Indicadores."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-31",
+      "Artículo 31. Pérdida del control."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-74",
+      "Artículo 74. Documentos que integran las cuentas anuale"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-77",
+      "Artículo 77. Normas comunes al balance, la cuenta de pé"
     ]
   ],
   "monodosis": [
@@ -60543,6 +60915,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-6",
+      "Artículo 6. Evaluación de la calidad del aire ambiente."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-7",
+      "Artículo 7. Mediciones."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title5",
+      "art-28",
+      "Artículo 28. Información al público."
     ]
   ],
   "mostrada": [
@@ -60709,6 +61111,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-15",
       "Artículo 15. Señalización de los centros técnicos."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-31",
+      "Artículo 31. Pérdida del control."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-55",
+      "Artículo 55. Ajustes al valor inicial de la participaci"
     ]
   ],
   "montar": [
@@ -60789,6 +61203,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "modificarlo": [
@@ -61393,6 +61825,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title4",
+      "art-25",
+      "Artículo 25. Planes de acción a corto plazo."
     ]
   ],
   "monitorizados": [
@@ -61795,6 +62233,48 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-6",
+      "Artículo 6. Evaluación de la calidad del aire ambiente."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-7",
+      "Artículo 7. Mediciones."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-10",
+      "Artículo 10. Evaluación de las concentraciones de ozono"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-11",
+      "Artículo 11. Mediciones de ozono y de las sustancias pr"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-19",
+      "Artículo 19. Seguimiento."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-24",
+      "Artículo 24. Transferencia de responsabilidad."
     ]
   ],
   "motivaria": [
@@ -62321,6 +62801,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Folleto de orientación y planes de asistenc"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-70",
+      "Artículo 70. Homogeneización, eliminaciones de resultad"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-81",
+      "Artículo 81. Estado de flujos de efectivo consolidado."
     ]
   ],
   "monitorizables": [
@@ -63341,6 +63839,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
     ]
   ],
   "motopropulsores": [
@@ -64567,6 +65071,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-42",
       "Artículo 42. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title4",
+      "art-41",
+      "Artículo 41. Límite máximo de percepción y otros precep"
     ]
   ],
   "monofonicos": [
@@ -64647,6 +65157,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "monocanales": [
@@ -64727,6 +65243,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "motril": [
@@ -64867,6 +65389,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-78",
       "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-91",
+      "Artículo 91. Coeficientes correctores de aplicación a l"
     ]
   ],
   "mortales": [
@@ -65195,6 +65723,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2010-12137",
+      "title1",
+      "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
+      "Artículo único. Determinación del número máximo de fisc"
     ]
   ],
   "monforte": [
@@ -68987,6 +69521,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title33",
       "art-534",
       "Artículo 534."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-53",
+      "Artículo 53. Facultades de la inspección y deber de col"
     ]
   ],
   "motin": [
@@ -69371,6 +69911,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificaciones."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "monitorizarse": [
@@ -69529,6 +70081,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-9",
       "Artículo 9. Seguimiento de los efectos de la contaminac"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios adicionales para arsénico, cadmio"
     ]
   ],
   "moderador": [
@@ -69893,6 +70451,46 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "monitorizaran": [
+    [
+      "BOE-A-2011-1645",
+      "title4",
+      "art-25",
+      "Artículo 25. Planes de acción a corto plazo."
+    ]
+  ],
+  "montanosas": [
+    [
+      "BOE-A-2010-15123",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para establecer una zona remota."
+    ]
+  ],
+  "mopsc": [
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Excepciones a la provisión obligatoria "
+    ]
+  ],
+  "motivase": [
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ]
+  ],
+  "monoposicion": [
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-8",
+      "Artículo 8. Unidades con períodos de baja densidad de t"
     ]
   ]
 };

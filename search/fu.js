@@ -2597,6 +2597,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-7",
       "Artículo 7. Obligaciones de las organizaciones autoriza"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-9",
+      "Artículo 9. Escuelas de Doctorado."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-59",
+      "Artículo 59. Moneda funcional."
     ]
   ],
   "fuera": [
@@ -7747,6 +7759,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "funcionarios": [
@@ -32419,6 +32437,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
       "Artículo único. Modificación del Real Decreto 1199/1999"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
     ]
   ],
   "funiculares": [
@@ -33139,6 +33163,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-11",
       "Artículo 11. Funcionamiento."
+    ],
+    [
+      "BOE-A-2010-19958",
+      "title2",
+      "art-13",
+      "Artículo 13. Constitución y funcionamiento."
+    ],
+    [
+      "BOE-A-2010-15786",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento."
     ]
   ],
   "fuesen": [
@@ -35977,6 +36013,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title2",
+      "art-4",
+      "Artículo 4. Movilidad por razón de violencia de género."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-16",
+      "Artículo 16. Derecho preferente a centro."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-17",
+      "Artículo 17. Derecho preferente a localidad o ámbito te"
     ]
   ],
   "funerario": [
@@ -36512,6 +36572,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
     ],
     [
       "BOE-A-2011-6230",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-15357",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -42395,6 +42461,60 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title2",
+      "art-3",
+      "Artículo 3. Comisiones de servicio."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title2",
+      "art-4",
+      "Artículo 4. Movilidad por razón de violencia de género."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title2",
+      "art-6",
+      "Artículo 6. Provisión de plazas en centros superiores d"
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-10",
+      "Artículo 10. Requisitos generales de participación."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-13",
+      "Artículo 13. Participación del personal funcionario en "
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-16",
+      "Artículo 16. Derecho preferente a centro."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-17",
+      "Artículo 17. Derecho preferente a localidad o ámbito te"
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-18",
+      "Artículo 18. Derecho de concurrencia."
     ]
   ],
   "funcionarial": [
@@ -42715,6 +42835,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-20",
       "Artículo 20. Requisitos de los inspectores."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-14",
+      "Artículo 14. Reordenación de la actividad de Loterías y"
     ]
   ],
   "fundarse": [
@@ -43669,6 +43795,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-9",
+      "Artículo 9. Definición del buen estado ambiental."
     ]
   ],
   "funerarias": [
@@ -45203,6 +45335,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-97",
       "Artículo 97. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-103",
+      "Artículo 103. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-111",
+      "Artículo 111. Cesión de la recaudación líquida por Impu"
     ]
   ],
   "fueloleo": [
@@ -45285,6 +45429,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-129",
       "Artículo 129. Normas específicas sobre la primera trans"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
     ]
   ],
   "fundas": [
@@ -45293,6 +45443,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-59",
       "Artículo 59. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
     ]
   ],
   "fumarse": [
@@ -45307,6 +45463,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
     ]
   ],
   "fumados": [
@@ -45321,6 +45483,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
     ]
   ],
   "fundare": [
@@ -45645,6 +45813,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-12",
       "Artículo 12. Solicitud del ejercicio de derecho de esta"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
     ]
   ],
   "funerarios": [
@@ -45871,6 +46045,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fugas": [
@@ -46365,6 +46545,72 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-14",
+      "Artículo 14. Contenido de las concesiones de almacenami"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-15",
+      "Artículo 15. Revisión y revocación de las concesiones d"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-19",
+      "Artículo 19. Seguimiento."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-21",
+      "Artículo 21. Inspecciones."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas en caso de irregularidades signifi"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-23",
+      "Artículo 23. Obligaciones relativas al cierre y al peri"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-24",
+      "Artículo 24. Transferencia de responsabilidad."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title6",
+      "art-32",
+      "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title6",
+      "art-35",
+      "Artículo 35. Sanciones."
     ]
   ],
   "fungible": [
@@ -46973,6 +47219,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "fundador": [
@@ -47477,6 +47735,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-10",
+      "Artículo 10. Concesión de almacenamiento."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-12",
+      "Artículo 12. Garantía financiera."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-15",
+      "Artículo 15. Revisión y revocación de las concesiones d"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-19",
+      "Artículo 19. Seguimiento."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-24",
+      "Artículo 24. Transferencia de responsabilidad."
     ]
   ],
   "fuerte": [
@@ -49997,6 +50291,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ]
+  ],
+  "fusarium": [
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-3",
+      "Artículo 3. Características mínimas."
     ]
   ]
 };

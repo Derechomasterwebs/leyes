@@ -2169,11 +2169,23 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "uc0525": [
     [
       "BOE-A-2012-10863",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-15357",
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
@@ -2596,6 +2608,78 @@ window.BOE_SEARCH_SHARDS["uc"] = {
   "uc0284": [
     [
       "BOE-A-2011-6230",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0526": [
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0531": [
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1471": [
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1480": [
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc0532": [
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1119": [
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1468": [
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1470": [
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "uc1469": [
+    [
+      "BOE-A-2010-15357",
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"

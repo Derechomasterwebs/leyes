@@ -5679,6 +5679,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-10",
       "Artículo 10. Concepto y principios generales de las pol"
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title4",
+      "art-19",
+      "Artículo 19. Iniciativa para la suscripción de convenio"
     ]
   ],
   "ajustan": [
@@ -6491,6 +6497,42 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-3",
+      "Artículo 3. Declaración y autorización de aprovechamien"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title4",
+      "art-15",
+      "Artículo 15. Control oficial."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-34",
+      "Artículo 34. Precios."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title5",
+      "art-45",
+      "Artículo 45. Acceso a la red postal de los operadores p"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen jurídico de «Aena, S.A.»."
     ]
   ],
   "ajusta": [
@@ -7267,6 +7309,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-21",
       "Artículo 21. Tramitación de la solicitud."
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-26",
+      "Artículo 26. Modificación del certificado."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-3",
+      "Artículo 3. Contrato para el fomento de la contratación"
     ]
   ],
   "ajustes": [
@@ -10551,6 +10611,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title9",
       "art-36",
       "Artículo 36. Preparación de la mezcla y carga del depós"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-25",
+      "Artículo 25. Reconocimiento y valoración de los activos"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-61",
+      "Artículo 61. Conversión de estados financieros en moned"
     ]
   ],
   "ajustandose": [
@@ -11177,6 +11255,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación del plan de actuación "
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas en caso de irregularidades signifi"
     ]
   ],
   "ajusten": [
@@ -13661,6 +13745,42 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-26",
+      "Artículo 26. Fondo de comercio de consolidación y difer"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-42",
+      "Artículo 42. Eliminación de resultados por operaciones "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-52",
+      "Artículo 52. Descripción del procedimiento."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
     ]
   ],
   "ajeno": [
@@ -14371,6 +14491,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-9",
       "Artículo 9. Subcontratación de actividades por parte de"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title3",
+      "art-11",
+      "Artículo 11. Autocontroles."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title4",
+      "art-14",
+      "Artículo 14. Autocontroles."
     ]
   ],
   "ajuar": [
@@ -14713,6 +14845,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-99",
+      "Artículo 99. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-33",
+      "Artículo 33. Adquisición inversa."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-36",
+      "Artículo 36. Participaciones en el capital de la socied"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-51",
+      "Artículo 51. Criterios aplicables."
     ]
   ],
   "ajustarla": [
@@ -14815,6 +14971,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title7",
       "art-10-2",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "ajardinadas": [
@@ -14895,6 +15057,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "ajos": [

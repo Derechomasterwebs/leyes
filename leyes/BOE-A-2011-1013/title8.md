@@ -1,0 +1,19 @@
+<!-- ART:art-18 -->
+# Artículo 18. Conservación y custodia de la receta médica.
+
+1. El prescriptor se responsabilizará de la conservación y custodia de los impresos y talonarios de recetas médicas, así como del acceso y utilización de datos para la prescripción electrónica. Las instituciones en las que los prescriptores presten sus servicios pondrán los medios necesarios para que puedan cumplirse estas obligaciones.
+
+En las Mutualidades de Funcionarios que distribuyen los talonarios e impresos de las recetas médicas a sus beneficiarios, serán éstos los responsables de su conservación y custodia, sin perjuicio de que dichas Mutualidades puedan encomendar la custodia de los referidos impresos a las entidades y profesionales que tengan asignados.
+
+2. En los supuestos de pérdida o sustracción de los impresos y talonarios de recetas médicas, así como de acceso no autorizado al sistema de receta médica electrónica, se presentará la correspondiente denuncia policial y se comunicará de inmediato al organismo o entidad que los hubiere facilitado, recabándose en dicho acto el justificante de haber realizado la comunicación.
+
+3. Una vez dispensadas y diligenciadas, las recetas médicas en soporte papel serán conservadas en la oficina de farmacia durante tres meses. El farmacéutico garantizará su seguridad, correcta conservación y confidencialidad. Finalizado el plazo de conservación, procederá a su destrucción, utilizando métodos que garanticen la imposibilidad de la reconstrucción del documento. No obstante, las recetas médicas de medicamentos estupefacientes o psicotrópicos y aquellas otras que deban ser sometidas a procedimientos de ulterior gestión o control, serán tramitadas por el farmacéutico de acuerdo con las normas e instrucciones específicas aplicables en cada caso.
+
+4. En las recetas médicas electrónicas del Sistema Nacional de Salud el farmacéutico se responsabilizará del acceso a los datos disponibles para la dispensación desde su oficina de farmacia. Una vez dispensados los productos prescritos y firmada y validada dicha dispensación, la oficina de farmacia solo podrá conservar la información y / o registros informáticos necesarios para la facturación, de acuerdo con lo dispuesto en el artículo 9.4 de este real decreto En las recetas médicas electrónicas privadas, estas recetas serán conservadas el mismo período que las recetas médicas en papel, debiendo anular los registros informáticos finalizado el plazo de conservación.
+
+<!-- ART:art-19 -->
+# Artículo 19. Protección de datos en las recetas médicas y órdenes de dispensación hospitalaria.
+
+1. En los trámites a que sean sometidas las recetas médicas y órdenes de dispensación hospitalaria, y especialmente en su tratamiento informático así como en su proceso electrónico, deberá quedar garantizada, conforme previene la normativa específica de aplicación, la confidencialidad de la asistencia médica y farmacéutica, la intimidad personal y familiar de los ciudadanos y la protección de sus datos de carácter personal. A tal efecto, se implantarán en el tratamiento de los datos las medidas de seguridad previstas en la Ley Orgánica 15/1999, de 13 de diciembre, de protección de datos de carácter personal y en su normativa de desarrollo.
+
+2. No será necesario el consentimiento del interesado para el tratamiento y la cesión de datos que sean consecuencia de la implantación de sistemas de información basados en receta médica en soporte papel o electrónico, de conformidad con lo dispuesto en los artículos 7, apartados 3 y 6; 8; y 11, apartado 2.a), de la Ley Orgánica 15/1999, de 13 de diciembre, de protección de datos de carácter personal. Las citadas actuaciones deberán tener por finalidad facilitar la asistencia médica y farmacéutica al paciente y permitir el control de la prestación farmacéutica del Sistema Nacional de Salud, incluidos los distintos regímenes especiales de las Mutualidades de Funcionarios.

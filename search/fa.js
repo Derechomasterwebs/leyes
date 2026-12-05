@@ -6159,6 +6159,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-12",
       "Artículo 12. Formación profesional para el empleo."
+    ],
+    [
+      "BOE-A-2011-2701",
+      "title1",
+      "art-3",
+      "Artículo 3. Acciones de mejora de la empleabilidad que "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "favorables": [
@@ -8523,6 +8535,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "facultada": [
@@ -13337,6 +13355,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-36",
       "Artículo 36. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-16",
+      "Artículo 16. Obligaciones de los propietarios y usuario"
     ]
   ],
   "facultado": [
@@ -14137,6 +14167,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Garantía de depósitos."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-8",
+      "Artículo 8. Permiso de investigación."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title6",
+      "art-36",
+      "Artículo 36. Medidas cautelares."
     ]
   ],
   "faciliten": [
@@ -28121,6 +28163,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title5",
+      "art-28",
+      "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
     ]
   ],
   "facilitado": [
@@ -31659,6 +31713,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-26",
       "Artículo 26. Asignación de puestos durante los períodos"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15",
+      "Artículo 15. Actuaciones del farmacéutico de oficina de"
     ]
   ],
   "facultadas": [
@@ -33381,6 +33441,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-52",
       "Artículo 52. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-2010-19757",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2010, de 22 de di"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2010-17568",
+      "title1",
+      "articulo-cuarto-informacion-y-documentacion",
+      "Artículo cuarto. Información y documentación."
     ]
   ],
   "falsa": [
@@ -34147,6 +34225,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "falsos": [
@@ -34971,6 +35055,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "favorecida": [
@@ -40861,6 +40951,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-32",
       "Artículo 32. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-53",
+      "Artículo 53. Facultades de la inspección y deber de col"
     ]
   ],
   "favoreceran": [
@@ -42603,6 +42699,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title5",
+      "art-28",
+      "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title2",
+      "art-3",
+      "Artículo 3. Formatos y datos comunes de las recetas méd"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15-bis",
+      "Artículo 15 bis. Dispensación de recetas extendidas en "
     ]
   ],
   "favoritismo": [
@@ -42781,6 +42895,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-22",
       "Artículo 22. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title6",
+      "art-32",
+      "Artículo 32. Infracciones graves."
     ]
   ],
   "falsee": [
@@ -45893,6 +46019,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones para otorgar las concesiones d"
     ]
   ],
   "facilitadas": [
@@ -46255,6 +46393,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Mantenimiento de la autorización."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-16",
+      "Artículo 16. Adaptación de la legislación de Seguridad "
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-18",
+      "Artículo 18. Adaptación de la legislación sobre infracc"
     ]
   ],
   "favorecera": [
@@ -50053,6 +50209,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-75",
+      "Artículo 75. Formulación de cuentas anuales."
     ]
   ],
   "facture": [
@@ -52397,6 +52559,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-7",
       "Artículo 7. Personas y empresas usuarias de los servici"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
     ]
   ],
   "falsificacion": [
@@ -52681,6 +52855,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-12",
       "Artículo 12. Confección, edición y distribución."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title2",
+      "art-4",
+      "Artículo 4. Confección, edición y distribución."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "factico": [
@@ -54757,6 +54949,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-7",
+      "Artículo 7. Coordinación en el Sistema Nacional de Salu"
     ]
   ],
   "faltando": [
@@ -57907,6 +58105,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Baremos de indemnización."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title4",
+      "art-42",
+      "Artículo 42. Reconocimiento de complementos para mínimo"
     ]
   ],
   "falsedades": [
@@ -59111,6 +59315,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-26",
       "Artículo 26. Reconocimiento de títulos expedidos por es"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-18",
+      "Artículo 18. Condiciones del personal AFIS."
     ]
   ],
   "farmacologicos": [
@@ -62587,6 +62797,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2010-19335",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de identidad y pureza de las mate"
     ]
   ],
   "fallido": [
@@ -62825,6 +63041,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-53",
       "Artículo 53. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-50",
+      "Artículo 50. Avales para garantizar valores de renta fi"
     ]
   ],
   "falso": [
@@ -63853,6 +64075,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones generales de aplicación del pea"
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "facturando": [
@@ -64009,6 +64237,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Declaración y facturación complementaria o "
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-16",
+      "Artículo 16. Dispensación y facturación de las recetas "
     ]
   ],
   "facturado": [
@@ -64269,6 +64503,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones generales de aplicación del pea"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-16",
+      "Artículo 16. Dispensación y facturación de las recetas "
     ]
   ],
   "faltan": [
@@ -64903,6 +65143,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title5",
+      "art-28",
+      "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "fabrique": [
@@ -65849,6 +66101,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-9",
+      "Artículo 9. De la dispensación farmacéutica en la recet"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15",
+      "Artículo 15. Actuaciones del farmacéutico de oficina de"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15-bis",
+      "Artículo 15 bis. Dispensación de recetas extendidas en "
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-16",
+      "Artículo 16. Dispensación y facturación de las recetas "
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title7",
+      "art-17",
+      "Artículo 17. Formatos, prescripción y dispensación."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title8",
+      "art-18",
+      "Artículo 18. Conservación y custodia de la receta médic"
     ]
   ],
   "farmacologia": [
@@ -65995,6 +66289,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos de la instancia de la solicitud "
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de inclusión de productos dietéti"
     ]
   ],
   "facturarse": [
@@ -67121,6 +67421,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-77",
+      "Artículo 77. Normas comunes al balance, la cuenta de pé"
     ]
   ],
   "facilitadores": [
@@ -68057,6 +68369,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Revocación de la autorización para la cons"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-75",
+      "Artículo 75. Formulación de cuentas anuales."
     ]
   ],
   "factu": [
@@ -68785,6 +69103,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "facto": [
@@ -69529,6 +69853,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos previos al inicio de los estudio"
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-8",
+      "Artículo 8. Evaluación de los proyectos de investigació"
     ]
   ],
   "farmacologica": [
@@ -70141,6 +70471,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-22",
       "Artículo 22. Estudio geológico-geotécnico del emplazami"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "favara": [
@@ -70291,6 +70627,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title27",
       "art-11-5",
       "Artículo 11. Diseño."
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-15",
+      "Artículo 15. Áreas de descanso y otras instalaciones."
     ]
   ],
   "familiarizado": [
@@ -71285,6 +71633,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-38",
       "Artículo 38. La responsabilidad ampliada del productor "
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "farming": [
@@ -71781,6 +72141,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-28",
       "Artículo 28. Condiciones de venta a distancia de medica"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15",
+      "Artículo 15. Actuaciones del farmacéutico de oficina de"
     ]
   ],
   "fas": [

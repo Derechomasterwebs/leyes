@@ -11019,6 +11019,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Actividades sanitarias de los servicios de "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "extranjeros": [
@@ -27015,6 +27021,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-16",
       "Artículo 16. Tutorías."
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de inscripción."
     ]
   ],
   "existente": [
@@ -29397,6 +29409,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, ámbito y naturaleza del Registro Ge"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "extincion": [
@@ -33499,6 +33517,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-32",
       "Artículo 32. Modificación de la Ley 26/2007, de 23 de o"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-6",
+      "Artículo 6. Obligación de consolidar."
     ]
   ],
   "exploten": [
@@ -54477,6 +54501,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-12618",
+      "title1",
+      "art-2",
+      "Artículo 2. Visados obligatorios."
     ]
   ],
   "externos": [
@@ -60433,6 +60463,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-5",
       "Artículo 5. El Servicio Público de Empleo Estatal."
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-14",
+      "Artículo 14. Políticas de empleo y Agencias de colocaci"
     ]
   ],
   "exijan": [
@@ -62755,6 +62797,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-8",
       "Artículo 8. Acceso de las personas usuarias a los servi"
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-4",
+      "Articulo 4. Criterios para la acreditación de los verif"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
     ]
   ],
   "excedentes": [
@@ -64391,6 +64445,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-11",
       "Artículo 11. Prestación de servicios sanitarios y recup"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-14",
+      "Artículo 14. Políticas de empleo y Agencias de colocaci"
     ]
   ],
   "extender": [
@@ -65708,6 +65768,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
     ],
     [
       "BOE-A-2012-8745",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2010-19703",
       "title3",
       "art-36",
       "Artículo 36. Requisitos para la determinación o modific"
@@ -70117,6 +70183,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-6",
       "Artículo 6. Organizaciones autorizadas."
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimiento de los verificadores de avia"
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title3",
+      "art-11",
+      "Artículo 11. Motivos para no comunicar información o in"
     ]
   ],
   "existen": [
@@ -71851,6 +71929,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-33",
       "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2010-12622",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos de la acreditación y falta de acred"
     ]
   ],
   "extracto": [
@@ -76675,6 +76759,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Recursos propios."
+    ],
+    [
+      "BOE-A-2010-15123",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para establecer una zona remota."
     ]
   ],
   "extremos": [
@@ -93347,6 +93437,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-16",
+      "Artículo 16. Derecho preferente a centro."
     ]
   ],
   "expertas": [
@@ -95447,6 +95549,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-36",
       "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
     ]
   ],
   "excluida": [
@@ -97035,6 +97143,48 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-6",
       "Artículo 6. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-17",
+      "Artículo 17. Extinción de los permisos de investigación"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-14",
+      "Artículo 14. Reordenación de la actividad de Loterías y"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-3",
+      "Artículo 3. Contrato para el fomento de la contratación"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de apoyo a la reducción de jornada."
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción del derecho a la protección."
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title2",
+      "art-13",
+      "Artículo 13. Cese de actividad, incapacidad temporal, m"
     ]
   ],
   "expresiones": [
@@ -98407,6 +98557,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "exclusiones": [
@@ -99165,6 +99321,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-11",
       "Artículo 11. Publicación y reclamaciones."
+    ],
+    [
+      "BOE-A-2011-2701",
+      "title1",
+      "art-1",
+      "Artículo 1. Programa excepcional de empleo para la tran"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-10",
+      "Artículo 10. Bonificaciones de cuotas por la contrataci"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-11",
+      "Artículo 11. Bonificaciones de cuotas en los contratos "
     ]
   ],
   "examenes": [
@@ -101174,6 +101348,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
     ],
     [
       "BOE-A-2012-8745",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2010-19703",
       "title3",
       "art-22",
       "Artículo 22. Bases y coordinación de la planificación g"
@@ -104715,6 +104895,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-27",
       "Artículo 27. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "expresadas": [
@@ -107685,6 +107871,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos y criterios para la designación "
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
     ]
   ],
   "externalizaciones": [
@@ -109595,6 +109787,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-137",
       "Artículo 137. Cese del depositario y publicidad de la s"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-7",
+      "Artículo 7. Creación de la sociedad «Aena Aeropuertos, "
     ]
   ],
   "expirada": [
@@ -109669,6 +109867,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-1",
       "Artículo 1. Contrato para la formación y el aprendizaje"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-1",
+      "Artículo 1. Contratos temporales."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
     ]
   ],
   "extinciones": [
@@ -109917,6 +110127,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Reconocimiento de ADSG."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-3",
+      "Artículo 3. Contrato para el fomento de la contratación"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-10",
+      "Artículo 10. Bonificaciones de cuotas por la contrataci"
     ]
   ],
   "extintiva": [
@@ -110087,6 +110315,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Jubilación anticipada."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
     ]
   ],
   "extinguirse": [
@@ -110371,6 +110605,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-11",
       "Artículo 11. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title3",
+      "art-14",
+      "Artículo 14. Extinción de la autorización."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-17",
+      "Artículo 17. Extinción de los permisos de investigación"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-11",
+      "Artículo 11. Concesión de servicios aeroportuarios."
     ]
   ],
   "extrapresupuestarias": [
@@ -111421,6 +111673,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-11",
       "Artículo 11. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
     ]
   ],
   "exige": [
@@ -112637,6 +112895,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "expondra": [
@@ -115213,6 +115477,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-178",
       "Artículo 178. Actas de registro civil."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15-bis",
+      "Artículo 15 bis. Dispensación de recetas extendidas en "
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title7",
+      "art-17",
+      "Artículo 17. Formatos, prescripción y dispensación."
     ]
   ],
   "extenderan": [
@@ -121529,6 +121811,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-6",
       "Artículo 6. Informe."
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitudes de información e inteligencia."
     ]
   ],
   "exigiran": [
@@ -126369,6 +126657,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-45",
       "Artículo 45. Extinción de la responsabilidad disciplina"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-17",
+      "Artículo 17. Extinción de los permisos de investigación"
     ]
   ],
   "extiendan": [
@@ -126767,6 +127061,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-11",
       "Artículo 11. Prestación de servicios sanitarios y recup"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title3",
+      "art-5",
+      "Artículo 5. Características de la receta médica oficial"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-8",
+      "Artículo 8. Protección por desempleo y reducción de jor"
     ]
   ],
   "examinarse": [
@@ -129271,6 +129577,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-32",
       "Artículo 32. Modificación del Real Decreto-ley 4/2011, "
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
     ]
   ],
   "exenta": [
@@ -130907,6 +131219,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-48",
       "Artículo 48. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title4",
+      "art-14",
+      "Artículo 14. Responsabilidades."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title5",
+      "art-17",
+      "Artículo 17. Responsabilidades."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-27",
+      "Artículo 27. Personal laboral del sector público estata"
     ]
   ],
   "exporten": [
@@ -131553,6 +131889,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
       "Artículo único. Modificación del Real Decreto 1199/1999"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-103",
+      "Artículo 103. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-111",
+      "Artículo 111. Cesión de la recaudación líquida por Impu"
     ]
   ],
   "expendedoras": [
@@ -132603,6 +132951,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-43",
       "Artículo 43. Acta de inspección."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y prohibiciones."
     ]
   ],
   "exceptuada": [
@@ -132839,6 +133193,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Contrato de los peajes de acceso."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title6",
+      "art-50",
+      "Artículo 50. Autoridad Nacional de Reglamentación."
     ]
   ],
   "exencion": [
@@ -134285,6 +134645,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
       "Artículo tercero. Modificación de la Ley 29/1998, de 13"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-4",
+      "Artículo 4. Organización de la formación doctoral."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-75",
+      "Artículo 75. Formulación de cuentas anuales."
     ]
   ],
   "extraterritorial": [
@@ -136019,6 +136391,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y prohibiciones."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza, adscripción y fines de la Comis"
     ]
   ],
   "extraescolares": [
@@ -136551,6 +136935,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-14",
       "Artículo 14. Capitalización de la renta real o potencia"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
     ]
   ],
   "expropiaciones": [
@@ -136901,6 +137291,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen jurídico de «Aena, S.A.»."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión individualizada de aeropuertos."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-11",
+      "Artículo 11. Concesión de servicios aeroportuarios."
     ]
   ],
   "expropiados": [
@@ -137083,6 +137497,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Inventario de terrenos de ADIF y de ADIF-Al"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen jurídico de «Aena, S.A.»."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-11",
+      "Artículo 11. Concesión de servicios aeroportuarios."
     ]
   ],
   "expuestas": [
@@ -140659,6 +141085,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
     ]
   ],
   "extrajudicialmente": [
@@ -141685,6 +142117,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-16",
       "Artículo 16. Reposición del derecho a la prestación por"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title2",
+      "art-13",
+      "Artículo 13. Cese de actividad, incapacidad temporal, m"
     ]
   ],
   "expedidas": [
@@ -142557,6 +143001,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-1",
       "Artículo 1. De la Apostilla de documentos administrativ"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-79",
+      "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
     ]
   ],
   "exigiendole": [
@@ -147519,6 +147975,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-4",
       "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Excepciones a la provisión obligatoria "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-28",
+      "Artículo 28. Consolidaciones posteriores."
     ]
   ],
   "examinara": [
@@ -148699,6 +149167,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title4",
+      "art-26",
+      "Artículo 26. Acceso a la red de transporte y a los luga"
     ]
   ],
   "extrafinancieros": [
@@ -149525,6 +149999,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
       "Artículo primero. Modificación de la Ley 13/1985, de 25"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-17",
+      "Artículo 17. Homogeneización valorativa."
     ]
   ],
   "explicacion": [
@@ -150783,6 +151263,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Entidades adheridas."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-129",
+      "Artículo 129. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-51",
+      "Artículo 51. Criterios aplicables."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-54",
+      "Artículo 54. Primera aplicación del procedimiento de pu"
     ]
   ],
   "externalizar": [
@@ -151531,6 +152029,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-12",
       "Artículo 12. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "exacto": [
@@ -152153,6 +152657,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-82",
       "Artículo 82. Seguridad y salud en el trabajo."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "exceptuadas": [
@@ -153429,6 +153939,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-12",
       "Artículo 12. Formación profesional para el empleo."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "explotar": [
@@ -154067,6 +154583,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-10",
+      "Artículo 10. Concesión de almacenamiento."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones para otorgar las concesiones d"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-11",
+      "Artículo 11. Concesión de servicios aeroportuarios."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "exclusividad": [
@@ -154441,6 +154981,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para el reconocimiento de ADSG."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title4",
+      "art-32",
+      "Artículo 32. Vertido de desechos u otras materias desde"
     ]
   ],
   "exima": [
@@ -155995,6 +156541,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-110",
       "Artículo 110. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-124",
+      "Artículo 124. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-29",
+      "Artículo 29. Programa de instrucción."
     ]
   ],
   "existieran": [
@@ -157973,6 +158531,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eximir": [
@@ -158551,6 +159115,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
+    ],
+    [
+      "BOE-A-2010-12618",
+      "title1",
+      "art-4",
+      "Artículo 4. Excepciones a los casos de visado obligator"
     ]
   ],
   "excediera": [
@@ -159927,6 +160497,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-4",
       "Artículo 4. Conversión de contratos temporales en contr"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-3",
+      "Artículo 3. Contrato para el fomento de la contratación"
     ]
   ],
   "exigirles": [
@@ -160019,6 +160595,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-113",
       "Artículo 113. Autorizaciones de explotación de servicio"
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho de información."
     ]
   ],
   "extienden": [
@@ -160697,6 +161279,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-33",
       "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-18",
+      "Artículo 18. Incumplimiento de objetivos."
     ]
   ],
   "expondran": [
@@ -163481,6 +164069,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de los complementos para la"
     ]
   ],
   "excluyente": [
@@ -164205,6 +164799,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 22/2011, de 28"
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title3",
+      "art-12",
+      "Artículo 12. Importe mínimo del seguro de responsabilid"
     ]
   ],
   "extraidos": [
@@ -164959,6 +165559,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-1",
       "Artículo 1. Complementos para pensiones inferiores a la"
+    ],
+    [
+      "BOE-A-2011-2701",
+      "title1",
+      "art-1",
+      "Artículo 1. Programa excepcional de empleo para la tran"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-10",
+      "Artículo 10. Bonificaciones de cuotas por la contrataci"
     ]
   ],
   "expidieron": [
@@ -167443,6 +168061,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Materias primas."
+    ],
+    [
+      "BOE-A-2010-17575",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "exportado": [
@@ -168817,6 +169441,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title8",
+      "art-132",
+      "Artículo 132. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "excluirse": [
@@ -169503,6 +170133,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de reclamación."
     ]
   ],
   "exportadores": [
@@ -171127,6 +171763,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title3",
+      "art-23",
+      "Artículo 23. Prórroga de los plazos de cumplimiento y e"
     ]
   ],
   "expediran": [
@@ -172521,6 +173163,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-17",
+      "Artículo 17. Renovación o nueva expedición del certific"
     ]
   ],
   "expulsadas": [
@@ -174117,6 +174765,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-92",
       "Artículo 92. Duración de la dependencia de otros perjud"
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title1",
+      "art-5",
+      "Artículo 5. Situación legal de cese de actividad."
     ]
   ],
   "expareja": [
@@ -174519,6 +175173,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "expuesta": [
@@ -174941,6 +175607,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-106-bis",
       "Artículo 106 bis. Gestión del riesgo."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title5",
+      "art-28",
+      "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Presunción de control."
     ]
   ],
   "expulsada": [
@@ -178211,6 +178889,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-22",
       "Artículo 22. Fecha de efectividad, fecha de cese y tiem"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligación de llevanza de contabilidad ana"
+    ],
+    [
+      "BOE-A-2010-15786",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-2010-12535",
+      "title1",
+      "art-2",
+      "Artículo 2. Dependencias provinciales de las Áreas de T"
     ]
   ],
   "exequatur": [
@@ -181157,6 +181853,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-21",
       "Artículo 21. Limitaciones para ocupar determinados dest"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
+    ],
+    [
+      "BOE-A-2010-12622",
+      "title1",
+      "art-3",
+      "Artículo 3. Acreditación de la instalación de los equip"
     ]
   ],
   "exigieran": [
@@ -181509,6 +182217,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-12",
       "Artículo 12. Duración de la prestación económica."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-58",
+      "Artículo 58. Préstamos y anticipos concedidos con cargo"
     ]
   ],
   "extendida": [
@@ -181823,6 +182537,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-19",
       "Artículo 19. Objeto del programa."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "exigirlos": [
@@ -184361,6 +185081,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-24",
       "Artículo 24. Facultades de la CNMV respecto al folleto."
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title2",
+      "art-8",
+      "Artículo 8. Tratamiento de la información e inteligenci"
     ]
   ],
   "excelentes": [
@@ -185223,6 +185949,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-34",
       "Artículo 34. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "extinguiendose": [
@@ -185755,6 +186487,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-35",
       "Artículo 35. Períodos de activación."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "explosion": [
@@ -187119,6 +187857,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-4",
       "Artículo 4. Contenido."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-55",
+      "Artículo 55. Ajustes al valor inicial de la participaci"
     ]
   ],
   "extrabursatiles": [
@@ -187663,6 +188407,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 661/2007, de "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
     ]
   ],
   "exceden": [
@@ -188981,6 +189731,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 58/2003, de 17 de di"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-8",
+      "Artículo 8. Permiso de investigación."
     ]
   ],
   "exreclusos": [
@@ -190483,6 +191239,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-28",
       "Artículo 28. Modificación de la Ley 7/1996, de 15 de en"
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title3",
+      "art-16",
+      "Artículo 16. Órgano gestor."
     ]
   ],
   "extrapresupuestario": [
@@ -191543,6 +192305,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title1",
+      "art-5",
+      "Artículo 5. Situación legal de cese de actividad."
     ]
   ],
   "extractores": [
@@ -194297,6 +195065,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones de las Administraciones pública"
     ]
   ],
   "exoneracion": [
@@ -195389,6 +196163,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Valores límite de exposición y niveles de a"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-10",
+      "Artículo 10. Métodos aplicables."
     ]
   ],
   "exhiban": [
@@ -196359,6 +197139,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Comunicación previa."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-21",
+      "Artículo 21. Inspecciones."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cómputo de los derechos de voto."
     ]
   ],
   "exhortar": [
@@ -197233,6 +198025,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
       "Artículo tercero. Modificación del Real Decreto 1159/20"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-10",
+      "Artículo 10. Métodos aplicables."
     ]
   ],
   "expresase": [
@@ -197603,6 +198401,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-7",
       "Artículo 7. Responsabilidades de los distribuidores."
+    ],
+    [
+      "BOE-A-2010-17568",
+      "title1",
+      "articulo-cuarto-informacion-y-documentacion",
+      "Artículo cuarto. Información y documentación."
     ]
   ],
   "excepcionalidad": [
@@ -198305,6 +199109,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-8-1972-de-10-de-mayo-d",
       "Artículo sexto. Modificación de la Ley 8/1972, de 10 de"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-9",
+      "Artículo 9. Patrimonio aeroportuario."
     ]
   ],
   "expropiar": [
@@ -198591,6 +199401,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title4",
+      "art-14",
+      "Artículo 14. Autocontroles."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "exigentes": [
@@ -199153,6 +199981,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-15",
+      "Artículo 15. Mención Internacional en el título de Doct"
     ]
   ],
   "exigente": [
@@ -200465,6 +201299,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title3",
+      "art-13",
+      "Artículo 13. Métodos de análisis y toma de muestras."
     ]
   ],
   "expropiatorios": [
@@ -201597,6 +202437,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-7",
       "Artículo 7. Órganos ejecutivos del FEGA."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-14",
+      "Artículo 14. Reordenación de la actividad de Loterías y"
     ]
   ],
   "experimentadas": [
@@ -201683,6 +202529,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-55",
+      "Artículo 55. Ajustes al valor inicial de la participaci"
     ]
   ],
   "excusas": [
@@ -202567,6 +203419,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Banda de frecuencias de 1.800 MHz"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los Altos Cargos del Gobi"
     ]
   ],
   "extraescolar": [
@@ -202655,6 +203513,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-335",
       "Artículo 335. Aplicación del régimen de responsabilidad"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-10",
+      "Artículo 10. Verificación, seguimiento y renovación de "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "expoliado": [
@@ -203695,6 +204565,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-19",
       "Artículo 19. Subsistencia de la responsabilidad por los"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-12",
+      "Artículo 12. Beneficios fiscales."
     ]
   ],
   "extorsion": [
@@ -204305,6 +205181,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-64",
       "Artículo 64. Duración, modificación, extinción y revoca"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-73",
+      "Artículo 73. Reconocimiento posterior de activos fiscal"
     ]
   ],
   "excedidos": [
@@ -204703,6 +205591,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-6",
       "Artículo 6. Solicitudes."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "extracontractual": [
@@ -205233,6 +206127,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title11",
       "articulo-setenta",
       "Artículo setenta."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "explicara": [
@@ -205467,6 +206367,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title13",
       "art-73",
       "Artículo 73. Uso de contenidos protegidos por parte de "
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado y publicidad."
     ]
   ],
   "eximiendo": [
@@ -206455,6 +207361,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-152",
       "Artículo 152. Solicitud de autorización de tránsito de "
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-6",
+      "Artículo 6. Proyectos de investigación y actividades su"
     ]
   ],
   "explota": [
@@ -207187,6 +208099,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title4",
+      "art-42",
+      "Artículo 42. Reconocimiento de complementos para mínimo"
     ]
   ],
   "extractivos": [
@@ -207477,6 +208395,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15-bis",
+      "Artículo 15 bis. Dispensación de recetas extendidas en "
     ]
   ],
   "exgibles": [
@@ -207881,6 +208805,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "exprofeso": [
@@ -209163,6 +210093,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-32",
       "Artículo 32. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "extensa": [
@@ -209291,6 +210227,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "extrapresupuestaria": [
@@ -209371,6 +210313,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-109",
       "Artículo 109. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-123",
+      "Artículo 123. Normas de gestión presupuestaria de deter"
     ]
   ],
   "extrapresupuestarios": [
@@ -210931,6 +211879,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Comités especializados."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Presunción de control."
     ]
   ],
   "excusado": [
@@ -211035,6 +211989,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-36-bis",
       "Artículo 36 bis. Inspección y otras medidas de control "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-74",
+      "Artículo 74. Documentos que integran las cuentas anuale"
     ]
   ],
   "exhibida": [
@@ -211883,6 +212843,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-51",
       "Artículo 51. Compromiso de mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title3",
+      "art-9",
+      "Artículo 9. Iniciación de procedimiento."
     ]
   ],
   "expresandole": [
@@ -215023,6 +215989,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
     ]
   ],
   "exageradas": [
@@ -215573,6 +216545,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-149",
       "Artículo 149. Competencias de la autoridad de emisión e"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-25",
+      "Artículo 25. Certificación y supervisión continuada."
     ]
   ],
   "excepcionada": [
@@ -215669,6 +216647,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-54",
       "Artículo 54. Constitución, funcionamiento y funciones."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title2",
+      "art-6",
+      "Artículo 6. Inviolabilidad de los envíos postales."
     ]
   ],
   "excepcionaran": [
@@ -215701,6 +216685,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Sustancias fuera de la instalación."
+    ]
+  ],
+  "extensibilidad": [
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-2",
+      "Artículo 2. Parámetros utilizados."
+    ]
+  ],
+  "expiran": [
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ]
+  ],
+  "exigiria": [
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-42",
+      "Artículo 42. Eliminación de resultados por operaciones "
     ]
   ]
 };

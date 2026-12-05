@@ -14183,6 +14183,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8",
       "Artículo 8. Límites en la disponibilidad de frecuencias"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title8",
+      "art-18",
+      "Artículo 18. Conservación y custodia de la receta médic"
     ]
   ],
   "valorada": [
@@ -15837,6 +15843,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-10",
       "Artículo 10. Mercado secundario de capacidad."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-15",
+      "Artículo 15. Mención Internacional en el título de Doct"
     ]
   ],
   "validez": [
@@ -19051,6 +19063,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-20",
       "Artículo 20. Asignación de destinos en ausencia de peti"
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificación de los períodos de actividad "
     ]
   ],
   "variables": [
@@ -21751,6 +21769,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-24",
       "Artículo 24. Incorporación y relevos."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
     ]
   ],
   "vacantes": [
@@ -25529,6 +25553,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-73",
       "Artículo 73. Tasas."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas."
     ]
   ],
   "valorando": [
@@ -26263,6 +26293,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "vagones": [
@@ -26883,6 +26919,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-14",
+      "Artículo 14. Clasificación y valoración."
     ]
   ],
   "vasco": [
@@ -28033,6 +28081,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-9",
       "Artículo 9. Definición de referentes temáticos para los"
+    ],
+    [
+      "BOE-A-2010-14199",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentos clínicos."
     ]
   ],
   "valorado": [
@@ -28587,6 +28641,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-4",
       "Artículo 4. Determinación de los puestos de trabajo."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-17",
+      "Artículo 17. Homogeneización valorativa."
     ]
   ],
   "valoren": [
@@ -28787,6 +28853,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-106-quater",
       "Artículo 106 quater. Valoración."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-77",
+      "Artículo 77. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "variar": [
@@ -29379,6 +29451,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1491-2011-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1491/201"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-26",
+      "Artículo 26. Fondo de comercio de consolidación y difer"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-28",
+      "Artículo 28. Consolidaciones posteriores."
     ]
   ],
   "valiendose": [
@@ -29561,6 +29651,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios excluidos."
     ]
   ],
   "valer": [
@@ -31175,6 +31271,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-3",
+      "Artículo 3. Contrato para el fomento de la contratación"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
     ]
   ],
   "variantes": [
@@ -31901,6 +32009,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-7",
       "Artículo 7. Valoración en situación de suelo rural."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "valorados": [
@@ -32557,6 +32671,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-11",
       "Artículo 11. Valoración de los proyectos operativos."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-77",
+      "Artículo 77. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-17",
+      "Artículo 17. Homogeneización valorativa."
     ]
   ],
   "valorizacion": [
@@ -34455,6 +34581,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-91",
+      "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2010-12137",
+      "title1",
+      "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
+      "Artículo único. Determinación del número máximo de fisc"
     ]
   ],
   "valenciana": [
@@ -35081,6 +35231,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-131",
+      "Artículo 131. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2010-12137",
+      "title1",
+      "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
+      "Artículo único. Determinación del número máximo de fisc"
     ]
   ],
   "valenciano": [
@@ -36039,6 +36201,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "vacacional": [
@@ -37641,6 +37809,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-10",
       "Artículo 10. Conservación del contrato de empleados de "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-61",
+      "Artículo 61. Conversión de estados financieros en moned"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-77",
+      "Artículo 77. Normas comunes al balance, la cuenta de pé"
     ]
   ],
   "variedades": [
@@ -39001,6 +39181,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Nivel mínimo de recuperación de vapores de "
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "variante": [
@@ -40689,6 +40887,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title40",
       "art-20-7",
       "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "valorizable": [
@@ -41739,6 +41943,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-5",
+      "Artículo 5. Asignación de las diferentes partidas de tr"
     ]
   ],
   "varietales": [
@@ -42149,6 +42359,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Baremos de indemnización."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title3",
+      "art-5",
+      "Artículo 5. Características de la receta médica oficial"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-10",
+      "Artículo 10. Plazo de validez de la receta médica elect"
     ]
   ],
   "variados": [
@@ -42445,6 +42667,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-3",
       "Artículo 3. Creación y modificación de instalaciones y "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "vajdmi": [
@@ -43493,6 +43721,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-78",
       "Artículo 78. Cálculo del valor liquidativo y régimen de"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-26",
+      "Artículo 26. Fondo de comercio de consolidación y difer"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-72",
+      "Artículo 72. Diferencias entre el valor consolidado de "
     ]
   ],
   "varada": [
@@ -43823,6 +44069,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1136/2008, de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2010-12137",
+      "title1",
+      "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
+      "Artículo único. Determinación del número máximo de fisc"
     ]
   ],
   "valoran": [
@@ -43933,6 +44197,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-33",
+      "Artículo 33. Adquisición inversa."
     ]
   ],
   "varilla": [
@@ -45139,6 +45415,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Compatibilidad del logotipo raza autóctona "
+    ],
+    [
+      "BOE-A-2010-15123",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "valorizara": [
@@ -45265,6 +45547,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "vano": [
@@ -45357,6 +45645,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "varones": [
@@ -47445,6 +47739,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-59",
       "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-17",
+      "Artículo 17. Homogeneización valorativa."
     ]
   ],
   "valorem": [
@@ -48153,6 +48453,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-52",
       "Artículo 52. Requisitos para la inversión en instrument"
+    ]
+  ],
+  "vag": [
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones de las Administraciones pública"
     ]
   ]
 };

@@ -121,6 +121,24 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title2",
       "art-7",
       "Artículo 7. Confección, edición y distribución."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title2",
+      "art-4",
+      "Artículo 4. Confección, edición y distribución."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title5",
+      "art-14",
+      "Artículo 14. Receta médica privada electrónica."
     ]
   ],
   "odio": [

@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2010-19335 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2010-19335"] = {
+  "idBoe": "BOE-A-2010-19335",
+  "titulo": "Real Decreto 1601/2010, de 26 de noviembre, por el que se aprueban las materias básicas para la elaboración de la goma base del chicle o goma de mascar.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20101126",
+  "fechaPublicacion": "20101216",
+  "fechaVigencia": "20101217",
+  "fechaActualizacionBoe": "20251219T123840Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2010/11/26/1601",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-19335/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Definiciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-19335/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Lista positiva de materias básicas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-19335/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Criterios de identidad y pureza de las materias básicas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-19335/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Evaluación del Comité Científico de la Agencia Española de Seguridad Alimentaria y Nutrición.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-19335/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Régimen sancionador.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-19335/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

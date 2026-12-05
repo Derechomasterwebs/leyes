@@ -5571,6 +5571,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2010-14479",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
     ]
   ],
   "jefa": [
@@ -6279,6 +6285,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2010-12137",
+      "title1",
+      "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
+      "Artículo único. Determinación del número máximo de fisc"
     ]
   ],
   "jerarquizados": [

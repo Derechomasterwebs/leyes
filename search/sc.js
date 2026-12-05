@@ -477,6 +477,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-7",
       "Artículo 7. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de inclusión de productos die"
     ]
   ],
   "scb": [

@@ -8299,6 +8299,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-12",
       "Artículo 12. Formación de aspirantes para adquirir la c"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
     ]
   ],
   "basico": [
@@ -9971,6 +9977,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-4",
       "Artículo 4. El Sistema Nacional de Empleo."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title2",
+      "art-19",
+      "Artículo 19. Derechos a la información y presentación d"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-67",
+      "Artículo 67. Deducción por inversión en vivienda habitu"
     ]
   ],
   "basara": [
@@ -13531,6 +13555,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title10",
       "art-148",
       "Artículo 148. Requisito de diligencia en la comprobació"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-9",
+      "Artículo 9. Definición del buen estado ambiental."
     ]
   ],
   "basicas": [
@@ -15975,6 +16011,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-67",
       "Artículo 67. Obligaciones de la IIC subordinada."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-27",
+      "Artículo 27. Coste neto de las obligaciones de servicio"
     ]
   ],
   "baremar": [
@@ -19383,6 +19425,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-36",
       "Artículo 36. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-8",
+      "Artículo 8. Normas procedimentales."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-16",
+      "Artículo 16. Derecho preferente a centro."
     ]
   ],
   "bay": [
@@ -19429,6 +19483,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-2",
       "Artículo 2. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
     ]
   ],
   "banco": [
@@ -23101,6 +23161,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-91",
+      "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-126",
+      "Artículo 126. Financiación de instituciones del municip"
+    ],
+    [
+      "BOE-A-2010-12137",
+      "title1",
+      "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
+      "Artículo único. Determinación del número máximo de fisc"
     ]
   ],
   "barcos": [
@@ -23439,6 +23535,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "basa": [
@@ -24077,6 +24179,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-13",
       "Artículo 13. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-33",
+      "Artículo 33. Adquisición inversa."
     ]
   ],
   "bastaran": [
@@ -25421,6 +25529,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas para el saneamiento de los balances"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios inspiradores en la determinación"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-8",
+      "Artículo 8. Dispensa de la obligación de consolidar por"
     ]
   ],
   "bancarias": [
@@ -26835,6 +26955,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-8",
+      "Artículo 8. Organización y contenido del Registro estat"
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title3",
+      "art-12",
+      "Artículo 12. Importe mínimo del seguro de responsabilid"
     ]
   ],
   "basaran": [
@@ -27371,6 +27521,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-22",
+      "Artículo 22. Principios y requisitos de la prestación d"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligación de llevanza de contabilidad ana"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-11",
+      "Artículo 11. Programas de seguimiento."
     ]
   ],
   "bastantes": [
@@ -28361,6 +28529,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-12622",
+      "title1",
+      "art-3",
+      "Artículo 3. Acreditación de la instalación de los equip"
     ]
   ],
   "basen": [
@@ -28639,6 +28813,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligación de llevanza de contabilidad ana"
     ]
   ],
   "bandas": [
@@ -29325,6 +29505,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-9",
       "Artículo 9. Limitación temporal a las operaciones de tr"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "banda": [
@@ -30131,6 +30317,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8",
       "Artículo 8. Límites en la disponibilidad de frecuencias"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "baremo": [
@@ -30991,6 +31189,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-baremo-de-valoracion-de-los-grados-y-niveles-",
       "Artículo único. Baremo de valoración de los grados y ni"
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-8",
+      "Artículo 8. Normas procedimentales."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-9",
+      "Artículo 9. Convocatorias y puestos ofertados."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-17",
+      "Artículo 17. Derecho preferente a localidad o ámbito te"
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-18",
+      "Artículo 18. Derecho de concurrencia."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-19",
+      "Artículo 19. Resolución."
     ]
   ],
   "barnices": [
@@ -33865,6 +34093,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-6",
       "Artículo 6. Particularidades del procedimiento de liqui"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-6",
+      "Artículo 6. Regiones, subregiones y demarcaciones marin"
     ]
   ],
   "bandos": [
@@ -34697,6 +34931,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-4",
+      "Articulo 4. Criterios para la acreditación de los verif"
     ]
   ],
   "bateas": [
@@ -34927,6 +35167,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
     ]
   ],
   "bastando": [
@@ -35423,6 +35669,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2010-19757",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2010, de 22 de di"
     ]
   ],
   "bajada": [
@@ -37237,6 +37489,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-45",
       "Artículo 45. Otros documentos a bordo."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-14",
+      "Artículo 14. Actuaciones derivadas de la resolución de "
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-15",
+      "Artículo 15. Pago de las tasas."
     ]
   ],
   "baremada": [
@@ -37543,6 +37813,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-78",
       "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-91",
+      "Artículo 91. Coeficientes correctores de aplicación a l"
     ]
   ],
   "bajamar": [
@@ -38039,6 +38315,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "badajoz": [
@@ -38251,6 +38539,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "ballesteros": [
@@ -38533,6 +38833,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
     ]
   ],
   "balancin": [
@@ -40215,6 +40521,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title3",
+      "art-5",
+      "Artículo 5. Características de la receta médica oficial"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-10",
+      "Artículo 10. Plazo de validez de la receta médica elect"
     ]
   ],
   "bacteriano": [
@@ -42477,6 +42795,22 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-5",
       "Artículo 5. Publicaciones excluidas del depósito legal."
+    ]
+  ],
+  "bacteriana": [
+    [
+      "BOE-A-2011-971",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "bacteriostaticos": [
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-8",
+      "Artículo 8. Manipulaciones prohibidas."
     ]
   ]
 };

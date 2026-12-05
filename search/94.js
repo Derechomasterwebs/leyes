@@ -463,6 +463,42 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-101",
       "Artículo 101. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-105",
+      "Artículo 105. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-106",
+      "Artículo 106. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-112",
+      "Artículo 112. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-113",
+      "Artículo 113. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-114",
+      "Artículo 114. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-115",
+      "Artículo 115. Liquidación definitiva."
     ]
   ],
   "942n": [
@@ -669,6 +705,18 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-107",
       "Artículo 107. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-121",
+      "Artículo 121. Otras subvenciones a las Entidades locale"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-126",
+      "Artículo 126. Financiación de instituciones del municip"
     ]
   ],
   "941m": [
@@ -875,6 +923,18 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-115",
       "Artículo 115. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-128",
+      "Artículo 128. Entregas a cuenta del Fondo de Suficienci"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-129",
+      "Artículo 129. Liquidación definitiva de los recursos de"
     ]
   ],
   "941o": [
@@ -949,6 +1009,12 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-118",
       "Artículo 118. Cancelación del anticipo de tesorería con"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
     ]
   ],
   "942a": [
@@ -983,6 +1049,12 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-112",
       "Artículo 112. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-131",
+      "Artículo 131. Fondos de Compensación Interterritorial."
     ]
   ]
 };

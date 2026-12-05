@@ -601,6 +601,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title8",
+      "art-132",
+      "Artículo 132. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "cnig": [
@@ -1887,6 +1893,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "cni": [
@@ -2637,6 +2649,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title8",
       "art-32",
       "Artículo 32. Resoluciones y actos administrativos y rég"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cnpic": [

@@ -289,6 +289,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-9",
       "Artículo 9. Destinos de libre designación."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-15",
+      "Artículo 15. Definición."
     ]
   ],
   "clasificacion": [
@@ -2275,6 +2281,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Empresas y establecimientos alimentarios su"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-14",
+      "Artículo 14. Clasificación y valoración."
     ]
   ],
   "clausulas": [
@@ -12171,6 +12183,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-36",
       "Artículo 36. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-6",
+      "Artículo 6. Evaluación de la calidad del aire ambiente."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-10",
+      "Artículo 10. Evaluación de las concentraciones de ozono"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-6",
+      "Artículo 6. Grupos y grados establecidos para los trigo"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-7",
+      "Artículo 7. Grupos y grados establecidos para los trigo"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-14",
+      "Artículo 14. Clasificación y valoración."
     ]
   ],
   "clases": [
@@ -13927,6 +13969,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-15",
       "Artículo 15. Cese de actividades."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-62",
+      "Artículo 62. Sanciones."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-67",
+      "Artículo 67. Medidas cautelares."
     ]
   ],
   "clandestinamente": [
@@ -17661,6 +17715,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-18",
       "Artículo 18. Centros de trasplante de órganos humanos: "
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias que debe adquirir la doctorand"
     ]
   ],
   "clave": [
@@ -19373,6 +19433,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-21",
       "Artículo 21. Aplicación de las tecnologías de la inform"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "clemencia": [
@@ -20175,6 +20241,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-9",
       "Artículo 9. Informe anual nacional del estado de aplica"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-14",
+      "Artículo 14. Clasificación y valoración."
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "clasificado": [
@@ -21327,6 +21417,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-15",
       "Artículo 15. Contenido."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-14",
+      "Artículo 14. Clasificación y valoración."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
     ]
   ],
   "claros": [
@@ -21809,6 +21917,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-7",
+      "Artículo 7. Del nombre e indicativo de matrícula de la "
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
     ]
   ],
   "claro": [
@@ -22435,6 +22555,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-27",
       "Artículo 27. Papeletas."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-7",
+      "Artículo 7. Del nombre e indicativo de matrícula de la "
     ]
   ],
   "clinicos": [
@@ -23639,6 +23765,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-5",
+      "Artículo 5. Indemnización de daños en producciones e in"
     ]
   ],
   "clinicas": [
@@ -24295,6 +24427,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 16/2003, de 28 de ma"
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de inclusión de productos dietéti"
     ]
   ],
   "cliches": [
@@ -27239,6 +27383,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title3",
+      "art-23",
+      "Artículo 23. Prórroga de los plazos de cumplimiento y e"
+    ],
+    [
+      "BOE-A-2010-15123",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para establecer una zona remota."
     ]
   ],
   "climaticamente": [
@@ -28083,6 +28239,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-42",
       "Artículo 42. Pasivos obligatoriamente excluidos de la r"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "clasifique": [
@@ -28495,6 +28657,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-16",
       "Artículo 16. Normas especiales de recogida y eliminació"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-8",
+      "Artículo 8. Evaluación."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-9",
+      "Artículo 9. Definición del buen estado ambiental."
     ]
   ],
   "cloro": [
@@ -29375,6 +29549,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-124",
       "Artículo 124 (1)."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-81",
+      "Artículo 81. Estado de flujos de efectivo consolidado."
     ]
   ],
   "clon": [
@@ -29627,6 +29807,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "cl2020m": [
@@ -30251,6 +30437,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-6",
+      "Artículo 6. Manipulaciones permitidas."
     ]
   ],
   "clausurarlo": [
@@ -30459,6 +30651,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de inclusión de productos die"
     ]
   ],
   "cliuc": [
@@ -30995,6 +31193,22 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-8",
       "Artículo 8. Sistema de Indicadores."
+    ]
+  ],
+  "cl2008m": [
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de rendimientos recaudatorios del "
+    ]
+  ],
+  "cl2008p": [
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-108",
+      "Artículo 108. Cesión de rendimientos recaudatorios del "
     ]
   ]
 };

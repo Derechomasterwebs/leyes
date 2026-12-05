@@ -17023,6 +17023,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "obstaculizacion": [
@@ -27311,6 +27317,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-45",
       "Artículo 45. Derechos y deberes de carácter económico."
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-3",
+      "Artículo 3. Importes máximos de financiación en la pres"
     ]
   ],
   "obran": [
@@ -30087,6 +30099,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "observados": [
@@ -30473,6 +30497,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Inspección y seguimiento a los gestores de "
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "obrantes": [
@@ -33739,6 +33769,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-10",
       "Artículo 10. Contabilidad y Auditoría."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title5",
+      "art-28",
+      "Artículo 28. Registro de lugares de almacenamiento."
+    ],
+    [
+      "BOE-A-2010-14199",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentos clínicos."
     ]
   ],
   "obedezca": [
@@ -39827,6 +39875,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title4",
+      "art-27",
+      "Artículo 27. Solución de conflictos."
     ]
   ],
   "obsta": [
@@ -42133,6 +42187,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-6",
       "Artículo 6. Flexibilidad interna negociada."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de los convenios colectivos."
     ]
   ],
   "observado": [
@@ -43861,6 +43927,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-54",
       "Artículo 54. Objeción de conciencia de los reservistas "
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las empresas inscritas en e"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title3",
+      "art-23",
+      "Artículo 23. Prórroga de los plazos de cumplimiento y e"
     ]
   ],
   "obligarse": [
@@ -44753,6 +44831,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title3",
+      "art-23",
+      "Artículo 23. Prórroga de los plazos de cumplimiento y e"
     ]
   ],
   "observaciones": [
@@ -45903,6 +45987,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "obtenerla": [
@@ -46217,6 +46307,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "obtuviese": [
@@ -46971,6 +47067,42 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos de las asociaciones profesionale"
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Presunción de control."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-24",
+      "Artículo 24. Fecha de adquisición."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-34",
+      "Artículo 34. Adquisición del control sin transferir con"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-55",
+      "Artículo 55. Ajustes al valor inicial de la participaci"
     ]
   ],
   "observara": [
@@ -47861,6 +47993,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-13",
       "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-55",
+      "Artículo 55. Lugar de realización de las actuaciones in"
     ]
   ],
   "observan": [
@@ -50047,6 +50185,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title5",
+      "art-28",
+      "Artículo 28. Información al público."
     ]
   ],
   "objetivamente": [
@@ -50811,6 +50955,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligación de llevanza de contabilidad ana"
+    ],
+    [
+      "BOE-A-2010-15786",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y objeto."
     ]
   ],
   "obtenerlos": [
@@ -51597,6 +51753,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-437",
       "Artículo 437. Liquidación del siniestro y pago de la in"
+    ],
+    [
+      "BOE-A-2010-12622",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos de la acreditación y falta de acred"
     ]
   ],
   "obstaculizada": [
@@ -52117,6 +52279,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-28",
       "Artículo 28. Concepto y motivos de las comisiones de se"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-12",
+      "Artículo 12. Beneficios fiscales."
     ]
   ],
   "observaren": [
@@ -52397,6 +52565,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-24",
       "Artículo 24. Titularidad pública de las instalaciones r"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-27",
+      "Artículo 27. Participación de socios externos."
     ]
   ],
   "obsolescencia": [
@@ -53115,6 +53289,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-13",
       "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-10",
+      "Artículo 10. Métodos aplicables."
     ]
   ],
   "obtuvo": [
@@ -54155,6 +54335,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-1979-21590",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "obedece": [
@@ -55925,6 +56111,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-33",
+      "Artículo 33. Adquisición inversa."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-84",
+      "Artículo 84. Información segmentada."
     ]
   ],
   "obrante": [
@@ -56221,6 +56425,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-25",
       "Artículo 25. Autorización de entrada a los archivos y d"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-7",
+      "Artículo 7. Suspensión del contrato y reducción de jorn"
     ]
   ],
   "objetivadas": [
@@ -56775,6 +56991,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones del Registro estatal."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title4",
+      "art-24",
+      "Artículo 24. Planes de mejora de calidad del aire."
     ]
   ],
   "obtendria": [
@@ -57005,6 +57233,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-92",
       "Artículo 92. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-106",
+      "Artículo 106. Participación de los municipios en los tr"
     ]
   ],
   "obedeciere": [
@@ -58835,6 +59069,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-200",
       "Artículo 200. Incumplimiento con respecto al capital de"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title4",
+      "art-24",
+      "Artículo 24. Planes de mejora de calidad del aire."
     ]
   ],
   "obesus": [
@@ -59275,6 +59515,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Gestión de las ayudas del Plan. Convenios d"
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-15",
+      "Artículo 15. Áreas de descanso y otras instalaciones."
     ]
   ],
   "observador": [

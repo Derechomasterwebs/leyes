@@ -348,5 +348,19 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "art-20",
       "Artículo 20. Control y revocación."
     ]
+  ],
+  "ia2011": [
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de rendimientos recaudatorios del "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-108",
+      "Artículo 108. Cesión de rendimientos recaudatorios del "
+    ]
   ]
 };

@@ -38,5 +38,13 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "art-12",
       "Artículo 12. Estructuras de espacio aéreo temporales."
     ]
+  ],
+  "tsi": [
+    [
+      "BOE-A-2011-1013",
+      "title3",
+      "art-5",
+      "Artículo 5. Características de la receta médica oficial"
+    ]
   ]
 };

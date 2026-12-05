@@ -4993,6 +4993,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title12",
       "art-53",
       "Artículo 53. Cálculo del indicador de uso individualiza"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "usados": [
@@ -7227,6 +7233,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos de titulación."
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-14",
+      "Artículo 14. Simuladores."
     ]
   ],
   "usufructo": [
@@ -8983,6 +8995,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
     ]
   ],
   "usen": [
@@ -9713,6 +9731,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-11",
       "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-67",
+      "Artículo 67. Deducción por inversión en vivienda habitu"
     ]
   ],
   "usufructos": [
@@ -11161,6 +11191,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-10",
       "Artículo 10. Resolución del derecho del concedente."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-3",
+      "Artículo 3. Ayudas excepcionales por daños materiales."
     ]
   ],
   "usufructuarias": [

@@ -445,6 +445,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title4",
       "art-10",
       "Artículo 10. Concepto y principios generales de las pol"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-6",
+      "Artículo 6. Concurrencia de derechos."
     ]
   ],
   "yacentes": [
@@ -537,6 +543,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title3",
       "art-46",
       "Artículo 46. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones y personas responsables."
     ]
   ],
   "yacente": [
@@ -769,6 +781,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "yacijas": [

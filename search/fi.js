@@ -36753,6 +36753,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad y ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones para otorgar las concesiones d"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-34",
+      "Artículo 34. Adquisición del control sin transferir con"
     ]
   ],
   "fijan": [
@@ -40711,6 +40729,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-17",
       "Artículo 17. Acceso a la condición de reservista volunt"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title8",
+      "art-132",
+      "Artículo 132. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "firmeza": [
@@ -46209,6 +46233,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-7",
+      "Artículo 7. Dispensa de la obligación de consolidar."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-15",
+      "Artículo 15. Definición."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-17",
+      "Artículo 17. Homogeneización valorativa."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-74",
+      "Artículo 74. Documentos que integran las cuentas anuale"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-77",
+      "Artículo 77. Normas comunes al balance, la cuenta de pé"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-82",
+      "Artículo 82. Memoria consolidada."
     ]
   ],
   "finalizado": [
@@ -56665,6 +56725,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-15",
       "Artículo 15. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-15",
+      "Artículo 15. De la Seguridad Social."
     ]
   ],
   "finalizo": [
@@ -59009,6 +59075,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Procesos de integración."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "ficheros": [
@@ -61169,6 +61241,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-27",
       "Artículo 27. Actas de la sesiones."
+    ],
+    [
+      "BOE-A-2010-19958",
+      "title2",
+      "art-21",
+      "Artículo 21. Adopción de acuerdos. Acta del Consejo."
     ]
   ],
   "financieramente": [
@@ -61321,6 +61399,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterios de valoración específicos para l"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones para otorgar las concesiones d"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsabilidades del proveedor designado "
     ]
   ],
   "firmante": [
@@ -61797,6 +61887,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-33",
       "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2010-12618",
+      "title1",
+      "art-5",
+      "Artículo 5. Colegio profesional competente para visar l"
     ]
   ],
   "fiscalizacion": [
@@ -63183,6 +63279,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-119",
       "Artículo 119. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-131",
+      "Artículo 131. Fondos de Compensación Interterritorial."
     ]
   ],
   "financie": [
@@ -63919,6 +64021,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-13",
       "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-8",
+      "Artículo 8. De la prescripción en la receta médica elec"
     ]
   ],
   "fiscalizador": [
@@ -64053,6 +64161,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-17",
       "Artículo séptimo. Modificación del artículo 17 de la Le"
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "fiscalizadora": [
@@ -64175,6 +64289,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-25",
       "Artículo 25. Justificación y documentación a remitir po"
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "filosoficas": [
@@ -71217,6 +71337,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones de distribución y entrega de l"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-34",
+      "Artículo 34. Precios."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-7",
+      "Artículo 7. Del nombre e indicativo de matrícula de la "
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
     ]
   ],
   "financiado": [
@@ -71909,6 +72053,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Importe máximo de endeudamiento."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de inclusión de productos die"
     ]
   ],
   "figurando": [
@@ -72157,6 +72313,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-8",
       "Artículo 8. Modalidades de puesta a disposición de los "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-55",
+      "Artículo 55. Ajustes al valor inicial de la participaci"
     ]
   ],
   "fidelizacion": [
@@ -74717,6 +74879,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Asimilación a trabajadores por cuenta ajena"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-47",
+      "Artículo 47. Operaciones de crédito autorizadas a Organ"
     ]
   ],
   "figurase": [
@@ -77567,6 +77741,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-3",
       "Artículo 3. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2010-19757",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
     ]
   ],
   "finca": [
@@ -79427,6 +79607,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "fiscalmente": [
@@ -79981,6 +80179,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificaciones en el Impuesto sobre la Rent"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Plan General de Contabilid"
     ]
   ],
   "firmadas": [
@@ -80637,6 +80847,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-27",
       "Artículo 27. Actas de la sesiones."
+    ],
+    [
+      "BOE-A-2010-19958",
+      "title2",
+      "art-21",
+      "Artículo 21. Adopción de acuerdos. Acta del Consejo."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-75",
+      "Artículo 75. Formulación de cuentas anuales."
     ]
   ],
   "filatelico": [
@@ -80915,6 +81137,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-11",
       "Artículo 11. Reuniones de la Asamblea General."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "finalizada": [
@@ -83205,6 +83433,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-15",
       "Artículo 15. Lugares de realización de las prácticas."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2010-12137",
+      "title1",
+      "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
+      "Artículo único. Determinación del número máximo de fisc"
     ]
   ],
   "finalizare": [
@@ -83467,6 +83707,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-42",
       "Artículo 42. Deberes de información de las IIC."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title2",
+      "art-6",
+      "Artículo 6. Inviolabilidad de los envíos postales."
     ]
   ],
   "ficticios": [
@@ -83849,6 +84095,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Momento y plazo para el ejercicio de la fu"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
     ]
   ],
   "fiador": [
@@ -84419,6 +84671,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-21",
       "Artículo 21. Finalización y resolución del compromiso."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura."
     ]
   ],
   "fijase": [
@@ -84867,6 +85125,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de inclusión de productos dietéti"
     ]
   ],
   "figueres": [
@@ -85591,6 +85855,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-15",
       "Artículo 15. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-11",
+      "Artículo 11. Habilitación de créditos."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-15",
+      "Artículo 15. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de inclusión de productos dietéti"
     ]
   ],
   "finalizando": [
@@ -86175,6 +86457,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Registro Integrado Industrial."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
     ]
   ],
   "fibras": [
@@ -87065,6 +87353,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-19",
       "Artículo 19. Presentación de los productos del tabaco."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones generales en relación con el "
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibiciones generales en relación con el"
     ]
   ],
   "fiscalizadores": [
@@ -88095,6 +88395,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-15",
       "Artículo 15. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-15",
+      "Artículo 15. De la Seguridad Social."
     ]
   ],
   "fisionables": [
@@ -88355,6 +88661,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-115",
       "Artículo 115. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-129",
+      "Artículo 129. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-14",
+      "Artículo 14. Reordenación de la actividad de Loterías y"
     ]
   ],
   "fiscalizado": [
@@ -90439,6 +90757,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-57",
       "Artículo 57. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la Internacionalización de la E"
     ]
   ],
   "fiex": [
@@ -91449,6 +91773,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-6",
+      "Artículo 6. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-7",
+      "Artículo 7. Manipulaciones permitidas."
     ]
   ],
   "fiduciaria": [
@@ -93073,6 +93409,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de las empresas."
     ]
   ],
   "fieles": [
@@ -94117,6 +94459,54 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Diseño de estructuras de espacio aéreo perm"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-8",
+      "Artículo 8. Operaciones en el espacio aéreo asociado al"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del estudio aeronáutico de segur"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-12",
+      "Artículo 12. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-13",
+      "Artículo 13. Responsabilidad del gestor del aeródromo."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-14",
+      "Artículo 14. Proveedor designado AFIS."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-15",
+      "Artículo 15. Atribuciones y vigencia de la designación."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones del personal AFIS."
     ]
   ],
   "fides": [
@@ -94383,6 +94773,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-15",
       "Artículo 15. Procedimiento para la evaluación del estad"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-6",
+      "Artículo 6. Manipulaciones permitidas."
     ]
   ],
   "figatells": [
@@ -94597,6 +94999,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-98",
       "Artículo 98. Almacenes auxiliares asociados a talleres."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "fig": [
@@ -94737,6 +95151,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "filatelicas": [
@@ -94751,6 +95171,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title6",
+      "art-51",
+      "Artículo 51. El Consejo Superior Postal."
     ]
   ],
   "filatelia": [
@@ -94765,6 +95191,20 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-17",
       "Artículo 17. Autorización de emisiones."
+    ]
+  ],
+  "fisiograficos": [
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-8",
+      "Artículo 8. Evaluación."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-9",
+      "Artículo 9. Definición del buen estado ambiental."
     ]
   ]
 };

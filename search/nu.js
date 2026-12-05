@@ -7653,6 +7653,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-25",
       "Artículo 25. Remisión."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-73",
+      "Artículo 73. Reconocimiento posterior de activos fiscal"
     ]
   ],
   "nula": [
@@ -8279,6 +8291,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-7",
       "Artículo 7. Solicitud de vacantes."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
     ]
   ],
   "nulas": [
@@ -8767,6 +8785,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
     ]
   ],
   "nulos": [
@@ -15841,6 +15871,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title3",
+      "art-9",
+      "Artículo 9. Suministro de información e inteligencia."
     ]
   ],
   "nucleares": [
@@ -17175,6 +17211,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-105",
       "Artículo 105."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-29",
+      "Artículo 29. Fondo de financiación."
     ]
   ],
   "nubes": [
@@ -17549,6 +17591,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Registro nacional de agrupaciones de defens"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-29",
+      "Artículo 29. Fondo de financiación."
     ]
   ],
   "nuda": [
@@ -18827,6 +18875,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-19335",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nutrientes": [
@@ -20113,6 +20167,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-8",
+      "Artículo 8. Organización y contenido del Registro estat"
     ]
   ],
   "nuestros": [
@@ -20391,6 +20451,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de inclusión de productos dietéti"
     ]
   ],
   "nutritivas": [
@@ -20423,6 +20489,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Envasado, etiquetado, presentación y public"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones generales en relación con el "
     ]
   ],
   "nutriran": [
@@ -20483,6 +20555,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "nubesara": [

@@ -659,6 +659,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-78",
       "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-91",
+      "Artículo 91. Coeficientes correctores de aplicación a l"
     ]
   ],
   "rios": [
@@ -2707,6 +2713,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-17",
       "Artículo 17. Régimen del personal directivo."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-77",
+      "Artículo 77. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-14",
+      "Artículo 14. Reordenación de la actividad de Loterías y"
+    ],
+    [
+      "BOE-A-2010-14479",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen de funcionamiento."
     ]
   ],
   "rinones": [
@@ -7911,6 +7935,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios éticos profesionales."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-7",
+      "Artículo 7. Dispensa de la obligación de consolidar."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-9",
+      "Artículo 9. Dispensa de la obligación de consolidar de "
     ]
   ],
   "rite": [
@@ -8565,6 +8601,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Supresión de la entidad pública empresarial"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen jurídico de «Aena, S.A.»."
     ]
   ],
   "rigurosa": [
@@ -9067,6 +9109,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
     ]
   ],
   "riadas": [
@@ -12243,6 +12291,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-7",
       "Artículo 7. Composición de la Comisión de Planificación"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-99",
+      "Artículo 99. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-113",
+      "Artículo 113. Liquidación definitiva."
     ]
   ],
   "rico": [

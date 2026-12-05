@@ -31147,6 +31147,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-5",
       "Artículo 5. El Servicio Público de Empleo Estatal."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios adicionales para arsénico, cadmio"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-8",
+      "Artículo 8. Evaluación."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "ter": [
@@ -34449,6 +34467,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Programa específico para la dinamización in"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-15-bis",
+      "Artículo 15 bis. Mención Industrial en el título de Doc"
+    ],
+    [
+      "BOE-A-2010-14479",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2010-14479",
+      "title2",
+      "art-13",
+      "Artículo 13. Participación ciudadana."
     ]
   ],
   "tendones": [
@@ -40327,6 +40363,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorización."
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title2",
+      "art-6",
+      "Artículo 6. Espacio telemático común en el Sistema de I"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-14",
+      "Artículo 14. Políticas de empleo y Agencias de colocaci"
     ]
   ],
   "temporalidad": [
@@ -41467,6 +41521,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos de titulación."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-18",
+      "Artículo 18. Condiciones del personal AFIS."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-19",
+      "Artículo 19. Formación inicial."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-28",
+      "Artículo 28. Personal destinado a la formación y evalua"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-29",
+      "Artículo 29. Programa de instrucción."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción del derecho a la protección."
     ]
   ],
   "tematicamente": [
@@ -43703,6 +43793,78 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-3",
+      "Artículo 3. Estructura."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios de admisión."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-8",
+      "Artículo 8. Programas de doctorado."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-9",
+      "Artículo 9. Escuelas de Doctorado."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-11",
+      "Artículo 11. Supervisión y seguimiento del Doctorado."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección de tesis."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-13",
+      "Artículo 13. Tesis doctoral."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-14",
+      "Artículo 14. Evaluación y defensa de la tesis doctoral."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-14-bis",
+      "Artículo 14 bis. Premio Extraordinario."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-15",
+      "Artículo 15. Mención Internacional en el título de Doct"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-15-bis",
+      "Artículo 15 bis. Mención Industrial en el título de Doc"
     ]
   ],
   "tematica": [
@@ -43903,6 +44065,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección de tesis."
     ]
   ],
   "tenido": [
@@ -48191,6 +48359,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza, adscripción y fines de la Comis"
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-6",
+      "Artículo 6. Proyectos de investigación y actividades su"
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-8",
+      "Artículo 8. Evaluación de los proyectos de investigació"
     ]
   ],
   "terminado": [
@@ -58927,6 +59125,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title12",
       "art-129",
       "Artículo 129. Memoria Anual."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title3",
+      "art-15",
+      "Artículo 15. Medida para el refuerzo de la atención a l"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title3",
+      "art-16",
+      "Artículo 16. Prórroga del Plan Extraordinario de medida"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-13",
+      "Artículo 13. Servicios Públicos de Empleo."
     ]
   ],
   "termina": [
@@ -59115,6 +59331,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-30",
       "Artículo 30. Forma y contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-10",
+      "Artículo 10. Plazo de validez de la receta médica elect"
     ]
   ],
   "tercios": [
@@ -62087,6 +62309,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "tenerse": [
@@ -63063,6 +63291,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-24",
+      "Artículo 24. Transferencia de responsabilidad."
     ]
   ],
   "telematicas": [
@@ -64071,6 +64305,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "tendranla": [
@@ -64633,6 +64873,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title4",
+      "art-14",
+      "Artículo 14. Responsabilidades."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title5",
+      "art-17",
+      "Artículo 17. Responsabilidades."
     ]
   ],
   "terminados": [
@@ -65139,6 +65391,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones, denominaciones y característi"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "tendrian": [
@@ -66435,6 +66699,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
       "Artículo tercero. Modificación de la Ley 29/1998, de 13"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de reclamación."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title5",
+      "art-48",
+      "Artículo 48. Resolución de conflictos entre operadores "
     ]
   ],
   "telefono": [
@@ -69621,6 +69897,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Evaluación y seguimiento de la sostenibilid"
+    ],
+    [
+      "BOE-A-1979-21590",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1979-21590",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-67",
+      "Artículo 67. Deducción por inversión en vivienda habitu"
     ]
   ],
   "tenedores": [
@@ -72041,6 +72335,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title3",
+      "art-5",
+      "Artículo 5. Características de la receta médica oficial"
     ]
   ],
   "telex": [
@@ -72285,6 +72585,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title8",
+      "art-132",
+      "Artículo 132. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "tema": [
@@ -73435,6 +73741,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title4",
+      "art-33",
+      "Artículo 33. Incineración en el mar."
     ]
   ],
   "termico": [
@@ -77733,6 +78045,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-47",
       "Artículo 47. Régimen del reservista de especial disponi"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-14",
+      "Artículo 14. Reordenación de la actividad de Loterías y"
     ]
   ],
   "templo": [
@@ -79567,6 +79885,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Criterios de normalización organizativa."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-27",
+      "Artículo 27. Documento maestro y conservación de la doc"
     ]
   ],
   "testamentaria": [
@@ -80081,6 +80411,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-30",
       "Artículo 30. Constitución."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-16",
+      "Artículo 16. Líneas preferenciales de crédito."
     ]
   ],
   "tenerlos": [
@@ -81189,6 +81525,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-24",
       "Artículo 24. Empleos."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
     ]
   ],
   "telepresencia": [
@@ -82223,6 +82565,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-9",
       "Artículo 9. Destinos de libre designación."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
     ]
   ],
   "teruel": [
@@ -82709,6 +83057,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Banda de frecuencias de 800 MHz."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "tendencial": [
@@ -85753,6 +86107,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-21",
       "Artículo 21. Requisitos para la obtención de muestras b"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title7",
+      "art-17",
+      "Artículo 17. Formatos, prescripción y dispensación."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-6",
+      "Artículo 6. Proyectos de investigación y actividades su"
     ]
   ],
   "telefonico": [
@@ -86875,6 +87247,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title3",
+      "art-5",
+      "Artículo 5. Características de la receta médica oficial"
     ]
   ],
   "terrazas": [
@@ -91697,6 +92075,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "testadas": [
@@ -92931,6 +93315,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title3",
+      "art-5",
+      "Artículo 5. Características de la receta médica oficial"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-8",
+      "Artículo 8. De la prescripción en la receta médica elec"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15",
+      "Artículo 15. Actuaciones del farmacéutico de oficina de"
     ]
   ],
   "teorias": [
@@ -93767,6 +94175,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-91",
+      "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2010-12137",
+      "title1",
+      "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
+      "Artículo único. Determinación del número máximo de fisc"
     ]
   ],
   "termia": [
@@ -93865,6 +94297,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
       "Artículo tercero. Modificación del Real Decreto 1159/20"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-26",
+      "Artículo 26. Fondo de comercio de consolidación y difer"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-77",
+      "Artículo 77. Normas comunes al balance, la cuenta de pé"
     ]
   ],
   "telefonicamente": [
@@ -94055,6 +94505,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-28",
       "Artículo 28. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2011-2701",
+      "title1",
+      "art-3",
+      "Artículo 3. Acciones de mejora de la empleabilidad que "
     ]
   ],
   "temporalizacion": [
@@ -94631,6 +95087,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Ordenación Profesiona"
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-8",
+      "Artículo 8. Información sobre prestación con productos "
     ]
   ],
   "tecnologos": [
@@ -94773,6 +95235,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "teleproceso": [
@@ -95803,6 +96271,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-6-11",
       "Artículo 6. Zonas de almacenamiento."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tes": [
@@ -96251,6 +96725,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "telescopica": [
@@ -96613,6 +97093,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-7",
+      "Artículo 7. Manipulaciones permitidas."
     ]
   ],
   "techos": [
@@ -96711,6 +97197,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-46",
       "Artículo 46. Plan nacional transitorio."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas aplicables en las zonas en que se "
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title4",
+      "art-24",
+      "Artículo 24. Planes de mejora de calidad del aire."
     ]
   ],
   "tecia": [
@@ -97099,6 +97597,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-14",
       "Artículo 14. Situaciones excepcionales."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title4",
+      "art-10",
+      "Artículo 10. Registro de Proyectos de Investigación."
     ]
   ],
   "terremoto": [
@@ -97119,6 +97629,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-9",
       "Artículo 9. Condición de agente edificador de SEPES en "
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-3",
+      "Artículo 3. Ayudas excepcionales por daños materiales."
     ]
   ],
   "terminantemente": [
@@ -97643,6 +98159,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "telemandos": [
@@ -97723,6 +98245,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "temporanea": [
@@ -97905,6 +98433,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title5",
+      "art-28",
+      "Artículo 28. Información al público."
     ]
   ],
   "televenta": [
@@ -98207,6 +98741,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado y publicidad."
     ]
   ],
   "termicamente": [
@@ -98951,6 +99491,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-11",
       "Artículo 11. Medida."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas aplicables por superación o previs"
     ]
   ],
   "termosolares": [
@@ -99229,6 +99775,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-50",
       "Artículo 50. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-47",
+      "Artículo 47. Operaciones de crédito autorizadas a Organ"
     ]
   ],
   "termobatido": [
@@ -100883,6 +101435,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-7",
       "Artículo 7. Importe total del ajuste por impuestos dife"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-72",
+      "Artículo 72. Diferencias entre el valor consolidado de "
     ]
   ],
   "tenderetes": [
@@ -101199,6 +101769,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1159-2010-de-",
       "Artículo tercero. Modificación del Real Decreto 1159/20"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-69",
+      "Artículo 69. Diferencias temporarias en consolidación."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-70",
+      "Artículo 70. Homogeneización, eliminaciones de resultad"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-71",
+      "Artículo 71. Fondo de comercio de consolidación."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-72",
+      "Artículo 72. Diferencias entre el valor consolidado de "
     ]
   ],
   "termometria": [
@@ -101453,6 +102059,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "telecom": [
@@ -101467,6 +102103,22 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Banda de frecuencias de 1.800 MHz"
+    ]
+  ],
+  "tenacidad": [
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-2",
+      "Artículo 2. Parámetros utilizados."
+    ]
+  ],
+  "ternasco": [
+    [
+      "BOE-A-2010-15123",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

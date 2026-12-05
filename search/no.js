@@ -13057,6 +13057,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Autorización y registro."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-14",
+      "Artículo 14. Evaluación y defensa de la tesis doctoral."
     ]
   ],
   "notorio": [
@@ -13709,6 +13715,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-10",
       "Artículo 10. Beneficios fiscales para la isla de El Hie"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-12",
+      "Artículo 12. Beneficios fiscales."
     ]
   ],
   "notificado": [
@@ -27553,6 +27565,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-9",
       "Artículo 9. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-13",
+      "Artículo 13. Imaginaria."
     ]
   ],
   "noche": [
@@ -28739,6 +28763,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "notificadas": [
@@ -30402,6 +30432,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
     ],
     [
       "BOE-A-2011-6230",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title8",
+      "art-132",
+      "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-4",
+      "Artículo 4. Nomenclatura normalizada en la clasificació"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
+    ],
+    [
+      "BOE-A-2010-15357",
       "title2",
       "art-2",
       "Artículo 2. Identificación."
@@ -34677,6 +34737,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-33",
+      "Artículo 33. Prohibición de ingresos atípicos."
     ]
   ],
   "nombraran": [
@@ -35539,6 +35605,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-107",
       "Artículo 107. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
     ]
   ],
   "nomenclatura": [
@@ -35919,6 +35991,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-7",
       "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-4",
+      "Artículo 4. Nomenclatura normalizada en la clasificació"
     ]
   ],
   "normativos": [
@@ -37129,6 +37207,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1979-21590",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1979-21590",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1979-21590",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1979-21590",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "notariales": [
@@ -37881,6 +37983,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas para agilizar y simplificar la cons"
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "nombrarle": [
@@ -42575,6 +42689,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de notificación y modelos electr"
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-4",
+      "Articulo 4. Criterios para la acreditación de los verif"
+    ],
+    [
+      "BOE-A-2010-17575",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title1",
+      "art-4",
+      "Artículo 4. Cauces y lengua de comunicación."
     ]
   ],
   "normalizadas": [
@@ -42859,6 +42997,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-10",
       "Artículo 10. Apertura al tráfico de los aeródromos de u"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title8",
+      "art-132",
+      "Artículo 132. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "nominados": [
@@ -43535,6 +43679,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-13",
       "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-66",
+      "Artículo 66. Porcentajes de reducción aplicables a dete"
     ]
   ],
   "notifican": [
@@ -43961,6 +44111,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-3",
       "Artículo 3. Regla de gasto de las administraciones públ"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-8",
+      "Artículo 8. Dispensa de la obligación de consolidar por"
     ]
   ],
   "notificados": [
@@ -45467,6 +45629,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "noches": [
@@ -48829,6 +49003,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-16",
       "Artículo 16. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-13",
+      "Artículo 13. Participación del personal funcionario en "
     ]
   ],
   "noticias": [
@@ -50745,6 +50925,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición del umbral de exclusión."
+    ],
+    [
+      "BOE-A-2011-2701",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa de recualificación profesional de "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
     ]
   ],
   "notificandolo": [
@@ -51115,6 +51307,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-7",
+      "Artículo 7. Coordinación en el Sistema Nacional de Salu"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-9",
+      "Artículo 9. De la dispensación farmacéutica en la recet"
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "notificando": [
@@ -52111,6 +52321,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de planificación en el medio mari"
     ]
   ],
   "notifica": [
@@ -53371,6 +53599,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-70",
       "Artículo 70. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-80",
+      "Artículo 80. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "novaciones": [
@@ -53795,6 +54029,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-20",
       "Artículo 20. Pago de la prestación y cotización a Segur"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "notifico": [
@@ -54409,6 +54649,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-15",
       "Artículo 15. Causas de reintegro de las ayudas."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias que debe adquirir la doctorand"
     ]
   ],
   "novedoso": [
@@ -54453,6 +54699,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-11",
       "Artículo 11. Justificación."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "nocivo": [
@@ -55067,6 +55319,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1345/2007, de"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección de tesis."
     ]
   ],
   "novedosas": [
@@ -55333,6 +55591,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-19",
       "Artículo 19. Normas de circulación."
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-10",
+      "Artículo 10. Período de actividad aeronáutica nocturna."
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-13",
+      "Artículo 13. Imaginaria."
     ]
   ],
   "novatorios": [
@@ -55795,6 +56065,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-7",
       "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-7",
+      "Artículo 7. Coordinación en el Sistema Nacional de Salu"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-9",
+      "Artículo 9. De la dispensación farmacéutica en la recet"
     ]
   ],
   "notificare": [
@@ -55887,6 +56169,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-6",
+      "Artículo 6. Regiones, subregiones y demarcaciones marin"
     ]
   ],
   "novilleros": [
@@ -56153,6 +56441,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title8",
+      "art-132",
+      "Artículo 132. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "noia": [
@@ -57937,6 +58231,22 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "nofin": [
+    [
+      "BOE-A-2011-1013",
+      "title3",
+      "art-5",
+      "Artículo 5. Características de la receta médica oficial"
+    ]
+  ],
+  "nororiental": [
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-6",
+      "Artículo 6. Regiones, subregiones y demarcaciones marin"
     ]
   ]
 };

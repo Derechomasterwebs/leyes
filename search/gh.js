@@ -145,6 +145,12 @@ window.BOE_SEARCH_SHARDS["gh"] = {
       "title1",
       "art-9",
       "Artículo 9. Limitación temporal a las operaciones de tr"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ]
 };

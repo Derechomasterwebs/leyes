@@ -823,6 +823,24 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 823/2008, de "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-101",
+      "Artículo 101. Cesión de la recaudación líquida del Impu"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-129",
+      "Artículo 129. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de la situación legal de cese "
     ]
   ],
   "ive": [

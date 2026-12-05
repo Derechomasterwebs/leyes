@@ -6301,6 +6301,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-13",
       "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
     ]
   ],
   "fenomenos": [
@@ -6765,6 +6771,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas excepcionales por daños personales e"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-3",
+      "Artículo 3. Ayudas excepcionales por daños materiales."
     ]
   ],
   "fechadas": [
@@ -11911,6 +11935,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Supresión de la entidad pública empresarial"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-33",
+      "Artículo 33. Garantías."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "fedatarios": [
@@ -16041,6 +16077,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-96",
       "Artículo 96. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-102",
+      "Artículo 102. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-110",
+      "Artículo 110. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2010-11419",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11421",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11422",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
     ]
   ],
   "feto": [
@@ -17303,6 +17369,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de las entidades participantes"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-3",
+      "Artículo 3. Contrato para el fomento de la contratación"
     ]
   ],
   "fehacientes": [
@@ -18509,6 +18581,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-34",
       "Artículo 34. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "feminista": [
@@ -18609,6 +18687,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-15",
       "Artículo 15. Interrupción por causas médicas."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-6",
+      "Artículo 6. Proyectos de investigación y actividades su"
     ]
   ],
   "fertiles": [
@@ -21347,6 +21431,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-78",
       "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-91",
+      "Artículo 91. Coeficientes correctores de aplicación a l"
     ]
   ],
   "fecharla": [
@@ -22185,6 +22275,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-28",
       "Artículo 28. Otras obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-22",
+      "Artículo 22. Principios y requisitos de la prestación d"
     ]
   ],
   "feroces": [
@@ -22551,6 +22647,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "ferro": [
@@ -22575,6 +22683,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "articulo-cuarenta-y-cinco",
       "Artículo cuarenta y cinco."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title4",
+      "art-10",
+      "Artículo 10. Registro de Proyectos de Investigación."
     ]
   ],
   "fenecidos": [

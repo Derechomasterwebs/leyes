@@ -6043,6 +6043,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-9",
       "Artículo 9. Confidencialidad."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-8",
+      "Artículo 8. De la prescripción en la receta médica elec"
+    ],
+    [
+      "BOE-A-2010-19757",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-7",
+      "Artículo 7. Suspensión del contrato y reducción de jorn"
     ]
   ],
   "gestores": [
@@ -9501,6 +9519,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-17",
       "Artículo 17. Recogida, transporte e identificación."
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza del Registro estatal."
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-8",
+      "Artículo 8. Información sobre prestación con productos "
     ]
   ],
   "genere": [
@@ -11115,6 +11145,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-8",
+      "Artículo 8. Evaluación."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-9",
+      "Artículo 9. Definición del buen estado ambiental."
     ]
   ],
   "generar": [
@@ -16323,6 +16365,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. El Servicio Público de Empleo Estatal."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-31",
+      "Artículo 31. Pérdida del control."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-39",
+      "Artículo 39. Transmisiones de participaciones entre soc"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-55",
+      "Artículo 55. Ajustes al valor inicial de la participaci"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-61",
+      "Artículo 61. Conversión de estados financieros en moned"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-8",
+      "Artículo 8. Protección por desempleo y reducción de jor"
     ]
   ],
   "geografico": [
@@ -17931,6 +18003,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-14",
       "Artículo 14. Comunicación de la resolución judicial."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-33",
+      "Artículo 33. Garantías."
     ]
   ],
   "genitales": [
@@ -18373,6 +18451,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Componentes del Inventario Español del Patr"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title3",
+      "art-25",
+      "Artículo 25. Objetivos de la Red de Áreas Marinas Prote"
     ]
   ],
   "genetica": [
@@ -19023,6 +19107,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-6",
+      "Artículo 6. Proyectos de investigación y actividades su"
     ]
   ],
   "genealogico": [
@@ -20511,6 +20601,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-13",
       "Artículo 13. Formación continuada de reservistas volunt"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-59",
+      "Artículo 59. Moneda funcional."
     ]
   ],
   "generador": [
@@ -20879,6 +20975,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Impago de los peajes de acceso a aplicar a "
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title3",
+      "art-12",
+      "Artículo 12. Importe mínimo del seguro de responsabilid"
     ]
   ],
   "generalista": [
@@ -22543,6 +22645,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-59",
+      "Artículo 59. Moneda funcional."
     ]
   ],
   "geolocalizacion": [
@@ -27831,6 +27939,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos del depósito legal."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de planificación en el medio mari"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-9",
+      "Artículo 9. Definición del buen estado ambiental."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-12",
+      "Artículo 12. De las limitaciones presupuestarias."
     ]
   ],
   "generaus": [
@@ -30345,6 +30477,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-26",
+      "Artículo 26. Fondo de comercio de consolidación y difer"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-35",
+      "Artículo 35. Participaciones indirectas."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-61",
+      "Artículo 61. Conversión de estados financieros en moned"
     ]
   ],
   "generadora": [
@@ -30533,6 +30683,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-aprobacion-y-objeto-del-plan-sectorial-de-tur",
       "Artículo único. Aprobación y objeto del Plan sectorial "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-26",
+      "Artículo 26. Fondo de comercio de consolidación y difer"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-61",
+      "Artículo 61. Conversión de estados financieros en moned"
     ]
   ],
   "gestiones": [
@@ -31057,6 +31219,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-39",
       "Artículo 39. Incorporación para prestar servicio en uni"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title4",
+      "art-26",
+      "Artículo 26. Contaminación transfronteriza."
     ]
   ],
   "generica": [
@@ -31743,6 +31911,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones, denominaciones y característi"
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de inclusión de productos dietéti"
     ]
   ],
   "generalmente": [
@@ -32597,6 +32771,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Materias primas."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y normas de contabilidad general"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "gestione": [
@@ -34767,6 +34971,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Impago de los peajes de acceso a aplicar a "
+    ],
+    [
+      "BOE-A-2010-19757",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
     ]
   ],
   "gerencia": [
@@ -38763,6 +38973,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
     ]
   ],
   "generando": [
@@ -39171,6 +39387,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "genericamente": [
@@ -39769,6 +39991,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-8",
+      "Artículo 8. Permiso de investigación."
     ]
   ],
   "geomagnetismo": [
@@ -40263,6 +40491,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-3",
+      "Artículo 3. Dominio público."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-10",
+      "Artículo 10. Concesión de almacenamiento."
     ]
   ],
   "geologicos": [
@@ -40535,6 +40781,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-10",
       "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-6",
+      "Artículo 6. Concurrencia de derechos."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-8",
+      "Artículo 8. Permiso de investigación."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-11",
+      "Artículo 11. Tramitación de concesiones de almacenamien"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-8",
+      "Artículo 8. Evaluación."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-9",
+      "Artículo 9. Definición del buen estado ambiental."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title4",
+      "art-32",
+      "Artículo 32. Vertido de desechos u otras materias desde"
     ]
   ],
   "geologico": [
@@ -40885,6 +41167,78 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-50",
       "Artículo 50. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y prohibiciones."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-11",
+      "Artículo 11. Tramitación de concesiones de almacenamien"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-14",
+      "Artículo 14. Contenido de las concesiones de almacenami"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title4",
+      "art-26",
+      "Artículo 26. Acceso a la red de transporte y a los luga"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title4",
+      "art-27",
+      "Artículo 27. Solución de conflictos."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title5",
+      "art-28",
+      "Artículo 28. Registro de lugares de almacenamiento."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title5",
+      "art-29",
+      "Artículo 29. Publicidad."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title4",
+      "art-32",
+      "Artículo 32. Vertido de desechos u otras materias desde"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-47",
+      "Artículo 47. Operaciones de crédito autorizadas a Organ"
     ]
   ],
   "generaran": [
@@ -41351,6 +41705,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-11",
+      "Artículo 11. Supervisión y seguimiento del Doctorado."
+    ],
+    [
+      "BOE-A-2010-17575",
+      "title1",
+      "art-6",
+      "Artículo 6. Práctica de notificaciones."
     ]
   ],
   "generaron": [
@@ -41473,6 +41839,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Opción y reapertura del derecho a la prote"
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title2",
+      "art-8",
+      "Artículo 8. Duración de la prestación económica."
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title2",
+      "art-11",
+      "Artículo 11. Extinción del derecho a la protección."
     ]
   ],
   "gestionada": [
@@ -42369,6 +42747,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "generalizadas": [
@@ -44967,6 +45351,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-34",
       "Artículo 34. Modificación de la Ley 42/2007, de 13 de d"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-6",
+      "Artículo 6. Concurrencia de derechos."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-10",
+      "Artículo 10. Concesión de almacenamiento."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title4",
+      "art-32",
+      "Artículo 32. Vertido de desechos u otras materias desde"
     ]
   ],
   "gestcuotas": [
@@ -45235,6 +45643,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "georreferenciados": [
@@ -45313,6 +45733,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2010-12137",
+      "title1",
+      "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
+      "Artículo único. Determinación del número máximo de fisc"
     ]
   ],
   "geometricas": [
@@ -45969,6 +46395,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "geometria": [
@@ -47511,6 +47943,20 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-7",
       "Artículo 7. Indicaciones facultativas para la categoría"
+    ]
+  ],
+  "geodesicos": [
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-8",
+      "Artículo 8. Permiso de investigación."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-10",
+      "Artículo 10. Concesión de almacenamiento."
     ]
   ]
 };

@@ -12869,6 +12869,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-21",
       "Artículo 21. Inspección."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación requerida para el abanderami"
     ]
   ],
   "halle": [
@@ -16755,6 +16761,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-30",
       "Artículo 30. Modificación de la Ley 16/2002, de 1 de ju"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-11",
+      "Artículo 11. Habilitación de créditos."
     ]
   ],
   "halla": [
@@ -17387,6 +17399,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de acceso a las prestaciones."
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title3",
+      "art-9",
+      "Artículo 9. Iniciación de procedimiento."
     ]
   ],
   "haciendo": [
@@ -22897,6 +22915,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-4",
       "Artículo 4. Ingreso al trabajo."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-15",
+      "Artículo 15. Adaptación de la legislación laboral a la "
     ]
   ],
   "haciendose": [
@@ -23535,6 +23559,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
     ]
   ],
   "habilitadas": [
@@ -25953,6 +25983,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-9",
+      "Artículo 9. Definición del buen estado ambiental."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-14",
+      "Artículo 14. Contenido."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "habitadas": [
@@ -30277,6 +30325,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-20",
       "Artículo 20. Expedición, renovación y retirada de carné"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsabilidades del proveedor designado "
     ]
   ],
   "habilita": [
@@ -33071,6 +33125,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-8",
       "Artículo 8. Límites en la disponibilidad de frecuencias"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
     ]
   ],
   "hacersele": [
@@ -36461,6 +36521,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-11",
       "Artículo 11. Publicación y reclamaciones."
+    ],
+    [
+      "BOE-A-2010-19958",
+      "title2",
+      "art-21",
+      "Artículo 21. Adopción de acuerdos. Acta del Consejo."
     ]
   ],
   "habidas": [
@@ -36733,6 +36799,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-42",
+      "Artículo 42. Eliminación de resultados por operaciones "
     ]
   ],
   "haberle": [
@@ -44305,6 +44377,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-14",
+      "Artículo 14. Evaluación y defensa de la tesis doctoral."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title4",
+      "art-41",
+      "Artículo 41. Contenido de la declaración."
     ]
   ],
   "habido": [
@@ -47151,6 +47235,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title4",
+      "art-25",
+      "Artículo 25. Planes de acción a corto plazo."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-14",
+      "Artículo 14. Medidas laborales y de Seguridad Social."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title8",
+      "art-132",
+      "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "hallan": [
@@ -47771,6 +47885,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-28",
       "Artículo 28. Modificación del Real Decreto-ley 4/2001, "
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-8",
+      "Artículo 8. Métodos de análisis de referencia."
     ]
   ],
   "habitualidad": [
@@ -48269,6 +48395,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-17",
       "Artículo 17. Sistema de información."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-80",
+      "Artículo 80. Estado de cambios en el patrimonio neto co"
     ]
   ],
   "habria": [
@@ -49003,6 +49135,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-74",
       "Artículo 74. Imposibilidad de ejecución de sentencia di"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-33",
+      "Artículo 33. Adquisición inversa."
     ]
   ],
   "habitante": [
@@ -49287,6 +49425,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-92",
       "Artículo 92. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-106",
+      "Artículo 106. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-127",
+      "Artículo 127. Fondo especial de financiación a favor de"
     ]
   ],
   "hallada": [
@@ -49677,6 +49827,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de evaluación de certi"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-15",
+      "Artículo 15. Mención Internacional en el título de Doct"
     ]
   ],
   "hallaran": [
@@ -50585,6 +50741,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-24",
       "Artículo 24. Libramientos a las Comunidades Autónomas."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-14",
+      "Artículo 14. Evaluación y defensa de la tesis doctoral."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title3",
+      "art-18",
+      "Artículo 18. Financiación"
     ]
   ],
   "habilitaba": [
@@ -53123,6 +53291,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-7",
       "Artículo 7. Procedimiento de reclamación ante la denega"
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de la situación legal de cese "
     ]
   ],
   "haberles": [
@@ -53929,6 +54103,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-37",
+      "Artículo 37. Participaciones recíprocas entre sociedade"
     ]
   ],
   "habitando": [
@@ -55329,6 +55509,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-9",
+      "Artículo 9. Definición del buen estado ambiental."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-14",
+      "Artículo 14. Contenido."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title3",
+      "art-25",
+      "Artículo 25. Objetivos de la Red de Áreas Marinas Prote"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title3",
+      "art-28",
+      "Artículo 28. Funciones de la Administración General del"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title3",
+      "art-30",
+      "Artículo 30. Seguimiento y evaluación de hábitat y espe"
+    ],
+    [
+      "BOE-A-2010-15123",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para establecer una zona remota."
     ]
   ],
   "habitarlas": [
@@ -55505,6 +55721,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-26",
       "Artículo 26. Modificaciones relativas al Impuesto sobre"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "haria": [
@@ -55849,6 +56071,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "hayase": [
@@ -57143,6 +57371,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "hagberg": [
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-8",
+      "Artículo 8. Métodos de análisis de referencia."
     ]
   ]
 };

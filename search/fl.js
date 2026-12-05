@@ -1579,6 +1579,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "flote": [
@@ -3495,6 +3507,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-6",
       "Artículo 6. Flexibilidad interna negociada."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-7",
+      "Artículo 7. Prestación de servicios de control y AFIS e"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de apoyo a la reducción de jornada."
     ]
   ],
   "flexible": [
@@ -4735,6 +4759,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title3",
+      "art-25",
+      "Artículo 25. Objetivos de la Red de Áreas Marinas Prote"
     ]
   ],
   "flagrante": [
@@ -6349,6 +6385,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-18",
       "Artículo 18. Contenido."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-14",
+      "Artículo 14. Contenido de las concesiones de almacenami"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición de la corriente de dióxido de "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
     ]
   ],
   "fluviales": [
@@ -7325,6 +7385,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "fletadores": [
@@ -7345,6 +7417,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-278",
       "Artículo 278. Porteador contractual y porteador efectiv"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-78",
+      "Artículo 78. Adaptación de la Ley del Impuesto sobre el"
     ]
   ],
   "flete": [
@@ -8491,6 +8569,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-7",
+      "Artículo 7. Del nombre e indicativo de matrícula de la "
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
     ]
   ],
   "fluido": [
@@ -8805,6 +8901,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14479",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias."
     ]
   ],
   "flexibilizarse": [
@@ -9209,6 +9311,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado y publicidad."
     ]
   ],
   "fluyentes": [
@@ -10531,6 +10639,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-9-11",
       "Artículo 9. Organización y seguridad del almacenamiento"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "flag": [
@@ -11349,6 +11463,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "floruro": [
@@ -11373,6 +11511,66 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-18",
       "Artículo 18. Niveles de capacitación."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-3",
+      "Artículo 3. Perfil profesional del título."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title4",
+      "art-13",
+      "Artículo 13. Acceso a otros estudios."
     ]
   ],
   "floristerias": [
@@ -11405,6 +11603,46 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias específicas del título de Grad"
+    ]
+  ],
+  "fluoranteno": [
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios adicionales para arsénico, cadmio"
+    ]
+  ],
+  "floculacion": [
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-6",
+      "Artículo 6. Manipulaciones permitidas."
+    ]
+  ],
+  "fluoruros": [
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-7",
+      "Artículo 7. Manipulaciones permitidas."
+    ]
+  ],
+  "florista": [
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ]
+  ],
+  "floral": [
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

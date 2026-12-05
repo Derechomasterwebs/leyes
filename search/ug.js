@@ -99,6 +99,24 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-15123",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-15123",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para establecer una zona remota."
+    ],
+    [
+      "BOE-A-2010-15123",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito territorial de la zona remota y lími"
     ]
   ],
   "ugms": [

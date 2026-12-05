@@ -6471,6 +6471,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-16",
+      "Artículo 16. Líneas preferenciales de crédito."
     ]
   ],
   "quedara": [
@@ -13187,6 +13193,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-18",
       "Artículo 18. Tipos de autorización."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title4",
+      "art-14",
+      "Artículo 14. Autocontroles."
     ]
   ],
   "quioscos": [
@@ -16305,6 +16329,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 5/200"
+    ],
+    [
+      "BOE-A-2010-15123",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para establecer una zona remota."
     ]
   ],
   "quebrantos": [
@@ -18109,6 +18139,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title38",
       "art-6-10",
       "Artículo 6. Medidas de prevención y control de daños."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title4",
+      "art-32",
+      "Artículo 32. Vertido de desechos u otras materias desde"
     ]
   ],
   "quimicos": [
@@ -19129,6 +19165,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-79",
+      "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
     ]
   ],
   "quinientas": [
@@ -19943,6 +19985,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-1979-21590",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-125",
+      "Artículo 125. Retenciones a practicar a las Entidades l"
     ]
   ],
   "quaterdecies": [
@@ -20655,6 +20709,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos necesarios para realizar la acti"
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitudes de información e inteligencia."
     ]
   ],
   "quisiera": [
@@ -22823,6 +22883,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-860-2010-de-2",
       "Artículo tercero. Modificación del Real Decreto 860/201"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios adicionales para las partículas P"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-3",
+      "Artículo 3. Declaración y autorización de aprovechamien"
     ]
   ],
   "quimico": [
@@ -24165,6 +24243,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-92",
       "Artículo 92. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-106",
+      "Artículo 106. Participación de los municipios en los tr"
     ]
   ],
   "quincena": [
@@ -25477,6 +25561,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-31",
       "Artículo 31. Condiciones de diseño, equipamiento, const"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title4",
+      "art-33",
+      "Artículo 33. Incineración en el mar."
     ]
   ],
   "quieren": [
@@ -26593,6 +26683,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-97",
+      "Artículo 97. Tasas de la Propiedad Industrial: Diseño I"
     ]
   ],
   "quedasen": [
@@ -27691,6 +27787,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-undecimo",
       "Artículo undécimo."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-95",
+      "Artículo 95. Tasas de la Propiedad Industrial: Marcas."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-97",
+      "Artículo 97. Tasas de la Propiedad Industrial: Diseño I"
     ]
   ],
   "quemandose": [

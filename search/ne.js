@@ -5195,6 +5195,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-6",
       "Artículo 6. Flexibilidad interna negociada."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "necesario": [
@@ -11391,6 +11397,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15-bis",
+      "Artículo 15 bis. Dispensación de recetas extendidas en "
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-18",
+      "Artículo 18. Adaptación de la legislación sobre infracc"
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title3",
+      "art-11",
+      "Artículo 11. Motivos para no comunicar información o in"
     ]
   ],
   "negra": [
@@ -11689,6 +11713,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
     ]
   ],
   "negociaciones": [
@@ -12477,6 +12507,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Tramitación de los convenios colectivos."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title5",
+      "art-45",
+      "Artículo 45. Acceso a la red postal de los operadores p"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-27",
+      "Artículo 27. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "necrofaga": [
@@ -13011,6 +13059,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Cuantía de las subvenciones."
+    ],
+    [
+      "BOE-A-2010-15786",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión de Eficiencia, Eficacia y Rendició"
+    ],
+    [
+      "BOE-A-2010-15786",
+      "title1",
+      "art-9",
+      "Artículo 9. Comisión de Becas y Ayudas al Estudio y Ren"
     ]
   ],
   "negociados": [
@@ -14335,6 +14395,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Tramitación de los convenios colectivos."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
     ]
   ],
   "negociadoras": [
@@ -14571,6 +14637,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Legitimación para la negociación de los con"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "negociacion": [
@@ -21371,6 +21449,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Estructura de la negociación colectiva y co"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title4",
+      "art-40",
+      "Artículo 40. Ámbito y condiciones de las declaraciones "
     ]
   ],
   "negociaran": [
@@ -22151,6 +22235,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-19",
       "Artículo 19. Disposiciones comunes a las diligencias de"
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title3",
+      "art-11",
+      "Artículo 11. Motivos para no comunicar información o in"
     ]
   ],
   "necesitados": [
@@ -23105,6 +23195,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-79",
+      "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
     ]
   ],
   "neta": [
@@ -27905,6 +28001,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Inscripción y publicación de los actos rela"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "negare": [
@@ -29477,6 +29579,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-21",
       "Artículo 21. Se modifica el Real Decreto 1369/2006, de "
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title4",
+      "art-27",
+      "Artículo 27. Solución de conflictos."
     ]
   ],
   "negrita": [
@@ -30605,6 +30713,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas de apoyo a la resolución de una en"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-46",
+      "Artículo 46. Deuda Pública."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-65",
+      "Artículo 65. Contabilidad de coberturas de transaccione"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-67",
+      "Artículo 67. Sociedades puestas en equivalencia."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-81",
+      "Artículo 81. Estado de flujos de efectivo consolidado."
     ]
   ],
   "necesitase": [

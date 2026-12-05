@@ -685,6 +685,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title9",
       "art-28",
       "Artículo 28. Proclamación de electos."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
     ]
   ],
   "blanqueo": [
@@ -2081,6 +2087,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-8",
       "Artículo 8. Límites en la disponibilidad de frecuencias"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "bloqueada": [
@@ -2113,6 +2125,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-30",
       "Artículo 30. Control y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-9",
+      "Artículo 9. De la dispensación farmacéutica en la recet"
     ]
   ],
   "blanca": [
@@ -2319,6 +2337,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-5",
       "Artículo 5. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "bloqueo": [
@@ -2897,6 +2921,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-9",
+      "Artículo 9. De la dispensación farmacéutica en la recet"
     ]
   ],
   "bloque": [
@@ -3981,6 +4011,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title8",
       "art-139",
       "Artículo 139. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-9",
+      "Artículo 9. De la dispensación farmacéutica en la recet"
     ]
   ],
   "blando": [
@@ -3995,6 +4031,36 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title7",
       "art-35",
       "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-3",
+      "Artículo 3. Características mínimas."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-4",
+      "Artículo 4. Nomenclatura normalizada en la clasificació"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-5",
+      "Artículo 5. Asignación de las diferentes partidas de tr"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-8",
+      "Artículo 8. Métodos de análisis de referencia."
     ]
   ],
   "blandos": [
@@ -4039,6 +4105,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-3",
+      "Artículo 3. Características mínimas."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-6",
+      "Artículo 6. Grupos y grados establecidos para los trigo"
     ]
   ],
   "blancas": [

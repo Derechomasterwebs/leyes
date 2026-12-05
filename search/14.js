@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["14"] = {
       "title5",
       "art-55",
       "Artículo 55. Fondo para la Promoción del Desarrollo (FO"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo para la Promoción del Desarrollo (FO"
     ]
   ],
   "142a": [

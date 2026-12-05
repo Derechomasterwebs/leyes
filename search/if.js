@@ -131,6 +131,30 @@ window.BOE_SEARCH_SHARDS["if"] = {
       "title3",
       "art-9",
       "Artículo 9. Establecimiento de aeródromos de uso públic"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-5",
+      "Artículo 5. Necesidad y suficiencia del servicio AFIS."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Excepciones a la provisión obligatoria "
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-9",
+      "Artículo 9. Estudios aeronáuticos de seguridad."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-13",
+      "Artículo 13. Responsabilidad del gestor del aeródromo."
     ]
   ],
   "ifac": [

@@ -603,6 +603,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y prohibiciones."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y régimen del medio marino."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title4",
+      "art-32",
+      "Artículo 32. Vertido de desechos u otras materias desde"
     ]
   ],
   "les": [
@@ -3093,6 +3117,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-8",
       "Artículo 8. Las Comisiones de Garantía Electoral."
+    ],
+    [
+      "BOE-A-2010-15786",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones del Secretariado Permanente del O"
     ]
   ],
   "legales": [
@@ -18701,6 +18731,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-15",
       "Artículo 15. Condiciones de dispensación."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15",
+      "Artículo 15. Actuaciones del farmacéutico de oficina de"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15-bis",
+      "Artículo 15 bis. Dispensación de recetas extendidas en "
     ]
   ],
   "legitimacion": [
@@ -21823,6 +21865,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios éticos profesionales."
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-11",
+      "Artículo 11. Colaboración entre el Registro estatal y l"
     ]
   ],
   "legislativas": [
@@ -23063,6 +23111,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6. Componentes del Inventario Español del Patr"
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title2",
+      "art-8",
+      "Artículo 8. Tratamiento de la información e inteligenci"
     ]
   ],
   "legislador": [
@@ -25189,6 +25243,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-32",
       "Artículo 32. Recursos del Consejo General."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-29",
+      "Artículo 29. Fondo de financiación."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-28",
+      "Artículo 28. Consolidaciones posteriores."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificación de la participación sin pérdi"
     ]
   ],
   "lesivas": [
@@ -27345,6 +27423,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-39",
       "Artículo 39. Moción de censura."
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "legitimos": [
@@ -28557,6 +28641,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-5-2005-de-22-de-abri",
       "Artículo séptimo. Modificación de la Ley 5/2005, de 22 "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-82",
+      "Artículo 82. Adecuación al ordenamiento comunitario de "
     ]
   ],
   "leve": [
@@ -38353,6 +38443,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-22",
       "Artículo 22. El escrutinio electrónico y el acta del mi"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-82",
+      "Artículo 82. Adecuación al ordenamiento comunitario de "
     ]
   ],
   "legatarios": [
@@ -39253,6 +39349,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
     ]
   ],
   "lechos": [
@@ -39823,6 +39925,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-9",
       "Artículo 9. Validez de las Apostillas Electrónicas"
+    ],
+    [
+      "BOE-A-2010-12618",
+      "title1",
+      "art-2",
+      "Artículo 2. Visados obligatorios."
     ]
   ],
   "leon": [
@@ -42397,6 +42505,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-15",
       "Artículo 15. Aplicación de los residuos valorizables a "
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-5",
+      "Artículo 5. Indemnización de daños en producciones e in"
     ]
   ],
   "legibles": [
@@ -42591,6 +42705,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado de los disolventes de extracción"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title2",
+      "art-3",
+      "Artículo 3. Formatos y datos comunes de las recetas méd"
     ]
   ],
   "lenguajes": [
@@ -43849,6 +43969,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-6",
+      "Artículo 6. Regiones, subregiones y demarcaciones marin"
     ]
   ],
   "legajos": [
@@ -44307,6 +44433,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2010-12137",
+      "title1",
+      "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
+      "Artículo único. Determinación del número máximo de fisc"
     ]
   ],
   "lemos": [
@@ -44397,6 +44529,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación obligatoria de canales y exce"
+    ],
+    [
+      "BOE-A-2010-15123",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lee": [
@@ -45035,6 +45173,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-79",
       "Artículo 79. Elección del Decano y los demás miembros d"
+    ],
+    [
+      "BOE-A-2010-14479",
+      "title2",
+      "art-11",
+      "Artículo 11. Deberes de los miembros de la Junta."
     ]
   ],
   "legitimar": [
@@ -46735,6 +46879,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-45",
       "Artículo 45. Otros documentos a bordo."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-14",
+      "Artículo 14. Actuaciones derivadas de la resolución de "
     ]
   ],
   "lemas": [
@@ -47277,6 +47433,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos del depósito legal."
+    ]
+  ],
+  "lechal": [
+    [
+      "BOE-A-2010-15123",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

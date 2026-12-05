@@ -27,6 +27,12 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "title20",
       "art-2-16",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-4",
+      "Artículo 4. Nomenclatura normalizada en la clasificació"
     ]
   ],
   "ppg": [

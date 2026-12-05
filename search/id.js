@@ -3391,6 +3391,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-5",
       "Artículo 5. El Servicio Público de Empleo Estatal."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-22",
+      "Artículo 22. Principios y requisitos de la prestación d"
+    ],
+    [
+      "BOE-A-2010-19335",
+      "title1",
+      "art-3",
+      "Artículo 3. Lista positiva de materias básicas."
     ]
   ],
   "identificara": [
@@ -10421,6 +10433,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title4",
+      "art-25",
+      "Artículo 25. Planes de acción a corto plazo."
     ]
   ],
   "idioma": [
@@ -13621,6 +13639,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "ideas": [
@@ -13833,6 +13857,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias que debe adquirir la doctorand"
     ]
   ],
   "identificarse": [
@@ -14663,6 +14693,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-41",
       "Artículo 41. Personal de inspección."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios adicionales para arsénico, cadmio"
     ]
   ],
   "idoneos": [
@@ -15241,6 +15277,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title10",
       "art-148",
       "Artículo 148. Requisito de diligencia en la comprobació"
+    ],
+    [
+      "BOE-A-2010-19958",
+      "title2",
+      "art-19",
+      "Artículo 19. Convocatorias."
     ]
   ],
   "identica": [
@@ -16727,6 +16769,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-7",
+      "Artículo 7. Del nombre e indicativo de matrícula de la "
     ]
   ],
   "identificativa": [
@@ -17143,6 +17191,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Recursos materiales."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación requerida para el abanderami"
     ]
   ],
   "idoneo": [
@@ -17631,6 +17685,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-8",
+      "Artículo 8. De la prescripción en la receta médica elec"
     ]
   ],
   "ideologicas": [
@@ -17717,6 +17777,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-13",
       "Artículo 13. Neutralidad ideológica y política."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-22",
+      "Artículo 22. Principios y requisitos de la prestación d"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title5",
+      "art-45",
+      "Artículo 45. Acceso a la red postal de los operadores p"
     ]
   ],
   "idae": [
@@ -20841,6 +20913,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
       "Artículo único. Modificación de la Ley 60/2003, de 23 d"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias que debe adquirir la doctorand"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-13",
+      "Artículo 13. Tesis doctoral."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-10",
+      "Artículo 10. Requisitos generales de participación."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-18",
+      "Artículo 18. Derecho de concurrencia."
     ]
   ],
   "idea": [
@@ -21803,6 +21899,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-7",
+      "Artículo 7. Coordinación en el Sistema Nacional de Salu"
     ]
   ],
   "identificables": [
@@ -22081,6 +22183,54 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-20",
       "Artículo 20. Condiciones para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-25",
+      "Artículo 25. Reconocimiento y valoración de los activos"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-33",
+      "Artículo 33. Adquisición inversa."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-34",
+      "Artículo 34. Adquisición del control sin transferir con"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-35",
+      "Artículo 35. Participaciones indirectas."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-38",
+      "Artículo 38. Adquisición de una sociedad dependiente qu"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-40",
+      "Artículo 40. Combinaciones de negocios entre empresas d"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-70",
+      "Artículo 70. Homogeneización, eliminaciones de resultad"
     ]
   ],
   "ida": [
@@ -22425,6 +22575,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-45",
       "Artículo 45. Derechos y deberes de carácter económico."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
     ]
   ],
   "idoneamente": [
@@ -23763,6 +23919,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "identificandose": [
@@ -23819,6 +23981,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Listado de especies alóctonas potencialment"
+    ],
+    [
+      "BOE-A-2010-17575",
+      "title1",
+      "art-6",
+      "Artículo 6. Práctica de notificaciones."
     ]
   ],
   "idiomaticos": [

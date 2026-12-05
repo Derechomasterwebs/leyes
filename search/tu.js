@@ -775,6 +775,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "turismo": [
@@ -4799,6 +4811,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-92",
       "Artículo 92. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-106",
+      "Artículo 106. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-5",
+      "Artículo 5. Necesidad y suficiencia del servicio AFIS."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Excepciones a la provisión obligatoria "
     ]
   ],
   "tuvieran": [
@@ -5901,6 +5937,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-7",
       "Artículo 7. Personas y empresas usuarias de los servici"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección de tesis."
     ]
   ],
   "tutorizado": [
@@ -6385,6 +6427,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-16",
       "Artículo 16. Tutorías."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-15",
+      "Artículo 15. Mención Internacional en el título de Doct"
     ]
   ],
   "tutora": [
@@ -6735,6 +6783,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-20",
       "Artículo 20. Tutorías vinculadas al contrato."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-11",
+      "Artículo 11. Supervisión y seguimiento del Doctorado."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-14",
+      "Artículo 14. Evaluación y defensa de la tesis doctoral."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-15-bis",
+      "Artículo 15 bis. Mención Industrial en el título de Doc"
     ]
   ],
   "tutor": [
@@ -10097,6 +10163,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-1",
       "Artículo 1. Estructura de la negociación colectiva y co"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
     ]
   ],
   "tuviese": [
@@ -12773,6 +12845,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-57",
+      "Artículo 57. Responsabilidad solidaria."
     ]
   ],
   "tuvo": [
@@ -13471,6 +13549,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-42",
       "Artículo 42. Suspensión de la incorporación."
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-10",
+      "Artículo 10. Cancelación."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title4",
+      "art-42",
+      "Artículo 42. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-67",
+      "Artículo 67. Deducción por inversión en vivienda habitu"
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-12",
+      "Artículo 12. Participación obligatoria."
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de la situación legal de cese "
     ]
   ],
   "tuviesen": [
@@ -14235,6 +14343,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-5",
       "Artículo 5. Aplicación e interpretación del convenio co"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tutelado": [
@@ -15365,6 +15479,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-93",
       "Artículo 93. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-107",
+      "Artículo 107. Entregas a cuenta."
     ]
   ],
   "tumultuosos": [
@@ -18497,6 +18617,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-7",
       "Artículo 7. Bonificaciones en aranceles notariales y re"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-129",
+      "Artículo 129. Liquidación definitiva de los recursos de"
     ]
   ],
   "tutelante": [
@@ -18685,6 +18811,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-34",
       "Artículo 34. Provisión en caso de vacantes sobrevenidas"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
     ]
   ],
   "tutelantes": [

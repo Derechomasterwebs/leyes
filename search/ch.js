@@ -573,6 +573,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title8",
       "art-132",
       "Artículo 132. Función de control de efectivo."
+    ],
+    [
+      "BOE-A-2010-17575",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "chipre": [
@@ -1251,6 +1257,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-204",
       "Art. 204. Territorios francos de Ceuta y Melilla y depe"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-6",
+      "Artículo 6. Regiones, subregiones y demarcaciones marin"
     ]
   ],
   "chocolates": [
@@ -3195,6 +3207,38 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "chicle": [
+    [
+      "BOE-A-2010-19335",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-19335",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19335",
+      "title1",
+      "art-3",
+      "Artículo 3. Lista positiva de materias básicas."
+    ],
+    [
+      "BOE-A-2010-19335",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de identidad y pureza de las mate"
+    ],
+    [
+      "BOE-A-2010-19335",
+      "title1",
+      "art-5",
+      "Artículo 5. Evaluación del Comité Científico de la Agen"
     ]
   ]
 };

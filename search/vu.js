@@ -3473,6 +3473,36 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-5",
+      "Artículo 5. Necesidad y suficiencia del servicio AFIS."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Excepciones a la provisión obligatoria "
     ]
   ],
   "vuelo": [
@@ -4919,6 +4949,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-105",
       "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
     ]
   ],
   "vulnerabilidad": [
@@ -6283,6 +6319,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-8",
       "Artículo 8. Normas transitorias en materia de pensión d"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones de las Administraciones pública"
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title1",
+      "art-5",
+      "Artículo 5. Situación legal de cese de actividad."
     ]
   ],
   "vuelen": [
@@ -7681,6 +7729,14 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-11",
       "Artículo 11. Cálculo de la retribución base."
+    ]
+  ],
+  "vulgare": [
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-8",
+      "Artículo 8. Métodos de análisis de referencia."
     ]
   ]
 };

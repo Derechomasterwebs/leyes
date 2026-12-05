@@ -8039,6 +8039,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. La Dirección General de Políticas de Apoyo "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-91",
+      "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2010-12137",
+      "title1",
+      "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
+      "Artículo único. Determinación del número máximo de fisc"
     ]
   ],
   "crean": [
@@ -8773,6 +8791,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
       "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-79",
+      "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-82",
+      "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title2",
+      "art-5",
+      "Artículo 5. Organización y funcionamiento de la Comisió"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "crudo": [
@@ -10038,6 +10080,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
     ],
     [
       "BOE-A-2012-8745",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2010-19703",
       "title3",
       "art-34",
       "Artículo 34. Recompensas, cruces, medallas y pensiones "
@@ -11395,6 +11443,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1136/2008, de"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias que debe adquirir la doctorand"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas urgentes."
     ]
   ],
   "criticos": [
@@ -11901,6 +11967,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-13",
       "Artículo 13. Informes."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones generales."
     ]
   ],
   "creadas": [
@@ -14885,6 +14957,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-12",
       "Artículo 12. Fuentes de información y su carácter públi"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-7",
+      "Artículo 7. Estrategias marinas. Naturaleza."
     ]
   ],
   "crearse": [
@@ -15583,6 +15661,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-31",
       "Artículo 31. Comisión Ejecutiva del Consejo General."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-12",
+      "Artículo 12. Sociedades filiales gestoras de aeropuerto"
+    ],
+    [
+      "BOE-A-2010-15786",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento."
     ]
   ],
   "creen": [
@@ -16715,6 +16805,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-50",
+      "Artículo 50. Avales para garantizar valores de renta fi"
     ]
   ],
   "creados": [
@@ -18795,6 +18891,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "crueldad": [
@@ -19315,6 +19417,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-16",
       "Artículo 16. Identificación de personas."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
     ]
   ],
   "creatividad": [
@@ -19689,6 +19797,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias que debe adquirir la doctorand"
     ]
   ],
   "crimen": [
@@ -23507,6 +23621,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-25",
       "Artículo 25. Medidas de protección."
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "crucen": [
@@ -23903,6 +24023,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2010-14479",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias."
     ]
   ],
   "credenciales": [
@@ -24591,6 +24723,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-22-2011-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 22/2011, de 28"
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-8",
+      "Artículo 8. Organización y contenido del Registro estat"
     ]
   ],
   "creciente": [
@@ -24749,6 +24887,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-15",
       "Artículo 15. Prelación en la asignación de destinos."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title4",
+      "art-32",
+      "Artículo 32. Vertido de desechos u otras materias desde"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "cruzadas": [
@@ -25403,6 +25553,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Técnico Superior."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias que debe adquirir la doctorand"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-9",
+      "Artículo 9. Escuelas de Doctorado."
     ]
   ],
   "crecidas": [
@@ -26825,6 +26987,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-22",
+      "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
     ]
   ],
   "crecimientoyalamejora": [
@@ -27813,6 +27987,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-17",
       "Artículo 17. Recogida, transporte e identificación."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-77",
+      "Artículo 77. Normas comunes al balance, la cuenta de pé"
     ]
   ],
   "cronologica": [
@@ -31187,6 +31367,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title2",
+      "art-3",
+      "Artículo 3. Formatos y datos comunes de las recetas méd"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title3",
+      "art-5",
+      "Artículo 5. Características de la receta médica oficial"
     ]
   ],
   "cristianas": [
@@ -32127,6 +32319,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Documentación exigida."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-25",
+      "Artículo 25. Seguimiento de lugares de almacenamiento d"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-35",
+      "Artículo 35. Participaciones indirectas."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-37",
+      "Artículo 37. Participaciones recíprocas entre sociedade"
     ]
   ],
   "crt": [

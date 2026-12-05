@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2010-17808 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2010-17808"] = {
+  "idBoe": "BOE-A-2010-17808",
+  "titulo": "Real Decreto 1564/2010, de 19 de noviembre, por el que se aprueba la Directriz básica de planificación de protección civil ante el riesgo radiológico.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20101119",
+  "fechaPublicacion": "20101120",
+  "fechaVigencia": "20101121",
+  "fechaActualizacionBoe": "20251219T123833Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2010/11/19/1564",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Aprobación de la Directriz Básica.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-17808/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Creación del Comité Estatal de Coordinación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-17808/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Catálogo nacional de instalaciones o actividades que puedan dar lugar a situaciones de emergencia por riesgo radiológico.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-17808/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Criterios y recomendaciones aplicables a emergencias por riesgo radiológico.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-17808/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Notificación de incidentes.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-17808/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Planificación y dirección de emergencias.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-17808/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

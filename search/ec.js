@@ -6995,6 +6995,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-14",
       "Artículo 14. Acceso y vinculación a otros estudios."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-4",
+      "Artículo 4. Organización de la formación doctoral."
     ]
   ],
   "ecologia": [
@@ -8051,6 +8057,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
     ]
   ],
   "eco": [
@@ -9393,6 +9405,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-9",
+      "Artículo 9. Definición del buen estado ambiental."
     ]
   ],
   "eclesiasticas": [
@@ -11039,6 +11057,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de planificación en el medio mari"
     ]
   ],
   "ecu": [
@@ -11319,6 +11343,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-45",
       "Artículo 45. Fecha de efectividad de la fusión y fecha "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "ecofin": [
@@ -11785,6 +11815,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-15123",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios para establecer una zona remota."
     ]
   ],
   "ecr": [
@@ -12527,6 +12563,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-86",
       "Artículo 86. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de rendimientos recaudatorios del "
     ]
   ],
   "ecivam": [
@@ -12607,6 +12649,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-87",
       "Artículo 87. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-101",
+      "Artículo 101. Cesión de la recaudación líquida del Impu"
     ]
   ],
   "eciiee": [
@@ -12927,6 +12975,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-97",
       "Artículo 97. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-102",
+      "Artículo 102. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-103",
+      "Artículo 103. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-110",
+      "Artículo 110. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-111",
+      "Artículo 111. Cesión de la recaudación líquida por Impu"
     ]
   ],
   "ecirpfp": [
@@ -13007,6 +13079,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-94",
       "Artículo 94. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-108",
+      "Artículo 108. Cesión de rendimientos recaudatorios del "
     ]
   ],
   "ecivap": [
@@ -13087,6 +13165,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-95",
       "Artículo 95. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-109",
+      "Artículo 109. Cesión de la recaudación líquida del Impu"
     ]
   ],
   "ecd": [

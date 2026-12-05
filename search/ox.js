@@ -61,6 +61,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title3",
       "art-13",
       "Artículo 13. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-7",
+      "Artículo 7. Manipulaciones permitidas."
     ]
   ],
   "oxodegradable": [
@@ -125,6 +131,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title5",
       "art-26",
       "Artículo 26. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado y publicidad."
     ]
   ],
   "oxidadas": [
@@ -261,6 +273,42 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-6",
+      "Artículo 6. Evaluación de la calidad del aire ambiente."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-7",
+      "Artículo 7. Mediciones."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-11",
+      "Artículo 11. Mediciones de ozono y de las sustancias pr"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title5",
+      "art-28",
+      "Artículo 28. Información al público."
     ]
   ],
   "oxido": [
@@ -797,6 +845,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title16",
       "art-7-6",
       "Artículo 7. Medidas para reducción de categoría."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "oxigenoterapia": [

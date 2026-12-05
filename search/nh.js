@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["nh"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "nhj": [

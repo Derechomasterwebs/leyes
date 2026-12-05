@@ -163,6 +163,18 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-95",
       "Artículo 95. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-101",
+      "Artículo 101. Cesión de la recaudación líquida del Impu"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-109",
+      "Artículo 109. Cesión de la recaudación líquida del Impu"
     ]
   ],
   "rpiiee": [
@@ -477,6 +489,30 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-97",
       "Artículo 97. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-102",
+      "Artículo 102. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-103",
+      "Artículo 103. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-110",
+      "Artículo 110. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-111",
+      "Artículo 111. Cesión de la recaudación líquida por Impu"
     ]
   ],
   "rpm": [
@@ -587,6 +623,12 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-92",
       "Artículo 92. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-106",
+      "Artículo 106. Participación de los municipios en los tr"
     ]
   ],
   "rpcpge": [

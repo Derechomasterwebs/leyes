@@ -8233,6 +8233,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-9",
+      "Artículo 9. Seguimiento de los proyectos de investigaci"
     ]
   ],
   "llevan": [
@@ -9033,6 +9039,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-15",
       "Artículo 15. Colegiación. Ingresos. Traslados."
+    ],
+    [
+      "BOE-A-2011-2618",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones del Registro estatal."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de planificación en el medio mari"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-59",
+      "Artículo 59. Moneda funcional."
     ]
   ],
   "llamamiento": [
@@ -14989,6 +15013,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la propiedad de los envíos posta"
     ]
   ],
   "llegaren": [
@@ -15257,6 +15287,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 21/2003, de 7 de jul"
+    ],
+    [
+      "BOE-A-2010-17575",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "llengua": [
@@ -15429,6 +15465,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cómputo de los derechos de voto."
     ]
   ],
   "llamada": [
@@ -16731,6 +16779,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-6",
+      "Artículo 6. Concurrencia de derechos."
     ]
   ],
   "llamados": [
@@ -18141,6 +18195,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-21",
       "Artículo 21. Régimen de participaciones significativas."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-84",
+      "Artículo 84. Información segmentada."
     ]
   ],
   "llevarlos": [
@@ -18685,6 +18745,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-36",
       "Artículo 36. Preparación de la mezcla y carga del depós"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "llull": [
@@ -18701,6 +18773,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-70",
       "Artículo 70. Tipo impositivo."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-82",
+      "Artículo 82. Adecuación al ordenamiento comunitario de "
     ]
   ],
   "llame": [
@@ -19927,6 +20005,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-27",
+      "Artículo 27. Participación de socios externos."
     ]
   ],
   "llubi": [
@@ -21149,6 +21233,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-8-8",
       "Artículo 8. Sistemas de venteo y alivio de presión."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "llapices": [

@@ -247,6 +247,12 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title7",
       "art-115",
       "Artículo 115. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-129",
+      "Artículo 129. Liquidación definitiva de los recursos de"
     ]
   ],
   "cceguci": [
@@ -269,6 +275,12 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title6",
       "art-88",
       "Artículo 88. Tasas de la Propiedad Industrial: Patentes"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-96",
+      "Artículo 96. Tasas de la Propiedad Industrial: Patentes"
     ]
   ],
   "ccc": [

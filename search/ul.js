@@ -5477,6 +5477,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-25",
+      "Artículo 25. Seguimiento de lugares de almacenamiento d"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-64",
+      "Artículo 64. Supresión de la deducción por nacimiento o"
     ]
   ],
   "ultimaran": [
@@ -6657,6 +6669,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-119",
       "Artículo 119. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-131",
+      "Artículo 131. Fondos de Compensación Interterritorial."
     ]
   ],
   "ultrarrapida": [
@@ -7105,6 +7123,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-7",
       "Artículo 7. Diseño y personalización gráfica."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-6",
+      "Artículo 6. Manipulaciones permitidas."
     ]
   ],
   "ultrarrapidas": [

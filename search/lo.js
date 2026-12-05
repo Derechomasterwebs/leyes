@@ -7591,6 +7591,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-24",
       "Artículo 24. Registro y trazabilidad de las operaciones"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-35",
+      "Artículo 35. Participaciones indirectas."
     ]
   ],
   "localidad": [
@@ -10633,6 +10639,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-13",
+      "Artículo 13. Reducciones fiscales especiales para las a"
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "logra": [
@@ -11417,6 +11435,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-11",
       "Artículo 11. Gravamen especial sobre los premios de det"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-23",
+      "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-35",
+      "Artículo 35. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-14",
+      "Artículo 14. Reordenación de la actividad de Loterías y"
     ]
   ],
   "logopedas": [
@@ -12361,6 +12397,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title2",
+      "art-4",
+      "Artículo 4. Movilidad por razón de violencia de género."
     ]
   ],
   "localicen": [
@@ -14913,6 +14961,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-114",
       "Artículo 114. Circunstancias de la primera inscripción."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-11",
+      "Artículo 11. Supervisión y seguimiento del Doctorado."
     ]
   ],
   "longevidad": [
@@ -15857,6 +15911,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "longitudes": [
@@ -15997,6 +16063,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "localmente": [
@@ -16415,6 +16487,54 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-9",
       "Artículo 9. Bonificación de licencias de apertura."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-3",
+      "Artículo 3. Ayudas excepcionales por daños materiales."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión mixta."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-12",
+      "Artículo 12. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-18",
+      "Artículo 18. Convenios de colaboración con otras Admini"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
     ]
   ],
   "loteria": [

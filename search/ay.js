@@ -3261,6 +3261,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-5",
       "Artículo 5. Asociaciones de reservistas."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones del personal AFIS."
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title3",
+      "art-12",
+      "Artículo 12. Remisión de oficio por parte del Reino de "
     ]
   ],
   "ayuntamiento": [
@@ -4483,6 +4495,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
     ]
   ],
   "ayudarse": [
@@ -4668,6 +4686,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
     ],
     [
       "BOE-A-2014-458",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2010-15786",
       "title1",
       "art-2",
       "Artículo 2. Funciones."

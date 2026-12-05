@@ -2461,6 +2461,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
     ]
   ],
   "fresco": [
@@ -6227,6 +6233,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones de suministro de información p"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-66",
+      "Artículo 66. Porcentajes de reducción aplicables a dete"
     ]
   ],
   "fraccionaria": [
@@ -7323,6 +7335,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "fraudulentas": [
@@ -9555,6 +9573,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Establecimiento de una zona económica exclu"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-6",
+      "Artículo 6. Regiones, subregiones y demarcaciones marin"
     ]
   ],
   "franceses": [
@@ -10353,6 +10377,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-79",
+      "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
     ]
   ],
   "fronteriza": [
@@ -13989,6 +14019,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Transmisión electrónica de datos."
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias que debe adquirir la doctorand"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title4",
+      "art-26",
+      "Artículo 26. Contaminación transfronteriza."
     ]
   ],
   "fronterizo": [
@@ -15721,6 +15763,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-64",
+      "Artículo 64. Supresión de la deducción por nacimiento o"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de rendimientos recaudatorios del "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-108",
+      "Artículo 108. Cesión de rendimientos recaudatorios del "
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-7",
+      "Artículo 7. Períodos de actividad operacional y descans"
     ]
   ],
   "frustrado": [
@@ -16265,6 +16331,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-73",
+      "Artículo 73. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
     ]
   ],
   "franjas": [
@@ -16597,6 +16675,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-6",
+      "Artículo 6. Insuficiencia del servicio AFIS."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-7",
+      "Artículo 7. Prestación de servicios de control y AFIS e"
     ]
   ],
   "frustrar": [
@@ -18043,6 +18133,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-16",
       "Artículo 16. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
     ]
   ],
   "framework": [
@@ -19137,6 +19233,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
     ]
   ],
   "fracturacion": [
@@ -20689,6 +20791,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-19",
       "Artículo 19. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-33",
+      "Artículo 33. Garantías."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-36",
+      "Artículo 36. Sistemas de franqueo y pago de los servici"
     ]
   ],
   "fregeneda": [
@@ -20811,6 +20931,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-46",
       "Artículo 46. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de inclusión de productos dietéti"
     ]
   ],
   "freila": [
@@ -22409,6 +22535,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-8",
       "Artículo 8. Mezcla y reventa."
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-7",
+      "Artículo 7. Períodos de actividad operacional y descans"
     ]
   ],
   "franquear": [
@@ -22423,6 +22555,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-14",
       "Artículo 14. Franqueo y pago de los servicios postales."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "frigiliana": [

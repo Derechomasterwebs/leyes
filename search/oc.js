@@ -1503,6 +1503,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-38",
       "Artículo 38. Cometidos, funciones y atribuciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-77",
+      "Artículo 77. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title2",
+      "art-4",
+      "Artículo 4. Movilidad por razón de violencia de género."
     ]
   ],
   "oceanografia": [
@@ -1691,6 +1703,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-50",
       "Artículo 50. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-12",
+      "Artículo 12. Investigación marina."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title3",
+      "art-27",
+      "Artículo 27. Declaración y gestión de Áreas Marinas Pro"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title3",
+      "art-30",
+      "Artículo 30. Seguimiento y evaluación de hábitat y espe"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-47",
+      "Artículo 47. Operaciones de crédito autorizadas a Organ"
     ]
   ],
   "ocasionados": [
@@ -3255,6 +3291,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento de adopción de medidas."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-5",
+      "Artículo 5. Indemnización de daños en producciones e in"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title5",
+      "art-45",
+      "Artículo 45. Acceso a la red postal de los operadores p"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title5",
+      "art-46",
+      "Artículo 46. Tarifas de acceso a la red postal por los "
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-57",
+      "Artículo 57. Responsabilidad solidaria."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "octubre": [
@@ -4681,6 +4747,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-6",
+      "Artículo 6. Concurrencia de derechos."
     ]
   ],
   "ocasion": [
@@ -6185,6 +6257,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-36",
       "Artículo 36. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title2",
+      "art-6",
+      "Artículo 6. Inviolabilidad de los envíos postales."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-24",
+      "Artículo 24. Transferencia de responsabilidad."
     ]
   ],
   "ocupada": [
@@ -6679,6 +6763,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-7",
       "Artículo 7. Personas y empresas usuarias de los servici"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-67",
+      "Artículo 67. Deducción por inversión en vivienda habitu"
     ]
   ],
   "ocasione": [
@@ -7431,6 +7521,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-71",
       "Artículo 71. Derechos de los colegiados y de las socied"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificación de la participación sin pérdi"
     ]
   ],
   "ocupabilidad": [
@@ -7553,6 +7649,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-21",
       "Artículo 21. Se modifica el Real Decreto 1369/2006, de "
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-16",
+      "Artículo 16. Adaptación de la legislación de Seguridad "
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de los trabajadores autónomos"
     ]
   ],
   "ocupacional": [
@@ -7885,6 +7993,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
     ]
   ],
   "ocupaciones": [
@@ -9401,6 +9515,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-10",
       "Artículo 10. Concepto y principios generales de las pol"
+    ],
+    [
+      "BOE-A-2011-2701",
+      "title1",
+      "art-4",
+      "Artículo 4. Inclusión de personas desempleadas en las a"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-10",
+      "Artículo 10. Bonificaciones de cuotas por la contrataci"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-11",
+      "Artículo 11. Bonificaciones de cuotas en los contratos "
     ]
   ],
   "octies": [
@@ -11971,6 +12115,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-35",
       "Artículo 35. Medidas específicas para zonas tratadas re"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-14",
+      "Artículo 14. Evaluación y defensa de la tesis doctoral."
     ]
   ],
   "ocupe": [
@@ -14460,6 +14610,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
     ],
     [
       "BOE-A-2012-8745",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2010-19703",
       "title3",
       "art-26",
       "Artículo 26. Retribuciones de los funcionarios del Esta"
@@ -19201,6 +19357,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-1",
+      "Artículo 1. Contratos temporales."
     ]
   ],
   "oculten": [
@@ -23099,6 +23261,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-21",
       "Artículo 21. Finalización y resolución del compromiso."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "ocasionan": [
@@ -23521,6 +23695,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-23",
       "Artículo 23. Distribución de los internos."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-3",
+      "Artículo 3. Ayudas excepcionales por daños materiales."
     ]
   ],
   "ocuparen": [
@@ -24211,6 +24391,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación del Documento de Regulación A"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-5",
+      "Artículo 5. Indemnización de daños en producciones e in"
     ]
   ],
   "ocasionada": [
@@ -24873,6 +25059,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-70",
+      "Artículo 70. Homogeneización, eliminaciones de resultad"
     ]
   ],
   "ocurridos": [
@@ -25337,6 +25529,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-35",
       "Artículo 35. Medidas generales de protección física de "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "ocean": [
@@ -27365,6 +27563,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los proyectos subvencionables"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-9",
+      "Artículo 9. Definición del buen estado ambiental."
     ]
   ],
   "ocurran": [
@@ -29087,6 +29291,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-41",
       "Artículo 41. Medalla Carlos Luis de Cuenca y González O"
+    ]
+  ],
+  "ocurririan": [
+    [
+      "BOE-A-2010-20050",
+      "title4",
+      "art-34",
+      "Artículo 34. Excepciones."
     ]
   ]
 };

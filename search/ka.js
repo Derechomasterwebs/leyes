@@ -104,5 +104,13 @@ window.BOE_SEARCH_SHARDS["ka"] = {
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
     ]
+  ],
+  "kayacs": [
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

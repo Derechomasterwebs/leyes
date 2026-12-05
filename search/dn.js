@@ -547,6 +547,36 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title1",
       "art-10",
       "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title2",
+      "art-3",
+      "Artículo 3. Formatos y datos comunes de las recetas méd"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title5",
+      "art-14",
+      "Artículo 14. Receta médica privada electrónica."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15",
+      "Artículo 15. Actuaciones del farmacéutico de oficina de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-85",
+      "Artículo 85. Afectación de la recaudación de las tasas "
     ]
   ],
   "dnsh": [

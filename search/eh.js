@@ -187,6 +187,12 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title3",
       "art-9",
       "Artículo 9. Actualización de balances."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-13",
+      "Artículo 13. Reducciones fiscales especiales para las a"
     ]
   ]
 };

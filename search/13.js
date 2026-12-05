@@ -67,6 +67,12 @@ window.BOE_SEARCH_SHARDS["13"] = {
       "title1",
       "art-10",
       "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos vinculantes."
     ]
   ],
   "131m": [
@@ -101,6 +107,12 @@ window.BOE_SEARCH_SHARDS["13"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de ayudas a Entidades locales en si"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-8",
+      "Artículo 8. Financiación de las ayudas excepcionales po"
     ]
   ],
   "134a": [

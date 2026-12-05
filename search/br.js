@@ -4433,6 +4433,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "bruta": [
@@ -5020,6 +5032,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
     ],
     [
       "BOE-A-2012-8745",
+      "title3",
+      "art-27",
+      "Artículo 27. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title2",
+      "art-21",
+      "Artículo 21. Agencia Estatal de Administración Tributar"
+    ],
+    [
+      "BOE-A-2010-19703",
       "title3",
       "art-27",
       "Artículo 27. Personal laboral del sector público estata"
@@ -7159,6 +7183,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-41",
       "Artículo 41. Elecciones."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title2",
+      "art-3",
+      "Artículo 3. Formatos y datos comunes de las recetas méd"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15-bis",
+      "Artículo 15 bis. Dispensación de recetas extendidas en "
     ]
   ],
   "brp": [
@@ -7369,6 +7405,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ]
+  ],
+  "broten": [
+    [
+      "BOE-A-2011-971",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

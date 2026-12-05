@@ -81,6 +81,12 @@ window.BOE_SEARCH_SHARDS["33"] = {
       "title7",
       "art-112",
       "Artículo 112. Financiación de instituciones del municip"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-126",
+      "Artículo 126. Financiación de instituciones del municip"
     ]
   ]
 };

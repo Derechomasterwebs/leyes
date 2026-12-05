@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["tc"] = {
       "title6",
       "art-344",
       "Artículo 344. Financiación, base y tipo de cotización."
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title3",
+      "art-14",
+      "Artículo 14. Financiación, base y tipo de cotización."
     ]
   ],
   "tcuh": [

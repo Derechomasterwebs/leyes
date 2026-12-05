@@ -21017,6 +21017,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Materias primas."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-5",
+      "Artículo 5. Especificaciones."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-6",
+      "Artículo 6. Especificaciones."
+    ],
+    [
+      "BOE-A-2010-19335",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-19335",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de identidad y pureza de las mate"
     ]
   ],
   "puro": [
@@ -28965,6 +28995,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-33",
       "Artículo 33. Aportaciones y compensaciones de los Coleg"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de información sobre los servicios "
     ]
   ],
   "puestas": [
@@ -35119,6 +35155,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-25",
+      "Artículo 25. Reconocimiento y valoración de los activos"
     ]
   ],
   "publicarlas": [
@@ -39305,6 +39353,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 5/200"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-7",
+      "Artículo 7. Mediciones."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-21",
+      "Artículo 21. Inspecciones."
     ]
   ],
   "punible": [
@@ -43255,6 +43315,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-18",
       "Artículo 18. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-13",
+      "Artículo 13. Responsabilidad del gestor del aeródromo."
     ]
   ],
   "puntuaciones": [
@@ -43557,6 +43623,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-50",
       "Artículo 50. Fase de valoración económica de las oferta"
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-16",
+      "Artículo 16. Derecho preferente a centro."
     ]
   ],
   "pulverulentos": [
@@ -44447,6 +44519,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de información sobre los servicios "
     ]
   ],
   "puntualizar": [

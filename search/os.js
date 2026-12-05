@@ -4149,6 +4149,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-12",
       "Artículo 12. Formación de aspirantes para adquirir la c"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión individualizada de aeropuertos."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-11",
+      "Artículo 11. Concesión de servicios aeroportuarios."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
     ]
   ],
   "ostentada": [
@@ -6233,6 +6251,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-11",
       "Artículo 11. Organización básica."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-9",
+      "Artículo 9. Patrimonio aeroportuario."
     ]
   ],
   "ostentaria": [
@@ -6689,6 +6713,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-8",
       "Artículo 8. Indicaciones facultativas para las bebidas "
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-7",
+      "Artículo 7. Del nombre e indicativo de matrícula de la "
     ]
   ],
   "ostentarse": [
@@ -7437,6 +7467,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-7",
+      "Artículo 7. Del nombre e indicativo de matrícula de la "
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
     ]
   ],
   "ostracismo": [
@@ -7589,6 +7631,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-18",
       "Artículo 18. Elección de cargos académicos."
+    ]
+  ],
+  "osmosis": [
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-6",
+      "Artículo 6. Manipulaciones permitidas."
     ]
   ]
 };

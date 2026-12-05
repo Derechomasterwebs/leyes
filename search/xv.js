@@ -351,6 +351,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title7",
       "art-37",
       "Artículo 37. Comunicación, autorización y registro de l"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title5",
+      "art-27",
+      "Artículo 27. Información a intercambiar entre las admin"
     ]
   ],
   "xviii": [
@@ -455,6 +461,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1136/2008, de"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación requerida para el abanderami"
     ]
   ]
 };

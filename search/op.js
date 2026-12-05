@@ -3019,6 +3019,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-12",
       "Artículo 12. Establecimiento y modificaciones de los ae"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido del estudio aeronáutico de segur"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsabilidades del proveedor designado "
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-8",
+      "Artículo 8. Unidades con períodos de baja densidad de t"
     ]
   ],
   "optimas": [
@@ -10015,6 +10033,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho de información."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Excepciones a la provisión obligatoria "
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-13",
+      "Artículo 13. Responsabilidad del gestor del aeródromo."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-14",
+      "Artículo 14. Políticas de empleo y Agencias de colocaci"
     ]
   ],
   "operador": [
@@ -11195,6 +11237,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-7",
       "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado y publicidad."
     ]
   ],
   "operadores": [
@@ -17353,6 +17401,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-27",
+      "Artículo 27. Coste neto de las obligaciones de servicio"
     ]
   ],
   "optara": [
@@ -20717,6 +20771,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title8",
+      "art-132",
+      "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title3",
+      "art-6",
+      "Artículo 6. Obligación de consolidar."
     ]
   ],
   "opte": [
@@ -22437,6 +22503,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
       "Artículo primero. Modificación de la Ley 13/1985, de 25"
+    ],
+    [
+      "BOE-A-2010-14479",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title2",
+      "art-8",
+      "Artículo 8. Tratamiento de la información e inteligenci"
     ]
   ],
   "oportunidad": [
@@ -25661,6 +25739,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-10",
       "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-9",
+      "Artículo 9. Tramitación de los permisos de investigació"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-95",
+      "Artículo 95. Tasas de la Propiedad Industrial: Marcas."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-96",
+      "Artículo 96. Tasas de la Propiedad Industrial: Patentes"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-97",
+      "Artículo 97. Tasas de la Propiedad Industrial: Diseño I"
     ]
   ],
   "operaran": [
@@ -26565,6 +26667,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-16",
       "Artículo 16. Revocación."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-7",
+      "Artículo 7. Prestación de servicios de control y AFIS e"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-8",
+      "Artículo 8. Operaciones en el espacio aéreo asociado al"
     ]
   ],
   "operar": [
@@ -29321,6 +29435,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "optarse": [
@@ -29787,6 +29907,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Revocación."
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de notificación y modelos electr"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-59",
+      "Artículo 59. Moneda funcional."
     ]
   ],
   "operarse": [
@@ -29825,6 +29957,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-11",
+      "Artículo 11. Tramitación de concesiones de almacenamien"
     ]
   ],
   "operando": [
@@ -30007,6 +30145,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-27",
+      "Artículo 27. Coste neto de las obligaciones de servicio"
+    ],
+    [
+      "BOE-A-2010-17808",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo nacional de instalaciones o activi"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-8",
+      "Artículo 8. Operaciones en el espacio aéreo asociado al"
     ]
   ],
   "opcionalmente": [
@@ -30153,6 +30309,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-7",
       "Artículo 7. Limitación a las amortizaciones fiscalmente"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-4",
+      "Artículo 4. Nomenclatura normalizada en la clasificació"
     ]
   ],
   "oponer": [
@@ -31397,6 +31559,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title2",
+      "art-3",
+      "Artículo 3. Formatos y datos comunes de las recetas méd"
     ]
   ],
   "optico": [
@@ -32143,6 +32311,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-13",
       "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title4",
+      "art-41",
+      "Artículo 41. Límite máximo de percepción y otros precep"
     ]
   ],
   "oponga": [
@@ -32793,6 +32967,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-38",
+      "Artículo 38. Adquisición de una sociedad dependiente qu"
     ]
   ],
   "oponen": [
@@ -33230,6 +33422,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
     ],
     [
       "BOE-A-2011-6230",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-15357",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -34061,6 +34259,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Derechos y obligaciones de las empresas ges"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-10",
+      "Artículo 10. Concesión de almacenamiento."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-53",
+      "Artículo 53. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "operatividad": [
@@ -36281,6 +36491,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-53",
+      "Artículo 53. Facultades de la inspección y deber de col"
     ]
   ],
   "opuesto": [
@@ -36571,6 +36787,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
       "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-26",
+      "Artículo 26. Modificación del certificado."
     ]
   ],
   "opuestas": [
@@ -37444,6 +37666,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
     ],
     [
       "BOE-A-2011-6230",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2010-15357",
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
@@ -39167,6 +39395,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-3",
       "Art. 3. Clases de horchata de chufa."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado y publicidad."
     ]
   ],
   "opine": [

@@ -9111,6 +9111,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-30",
       "Artículo 30. Gratuidad de la donación y utilización de "
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de las agencias de colocación."
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de las agencias de colocación"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de reclamación."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-14",
+      "Artículo 14. Políticas de empleo y Agencias de colocaci"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-15",
+      "Artículo 15. Adaptación de la legislación laboral a la "
     ]
   ],
   "gratuita": [
@@ -10851,6 +10881,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-6",
       "Artículo 6. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title2",
+      "art-17",
+      "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-1",
+      "Artículo 1. Contratos temporales."
     ]
   ],
   "grafica": [
@@ -14953,6 +14995,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "gratificaciones": [
@@ -15729,6 +15777,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-8",
       "Artículo 8. Retribuciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal del Cuerpo Naci"
     ]
   ],
   "gran": [
@@ -22189,6 +22261,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de inclusión de productos dietéti"
     ]
   ],
   "gratuitos": [
@@ -22677,6 +22755,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 34/2002, de 11 de ju"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de reclamación."
     ]
   ],
   "gramos": [
@@ -22997,6 +23081,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones, denominaciones y característi"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
     ]
   ],
   "gratuitamente": [
@@ -24641,6 +24731,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title4",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "grasas": [
@@ -25111,6 +25213,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-8",
+      "Artículo 8. Métodos de análisis de referencia."
     ]
   ],
   "grano": [
@@ -25233,6 +25341,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-4",
+      "Artículo 4. Nomenclatura normalizada en la clasificació"
     ]
   ],
   "gravadas": [
@@ -26445,6 +26559,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-22",
+      "Artículo 22. Principios y requisitos de la prestación d"
     ]
   ],
   "granalla": [
@@ -26899,6 +27019,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-6",
       "Artículo 6. Ámbito de las valoraciones y criterios gene"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-62",
+      "Artículo 62. Escalas general y autonómica del Impuesto."
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title4",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "grandeza": [
@@ -27039,6 +27171,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-70",
       "Artículo 70. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-80",
+      "Artículo 80. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "gravoso": [
@@ -28209,6 +28347,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbitos objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-63",
+      "Artículo 63. Tipos de gravamen del ahorro."
     ]
   ],
   "grandezas": [
@@ -28361,6 +28505,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-70",
       "Artículo 70. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-80",
+      "Artículo 80. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "gravaran": [
@@ -28801,6 +28951,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-22",
       "Artículo 22. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-70",
+      "Artículo 70. Rentas exentas."
     ]
   ],
   "grad": [
@@ -30109,6 +30265,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2010-12137",
+      "title1",
+      "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
+      "Artículo único. Determinación del número máximo de fisc"
     ]
   ],
   "graciable": [
@@ -31267,6 +31441,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-5",
+      "Artículo 5. Asignación de las diferentes partidas de tr"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-8",
+      "Artículo 8. Métodos de análisis de referencia."
     ]
   ],
   "gramofonos": [
@@ -31517,6 +31709,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "gradualidad": [
@@ -33174,6 +33372,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "BOE-A-2016-5530",
       "title11",
       "art-2-7",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
       "Artículo 2. Definiciones."
     ]
   ],

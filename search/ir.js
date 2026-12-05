@@ -4353,6 +4353,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-12",
       "Artículo 12. Irrevocabilidad del nombramiento de los co"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "irregularidad": [
@@ -4847,6 +4853,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-64",
       "Artículo 64. Auditores de las IIC principal y subordina"
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "irrevocable": [
@@ -5427,6 +5439,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-394",
       "Artículo 394. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-77",
+      "Artículo 77. Normas comunes al balance, la cuenta de pé"
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title3",
+      "art-11",
+      "Artículo 11. Motivos para no comunicar información o in"
     ]
   ],
   "irroguen": [
@@ -6161,6 +6185,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-68",
       "Artículo 68. Carácter de los destinos."
+    ],
+    [
+      "BOE-A-2010-16551",
+      "title3",
+      "art-19",
+      "Artículo 19. Resolución."
     ]
   ],
   "irrelevantes": [
@@ -6213,6 +6243,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-192",
       "Artículo 192. Contenido del Registro y código de identi"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-8",
+      "Artículo 8. De la prescripción en la receta médica elec"
     ]
   ],
   "irrepetibilidad": [
@@ -6549,6 +6585,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-11",
       "Artículo 11. Umbrales indicativos de patrimonio familia"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-129",
+      "Artículo 129. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de la situación legal de cese "
     ]
   ],
   "irrogase": [

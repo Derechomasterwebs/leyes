@@ -607,6 +607,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title2",
       "art-9",
       "Artículo 9. Validez de las Apostillas Electrónicas"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-12",
+      "Artículo 12. Mediciones de las concentraciones de amoni"
     ]
   ],
   "xiv": [
@@ -981,6 +987,30 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title8",
       "art-46",
       "Artículo 46. Normativa aplicable en las sanciones de lo"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title3",
+      "art-22",
+      "Artículo 22. Aportaciones procedentes de fuentes natura"
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de notificación y modelos electr"
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-4",
+      "Articulo 4. Criterios para la acreditación de los verif"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "xiii": [
@@ -1433,6 +1463,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1136/2008, de"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title3",
+      "art-21",
+      "Artículo 21. Objetivo nacional de reducción de la expos"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "xiphias": [

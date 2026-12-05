@@ -5583,6 +5583,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15-bis",
+      "Artículo 15 bis. Dispensación de recetas extendidas en "
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-8",
+      "Artículo 8. Evaluación de los proyectos de investigació"
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-9",
+      "Artículo 9. Seguimiento de los proyectos de investigaci"
     ]
   ],
   "etnologico": [
@@ -9017,6 +9041,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Etiquetado de piensos destinados a la expor"
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-4",
+      "Artículo 4. Distribución y venta."
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-5",
+      "Artículo 5. Distribución y venta."
     ]
   ],
   "etnica": [
@@ -10071,6 +10107,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "etologicas": [

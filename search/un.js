@@ -2575,6 +2575,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-5",
       "Artículo 5. El Consejo de Cooperación Archivística."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-34",
+      "Artículo 34. Precios."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-17",
+      "Artículo 17. Homogeneización valorativa."
     ]
   ],
   "unicamente": [
@@ -14191,6 +14203,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-16-bis",
       "Artículo 16 bis. Acceso a cuentas abiertas en entidades"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
     ]
   ],
   "unilaterales": [
@@ -14461,6 +14485,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-10",
       "Artículo 10. Procedimiento para la atribución de actuac"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Sociedades multigrupo."
     ]
   ],
   "uniendose": [
@@ -14553,6 +14583,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-27",
       "Artículo 27. Actas de la sesiones."
+    ],
+    [
+      "BOE-A-2010-19958",
+      "title2",
+      "art-21",
+      "Artículo 21. Adopción de acuerdos. Acta del Consejo."
     ]
   ],
   "uniones": [
@@ -15365,6 +15401,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-68",
       "Artículo 68. Exención de los servicios prestados por la"
+    ],
+    [
+      "BOE-A-2010-17575",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas y entidades obligadas."
     ]
   ],
   "unanimemente": [
@@ -16173,6 +16215,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-5",
       "Artículo 5. Los Consejos Autonómicos."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-99",
+      "Artículo 99. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-113",
+      "Artículo 113. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-114",
+      "Artículo 114. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-115",
+      "Artículo 115. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-122",
+      "Artículo 122. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2010-14479",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2010-12535",
+      "title1",
+      "art-1",
+      "Artículo 1. Áreas funcionales."
     ]
   ],
   "universalmente": [
@@ -16627,6 +16711,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
       "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-14",
+      "Artículo 14. Evaluación y defensa de la tesis doctoral."
+    ],
+    [
+      "BOE-A-2010-14479",
+      "title2",
+      "art-10",
+      "Artículo 10. Adopción de acuerdos."
     ]
   ],
   "unidas": [
@@ -18203,6 +18299,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 35/2006, de 28 de no"
     ]
   ],
   "universalidad": [
@@ -19767,6 +19875,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-8",
       "Artículo 8. Certificados de ahorro energético."
+    ],
+    [
+      "BOE-A-2010-12622",
+      "title1",
+      "art-3",
+      "Artículo 3. Acreditación de la instalación de los equip"
     ]
   ],
   "unicos": [
@@ -21391,6 +21505,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-9",
+      "Artículo 9. De la dispensación farmacéutica en la recet"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-88",
+      "Artículo 88. Tasa de Seguridad aeroportuaria."
     ]
   ],
   "unida": [
@@ -22301,6 +22433,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de los complementos para la"
     ]
   ],
   "unipersonales": [
@@ -24769,6 +24907,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-22",
       "Artículo 22. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2010-15357",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "unir": [
@@ -26325,6 +26469,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-18",
       "Artículo 18. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title2",
+      "art-18",
+      "Artículo 18. Autorización de los costes de personal de "
     ]
   ],
   "universales": [
@@ -26459,6 +26609,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligación de llevanza de contabilidad ana"
     ]
   ],
   "uniran": [
@@ -28261,6 +28417,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-17",
       "Artículo 17. Contenido de la evaluación."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title8",
+      "art-132",
+      "Artículo 132. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "unificar": [
@@ -29353,6 +29515,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Contrato de los peajes de acceso."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-121",
+      "Artículo 121. Otras subvenciones a las Entidades locale"
     ]
   ],
   "unificadas": [
@@ -30041,6 +30209,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-6",
       "Artículo 6. Presidencia."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title4",
+      "art-42",
+      "Artículo 42. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de los complementos para la"
     ]
   ],
   "unifican": [
@@ -30623,6 +30803,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
     ]
   ],
   "unifilar": [
@@ -30741,6 +30927,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-12",
+      "Artículo 12. Mediciones de las concentraciones de amoni"
     ]
   ],
   "unen": [
@@ -30815,6 +31007,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-8",
       "Artículo 8. Presupuesto de los Consorcios de la disposi"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-8",
+      "Artículo 8. Presupuesto de los Consorcios de la Disposi"
     ]
   ],
   "unicliente": [
@@ -31051,6 +31249,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "unaime": [
@@ -31323,6 +31527,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-20",
       "Artículo 20. Condiciones para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title4",
+      "art-7",
+      "Artículo 7. Coordinación en el Sistema Nacional de Salu"
     ]
   ],
   "une0080": [
@@ -31633,6 +31843,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ]
+  ],
+  "unidosis": [
+    [
+      "BOE-A-2011-1013",
+      "title3",
+      "art-5",
+      "Artículo 5. Características de la receta médica oficial"
     ]
   ]
 };

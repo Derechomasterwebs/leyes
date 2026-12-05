@@ -609,6 +609,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-6",
+      "Artículo 6. Del certificado de registro español-permiso"
     ]
   ],
   "rojo": [
@@ -2195,6 +2201,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-31",
       "Artículo 31. Medidas generales de protección física en "
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de reclamación."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a percibir indemnización."
     ]
   ],
   "rodio": [
@@ -2811,6 +2835,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-16",
       "Artículo 16. Presidente."
+    ],
+    [
+      "BOE-A-2010-19958",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2010-15786",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "rotulacion": [
@@ -2885,6 +2921,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8",
       "Artículo 8. Uniformidad, acreditación y vehículos."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones generales en relación con el "
     ]
   ],
   "roca": [
@@ -2959,6 +3001,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "rotura": [
@@ -3453,6 +3501,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
     ]
   ],
   "rollo": [
@@ -3497,6 +3551,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title52",
       "art-883",
       "Artículo 883."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-81",
+      "Artículo 81. Conceptos y definiciones del Impuesto sobr"
     ]
   ],
   "rodillas": [
@@ -4781,6 +4841,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-22",
       "Artículo 22. Requisitos de las denominaciones."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-7",
+      "Artículo 7. Del nombre e indicativo de matrícula de la "
     ]
   ],
   "rodeara": [
@@ -5463,6 +5529,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2010-20140",
+      "title1",
+      "articulo-unico-aguas-canarias",
+      "Artículo único. Aguas canarias."
     ]
   ],
   "rombica": [
@@ -5701,6 +5773,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "robotizacion": [
@@ -6543,6 +6627,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rodajes": [
@@ -7709,6 +7799,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "romana": [
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-4",
+      "Artículo 4. Nomenclatura normalizada en la clasificació"
     ]
   ]
 };

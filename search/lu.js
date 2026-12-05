@@ -2273,6 +2273,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "lugares": [
@@ -4219,6 +4225,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-9",
       "Artículo 9. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones de recogida y admisión de los "
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-24",
+      "Artículo 24. Condiciones de distribución y entrega de l"
     ]
   ],
   "lucrativos": [
@@ -6383,6 +6401,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-14",
       "Artículo 14. Efectos."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-15",
+      "Artículo 15. Revisión y revocación de las concesiones d"
     ]
   ],
   "lucrativas": [
@@ -8051,6 +8081,48 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificación de la participación sin pérdi"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-31",
+      "Artículo 31. Pérdida del control."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-35",
+      "Artículo 35. Participaciones indirectas."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-39",
+      "Artículo 39. Transmisiones de participaciones entre soc"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title5",
+      "art-51",
+      "Artículo 51. Criterios aplicables."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-77",
+      "Artículo 77. Normas comunes al balance, la cuenta de pé"
     ]
   ],
   "luminotecnicos": [
@@ -8207,6 +8279,46 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ]
+  ],
+  "luciran": [
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-78",
+      "Artículo 78. Balance consolidado."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-79",
+      "Artículo 79. Cuenta de pérdidas y ganancias consolidada"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-80",
+      "Artículo 80. Estado de cambios en el patrimonio neto co"
+    ]
+  ],
+  "lucira": [
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-42",
+      "Artículo 42. Eliminación de resultados por operaciones "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-48",
+      "Artículo 48. Adquisición a terceros de pasivos financie"
     ]
   ]
 };

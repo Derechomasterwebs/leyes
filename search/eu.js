@@ -4783,6 +4783,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios adicionales para arsénico, cadmio"
     ]
   ],
   "eutanasia": [
@@ -5639,6 +5645,42 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2010-19757",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2010, de 22 de di"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-12",
+      "Artículo 12. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-59",
+      "Artículo 59. Moneda funcional."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-61",
+      "Artículo 61. Conversión de estados financieros en moned"
     ]
   ],
   "europa": [
@@ -6487,6 +6529,42 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones de las Administraciones pública"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios adicionales para las partículas P"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios adicionales para arsénico, cadmio"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title3",
+      "art-23",
+      "Artículo 23. Prórroga de los plazos de cumplimiento y e"
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title2",
+      "art-12",
+      "Artículo 12. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title1",
+      "art-6",
+      "Artículo 6. Protección de datos."
     ]
   ],
   "euromediterranea": [
@@ -7093,6 +7171,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-17",
       "Artículo 17. Transferencia de datos a Europol."
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title1",
+      "art-4",
+      "Artículo 4. Cauces y lengua de comunicación."
     ]
   ],
   "eurotaxi": [
@@ -7771,6 +7855,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-46",
       "Artículo 46. Comunicación de incidencias al Ministerio "
+    ],
+    [
+      "BOE-A-2010-12134",
+      "title1",
+      "art-4",
+      "Artículo 4. Cauces y lengua de comunicación."
     ]
   ],
   "euforgen": [

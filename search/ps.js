@@ -493,6 +493,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15",
+      "Artículo 15. Actuaciones del farmacéutico de oficina de"
     ]
   ],
   "psicologicos": [
@@ -1713,6 +1719,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
     ]
   ],
   "psicologos": [
@@ -3619,6 +3631,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title4",
+      "art-21",
+      "Artículo 21. Edad, aptitud psicofísica, competencia lin"
     ]
   ],
   "psicofisicas": [
@@ -4583,6 +4601,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-100",
       "Artículo 100. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-114",
+      "Artículo 114. Determinación de las entregas a cuenta."
     ]
   ],
   "psicosocial": [
@@ -4705,6 +4729,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-4",
       "Artículo 4. Delimitación de las ayudas, resarcimientos,"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
     ]
   ],
   "psicofisico": [
@@ -5005,6 +5035,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title8",
+      "art-18",
+      "Artículo 18. Conservación y custodia de la receta médic"
     ]
   ],
   "psicologicas": [

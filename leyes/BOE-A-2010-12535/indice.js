@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2010-12535 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2010-12535"] = {
+  "idBoe": "BOE-A-2010-12535",
+  "titulo": "Real Decreto 942/2010, de 23 de julio, de reestructuración de diversas Áreas funcionales integradas en las Delegaciones del Gobierno.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20100723",
+  "fechaPublicacion": "20100805",
+  "fechaVigencia": "20100806",
+  "fechaActualizacionBoe": "20251219T123753Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2010/07/23/942",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Áreas funcionales.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-12535/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Dependencias provinciales de las Áreas de Trabajo e Inmigración y de las Áreas de Sanidad y Política Social.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-12535/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Dependencia de las Oficinas de Extranjeros.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-12535/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Competencias de los Delegados del Gobierno.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-12535/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Competencias de los titulares de otros órganos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-12535/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Personal y medios de las Áreas de Trabajo e Inmigración y de Sanidad y Política Social.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-12535/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

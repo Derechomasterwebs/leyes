@@ -963,6 +963,18 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title2",
       "art-8",
       "Artículo 8. Comunicaciones."
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title2",
+      "art-6",
+      "Artículo 6. Espacio telemático común en el Sistema de I"
+    ],
+    [
+      "BOE-A-2010-20151",
+      "title3",
+      "art-9",
+      "Artículo 9. Iniciación de procedimiento."
     ]
   ],
   "western": [

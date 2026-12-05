@@ -1703,6 +1703,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-8",
+      "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "isla": [
@@ -3403,6 +3415,30 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 823/2008, de "
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title8",
+      "art-133",
+      "Artículo 133. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación de los importes máximos de finan"
+    ],
+    [
+      "BOE-A-2010-14660",
+      "title1",
+      "art-8",
+      "Artículo 8. Información sobre prestación con productos "
     ]
   ],
   "isciii": [
@@ -3725,6 +3761,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20140",
+      "title1",
+      "articulo-unico-aguas-canarias",
+      "Artículo único. Aguas canarias."
     ]
   ],
   "isletas": [
@@ -4501,6 +4543,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ]
+  ],
+  "islote": [
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-6",
+      "Artículo 6. Regiones, subregiones y demarcaciones marin"
     ]
   ]
 };

@@ -945,6 +945,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-7",
       "Artículo 7. Disposiciones mínimas de seguridad y salud "
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title4",
+      "art-25",
+      "Artículo 25. Planes de acción a corto plazo."
     ]
   ],
   "amarre": [
@@ -8123,6 +8129,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-7",
       "Artículo 7. Solicitud de vacantes."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-69",
+      "Artículo 69. Reducción por arrendamiento de vivienda."
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title2",
+      "art-13",
+      "Artículo 13. Cese de actividad, incapacidad temporal, m"
     ]
   ],
   "ambientales": [
@@ -10703,6 +10721,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "ampliar": [
@@ -12645,6 +12669,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-25",
       "Artículo 25. Cese en los destinos."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-8",
+      "Artículo 8. Financiación de las ayudas excepcionales po"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title1",
+      "art-13",
+      "Artículo 13. De las ampliaciones e incorporaciones de c"
     ]
   ],
   "ampare": [
@@ -14083,6 +14119,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-28-1990-de-26-de-dicie",
       "Artículo único. Modificación de la Ley 28/1990, de 26 d"
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "amplien": [
@@ -14345,6 +14387,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-2",
+      "Artículo 2. Parámetros utilizados."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-8",
+      "Artículo 8. Métodos de análisis de referencia."
     ]
   ],
   "ampara": [
@@ -15411,6 +15465,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Banda de frecuencias de 900 MHz."
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-8",
+      "Artículo 8. Unidades con períodos de baja densidad de t"
     ]
   ],
   "amortizacion": [
@@ -16435,6 +16495,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-36",
       "Artículo 36. Importe de la recapitalización."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Plan General de Contabilid"
     ]
   ],
   "ampliado": [
@@ -17019,6 +17085,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-27-bis",
       "Artículo 27 bis. Asignación temporal de destinos por ci"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-14",
+      "Artículo 14. Medidas laborales y de Seguridad Social."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación requerida para el abanderami"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de apoyo a la reducción de jornada."
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-8",
+      "Artículo 8. Unidades con períodos de baja densidad de t"
     ]
   ],
   "amortizar": [
@@ -18095,6 +18185,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-9",
       "Artículo 9. Cálculo de la renta de la explotación."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title5",
+      "art-48",
+      "Artículo 48. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-59",
+      "Artículo 59. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-72",
+      "Artículo 72. Coeficientes de corrección monetaria."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title4",
+      "art-45",
+      "Artículo 45. Eliminación de resultados por operaciones "
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title6",
+      "art-62",
+      "Artículo 62. Conversión a euros de cuentas anuales con "
     ]
   ],
   "ampliada": [
@@ -20221,6 +20341,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-126",
+      "Artículo 126. Financiación de instituciones del municip"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-82",
+      "Artículo 82. Memoria consolidada."
     ]
   ],
   "amplie": [
@@ -21701,6 +21833,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-5",
       "Artículo 5. Aplicación del Reglamento de Ordenación y S"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "ampliatorio": [
@@ -22455,6 +22593,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-5",
       "Artículo 5. Financiación de las ayudas y de las actuaci"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas excepcionales por daños personales e"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-11",
+      "Artículo 11. Habilitación de créditos."
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title1",
+      "art-1",
+      "Artículo 1. Contratos temporales."
     ]
   ],
   "amenazados": [
@@ -22667,6 +22823,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-28",
       "Artículo 28. Concepto y motivos de las comisiones de se"
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title3",
+      "art-30",
+      "Artículo 30. Seguimiento y evaluación de hábitat y espe"
     ]
   ],
   "amojonamiento": [
@@ -23057,6 +23219,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-120",
       "Artículo 120. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title8",
+      "art-132",
+      "Artículo 132. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "amenazada": [
@@ -24413,6 +24581,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-5",
+      "Artículo 5. Indemnización de daños en producciones e in"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title6",
+      "art-50",
+      "Artículo 50. Autoridad Nacional de Reglamentación."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title2",
+      "art-8",
+      "Artículo 8. Permiso de investigación."
     ]
   ],
   "amortizadas": [
@@ -24565,6 +24751,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-7",
       "Artículo 7. Establecimiento de medidas en los sistemas "
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "amparadas": [
@@ -25083,6 +25275,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-5",
       "Artículo 5. Revocación."
+    ],
+    [
+      "BOE-A-2011-8400",
+      "title1",
+      "art-5",
+      "Artículo 5. Indemnización de daños en producciones e in"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-65",
+      "Artículo 65. Tributación de los socios o partícipes de "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-75",
+      "Artículo 75. Regla de valoración en las reducciones de "
     ]
   ],
   "amplios": [
@@ -26461,6 +26671,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones de las Administraciones pública"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title2",
+      "art-12",
+      "Artículo 12. Mediciones de las concentraciones de amoni"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title5",
+      "art-28",
+      "Artículo 28. Información al público."
     ]
   ],
   "ambiciosos": [
@@ -26489,6 +26723,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "articulo-vigesimo-septimo-impulso-a-la-tramitacion-telematic",
       "Artículo vigésimo séptimo. Impulso a la tramitación tel"
+    ],
+    [
+      "BOE-A-2010-12620",
+      "title2",
+      "art-8",
+      "Artículo 8. Unidades con períodos de baja densidad de t"
     ]
   ],
   "amianto": [
@@ -27117,6 +27357,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento para la incorporación de los "
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza y régimen del medio marino."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-14",
+      "Artículo 14. Contenido."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title3",
+      "art-28",
+      "Artículo 28. Funciones de la Administración General del"
     ]
   ],
   "america": [
@@ -29243,6 +29501,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Uso de medios electrónicos en materia d"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-7",
+      "Artículo 7. Del nombre e indicativo de matrícula de la "
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen especial de las embarcaciones de re"
     ]
   ],
   "americana": [
@@ -30131,6 +30401,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "amonestar": [
@@ -30827,6 +31103,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2010-18654",
+      "title3",
+      "art-7",
+      "Artículo 7. Solicitudes de informe."
     ]
   ],
   "amparando": [
@@ -31511,6 +31793,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones y competencias del Consejo Gener"
+    ]
+  ],
+  "amilasica": [
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-8",
+      "Artículo 8. Métodos de análisis de referencia."
     ]
   ]
 };

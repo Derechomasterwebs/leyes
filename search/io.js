@@ -739,6 +739,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title3",
       "art-23",
       "Artículo 23. Responsabilidad por daños al medio ambient"
+    ],
+    [
+      "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
     ]
   ],
   "ion": [

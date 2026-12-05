@@ -2881,6 +2881,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title5",
       "art-52",
       "Artículo 52. Requisitos para la inversión en instrument"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aislada": [
@@ -3729,6 +3735,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-13",
       "Artículo 13. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cómputo de los derechos de voto."
     ]
   ],
   "aisladas": [
@@ -4259,6 +4271,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title6",
       "art-48",
       "Artículo 48. Pequeñas redes aisladas."
+    ],
+    [
+      "BOE-A-1979-21590",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "aislando": [
@@ -4889,6 +4907,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 823/2008, de "
+    ],
+    [
+      "BOE-A-2011-1011",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2011-971",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los explotadores de la empr"
     ]
   ],
   "aires": [
@@ -5265,6 +5295,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-6",
       "Artículo 6. Información aeronáutica."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsabilidades del proveedor designado "
     ]
   ],
   "aida": [
@@ -5695,6 +5731,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-6",
       "Artículo 6. Información aeronáutica."
+    ],
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-8",
+      "Artículo 8. Operaciones en el espacio aéreo asociado al"
     ]
   ],
   "aiv": [
@@ -5813,6 +5855,14 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ]
+  ],
+  "airac": [
+    [
+      "BOE-A-2010-14625",
+      "title2",
+      "art-7",
+      "Artículo 7. Prestación de servicios de control y AFIS e"
     ]
   ]
 };

@@ -355,6 +355,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title2",
+      "art-13",
+      "Artículo 13. Comités de Coordinación Aeroportuaria"
     ]
   ],
   "rural": [
@@ -1999,6 +2005,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-15",
       "Artículo 15. Autorización de centros que impartan enseñ"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-9",
+      "Artículo 9. Escuelas de Doctorado."
     ]
   ],
   "ruegos": [
@@ -2259,6 +2271,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-23",
       "Artículo 23. Desarrollo de las sesiones del Consejo de "
+    ],
+    [
+      "BOE-A-2010-19958",
+      "title2",
+      "art-16",
+      "Artículo 16. Vocales."
     ]
   ],
   "rubrica": [
@@ -2771,6 +2789,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-16435",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
+      "Artículo único. Modificación de la Ley Orgánica 13/1982"
     ]
   ],
   "rurales": [
@@ -4141,6 +4165,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-8",
       "Artículo 8. Extinción."
+    ],
+    [
+      "BOE-A-2010-12616",
+      "title1",
+      "art-6",
+      "Artículo 6. Acreditación de la situación legal de cese "
     ]
   ],
   "ruinosas": [
@@ -4963,6 +4993,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-6",
       "Artículo 6. Ámbito de las valoraciones y criterios gene"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-77",
+      "Artículo 77. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-106",
+      "Artículo 106. Participación de los municipios en los tr"
     ]
   ],
   "ruedas": [
@@ -5679,6 +5721,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2011-2541",
+      "title1",
+      "art-11",
+      "Artículo 11. Supervisión y seguimiento del Doctorado."
     ]
   ],
   "ruido": [
@@ -6041,6 +6089,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2011-1645",
+      "title4",
+      "art-24",
+      "Artículo 24. Planes de mejora de calidad del aire."
+    ],
+    [
+      "BOE-A-2010-20050",
+      "title2",
+      "art-9",
+      "Artículo 9. Definición del buen estado ambiental."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa de Aterrizaje."
     ]
   ],
   "rumores": [
@@ -6475,6 +6541,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-civil-publicado-por",
       "Artículo primero. Modificación del Código Civil, public"
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-78",
+      "Artículo 78. Balance consolidado."
+    ],
+    [
+      "BOE-A-2010-14621",
+      "title7",
+      "art-79",
+      "Artículo 79. Cuenta de pérdidas y ganancias consolidada"
     ]
   ],
   "ruidos": [
@@ -7067,6 +7145,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-21",
       "Artículo 21. Inspecciones."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title3",
+      "art-21",
+      "Artículo 21. Inspecciones."
     ]
   ],
   "rutinarios": [
@@ -7359,6 +7443,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-21",
       "Artículo 21. Inspecciones."
+    ],
+    [
+      "BOE-A-2010-19103",
+      "title1",
+      "art-8",
+      "Artículo 8. Métodos de análisis de referencia."
     ]
   ],
   "rubricadas": [

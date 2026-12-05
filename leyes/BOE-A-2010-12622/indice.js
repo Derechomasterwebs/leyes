@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2010-12622 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2010-12622"] = {
+  "idBoe": "BOE-A-2010-12622",
+  "titulo": "Real Decreto 1003/2010, de 5 de agosto, por el que se regula la liquidación de la prima equivalente a las instalaciones de producción de energía eléctrica de tecnología fotovoltaica en régimen especial.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20100805",
+  "fechaPublicacion": "20100806",
+  "fechaVigencia": "20100807",
+  "fechaActualizacionBoe": "20251219T123755Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2010/08/05/1003",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-12622/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Ámbito de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-12622/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Acreditación de la instalación de los equipos necesarios.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-12622/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Instalaciones requeridas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-12622/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Efectos de la acreditación y falta de acreditación de la disposición de los equipos necesarios y del resto de obligaciones de finalización de las instalaciones en plazo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-12622/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Inaplicación del régimen económico.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-12622/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

@@ -327,6 +327,12 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 17/2006, de 5 de jun"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-94",
+      "Artículo 94. Porcentaje sobre el rendimiento de la tasa"
     ]
   ],
   "rtc": [

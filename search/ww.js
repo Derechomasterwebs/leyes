@@ -739,6 +739,12 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title1",
       "art-9",
       "Artículo 9. Resolución y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2010-17575",
+      "title1",
+      "art-5",
+      "Artículo 5. Comunicación de la inclusión."
     ]
   ],
   "wwwx": [

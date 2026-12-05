@@ -5747,6 +5747,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-63",
+      "Artículo 63. Criterios para la graduación de sanciones."
     ]
   ],
   "ilustrada": [
@@ -6121,6 +6127,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-254",
       "Artículo 254. Protección del adquirente de buena fe."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "ilmo": [
@@ -6787,6 +6799,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-2",
       "Artículo 2. Relaciones con la Administración General de"
+    ]
+  ],
+  "ilegible": [
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-18",
+      "Artículo 18. Canje del certificado de registro español "
     ]
   ]
 };

@@ -1815,5 +1815,73 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2011-3893": {
     "fechaAct": "20251219T130529Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-2616": {
+    "fechaAct": "20251219T130517Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-972": {
+    "fechaAct": "20251219T130506Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-696": {
+    "fechaAct": "20251219T130505Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-18915": {
+    "fechaAct": "20251219T123838Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-17976": {
+    "fechaAct": "20251219T123833Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-18068": {
+    "fechaAct": "20251219T123833Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-16869": {
+    "fechaAct": "20251219T123826Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-17037": {
+    "fechaAct": "20251219T123826Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-17043": {
+    "fechaAct": "20251219T123826Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-16133": {
+    "fechaAct": "20251219T123823Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-16134": {
+    "fechaAct": "20251219T123823Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-15785": {
+    "fechaAct": "20251219T123821Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-16023": {
+    "fechaAct": "20251219T123821Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-15167": {
+    "fechaAct": "20251219T123817Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-13994": {
+    "fechaAct": "20251219T123808Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-11821": {
+    "fechaAct": "20251219T123748Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2010-11727": {
+    "fechaAct": "20251219T123745Z",
+    "motivo": "sin fecha informada"
   }
 };

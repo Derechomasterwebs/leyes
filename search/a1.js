@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["a1"] = {
       "art-5-6",
       "Artículo 5. Características generales de los almacenes."
     ]
+  ],
+  "a10a": [
+    [
+      "BOE-A-2011-1013",
+      "title3",
+      "art-5",
+      "Artículo 5. Características de la receta médica oficial"
+    ]
   ]
 };

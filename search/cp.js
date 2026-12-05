@@ -330,5 +330,19 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "art-45",
       "Artículo 45. Índice de desulfuración."
     ]
+  ],
+  "cps": [
+    [
+      "BOE-A-2011-1013",
+      "title2",
+      "art-3",
+      "Artículo 3. Formatos y datos comunes de las recetas méd"
+    ],
+    [
+      "BOE-A-2011-1013",
+      "title6",
+      "art-15",
+      "Artículo 15. Actuaciones del farmacéutico de oficina de"
+    ]
   ]
 };

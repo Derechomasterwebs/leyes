@@ -59,6 +59,18 @@ window.BOE_SEARCH_SHARDS["mm"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-17038",
+      "title1",
+      "art-15",
+      "Artículo 15. Pago de las tasas."
     ]
   ],
   "mm2": [

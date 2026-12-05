@@ -975,6 +975,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-17",
       "Artículo 17. Otras obligaciones."
+    ],
+    [
+      "BOE-A-2010-20139",
+      "title3",
+      "art-21",
+      "Artículo 21. Ámbito."
     ]
   ],
   "kilovatio": [
@@ -1693,6 +1699,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title7",
       "art-105",
       "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
     ]
   ],
   "kilogramo": [
@@ -1965,6 +1983,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-89",
+      "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2010-18651",
+      "title4",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "kioto": [
@@ -2367,6 +2397,30 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de notificación y modelos electr"
+    ],
+    [
+      "BOE-A-2011-1644",
+      "title1",
+      "art-4",
+      "Articulo 4. Criterios para la acreditación de los verif"
+    ],
+    [
+      "BOE-A-2010-19703",
+      "title6",
+      "art-93",
+      "Artículo 93. Tasas en materia de Telecomunicaciones."
     ]
   ],
   "kilotoneladas": [
@@ -2375,6 +2429,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-20049",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y prohibiciones."
     ]
   ],
   "kiev": [
