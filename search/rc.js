@@ -465,6 +465,30 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title3",
       "art-14",
       "Artículo 14. Condiciones de referencia, límites de clas"
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de información y confidenciali"
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-4",
+      "Artículo 4. Validez de los RCE y URE a efectos de cumpl"
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-5",
+      "Artículo 5. Participación en el comercio internacional "
     ]
   ],
   "rcftovp": [

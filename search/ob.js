@@ -17053,6 +17053,42 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-4",
       "Artículo 4. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title5",
+      "art-37",
+      "Artículo 37. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title5",
+      "art-38",
+      "Artículo 38. Sanciones."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-64",
+      "Artículo 64. Criterios para la determinación del import"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title6",
+      "art-17",
+      "Artículo 17. Infracciones y sanciones en el ámbito del "
     ]
   ],
   "obstaculizacion": [
@@ -17265,6 +17301,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title11",
       "art-196",
       "Artículo 196. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title1",
+      "art-10",
+      "Artículo 10. Criterios de valoración sustantiva."
     ]
   ],
   "obstaculizar": [
@@ -17693,6 +17741,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-62",
       "Artículo 62. Procedimiento en la primera fase."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-57",
+      "Artículo 57. Instrucción y resolución en la primera fas"
     ]
   ],
   "obligacion": [
@@ -27511,6 +27565,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
       "Artículo segundo. Modificación del Real Decreto 225/200"
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimientos de renovación y cancelación "
     ]
   ],
   "obstaculos": [
@@ -28541,6 +28607,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-40",
+      "Artículo 40. Parte disciplinario."
     ]
   ],
   "obtenga": [
@@ -30237,6 +30309,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-16",
       "Artículo 16. Marcado e identificación de pilas, acumula"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-26",
+      "Artículo 26. Autorizaciones exigidas por otros organism"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title7",
+      "art-32",
+      "Artículo 32. Limitación de la actuación del oferente."
     ]
   ],
   "observados": [
@@ -30653,6 +30743,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-14",
       "Artículo 14. Inspección de las instalaciones fotovoltai"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "obrantes": [
@@ -40085,6 +40181,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los colegiados."
     ]
   ],
   "obsta": [
@@ -42873,6 +42975,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-16",
       "Artículo 16. Rectificación de errores."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de reparación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-17",
+      "Artículo 17. Garantías de control y seguimiento."
     ]
   ],
   "obren": [
@@ -44221,6 +44335,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-10",
       "Artículo 10. Libertad de pensamiento, de conciencia y d"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-21",
+      "Artículo 21. Investigación en personas incapaces de con"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-58",
+      "Artículo 58. Obtención de las muestras."
     ]
   ],
   "obligarse": [
@@ -45149,6 +45275,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-20",
+      "Artículo 20. Protección de las personas que no tengan c"
     ]
   ],
   "observaciones": [
@@ -46347,6 +46479,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios objetivos de otorgamiento de la s"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-4",
+      "Artículo 4. Participación de control."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "obtenerla": [
@@ -47541,6 +47685,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-5",
       "Artículo 5. Clasificación de la cartografía oficial."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-18",
+      "Artículo 18. Emisión de ruido de los vehículos de motor"
     ]
   ],
   "observara": [
@@ -49049,6 +49199,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-26",
       "Artículo 26. Evaluaciones y proceso selectivo para el a"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-16",
+      "Artículo 16. Anuncio de la oferta."
     ]
   ],
   "observen": [
@@ -49417,6 +49573,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-14",
       "Artículo 14. Sistemas, conjuntos y equipos para procedi"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title5",
+      "art-89",
+      "Artículo 89. Revisión de los planes hidrológicos de cue"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-49",
+      "Artículo 49. Iniciación del procedimiento."
     ]
   ],
   "obre": [
@@ -50025,6 +50193,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-24",
       "Artículo 24. Cooperación internacional de autoridades."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-40",
+      "Artículo 40. Facultades de inspección."
     ]
   ],
   "obstara": [
@@ -51653,6 +51827,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para evitar actos violentos, racist"
     ]
   ],
   "obstaculice": [
@@ -53311,6 +53491,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-23",
       "Artículo 23. Formatos de los documentos."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-5",
+      "Artículo 5. Valoración de las construcciones de los inm"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-9",
+      "Artículo 9. Coeficientes correctores del módulo de cost"
     ]
   ],
   "obliterados": [
@@ -53785,6 +53977,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-39-bis",
+      "Artículo 39 bis. Entrevistas."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-65",
+      "Artículo 65. Exención del pago de la multa."
     ]
   ],
   "obstaculicen": [
@@ -54197,6 +54407,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Revocación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-62",
+      "Artículo 62. Informe del Comité de Ética de la Investig"
     ]
   ],
   "obteniendo": [
@@ -54559,6 +54775,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-20",
       "Artículo 20. Acuerdos Voluntarios."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-33",
+      "Artículo 33. Participación en los servicios de ajuste d"
     ]
   ],
   "obedecieren": [
@@ -55309,6 +55531,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-19",
       "Artículo 19. Comunicación del inicio del procedimiento "
+    ],
+    [
+      "BOE-A-2007-11529",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento."
     ]
   ],
   "obstaculizado": [
@@ -56089,6 +56317,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title12",
       "art-433",
       "Artículo 433. Cancelación de garantías."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title3",
+      "art-11",
+      "Artículo 11. Excepciones a la oferta pública de exclusi"
     ]
   ],
   "obraran": [
@@ -56139,6 +56373,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-octavo-modificacion-del-codigo-de-comercio",
       "Artículo octavo. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-8",
+      "Artículo 8. Supuestos excluidos de la oferta obligatori"
     ]
   ],
   "objetivables": [
@@ -56481,6 +56721,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-36",
       "Artículo 36. Detenciones injustificadas e indemnización"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-39",
+      "Artículo 39. Deberes de colaboración e información."
     ]
   ],
   "obtienen": [
@@ -57053,6 +57299,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title5",
+      "art-28",
+      "Artículo 28. Métodos de cálculo del Ld, Le y Ln."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "obrante": [
@@ -57397,6 +57655,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-50",
       "Artículo 50. Presentación y tramitación de las solicitu"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones de los miembros del Consejo Rect"
     ]
   ],
   "objetivadas": [
@@ -57999,6 +58263,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-14",
       "Artículo 14. Interrupción y alteración del servicio."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title3",
+      "art-22",
+      "Artículo 22. Incumplimiento de las obligaciones de prev"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title3",
+      "art-24",
+      "Artículo 24. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-40",
+      "Artículo 40. Parte disciplinario."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-25",
+      "Artículo 25. Comprobaciones sobre el curso de la invest"
     ]
   ],
   "obtendria": [
@@ -58503,6 +58791,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title20",
       "art-439",
       "Artículo 439."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-17",
+      "Artículo 17. Presentación de la oferta."
     ]
   ],
   "obteniendolos": [
@@ -58659,6 +58953,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-22",
       "Artículo 22. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-67",
+      "Artículo 67. Multas coercitivas."
     ]
   ],
   "observadora": [
@@ -61033,6 +61333,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-13",
       "Artículo 13. . Facultades de inspección."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-40",
+      "Artículo 40. Facultades de inspección."
     ]
   ],
   "obligadamente": [
@@ -61217,6 +61523,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title11",
       "art-48",
       "Artículo 48. Procedimiento para la publicación de un es"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "obstruya": [
@@ -61915,6 +62227,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-67",
+      "Artículo 67. Multas coercitivas."
     ]
   ],
   "obstativas": [

@@ -349,6 +349,12 @@ window.BOE_SEARCH_SHARDS["ee"] = {
       "title1",
       "art-3",
       "Artículo 3. Lista positiva de materias básicas."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
     ]
   ],
   "eets": [

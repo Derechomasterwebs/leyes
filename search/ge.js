@@ -6073,6 +6073,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-5",
       "Artículo 5. Modificación de la disposición final primer"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-89",
+      "Artículo 89. Cooperación entre los sectores público y p"
     ]
   ],
   "gestores": [
@@ -9591,6 +9597,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-30",
       "Artículo 30. Servicios de información geográfica."
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title2",
+      "art-1",
+      "Artículo 1. Inventario de entes del sector público loca"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-33",
+      "Artículo 33. Fondo de compensación de daños medioambien"
+    ],
+    [
+      "BOE-A-2007-16340",
+      "title1",
+      "art-10",
+      "Artículo 10. Sistema de información de la acreditación."
+    ],
+    [
+      "BOE-A-2007-13179",
+      "title5",
+      "art-15",
+      "Artículo 15. Régimen Patrimonial."
     ]
   ],
   "genere": [
@@ -11379,6 +11409,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-36",
       "Artículo 36. Comisiones Especializadas."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-5",
+      "Artículo 5. Delimitación de los distintos tipos de área"
     ]
   ],
   "generar": [
@@ -18261,6 +18297,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-85",
+      "Artículo 85. Actividades investigadoras en los centros "
     ]
   ],
   "genitales": [
@@ -18721,6 +18763,66 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-49",
       "Artículo 49. Objeto y dotación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-6",
+      "Artículo 6. No discriminación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-9",
+      "Artículo 9. Límites de los análisis genéticos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-47",
+      "Artículo 47. Información previa a la realización de aná"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-48",
+      "Artículo 48. Consentimiento."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-49",
+      "Artículo 49. Derecho a la información y derecho a no se"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-54",
+      "Artículo 54. Cribado genético."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-55",
+      "Artículo 55. Consejo genético."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-56",
+      "Artículo 56. Requisitos de calidad."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones."
     ]
   ],
   "genetica": [
@@ -19413,6 +19515,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de datos."
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-5",
+      "Artículo 5. Laboratorios acreditados."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-9",
+      "Artículo 9. Límites de los análisis genéticos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-46",
+      "Artículo 46. Indicación de los análisis genéticos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-53",
+      "Artículo 53. Análisis genéticos en preembriones, embrio"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-58",
+      "Artículo 58. Obtención de las muestras."
     ]
   ],
   "genealogico": [
@@ -21311,6 +21455,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones del ámbito temporal de la gar"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para la inclusión de una instala"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-48",
+      "Artículo 48. Cumplimiento del rendimiento eléctrico equ"
     ]
   ],
   "generalista": [
@@ -21711,6 +21879,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-12",
       "Artículo 12. Uso de infraestructuras y servicios comune"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones de la Dirección General de Fondo"
     ]
   ],
   "gestionado": [
@@ -23023,6 +23197,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Modalidad y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-16",
+      "Artículo 16. Alcance y límites de las medidas."
     ]
   ],
   "geolocalizacion": [
@@ -28413,6 +28593,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-11",
       "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-14",
+      "Artículo 14. El Sistema Español de Bibliotecas."
     ]
   ],
   "generaus": [
@@ -32481,6 +32667,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Condiciones básicas de accesibilidad y util"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-9",
+      "Artículo 9. Libro de registro de actividades de seguido"
     ]
   ],
   "generalmente": [
@@ -34177,6 +34369,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-7",
       "Artículo 7. Propuesta de nivel de retribución de refere"
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-14",
+      "Artículo 14. Intercambio de información y sistema de in"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-90",
+      "Artículo 90. Financiación."
     ]
   ],
   "generico": [
@@ -34803,6 +35007,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "geotecnico": [
@@ -35709,6 +35919,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Generadores aerosoles."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas para la valoración de las centrales"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title6",
+      "art-48",
+      "Artículo 48. Recuperación de costes por parte de la Adm"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de los productores en régimen esp"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones de los productores en régimen"
     ]
   ],
   "gerencia": [
@@ -37905,6 +38145,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title2",
+      "art-3",
+      "Artículo 3. Promoción de la lectura."
     ]
   ],
   "gestacion": [
@@ -38611,6 +38857,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2007-13179",
+      "title3",
+      "art-11",
+      "Artículo 11. El Director."
     ]
   ],
   "geograficamente": [
@@ -38763,6 +39015,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-23",
       "Artículo 23. Nomenclátor Geográfico Nacional."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title6",
+      "art-92",
+      "Artículo 92. Declaración de situación excepcional por s"
     ]
   ],
   "genital": [
@@ -38867,6 +39131,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2007-19879",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 6/198"
     ]
   ],
   "genocidio": [
@@ -38935,6 +39205,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-19879",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 6/198"
     ]
   ],
   "generalidad": [
@@ -40037,6 +40313,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-85",
+      "Artículo 85. Actividades investigadoras en los centros "
     ]
   ],
   "generaria": [
@@ -40975,6 +41257,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Permiso de investigación."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "geomagnetismo": [
@@ -41149,6 +41437,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-36",
       "Artículo 36. Comisiones Especializadas."
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de Referencia Geodésico."
     ]
   ],
   "geoespacial": [
@@ -41529,6 +41829,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "geologicos": [
@@ -41849,6 +42155,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-20",
       "Artículo 20. Diversificación Económica."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "geologico": [
@@ -42301,6 +42619,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-32",
       "Artículo 32. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-71",
+      "Artículo 71. Disposiciones generales."
     ]
   ],
   "generaran": [
@@ -44297,6 +44621,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Fomento de la contratación a plazo mediante"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-33",
+      "Artículo 33. Participación en los servicios de ajuste d"
     ]
   ],
   "gestionable": [
@@ -44473,6 +44803,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos relativos a la donación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-48",
+      "Artículo 48. Consentimiento."
     ]
   ],
   "generalistas": [
@@ -44809,6 +45151,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-27",
       "Artículo 27. Contenido de la Infraestructura Nacional d"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "ged": [
@@ -45007,6 +45355,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-21",
       "Artículo 21. No discriminación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-6",
+      "Artículo 6. No discriminación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-9",
+      "Artículo 9. Límites de los análisis genéticos."
     ]
   ],
   "gerontologica": [
@@ -45135,6 +45501,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 661/2007, de "
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-39",
+      "Artículo 39. Tarifas para instalaciones de la categoría"
     ]
   ],
   "geoquimicos": [
@@ -45759,6 +46137,132 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento de evaluación de laboratorios"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y garantías de la investigación "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-4",
+      "Artículo 4. Consentimiento informado y derecho a la inf"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-9",
+      "Artículo 9. Límites de los análisis genéticos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-15",
+      "Artículo 15. Información a los sujetos participantes en"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-44",
+      "Artículo 44. Objeto."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-45",
+      "Artículo 45. Principios rectores específicos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-46",
+      "Artículo 46. Indicación de los análisis genéticos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-47",
+      "Artículo 47. Información previa a la realización de aná"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-48",
+      "Artículo 48. Consentimiento."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-49",
+      "Artículo 49. Derecho a la información y derecho a no se"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-50",
+      "Artículo 50. Acceso a los datos genéticos por personal "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-51",
+      "Artículo 51. Deber de confidencialidad y derecho a la p"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-52",
+      "Artículo 52. Conservación de los datos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-53",
+      "Artículo 53. Análisis genéticos en preembriones, embrio"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-54",
+      "Artículo 54. Cribado genético."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-56",
+      "Artículo 56. Requisitos de calidad."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-57",
+      "Artículo 57. Acreditación de centros de análisis genéti"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-59",
+      "Artículo 59. Información previa a la utilización de la "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-72",
+      "Artículo 72. Disposiciones generales."
     ]
   ],
   "geoespaciales": [
@@ -46361,6 +46865,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de Referencia Geodésico."
     ]
   ],
   "georreferenciado": [
@@ -47119,6 +47629,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Contenido de la descripción."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-9",
+      "Artículo 9. Límites de los análisis genéticos."
     ]
   ],
   "gesiton": [
@@ -47711,6 +48227,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-88",
       "Artículo 88. Documentos a aportar con el proyecto básic"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-24-bis",
+      "Artículo 24 bis. Estructura informática del registro de"
     ]
   ],
   "germinales": [
@@ -47845,6 +48373,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-27",
+      "Artículo 27. Criterios modificativos de la responsabili"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones muy graves."
     ]
   ],
   "gel": [
@@ -48513,6 +49065,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-20",
       "Artículo 20. Centros Nacionales de Referencia."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones."
     ]
   ],
   "genealogia": [
@@ -49267,6 +49825,38 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-32",
       "Artículo 32. Composición del Pleno."
+    ]
+  ],
+  "georreferenciales": [
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-13",
+      "Artículo 13. Información al público."
+    ]
+  ],
+  "geocodificado": [
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-5",
+      "Artículo 5. Delimitación de los distintos tipos de área"
+    ]
+  ],
+  "geoestructural": [
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
+    ]
+  ],
+  "genico": [
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

@@ -13817,6 +13817,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-57",
       "Artículo 57. Interrupción de las pruebas."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-15",
+      "Artículo 15. Suspensión del encuentro o prueba y desalo"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-81",
+      "Artículo 81. Estructura formal del plan hidrológico de "
     ]
   ],
   "notificado": [
@@ -18443,6 +18455,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo tercero. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-17",
+      "Artículo 17. Presentación de la oferta."
     ]
   ],
   "notificacion": [
@@ -24385,6 +24403,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-8",
       "Artículo 8. Obligaciones del coordinador de seguridad."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-40",
+      "Artículo 40. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-49",
+      "Artículo 49. Iniciación del procedimiento."
     ]
   ],
   "notaria": [
@@ -27775,6 +27811,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-17",
+      "Artículo 17. Cumplimiento de los objetivos de calidad a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-19",
+      "Artículo 19. Emisión de ruido de los vehículos de motor"
     ]
   ],
   "noche": [
@@ -28125,6 +28173,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Segunda noche local."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-17",
+      "Artículo 17. Cumplimiento de los objetivos de calidad a"
     ]
   ],
   "normalmente": [
@@ -30813,6 +30867,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-6",
+      "Artículo 6. Trámites posteriores a la admisión del cole"
     ]
   ],
   "notifique": [
@@ -43705,6 +43765,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-12",
       "Artículo 12. Independencia y autonomía."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title7",
+      "art-80",
+      "Artículo 80. Duración del mandato y ejercicio del cargo"
     ]
   ],
   "notificandose": [
@@ -44813,6 +44879,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-3",
       "Artículo 3. Tensiones nominales. Categorías de las líne"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-3",
+      "Artículo 3. Potencia de las instalaciones."
     ]
   ],
   "notificados": [
@@ -48171,6 +48243,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Jubilación."
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
     ]
   ],
   "nonies": [
@@ -49921,6 +49999,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-45",
       "Artículo 45. Comisión consultiva."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-17",
+      "Artículo 17. Del Comité Asesor."
     ]
   ],
   "noticias": [
@@ -51325,6 +51409,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-46",
       "Artículo 46. Lista de personalidades independientes."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión de Evaluación del Deporte de Alto "
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-8",
+      "Artículo 8. Composición de la Subcomisión de Protección"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición de la Subcomisión contra el Do"
     ]
   ],
   "nombrarlos": [
@@ -52133,6 +52235,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-47",
       "Artículo 47. Tramitación de las solicitudes de exención"
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de la inscripción."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title5",
+      "art-38",
+      "Artículo 38. Concurrencia de procedimientos penales, ad"
     ]
   ],
   "nomenclator": [
@@ -52725,6 +52839,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Incapacidad temporal."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title6",
+      "art-45",
+      "Artículo 45. Resolución."
     ]
   ],
   "notificarla": [
@@ -53413,6 +53533,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-6",
       "Artículo 6. Coordinación."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title5",
+      "art-29",
+      "Artículo 29. Métodos de evaluación de los efectos nociv"
     ]
   ],
   "notifica": [
@@ -54083,6 +54215,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-69",
       "Artículo 69. Presentación de compromisos en primera y e"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-55",
+      "Artículo 55. Notificación de concentración económica."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-57",
+      "Artículo 57. Instrucción y resolución en la primera fas"
     ]
   ],
   "noalcanzara": [
@@ -54677,6 +54821,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-38",
       "Artículo 38. Publicidad y promoción de los productos."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-61",
+      "Artículo 61. Reducción de plazos."
     ]
   ],
   "nobiliarios": [
@@ -56117,6 +56267,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Garantías sanitarias de los productos."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-8",
+      "Artículo 8. Actuación ante situaciones de contaminación"
     ]
   ],
   "nociva": [
@@ -56753,6 +56915,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-39-ter",
+      "Artículo 39 ter. Justificación de las exenciones al log"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-8",
+      "Artículo 8. Número internacional de libros y publicacio"
     ]
   ],
   "notificarselo": [
@@ -57127,6 +57301,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-2",
       "Artículo 2. Emblema."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención de la contaminación."
     ]
   ],
   "noroeste": [
@@ -57427,6 +57607,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-29",
       "Artículo 29. Infraestructura de Datos Espaciales de Esp"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-25-bis",
+      "Artículo 25 bis. Sistema de información de los registro"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-42",
+      "Artículo 42. El Banco Nacional de Líneas Celulares."
     ]
   ],
   "notificare": [
@@ -58807,6 +58999,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-47",
       "Artículo 47. Cambios en las notificaciones."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-37",
+      "Artículo 37. Supuestos de ampliación de los plazos y su"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-57",
+      "Artículo 57. Instrucción y resolución en la primera fas"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-58",
+      "Artículo 58. Instrucción y resolución en la segunda fas"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-59",
+      "Artículo 59. Presentación de compromisos."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-60",
+      "Artículo 60. Intervención del Consejo de Ministros."
     ]
   ],
   "noah": [

@@ -12291,6 +12291,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones muy graves."
     ]
   ],
   "tiempos": [
@@ -13555,6 +13561,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-8",
       "Artículo 8. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones."
     ]
   ],
   "titulados": [
@@ -15261,6 +15279,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-17",
       "Artículo 17. Principios inspiradores del procedimiento."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-38",
+      "Artículo 38. Principios inspiradores del procedimiento."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-37",
+      "Artículo 37. Principios disciplinarios básicos."
     ]
   ],
   "tipificar": [
@@ -15873,6 +15903,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-43",
       "Artículo 43. Modificación de la Ley 13/1998, de 4 de ma"
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title5",
+      "art-15",
+      "Artículo 15. Ajuste por los Impuestos Especiales de Fab"
     ]
   ],
   "tiendas": [
@@ -16907,6 +16943,84 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-35",
       "Artículo 35. Análisis de riesgos medioambientales secto"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de construcciones en los bienes inmue"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-12",
+      "Artículo 12. Coeficiente corrector del módulo de coste "
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-14",
+      "Artículo 14. Coeficiente corrector del módulo de coste "
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-16",
+      "Artículo 16. Coeficiente corrector del módulo de coste "
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-19",
+      "Artículo 19. Coeficiente corrector del módulo de coste "
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas para la valoración de aeropuertos."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-22",
+      "Artículo 22. Coeficiente corrector del módulo de coste "
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-24",
+      "Artículo 24. Coeficiente corrector del módulo de coste "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-6",
+      "Artículo 6. Ecorregiones y tipos de masas de agua super"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de referencia de los tipos de m"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios para la estimación de las demand"
     ]
   ],
   "tipologia": [
@@ -18109,6 +18223,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1988, de 29 de ju"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tipicos": [
@@ -19475,6 +19595,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
     ]
   ],
   "timbrados": [
@@ -20523,6 +20649,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-25",
       "Artículo 25. Agua."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas para la valoración de las centrales"
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-47",
+      "Artículo 47. Medidas para fomentar un uso eficiente y s"
     ]
   ],
   "tirada": [
@@ -21633,6 +21777,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-198",
       "Artículo 198. Sanciones."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-39",
+      "Artículo 39. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-29",
+      "Artículo 29. Registro de sanciones."
     ]
   ],
   "tie": [
@@ -21679,6 +21853,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-58",
       "Artículo 58. Colaboración con las administraciones públ"
+    ],
+    [
+      "BOE-A-2007-19879",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 6/198"
     ]
   ],
   "titulizadas": [
@@ -22891,6 +23071,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-20",
       "Artículo 20. Documentación, puesta en servicio y manten"
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title1",
+      "art-2",
+      "Artículo 2. Períodos y actividades computables para la "
     ]
   ],
   "ticket": [
@@ -23261,6 +23447,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipificación de las reformas."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "titularidades": [
@@ -25543,6 +25735,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-12",
       "Artículo 12. Catalogación de artículos pirotécnicos."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tintos": [
@@ -25679,6 +25877,14 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas generales de protección."
+    ]
+  ],
+  "tipo1": [
+    [
+      "BOE-A-2007-18397",
+      "title5",
+      "art-30",
+      "Artículo 30. Instrumentos de medida."
     ]
   ]
 };

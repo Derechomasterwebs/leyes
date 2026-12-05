@@ -6417,6 +6417,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-14",
       "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión de Evaluación del Deporte de Alto "
     ]
   ],
   "elaborando": [
@@ -6749,6 +6755,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-43",
       "Artículo 43. Declaraciones de inaplicabilidad."
+    ],
+    [
+      "BOE-A-2007-13588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de empleo con apoyo."
     ]
   ],
   "elaboracion": [
@@ -19579,6 +19591,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-8",
       "Artículo 8. El Plan Cartográfico Nacional."
+    ],
+    [
+      "BOE-A-2007-9691",
+      "title3",
+      "art-10",
+      "Artículo 10. Informes."
     ]
   ],
   "elaborada": [
@@ -25689,6 +25707,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-36",
       "Artículo 36. Cálculo de la garantía financiera mediante"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title6",
+      "art-33",
+      "Artículo 33. Delimitación del ámbito territorial y cont"
     ]
   ],
   "elegir": [
@@ -27067,6 +27091,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-20",
       "Artículo 20. Acuerdos Voluntarios."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "elegiran": [
@@ -27507,6 +27537,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-10",
       "Artículo 10. De las comisiones técnicas de cooperación."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-21",
+      "Artículo 21. Elección y duración de los miembros del Co"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-17",
+      "Artículo 17. Del Comité Asesor."
     ]
   ],
   "electorales": [
@@ -28789,6 +28831,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-20",
       "Artículo 20. Documentación, puesta en servicio y manten"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-19",
+      "Artículo 19. Sistemas de explotación."
     ]
   ],
   "electoral": [
@@ -32921,6 +32969,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Votación."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-21",
+      "Artículo 21. Elección y duración de los miembros del Co"
     ]
   ],
   "elige": [
@@ -33019,6 +33073,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "electos": [
@@ -33699,6 +33759,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-25",
       "Artículo 25. Constitución del Consejo."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-22",
+      "Artículo 22. Finalización del mandato del Consejo y de "
     ]
   ],
   "electronicamente": [
@@ -34909,6 +34975,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title15",
       "art-504",
       "Artículo 504. Régimen de exclusión del derecho de suscr"
+    ],
+    [
+      "BOE-A-2007-19248",
+      "title1",
+      "art-4",
+      "Artículo 4. Secretariado Permanente."
     ]
   ],
   "eluda": [
@@ -36883,6 +36955,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-24",
       "Artículo 24. Proclamación de electos y acta de proclama"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-19",
+      "Artículo 19. Definición y composición."
     ]
   ],
   "els": [
@@ -38741,6 +38819,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-31",
+      "Artículo 31 Requisitos de utilización."
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-5",
+      "Artículo 5. Funcionamiento del Patronato."
     ]
   ],
   "eleven": [
@@ -40085,6 +40181,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2007-19248",
+      "title1",
+      "art-6",
+      "Artículo 6. Relación con otras Comisiones Calificadoras"
+    ],
+    [
+      "BOE-A-2007-16340",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisiones técnicas y grupos de trabajo."
     ]
   ],
   "elevado": [
@@ -41363,6 +41471,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-11",
       "Artículo 11. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-42",
+      "Artículo 42. Derecho de defensa."
     ]
   ],
   "electivos": [
@@ -41761,6 +41875,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones y competencias del Consejo Gener"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos para obtener la condición de be"
     ]
   ],
   "elaborarlo": [
@@ -45315,6 +45435,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Jubilación."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title2",
+      "art-5",
+      "Artículo 5. Formatos disponibles para la reutilización."
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-6",
+      "Artículo 6. El Embajador Extraordinario y Plenipotencia"
     ]
   ],
   "elevando": [
@@ -45563,6 +45701,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-62",
       "Artículo 62. Procedimiento en la primera fase."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title9",
+      "art-42",
+      "Artículo 42. Condiciones de la oferta competidora."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title9",
+      "art-45",
+      "Artículo 45. Desistimiento y modificación de las oferta"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-8",
+      "Artículo 8. Subcomisión Técnica de Seguimiento."
     ]
   ],
   "electas": [
@@ -48269,6 +48425,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-20",
       "Artículo 20. Finalidad de la reparación."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title7",
+      "art-31",
+      "Artículo 31. Modificación de las características de la "
     ]
   ],
   "eliminando": [
@@ -48481,6 +48643,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
       "Artículo primero. Modificación de la Ley 13/1985, de 25"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "elegibilidad": [
@@ -49879,6 +50047,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-10",
       "Artículo 10. Sede."
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-4",
+      "Artículo 4. El Pleno."
     ]
   ],
   "elaborador": [
@@ -50497,6 +50671,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-7",
       "Artículo 7. El Pleno."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title6",
+      "art-36",
+      "Artículo 36. Régimen de recursos en relación con actos "
     ]
   ],
   "elevarla": [
@@ -50547,6 +50727,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-83-quater",
+      "Artículo 83 quater. Elaboración y aprobación de los pla"
     ]
   ],
   "elevarlas": [
@@ -50897,6 +51083,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-40",
+      "Artículo 40. Facultades de inspección."
     ]
   ],
   "eliminado": [
@@ -51317,6 +51509,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title19",
       "art-5-15",
       "Artículo 5. Módulos para la evaluación de la conformida"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-3",
+      "Artículo 3. Potencia de las instalaciones."
     ]
   ],
   "electromagnetica": [
@@ -51675,6 +51873,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title4",
+      "art-24",
+      "Artículo 24. Incumplimiento del equilibrio financiero p"
     ]
   ],
   "electrodomesticos": [
@@ -52603,6 +52807,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de Referencia Geodésico."
     ]
   ],
   "electrointensivo": [
@@ -54672,6 +54882,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
     ],
     [
       "BOE-A-2016-7303",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10867",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

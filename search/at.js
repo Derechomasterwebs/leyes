@@ -2227,6 +2227,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-23",
+      "Artículo 23. Normas para la valoración de puertos comer"
     ]
   ],
   "atribuido": [
@@ -8335,6 +8341,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-12",
       "Artículo 12. Criterios de graduación de sanciones."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-19",
+      "Artículo 19. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-64",
+      "Artículo 64. Criterios para la determinación del import"
     ]
   ],
   "atender": [
@@ -10867,6 +10885,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-25",
       "Artículo 25. El punto de información."
+    ],
+    [
+      "BOE-A-2007-13588",
+      "title1",
+      "art-7",
+      "Artículo 7. Preparadores laborales."
+    ],
+    [
+      "BOE-A-2007-13588",
+      "title1",
+      "art-8",
+      "Artículo 8. Subvenciones y cuantía de las mismas."
     ]
   ],
   "atienden": [
@@ -13125,6 +13155,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-26",
       "Artículo 26. La oficina de recepción de denuncias."
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "atenuar": [
@@ -14621,6 +14663,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-24",
       "Artículo 24. Proclamación de electos y acta de proclama"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-5",
+      "Artículo 5. Cómputo de los derechos de voto."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title9",
+      "art-43",
+      "Artículo 43. Declaraciones de aceptación de las ofertas"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "atribuira": [
@@ -15175,6 +15235,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-20",
       "Artículo 20. Sistema de registro."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-6",
+      "Artículo 6. Designación de consejeros."
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title1",
+      "art-5",
+      "Artículo 5. Creación y supresión de los Distritos Marít"
     ]
   ],
   "atribuyen": [
@@ -22327,6 +22399,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
       "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title5",
+      "art-35",
+      "Artículo 35. Gestión financiera de los Incentivos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-37",
+      "Artículo 37. Objetivos medioambientales menos rigurosos"
     ]
   ],
   "atribuibles": [
@@ -22847,6 +22931,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-34",
       "Artículo 34. Propuesta de resolución e informe."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-64",
+      "Artículo 64. Criterios para la determinación del import"
     ]
   ],
   "atribuible": [
@@ -23455,6 +23545,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-93",
       "Artículo 93. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-23",
+      "Artículo 23. Instalaciones híbridas."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-46",
+      "Artículo 46. Instalaciones de co-combustión de biomasa "
     ]
   ],
   "atribuyera": [
@@ -24889,6 +24997,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-27",
       "Artículo 27. Información a intercambiar entre las admin"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención de la contaminación."
     ]
   ],
   "athos": [
@@ -25121,6 +25235,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-6",
       "Artículo 6. Regiones, subregiones y demarcaciones marin"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-6",
+      "Artículo 6. Ecorregiones y tipos de masas de agua super"
     ]
   ],
   "atomica": [
@@ -25189,6 +25309,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-79",
       "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "aterrizar": [
@@ -26049,6 +26175,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-15",
       "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-24",
+      "Artículo 24. Procedimiento especial de elecciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-14",
+      "Artículo 14. Coordinación de Seguridad."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-10",
+      "Artículo 10. Promoción y calidad de la investigación bi"
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-7",
+      "Artículo 7. Normativa de funcionamiento del Patronato."
     ]
   ],
   "atribuyese": [
@@ -27119,6 +27269,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-38",
+      "Artículo 38. Reglas de distribución y prorrateo."
     ]
   ],
   "atribuyendoles": [
@@ -27383,6 +27539,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para evitar actos violentos, racist"
     ]
   ],
   "atendran": [
@@ -27805,6 +27979,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-15",
       "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-85",
+      "Artículo 85. Actividades investigadoras en los centros "
     ]
   ],
   "atenuando": [
@@ -28105,6 +28285,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-10",
+      "Artículo 10. Exclusiones al precio fijo."
     ]
   ],
   "atlantica": [
@@ -29393,6 +29579,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "atane": [
@@ -30185,6 +30383,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-15",
       "Artículo 15. Modificación del Real Decreto Legislativo "
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ],
   "atarjeas": [
@@ -31593,6 +31797,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-9",
       "Artículo 9. Condiciones aplicables a la producción de c"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-37",
+      "Artículo 37. Reglas específicas para la graduación de l"
     ]
   ],
   "atenderlas": [
@@ -32695,6 +32905,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-79",
       "Artículo 79. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas para la valoración de aeropuertos."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-22",
+      "Artículo 22. Coeficiente corrector del módulo de coste "
     ]
   ],
   "atacar": [
@@ -33033,6 +33255,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-132",
       "Artículo 132. Régimen de prestación."
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones del Capitán Marítimo."
     ]
   ],
   "atracaderos": [
@@ -34945,6 +35173,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-45",
       "Artículo 45. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2007-13584",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-recomp",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "atractivos": [
@@ -37695,6 +37929,14 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas generales de protección."
+    ]
+  ],
+  "atajar": [
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-13",
+      "Artículo 13. Información al público."
     ]
   ]
 };

@@ -2453,6 +2453,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas para la valoración de presas, salto"
     ]
   ],
   "afectos": [
@@ -15767,6 +15773,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-41",
       "Artículo 41. Beneficiarias."
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
     ]
   ],
   "afirmativo": [
@@ -16853,6 +16865,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-13",
+      "Artículo 13. Inclusión en la Seguridad Social."
     ]
   ],
   "afectarles": [
@@ -17539,6 +17557,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "afectaran": [
@@ -18147,6 +18171,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-8",
       "Artículo 8. Deducciones sobre los medicamentos dispensa"
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-3",
+      "Artículo 3. Vehículos con dispositivo de limitación de "
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-44",
+      "Artículo 44. Actualización y revisión de tarifas, prima"
     ]
   ],
   "afectiva": [
@@ -19831,6 +19867,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "afirmada": [
@@ -20485,6 +20527,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios para la concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-49-ter",
+      "Artículo 49 ter. Medidas para garantizar las condicione"
     ]
   ],
   "afirmativos": [
@@ -21029,6 +21083,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-8",
+      "Artículo 8. Autorización de medidas de control y vigila"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas especiales en competiciones o encu"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-13",
+      "Artículo 13. Habilitación a la imposición de nuevas obl"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-15",
+      "Artículo 15. Suspensión del encuentro o prueba y desalo"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-21",
+      "Artículo 21. Infracciones de las personas organizadoras"
     ]
   ],
   "aficiones": [
@@ -21109,6 +21193,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title10",
       "art-88",
       "Artículo 88. Modalidades y reglas de concesión."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-10",
+      "Artículo 10. Declaraciones de alto riesgo de los aconte"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de fomento de la convivencia y la "
     ]
   ],
   "aficionadas": [
@@ -21311,6 +21407,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-7",
       "Artículo 7. El Pleno."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-9",
+      "Artículo 9. Libro de registro de actividades de seguido"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-21",
+      "Artículo 21. Infracciones de las personas organizadoras"
     ]
   ],
   "aficion": [
@@ -22593,6 +22707,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-49",
       "Artículo 49. Situación protegida."
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title4",
+      "art-25",
+      "Artículo 25. Autorización de operaciones de endeudamien"
     ]
   ],
   "afirmativas": [
@@ -23225,6 +23345,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2007-17490",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "afianzar": [
@@ -25761,6 +25893,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-27",
       "Artículo 27. Contenido de la Infraestructura Nacional d"
+    ]
+  ],
+  "afloramientos": [
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ]
 };

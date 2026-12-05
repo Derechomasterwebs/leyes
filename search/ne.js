@@ -5273,6 +5273,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-30",
       "Artículo 30. Servicios de información geográfica."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para evitar actos violentos, racist"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "necesario": [
@@ -11845,6 +11857,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen especial de las embarcaciones de re"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-5",
+      "Artículo 5. Matrícula de los buques y embarcaciones."
     ]
   ],
   "negociaciones": [
@@ -12687,6 +12705,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-25",
       "Artículo 25. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title6",
+      "art-46",
+      "Artículo 46. Terminación convencional."
+    ],
+    [
+      "BOE-A-2007-17490",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-37",
+      "Artículo 37. Supuestos de ampliación de los plazos y su"
     ]
   ],
   "necrofaga": [
@@ -14147,6 +14183,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-55",
+      "Artículo 55. Medidas complementarias."
     ]
   ],
   "negociadora": [
@@ -17295,6 +17337,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito y obligatoriedad del Plan."
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title4",
+      "art-14",
+      "Artículo 14. Habilitación del Libro de Subcontratación."
     ]
   ],
   "negociar": [
@@ -20039,6 +20087,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-12",
       "Artículo 12. Recursos económicos."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "negociarse": [
@@ -21797,6 +21857,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-9",
       "Articulo 9. Especialidades en la contratación a realiza"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title3",
+      "art-10",
+      "Artículo 10. Oferta por exclusión."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title6",
+      "art-29",
+      "Artículo 29. Régimen opcional de neutralización de otra"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-22",
+      "Artículo 22. Plazo de mantenimiento de las tarifas y pr"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-24",
+      "Artículo 24. Mecanismos de retribución de la energía el"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-27",
+      "Artículo 27. Prima."
     ]
   ],
   "negociaran": [
@@ -23567,6 +23663,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title15",
       "art-540",
       "Artículo 540. Informe anual de gobierno corporativo."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantías de la oferta."
     ]
   ],
   "neta": [
@@ -25221,6 +25323,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-23",
       "Artículo 23. Infraestructuras, equipamientos y servicio"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-58",
+      "Artículo 58. Obtención de las muestras."
     ]
   ],
   "netos": [
@@ -27597,6 +27705,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-18",
+      "Artículo 18. Compensaciones por daños y su aseguramient"
     ]
   ],
   "negativas": [
@@ -28457,6 +28577,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-8",
+      "Artículo 8. Masas de agua artificiales y muy modificada"
     ]
   ],
   "negare": [
@@ -28997,6 +29123,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-16",
       "Artículo 16. Documentación técnica a aportar por el ges"
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title4",
+      "art-23",
+      "Artículo 23. Comunicación de los planes económico-finan"
     ]
   ],
   "negar": [
@@ -29515,6 +29647,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title15",
       "art-527",
       "Artículo 527. Cláusulas limitativas del derecho de voto"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title6",
+      "art-29",
+      "Artículo 29. Régimen opcional de neutralización de otra"
     ]
   ],
   "nes": [
@@ -29871,6 +30009,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-103",
       "Artículo 103. Tipos impositivos de los Impuestos Especi"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "negando": [
@@ -29923,6 +30067,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-25-bis",
       "Artículo 25 bis. Obligaciones de información periódica "
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title6",
+      "art-29",
+      "Artículo 29. Régimen opcional de neutralización de otra"
     ]
   ],
   "negacion": [

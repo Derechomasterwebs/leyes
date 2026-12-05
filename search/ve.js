@@ -22759,6 +22759,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "ventura": [
@@ -24709,6 +24715,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "venian": [
@@ -35533,6 +35545,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "veintiseis": [
@@ -36429,6 +36447,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "ventilacion": [
@@ -37085,6 +37109,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas para la valoración de las centrales"
     ]
   ],
   "vecinales": [
@@ -37945,6 +37975,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Intervención de las Entidades Públicas."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-40",
+      "Artículo 40. Facultades de inspección."
     ]
   ],
   "vela": [
@@ -38589,6 +38625,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-15",
       "Artículo 15. Disposiciones especiales para las pruebas "
+    ],
+    [
+      "BOE-A-2007-11589",
+      "title2",
+      "art-4",
+      "Artículo 4. Del Presidente."
     ]
   ],
   "version": [
@@ -42991,6 +43033,42 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-2",
       "Artículo 2. Conductas excluidas del concepto de menor i"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title3",
+      "art-10",
+      "Artículo 10. Naturaleza y Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de los productores en régimen esp"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-24",
+      "Artículo 24. Mecanismos de retribución de la energía el"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-29",
+      "Artículo 29. Régimen de energía reactiva."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-31",
+      "Artículo 31. Participación en el mercado."
     ]
   ],
   "verdadera": [
@@ -45155,6 +45233,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
     ]
   ],
   "vendedores": [
@@ -45571,6 +45655,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-21",
       "Artículo 21. Obligaciones de los usuarios finales y pos"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title10",
+      "art-48",
+      "Artículo 48. Procedimiento para las compraventas forzos"
     ]
   ],
   "ventajosa": [
@@ -47683,6 +47773,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-10",
       "Artículo 10. Información."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vertical": [
@@ -48333,6 +48429,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-20",
       "Artículo 20. Diversificación Económica."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-85",
+      "Artículo 85. Actividades investigadoras en los centros "
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-56",
+      "Artículo 56. Formulario abreviado de notificación."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "verbalmente": [
@@ -48791,6 +48905,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-50",
       "Artículo 50. Presentación y tramitación de las solicitu"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-48",
+      "Artículo 48. Consentimiento."
     ]
   ],
   "vencida": [
@@ -50311,6 +50431,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Acceso al uso compasivo de medicamentos en "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-29",
+      "Artículo 29. Registro de sanciones."
     ]
   ],
   "venia": [
@@ -50889,6 +51015,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-13",
+      "Artículo 13. Suspensión de empleo."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "velarse": [
@@ -51607,6 +51745,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-20",
       "Artículo 20. Documentación, puesta en servicio y manten"
+    ],
+    [
+      "BOE-A-2007-13179",
+      "title3",
+      "art-5",
+      "Artículo 5. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2007-9691",
+      "title2",
+      "art-6",
+      "Artículo 6. Método de cálculo alternativo."
     ]
   ],
   "ventajosas": [
@@ -53281,6 +53431,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Jubilación."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title5",
+      "art-32",
+      "Artículo 32. Recursos económicos del Consejo General."
     ]
   ],
   "vencidas": [
@@ -58083,6 +58239,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas extraordinarias para la dinamizaci"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-26",
+      "Artículo 26. Discriminación horaria."
     ]
   ],
   "versan": [
@@ -59025,6 +59187,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "veintinueve": [
@@ -59771,6 +59939,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "veintiocho": [
@@ -60577,6 +60751,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-6",
       "Artículo 6. Descanso adicional por efecto de las difere"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "verosimilitud": [
@@ -62153,6 +62333,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-42",
       "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title3",
+      "art-26",
+      "Artículo 26. Concesión de incentivos regionales."
     ]
   ],
   "venza": [
@@ -63605,6 +63791,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-10",
       "Artículo 10. Delimitación y calificación de zonas rural"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-83",
+      "Artículo 83. Fomento de la actividad investigadora del "
     ]
   ],
   "velando": [
@@ -64465,6 +64657,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Intervención de las Entidades Públicas."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los colegiados."
     ]
   ],
   "verdadero": [
@@ -65451,6 +65649,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de los productores en régimen esp"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-22",
+      "Artículo 22. Plazo de mantenimiento de las tarifas y pr"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-27",
+      "Artículo 27. Prima."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-45",
+      "Artículo 45. Instalaciones con potencia superior a 50 M"
     ]
   ],
   "venderse": [
@@ -66025,6 +66253,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-5",
       "Artículo 5. Clasificación de la cartografía oficial."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "verter": [
@@ -66171,6 +66411,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vestirse": [
@@ -67553,6 +67799,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-15",
+      "Artículo 15. Pérdida de la condición de deportista de a"
     ]
   ],
   "venciera": [
@@ -68035,6 +68287,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-33",
+      "Artículo 33. Participación en los servicios de ajuste d"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-43",
+      "Artículo 43. Tarifas y primas para las instalaciones hí"
     ]
   ],
   "vende": [
@@ -68175,6 +68445,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ventanillas": [
@@ -68413,6 +68689,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-57",
       "Artículo 57. Formulario abreviado de notificación."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ventanas": [
@@ -69059,6 +69341,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-13",
       "Artículo 13. Actuaciones de restauración forestal y med"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "vertedero": [
@@ -71013,6 +71301,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-2",
       "Artículo 2. Conductas excluidas del concepto de menor i"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-23",
+      "Artículo 23. Normas para la valoración de puertos comer"
     ]
   ],
   "venideras": [
@@ -71219,6 +71513,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Resoluciones y recursos."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "veto": [
@@ -71431,6 +71731,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-19",
       "Artículo 19. El Consejo Superior Geográfico."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "vendidas": [
@@ -71619,6 +71925,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Publicidad de la calificación de las pelícu"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para evitar actos violentos, racist"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "venteada": [
@@ -72625,6 +72943,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-57",
       "Artículo 57. Prohibición de la eliminación de residuos."
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-5",
+      "Artículo 5. Laboratorios acreditados."
     ]
   ],
   "versa": [
@@ -72953,6 +73277,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-21",
       "Artículo 21. Organización de la información sobre Delim"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-5",
+      "Artículo 5. Delimitación de los distintos tipos de área"
     ]
   ],
   "veinteava": [
@@ -74267,6 +74597,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-61",
       "Artículo 61. Competencias específicas de los Colegios O"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones muy graves."
     ]
   ],
   "velamen": [
@@ -74955,6 +75291,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vector": [
@@ -75547,6 +75895,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vendedoras": [
@@ -77051,6 +77405,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-20",
       "Artículo 20. Anverso y reverso de las entradas."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de acceso al recinto."
     ]
   ],
   "venenosas": [
@@ -77665,6 +78031,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-56",
       "Artículo 56. Forma y contenido de la notificación."
+    ]
+  ],
+  "vertebradores": [
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-83",
+      "Artículo 83. Fomento de la actividad investigadora del "
     ]
   ]
 };

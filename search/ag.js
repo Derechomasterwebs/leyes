@@ -2983,6 +2983,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-11",
       "Artículo 11. Publicación y reclamaciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-37",
+      "Artículo 37. Reglas específicas para la graduación de l"
     ]
   ],
   "agrupar": [
@@ -3297,6 +3303,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-18",
       "Artículo 18. Tratamiento de Restos Humanos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-5",
+      "Artículo 5. Identificación y delimitación de masas de a"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "agente": [
@@ -6089,6 +6107,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-40",
+      "Artículo 40. Facultades de inspección."
     ]
   ],
   "agencias": [
@@ -10713,6 +10737,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-15",
       "Artículo 15. Centros de actuación de ICEX."
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title6",
+      "art-41",
+      "Artículo 41. Usuarios de la información."
     ]
   ],
   "agroalimentario": [
@@ -15143,6 +15173,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-10",
       "Artículo 10. Tramitación de las quejas."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title2",
+      "art-10",
+      "Artículo 10. Coordinación con las comunidades autónomas"
     ]
   ],
   "agrupen": [
@@ -15667,6 +15703,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-33",
       "Artículo 33. Garantía financiera obligatoria y comunica"
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title2",
+      "art-2",
+      "Artículo 2. Alcance subjetivo del Inventario de Entes d"
     ]
   ],
   "agoten": [
@@ -17083,6 +17125,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-25",
+      "Artículo 25. Responsabilidad cubierta por la garantía."
     ]
   ],
   "agrupacion": [
@@ -18755,6 +18803,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Incapacidad temporal."
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title4",
+      "art-22",
+      "Artículo 22. Aprobación y seguimiento de los planes eco"
     ]
   ],
   "agota": [
@@ -19713,6 +19767,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-17",
       "Artículo 17. Denominación de los centros de enseñanzas "
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-31",
+      "Artículo 31. Participación en el mercado."
     ]
   ],
   "agregada": [
@@ -21961,6 +22021,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Contenido de las secciones y suplementos."
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title2",
+      "art-3",
+      "Artículo 3. Cómputo de bonificaciones."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones del Consejo Rector."
     ]
   ],
   "agiles": [
@@ -24259,6 +24331,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen administrativo de la reutilización."
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title4",
+      "art-20",
+      "Artículo 20. Contenido del Plan económico-financiero."
     ]
   ],
   "agropecuarios": [
@@ -24429,6 +24513,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-28",
+      "Artículo 28. Exenciones de constitución de garantía fin"
     ]
   ],
   "agraria": [
@@ -26655,6 +26745,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-40",
       "Artículo 40. Garantía financiera en caso de pluralidad "
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-10",
+      "Artículo 10. Exclusiones al precio fijo."
     ]
   ],
   "agraviado": [
@@ -27489,6 +27585,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-28",
       "Artículo 28. Vigilantes."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones de otros sujetos."
     ]
   ],
   "agrupado": [
@@ -28045,6 +28153,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-29",
       "Artículo 29. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonificación acústica y planeamiento."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-14",
+      "Artículo 14. Objetivos de calidad acústica para ruido a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title6",
+      "art-32",
+      "Artículo 32. Elaboración de mapas de ruido."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-8",
+      "Artículo 8. Autorización de medidas de control y vigila"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-45",
+      "Artículo 45. Medidas para aplicar la legislación sobre "
     ]
   ],
   "agregar": [
@@ -28591,6 +28729,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title3",
+      "art-25",
+      "Artículo 25. Preparación de las propuestas de concesión"
     ]
   ],
   "agregaciones": [
@@ -29737,6 +29881,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-establecimiento-de-una-modalidad-de-pago-anti",
       "Artículo único. Establecimiento de una modalidad de pag"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-31",
+      "Artículo 31. Vigencia de la garantía."
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title4",
+      "art-14",
+      "Artículo 14. Habilitación del Libro de Subcontratación."
     ]
   ],
   "agrarios": [
@@ -31099,6 +31255,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Plan de acción."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-13",
+      "Artículo 13. Caracterización de las demandas de agua."
     ]
   ],
   "agilizara": [
@@ -31759,6 +31921,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-10",
       "Artículo 10. Presentación y priorización de las solicit"
+    ],
+    [
+      "BOE-A-2007-13025",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Sistema Especial para Trabajad"
     ]
   ],
   "agricultor": [
@@ -32607,6 +32775,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-16",
       "Artículo 16. Apoyo a la agricultura territorial."
+    ],
+    [
+      "BOE-A-2007-13025",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Sistema Especial para Trabajad"
     ]
   ],
   "agroturismo": [
@@ -32633,6 +32807,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-20",
       "Artículo 20. Diversificación Económica."
+    ],
+    [
+      "BOE-A-2007-13025",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Sistema Especial para Trabajad"
     ]
   ],
   "agrupada": [
@@ -34943,6 +35123,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-34",
       "Artículo 34. Propuesta de resolución e informe."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-64",
+      "Artículo 64. Criterios para la determinación del import"
     ]
   ],
   "agonistas": [
@@ -36171,6 +36357,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Distribución y venta."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones muy graves."
     ]
   ],
   "agresividad": [
@@ -36899,6 +37091,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-40",
       "Artículo 40. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de permanencia en el recinto."
     ]
   ],
   "aglutinarse": [
@@ -37293,6 +37491,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-15",
       "Artículo 15. Plazo de la garantía y de la acción de rec"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title6",
+      "art-44",
+      "Artículo 44. Medidas provisionales."
     ]
   ],
   "agrosilvopastorales": [
@@ -37809,6 +38013,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-18",
       "Artículo 18. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title5",
+      "art-37",
+      "Artículo 37. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title5",
+      "art-38",
+      "Artículo 38. Sanciones."
     ]
   ],
   "agredieren": [

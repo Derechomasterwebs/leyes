@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Cláusula anti-elusión."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "artificiales": [
@@ -957,6 +963,84 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-5",
       "Artículo 5. Clasificación de la cartografía oficial."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-5",
+      "Artículo 5. Identificación y delimitación de masas de a"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-6",
+      "Artículo 6. Ecorregiones y tipos de masas de agua super"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-8",
+      "Artículo 8. Masas de agua artificiales y muy modificada"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-26",
+      "Artículo 26. Clasificación del estado de las aguas supe"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-35",
+      "Artículo 35. Objetivos medioambientales."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-49-ter",
+      "Artículo 49 ter. Medidas para garantizar las condicione"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-58",
+      "Artículo 58. Medidas para evitar un aumento de la conta"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenidos y elaboración del estudio gener"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-81",
+      "Artículo 81. Estructura formal del plan hidrológico de "
     ]
   ],
   "artefacto": [
@@ -1773,6 +1857,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-33",
       "Artículo 33. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title3",
+      "art-7",
+      "Artículo 7. Promoción de la industria editorial y del c"
     ]
   ],
   "areas": [
@@ -6141,6 +6231,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-8",
       "Artículo 8. Obligaciones del coordinador de seguridad."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "arqueo": [
@@ -6665,6 +6767,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Límites de cobertura de la responsabilidad "
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title1",
+      "art-1",
+      "Artículo 1. Coeficientes reductores."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title3",
+      "art-18",
+      "Artículo 18. Reconocimientos y certificados."
     ]
   ],
   "armador": [
@@ -8013,6 +8133,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-113",
       "Artículo 113. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
     ]
   ],
   "armas": [
@@ -10025,6 +10151,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Disposición general."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-87",
+      "Artículo 87. Adscripción temporal de especialistas."
     ]
   ],
   "articula": [
@@ -18603,6 +18735,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-63",
       "Artículo 63. Comités de empresa."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-19",
+      "Artículo 19. Personas voluntarias contra la violencia y"
     ]
   ],
   "artificial": [
@@ -19915,6 +20053,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-17",
       "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-18",
+      "Artículo 18. Depuración y aplicación de las reglas del "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-36",
+      "Artículo 36. Del régimen de sanciones a imponer como co"
     ]
   ],
   "arbitro": [
@@ -20145,6 +20313,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-17",
       "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-15",
+      "Artículo 15. Suspensión del encuentro o prueba y desalo"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones muy graves."
     ]
   ],
   "articularse": [
@@ -21025,6 +21205,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title6",
+      "art-36",
+      "Artículo 36. Régimen de recursos en relación con actos "
     ]
   ],
   "arancel": [
@@ -23341,6 +23527,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-10",
       "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-10",
+      "Artículo 10. Exclusiones al precio fijo."
     ]
   ],
   "arquitectonico": [
@@ -26719,6 +26911,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2007-19248",
+      "title1",
+      "art-3",
+      "Artículo 3. Funcionamiento."
     ]
   ],
   "arrendatario": [
@@ -28113,6 +28311,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-25",
+      "Artículo 25. Sanción de prohibición de acceso."
     ]
   ],
   "arbitrara": [
@@ -31515,6 +31719,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-96",
       "Artículo 96. Tasas de la Propiedad Industrial: Patentes"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-53",
+      "Artículo 53. Resoluciones del Consejo de la Comisión Na"
     ]
   ],
   "armamento": [
@@ -32415,6 +32625,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-58",
       "Artículo 58. Colaboración con las administraciones públ"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-85",
+      "Artículo 85. Actividades investigadoras en los centros "
     ]
   ],
   "arquitectura": [
@@ -35425,6 +35641,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "arruina": [
@@ -35837,6 +36059,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-44",
       "Artículo 44. Fondo de compensación de daños medioambien"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title7",
+      "art-45",
+      "Artículo 45. Procedimiento de incumplimiento."
     ]
   ],
   "arriendo": [
@@ -37583,6 +37817,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de las convocatorias."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-1",
+      "Artículo 1. Requisitos de colegiación."
+    ],
+    [
+      "BOE-A-2007-11589",
+      "title3",
+      "art-21",
+      "Artículo 21. De la Secretaría General."
     ]
   ],
   "arrendamientos": [
@@ -40057,6 +40303,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-31",
       "Artículo 31. Ayudas para la participación en festivales"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-10",
+      "Artículo 10. Exclusiones al precio fijo."
     ]
   ],
   "arroz": [
@@ -41415,6 +41667,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "arrienden": [
@@ -42361,6 +42619,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title3",
+      "art-28",
+      "Artículo 28. Sociedades constituidas después de la soli"
     ]
   ],
   "armonia": [
@@ -42621,6 +42885,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-52",
       "Artículo 52. Alcance e interpretación de los derechos y"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-1",
+      "Artículo 1. Objetivos y criterios de la planificación h"
     ]
   ],
   "arco": [
@@ -43773,6 +44043,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de prevención contra la electrocuci"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-17490",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "archivado": [
@@ -44291,6 +44579,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2007-13025",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Sistema Especial para Trabajad"
     ]
   ],
   "artesanas": [
@@ -47583,6 +47877,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-9",
       "Artículo 9. Compensación por riesgo de tipo de interés."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "arroyos": [
@@ -48021,6 +48321,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Actividades de valorización de residuos de "
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-15",
+      "Artículo 15. Presiones sobre las masas de agua superfic"
     ]
   ],
   "arborea": [
@@ -49979,6 +50291,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo cuarto. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2007-13025",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Sistema Especial para Trabajad"
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ],
   "arena": [
@@ -53741,6 +54065,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Banda de frecuencias de 800 MHz."
+    ],
+    [
+      "BOE-A-2007-9691",
+      "title2",
+      "art-4",
+      "Artículo 4. Valores de referencia para la producción po"
     ]
   ],
   "arquitectonica": [
@@ -54005,6 +54335,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title3",
+      "art-27",
+      "Artículo 27. Notificación y aceptación de las concesion"
     ]
   ],
   "arranques": [
@@ -54753,6 +55089,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-20",
       "Artículo 20. Normas generales, origen de las actuacione"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-51",
+      "Artículo 51. Deber de confidencialidad y derecho a la p"
     ]
   ],
   "artis": [
@@ -55439,6 +55781,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos del Fondo y principios que lo ins"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
     ]
   ],
   "arrendar": [
@@ -55617,6 +55965,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del título IV de la Ley 34/199"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "arbustos": [
@@ -56381,6 +56735,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para la obtención de las ayudas."
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title1",
+      "art-1",
+      "Artículo 1. Coeficientes reductores."
     ]
   ],
   "armonizarse": [
@@ -57591,6 +57951,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2007-17490",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "armazon": [
@@ -58497,6 +58863,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-45",
       "Artículo 45. Actuaciones no sujetas a autorización."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-4",
+      "Artículo 4. Consumo y venta de bebidas alcohólicas y de"
     ]
   ],
   "arrojado": [
@@ -59745,6 +60117,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Instrucción del procedimiento y resolución."
+    ],
+    [
+      "BOE-A-2007-19248",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad, funciones y adscripción."
     ]
   ],
   "archivisticos": [
@@ -60603,6 +60981,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4-10",
       "Artículo 4. Clasificación de los peróxidos orgánicos y "
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "arden": [
@@ -60791,6 +61175,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-28",
       "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ],
   "argumentado": [
@@ -62411,6 +62801,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-19",
       "Artículo 19. Normas de circulación."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas para la valoración de aeropuertos."
     ]
   ],
   "arcenes": [
@@ -62467,6 +62863,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas para la valoración de aeropuertos."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-22",
+      "Artículo 22. Coeficiente corrector del módulo de coste "
     ]
   ],
   "arrimado": [
@@ -62803,6 +63217,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-20",
       "Artículo 20. Matrícula."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-5",
+      "Artículo 5. Matrícula de los buques y embarcaciones."
     ]
   ],
   "arribase": [
@@ -62911,6 +63331,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-80",
       "Artículo 80. Recursos económicos del Consejo General."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title5",
+      "art-32",
+      "Artículo 32. Recursos económicos del Consejo General."
     ]
   ],
   "aromatizar": [
@@ -63587,6 +64013,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonificación acústica y planeamiento."
     ]
   ],
   "arpa": [
@@ -63767,6 +64199,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
     ]
   ],
   "arnes": [
@@ -65081,6 +65519,22 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "arrepentimiento": [
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-27",
+      "Artículo 27. Criterios modificativos de la responsabili"
+    ]
+  ],
+  "aramidica": [
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

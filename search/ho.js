@@ -331,6 +331,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Intervención de las Entidades Públicas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-66-bis",
+      "Artículo 66 bis. Contenido de los planes especiales de "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-82",
+      "Artículo 82. Instrucciones y recomendaciones técnicas c"
     ]
   ],
   "horizonte": [
@@ -915,6 +927,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-4",
       "Artículo 4. Gestores de las redes de distribución."
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title4",
+      "art-22",
+      "Artículo 22. Aprobación y seguimiento de los planes eco"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-11",
+      "Artículo 11. Inventario de recursos hídricos naturales."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Identificación de impactos y análisis "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-19",
+      "Artículo 19. Sistemas de explotación."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-21",
+      "Artículo 21. Balances, asignación y reserva de recursos"
     ]
   ],
   "homologaciones": [
@@ -2895,6 +2943,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-80",
       "Artículo 80. Entregas de tabaco."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-18",
+      "Artículo 18. Emisión de ruido de los vehículos de motor"
     ]
   ],
   "hospital": [
@@ -3275,6 +3329,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-30",
       "Artículo 30. Solicitud de la prestación económica por p"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-18",
+      "Artículo 18. Compensaciones por daños y su aseguramient"
     ]
   ],
   "hora": [
@@ -17613,6 +17673,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
       "Artículo único. Modificación del Real Decreto 1199/1999"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas para la valoración de autopistas, c"
     ]
   ],
   "hostales": [
@@ -18207,6 +18273,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-26",
       "Artículo 26. Deporte, actividad física y educación depo"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
     ]
   ],
   "hogares": [
@@ -21699,6 +21771,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-83",
+      "Artículo 83. Fomento de la actividad investigadora del "
     ]
   ],
   "horizontal": [
@@ -23873,6 +23951,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de deporte de alto nivel, de dep"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración para el acceso a la"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-5",
+      "Artículo 5. Deportistas con discapacidad física, o inte"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas para promover la formación y educac"
     ]
   ],
   "hotelera": [
@@ -24051,6 +24153,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ],
   "homenaje": [
@@ -27043,6 +27151,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-13179",
+      "title4",
+      "art-13",
+      "Artículo 13. Estructura básica."
     ]
   ],
   "honorario": [
@@ -27299,6 +27413,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-14",
       "Artículo 14. Comisiones homólogas autonómicas."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-37",
+      "Artículo 37. Creación de la Comisión."
     ]
   ],
   "hoc": [
@@ -27499,6 +27619,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-42",
       "Artículo 42. La Comisión de Asuntos Deontológicos y Dis"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-26",
+      "Artículo 26. Modalidades."
     ]
   ],
   "homologuen": [
@@ -28163,6 +28289,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-102",
       "Artículo 102. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-16",
+      "Artículo 16. Objetivos de calidad acústica aplicables a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-26",
+      "Artículo 26. Valores límite de vibración aplicables a l"
     ]
   ],
   "hospederia": [
@@ -28813,6 +28951,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Plataforma telemática única de solicitud y "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios para la estimación de las demand"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-19",
+      "Artículo 19. Sistemas de explotación."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-42",
+      "Artículo 42. Recuperación del coste de los servicios de"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-60",
+      "Artículo 60. Infraestructuras básicas."
     ]
   ],
   "how": [
@@ -28999,6 +29167,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-23",
       "Artículo 23. Acreditación de la capacitación."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "homologarse": [
@@ -29401,6 +29575,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones del poseedor de residuos de co"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas para la valoración de presas, salto"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ],
   "homopolar": [
@@ -29659,6 +29851,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Carácter de la Orden de las Artes y las Let"
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-8",
+      "Artículo 8. Medios personales y materiales."
     ]
   ],
   "horquillas": [
@@ -29975,6 +30173,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Seguridad en el interior de las unidades."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones de otros sujetos."
     ]
   ],
   "hostiles": [
@@ -30025,6 +30241,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-13584",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-recomp",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "hormonal": [
@@ -30880,6 +31102,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
     ],
     [
       "BOE-A-2010-8115",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-18392",
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
@@ -32101,6 +32329,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "hostigamiento": [

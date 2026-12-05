@@ -5595,6 +5595,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Autorización para el otorgamiento de avales"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title5",
+      "art-39",
+      "Artículo 39. De las garantías."
     ]
   ],
   "avances": [
@@ -7413,6 +7419,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-21",
+      "Artículo 21. Emisión de ruido de las aeronaves subsónic"
     ]
   ],
   "avion": [
@@ -7649,6 +7661,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-21",
+      "Artículo 21. Emisión de ruido de las aeronaves subsónic"
     ]
   ],
   "aviacion": [
@@ -9817,6 +9835,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de identificadores obtenidos a partir"
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-7",
+      "Artículo 7. Uso y cesión de los datos contenidos en la "
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title7",
+      "art-44",
+      "Artículo 44. Facultades de la Dirección General de Fond"
     ]
   ],
   "avenidas": [
@@ -10137,6 +10179,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-25",
       "Artículo 25. Agua."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-41",
+      "Artículo 41. Caracterización económica del uso del agua"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-42",
+      "Artículo 42. Recuperación del coste de los servicios de"
     ]
   ],
   "avance": [
@@ -10865,6 +10925,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title6",
+      "art-92",
+      "Artículo 92. Declaración de situación excepcional por s"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-21",
+      "Artículo 21. Sistema de información del cumplimiento de"
     ]
   ],
   "avanzados": [
@@ -11167,6 +11239,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de conservación."
     ]
   ],
   "avisar": [
@@ -12829,6 +12907,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-12",
       "Artículo 12. Obligaciones del coordinador de seguridad "
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title1",
+      "art-8",
+      "Artículo 8. Realización de obras o modificaciones marít"
     ]
   ],
   "avisado": [
@@ -13685,6 +13769,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones que entraña la autorización."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "avanzaran": [
@@ -14673,6 +14763,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-4",
       "Artículo 4. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-24",
+      "Artículo 24. Registro de zonas protegidas."
     ]
   ],
   "avocarlas": [
@@ -15417,6 +15513,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
     ]
   ],
   "averiados": [
@@ -15713,6 +15815,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-8",
       "Artículo 8. Actuaciones de auxilio."
+    ],
+    [
+      "BOE-A-2007-9691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "averiguado": [

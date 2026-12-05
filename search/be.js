@@ -5597,6 +5597,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-14",
+      "Artículo 14. Medidas en relación con los beneficios fis"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligación de notificación y suspensión de "
     ]
   ],
   "beneficioso": [
@@ -5665,6 +5677,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-6",
       "Artículo 6. Itinerario de inserción sociolaboral realiz"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-20",
+      "Artículo 20. Protección de las personas que no tengan c"
     ]
   ],
   "bellas": [
@@ -6063,6 +6081,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2007-19248",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2007-19248",
+      "title1",
+      "art-3",
+      "Artículo 3. Funcionamiento."
+    ],
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "beneficas": [
@@ -6529,6 +6565,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
     ]
   ],
   "becas": [
@@ -10471,6 +10513,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-75",
+      "Artículo 75. Sanciones."
     ]
   ],
   "beneficencia": [
@@ -11329,6 +11377,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas de fomento y ayudas públicas."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-3-3",
+      "Artículo 3.ter. Conjuntos de datos de alto valor."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-21",
+      "Artículo 21. Investigación en personas incapaces de con"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-57",
+      "Artículo 57. Instrucción y resolución en la primera fas"
     ]
   ],
   "benefician": [
@@ -11573,6 +11639,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title15",
       "art-527-decies",
       "Artículo 527 decies. Transmisiones de las acciones por "
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-55",
+      "Artículo 55. Notificación de concentración económica."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-65",
+      "Artículo 65. Exención del pago de la multa."
     ]
   ],
   "beber": [
@@ -13825,6 +13903,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-21",
+      "Artículo 21. Investigación en personas incapaces de con"
     ]
   ],
   "beneficiase": [
@@ -14003,6 +14087,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title18",
       "art-35-2",
       "Artículo 35. Sondeos para aprovechamientos de instalaci"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas para la valoración de presas, salto"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
     ]
   ],
   "beas": [
@@ -14303,6 +14399,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-28",
       "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ],
   "berma": [
@@ -14507,6 +14609,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de acceso al recinto."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-11",
+      "Artículo 11. Control y gestión de accesos y de ventas d"
     ]
   ],
   "benissanet": [

@@ -5883,6 +5883,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ],
   "laboratorios": [
@@ -10647,6 +10653,48 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-5",
+      "Artículo 5. Identificación y delimitación de masas de a"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-6",
+      "Artículo 6. Ecorregiones y tipos de masas de agua super"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-18",
+      "Artículo 18. Caudales ecológicos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-28",
+      "Artículo 28. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-49-ter",
+      "Artículo 49 ter. Medidas para garantizar las condicione"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-81",
+      "Artículo 81. Estructura formal del plan hidrológico de "
     ]
   ],
   "lagunas": [
@@ -12117,6 +12165,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lactantes": [
@@ -13159,6 +13213,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title44",
       "art-20-8",
       "Artículo 20. Generalidades."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "laicos": [
@@ -13363,6 +13429,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lateral": [
@@ -13731,6 +13803,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "laminados": [
@@ -14755,6 +14833,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-23",
       "Artículo 23. Beneficiarios."
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title2",
+      "art-10",
+      "Artículo 10. Finalidad, funciones y relaciones entre lo"
     ]
   ],
   "laminada": [
@@ -15029,6 +15113,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-10",
       "Artículo 10. Concesión de almacenamiento."
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title2",
+      "art-6",
+      "Artículo 6. Corte de hojas y numeración de cartografía "
     ]
   ],
   "lazo": [
@@ -15619,6 +15709,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ],
   "largos": [
@@ -16447,6 +16543,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title2",
+      "art-5",
+      "Artículo 5. Representación planimétrica de cartografía "
     ]
   ],
   "latencia": [
@@ -17591,6 +17693,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "articulo-treinta-y-uno",
       "Artículo treinta y uno."
+    ],
+    [
+      "BOE-A-2007-11589",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejeros."
     ]
   ],
   "lactosa": [
@@ -17791,6 +17899,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de permanencia en el recinto."
     ]
   ],
   "laude": [
@@ -18229,6 +18343,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Desembalses de referencia."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-42",
+      "Artículo 42. Recuperación del coste de los servicios de"
     ]
   ],
   "lancara": [
@@ -19623,6 +19743,60 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-8",
       "Artículo 8. Retribución anual de la actividad de distri"
+    ]
+  ],
+  "laeq": [
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title2",
+      "art-3",
+      "Artículo 3. Índices acústicos."
+    ]
+  ],
+  "law": [
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title2",
+      "art-3",
+      "Artículo 3. Índices acústicos."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title2",
+      "art-4",
+      "Artículo 4. Aplicación de los índices acústicos."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-17",
+      "Artículo 17. Cumplimiento de los objetivos de calidad a"
+    ]
+  ],
+  "lamax": [
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title2",
+      "art-3",
+      "Artículo 3. Índices acústicos."
     ]
   ]
 };

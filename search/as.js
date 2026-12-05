@@ -9363,6 +9363,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-101",
       "Artículo 101. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2007-16340",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "asignados": [
@@ -13783,6 +13789,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-4",
       "Artículo 4. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones del ámbito temporal de la gar"
     ]
   ],
   "aseguradas": [
@@ -14091,6 +14103,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-44",
       "Artículo 44. Fondo de compensación de daños medioambien"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-33",
+      "Artículo 33. Fondo de compensación de daños medioambien"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "asimilables": [
@@ -14489,6 +14513,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-10",
       "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas para la valoración de autopistas, c"
     ]
   ],
   "asegurar": [
@@ -28197,6 +28227,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-18",
       "Artículo 18. Obligaciones del Ministerio de Defensa."
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-8",
+      "Artículo 8. Código de identificación del movimiento."
     ]
   ],
   "aspecto": [
@@ -47607,6 +47643,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-18",
+      "Artículo 18. Funcionamiento."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-25",
+      "Artículo 25. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-26",
+      "Artículo 26. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-32",
+      "Artículo 32. Ámbito de aplicación del régimen disciplin"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Identificación de impactos y análisis "
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-6",
+      "Artículo 6. Sesiones del Patronato."
     ]
   ],
   "asamblea": [
@@ -49111,6 +49183,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-16",
       "Artículo 16. Tramitación."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-52",
+      "Artículo 52. Nombramiento de instructor y secretario."
+    ],
+    [
+      "BOE-A-2007-17490",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2007-17490",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo Ejecutivo."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-39-bis",
+      "Artículo 39 bis. Entrevistas."
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-3",
+      "Artículo 3. El Patronato."
     ]
   ],
   "asunto": [
@@ -53243,6 +53345,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title15",
       "art-527-quater",
       "Artículo 527 quater. Mayorías necesarias para su aproba"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-50",
+      "Artículo 50. Inicio y tramitación."
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de identificadores obtenidos a partir"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-21",
+      "Artículo 21. Infracciones de las personas organizadoras"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-22",
+      "Artículo 22. Infracciones de las personas espectadoras."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones de otros sujetos."
     ]
   ],
   "asistentes": [
@@ -59475,6 +59607,60 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Funcionamiento."
+    ],
+    [
+      "BOE-A-2007-18917",
+      "title1",
+      "art-5",
+      "Artículo 5. Funcionamiento."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-32",
+      "Artículo 32. Donación de ovocitos y preembriones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-34",
+      "Artículo 34. Garantías y requisitos para la investigaci"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-36",
+      "Artículo 36. Acceso a los ovocitos y a los preembriones"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-39",
+      "Artículo 39. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-42",
+      "Artículo 42. El Banco Nacional de Líneas Celulares."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-48",
+      "Artículo 48. Consentimiento."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones."
     ]
   ],
   "asimila": [
@@ -63939,6 +64125,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-13",
       "Artículo 13. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-42",
+      "Artículo 42. Derecho de defensa."
     ]
   ],
   "asociativas": [
@@ -65191,6 +65383,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10",
       "Artículo 10. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-9",
+      "Artículo 9. Libro de registro de actividades de seguido"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-10",
+      "Artículo 10. Exclusiones al precio fijo."
     ]
   ],
   "asesora": [
@@ -65873,6 +66077,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-1986-de-13-",
       "Artículo único. Modificación de la Ley Orgánica 2/1986,"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title7",
+      "art-31",
+      "Artículo 31. Modificación de las características de la "
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title9",
+      "art-41",
+      "Artículo 41. Autorización de la oferta competidora."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-50",
+      "Artículo 50. Acceso a los datos genéticos por personal "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-66",
+      "Artículo 66. Organización del biobanco."
     ]
   ],
   "asume": [
@@ -70179,6 +70413,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación del Plan General de Co"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-8",
+      "Artículo 8. Daños transfronterizos."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title7",
+      "art-31",
+      "Artículo 31. Modificación de las características de la "
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title9",
+      "art-41",
+      "Artículo 41. Autorización de la oferta competidora."
     ]
   ],
   "asegurado": [
@@ -74367,6 +74619,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-59",
       "Artículo 59. Cese en la condición militar del reservist"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión Estatal contra la Violencia, el R"
     ]
   ],
   "asegurase": [
@@ -75963,6 +76221,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-66",
       "Artículo 66. Mínimo personal y familiar."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title3",
+      "art-10",
+      "Artículo 10. Oferta por exclusión."
     ]
   ],
   "asimiladas": [
@@ -76875,6 +77139,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title7",
+      "art-80",
+      "Artículo 80. Duración del mandato y ejercicio del cargo"
     ]
   ],
   "ascendera": [
@@ -77979,6 +78249,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-49",
       "Artículo 49. Aplicación de los haberes."
+    ],
+    [
+      "BOE-A-2007-13179",
+      "title3",
+      "art-5",
+      "Artículo 5. El Consejo Rector."
     ]
   ],
   "asentadas": [
@@ -79245,6 +79521,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-22",
       "Artículo 22. Derecho de acceso del interesado a sus dat"
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title4",
+      "art-11",
+      "Artículo 11. Efectos por variación en las competencias "
     ]
   ],
   "asturias": [
@@ -80689,6 +80971,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-15",
       "Artículo 15. Toma de posesión de los Académicos Corresp"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-66",
+      "Artículo 66. Organización del biobanco."
     ]
   ],
   "asistieren": [
@@ -82793,6 +83081,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-16",
       "Artículo 16. Medidas de protección al personal con insu"
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de la inscripción."
     ]
   ],
   "asignarles": [
@@ -83211,6 +83505,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-9",
+      "Artículo 9. Estabilidad y francobordo."
     ]
   ],
   "asequible": [
@@ -84401,6 +84701,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-15",
       "Artículo 15. Delimitación de los servicios de asistenci"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-21",
+      "Artículo 21. Infracciones de las personas organizadoras"
     ]
   ],
   "asemejaran": [
@@ -85355,6 +85661,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-54",
       "Artículo 54. Proceso."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title3",
+      "art-22",
+      "Artículo 22. Funciones de las Comunidades Autónomas."
     ]
   ],
   "asignandoseles": [
@@ -85685,6 +85997,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos generales de instalaciones de lo"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asesoras": [
@@ -85933,6 +86251,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-2",
       "Artículo 2. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title7",
+      "art-78",
+      "Artículo 78. Funciones."
     ]
   ],
   "asumirse": [
@@ -86277,6 +86601,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Participación en el mercado de las instalac"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "asociase": [
@@ -86923,6 +87253,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-56",
+      "Artículo 56. Formulario abreviado de notificación."
     ]
   ],
   "asemejarse": [
@@ -87281,6 +87617,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Participación y colaboración con la comisió"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-75",
+      "Artículo 75. Participación activa."
     ]
   ],
   "asentarse": [
@@ -88989,6 +89331,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "asistiesen": [
@@ -89140,6 +89488,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
     ],
     [
       "BOE-A-2010-8115",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
+    ],
+    [
+      "BOE-A-2007-18392",
       "title2",
       "art-9",
       "Artículo 9. Faltas leves."
@@ -89809,6 +90163,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-119",
       "Artículo 119. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "asociativos": [
@@ -90081,6 +90441,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-103",
       "Artículo 103. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title7",
+      "art-31",
+      "Artículo 31. Modificación de las características de la "
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title9",
+      "art-41",
+      "Artículo 41. Autorización de la oferta competidora."
     ]
   ],
   "asilvestrado": [
@@ -90985,6 +91357,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-95",
       "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "aspirar": [
@@ -91169,6 +91547,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title11",
       "art-36",
       "Artículo 36. Patrocinio de reuniones científicas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de referencia de los tipos de m"
     ]
   ],
   "asesorias": [
@@ -92379,6 +92763,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-11",
       "Artículo 11. Efectos por variación en las competencias "
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title4",
+      "art-11",
+      "Artículo 11. Efectos por variación en las competencias "
     ]
   ],
   "asentar": [
@@ -92803,6 +93193,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-23",
       "Artículo 23. Límites de las denominaciones."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
     ]
   ],
   "asociativamente": [
@@ -92811,6 +93207,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-6",
       "Artículo 6. Ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-9",
+      "Artículo 9. Libro de registro de actividades de seguido"
     ]
   ],
   "aspid": [
@@ -92851,6 +93253,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title11",
       "art-50",
       "Artículo 50. Condicionamientos específicos para los ámb"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
     ]
   ],
   "astacicolas": [
@@ -92949,6 +93357,22 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
       "Artículo único. Valor unitario específico por central a"
+    ]
+  ],
+  "asfaltos": [
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
+    ]
+  ],
+  "asesorarla": [
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

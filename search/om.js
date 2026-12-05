@@ -2165,6 +2165,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-6",
       "Artículo 6. Auditorías de la OMI."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "omitidos": [
@@ -2547,6 +2553,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title8",
       "art-261",
       "Artículo 261. Memoria abreviada."
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "omitido": [
@@ -3637,6 +3655,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-17",
       "Artículo 17. Devolución de los documentos aportados a l"
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title4",
+      "art-20",
+      "Artículo 20. Contenido del Plan económico-financiero."
     ]
   ],
   "omitiran": [
@@ -3829,6 +3853,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-44",
       "Artículo 44. Devolución del expediente al instructor."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-62",
+      "Artículo 62. Actuaciones complementarias."
     ]
   ],
   "omnivoros": [

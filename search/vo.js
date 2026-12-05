@@ -12221,6 +12221,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-10",
       "Artículo 10. Prescripción de infracciones."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-45",
+      "Artículo 45. Prescripción de infracciones y sanciones."
     ]
   ],
   "votado": [
@@ -12811,6 +12817,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-21",
+      "Artículo 21. Elección y duración de los miembros del Co"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-8",
+      "Artículo 8. Supuestos excluidos de la oferta obligatori"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title3",
+      "art-10",
+      "Artículo 10. Oferta por exclusión."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-63",
+      "Artículo 63. Sanciones."
     ]
   ],
   "vote": [
@@ -13915,6 +13945,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-15",
       "Artículo 15. Lugares de realización de las prácticas."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-36",
+      "Artículo 36. Del régimen de sanciones a imponer como co"
     ]
   ],
   "vocalias": [
@@ -15563,6 +15599,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-40",
       "Artículo 40. Incorporación para actuaciones en colabora"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-14",
+      "Artículo 14. El Sistema Español de Bibliotecas."
     ]
   ],
   "volado": [
@@ -17567,6 +17609,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-5",
       "Artículo 5. Votación."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-27",
+      "Artículo 27. Suspensión de derechos políticos."
     ]
   ],
   "votarse": [
@@ -17979,6 +18027,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-19",
       "Artículo 19. Seguimiento."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-21",
+      "Artículo 21. Prescripción de las faltas."
     ]
   ],
   "votantes": [
@@ -20897,6 +20951,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-11",
       "Artículo 11. Tarifas."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-20",
+      "Artículo 20. Causas de extinción."
     ]
   ],
   "volanta": [
@@ -21239,6 +21299,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-34",
       "Artículo 34. Elección de cargos directivos."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-21",
+      "Artículo 21. Elección y duración de los miembros del Co"
     ]
   ],
   "votasen": [

@@ -23555,6 +23555,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-15",
       "Artículo 15. Colaboración con la Comisión Europea y con"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title2",
+      "art-18",
+      "Artículo 18. Colaboración de la Comisión Nacional de lo"
     ]
   ],
   "eficientes": [
@@ -24229,6 +24235,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-13",
       "Artículo 13. Medidas de prevención, de mejora del rendi"
+    ],
+    [
+      "BOE-A-2007-9691",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-9691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9691",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Ministerio de Industria, Ener"
     ]
   ],
   "efectuando": [
@@ -24645,6 +24669,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "efectuarlas": [
@@ -25699,6 +25729,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para evitar actos violentos, racist"
     ]
   ],
   "efe": [
@@ -26125,6 +26161,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-6",
       "Artículo 6. Valoración de las eficiencias económicas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios para la estimación de las demand"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title1",
+      "art-10",
+      "Artículo 10. Criterios de valoración sustantiva."
     ]
   ],
   "efimeras": [

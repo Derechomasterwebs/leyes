@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2007-15822 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2007-15822"] = {
+  "idBoe": "BOE-A-2007-15822",
+  "titulo": "Real Decreto 1071/2007, de 27 de julio, por el que se regula el sistema geodésico de referencia oficial en España.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20070727",
+  "fechaPublicacion": "20070829",
+  "fechaVigencia": "20070830",
+  "fechaActualizacionBoe": "20251219T112043Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2007/07/27/1071",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 2,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-15822/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Disposiciones generales y sistemas de referencia",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-15822/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Disposiciones generales y sistemas de referencia",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Sistema de Referencia Geodésico.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-15822/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Disposiciones generales y sistemas de referencia",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Sistema de Referencia Altimétrico.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-15822/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Disposiciones generales y sistemas de referencia",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Representación planimétrica de cartografía oficial.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2007-15822/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Otras disposiciones",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Corte de hojas y numeración de cartografía oficial.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2007-15822/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Otras disposiciones",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

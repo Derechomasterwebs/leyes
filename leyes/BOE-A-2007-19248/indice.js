@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2007-19248 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2007-19248"] = {
+  "idBoe": "BOE-A-2007-19248",
+  "titulo": "Real Decreto 1401/2007, de 29 de octubre, por el que se regula la composición, funcionamiento y competencias de la Comisión Superior Calificadora de Documentos Administrativos.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20071029",
+  "fechaPublicacion": "20071107",
+  "fechaVigencia": "20071108",
+  "fechaActualizacionBoe": "20251219T112108Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2007/10/29/1401",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Finalidad, funciones y adscripción.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-19248/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Composición.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-19248/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Funcionamiento.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-19248/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Secretariado Permanente.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-19248/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Sesiones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-19248/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Relación con otras Comisiones Calificadoras de Documentos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-19248/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

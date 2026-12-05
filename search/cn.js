@@ -1665,6 +1665,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title4",
       "art-10",
       "Artículo 10. Flujos de pago generados por los derechos "
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "cnmc": [
@@ -2985,6 +2991,14 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title3",
       "art-23",
       "Artículo 23. Publicidad."
+    ]
+  ],
+  "cnca": [
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas para la valoración de autopistas, c"
     ]
   ]
 };

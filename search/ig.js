@@ -4043,6 +4043,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-6",
       "Artículo 6. Patrimonio."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title7",
+      "art-46",
+      "Artículo 46. Incumplimiento de condiciones y graduación"
     ]
   ],
   "igualitario": [
@@ -4949,6 +4955,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones del ámbito temporal de la gar"
     ]
   ],
   "iguala": [
@@ -6477,6 +6489,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-61",
+      "Artículo 61. Sujetos infractores."
     ]
   ],
   "igualandolo": [

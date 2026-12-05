@@ -1597,6 +1597,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-6",
+      "Artículo 6. Control de la calidad de las aguas de baño."
     ]
   ],
   "flote": [
@@ -3573,6 +3579,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-5",
       "Artículo 5. Plazo de amortización de la operación de en"
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "flexible": [
@@ -4879,6 +4897,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-9",
       "Artículo 9. Actividades de valorización de residuos de "
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-24",
+      "Artículo 24. Registro de zonas protegidas."
     ]
   ],
   "flagrante": [
@@ -5669,6 +5699,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-59",
+      "Artículo 59. Situaciones hidrológicas extremas."
     ]
   ],
   "flujo": [
@@ -6897,6 +6933,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-5",
       "Artículo 5. Cobertura de la responsabilidad civil media"
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "fletamento": [
@@ -7489,6 +7531,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de identificadores obtenidos a partir"
     ]
   ],
   "fletamiento": [
@@ -8591,6 +8639,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "flotacion": [
@@ -8785,6 +8839,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-33",
       "Artículo 33. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-5",
+      "Artículo 5. Matrícula de los buques y embarcaciones."
     ]
   ],
   "fluido": [
@@ -9111,6 +9177,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "flexibilizarse": [
@@ -11997,6 +12069,22 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-2",
       "Artículo 2. Emblema."
+    ]
+  ],
+  "fluid": [
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
+    ]
+  ],
+  "floraciones": [
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

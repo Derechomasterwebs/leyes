@@ -3514,5 +3514,19 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
+  ],
+  "uca": [
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de información y confidenciali"
+    ]
   ]
 };

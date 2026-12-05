@@ -2309,6 +2309,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-6",
       "Artículo 6. Asignaciones familiares por hijo a cargo."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title3",
+      "art-10",
+      "Artículo 10. Naturaleza y Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-7",
+      "Artículo 7. Gratuidad."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos relativos a la donación."
     ]
   ],
   "lugares": [
@@ -5043,6 +5061,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-8",
       "Artículo 8. Sistemas colectivos de responsabilidad ampl"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "luchar": [
@@ -5711,6 +5735,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ],
   "lubrificantes": [
@@ -6539,6 +6569,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Limitaciones de uso de plaguicidas."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-25",
+      "Artículo 25. Comprobaciones sobre el curso de la invest"
     ]
   ],
   "lucrativas": [
@@ -7153,6 +7189,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title3",
+      "art-19",
+      "Artículo 19. Autocertificación anual."
     ]
   ],
   "lucernarios": [

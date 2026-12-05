@@ -513,6 +513,12 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title4",
       "art-21",
       "Artículo 21. Certificado sanitario de origen."
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-6",
+      "Artículo 6. Documento de movimiento."
     ]
   ],
   "csc": [

@@ -5081,6 +5081,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Bonificación en las facturas domésticas."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la adquisición y acreditaci"
     ]
   ],
   "situadas": [
@@ -16341,6 +16347,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-2",
       "Artículo 2. Actividad de distribución."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "significar": [
@@ -18813,6 +18831,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-19",
       "Artículo 19. Información a los consumidores."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-13",
+      "Artículo 13. Información al público."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de acceso al recinto."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de fomento de la convivencia y la "
     ]
   ],
   "situarse": [
@@ -21571,6 +21625,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "silvestres": [
@@ -22467,6 +22527,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-9",
       "Artículo 9. Mantenimiento de las líneas eléctricas."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "silencio": [
@@ -29495,6 +29561,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-11",
       "Artículo 11. Condiciones básicas de accesibilidad a la "
+    ],
+    [
+      "BOE-A-2007-13179",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "simultaneidad": [
@@ -31835,6 +31907,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sindicato": [
@@ -33675,6 +33753,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title2",
+      "art-3",
+      "Artículo 3. Promoción de la lectura."
     ]
   ],
   "siniestros": [
@@ -35449,6 +35533,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title5",
+      "art-68",
+      "Artículo 68. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-15",
+      "Artículo 15. Información a los sujetos participantes en"
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "siniestralidad": [
@@ -35847,6 +35949,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title3",
+      "art-12",
+      "Artículo 12. Formación de recursos humanos de las empre"
     ]
   ],
   "significativas": [
@@ -38163,6 +38271,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "simplicidad": [
@@ -40665,6 +40779,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencia para la clasificación y efectos"
+    ],
+    [
+      "BOE-A-2007-9691",
+      "title2",
+      "art-6",
+      "Artículo 6. Método de cálculo alternativo."
     ]
   ],
   "singularidad": [
@@ -44753,6 +44873,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-16",
       "Artículo 16. Marcado e identificación de pilas, acumula"
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-13",
+      "Artículo 13. Información al público."
     ]
   ],
   "simple": [
@@ -46209,6 +46335,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "simbolico": [
@@ -47519,6 +47657,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de instalaciones."
     ]
   ],
   "significativos": [
@@ -50895,6 +51039,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-12",
       "Artículo 12. Formación profesional para el empleo."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas especiales en competiciones o encu"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-13",
+      "Artículo 13. Habilitación a la imposición de nuevas obl"
     ]
   ],
   "significativamente": [
@@ -54529,6 +54685,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-11",
       "Artículo 11. Validez de la inscripción."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-47",
+      "Artículo 47. Resolución final del procedimiento."
     ]
   ],
   "siga": [
@@ -57213,6 +57375,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades de las medidas de coordinación "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para evitar actos violentos, racist"
     ]
   ],
   "signo": [
@@ -57869,6 +58037,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-27",
       "Artículo 27. Consulta del fichero."
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title5",
+      "art-15",
+      "Artículo 15. Ajuste por los Impuestos Especiales de Fab"
     ]
   ],
   "signifique": [
@@ -58451,6 +58625,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de construcciones en los bienes inmue"
     ]
   ],
   "sistematicamente": [
@@ -58633,6 +58813,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
     ]
   ],
   "situen": [
@@ -59507,6 +59693,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de la Ley 31/1995, de 8 de nov"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-19",
+      "Artículo 19. Sistemas de explotación."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-83-quater",
+      "Artículo 83 quater. Elaboración y aprobación de los pla"
     ]
   ],
   "sindrome": [
@@ -60259,6 +60463,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Acción protectora."
+    ],
+    [
+      "BOE-A-2007-13025",
+      "title1",
+      "art-1",
+      "Artículo 1. Integración en el Régimen Especial de los T"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-45",
+      "Artículo 45. Instalaciones con potencia superior a 50 M"
     ]
   ],
   "significa": [
@@ -60405,6 +60621,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-18",
       "Artículo 18. Medidas aplicables en las zonas en que se "
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sintomas": [
@@ -61713,6 +61935,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-58",
+      "Artículo 58. Medidas para evitar un aumento de la conta"
     ]
   ],
   "siembras": [
@@ -62033,6 +62261,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-31",
       "Artículo 31. Obligaciones de información en materia de "
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-14",
+      "Artículo 14. De los beneficiarios."
     ]
   ],
   "simulada": [
@@ -62555,6 +62789,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-39",
       "Artículo 39. Suspensión cautelar de la vigencia del per"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-44",
+      "Artículo 44. Práctica de notificaciones."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title7",
+      "art-45",
+      "Artículo 45. Procedimiento de incumplimiento."
     ]
   ],
   "siguiere": [
@@ -63169,6 +63415,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-4",
       "Artículo 4. Condiciones básicas de accesibilidad al ser"
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-14",
+      "Artículo 14. Intercambio de información y sistema de in"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-81",
+      "Artículo 81. Estructura formal del plan hidrológico de "
     ]
   ],
   "sips": [
@@ -63797,6 +64061,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "simplificadas": [
@@ -64019,6 +64289,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "situara": [
@@ -64771,6 +65047,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. La Subdirección General de Recursos y Organ"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-66-bis",
+      "Artículo 66 bis. Contenido de los planes especiales de "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-82",
+      "Artículo 82. Instrucciones y recomendaciones técnicas c"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "sistematicas": [
@@ -66771,6 +67065,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-10",
       "Artículo 10. Almacenamiento."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas para la valoración de las centrales "
     ]
   ],
   "sinoptico": [
@@ -68945,6 +69245,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-11",
       "Artículo 11. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de fomento de la convivencia y la "
     ]
   ],
   "siose": [
@@ -69307,6 +69613,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-14",
       "Artículo 14. Simuladores."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas para la valoración de las centrales"
     ]
   ],
   "simultaneado": [
@@ -69847,6 +70159,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "articulo-ochenta-y-siete",
       "Artículo ochenta y siete."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-43",
+      "Artículo 43. Suspensión provisional."
     ]
   ],
   "sintetizara": [
@@ -72239,6 +72557,22 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-5",
       "Artículo 5. Clasificación de la cartografía oficial."
+    ]
+  ],
+  "sifones": [
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
+    ]
+  ],
+  "significadas": [
+    [
+      "BOE-A-2007-13584",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-recomp",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ]
 };

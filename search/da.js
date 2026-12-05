@@ -4577,6 +4577,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title2",
+      "art-14",
+      "Artículo 14. Inexigibilidad de la obligación de sufraga"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "datos": [
@@ -6769,6 +6787,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-29",
       "Artículo 29. Generación de un estado de conservación su"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas de reparación."
     ]
   ],
   "dato": [
@@ -10931,6 +10961,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-28",
       "Artículo 28. Incoación del expediente."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-6",
+      "Artículo 6. Trámites posteriores a la admisión del cole"
     ]
   ],
   "dada": [
@@ -12111,6 +12147,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-15",
       "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
     ]
   ],
   "danoso": [
@@ -13101,6 +13143,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-241",
       "Artículo 241. Del servicio postal en la zona franca."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-42",
+      "Artículo 42. Derecho de defensa."
     ]
   ],
   "daninos": [
@@ -15711,6 +15759,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-152",
       "Artículo 152. Tramitación de las solicitudes de autoriz"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-57",
+      "Artículo 57. Pliego de cargos."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-59",
+      "Artículo 59. Propuesta de resolución."
     ]
   ],
   "danen": [
@@ -16029,6 +16089,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-44",
       "Artículo 44. Principios aplicables a las obligaciones d"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones del ámbito temporal de la gar"
     ]
   ],
   "darseles": [
@@ -16831,6 +16897,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-1",
       "Artículo 1. Establecimiento de una zona económica exclu"
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistema de Referencia Altimétrico."
     ]
   ],
   "davpvmr": [
@@ -17043,6 +17115,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-41",
+      "Artículo 41. Registro de proyectos."
     ]
   ],
   "dadiva": [

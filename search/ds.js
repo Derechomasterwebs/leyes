@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["ds"] = {
       "art-30",
       "Artículo 30. Parámetros de clasificación de los vehícul"
     ]
+  ],
+  "dsl": [
+    [
+      "BOE-A-2007-18243",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de conservación."
+    ]
   ]
 };

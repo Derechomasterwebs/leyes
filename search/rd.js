@@ -783,6 +783,18 @@ window.BOE_SEARCH_SHARDS["rd"] = {
       "title4",
       "art-27",
       "Artículo 27. Elaboración del inventario de emisiones, v"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-18",
+      "Artículo 18. Caudales ecológicos."
     ]
   ],
   "rdse": [

@@ -351,6 +351,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title4",
       "art-75",
       "Artículo 75. Personas LGTBI en situación de sinhogarism"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "odontologo": [

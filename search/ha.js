@@ -17471,6 +17471,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Información precontractual al potencial fra"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-3",
+      "Artículo 3. Solicitudes de colegiación."
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title2",
+      "art-7",
+      "Artículo 7. Cancelación de la inscripción."
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimientos de renovación y cancelación "
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "haciendo": [
@@ -19257,6 +19281,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-19",
       "Artículo 19. Cancelación de inscripciones de antecedent"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-4",
+      "Artículo 4. Participación de control."
     ]
   ],
   "habilitante": [
@@ -23685,6 +23715,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-22",
       "Artículo 22. Del funcionamiento del Pleno y las Comisio"
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title4",
+      "art-14",
+      "Artículo 14. Habilitación del Libro de Subcontratación."
     ]
   ],
   "habilitadas": [
@@ -26151,6 +26187,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-21",
       "Artículo 21. Conservación de la naturaleza y gestión de"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-29",
+      "Artículo 29. Costes cubiertos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-24",
+      "Artículo 24. Registro de zonas protegidas."
     ]
   ],
   "habitadas": [
@@ -26243,6 +26297,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-27",
       "Artículo 27. Condiciones para las aplicaciones aéreas d"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-19",
+      "Artículo 19. Emisión de ruido de los vehículos de motor"
     ]
   ],
   "habilitantes": [
@@ -29331,6 +29391,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-83",
       "Artículo 83. Efectos de la mora."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-5",
+      "Artículo 5. Denegación de colegiación."
     ]
   ],
   "habilidades": [
@@ -31777,6 +31843,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
       "Artículo segundo. Modificación de la Ley 26/1988, de 29"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title3",
+      "art-27",
+      "Artículo 27. Notificación y aceptación de las concesion"
     ]
   ],
   "habil": [
@@ -37221,6 +37293,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-9",
       "Artículo 9. Condiciones generales para el ingreso."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-44",
+      "Artículo 44. Procedimiento Sancionador."
     ]
   ],
   "habitantes": [
@@ -39167,6 +39245,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title5",
+      "art-38",
+      "Artículo 38. Concurrencia de procedimientos penales, ad"
     ]
   ],
   "hallados": [
@@ -39319,6 +39403,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de identificadores obtenidos a partir"
     ]
   ],
   "habilitada": [
@@ -43883,6 +43973,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-54",
       "Artículo 54. Objeto del programa."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-11",
+      "Artículo 11. Instalaciones eléctricas."
     ]
   ],
   "habilitara": [
@@ -45423,6 +45519,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-104",
       "Artículo 104. Carga y recarga de cartuchería por partic"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligación de conservar datos."
+    ],
+    [
+      "BOE-A-2007-9691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hacerlas": [
@@ -46897,6 +47011,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-19",
       "Artículo 19. Determinación del estado básico."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "habida": [
@@ -48095,6 +48215,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-8",
       "Artículo 8. Obligaciones del coordinador de seguridad."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-13",
+      "Artículo 13. Naturaleza."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hayanse": [
@@ -48655,6 +48787,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "habiendolos": [
@@ -49813,6 +49951,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras condiciones exigibles a los proyectos"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-72",
+      "Artículo 72. Derecho al pleno resarcimiento."
     ]
   ],
   "habitante": [
@@ -50121,6 +50271,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-114",
       "Artículo 114. Fondo especial de financiación a favor de"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-3",
+      "Artículo 3. Zonas de promoción económica."
     ]
   ],
   "hallada": [
@@ -50807,6 +50963,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-43",
       "Artículo 43. Depósito del programa."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title3",
+      "art-10",
+      "Artículo 10. Naturaleza y Régimen Jurídico."
     ]
   ],
   "habitan": [
@@ -51491,6 +51653,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-18",
       "Artículo 18. Propaganda y actos de campaña electoral."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title2",
+      "art-15",
+      "Artículo 15. Coordinación de la Comisión Nacional de la"
     ]
   ],
   "habilitaba": [
@@ -51887,6 +52055,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios para la estimación de las demand"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title2",
+      "art-3",
+      "Artículo 3. Promoción de la lectura."
     ]
   ],
   "habeas": [
@@ -53787,6 +53967,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-49-ter",
       "Artículo 49 ter. Régimen de caudales ecológicos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "habitar": [
@@ -53867,6 +54053,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-11",
       "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hacerles": [
@@ -54843,6 +55035,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-19",
       "Artículo 19. Determinación del estado básico."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hallarsele": [
@@ -54973,6 +55171,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Nombramiento, renovación y sustitución de l"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title3",
+      "art-24",
+      "Artículo 24. Ejecución anticipada de los proyectos."
     ]
   ],
   "habitando": [
@@ -55175,6 +55379,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title2",
+      "art-4",
+      "Artículo 4. Planes de fomento de la lectura."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title3",
+      "art-7",
+      "Artículo 7. Promoción de la industria editorial y del c"
     ]
   ],
   "hacerle": [
@@ -56469,6 +56691,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-24",
       "Artículo 24. Lugar de reparación."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "habitarlas": [
@@ -58299,6 +58527,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-179",
       "Artículo 179. Normas generales."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas para la valoración de aeropuertos."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-22",
+      "Artículo 22. Coeficiente corrector del módulo de coste "
     ]
   ],
   "habilitaron": [

@@ -12077,6 +12077,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-4",
+      "Artículo 4. Aseguramiento de la calidad."
     ]
   ],
   "vayan": [
@@ -14683,6 +14689,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-21",
       "Artículo 21. Finalización y resolución del compromiso."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-30",
+      "Artículo 30. Liquidación de tarifas reguladas, primas y"
     ]
   ],
   "validaciones": [
@@ -25649,6 +25661,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-5",
+      "Artículo 5. Valoración de las construcciones de los inm"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración para el acceso a la"
     ]
   ],
   "valorando": [
@@ -26473,6 +26497,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-32",
       "Artículo 32. Ayudas para la organización de festivales "
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
     ]
   ],
   "vagones": [
@@ -27111,6 +27147,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-14",
       "Artículo 14. Clasificación y valoración."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para la creación de las Capitaní"
     ]
   ],
   "vasco": [
@@ -28267,6 +28315,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentos clínicos."
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "valorado": [
@@ -29593,6 +29647,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "valorativas": [
@@ -30625,6 +30691,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 30/1992, de 26 de no"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-46",
+      "Artículo 46. Disposiciones comunes en materia de prueba"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-50",
+      "Artículo 50. Inicio y tramitación."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-53",
+      "Artículo 53. Abstención y recusación."
     ]
   ],
   "varien": [
@@ -31661,6 +31745,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de referencia de los tipos de m"
     ]
   ],
   "variantes": [
@@ -31975,6 +32065,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-110",
       "Artículo 110. Pliego de condiciones particulares."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "variaran": [
@@ -32405,6 +32501,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-12",
       "Artículo 12. Criterios de graduación de sanciones."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-3",
+      "Artículo 3. Valoración del suelo de los inmuebles de ca"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-19",
+      "Artículo 19. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-11589",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito y forma de ejercicio de sus funcione"
     ]
   ],
   "valorados": [
@@ -34375,6 +34489,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ],
   "valencia": [
@@ -35037,6 +35163,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-119",
       "Artículo 119. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2007-15788",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los puestos tipo a efectos"
     ]
   ],
   "valenciana": [
@@ -37251,6 +37383,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-29",
       "Artículo 29. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de referencia de los tipos de m"
     ]
   ],
   "valuable": [
@@ -38409,6 +38553,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-11",
       "Artículo 11. Duplicados."
+    ],
+    [
+      "BOE-A-2007-11529",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento."
     ]
   ],
   "variedades": [
@@ -39793,6 +39943,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas para la valoración de las centrales "
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-10",
+      "Artículo 10. Instalaciones de máquinas."
     ]
   ],
   "variante": [
@@ -39921,6 +40083,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-30",
       "Artículo 30. Talleres en desuso."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-46",
+      "Artículo 46. Indicación de los análisis genéticos."
     ]
   ],
   "vaselina": [
@@ -39961,6 +40129,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title13",
       "art-17-2",
       "Artículo 17. Riesgo de descomposición."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas para la valoración de bienes inmueb"
     ]
   ],
   "valdra": [
@@ -40361,6 +40535,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-26",
+      "Artículo 26. Discriminación horaria."
     ]
   ],
   "vallado": [
@@ -41535,6 +41715,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas para la valoración de bienes inmueb"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
     ]
   ],
   "valorizable": [
@@ -43357,6 +43549,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de construcciones en los bienes inmue"
     ]
   ],
   "vajdmi": [
@@ -44995,6 +45193,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-5",
+      "Artículo 5. Valoración de las construcciones de los inm"
     ]
   ],
   "varilla": [
@@ -45707,6 +45911,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "valles": [
@@ -48169,6 +48379,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ],
   "variarlas": [
@@ -49343,6 +49559,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title38",
       "art-7-10",
       "Artículo 7. Control de temperaturas."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas para la valoración de bienes inmueb"
     ]
   ],
   "vaporizar": [

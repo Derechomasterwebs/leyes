@@ -637,6 +637,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-7",
       "Artículo 7. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title6",
+      "art-41",
+      "Artículo 41. Incidencias de la titularidad posteriores "
     ]
   ],
   "pymes": [
@@ -1167,6 +1173,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-5",
       "Artículo 5. Entidades no mercantiles."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-3-3",
+      "Artículo 3.ter. Conjuntos de datos de alto valor."
     ]
   ],
   "pygmaeus": [

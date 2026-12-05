@@ -2189,6 +2189,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-15",
       "Artículo 15. Disposiciones especiales para las pruebas "
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title1",
+      "art-5",
+      "Artículo 5. Creación y supresión de los Distritos Marít"
     ]
   ],
   "nacional": [
@@ -3267,6 +3273,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito geográfico de competencias de las Ca"
     ]
   ],
   "nauticas": [
@@ -3893,6 +3905,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-15",
       "Artículo 15. Disposiciones especiales para las pruebas "
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-20",
+      "Artículo 20. Emisión de ruido de embarcaciones de recre"
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de los Jefes de Distritos Maríti"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title3",
+      "art-19",
+      "Artículo 19. Autocertificación anual."
     ]
   ],
   "navegaciones": [
@@ -7947,6 +7977,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-452",
       "Artículo 452. Subsidiariedad."
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones del Capitán Marítimo."
     ]
   ],
   "nacionalidad": [
@@ -9339,6 +9375,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-33",
       "Artículo 33. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistema de Referencia Altimétrico."
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title2",
+      "art-5",
+      "Artículo 5. Representación planimétrica de cartografía "
     ]
   ],
   "naval": [
@@ -11397,6 +11445,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-11",
       "Artículo 11. Condiciones básicas de accesibilidad a la "
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title3",
+      "art-18",
+      "Artículo 18. Reconocimientos y certificados."
     ]
   ],
   "nacimiento": [
@@ -13761,6 +13815,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-33",
       "Artículo 33. Urbanismo y vivienda."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-18",
+      "Artículo 18. Caudales ecológicos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-24",
+      "Artículo 24. Registro de zonas protegidas."
     ]
   ],
   "nacera": [
@@ -16301,6 +16367,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión de Evaluación del Deporte de Alto "
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-3",
+      "Artículo 3. El Patronato."
     ]
   ],
   "nauticos": [
@@ -19377,6 +19455,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-50",
       "Artículo 50. Derecho a no ser juzgado o condenado penal"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-6",
+      "Artículo 6. No discriminación."
     ]
   ],
   "nace": [
@@ -19989,6 +20073,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-112",
       "Artículo 112. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title4",
+      "art-21",
+      "Artículo 21. Aprobación de los planes económico-financi"
     ]
   ],
   "nave": [
@@ -22155,6 +22245,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-15",
       "Artículo 15. Disposiciones especiales para las pruebas "
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title1",
+      "art-8",
+      "Artículo 8. Realización de obras o modificaciones marít"
     ]
   ],
   "naufragar": [
@@ -22581,6 +22677,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-22",
       "Artículo 22. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas para la valoración de las centrales "
     ]
   ],
   "nazantini": [
@@ -22977,6 +23079,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-14",
       "Artículo 14. Normas específicas de seguridad."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "naturalizado": [
@@ -24247,6 +24355,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-15",
       "Artículo 15. Disposiciones especiales para las pruebas "
+    ]
+  ],
+  "nayade": [
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-14",
+      "Artículo 14. Intercambio de información y sistema de in"
     ]
   ]
 };

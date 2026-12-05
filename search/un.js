@@ -2617,6 +2617,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-11",
       "Artículo 11. Ordenación de las actuaciones de inspecció"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "unicamente": [
@@ -14319,6 +14325,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificaciones unilaterales y pagos comerc"
+    ],
+    [
+      "BOE-A-2007-11529",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
     ]
   ],
   "unitariamente": [
@@ -14563,6 +14575,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title11",
       "art-393",
       "Artículo 393. Contenido del derecho a la cuota de liqui"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-27",
+      "Artículo 27. Suspensión de derechos políticos."
     ]
   ],
   "uniendose": [
@@ -15533,6 +15551,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-19",
       "Artículo 19. Cancelación."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-63",
+      "Artículo 63. Sanciones."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-67",
+      "Artículo 67. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-73",
+      "Artículo 73. Responsabilidad conjunta y solidaria."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "unanimemente": [
@@ -16939,6 +16981,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-12",
       "Artículo 12. Nombramiento de Académicos de Honor."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-18",
+      "Artículo 18. Funcionamiento."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-8",
+      "Artículo 8. Supuestos excluidos de la oferta obligatori"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title3",
+      "art-11",
+      "Artículo 11. Excepciones a la oferta pública de exclusi"
     ]
   ],
   "unidas": [
@@ -18581,6 +18641,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
       "Artículo cuarto. Modificación del Reglamento sobre cola"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-14",
+      "Artículo 14. Medidas en relación con los beneficios fis"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-38",
+      "Artículo 38. Deterioro temporal del estado de las masas"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "universalidad": [
@@ -19101,6 +19179,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "unitario": [
@@ -21829,6 +21913,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "unida": [
@@ -23389,6 +23479,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2007-13179",
+      "title3",
+      "art-4",
+      "Artículo 4. Órganos de gobierno."
     ]
   ],
   "unspsc": [
@@ -24733,6 +24829,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-15",
       "Artículo 15. Especificaciones particulares de las empre"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title6",
+      "art-36",
+      "Artículo 36. Régimen de recursos en relación con actos "
     ]
   ],
   "univoca": [
@@ -25073,6 +25181,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-undecimo-modificacion-del-real-decreto-365-2005-de-",
       "Artículo undécimo. Modificación del Real Decreto 365/20"
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title2",
+      "art-6",
+      "Artículo 6. Prohibición de derechos exclusivos."
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
     ]
   ],
   "unifamiliares": [
@@ -26135,6 +26255,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-13",
       "Artículo 13. Órgano Central del Servicio de Catalogació"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-20",
+      "Artículo 20. Cesión de la energía eléctrica generada en"
     ]
   ],
   "unit": [
@@ -30181,6 +30307,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-108",
       "Artículo 108. Otras subvenciones a las Entidades locale"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-4",
+      "Artículo 4. Participación de control."
     ]
   ],
   "unificadas": [
@@ -30371,6 +30503,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-25",
       "Artículo 25. Autoridad laboral competente."
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title4",
+      "art-26",
+      "Artículo 26. Publicidad del plan económico-financiero."
     ]
   ],
   "unicameral": [
@@ -31559,6 +31697,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-10",
       "Artículo 10. Potencia de los proyectos."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-3",
+      "Artículo 3. Potencia de las instalaciones."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones de los productores en régimen"
     ]
   ],
   "unifilar": [
@@ -32631,6 +32781,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-5",
       "Artículo 5. Características de la receta médica oficial"
+    ]
+  ],
+  "unifining": [
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ]
 };

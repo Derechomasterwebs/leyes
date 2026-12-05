@@ -451,6 +451,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones del Capitán Marítimo."
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de los Jefes de Distritos Maríti"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Construcción, integridad de estanqueidad y "
     ]
   ],
   "fondeados": [
@@ -26091,6 +26109,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-42",
+      "Artículo 42. Tratamiento de la información confidencial"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-63",
+      "Artículo 63. Sanciones."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-9",
+      "Artículo 9. El precio fijo."
     ]
   ],
   "folletos": [
@@ -26441,6 +26489,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-18",
+      "Artículo 18. Contenido del folleto."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-22",
+      "Artículo 22. Publicación de la oferta por el oferente."
     ]
   ],
   "formados": [
@@ -26893,6 +26953,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-18",
       "Artículo 18. Cuota de pantalla."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "foro": [
@@ -33785,6 +33851,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-22",
       "Artículo 22. Modificación del Texto Articulado de la Le"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones de otros sujetos."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones muy graves."
     ]
   ],
   "for": [
@@ -44071,6 +44167,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-10",
       "Artículo 10. El Pleno del Patronato."
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-5",
+      "Artículo 5. Funcionamiento del Patronato."
     ]
   ],
   "formadas": [
@@ -44541,6 +44643,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-17",
       "Artículo 17. Fomento de la actividad económica en el me"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "formal": [
@@ -46785,6 +46893,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-47",
       "Artículo 47. Procedimiento para el reconocimiento del d"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-72",
+      "Artículo 72. Organización y procedimiento para hacer ef"
     ]
   ],
   "formulan": [
@@ -47679,6 +47793,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-7",
       "Artículo 7. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-9",
+      "Artículo 9. Libro de registro de actividades de seguido"
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title1",
+      "art-7",
+      "Artículo 7. Coordinación con otros organismos y entidad"
     ]
   ],
   "foral": [
@@ -50639,6 +50765,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-12",
       "Artículo 12. Funcionamiento."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-18",
+      "Artículo 18. Contenido del folleto."
     ]
   ],
   "forense": [
@@ -51277,6 +51409,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento de evaluación de laboratorios"
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-5",
+      "Artículo 5. Laboratorios acreditados."
     ]
   ],
   "foros": [
@@ -56079,6 +56217,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-8",
       "Artículo 8. Relación de las personas que se ofrecen par"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title3",
+      "art-20",
+      "Artículo 20. Modelos de certificados."
     ]
   ],
   "formulasen": [
@@ -56659,6 +56803,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-17",
       "Artículo 17. Cartografía inscribible."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-4",
+      "Artículo 4. Censo de zonas de aguas de baño."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title7",
+      "art-44",
+      "Artículo 44. Facultades de la Dirección General de Fond"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-9",
+      "Artículo 9. El precio fijo."
     ]
   ],
   "formularse": [
@@ -59521,6 +59683,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-90",
       "Artículo 90. Registro de inspecciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-9",
+      "Artículo 9. Libro de registro de actividades de seguido"
     ]
   ],
   "forzoso": [
@@ -62285,6 +62453,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
     ]
   ],
   "forenses": [
@@ -63079,6 +63253,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-32",
       "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2007-15788",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-8",
+      "Artículo 8. Composición de la Subcomisión de Protección"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición de la Subcomisión contra el Do"
     ]
   ],
   "formasen": [
@@ -64749,6 +64941,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-8",
       "Artículo 8. Solicitudes."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-4",
+      "Artículo 4. Censo de zonas de aguas de baño."
     ]
   ],
   "fortalecimiento": [
@@ -65189,6 +65387,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
     ]
   ],
   "fortalezas": [
@@ -65565,6 +65769,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-6",
       "Artículo 6. Formadores."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas para promover la formación y educac"
     ]
   ],
   "fotogrametria": [
@@ -66111,6 +66321,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-125",
       "Artículo 125. Transmisiones forzosas."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title3",
+      "art-11",
+      "Artículo 11. Excepciones a la oferta pública de exclusi"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title10",
+      "art-47",
+      "Artículo 47. Condiciones para las compraventas forzosas"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title10",
+      "art-48",
+      "Artículo 48. Procedimiento para las compraventas forzos"
     ]
   ],
   "fotovoltaicas": [
@@ -66215,6 +66443,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-14",
       "Artículo 14. Inspección de las instalaciones fotovoltai"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-3",
+      "Artículo 3. Potencia de las instalaciones."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones de los productores en régimen"
     ]
   ],
   "fotovoltaico": [
@@ -66357,6 +66597,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-14",
       "Artículo 14. Inspección de las instalaciones fotovoltai"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "fortuita": [
@@ -68985,6 +69231,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-83",
+      "Artículo 83. Fomento de la actividad investigadora del "
     ]
   ],
   "fonetica": [
@@ -70827,6 +71079,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title17",
       "art-8-4",
       "Artículo 8. Lugar de implantación y cubetos."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fotografico": [
@@ -71973,6 +72231,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-57",
       "Artículo 57. Capacidad para ejercer un buen gobierno e "
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title1",
+      "art-10",
+      "Artículo 10. Criterios de valoración sustantiva."
     ]
   ],
   "forjaron": [
@@ -72007,6 +72271,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-167",
       "Artículo 167. Procedimiento para la declaración de la c"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "foliacion": [
@@ -73367,6 +73637,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "focas": [
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -8245,6 +8245,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-2",
       "Artículo 2. Derechos de Cobro susceptibles de cesión al"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "ecologicas": [
@@ -8517,6 +8523,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-19",
       "Artículo 19. Planificación ambiental."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-6",
+      "Artículo 6. Ecorregiones y tipos de masas de agua super"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-37",
+      "Artículo 37. Objetivos medioambientales menos rigurosos"
     ]
   ],
   "ecologicos": [
@@ -10479,6 +10497,78 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-22",
       "Artículo 22. Creación y mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de referencia de los tipos de m"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-8",
+      "Artículo 8. Masas de agua artificiales y muy modificada"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-18",
+      "Artículo 18. Caudales ecológicos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-26",
+      "Artículo 26. Clasificación del estado de las aguas supe"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-27",
+      "Artículo 27. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-28",
+      "Artículo 28. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-29",
+      "Artículo 29. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-30",
+      "Artículo 30. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-31",
+      "Artículo 31. Evaluación y presentación del estado de la"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-35",
+      "Artículo 35. Objetivos medioambientales."
     ]
   ],
   "economizando": [
@@ -10487,6 +10577,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-40",
       "Artículo 40. Objetivos y criterios de la planificación "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-1",
+      "Artículo 1. Objetivos y criterios de la planificación h"
     ]
   ],
   "ecorregiones": [
@@ -10495,6 +10591,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-42",
       "Artículo 42. Contenido de los planes hidrológicos de cu"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-6",
+      "Artículo 6. Ecorregiones y tipos de masas de agua super"
     ]
   ],
   "eclipses": [
@@ -11517,6 +11625,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title4",
+      "art-14",
+      "Artículo 14. Contraprestación ofrecida."
     ]
   ],
   "ecofin": [
@@ -12007,6 +12121,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-10",
       "Artículo 10. Identificación de los recursos naturales y"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-52",
+      "Artículo 52. Medidas para prevenir o reducir las reperc"
     ]
   ],
   "ecr": [
@@ -14377,6 +14503,14 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-9",
       "Artículo 9. Caracterización del agente causante del dañ"
+    ]
+  ],
+  "economizadoras": [
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-47",
+      "Artículo 47. Medidas para fomentar un uso eficiente y s"
     ]
   ]
 };

@@ -7099,6 +7099,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-8",
       "Artículo 8. Etiquetado específico de los preparados de "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "nulo": [
@@ -14067,6 +14073,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-9",
       "Artículo 9. Procedimientos y modelos de recogida de dat"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-10",
+      "Artículo 10. Exclusiones al precio fijo."
     ]
   ],
   "numismatico": [
@@ -15627,6 +15639,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-26",
       "Artículo 26. Relación numérica profesor-alumnado."
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title2",
+      "art-6",
+      "Artículo 6. Corte de hojas y numeración de cartografía "
     ]
   ],
   "nupcias": [
@@ -16297,6 +16315,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-8",
+      "Artículo 8. Número internacional de libros y publicacio"
     ]
   ],
   "nucleares": [
@@ -17381,6 +17417,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-8",
+      "Artículo 8. Número internacional de libros y publicacio"
     ]
   ],
   "num": [
@@ -17913,6 +17955,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-8",
+      "Artículo 8. Número internacional de libros y publicacio"
     ]
   ],
   "nutrira": [
@@ -18489,6 +18537,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title15",
       "art-502",
       "Artículo 502. Cálculo del valor de nuevas acciones some"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-29",
+      "Artículo 29. Régimen de energía reactiva."
     ]
   ],
   "numeral": [
@@ -19291,6 +19345,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos de los beneficiarios."
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Centro Documental de la Memori"
     ]
   ],
   "nube": [
@@ -19407,6 +19467,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title13",
       "art-16-2",
       "Artículo 16. Riesgo de polimerización."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-39",
+      "Artículo 39. Deberes de colaboración e información."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-40",
+      "Artículo 40. Facultades de inspección."
     ]
   ],
   "nutritiva": [
@@ -20855,6 +20927,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title2",
+      "art-6",
+      "Artículo 6. Corte de hojas y numeración de cartografía "
     ]
   ],
   "nucleoelectrica": [
@@ -21181,6 +21259,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-142",
       "Artículo 142"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title2",
+      "art-4",
+      "Artículo 4. Planes de fomento de la lectura."
     ]
   ],
   "nuts": [
@@ -21631,6 +21715,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos de la instancia de la solicitud "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nutre": [

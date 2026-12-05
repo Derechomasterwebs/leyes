@@ -8499,6 +8499,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-27",
       "Artículo 27. Consulta del fichero."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "utilizan": [
@@ -11285,6 +11291,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de inclusión en el Registro d"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-3",
+      "Artículo 3. Potencia de las instalaciones."
     ]
   ],
   "utilizada": [
@@ -16759,6 +16771,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-10",
       "Artículo 10. Subvenciones para facilitar la movilidad g"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-6",
+      "Artículo 6. Ecorregiones y tipos de masas de agua super"
     ]
   ],
   "utilizandolas": [
@@ -17541,6 +17559,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-5",
       "Artículo 5. Protección especial durante el embarazo y l"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-30",
+      "Artículo 30. Limitaciones a la investigación con los em"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-48",
+      "Artículo 48. Consentimiento."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones."
     ]
   ],
   "utm": [
@@ -17609,6 +17651,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-4",
       "Artículo 4. Contenido, elaboración y difusión."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-5",
+      "Artículo 5. Delimitación de los distintos tipos de área"
     ]
   ],
   "utillaje": [

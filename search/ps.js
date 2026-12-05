@@ -547,6 +547,48 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las personas embarcadas."
+    ],
+    [
+      "BOE-A-2007-19879",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 6/198"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-4",
+      "Artículo 4. Consumo y venta de bebidas alcohólicas y de"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de acceso al recinto."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-11",
+      "Artículo 11. Control y gestión de accesos y de ventas d"
     ]
   ],
   "psicologicos": [
@@ -1815,6 +1857,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho a la integridad de la persona."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
     ]
   ],
   "psicologos": [
@@ -2281,6 +2329,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "psiquico": [
@@ -2487,6 +2541,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-32",
       "Artículo 32. Prohibición del trabajo infantil y protecc"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "psiquicamente": [
@@ -3859,6 +3919,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-9",
       "Artículo 9. Evaluaciones para la renovación del comprom"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "psicofisicas": [
@@ -6653,6 +6719,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos específicos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-54",
+      "Artículo 54. Cribado genético."
     ]
   ],
   "psicotecnico": [

@@ -286,5 +286,13 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "art-8",
       "Artículo 8. Solicitudes."
     ]
+  ],
+  "mtn50": [
+    [
+      "BOE-A-2007-15822",
+      "title2",
+      "art-6",
+      "Artículo 6. Corte de hojas y numeración de cartografía "
+    ]
   ]
 };

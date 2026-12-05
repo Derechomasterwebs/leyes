@@ -10177,6 +10177,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-21",
       "Artículo 21. Oficina Española de Aseguradores de Automó"
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "operador": [
@@ -11381,6 +11399,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
       "Artículo cuarto. Modificación del Reglamento sobre cola"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title6",
+      "art-29",
+      "Artículo 29. Régimen opcional de neutralización de otra"
     ]
   ],
   "operadores": [
@@ -17273,6 +17297,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-9",
+      "Artículo 9. Estabilidad y francobordo."
     ]
   ],
   "operara": [
@@ -17659,6 +17689,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title4",
+      "art-9",
+      "Artículo 9. Método de determinación."
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title4",
+      "art-12",
+      "Artículo 12. Liquidación definitiva."
     ]
   ],
   "optara": [
@@ -17835,6 +17877,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-12",
       "Artículo 12. Ayudas adicionales."
+    ],
+    [
+      "BOE-A-2007-13025",
+      "title1",
+      "art-3",
+      "Artículo 3. Efectos de la incorporación al Sistema Espe"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-53",
+      "Artículo 53. Resoluciones del Consejo de la Comisión Na"
     ]
   ],
   "optar": [
@@ -22803,6 +22857,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-21",
       "Artículo 21. No discriminación."
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-8",
+      "Artículo 8. De los derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-24",
+      "Artículo 24. Informe del órgano de administración de la"
     ]
   ],
   "oportunidad": [
@@ -27009,6 +27087,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-57",
       "Artículo 57. Formulario abreviado de notificación."
+    ],
+    [
+      "BOE-A-2007-9691",
+      "title2",
+      "art-5",
+      "Artículo 5. Métodos de cálculo de la electricidad de co"
     ]
   ],
   "operar": [
@@ -29869,6 +29953,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-9",
       "Artículo 9. Actualización de balances."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-42",
+      "Artículo 42. Derecho de defensa."
     ]
   ],
   "opera": [
@@ -31573,6 +31663,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-26-1988-de-29-de-jul",
       "Artículo segundo. Modificación de la Ley 26/1988, de 29"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de permanencia en el recinto."
     ]
   ],
   "optase": [
@@ -31647,6 +31743,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-10",
       "Artículo 10. Conservación del contrato de empleados de "
+    ],
+    [
+      "BOE-A-2007-13025",
+      "title1",
+      "art-3",
+      "Artículo 3. Efectos de la incorporación al Sistema Espe"
     ]
   ],
   "opticos": [
@@ -32165,6 +32267,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-66",
       "Artículo 66. Denegación de colegiación."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-5",
+      "Artículo 5. Denegación de colegiación."
     ]
   ],
   "opongan": [
@@ -33507,6 +33615,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-11529",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
     ]
   ],
   "oponen": [
@@ -33587,6 +33701,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-49",
       "Artículo 49. Autorización."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-26",
+      "Artículo 26. Autorizaciones exigidas por otros organism"
     ]
   ],
   "opusiere": [
@@ -34907,6 +35027,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-58",
       "Artículo 58. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-16-bis",
+      "Artículo 16 bis. Identificación de impactos y análisis "
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-14",
+      "Artículo 14. El Sistema Español de Bibliotecas."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-15",
+      "Artículo 15. La cooperación bibliotecaria."
     ]
   ],
   "operatividad": [
@@ -35419,6 +35557,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-28",
       "Artículo 28. Competencias."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de construcciones en los bienes inmue"
     ]
   ],
   "optimicen": [
@@ -38231,6 +38375,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas de prevención contra la colisión."
+    ],
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "opcionales": [
@@ -38587,6 +38737,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-6",
+      "Artículo 6. Ecorregiones y tipos de masas de agua super"
     ]
   ],
   "optativa": [
@@ -38823,6 +38979,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "operada": [
@@ -39199,6 +39361,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2º."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title10",
+      "art-48",
+      "Artículo 48. Procedimiento para las compraventas forzos"
     ]
   ],
   "opuestos": [
@@ -40627,6 +40795,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-61",
+      "Artículo 61. Sujetos infractores."
     ]
   ],
   "opaq": [

@@ -721,6 +721,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-24",
       "Artículo 24. Proclamación de electos y acta de proclama"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-5",
+      "Artículo 5. Matrícula de los buques y embarcaciones."
     ]
   ],
   "blanqueo": [
@@ -4429,6 +4435,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-13",
       "Artículo 13. Autorizaciones de liberación o puesta a di"
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title2",
+      "art-5",
+      "Artículo 5. Período de conservación de los datos."
     ]
   ],
   "blockchain": [

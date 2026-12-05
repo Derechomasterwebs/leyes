@@ -4107,6 +4107,60 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-39",
+      "Artículo 39. Condiciones para las nuevas modificaciones"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y garantías de la investigación "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-7",
+      "Artículo 7. Gratuidad."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-8",
+      "Artículo 8. Trazabilidad y seguridad."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-33",
+      "Artículo 33. Obtención de células de origen embrionario"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
     ]
   ],
   "hundimiento": [
@@ -10123,6 +10177,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "humos": [
@@ -10966,6 +11026,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
     ],
     [
       "BOE-A-2010-8115",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones del ámbito temporal de la gar"
+    ],
+    [
+      "BOE-A-2007-18392",
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
@@ -12739,6 +12811,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-18",
+      "Artículo 18. Caudales ecológicos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-24",
+      "Artículo 24. Registro de zonas protegidas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-55",
+      "Artículo 55. Medidas complementarias."
     ]
   ],
   "huerfanos": [
@@ -13697,6 +13787,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-48",
       "Artículo 48. Autorización excepcional del Consejo de Mi"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-18",
+      "Artículo 18. Caudales ecológicos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-24",
+      "Artículo 24. Registro de zonas protegidas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-81",
+      "Artículo 81. Estructura formal del plan hidrológico de "
     ]
   ],
   "huerfano": [
@@ -14501,6 +14609,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-13",
       "Artículo 13. Establecimiento de requisitos técnicos y d"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones de los productores en régimen"
     ]
   ],
   "hungria": [
@@ -15345,6 +15459,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "huertas": [
@@ -15739,6 +15865,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-4-3",
       "Artículo 4. Ensayos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "huyen": [
@@ -16127,6 +16259,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-1",
       "Artículo 1. Declaración del Corredor de migración de ce"
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de conservación."
     ]
   ],
   "huesna": [

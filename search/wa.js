@@ -57,6 +57,18 @@ window.BOE_SEARCH_SHARDS["wa"] = {
       "title1",
       "articulo-primero-modificacion-del-plan-general-de-contabilid",
       "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-3",
+      "Artículo 3. Oferta obligatoria cuando se alcanza el con"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title3",
+      "art-10",
+      "Artículo 10. Oferta por exclusión."
     ]
   ],
   "walp": [

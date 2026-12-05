@@ -3279,6 +3279,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title2",
+      "art-18",
+      "Artículo 18. Colaboración de la Comisión Nacional de lo"
     ]
   ],
   "ayuntamiento": [
@@ -4537,6 +4543,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2007-15788",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ayudarse": [
@@ -4737,6 +4749,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones de otros sujetos."
     ]
   ],
   "ayude": [
@@ -4937,6 +4961,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
     ]
   ],
   "ayamonte": [

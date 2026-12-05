@@ -8087,6 +8087,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-35",
       "Artículo 35. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2007-15788",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los puestos tipo a efectos"
     ]
   ],
   "crean": [
@@ -8905,6 +8911,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-5",
       "Artículo 5. Del Pleno, de la Comisión Permanente y de l"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "crudo": [
@@ -9303,6 +9315,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-82",
       "Artículo 82. Empresas de primera transformación de taba"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "cruzados": [
@@ -10251,6 +10275,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-35",
       "Artículo 35. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2007-13584",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-recomp",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "cria": [
@@ -12177,6 +12207,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional de Escultura."
+    ],
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales del sistema de calidad"
     ]
   ],
   "creadas": [
@@ -15203,6 +15239,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-10",
       "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen administrativo de la reutilización."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title6",
+      "art-90",
+      "Artículo 90. Disposiciones generales."
     ]
   ],
   "crearse": [
@@ -15955,6 +16003,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-29",
       "Artículo 29. Infraestructura de Datos Espaciales de Esp"
+    ],
+    [
+      "BOE-A-2007-16340",
+      "title1",
+      "art-3",
+      "Artículo 3. Representación de otras organizaciones."
     ]
   ],
   "creen": [
@@ -16689,6 +16743,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-8",
       "Artículo 8. Tipos y dimensiones mínimas de los proyecto"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-7",
+      "Artículo 7. Clases de proyectos promocionables."
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-4",
+      "Artículo 4. El Pleno."
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-6",
+      "Artículo 6. El Embajador Extraordinario y Plenipotencia"
     ]
   ],
   "cree": [
@@ -20333,6 +20405,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-3",
       "Artículo 3. Secretaría de la Comisión."
+    ],
+    [
+      "BOE-A-2007-11529",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
     ]
   ],
   "crecimiento": [
@@ -22181,6 +22259,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "criados": [
@@ -22613,6 +22697,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-32",
       "Artículo 32. Experiencia operativa."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-48",
+      "Artículo 48. Consentimiento."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-54",
+      "Artículo 54. Cribado genético."
     ]
   ],
   "crisis": [
@@ -23809,6 +23911,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-3",
       "Artículo 3. Misión y fines."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title3",
+      "art-5",
+      "Artículo 5. Promoción de los autores."
     ]
   ],
   "cruzar": [
@@ -24205,6 +24313,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Reducción de los tiempos de descanso."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-16",
+      "Artículo 16. Presiones sobre las masas de agua subterrá"
     ]
   ],
   "cronicidad": [
@@ -25311,6 +25425,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-20",
       "Artículo 20. Sistema de registro."
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title4",
+      "art-15",
+      "Artículo 15. Contenido del Libro de Subcontratación."
     ]
   ],
   "creciente": [
@@ -25633,6 +25753,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-32",
       "Artículo 32. Producción."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "creadores": [
@@ -25725,6 +25851,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-12",
       "Artículo 12. Procedimiento de selección de las entidade"
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "critica": [
@@ -26243,6 +26375,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-83-ter",
+      "Artículo 83 ter. Notificación de los planes hidrológico"
     ]
   ],
   "crecidas": [
@@ -26383,6 +26521,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas para la valoración de presas, salto"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-81",
+      "Artículo 81. Estructura formal del plan hidrológico de "
     ]
   ],
   "croquis": [
@@ -26529,6 +26679,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-8",
       "Artículo 8. Actuaciones básicas."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title7",
+      "art-44",
+      "Artículo 44. Facultades de la Dirección General de Fond"
     ]
   ],
   "crediticio": [
@@ -26963,6 +27119,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de inclusión en el Registro d"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-28",
+      "Artículo 28. Funciones del Secretario."
     ]
   ],
   "cruzado": [
@@ -27067,6 +27229,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-4-4",
       "Artículo 4. Uso restrictivo."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-9",
+      "Artículo 9. Precio equitativo."
     ]
   ],
   "crucetas": [
@@ -28959,6 +29127,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-54",
+      "Artículo 54. Cribado genético."
     ]
   ],
   "cruda": [
@@ -30877,6 +31057,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-6",
+      "Artículo 6. Control de la calidad de las aguas de baño."
     ]
   ],
   "creyese": [
@@ -31471,6 +31657,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
     ]
   ],
   "cromatografico": [
@@ -31677,6 +31869,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-17",
       "Artículo 17. Orientación y tutoría académica de los est"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-72",
+      "Artículo 72. Organización y procedimiento para hacer ef"
     ]
   ],
   "criogenicos": [
@@ -31873,6 +32071,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Principio de igualdad y no discriminación e"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
     ]
   ],
   "criptograficas": [
@@ -31916,6 +32120,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
     ],
     [
       "BOE-A-2020-7044",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10867",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -32849,6 +33059,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-42",
       "Artículo 42. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ],
   "criptograficos": [
@@ -33571,6 +33787,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-10",
       "Artículo 10. Metas de rendimiento en materia de segurid"
+    ],
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "criosfericas": [
@@ -33751,6 +33973,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. Publicaciones excluidas del depósito legal."
+    ]
+  ],
+  "cracking": [
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
+    ]
+  ],
+  "cronoestratigrafica": [
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
+    ]
+  ],
+  "crioconservados": [
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-36",
+      "Artículo 36. Acceso a los ovocitos y a los preembriones"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones."
     ]
   ]
 };

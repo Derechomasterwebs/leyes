@@ -7761,6 +7761,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-5",
       "Artículo 5. Clasificación de la cartografía oficial."
+    ],
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenidos y elaboración del estudio gener"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-66",
+      "Artículo 66. Organización del biobanco."
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Centro Documental de la Memori"
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-3",
+      "Artículo 3. El Patronato."
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-5",
+      "Artículo 5. Funcionamiento del Patronato."
     ]
   ],
   "historicos": [
@@ -9001,6 +9043,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-28",
       "Artículo 28. Funciones."
+    ],
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-66-bis",
+      "Artículo 66 bis. Contenido de los planes especiales de "
     ]
   ],
   "hidraulicos": [
@@ -9615,6 +9669,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-14",
       "Artículo 14. Coordinación con los planes hidrológicos d"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-67",
+      "Artículo 67. Contenido del Plan Hidrológico Nacional."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-69",
+      "Artículo 69. Condiciones de las transferencias."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-85",
+      "Artículo 85. Elaboración del Plan Hidrológico Nacional."
     ]
   ],
   "hierbas": [
@@ -13563,6 +13641,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-1",
+      "Artículo 1. Objetivos y criterios de la planificación h"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-67",
+      "Artículo 67. Contenido del Plan Hidrológico Nacional."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenidos y elaboración del estudio gener"
     ]
   ],
   "hidricos": [
@@ -14093,6 +14195,66 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-25",
       "Artículo 25. Agua."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-1",
+      "Artículo 1. Objetivos y criterios de la planificación h"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-11",
+      "Artículo 11. Inventario de recursos hídricos naturales."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-15",
+      "Artículo 15. Presiones sobre las masas de agua superfic"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-19",
+      "Artículo 19. Sistemas de explotación."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-21",
+      "Artículo 21. Balances, asignación y reserva de recursos"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-47",
+      "Artículo 47. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenidos y elaboración del estudio gener"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title5",
+      "art-88",
+      "Artículo 88. Aspectos objeto de seguimiento específico."
     ]
   ],
   "hidraulico": [
@@ -16589,6 +16751,108 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Estructura orgánica y funciones."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-25-bis",
+      "Artículo 25 bis. Sistema de información de los registro"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-31",
+      "Artículo 31. Evaluación y presentación del estado de la"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-35",
+      "Artículo 35. Objetivos medioambientales."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-41",
+      "Artículo 41. Caracterización económica del uso del agua"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-45-bis",
+      "Artículo 45 bis. Medidas para aplicar el planteamiento "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-64",
+      "Artículo 64. Lista de autoridades competentes designada"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-69",
+      "Artículo 69. Condiciones de las transferencias."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-73",
+      "Artículo 73. Información pública."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-74",
+      "Artículo 74. Consulta pública."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-81",
+      "Artículo 81. Estructura formal del plan hidrológico de "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-83-bis",
+      "Artículo 83 bis. Publicación de los planes hidrológicos"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title5",
+      "art-87",
+      "Artículo 87. Seguimiento de los planes hidrológicos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title5",
+      "art-89",
+      "Artículo 89. Revisión de los planes hidrológicos de cue"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title5",
+      "art-89-bis",
+      "Artículo 89 bis. Aplicación de las previsiones del plan"
     ]
   ],
   "hipotecarios": [
@@ -18123,6 +18387,216 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Determinación e inversión de tendencias sig"
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-4",
+      "Artículo 4. Censo de zonas de aguas de baño."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-9",
+      "Artículo 9. Identificación y delimitación de masas de a"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-11",
+      "Artículo 11. Inventario de recursos hídricos naturales."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios para la estimación de las demand"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-17-bis",
+      "Artículo 17 bis. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-20",
+      "Artículo 20. Reserva de recursos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-31",
+      "Artículo 31. Evaluación y presentación del estado de la"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-37",
+      "Artículo 37. Objetivos medioambientales menos rigurosos"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-41",
+      "Artículo 41. Caracterización económica del uso del agua"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-42",
+      "Artículo 42. Recuperación del coste de los servicios de"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-49-bis",
+      "Artículo 49 bis. Medidas para evitar o controlar la con"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-49-ter",
+      "Artículo 49 ter. Medidas para garantizar las condicione"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-62",
+      "Artículo 62. Registro de los programas y planes más det"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-66",
+      "Artículo 66. Reservas de agua y de terrenos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-67",
+      "Artículo 67. Contenido del Plan Hidrológico Nacional."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-68",
+      "Artículo 68. Coordinación de los planes hidrológicos de"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-71",
+      "Artículo 71. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-75",
+      "Artículo 75. Participación activa."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-76",
+      "Artículo 76. Etapas en la elaboración de los planes hid"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-81",
+      "Artículo 81. Estructura formal del plan hidrológico de "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-82",
+      "Artículo 82. Instrucciones y recomendaciones técnicas c"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-83",
+      "Artículo 83. Aprobación de los planes hidrológicos de c"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-83-bis",
+      "Artículo 83 bis. Publicación de los planes hidrológicos"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-83-ter",
+      "Artículo 83 ter. Notificación de los planes hidrológico"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-86",
+      "Artículo 86. Aprobación del Plan Hidrológico Nacional."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title5",
+      "art-87",
+      "Artículo 87. Seguimiento de los planes hidrológicos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title5",
+      "art-89",
+      "Artículo 89. Revisión de los planes hidrológicos de cue"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title5",
+      "art-89-ter",
+      "Artículo 89 ter. Seguimiento del plan especial de sequí"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title5",
+      "art-89-quater",
+      "Artículo 89 quater. Actualización del plan especial de "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title6",
+      "art-90",
+      "Artículo 90. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title6",
+      "art-91",
+      "Artículo 91. Otros efectos particulares."
     ]
   ],
   "hicieron": [
@@ -20759,6 +21233,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-34",
       "Artículo 34. Elaboración del análisis de riesgos medioa"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-41",
+      "Artículo 41. Caracterización económica del uso del agua"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title5",
+      "art-89",
+      "Artículo 89. Revisión de los planes hidrológicos de cue"
+    ],
+    [
+      "BOE-A-2007-9691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hipotecados": [
@@ -22205,6 +22697,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-189",
       "Artículo 189."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title5",
+      "art-31",
+      "Artículo 31. Autonomía de gestión."
     ]
   ],
   "hipotecables": [
@@ -25607,6 +26105,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-81",
+      "Artículo 81. Estructura formal del plan hidrológico de "
     ]
   ],
   "hiciese": [
@@ -26213,6 +26717,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-11",
+      "Artículo 11. Inventario de recursos hídricos naturales."
     ]
   ],
   "hizo": [
@@ -28563,6 +29073,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-14",
       "Artículo 14. Evaluación inicial del emplazamiento."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "hidrogeologica": [
@@ -28923,6 +29439,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-10",
       "Artículo 10. Líneas de actuación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-17-bis",
+      "Artículo 17 bis. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-66-bis",
+      "Artículo 66 bis. Contenido de los planes especiales de "
     ]
   ],
   "hidrogeologicas": [
@@ -28979,6 +29507,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-44",
       "Artículo 44. Materiales que entren en contacto con el a"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "hidrogeologico": [
@@ -29391,6 +29925,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-24",
+      "Artículo 24. Registro de zonas protegidas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-38",
+      "Artículo 38. Deterioro temporal del estado de las masas"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-59",
+      "Artículo 59. Situaciones hidrológicas extremas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-81",
+      "Artículo 81. Estructura formal del plan hidrológico de "
     ]
   ],
   "hidroelectricas": [
@@ -29549,6 +30113,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-8",
       "Artículo 8. Cálculo del Canon."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-19",
+      "Artículo 19. Coeficiente corrector del módulo de coste "
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización de instalaciones."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-45",
+      "Artículo 45. Instalaciones con potencia superior a 50 M"
     ]
   ],
   "hidroelectrico": [
@@ -29781,6 +30369,54 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-4",
       "Artículo 4. Titulares iniciales de los derechos de cobr"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-3",
+      "Artículo 3. Valoración del suelo de los inmuebles de ca"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-10",
+      "Artículo 10. Normas para la valoración de centrales de "
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas para la valoración de presas, salto"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-19",
+      "Artículo 19. Coeficiente corrector del módulo de coste "
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-41",
+      "Artículo 41. Caracterización económica del uso del agua"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-40",
+      "Artículo 40. Tarifas y primas para instalaciones de la "
     ]
   ],
   "hilos": [
@@ -30719,6 +31355,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-5",
       "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-19",
+      "Artículo 19. Remisión de documentación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-23",
+      "Artículo 23. Instalaciones híbridas."
     ]
   ],
   "hibridas": [
@@ -30961,6 +31609,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-21",
       "Artículo 21. Entidades de dinero electrónico híbridas."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para la inclusión de una instala"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title2",
+      "art-12",
+      "Artículo 12. Inscripción definitiva."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-23",
+      "Artículo 23. Instalaciones híbridas."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-43",
+      "Artículo 43. Tarifas y primas para las instalaciones hí"
     ]
   ],
   "hibridos": [
@@ -31359,6 +32031,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones porcinas"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones."
     ]
   ],
   "hibridaciones": [
@@ -31481,6 +32159,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-11",
       "Artículo 11. Requisitos sanitarios para el traslado de "
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "hibriden": [
@@ -32305,6 +32989,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ],
   "historias": [
@@ -32415,6 +33105,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-29",
       "Artículo 29. Las funciones generales del equipo «ante m"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-17",
+      "Artículo 17. Garantías de control y seguimiento."
     ]
   ],
   "hincapie": [
@@ -32709,6 +33405,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-49-1960-de-21-de-jul",
       "Artículo tercero. Modificación de la Ley 49/1960, de 21"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-1",
+      "Artículo 1. Objetivos y criterios de la planificación h"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-81",
+      "Artículo 81. Estructura formal del plan hidrológico de "
     ]
   ],
   "hidromorfologicas": [
@@ -32777,6 +33485,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-9",
       "Artículo 9. Definición del buen estado ambiental."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de referencia de los tipos de m"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-8",
+      "Artículo 8. Masas de agua artificiales y muy modificada"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-44",
+      "Artículo 44. Relación de medidas básicas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-49-ter",
+      "Artículo 49 ter. Medidas para garantizar las condicione"
     ]
   ],
   "hidrotermica": [
@@ -32921,6 +33653,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-11",
       "Artículo 11. Condiciones de autorización."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "hispano": [
@@ -33453,6 +34191,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-34",
       "Artículo 34. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistema de Referencia Altimétrico."
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title1",
+      "art-8",
+      "Artículo 8. Realización de obras o modificaciones marít"
     ]
   ],
   "historicidad": [
@@ -33847,6 +34597,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title1",
+      "art-2",
+      "Artículo 2. Períodos y actividades computables para la "
     ]
   ],
   "hipodermicas": [
@@ -35167,6 +35923,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-66-bis",
+      "Artículo 66 bis. Contenido de los planes especiales de "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-81",
+      "Artículo 81. Estructura formal del plan hidrológico de "
     ]
   ],
   "hidronivel": [
@@ -35427,6 +36201,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-15",
       "Artículo 15. Procedimiento para la evaluación del estad"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de referencia de los tipos de m"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-26",
+      "Artículo 26. Clasificación del estado de las aguas supe"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-27",
+      "Artículo 27. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-28",
+      "Artículo 28. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-29",
+      "Artículo 29. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-30",
+      "Artículo 30. Elementos de calidad para la clasificación"
     ]
   ],
   "hidrometeorologicos": [
@@ -35499,6 +36315,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-49-ter",
+      "Artículo 49 ter. Medidas para garantizar las condicione"
     ]
   ],
   "hidrogenadas": [
@@ -35927,6 +36749,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ],
   "hidrodesulfuracion": [
@@ -35935,6 +36763,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ],
   "hincados": [
@@ -36439,6 +37273,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-30",
       "Artículo 30. Información de centros registrados para la"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-22",
+      "Artículo 22. Publicación de la oferta por el oferente."
     ]
   ],
   "hidroaeronave": [
@@ -37113,6 +37953,38 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-32",
       "Artículo 32. Anticuario."
+    ]
+  ],
+  "hidrotratamiento": [
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
+    ]
+  ],
+  "hidrodesnitrogenacion": [
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
+    ]
+  ],
+  "hidrometeorologico": [
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
+    ]
+  ],
+  "hidrogeoquimicas": [
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ]
 };

@@ -10303,6 +10303,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-27",
       "Artículo 27. Contenido de la Infraestructura Nacional d"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-5",
+      "Artículo 5. Delimitación de los distintos tipos de área"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-9",
+      "Artículo 9. Delimitación de las zonas de servidumbre ac"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonificación acústica y planeamiento."
+    ],
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios para la estimación de las demand"
     ]
   ],
   "urbana": [
@@ -12975,6 +13005,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-30",
       "Artículo 30. Sanidad."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-19",
+      "Artículo 19. Emisión de ruido de los vehículos de motor"
     ]
   ],
   "urbanizado": [
@@ -13301,6 +13337,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-9",
       "Artículo 9. Extensión de las redes de distribución."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "urbanizables": [
@@ -13409,6 +13451,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-22",
       "Artículo 22. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-5",
+      "Artículo 5. Delimitación de los distintos tipos de área"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-10",
+      "Artículo 10. Delimitación de las zonas de servidumbre a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-14",
+      "Artículo 14. Objetivos de calidad acústica para ruido a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-16",
+      "Artículo 16. Objetivos de calidad acústica aplicables a"
     ]
   ],
   "urbanizada": [
@@ -13429,6 +13495,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-180",
       "Artículo 180."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-10",
+      "Artículo 10. Delimitación de las zonas de servidumbre a"
     ]
   ],
   "urbanizar": [
@@ -14153,6 +14231,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de información y confidenciali"
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-4",
+      "Artículo 4. Validez de los RCE y URE a efectos de cumpl"
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-5",
+      "Artículo 5. Participación en el comercio internacional "
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title2",
+      "art-13",
+      "Artículo 13. Aplicación de las Directrices de doble con"
     ]
   ],
   "uruguay": [

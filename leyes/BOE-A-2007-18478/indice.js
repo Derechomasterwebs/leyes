@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2007-18478 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2007-18478"] = {
+  "idBoe": "BOE-A-2007-18478",
+  "titulo": "Real Decreto 1311/2007, de 5 de octubre, por el que se establecen nuevos criterios para determinar la pensión de jubilación del Régimen Especial de la Seguridad Social de los Trabajadores del Mar.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20071005",
+  "fechaPublicacion": "20071024",
+  "fechaVigencia": "20071101",
+  "fechaActualizacionBoe": "20251219T112103Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2007/10/05/1311",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 2,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Coeficientes reductores.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-18478/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Actividades que determinan la reducción de la edad mínima de jubilación y coeficientes aplicables a ellas",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Períodos y actividades computables para la aplicación de los coeficientes reductores y medios de prueba.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-18478/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO I — Actividades que determinan la reducción de la edad mínima de jubilación y coeficientes aplicables a ellas",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Cómputo de bonificaciones.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2007-18478/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Cálculo del período de reducción de la edad mínima de jubilación",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Cambios de actividad.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2007-18478/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Cálculo del período de reducción de la edad mínima de jubilación",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Trabajos a bordo de embarcaciones extranjeras.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2007-18478/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Cálculo del período de reducción de la edad mínima de jubilación",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Consideración como cotizado del tiempo de reducción.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2007-18478/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "CAPÍTULO II — Cálculo del período de reducción de la edad mínima de jubilación",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

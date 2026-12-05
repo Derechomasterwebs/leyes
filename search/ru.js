@@ -2849,6 +2849,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
       "Artículo segundo. Modificación del Real Decreto 225/200"
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
     ]
   ],
   "rurales": [
@@ -4237,6 +4243,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-68",
       "Artículo 68. Ruptura de compromisos agroambientales par"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones."
     ]
   ],
   "ruinosas": [
@@ -6275,6 +6287,144 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-9",
       "Artículo 9. Actividades de valorización de residuos de "
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title2",
+      "art-3",
+      "Artículo 3. Índices acústicos."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title2",
+      "art-4",
+      "Artículo 4. Aplicación de los índices acústicos."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-7",
+      "Artículo 7. Servidumbre acústica."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-8",
+      "Artículo 8. Delimitación de zonas de servidumbre acústi"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-9",
+      "Artículo 9. Delimitación de las zonas de servidumbre ac"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-14",
+      "Artículo 14. Objetivos de calidad acústica para ruido a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-15",
+      "Artículo 15. Cumplimiento de los objetivos de calidad a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-16",
+      "Artículo 16. Objetivos de calidad acústica aplicables a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-17",
+      "Artículo 17. Cumplimiento de los objetivos de calidad a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-18",
+      "Artículo 18. Emisión de ruido de los vehículos de motor"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-19",
+      "Artículo 19. Emisión de ruido de los vehículos de motor"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-20",
+      "Artículo 20. Emisión de ruido de embarcaciones de recre"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-21",
+      "Artículo 21. Emisión de ruido de las aeronaves subsónic"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-22",
+      "Artículo 22. Emisión de ruido de las máquinas de uso al"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-23",
+      "Artículo 23. Valores límite de inmisión de ruido aplica"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-24",
+      "Artículo 24. Valores límite de inmisión de ruido aplica"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-25",
+      "Artículo 25. Cumplimiento de los valores límite de inmi"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title5",
+      "art-28",
+      "Artículo 28. Métodos de cálculo del Ld, Le y Ln."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title5",
+      "art-30",
+      "Artículo 30. Instrumentos de medida."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title6",
+      "art-32",
+      "Artículo 32. Elaboración de mapas de ruido."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title6",
+      "art-33",
+      "Artículo 33. Delimitación del ámbito territorial y cont"
     ]
   ],
   "rumores": [
@@ -7425,6 +7575,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito geográfico de competencias de las Ca"
     ]
   ],
   "rumana": [

@@ -2669,6 +2669,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Sujetos vendedores."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title2",
+      "art-7",
+      "Artículo 7. Tarifas."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title5",
+      "art-38",
+      "Artículo 38. Concurrencia de procedimientos penales, ad"
     ]
   ],
   "identicas": [
@@ -3487,6 +3499,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title6",
+      "art-41",
+      "Artículo 41. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-39",
+      "Artículo 39. Condiciones para las nuevas modificaciones"
     ]
   ],
   "identificara": [
@@ -10553,6 +10577,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-7",
       "Artículo 7. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de cesión de datos."
     ]
   ],
   "idioma": [
@@ -13795,6 +13825,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-60-bis",
+      "Artículo 60 bis. Actuaciones específicas."
     ]
   ],
   "ideas": [
@@ -14019,6 +14055,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-11",
       "Artículo 11. Libertad de expresión y de información."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-15",
+      "Artículo 15. La cooperación bibliotecaria."
     ]
   ],
   "identificarse": [
@@ -14861,6 +14903,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-12",
       "Artículo 12. Acreditación del personal actuario frente "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
     ]
   ],
   "idoneos": [
@@ -17003,6 +17051,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-10",
       "Artículo 10. Potencia de los proyectos."
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido de la solicitud y declaración ane"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "identificativa": [
@@ -17491,6 +17551,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-124",
       "Artículo 124. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-9",
+      "Artículo 9. Libro de registro de actividades de seguido"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-60-bis",
+      "Artículo 60 bis. Actuaciones específicas."
     ]
   ],
   "idoneo": [
@@ -18033,6 +18105,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-6",
       "Artículo 6. Régimen de participaciones significativas."
+    ],
+    [
+      "BOE-A-2007-13588",
+      "title1",
+      "art-4",
+      "Artículo 4. Promotores de proyectos de empleo con apoyo"
     ]
   ],
   "ideologicas": [
@@ -20485,6 +20563,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-69",
       "Artículo 69. Presentación de compromisos en primera y e"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "idiomas": [
@@ -21885,6 +21969,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-2",
+      "Artículo 2. Dependencia orgánica."
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de identificadores obtenidos a partir"
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de datos."
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-9",
+      "Artículo 9. Cancelación, rectificación y acceso a los d"
     ]
   ],
   "identificador": [
@@ -22379,6 +22493,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title15",
       "art-497",
       "Artículo 497. Derecho a conocer la identidad de los acc"
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de conservación."
     ]
   ],
   "identificables": [
@@ -22729,6 +22849,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-9",
       "Artículo 9. Sistema de depósito, devolución y retorno."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-67",
+      "Artículo 67. Registro Nacional de Biobancos."
     ]
   ],
   "ida": [
@@ -24465,6 +24597,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-5",
       "Artículo 5. Clasificación de la cartografía oficial."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "identificandose": [
@@ -24903,6 +25041,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-13",
       "Artículo 13. Acreditación del coste de las películas."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ideales": [
@@ -25225,6 +25369,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
     ]
   ],
   "identification": [
@@ -25689,6 +25845,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones de otros sujetos."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-12",
+      "Artículo 12. Misión, principios y valores de las biblio"
     ]
   ],
   "identificarlas": [
@@ -26401,6 +26569,20 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-29",
       "Artículo 29. Infraestructura de Datos Espaciales de Esp"
+    ]
+  ],
+  "ideal": [
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

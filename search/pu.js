@@ -21765,6 +21765,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-18",
       "Artículo 18. Cuota de pantalla."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de fomento de la convivencia y la "
     ]
   ],
   "publicara": [
@@ -27753,6 +27759,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-54",
       "Artículo 54. Notificación de concentración económica."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-3-2",
+      "Artículo 3.bis. Datos de investigación."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title9",
+      "art-45",
+      "Artículo 45. Desistimiento y modificación de las oferta"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title10",
+      "art-48",
+      "Artículo 48. Procedimiento para las compraventas forzos"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "publicitaria": [
@@ -28139,6 +28169,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-18",
       "Artículo 18. Requisitos para determinadas emisiones dir"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title6",
+      "art-17",
+      "Artículo 17. Infracciones y sanciones en el ámbito del "
     ]
   ],
   "pura": [
@@ -28477,6 +28513,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title9",
+      "art-45",
+      "Artículo 45. Desistimiento y modificación de las oferta"
     ]
   ],
   "puntual": [
@@ -29145,6 +29187,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitud de acceso y gestión de usuarios."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-16",
+      "Artículo 16. Presiones sobre las masas de agua subterrá"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenidos y elaboración del estudio gener"
     ]
   ],
   "puestas": [
@@ -30175,6 +30235,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-9",
       "Artículo 9. Faltas leves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
     ]
   ],
   "publicandose": [
@@ -30453,6 +30519,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-15",
       "Artículo 15. Especificaciones particulares de las empre"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title7",
+      "art-31",
+      "Artículo 31. Modificación de las características de la "
     ]
   ],
   "publicaciones": [
@@ -34701,6 +34773,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-29",
       "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para la creación de las Capitaní"
     ]
   ],
   "pubica": [
@@ -37383,6 +37461,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-36",
+      "Artículo 36. Del régimen de sanciones a imponer como co"
     ]
   ],
   "puentes": [
@@ -39351,6 +39435,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-98",
       "Artículo 98. Almacenes auxiliares asociados a talleres."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas especiales en competiciones o encu"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-13",
+      "Artículo 13. Habilitación a la imposición de nuevas obl"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title3",
+      "art-19",
+      "Artículo 19. Autocertificación anual."
     ]
   ],
   "puntuales": [
@@ -39761,6 +39863,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-15",
+      "Artículo 15. Presiones sobre las masas de agua superfic"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-45-bis",
+      "Artículo 45 bis. Medidas para aplicar el planteamiento "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-49",
+      "Artículo 49. Medidas de control sobre vertidos puntuale"
     ]
   ],
   "punible": [
@@ -40521,6 +40647,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "pudiere": [
@@ -41695,6 +41827,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-21",
       "Artículo 21. Autenticidad de los documentos."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pudo": [
@@ -42471,6 +42609,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-93",
       "Artículo 93. Cerramiento y vigilancia de los depósitos."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-15",
+      "Artículo 15. Suspensión del encuentro o prueba y desalo"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-36",
+      "Artículo 36. Del régimen de sanciones a imponer como co"
     ]
   ],
   "publicitadas": [
@@ -43165,6 +43315,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-26",
+      "Artículo 26. Discriminación horaria."
     ]
   ],
   "publiciten": [
@@ -44811,6 +44967,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ],
   "pusieren": [
@@ -44913,6 +45075,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pugna": [
@@ -45855,6 +46023,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de evaluación del estado quím"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-35",
+      "Artículo 35. Objetivos medioambientales."
     ]
   ],
   "pubicas": [
@@ -47195,6 +47369,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-72",
+      "Artículo 72. Derecho al pleno resarcimiento."
     ]
   ],
   "publicables": [

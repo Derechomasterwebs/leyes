@@ -18905,6 +18905,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-45",
       "Artículo 45. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones de otros sujetos."
     ]
   ],
   "termino": [
@@ -26959,6 +26971,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonificación acústica y planeamiento."
     ]
   ],
   "terminacion": [
@@ -31399,6 +31417,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-21",
+      "Artículo 21. Balances, asignación y reserva de recursos"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-35",
+      "Artículo 35. Objetivos medioambientales."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenidos y elaboración del estudio gener"
     ]
   ],
   "ter": [
@@ -34803,6 +34845,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tendones": [
@@ -40765,6 +40813,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Solicitudes."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-83-ter",
+      "Artículo 83 ter. Notificación de los planes hidrológico"
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-5",
+      "Artículo 5. Comunicación de movimientos de ganado por l"
     ]
   ],
   "temporalidad": [
@@ -42383,6 +42443,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional del Romanticismo."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-3-2",
+      "Artículo 3.bis. Datos de investigación."
+    ],
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "tercio": [
@@ -44701,6 +44773,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-19",
       "Artículo 19. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-83-ter",
+      "Artículo 83 ter. Notificación de los planes hidrológico"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tenido": [
@@ -47311,6 +47395,66 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-4",
+      "Artículo 4. Censo de zonas de aguas de baño."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-5",
+      "Artículo 5. La playa."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-6",
+      "Artículo 6. Control de la calidad de las aguas de baño."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-10",
+      "Artículo 10. Perfil de las aguas de baño."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-11",
+      "Artículo 11. Evaluación anual de la calidad de las agua"
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-12",
+      "Artículo 12. Clasificación anual y estado de la calidad"
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-13",
+      "Artículo 13. Información al público."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-14",
+      "Artículo 14. Intercambio de información y sistema de in"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-36",
+      "Artículo 36. Del régimen de sanciones a imponer como co"
     ]
   ],
   "tenidas": [
@@ -49103,6 +49247,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-45",
       "Artículo 45. Objeto del programa."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-8",
+      "Artículo 8. Trazabilidad y seguridad."
     ]
   ],
   "terminado": [
@@ -54157,6 +54313,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-42",
       "Artículo 42. Obligaciones de los responsables de las in"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-44",
+      "Artículo 44. Procedimiento Sancionador."
     ]
   ],
   "tenerla": [
@@ -58483,6 +58645,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-24",
       "Artículo 24. Publicación íntegra y en extracto."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "termales": [
@@ -58665,6 +58833,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-75",
       "Artículo 75. Obligaciones del titular."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-24",
+      "Artículo 24. Registro de zonas protegidas."
     ]
   ],
   "television": [
@@ -62841,6 +63021,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de deporte de alto nivel, de dep"
     ]
   ],
   "telefonia": [
@@ -63251,6 +63437,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-4",
       "Artículo 4. Condiciones básicas de accesibilidad al ser"
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de conservación."
     ]
   ],
   "tenerse": [
@@ -65355,6 +65547,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-33",
+      "Artículo 33. Evaluación y presentación del estado de la"
     ]
   ],
   "tendranla": [
@@ -73197,6 +73395,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-3",
+      "Artículo 3. Valoración del suelo de los inmuebles de ca"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-5",
+      "Artículo 5. Valoración de las construcciones de los inm"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas para la valoración de las centrales "
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-9",
+      "Artículo 9. Coeficientes correctores del módulo de cost"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas para la valoración de aeropuertos."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-46",
+      "Artículo 46. Instalaciones de co-combustión de biomasa "
     ]
   ],
   "terapeuticas": [
@@ -73643,6 +73883,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-13",
       "Artículo 13. Requisitos para el acceso a medicamentos e"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-54",
+      "Artículo 54. Cribado genético."
     ]
   ],
   "telex": [
@@ -75085,6 +75331,60 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas para la valoración de las centrales "
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-9",
+      "Artículo 9. Coeficientes correctores del módulo de cost"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-22",
+      "Artículo 22. Coeficiente corrector del módulo de coste "
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-3",
+      "Artículo 3. Potencia de las instalaciones."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para la inclusión de una instala"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones de los productores en régimen"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-48",
+      "Artículo 48. Cumplimiento del rendimiento eléctrico equ"
+    ],
+    [
+      "BOE-A-2007-9691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "termico": [
@@ -75747,6 +76047,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-24",
       "Artículo 24. Energías renovables."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-48",
+      "Artículo 48. Cumplimiento del rendimiento eléctrico equ"
     ]
   ],
   "tesorero": [
@@ -76289,6 +76595,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-48",
       "Artículo 48. Caudales de la Academia."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-19",
+      "Artículo 19. Definición y composición."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones del Tesorero."
     ]
   ],
   "terdecies": [
@@ -76647,6 +76965,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-39",
+      "Artículo 39. Deberes de colaboración e información."
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ],
   "teleasistencia": [
@@ -77327,6 +77657,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
     ]
   ],
   "temperatura": [
@@ -78947,6 +79283,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-14",
       "Artículo 14. Acceso de los ciudadanos."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas para la valoración de aeropuertos."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-22",
+      "Artículo 22. Coeficiente corrector del módulo de coste "
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de conservación."
     ]
   ],
   "teu": [
@@ -80943,6 +81297,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-50",
       "Artículo 50. Informe técnico y otros documentos."
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Centro Documental de la Memori"
     ]
   ],
   "temporero": [
@@ -81977,6 +82337,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-19",
       "Artículo 19. Vista ante el Consejo de la Comisión Nacio"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-74",
+      "Artículo 74. Plazo para el ejercicio de las acciones de"
     ]
   ],
   "tenerlos": [
@@ -82247,6 +82613,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "terna": [
@@ -83325,6 +83697,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-36",
       "Artículo 36. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ],
   "teletrabajo": [
@@ -84645,6 +85023,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-54",
       "Artículo 54. Prohibición del abuso de derecho."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-68",
+      "Artículo 68. Prescripción de las infracciones y de las "
     ]
   ],
   "terrenales": [
@@ -84751,6 +85141,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
       "Artículo primero. Modificación de la Ley Orgánica 2/201"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-41",
+      "Artículo 41. Caracterización económica del uso del agua"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-61",
+      "Artículo 61. Análisis coste-eficacia de las medidas."
     ]
   ],
   "telecontrol": [
@@ -86139,6 +86541,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Tensiones nominales. Categorías de las líne"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-29",
+      "Artículo 29. Régimen de energía reactiva."
     ]
   ],
   "tenedora": [
@@ -86697,6 +87105,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title14",
       "art-470",
       "Artículo 470. Inscripción de la sociedad resultante de "
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "tenderse": [
@@ -87871,6 +88285,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-18",
       "Artículo 18. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-15",
+      "Artículo 15. Información a los sujetos participantes en"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-24",
+      "Artículo 24. No interferencia con intervenciones clínic"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-28",
+      "Artículo 28. Donación de embriones y fetos humanos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-33",
+      "Artículo 33. Obtención de células de origen embrionario"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones."
     ]
   ],
   "telefonico": [
@@ -88317,6 +88773,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de conservación."
     ]
   ],
   "temeraria": [
@@ -90243,6 +90705,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-4",
+      "Artículo 4. Delimitación de las zonas promocionables."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-5",
+      "Artículo 5. Reales Decretos de delimitación."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "termotratamientos": [
@@ -92883,6 +93363,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-18",
       "Artículo 18. Planes empresariales de prevención y ecodi"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-3",
+      "Artículo 3. Valoración del suelo de los inmuebles de ca"
     ]
   ],
   "teledisparo": [
@@ -93685,6 +94171,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8-bis",
       "Artículo 8 bis. Transporte en vehículo adaptado de arre"
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de conservación."
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligación de conservar datos."
     ]
   ],
   "telegestion": [
@@ -95355,6 +95853,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-15",
       "Artículo 15. Obligaciones del médico responsable del tr"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-30",
+      "Artículo 30. Limitaciones a la investigación con los em"
     ]
   ],
   "teorias": [
@@ -95721,6 +96231,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "tenerife": [
@@ -96227,6 +96743,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Tipos y dimensión mínima de los proyectos."
+    ],
+    [
+      "BOE-A-2007-15788",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los puestos tipo a efectos"
     ]
   ],
   "termia": [
@@ -96987,6 +97509,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "terapias": [
@@ -97191,6 +97719,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de los productores a partir de"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones de los productores en régimen"
     ]
   ],
   "termoelectrica": [
@@ -97621,6 +98155,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Verificación de la información por el veter"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-9",
+      "Artículo 9. Conceptos de inversión incentivables."
     ]
   ],
   "teniendola": [
@@ -98823,6 +99363,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-36",
       "Artículo 36. Reconocimiento, denegación, anulación y su"
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-4",
+      "Artículo 4. Censo de zonas de aguas de baño."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-11",
+      "Artículo 11. Evaluación anual de la calidad de las agua"
     ]
   ],
   "telescopicas": [
@@ -98877,6 +99429,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de Referencia Geodésico."
     ]
   ],
   "telemetria": [
@@ -99301,6 +99859,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-4",
       "Artículo 4. Condiciones básicas de accesibilidad al ser"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-7",
+      "Artículo 7. Clases de proyectos promocionables."
     ]
   ],
   "techos": [
@@ -99411,6 +99975,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-24",
       "Artículo 24. Planes de mejora de calidad del aire."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-2",
+      "Artículo 2. Clases de zonas promocionables."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-3",
+      "Artículo 3. Zonas de promoción económica."
     ]
   ],
   "tecia": [
@@ -99829,6 +100405,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-39",
+      "Artículo 39. Composición de la Comisión."
     ]
   ],
   "terremoto": [
@@ -100085,6 +100667,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-10",
       "Artículo 10. Delimitación y calificación de zonas rural"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-5",
+      "Artículo 5. Delimitación de los distintos tipos de área"
     ]
   ],
   "televisivos": [
@@ -101841,6 +102429,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-45",
+      "Artículo 45. Instalaciones con potencia superior a 50 M"
     ]
   ],
   "testificacion": [
@@ -104559,6 +105153,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-4",
       "Artículo 4. Condiciones básicas de accesibilidad al ser"
+    ]
+  ],
+  "tensioactivas": [
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-6",
+      "Artículo 6. Control de la calidad de las aguas de baño."
+    ]
+  ],
+  "teratomas": [
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
+    ]
+  ],
+  "teledifusion": [
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ]
 };

@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["22"] = {
       "art-85",
       "Artículo 85. Tipo Impositivo."
     ]
+  ],
+  "22h": [
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-26",
+      "Artículo 26. Discriminación horaria."
+    ]
   ]
 };

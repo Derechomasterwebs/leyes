@@ -1539,6 +1539,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-51",
       "Artículo 51. Tratamiento de las solicitudes de exención"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-42",
+      "Artículo 42. Tratamiento de la información confidencial"
     ]
   ],
   "piensos": [
@@ -3329,6 +3335,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title15",
       "art-529-duodecies",
       "Artículo 529 duodecies. Categorías de consejeros."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-11",
+      "Artículo 11. Servidumbres acústicas y planeamiento terr"
     ]
   ],
   "piden": [
@@ -4199,6 +4211,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones de los Académicos Correspondi"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-15",
+      "Artículo 15. Pérdida de la condición de deportista de a"
     ]
   ],
   "pignoracion": [
@@ -4333,6 +4351,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title12",
       "art-407",
       "Artículo 407. Escritura pública."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-25",
+      "Artículo 25. Responsabilidad cubierta por la garantía."
     ]
   ],
   "pignorase": [
@@ -4535,6 +4559,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "pinturas": [
@@ -5339,6 +5369,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-19879",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 6/198"
     ]
   ],
   "pida": [
@@ -6101,6 +6137,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-6",
+      "Artículo 6. Ecorregiones y tipos de masas de agua super"
     ]
   ],
   "piscicola": [
@@ -6235,6 +6277,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "piedra": [
@@ -6541,6 +6589,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-18",
       "Artículo 18. Información a las Administraciones pública"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-3",
+      "Artículo 3. Zonas de promoción económica."
     ]
   ],
   "piscinas": [
@@ -6711,6 +6765,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Nueva deducción en el Impuesto sobre la Ren"
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "pivat": [
@@ -8927,6 +8987,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-21",
       "Artículo 21. Obligaciones de los usuarios finales y pos"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-35",
+      "Artículo 35. Tarifas, y primas para instalaciones de la"
     ]
   ],
   "pidan": [
@@ -10205,6 +10277,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación del certificado."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas para la valoración de aeropuertos."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-22",
+      "Artículo 22. Coeficiente corrector del módulo de coste "
     ]
   ],
   "pipa": [
@@ -10905,6 +10989,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios para establecer una zona remota."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas para la valoración de aeropuertos."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-22",
+      "Artículo 22. Coeficiente corrector del módulo de coste "
     ]
   ],
   "pignorado": [
@@ -13843,6 +13939,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title43",
       "art-25-12",
       "Artículo 25. Aprovechamiento de las aguas subterráneas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-32",
+      "Artículo 32. Clasificación del estado de las aguas subt"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-33",
+      "Artículo 33. Evaluación y presentación del estado de la"
     ]
   ],
   "pintorescos": [
@@ -13973,6 +14081,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-273-quater",
       "Artículo 273 quater. Recarga artificial de acuíferos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenidos y elaboración del estudio gener"
     ]
   ],
   "pinilla": [
@@ -14253,6 +14367,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-10",
       "Artículo 10. Gestión de los episodios de avenidas e inu"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "piezometricas": [
@@ -14405,6 +14525,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-20",
       "Artículo 20. Matrícula."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-5",
+      "Artículo 5. Matrícula de los buques y embarcaciones."
     ]
   ],
   "pick": [
@@ -17081,6 +17207,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-85",
       "Artículo 85. Determinación de la participación total en"
+    ]
+  ],
+  "pirenaica": [
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-6",
+      "Artículo 6. Ecorregiones y tipos de masas de agua super"
     ]
   ]
 };

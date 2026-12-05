@@ -17237,6 +17237,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-14",
       "Artículo 14. Sistemas, conjuntos y equipos para procedi"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-51",
+      "Artículo 51. Medidas respecto a las sustancias priorita"
     ]
   ],
   "libertades": [
@@ -20233,6 +20239,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Solicitudes."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-13",
+      "Artículo 13. Habilitación a la imposición de nuevas obl"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones de otros sujetos."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones."
     ]
   ],
   "lineales": [
@@ -20487,6 +20511,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-5",
+      "Artículo 5. Valoración de las construcciones de los inm"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas para la valoración de aeropuertos."
     ]
   ],
   "liderazgo": [
@@ -21753,6 +21789,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-19",
       "Artículo 19. Comiso y enajenación cautelar."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title5",
+      "art-32",
+      "Artículo 32. Recursos económicos del Consejo General."
     ]
   ],
   "limitada": [
@@ -26195,6 +26237,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-50",
       "Artículo 50. Costes del procedimiento."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones del ámbito temporal de la gar"
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title2",
+      "art-6",
+      "Artículo 6. Normas generales sobre cesión de datos."
     ]
   ],
   "librar": [
@@ -27865,6 +27919,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-97",
       "Artículo 97. Pliego de condiciones."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-44",
+      "Artículo 44. Procedimiento Sancionador."
     ]
   ],
   "licenciados": [
@@ -29927,6 +29987,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-41",
+      "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title3",
+      "art-10",
+      "Artículo 10. Oferta por exclusión."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "limitativo": [
@@ -30679,6 +30757,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-8",
+      "Artículo 8. De los derechos de los colegiados."
     ]
   ],
   "limitara": [
@@ -34467,6 +34551,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones del Consejo de Cooperación Biblio"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-12",
+      "Artículo 12. Misión, principios y valores de las biblio"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-15",
+      "Artículo 15. La cooperación bibliotecaria."
     ]
   ],
   "linguisticos": [
@@ -36347,6 +36443,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-71",
+      "Artículo 71. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title1",
+      "art-7",
+      "Artículo 7. Coordinación con otros organismos y entidad"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las embarcaciones de pesca"
     ]
   ],
   "literarias": [
@@ -36571,6 +36685,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-38",
       "Artículo 38. Asistencia de Académicos."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "licuados": [
@@ -37209,6 +37329,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "liquidarlos": [
@@ -41453,6 +41585,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-7",
       "Artículo 7. Propuesta de nivel de retribución de refere"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-38",
+      "Artículo 38. Reglas de distribución y prorrateo."
     ]
   ],
   "liquidativo": [
@@ -41941,6 +42079,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-75",
       "Artículo 75. Regla de valoración en las reducciones de "
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-9",
+      "Artículo 9. Precio equitativo."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title3",
+      "art-10",
+      "Artículo 10. Oferta por exclusión."
     ]
   ],
   "litigio": [
@@ -44825,6 +44975,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title3",
+      "art-5",
+      "Artículo 5. Promoción de los autores."
     ]
   ],
   "litigiosas": [
@@ -45621,6 +45783,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Parámetros mínimos de autenticidad y calida"
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen administrativo de la reutilización."
     ]
   ],
   "licitante": [
@@ -46309,6 +46477,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-22",
+      "Artículo 22. Publicación de la oferta por el oferente."
     ]
   ],
   "liberales": [
@@ -46869,6 +47043,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-9",
       "Artículo 9. Inscripciones y marcado."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "litros": [
@@ -50019,6 +50199,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-33",
+      "Artículo 33. Fondo de compensación de daños medioambien"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-54",
+      "Artículo 54. Adopción de medidas cautelares."
     ]
   ],
   "lienzos": [
@@ -50551,6 +50749,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-37",
+      "Artículo 37. Liquidación de la oferta."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-31",
+      "Artículo 31. Participación en el mercado."
     ]
   ],
   "liquidadas": [
@@ -52461,6 +52671,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-45",
       "Artículo 45. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-26",
+      "Artículo 26. Modalidades."
     ]
   ],
   "liquidatorios": [
@@ -52717,6 +52933,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento especial."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title2",
+      "art-7",
+      "Artículo 7. Tarifas."
     ]
   ],
   "litigar": [
@@ -56799,6 +57021,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "limpias": [
@@ -57379,6 +57607,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title2",
+      "art-6",
+      "Artículo 6. Informe de participación voluntaria."
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud."
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido del informe de participación vol"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones."
     ]
   ],
   "ligas": [
@@ -57729,6 +57999,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-10",
+      "Artículo 10. Declaraciones de alto riesgo de los aconte"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-11",
+      "Artículo 11. Control y gestión de accesos y de ventas d"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-19",
+      "Artículo 19. Personas voluntarias contra la violencia y"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión Estatal contra la Violencia, el R"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-8",
+      "Artículo 8. Composición de la Subcomisión de Protección"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición de la Subcomisión contra el Do"
     ]
   ],
   "liga": [
@@ -58139,6 +58451,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-9",
       "Artículo 9. Naturaleza y ejecución de las resoluciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-19",
+      "Artículo 19. Personas voluntarias contra la violencia y"
     ]
   ],
   "licenciatura": [
@@ -59667,6 +59985,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title3",
+      "art-4",
+      "Artículo 4. Instrumentación del principio de estabilida"
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title4",
+      "art-12",
+      "Artículo 12. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-37",
+      "Artículo 37. Liquidación de la oferta."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title10",
+      "art-48",
+      "Artículo 48. Procedimiento para las compraventas forzos"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-30",
+      "Artículo 30. Liquidación de tarifas reguladas, primas y"
     ]
   ],
   "litigiosos": [
@@ -60995,6 +61343,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-88",
       "Artículo 88. Tasa de Seguridad aeroportuaria."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-37",
+      "Artículo 37. Liquidación de la oferta."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title10",
+      "art-47",
+      "Artículo 47. Condiciones para las compraventas forzosas"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "liquidatorias": [
@@ -62567,6 +62933,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-14",
       "Artículo 14. Aplicación a las entidades locales."
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title4",
+      "art-15",
+      "Artículo 15. Cumplimiento del objetivo de estabilidad."
     ]
   ],
   "liar": [
@@ -63037,6 +63409,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "licuado": [
@@ -63495,6 +63873,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de generador de aerosol."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas para la valoración de bienes inmueb"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ],
   "linealmente": [
@@ -64291,6 +64693,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-4",
       "Artículo 4. Ámbito."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de acceso al recinto."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas especiales en competiciones o encu"
     ]
   ],
   "litigado": [
@@ -64689,6 +65103,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-23",
       "Artículo 23. Habilitación legal del gestor de cargas."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "licitarse": [
@@ -65675,6 +66095,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-64",
       "Artículo 64. Incorporación colegial."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "lituania": [
@@ -65935,6 +66361,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-32",
       "Artículo 32. Modificación de la Ley 26/2007, de 23 de o"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-29",
+      "Artículo 29. Costes cubiertos."
     ]
   ],
   "licenciatario": [
@@ -66325,6 +66757,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-5",
       "Artículo 5. Publicaciones excluidas del depósito legal."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title3",
+      "art-7",
+      "Artículo 7. Promoción de la industria editorial y del c"
     ]
   ],
   "licitas": [
@@ -67033,6 +67471,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "limitativa": [
@@ -67219,6 +67663,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "liberalizado": [
@@ -67789,6 +68239,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-41",
       "Artículo 41. Adquisición a título gratuito de bienes mu"
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title1",
+      "art-2",
+      "Artículo 2. Períodos y actividades computables para la "
     ]
   ],
   "listadas": [
@@ -69655,6 +70111,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de la nacionalidad española por c"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
     ]
   ],
   "lignocelulosicos": [
@@ -69823,6 +70285,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-22",
       "Artículo 22. Estudio geológico-geotécnico del emplazami"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "litologicas": [
@@ -69977,6 +70445,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "limpiarlos": [
@@ -70083,6 +70557,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "linde": [
@@ -71151,6 +71631,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-12",
       "Artículo 12. Sistema de ayudas extraordinarias al secto"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-9",
+      "Artículo 9. El precio fijo."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-10",
+      "Artículo 10. Exclusiones al precio fijo."
     ]
   ],
   "licor": [
@@ -71231,6 +71729,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición del Observatorio de la Lectura "
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-11",
+      "Artículo 11. Excepciones al precio fijo."
     ]
   ],
   "lidiados": [

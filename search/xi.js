@@ -667,6 +667,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title3",
       "art-32",
       "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-31",
+      "Artículo 31. Participación en el mercado."
     ]
   ],
   "xiv": [
@@ -1619,6 +1625,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-33",
+      "Artículo 33. Participación en los servicios de ajuste d"
     ]
   ],
   "xiphias": [
@@ -1865,6 +1877,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ]
 };

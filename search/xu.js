@@ -33,6 +33,12 @@ window.BOE_SEARCH_SHARDS["xu"] = {
       "title16",
       "art-16-3",
       "Artículo 16. Registro de zonas protegidas."
+    ],
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-2",
+      "Artículo 2. La colección."
     ]
   ]
 };

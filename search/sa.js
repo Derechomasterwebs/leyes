@@ -20155,6 +20155,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-9",
       "Artículo 9. Comunicación de los resultados de la inspec"
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-10",
+      "Artículo 10. Comunicación de datos de los animales bovi"
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-10-bis",
+      "Artículo 10 bis. Comunicación por parte de los matadero"
     ]
   ],
   "sacrificio": [
@@ -29495,6 +29507,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-22",
       "Artículo 22. Requisitos y procedimiento."
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title2",
+      "art-10",
+      "Artículo 10. Finalidad, funciones y relaciones entre lo"
     ]
   ],
   "salario": [
@@ -33321,6 +33339,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo séptimo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-20",
+      "Artículo 20. Documentación complementaria."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "satisfechos": [
@@ -35711,6 +35741,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-25",
       "Artículo 25. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-36",
+      "Artículo 36. Plazos para alcanzar los objetivos medioam"
     ]
   ],
   "sancionarse": [
@@ -35905,6 +35941,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "satisfactoria": [
@@ -37999,6 +38041,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Declaración responsable ante el Registro de"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-75",
+      "Artículo 75. Sanciones."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title2",
+      "art-18",
+      "Artículo 18. Colaboración de la Comisión Nacional de lo"
     ]
   ],
   "sanguesa": [
@@ -38291,6 +38345,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-14",
       "Artículo 14. Zona de necroidentificación y autopsias."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "sanitario": [
@@ -40147,6 +40207,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-19",
       "Artículo 19. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-8",
+      "Artículo 8. Número internacional de libros y publicacio"
     ]
   ],
   "satisfacerla": [
@@ -43933,6 +43999,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-9",
       "Artículo 9. Toma de muestras y análisis."
+    ],
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sangre": [
@@ -44259,6 +44331,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-4",
+      "Artículo 4. Aseguramiento de la calidad."
+    ],
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-5",
+      "Artículo 5. Importación de sangre y componentes."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "sanatorios": [
@@ -44793,6 +44889,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones derivadas de la puesta en el m"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "sake": [
@@ -44877,6 +44979,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales del sistema de calidad"
+    ],
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-4",
+      "Artículo 4. Aseguramiento de la calidad."
+    ],
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-5",
+      "Artículo 5. Importación de sangre y componentes."
     ]
   ],
   "salones": [
@@ -46433,6 +46559,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
       "Artículo único. Valor unitario específico por central a"
+    ],
+    [
+      "BOE-A-2007-15788",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los puestos tipo a efectos"
     ]
   ],
   "salvoconductos": [
@@ -48089,6 +48221,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-41",
       "Artículo 41. Falta de subsanación de las deficiencias, "
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title3",
+      "art-25",
+      "Artículo 25. Autoridades y mandos con competencia disci"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title3",
+      "art-34",
+      "Artículo 34. Competencias sobre los vocales del Consejo"
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title3",
+      "art-10",
+      "Artículo 10. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "sabados": [
@@ -48435,6 +48597,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-31",
       "Artículo 31. Normas concursales."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-63",
+      "Artículo 63. Sanciones."
     ]
   ],
   "saliente": [
@@ -48773,6 +48941,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "salientes": [
@@ -49871,6 +50045,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-5",
+      "Artículo 5. La playa."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-45",
+      "Artículo 45. Medidas para aplicar la legislación sobre "
     ]
   ],
   "salvaguardarse": [
@@ -50297,6 +50483,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-57",
       "Artículo 57. Responsabilidad solidaria."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-63",
+      "Artículo 63. Sanciones."
     ]
   ],
   "saneen": [
@@ -51241,6 +51433,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "saludables": [
@@ -51829,6 +52027,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-17",
       "Artículo 17. Cualificación del director técnico."
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
     ]
   ],
   "sancionarla": [
@@ -52191,6 +52395,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento del intercambio de energía e"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "saca": [
@@ -53287,6 +53497,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title3",
+      "art-23",
+      "Artículo 23. Actuación directa de la Administración."
     ]
   ],
   "satisficiera": [
@@ -53695,6 +53911,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2007-17490",
+      "title3",
+      "art-10",
+      "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-15",
+      "Artículo 15. Información a los sujetos participantes en"
     ]
   ],
   "sabores": [
@@ -53931,6 +54159,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Evaluación de peligros de accidente grave p"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "sandwich": [
@@ -54197,6 +54431,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones y limitaciones generales."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
     ]
   ],
   "sanas": [
@@ -56029,6 +56269,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
     ]
   ],
   "sarias": [
@@ -56657,6 +56903,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-2",
+      "Artículo 2. La colección."
     ]
   ],
   "salamanca": [
@@ -56881,6 +57139,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Centro Documental de la Memori"
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-3",
+      "Artículo 3. El Patronato."
     ]
   ],
   "satisfaciendose": [
@@ -58211,6 +58481,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas complementarias de protección."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-3",
+      "Artículo 3. Valoración del suelo de los inmuebles de ca"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-10",
+      "Artículo 10. Normas para la valoración de centrales de "
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas para la valoración de presas, salto"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-19",
+      "Artículo 19. Coeficiente corrector del módulo de coste "
     ]
   ],
   "saciedad": [
@@ -58639,6 +58939,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title3",
+      "art-17",
+      "Artículo 17. Inspección y control para el abanderamient"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title3",
+      "art-19",
+      "Artículo 19. Autocertificación anual."
     ]
   ],
   "salio": [
@@ -58835,6 +59153,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Zona periférica de protección."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
     ]
   ],
   "salarlo": [
@@ -58991,6 +59315,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-26",
       "Artículo 26. Planes de fomento de reutilización del agu"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-54",
+      "Artículo 54. Directrices para la protección de acuífero"
     ]
   ],
   "salinos": [
@@ -59075,6 +59405,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "salvara": [
@@ -59377,6 +59713,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-13",
       "Artículo 13. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "salobres": [
@@ -59409,6 +59751,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-25",
       "Artículo 25. Agua."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-19",
+      "Artículo 19. Sistemas de explotación."
     ]
   ],
   "salmueras": [
@@ -59750,6 +60098,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
     ],
     [
       "BOE-A-2010-8115",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
+    ],
+    [
+      "BOE-A-2007-18392",
       "title2",
       "art-9",
       "Artículo 9. Faltas leves."
@@ -62107,6 +62461,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-35",
       "Artículo 35. Medidas generales de protección física de "
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones del ámbito temporal de la gar"
     ]
   ],
   "sarc": [
@@ -62411,6 +62771,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-2",
       "Artículo 2. Emblema."
+    ]
+  ],
+  "sanguinea": [
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales del sistema de calidad"
+    ]
+  ],
+  "saltillo": [
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "satisfaria": [
+    [
+      "BOE-A-2007-9691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -923,6 +923,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-8",
+      "Artículo 8. Número internacional de libros y publicacio"
     ]
   ],
   "state": [

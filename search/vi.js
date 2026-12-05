@@ -22347,6 +22347,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-19",
+      "Artículo 19. Criterios de graduación de las sanciones."
     ]
   ],
   "vinculada": [
@@ -24443,6 +24449,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-114",
       "Artículo 114. Apertura de proposiciones y adjudicación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title2",
+      "art-11",
+      "Artículo 11. Inscripción previa."
     ]
   ],
   "virtuales": [
@@ -27315,6 +27327,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Imaginaria."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-26",
+      "Artículo 26. Discriminación horaria."
     ]
   ],
   "vinculos": [
@@ -32729,6 +32747,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-15",
       "Artículo 15. Notificación del planteamiento del conflic"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-15",
+      "Artículo 15. Pérdida de destino."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-87",
+      "Artículo 87. Adscripción temporal de especialistas."
     ]
   ],
   "vigesimoquinta": [
@@ -33591,6 +33621,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-18",
       "Artículo 18. Obligaciones del Ministerio de Defensa."
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "violacion": [
@@ -34481,6 +34523,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-40",
       "Artículo 40. Clases de medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "viii": [
@@ -35781,6 +35835,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-25",
       "Artículo 25. Constitución del régimen."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title2",
+      "art-14",
+      "Artículo 14. Inexigibilidad de la obligación de sufraga"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-17",
+      "Artículo 17. Presentación de la oferta."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "videoconferencias": [
@@ -37569,6 +37641,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-6",
       "Artículo 6. Competencias de los árbitros."
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones del Presidente del Patronato."
     ]
   ],
   "vinculo": [
@@ -40325,6 +40403,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title12",
       "art-421",
       "Artículo 421. Comisario."
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-41",
+      "Artículo 41. Vigilancia del cumplimiento de las obligac"
     ]
   ],
   "vinieran": [
@@ -41313,6 +41403,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-24",
       "Artículo 24. Actuaciones desarrolladas por medios elect"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-39-bis",
+      "Artículo 39 bis. Entrevistas."
     ]
   ],
   "viajeros": [
@@ -42965,6 +43061,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "vial": [
@@ -48545,6 +48647,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12",
       "Artículo 12. Efectos de la solicitud y de la proposició"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title5",
+      "art-38",
+      "Artículo 38. Concurrencia de procedimientos penales, ad"
     ]
   ],
   "viniendo": [
@@ -48685,6 +48793,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-67",
       "Artículo 67. Trámites posteriores a la admisión."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-6",
+      "Artículo 6. Trámites posteriores a la admisión del cole"
     ]
   ],
   "vitalicias": [
@@ -52643,6 +52757,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras condiciones exigibles a los proyectos"
+    ],
+    [
+      "BOE-A-2007-9691",
+      "title2",
+      "art-8",
+      "Artículo 8. Planes de apoyo."
     ]
   ],
   "vincular": [
@@ -53167,6 +53293,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-3",
       "Artículo 3. Obras financiables."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-23",
+      "Artículo 23. Valores límite de inmisión de ruido aplica"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-25",
+      "Artículo 25. Cumplimiento de los valores límite de inmi"
     ]
   ],
   "visitas": [
@@ -56969,6 +57107,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas para la valoración de las centrales"
     ]
   ],
   "viajero": [
@@ -59787,6 +59931,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones del poseedor de residuos de co"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "videomagneticos": [
@@ -61881,6 +62031,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-15",
       "Artículo 15. Actuaciones del farmacéutico de oficina de"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-15",
+      "Artículo 15. Presiones sobre las masas de agua superfic"
     ]
   ],
   "viajen": [
@@ -62127,6 +62283,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-13584",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-recomp",
+      "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para evitar actos violentos, racist"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de acceso al recinto."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-27",
+      "Artículo 27. Criterios modificativos de la responsabili"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-37",
+      "Artículo 37. Reglas específicas para la graduación de l"
     ]
   ],
   "viven": [
@@ -63009,6 +63213,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-organica-6-1985-de-1",
       "Artículo segundo. Modificación de la Ley Orgánica 6/198"
+    ],
+    [
+      "BOE-A-2007-15788",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los puestos tipo a efectos"
     ]
   ],
   "violentando": [
@@ -63775,6 +63985,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-8",
       "Artículo 8. Activo del Fondo de Titulización."
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title6",
+      "art-41",
+      "Artículo 41. Usuarios de la información."
     ]
   ],
   "vinieren": [
@@ -64283,6 +64499,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Solicitud del ejercicio del derecho de sufr"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title3",
+      "art-26",
+      "Artículo 26. Concesión de incentivos regionales."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title4",
+      "art-32",
+      "Artículo 32. Procedimiento de modificación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-36",
+      "Artículo 36. Tarifas y primas para instalaciones de la "
     ]
   ],
   "vinculaciones": [
@@ -65383,6 +65617,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-3",
       "Artículo 3. Destinatarios."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para evitar actos violentos, racist"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas informativas y de coordinación pol"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión Estatal contra la Violencia, el R"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-21",
+      "Artículo 21. Infracciones de las personas organizadoras"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones de otros sujetos."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones muy graves."
     ]
   ],
   "virus": [
@@ -66859,6 +67141,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title11",
       "art-46",
       "Artículo 46. Ámbitos distintos de la producción primari"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-7",
+      "Artículo 7. Servidumbre acústica."
     ]
   ],
   "vialidad": [
@@ -67397,6 +67685,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-27",
       "Artículo 27. Objetivos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title5",
+      "art-87",
+      "Artículo 87. Seguimiento de los planes hidrológicos."
     ]
   ],
   "vicesecretaria": [
@@ -69243,6 +69537,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-34",
       "Artículo 34. Valores límite de emisión a las aguas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vierte": [
@@ -71689,6 +71989,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title2",
+      "art-4",
+      "Artículo 4. Aplicación de los índices acústicos."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-16",
+      "Artículo 16. Objetivos de calidad acústica aplicables a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-17",
+      "Artículo 17. Cumplimiento de los objetivos de calidad a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-26",
+      "Artículo 26. Valores límite de vibración aplicables a l"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title5",
+      "art-30",
+      "Artículo 30. Instrumentos de medida."
     ]
   ],
   "vientos": [
@@ -73857,6 +74193,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title6",
+      "art-32",
+      "Artículo 32. Elaboración de mapas de ruido."
     ]
   ],
   "vigesimocuarta": [
@@ -74163,6 +74505,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones específicas para las empresas "
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title1",
+      "art-4",
+      "Artículo 4. Tramitación de procedimiento penal por los "
     ]
   ],
   "violento": [
@@ -77267,6 +77615,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-8",
       "Artículo 8. Obligaciones del coordinador de seguridad."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "viticultoras": [
@@ -79719,6 +80073,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-41",
+      "Artículo 41. Registro de proyectos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-42",
+      "Artículo 42. El Banco Nacional de Líneas Celulares."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-48",
+      "Artículo 48. Consentimiento."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones."
     ]
   ],
   "viscosidad": [
@@ -79763,6 +80153,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Evaluación de peligros de accidente grave p"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ],
   "victoria": [
@@ -79899,6 +80295,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión Estatal contra la Violencia, el R"
     ]
   ],
   "violando": [
@@ -79999,6 +80401,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-3-3",
       "Artículo 3. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title2",
+      "art-3",
+      "Artículo 3. Índices acústicos."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-26",
+      "Artículo 26. Valores límite de vibración aplicables a l"
     ]
   ],
   "virolas": [
@@ -80101,6 +80521,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title20",
       "art-417",
       "Artículo 417."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "visualizando": [
@@ -80383,6 +80809,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Programa de control operativo."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-3",
+      "Artículo 3. Potencia de las instalaciones."
     ]
   ],
   "visitable": [
@@ -81395,6 +81827,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-29",
       "Artículo 29. Títulos honoríficos y distinciones."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
     ]
   ],
   "vij": [
@@ -81501,6 +81951,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "viral": [
@@ -83945,6 +84407,14 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ]
+  ],
+  "visbreaking": [
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ]
 };

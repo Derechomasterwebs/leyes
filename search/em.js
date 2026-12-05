@@ -8277,6 +8277,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2007-11589",
+      "title3",
+      "art-20",
+      "Artículo 20. Dictámenes."
     ]
   ],
   "emitir": [
@@ -10779,6 +10785,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-6",
       "Artículo 6. Del Presidente del Consejo de Cooperación B"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones del Presidente."
     ]
   ],
   "emergencias": [
@@ -15645,6 +15657,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones del Consejo de Cooperación Biblio"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title6",
+      "art-36",
+      "Artículo 36. Régimen de recursos en relación con actos "
     ]
   ],
   "emanadas": [
@@ -20983,6 +21001,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-28",
       "Artículo 28. Derecho de negociación y de acción colecti"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación subjetivo."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title6",
+      "art-28",
+      "Artículo 28. Limitación de la actuación de los órganos "
     ]
   ],
   "empleabilidad": [
@@ -26445,6 +26475,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-32",
+      "Artículo 32. Clasificación del estado de las aguas subt"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "empleadas": [
@@ -27523,6 +27583,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-13",
       "Artículo 13. Medidas de prevención, de mejora del rendi"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-28",
+      "Artículo 28. Exenciones de constitución de garantía fin"
     ]
   ],
   "emitidas": [
@@ -29341,6 +29407,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "empleado": [
@@ -33137,6 +33209,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-45",
       "Artículo 45. Comisión consultiva."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-19",
+      "Artículo 19. Remisión de documentación."
     ]
   ],
   "empleando": [
@@ -33799,6 +33877,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "emitio": [
@@ -33969,6 +34053,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-77",
       "Artículo 77. Datos que han de figurar en el Registro."
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-6",
+      "Artículo 6. Documento de movimiento."
     ]
   ],
   "emitirse": [
@@ -37249,6 +37339,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-15",
       "Artículo 15. Medidas de protección de la maternidad."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-19",
+      "Artículo 19. Investigaciones durante el embarazo y lact"
     ]
   ],
   "embriaguez": [
@@ -37302,6 +37398,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
     ],
     [
       "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-18392",
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
@@ -45543,6 +45651,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras condiciones exigibles a los proyectos"
     ]
   ],
   "embalajes": [
@@ -48159,6 +48273,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-22",
       "Artículo 22. Creación y mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title2",
+      "art-3",
+      "Artículo 3. Índices acústicos."
     ]
   ],
   "emisoras": [
@@ -51931,6 +52057,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-11",
       "Artículo 11. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2007-13588",
+      "title1",
+      "art-6",
+      "Artículo 6. Convenio de colaboración entre la entidad p"
     ]
   ],
   "empatado": [
@@ -54233,6 +54365,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Cumplimiento de los compromisos asumidos po"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title6",
+      "art-48",
+      "Artículo 48. Recuperación de costes por parte de la Adm"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-56",
+      "Artículo 56. Formulario abreviado de notificación."
     ]
   ],
   "emitiendose": [
@@ -56499,6 +56643,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-72",
+      "Artículo 72. Derecho al pleno resarcimiento."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-78",
+      "Artículo 78. Sobrecostes y derecho al pleno resarcimien"
     ]
   ],
   "emblematicos": [
@@ -56817,6 +56973,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title8",
+      "art-47",
+      "Artículo 47. Emblema de los Agentes de la Propiedad Inm"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de fomento de la convivencia y la "
     ]
   ],
   "emblema": [
@@ -56969,6 +57143,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-2",
       "Artículo 2. Emblema."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title8",
+      "art-47",
+      "Artículo 47. Emblema de los Agentes de la Propiedad Inm"
     ]
   ],
   "emprestito": [
@@ -57863,6 +58043,42 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-33",
       "Artículo 33. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-3",
+      "Artículo 3. Valoración del suelo de los inmuebles de ca"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-10",
+      "Artículo 10. Normas para la valoración de centrales de "
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas para la valoración de presas, salto"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-19",
+      "Artículo 19. Coeficiente corrector del módulo de coste "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
     ]
   ],
   "embalse": [
@@ -58321,6 +58537,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas para la valoración de presas, salto"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "embarcaderos": [
@@ -59013,6 +59241,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-40",
       "Artículo 40. Situación protegida."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-19",
+      "Artículo 19. Investigaciones durante el embarazo y lact"
     ]
   ],
   "empadronado": [
@@ -61305,6 +61539,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-17",
       "Artículo 17. Fomento de la actividad económica en el me"
+    ],
+    [
+      "BOE-A-2007-18917",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "empezaran": [
@@ -61845,6 +62085,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-12",
       "Artículo 12. Obligaciones de los beneficiarios y reinte"
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-4",
+      "Artículo 4. El Pleno."
     ]
   ],
   "ema": [
@@ -62013,6 +62259,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-12",
       "Artículo 12. Obligaciones del coordinador de seguridad "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-17-bis",
+      "Artículo 17 bis. Declaración de utilidad pública."
     ]
   ],
   "embajador": [
@@ -62147,6 +62399,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Alto Representante para la Presidencia Espa"
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-4",
+      "Artículo 4. El Pleno."
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-6",
+      "Artículo 6. El Embajador Extraordinario y Plenipotencia"
     ]
   ],
   "empatia": [
@@ -62389,6 +62659,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras condiciones exigibles a los proyectos"
     ]
   ],
   "empresariado": [
@@ -62579,6 +62855,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-42",
       "Artículo 42. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos relativos a la donación."
     ]
   ],
   "empeorado": [
@@ -62851,6 +63133,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-231",
       "Artículo 231. Embarque clandestino."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-9",
+      "Artículo 9. Estabilidad y francobordo."
     ]
   ],
   "emplazarse": [
@@ -63843,6 +64131,72 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-19",
+      "Artículo 19. Investigaciones durante el embarazo y lact"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-28",
+      "Artículo 28. Donación de embriones y fetos humanos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos relativos a la donación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-30",
+      "Artículo 30. Limitaciones a la investigación con los em"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-31",
+      "Artículo 31 Requisitos de utilización."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-33",
+      "Artículo 33. Obtención de células de origen embrionario"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-42",
+      "Artículo 42. El Banco Nacional de Líneas Celulares."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-48",
+      "Artículo 48. Consentimiento."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-53",
+      "Artículo 53. Análisis genéticos en preembriones, embrio"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones."
     ]
   ],
   "empiricas": [
@@ -65889,6 +66243,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y denominaciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-19",
+      "Artículo 19. Investigaciones durante el embarazo y lact"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-23",
+      "Artículo 23. Evaluación del estado de salud."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-30",
+      "Artículo 30. Limitaciones a la investigación con los em"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-33",
+      "Artículo 33. Obtención de células de origen embrionario"
     ]
   ],
   "embajadora": [
@@ -66363,6 +66747,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-6",
       "Artículo 6. Proyectos de investigación y actividades su"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-34",
+      "Artículo 34. Garantías y requisitos para la investigaci"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-38",
+      "Artículo 38. Funciones de la Comisión."
     ]
   ],
   "emih": [
@@ -66443,6 +66845,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza, adscripción y fines de la Comis"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-37",
+      "Artículo 37. Creación de la Comisión."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-40",
+      "Artículo 40. Promoción y coordinación."
     ]
   ],
   "embrionario": [
@@ -66469,6 +66883,42 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-10",
       "Artículo 10. Registro de Proyectos de Investigación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-33",
+      "Artículo 33. Obtención de células de origen embrionario"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-38",
+      "Artículo 38. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-53",
+      "Artículo 53. Análisis genéticos en preembriones, embrio"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones."
     ]
   ],
   "embriologica": [
@@ -66477,6 +66927,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-6",
       "Artículo 6. Proyectos de investigación y actividades su"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
     ]
   ],
   "embrionarios": [
@@ -66485,6 +66941,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-6",
       "Artículo 6. Proyectos de investigación y actividades su"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
     ]
   ],
   "embriagarse": [
@@ -66523,6 +66985,22 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "embalsado": [
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-16",
+      "Artículo 16. Presiones sobre las masas de agua subterrá"
+    ]
+  ],
+  "embriologicas": [
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos relativos a la donación."
     ]
   ]
 };

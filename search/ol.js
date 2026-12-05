@@ -323,6 +323,36 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-7",
       "Artículo 7. Ingresos derivados de la actividad."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración para el acceso a la"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión de Evaluación del Deporte de Alto "
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-16",
+      "Artículo 16. Alcance y límites de las medidas."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-8",
+      "Artículo 8. Composición de la Subcomisión de Protección"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición de la Subcomisión contra el Do"
     ]
   ],
   "oleaginosos": [
@@ -791,6 +821,24 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-75",
       "Artículo 75. Naturaleza y funciones del Comité Olímpico"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración para el acceso a la"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-8",
+      "Artículo 8. Composición de la Subcomisión de Protección"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición de la Subcomisión contra el Do"
     ]
   ],
   "olimpicos": [
@@ -865,6 +913,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión de Evaluación del Deporte de Alto "
     ]
   ],
   "olimpiadas": [
@@ -1267,6 +1321,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 661/2007, de "
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-39",
+      "Artículo 39. Tarifas para instalaciones de la categoría"
     ]
   ],
   "oleoducto": [
@@ -1847,6 +1913,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ],
   "olivares": [

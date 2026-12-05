@@ -325,6 +325,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-26",
+      "Artículo 26. Clasificación del estado de las aguas supe"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-32",
+      "Artículo 32. Clasificación del estado de las aguas subt"
     ]
   ],
   "clasificacion": [
@@ -2317,6 +2329,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-14",
       "Artículo 14. Clasificación y valoración."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-12",
+      "Artículo 12. Clasificación anual y estado de la calidad"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-32",
+      "Artículo 32. Clasificación del estado de las aguas subt"
     ]
   ],
   "clausulas": [
@@ -12297,6 +12321,42 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-3",
       "Artículo 3. Tensiones nominales. Categorías de las líne"
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-12",
+      "Artículo 12. Clasificación anual y estado de la calidad"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-5",
+      "Artículo 5. Delimitación de los distintos tipos de área"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-40",
+      "Artículo 40. Clasificación de las infracciones y órgano"
+    ],
+    [
+      "BOE-A-2007-15788",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los puestos tipo a efectos"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-5",
+      "Artículo 5. Identificación y delimitación de masas de a"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-6",
+      "Artículo 6. Ecorregiones y tipos de masas de agua super"
     ]
   ],
   "clases": [
@@ -16377,6 +16437,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-60",
       "Artículo 60. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-9",
+      "Artículo 9. Libro de registro de actividades de seguido"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-19",
+      "Artículo 19. Personas voluntarias contra la violencia y"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-29",
+      "Artículo 29. Registro de sanciones."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "climatica": [
@@ -16655,6 +16739,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
     ]
   ],
   "claramente": [
@@ -19131,6 +19221,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-17",
       "Artículo 17. Extracción de las pilas y acumuladores de "
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen administrativo de la reutilización."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title4",
+      "art-14",
+      "Artículo 14. Contraprestación ofrecida."
     ]
   ],
   "clasificaciones": [
@@ -19643,6 +19745,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title5",
+      "art-72",
+      "Artículo 72. Efectos de la cancelación."
     ]
   ],
   "clemencia": [
@@ -19693,6 +19801,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-46",
       "Artículo 46. Presentación de las solicitudes de exenció"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title2",
+      "art-18",
+      "Artículo 18. Colaboración de la Comisión Nacional de lo"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-42",
+      "Artículo 42. Tratamiento de la información confidencial"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-73",
+      "Artículo 73. Responsabilidad conjunta y solidaria."
     ]
   ],
   "clasificada": [
@@ -20511,6 +20637,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "clasificado": [
@@ -21699,6 +21831,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-27",
       "Artículo 27. Contenido de la Infraestructura Nacional d"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-5",
+      "Artículo 5. Delimitación de los distintos tipos de área"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-26",
+      "Artículo 26. Clasificación del estado de las aguas supe"
     ]
   ],
   "claros": [
@@ -22879,6 +23023,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-7",
       "Artículo 7. Asignación de señales identificativas."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-13",
+      "Artículo 13. Información al público."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-40",
+      "Artículo 40. Parte disciplinario."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-5",
+      "Artículo 5. Matrícula de los buques y embarcaciones."
     ]
   ],
   "clinicos": [
@@ -24107,6 +24269,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-45",
       "Artículo 45. Objeto del programa."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-35",
+      "Artículo 35. Tarifas, y primas para instalaciones de la"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-48",
+      "Artículo 48. Cumplimiento del rendimiento eléctrico equ"
     ]
   ],
   "clinicas": [
@@ -24889,6 +25063,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-17",
+      "Artículo 17. Garantías de control y seguimiento."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-21",
+      "Artículo 21. Investigación en personas incapaces de con"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-24",
+      "Artículo 24. No interferencia con intervenciones clínic"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-38",
+      "Artículo 38. Funciones de la Comisión."
     ]
   ],
   "cliches": [
@@ -26571,6 +26775,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-27",
       "Artículo 27. Contenido de la Infraestructura Nacional d"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones de otros sujetos."
     ]
   ],
   "clientela": [
@@ -27881,6 +28103,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-42",
+      "Artículo 42. Recuperación del coste de los servicios de"
     ]
   ],
   "climaticamente": [
@@ -28573,6 +28801,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "clasifiquen": [
@@ -28731,6 +28965,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title2",
+      "art-2",
+      "Artículo 2. Alcance subjetivo del Inventario de Entes d"
     ]
   ],
   "clasifique": [
@@ -28841,6 +29081,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-12",
+      "Artículo 12. Usos del agua."
     ]
   ],
   "climaticos": [
@@ -29185,6 +29431,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-11",
+      "Artículo 11. Inventario de recursos hídricos naturales."
     ]
   ],
   "cloro": [
@@ -30211,6 +30469,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-8",
       "Artículo 8. De los voluntarios."
+    ],
+    [
+      "BOE-A-2007-19879",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 6/198"
+    ],
+    [
+      "BOE-A-2007-19879",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo segundo. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "clausurar": [
@@ -30499,6 +30769,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-47",
+      "Artículo 47. Medidas para fomentar un uso eficiente y s"
     ]
   ],
   "clausurada": [
@@ -30957,6 +31233,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-14",
       "Artículo 14. Exposiciones accidentales y no intencionad"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-28",
+      "Artículo 28. Donación de embriones y fetos humanos."
     ]
   ],
   "cloracion": [
@@ -31487,6 +31769,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-16",
       "Artículo 16. Procedimiento de clausura y mantenimiento "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-71",
+      "Artículo 71. Clausura o cierre del biobanco."
     ]
   ],
   "climate": [
@@ -31783,6 +32071,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-95",
       "Artículo 95. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "clase1": [
+    [
+      "BOE-A-2007-18397",
+      "title5",
+      "art-30",
+      "Artículo 30. Instrumentos de medida."
     ]
   ]
 };

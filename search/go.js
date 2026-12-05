@@ -3231,6 +3231,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas para promover la formación y educac"
     ]
   ],
   "gobiernos": [
@@ -3851,6 +3857,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Concesión."
+    ],
+    [
+      "BOE-A-2007-17490",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2007-17490",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen de funcionamiento del Consejo Ejecu"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-8",
+      "Artículo 8. Número internacional de libros y publicacio"
     ]
   ],
   "goce": [
@@ -4393,6 +4417,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
     ]
   ],
   "gozara": [
@@ -6663,6 +6693,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-5",
+      "Artículo 5. Cómputo de los derechos de voto."
     ]
   ],
   "gob": [

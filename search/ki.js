@@ -1079,6 +1079,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-5",
       "Artículo 5. Cuantía de las subvenciones."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-24",
+      "Artículo 24. Mecanismos de retribución de la energía el"
     ]
   ],
   "kilometros": [
@@ -1843,6 +1849,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-5",
       "Artículo 5. Transporte por carretera."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas para la valoración de autopistas, c"
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ],
   "kilogramo": [
@@ -2207,6 +2225,60 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-5",
+      "Artículo 5. Participación en el comercio internacional "
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title2",
+      "art-6",
+      "Artículo 6. Informe de participación voluntaria."
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios de evaluación de las solicitudes."
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido del informe de participación vol"
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title2",
+      "art-11",
+      "Artículo 11. Validez del informe de participación volun"
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento para el seguimiento y la ver"
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title2",
+      "art-13",
+      "Artículo 13. Aplicación de las Directrices de doble con"
     ]
   ],
   "kilovatios": [
@@ -2637,6 +2709,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-5",
       "Artículo 5. Transporte por carretera."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas para la valoración de autopistas, c"
     ]
   ],
   "kilotoneladas": [

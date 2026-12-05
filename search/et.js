@@ -5613,6 +5613,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-3",
       "Artículo 3. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-38",
+      "Artículo 38. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title7",
+      "art-77",
+      "Artículo 77. Naturaleza del Comité."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title7",
+      "art-78",
+      "Artículo 78. Funciones."
     ]
   ],
   "etnologico": [
@@ -6391,6 +6409,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-4",
       "Artículo 4. Política Exterior."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión Estatal contra la Violencia, el R"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-12",
+      "Artículo 12. Comités de Ética de la Investigación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-34",
+      "Artículo 34. Garantías y requisitos para la investigaci"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-42",
+      "Artículo 42. El Banco Nacional de Líneas Celulares."
     ]
   ],
   "etiquetas": [
@@ -7733,6 +7775,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title8",
       "art-27",
       "Artículo 27. Procedimiento para la autorización de las "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-69",
+      "Artículo 69. Obtención y cesión de muestras."
     ]
   ],
   "etnicas": [
@@ -7831,6 +7879,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-58",
+      "Artículo 58. Obtención de las muestras."
     ]
   ],
   "etilico": [
@@ -7953,6 +8007,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "etnografico": [
@@ -9691,6 +9751,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-12",
+      "Artículo 12. Misión, principios y valores de las biblio"
     ]
   ],
   "etnicos": [
@@ -9917,6 +9983,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title2",
+      "art-5",
+      "Artículo 5. Representación planimétrica de cartografía "
     ]
   ],
   "etrs89": [
@@ -9979,6 +10051,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de Referencia Geodésico."
     ]
   ],
   "ett": [
@@ -10087,6 +10165,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-26",
       "Artículo 26. Minarinas."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ],
   "ets": [
@@ -10619,6 +10703,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title15",
       "art-25-2",
       "Artículo 25. Operación, mantenimiento y revisiones peri"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ],
   "etilamina": [
@@ -10699,6 +10789,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ],
   "etiologico": [
@@ -10973,6 +11069,14 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "etil": [
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ]
 };

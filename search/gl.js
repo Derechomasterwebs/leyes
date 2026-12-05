@@ -193,6 +193,30 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-19",
       "Artículo 19. Determinación del estado básico."
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivo de estabilidad presupuestaria: Déf"
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title3",
+      "art-13",
+      "Artículo 13. Financiación de los programas de inversion"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-41",
+      "Artículo 41. Caracterización económica del uso del agua"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-42",
+      "Artículo 42. Recuperación del coste de los servicios de"
     ]
   ],
   "globales": [
@@ -2535,6 +2559,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-35",
+      "Artículo 35. Tarifas, y primas para instalaciones de la"
     ]
   ],
   "globos": [

@@ -9711,6 +9711,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-13",
       "Artículo 13. Convocatorias."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-23",
+      "Artículo 23. Responsabilidad del Presidente y de los Co"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title6",
+      "art-29",
+      "Artículo 29. Régimen opcional de neutralización de otra"
     ]
   ],
   "quejas": [
@@ -15859,6 +15871,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-18",
+      "Artículo 18. Funcionamiento."
     ]
   ],
   "quieran": [
@@ -16503,6 +16521,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-15",
       "Artículo 15. Especificaciones particulares de las empre"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "quebrantos": [
@@ -18183,6 +18207,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-9",
       "Artículo 9. Requerimientos a los trabajadores para reco"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-39",
+      "Artículo 39. Resultado negativo de las ofertas voluntar"
     ]
   ],
   "quirofano": [
@@ -20237,6 +20267,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-112",
       "Artículo 112. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title3",
+      "art-23",
+      "Artículo 23. Actuación directa de la Administración."
+    ],
+    [
+      "BOE-A-2007-13588",
+      "title1",
+      "art-4",
+      "Artículo 4. Promotores de proyectos de empleo con apoyo"
     ]
   ],
   "quaterdecies": [
@@ -22053,6 +22095,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-21",
+      "Artículo 21. Infracciones de las personas organizadoras"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-22",
+      "Artículo 22. Infracciones de las personas espectadoras."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones."
     ]
   ],
   "quebrantado": [
@@ -23321,6 +23381,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-16",
+      "Artículo 16. Presiones sobre las masas de agua subterrá"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "quimico": [
@@ -24121,6 +24211,66 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-16",
       "Artículo 16. Marcado e identificación de pilas, acumula"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-26",
+      "Artículo 26. Clasificación del estado de las aguas supe"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-31",
+      "Artículo 31. Evaluación y presentación del estado de la"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-32",
+      "Artículo 32. Clasificación del estado de las aguas subt"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-33",
+      "Artículo 33. Evaluación y presentación del estado de la"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-35",
+      "Artículo 35. Objetivos medioambientales."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-37",
+      "Artículo 37. Objetivos medioambientales menos rigurosos"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-49-bis",
+      "Artículo 49 bis. Medidas para evitar o controlar la con"
     ]
   ],
   "quiebra": [
@@ -25087,6 +25237,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-28",
+      "Artículo 28. Donación de embriones y fetos humanos."
     ]
   ],
   "quirurgicas": [
@@ -25491,6 +25647,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "quad": [
@@ -27265,6 +27427,60 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-97",
       "Artículo 97. Tasas de la Propiedad Industrial: Diseño I"
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title1",
+      "articulo-unico-aprobacion-de-la-metodologia-de-determinacion",
+      "Artículo único. Aprobación de la metodología de determi"
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title2",
+      "art-2",
+      "Artículo 2. Sistemática."
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title3",
+      "art-3",
+      "Artículo 3. Determinación del cupo del año base."
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title3",
+      "art-7",
+      "Artículo 7. Índice de imputación."
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title3",
+      "art-8",
+      "Artículo 8. Cupo líquido."
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title4",
+      "art-9",
+      "Artículo 9. Método de determinación."
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title4",
+      "art-10",
+      "Artículo 10. Índice de actualización."
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title4",
+      "art-11",
+      "Artículo 11. Efectos por variación en las competencias "
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title4",
+      "art-12",
+      "Artículo 12. Liquidación definitiva."
     ]
   ],
   "quedasen": [
@@ -27731,6 +27947,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-14",
       "Artículo 14. Inspecciones ampliadas."
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title1",
+      "art-1",
+      "Artículo 1. Coeficientes reductores."
     ]
   ],
   "quincuagesimo": [
@@ -28553,6 +28775,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "queridos": [
@@ -28811,6 +29039,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-39",
       "Artículo 39. Prescripción de faltas y sanciones."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-22",
+      "Artículo 22. Prescripción de las sanciones."
     ]
   ],
   "quinques": [
@@ -29027,6 +29261,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-23",
       "Artículo 23. Beneficiarios."
+    ]
+  ],
+  "quimeras": [
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
     ]
   ]
 };

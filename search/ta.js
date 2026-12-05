@@ -3723,6 +3723,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-47",
       "Artículo 47. Acceso a otras infraestructuras."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-46",
+      "Artículo 46. Medidas para la aplicación del principio d"
     ]
   ],
   "tarifario": [
@@ -4133,6 +4139,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-7",
       "Artículo 7. Precio de cesión de los derechos de cobro."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-26",
+      "Artículo 26. Discriminación horaria."
     ]
   ],
   "tasa": [
@@ -7761,6 +7779,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-10",
       "Artículo 10. Identificación de los recursos naturales y"
+    ],
+    [
+      "BOE-A-2007-13588",
+      "title1",
+      "art-6",
+      "Artículo 6. Convenio de colaboración entre la entidad p"
     ]
   ],
   "taquillas": [
@@ -7835,6 +7859,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-16",
       "Artículo 16. Información para el público."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para evitar actos violentos, racist"
     ]
   ],
   "tarde": [
@@ -8587,6 +8617,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Envío de la documentación electoral."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tacita": [
@@ -9033,6 +9069,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-13",
       "Artículo 13. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-26",
+      "Artículo 26. Autorizaciones exigidas por otros organism"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligación de notificación y suspensión de "
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones."
     ]
   ],
   "tablon": [
@@ -9881,6 +9935,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-27",
       "Artículo 27. Inserciones gratuitas y de pago."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-44",
+      "Artículo 44. Práctica de notificaciones."
     ]
   ],
   "tablones": [
@@ -14779,6 +14839,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-15",
       "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-24",
+      "Artículo 24. Constitución de una garantía financiera ob"
     ]
   ],
   "taxonomia": [
@@ -16291,6 +16357,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-13",
       "Artículo 13. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-5",
+      "Artículo 5. Cómputo de los derechos de voto."
     ]
   ],
   "tasador": [
@@ -17191,6 +17263,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas para la valoración de bienes inmueb"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-52",
+      "Artículo 52. Medidas para prevenir o reducir las reperc"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "tarjetas": [
@@ -18015,6 +18111,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-29",
       "Artículo 29. Tarjeta de implantación."
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de conservación."
     ]
   ],
   "talones": [
@@ -24307,6 +24409,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-11",
       "Artículo 11. Tarifas."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title6",
+      "art-48",
+      "Artículo 48. Recuperación de costes por parte de la Adm"
     ]
   ],
   "tacha": [
@@ -25465,6 +25573,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-12",
       "Artículo 12. Determinación del término de otros costes "
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-26",
+      "Artículo 26. Discriminación horaria."
     ]
   ],
   "taurina": [
@@ -25571,6 +25685,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-83",
       "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "talud": [
@@ -25627,6 +25747,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-64",
       "Artículo 64. Almacenes superficiales y semienterrados."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-23",
+      "Artículo 23. Normas para la valoración de puertos comer"
     ]
   ],
   "talar": [
@@ -25789,6 +25915,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-11",
       "Artículo 11. Medidas para la promoción del reciclado de"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tardiamente": [
@@ -25957,6 +26089,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-14",
       "Artículo 14. Financiación de las medidas."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-13",
+      "Artículo 13. Inclusión en la Seguridad Social."
     ]
   ],
   "tallo": [
@@ -28471,6 +28609,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-undecimo-modificacion-del-real-decreto-365-2005-de-",
       "Artículo undécimo. Modificación del Real Decreto 365/20"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ],
   "tachadura": [
@@ -29143,6 +29287,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-51",
+      "Artículo 51. Medidas respecto a las sustancias priorita"
     ]
   ],
   "tariamente": [
@@ -29311,6 +29461,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-3",
+      "Artículo 3. Vehículos con dispositivo de limitación de "
     ]
   ],
   "taludes": [
@@ -30041,6 +30209,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-5-bis",
       "Artículo 5 bis. Materiales de las superficies en contac"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
     ]
   ],
   "talave": [
@@ -30749,6 +30923,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-15",
       "Artículo 15. Señalización de los centros técnicos."
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "taponara": [
@@ -31413,6 +31593,14 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "tambuchos": [
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Construcción, integridad de estanqueidad y "
     ]
   ]
 };

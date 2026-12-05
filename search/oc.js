@@ -1533,6 +1533,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-70",
       "Artículo 70. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-3",
+      "Artículo 3. Valoración del suelo de los inmuebles de ca"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas para la valoración de presas, salto"
     ]
   ],
   "oceanografia": [
@@ -3381,6 +3393,48 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-8",
+      "Artículo 8. Daños transfronterizos."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title2",
+      "art-9",
+      "Artículo 9. Responsabilidad de los operadores."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-41",
+      "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-44",
+      "Artículo 44. Procedimiento Sancionador."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-72",
+      "Artículo 72. Derecho al pleno resarcimiento."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-73",
+      "Artículo 73. Responsabilidad conjunta y solidaria."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-74",
+      "Artículo 74. Plazo para el ejercicio de las acciones de"
     ]
   ],
   "octubre": [
@@ -4825,6 +4879,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-22",
+      "Artículo 22. Infracciones de las personas espectadoras."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones de otros sujetos."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "ocasion": [
@@ -6883,6 +6955,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-47",
       "Artículo 47. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-3",
+      "Artículo 3. Valoración del suelo de los inmuebles de ca"
     ]
   ],
   "ocasione": [
@@ -8203,6 +8281,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-28",
       "Artículo 28. Educación."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas para promover la formación y educac"
     ]
   ],
   "ocupaciones": [
@@ -13661,6 +13745,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-6",
+      "Artículo 6. Designación de consejeros."
     ]
   ],
   "ochenta": [
@@ -15095,6 +15185,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-9",
       "Artículo 9. Toma de posesión de los Académicos de Númer"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-44",
+      "Artículo 44. Actualización y revisión de tarifas, prima"
     ]
   ],
   "octavo": [
@@ -15991,6 +16087,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Jubilación."
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
     ]
   ],
   "ocupen": [
@@ -18663,6 +18765,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-26",
       "Artículo 26 Plazo."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-4",
+      "Artículo 4. Censo de zonas de aguas de baño."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title2",
+      "art-9",
+      "Artículo 9. Responsabilidad de los operadores."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title3",
+      "art-17-bis",
+      "Artículo 17 bis. Fomento de las medidas de prevención y"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-28",
+      "Artículo 28. Exenciones de constitución de garantía fin"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ocurridas": [
@@ -18859,6 +18991,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-19",
       "Artículo 19. Fecha de antigüedad en el empleo."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-77",
+      "Artículo 77. Efectos de las soluciones extrajudiciales "
     ]
   ],
   "ocasionaron": [
@@ -19759,6 +19897,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-13",
+      "Artículo 13. Suspensión de empleo."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-15",
+      "Artículo 15. Pérdida de destino."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-87",
+      "Artículo 87. Adscripción temporal de especialistas."
     ]
   ],
   "oculten": [
@@ -22781,6 +22937,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-33",
       "Artículo 33. Garantía financiera obligatoria y comunica"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ocultas": [
@@ -25455,6 +25617,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-33",
       "Artículo 33. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipos de construcciones en los bienes inmue"
     ]
   ],
   "ocultando": [
@@ -26343,6 +26511,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantías de la oferta."
     ]
   ],
   "ocupaba": [
@@ -26929,6 +27103,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones para acogerse a la medida."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones del ámbito temporal de la gar"
     ]
   ],
   "octanaje": [
@@ -27731,6 +27911,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ocasionando": [
@@ -28041,6 +28227,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-6",
+      "Artículo 6. Ecorregiones y tipos de masas de agua super"
     ]
   ],
   "oceanica": [
@@ -28305,6 +28497,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-5",
       "Artículo 5. Clasificación de la cartografía oficial."
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title1",
+      "art-1",
+      "Artículo 1. Coeficientes reductores."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-39",
+      "Artículo 39. Tarifas para instalaciones de la categoría"
     ]
   ],
   "oceanos": [
@@ -28513,6 +28717,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-7",
       "Artículo 7. Accidente durante el transporte."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "ocupandose": [
@@ -28601,6 +28817,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-16",
       "Artículo 16. Responsabilidad de los explotadores de las"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ocana": [
@@ -29163,6 +29385,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-71",
       "Artículo 71. Nacimiento y efectividad del derecho a la "
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title5",
+      "art-38",
+      "Artículo 38. Sanciones."
     ]
   ],
   "ocasionarle": [
@@ -30075,6 +30303,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-20",
       "Artículo 20. Matrícula."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-5",
+      "Artículo 5. Matrícula de los buques y embarcaciones."
     ]
   ],
   "ocampo": [

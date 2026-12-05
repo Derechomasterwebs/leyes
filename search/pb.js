@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["pb"] = {
       "title1",
       "art-6",
       "Artículo 6. Ingredientes autorizados."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-31",
+      "Artículo 31. Evaluación y presentación del estado de la"
     ]
   ],
   "pbip": [

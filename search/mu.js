@@ -9015,6 +9015,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-12",
       "Artículo 12. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-28",
+      "Artículo 28. Donación de embriones y fetos humanos."
     ]
   ],
   "muladares": [
@@ -10517,6 +10523,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-38",
       "Artículo 38. Traslado de actuaciones practicadas en per"
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-6",
+      "Artículo 6. Control de la calidad de las aguas de baño."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-31",
+      "Artículo 31. Evaluación y presentación del estado de la"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-33",
+      "Artículo 33. Evaluación y presentación del estado de la"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-34",
+      "Artículo 34. Programas de seguimiento del estado de las"
     ]
   ],
   "multidisciplinar": [
@@ -11285,6 +11315,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-11",
       "Artículo 11. Servicios interoperables de información ge"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-11",
+      "Artículo 11. Inventario de recursos hídricos naturales."
     ]
   ],
   "multidisciplinares": [
@@ -16231,6 +16267,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Envases múltiples formados por dos o más en"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-80",
+      "Artículo 80. Acciones de daños ejercitadas por demandan"
     ]
   ],
   "muerte": [
@@ -27031,6 +27073,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-37",
       "Artículo 37. Promoción exterior."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la adquisición y acreditaci"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-5",
+      "Artículo 5. Deportistas con discapacidad física, o inte"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title7",
+      "art-79",
+      "Artículo 79. Composición y designación de sus miembros."
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-4",
+      "Artículo 4. El Pleno."
     ]
   ],
   "multiplex": [
@@ -29423,6 +29489,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones y competencias del Consejo Gener"
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de conservación."
     ]
   ],
   "murales": [
@@ -30141,6 +30213,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-117",
       "Artículo 117. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title2",
+      "art-3",
+      "Artículo 3. Cómputo de bonificaciones."
     ]
   ],
   "mutilacion": [
@@ -30593,6 +30671,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2007-19879",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 6/198"
     ]
   ],
   "mutualismo": [
@@ -33529,6 +33613,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Protección del patrimonio cinematográfico y"
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Centro Documental de la Memori"
     ]
   ],
   "mueble": [
@@ -35737,6 +35827,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-93",
       "Artículo 93. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-3",
+      "Artículo 3. Valoración del suelo de los inmuebles de ca"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title5",
+      "art-67",
+      "Artículo 67. Ejecución de la sanción de pérdida de habe"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "mueran": [
@@ -35903,6 +36011,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-66",
       "Artículo 66. Financiación de las actuaciones protegidas"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-26",
+      "Artículo 26. Discriminación horaria."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-45",
+      "Artículo 45. Instalaciones con potencia superior a 50 M"
     ]
   ],
   "multiplicadores": [
@@ -36601,6 +36721,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-15",
       "Artículo 15. Revisión y revocación de las concesiones d"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mutualizacion": [
@@ -36767,6 +36893,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-unidades-de-medida",
       "Artículo único. Unidades de medida."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title3",
+      "art-10",
+      "Artículo 10. Oferta por exclusión."
     ]
   ],
   "mutagenicas": [
@@ -37755,6 +37887,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-45",
+      "Artículo 45. Instalaciones con potencia superior a 50 M"
     ]
   ],
   "muestral": [
@@ -38857,6 +38995,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-27",
       "Artículo 27. Préstamo de bienes de la colección estable"
+    ],
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "museologia": [
@@ -39015,6 +39159,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "museisticos": [
@@ -44577,6 +44727,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-11",
       "Artículo 11. Estándares aplicables."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title2",
+      "art-5",
+      "Artículo 5. Formatos disponibles para la reutilización."
     ]
   ],
   "museografica": [
@@ -45439,6 +45595,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-9",
       "Artículo 9. Obligaciones adicionales de servicio públic"
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen administrativo de la reutilización."
     ]
   ],
   "multicasco": [

@@ -385,6 +385,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-16",
       "Artículo 16. Control de asistencia y rendimientos de la"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "razon": [
@@ -7199,6 +7205,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de conservación."
     ]
   ],
   "radiquen": [
@@ -12155,6 +12167,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-47",
       "Artículo 47. Pruebas de control de conocimientos."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-6",
+      "Artículo 6. Propuesta de deportistas de alto nivel."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-8",
+      "Artículo 8. Subcomisión Técnica de Seguimiento."
     ]
   ],
   "racionalizacion": [
@@ -15067,6 +15091,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-7",
+      "Artículo 7. Uso y cesión de los datos contenidos en la "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-5",
+      "Artículo 5. Responsabilidad de las personas organizador"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-13",
+      "Artículo 13. Dispositivos de salvamento y protección de"
     ]
   ],
   "razonablemente": [
@@ -17191,6 +17233,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido del informe de participación vol"
     ]
   ],
   "ratificar": [
@@ -17535,6 +17583,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-11",
       "Artículo 11. Comisión de Reclamaciones de Acreditación "
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title6",
+      "art-90",
+      "Artículo 90. Disposiciones generales."
     ]
   ],
   "rastrojeras": [
@@ -18469,6 +18529,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ],
   "radio": [
@@ -19901,6 +19973,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-25",
       "Artículo 25. Ayudas selectivas para la producción de la"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas informativas y de coordinación pol"
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-10",
+      "Artículo 10. Comunicación de datos de los animales bovi"
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-10-bis",
+      "Artículo 10 bis. Comunicación por parte de los matadero"
     ]
   ],
   "racismo": [
@@ -20233,6 +20323,138 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Artículo 7. El Pleno."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para evitar actos violentos, racist"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-4",
+      "Artículo 4. Consumo y venta de bebidas alcohólicas y de"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-8",
+      "Artículo 8. Autorización de medidas de control y vigila"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-9",
+      "Artículo 9. Libro de registro de actividades de seguido"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-10",
+      "Artículo 10. Declaraciones de alto riesgo de los aconte"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-11",
+      "Artículo 11. Control y gestión de accesos y de ventas d"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-13",
+      "Artículo 13. Habilitación a la imposición de nuevas obl"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-14",
+      "Artículo 14. Coordinación de Seguridad."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-15",
+      "Artículo 15. Suspensión del encuentro o prueba y desalo"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas informativas y de coordinación pol"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-18",
+      "Artículo 18. Depuración y aplicación de las reglas del "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-19",
+      "Artículo 19. Personas voluntarias contra la violencia y"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión Estatal contra la Violencia, el R"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-21",
+      "Artículo 21. Infracciones de las personas organizadoras"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-22",
+      "Artículo 22. Infracciones de las personas espectadoras."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones de otros sujetos."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-28",
+      "Artículo 28. Competencia para la imposición de sancione"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-29",
+      "Artículo 29. Registro de sanciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-36",
+      "Artículo 36. Del régimen de sanciones a imponer como co"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-37",
+      "Artículo 37. Reglas específicas para la graduación de l"
     ]
   ],
   "racional": [
@@ -23595,6 +23817,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-6",
+      "Artículo 6. Equivalencias y exenciones."
     ]
   ],
   "ratio": [
@@ -24549,6 +24777,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Asignación de las diferentes partidas de tr"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "raiz": [
@@ -25097,6 +25337,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-11",
       "Artículo 11. Admisión de inicio."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-12",
+      "Artículo 12. Clasificación anual y estado de la calidad"
     ]
   ],
   "racionalizar": [
@@ -26323,6 +26569,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
     ]
   ],
   "razonamiento": [
@@ -26633,6 +26885,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-13",
       "Artículo 13. Evaluación de los periodos de ejercicio pr"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title9",
+      "art-41",
+      "Artículo 41. Autorización de la oferta competidora."
     ]
   ],
   "radiactivas": [
@@ -27663,6 +27921,72 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para evitar actos violentos, racist"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de acceso al recinto."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas informativas y de coordinación pol"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión Estatal contra la Violencia, el R"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-21",
+      "Artículo 21. Infracciones de las personas organizadoras"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones de otros sujetos."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-27",
+      "Artículo 27. Criterios modificativos de la responsabili"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-34",
+      "Artículo 34. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-37",
+      "Artículo 37. Reglas específicas para la graduación de l"
     ]
   ],
   "rapido": [
@@ -28933,6 +29257,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-23",
       "Artículo 23. Cancelación de las inscripciones de rebeld"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-49",
+      "Artículo 49. Iniciación del procedimiento."
     ]
   ],
   "razonar": [
@@ -29299,6 +29629,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-43",
+      "Artículo 43. Programas de medidas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-68",
+      "Artículo 68. Coordinación de los planes hidrológicos de"
     ]
   ],
   "radica": [
@@ -32415,6 +32757,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-9",
       "Artículo 9. Solicitud."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-25",
+      "Artículo 25. Informaciones a los trabajadores."
     ]
   ],
   "racionalmente": [
@@ -32717,6 +33065,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-38",
+      "Artículo 38. Deterioro temporal del estado de las masas"
     ]
   ],
   "ratificando": [
@@ -33103,6 +33457,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-14",
       "Artículo 14. Protección y mejora del dominio público hi"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-1",
+      "Artículo 1. Objetivos y criterios de la planificación h"
     ]
   ],
   "ramon": [
@@ -36277,6 +36637,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "rastreo": [
@@ -36357,6 +36723,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-33",
       "Artículo 33. Trazabilidad."
+    ],
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ramales": [
@@ -37237,6 +37609,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-49-quater",
       "Artículo 49 quáter. Mantenimiento del régimen de caudal"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-18",
+      "Artículo 18. Caudales ecológicos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-24",
+      "Artículo 24. Registro de zonas protegidas."
     ]
   ],
   "racista": [
@@ -37257,6 +37641,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de permanencia en el recinto."
     ]
   ],
   "radicalizacion": [
@@ -39929,6 +40319,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title3",
+      "art-19",
+      "Artículo 19. Autocertificación anual."
     ]
   ],
   "ralentizaran": [
@@ -46987,6 +47389,22 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-13",
       "Artículo 13. Procedimiento a seguir para el inicio de l"
+    ]
+  ],
+  "rasos": [
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "raseles": [
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

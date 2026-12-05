@@ -367,6 +367,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-35",
       "Artículo 35. Alegaciones y pruebas."
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-5",
+      "Artículo 5. Laboratorios acreditados."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-8",
+      "Artículo 8. Subcomisión Técnica de Seguimiento."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-49-bis",
+      "Artículo 49 bis. Medidas para evitar o controlar la con"
     ]
   ],
   "totalidad": [
@@ -2713,6 +2731,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-7",
       "Artículo 7. Cotización durante la percepción del subsid"
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title2",
+      "art-3",
+      "Artículo 3. Cómputo de bonificaciones."
     ]
   ],
   "toxicas": [
@@ -3273,6 +3297,54 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-43",
       "Artículo 43. Pruebas a realizar."
+    ],
+    [
+      "BOE-A-2007-19879",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 6/198"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-4",
+      "Artículo 4. Consumo y venta de bebidas alcohólicas y de"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de acceso al recinto."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-11",
+      "Artículo 11. Control y gestión de accesos y de ventas d"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-31",
+      "Artículo 31. Evaluación y presentación del estado de la"
     ]
   ],
   "totalmente": [
@@ -6339,6 +6411,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones."
     ]
   ],
   "totalizara": [
@@ -7641,6 +7719,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Ordenación del personal del Cuerpo de Ayuda"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-6",
+      "Artículo 6. Ecorregiones y tipos de masas de agua super"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-9",
+      "Artículo 9. Identificación y delimitación de masas de a"
     ]
   ],
   "tomo": [
@@ -10567,6 +10657,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/1994, de 30 de ma"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title2",
+      "art-13",
+      "Artículo 13. Responsables solidarios y subsidiarios."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-13",
+      "Artículo 13. Habilitación a la imposición de nuevas obl"
     ]
   ],
   "tomaran": [
@@ -13161,6 +13263,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2007-15788",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-8",
+      "Artículo 8. Composición de la Subcomisión de Protección"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición de la Subcomisión contra el Do"
     ]
   ],
   "toponimos": [
@@ -14059,6 +14179,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-3",
+      "Artículo 3. Zonas de promoción económica."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "toman": [
@@ -16373,6 +16505,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-41",
       "Artículo 41. Derecho a una buena administración."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-17",
+      "Artículo 17. Presentación de la oferta."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-6",
+      "Artículo 6. Equivalencias y exenciones."
     ]
   ],
   "tomen": [
@@ -16945,6 +17089,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo séptimo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-43",
+      "Artículo 43. Deber de secreto."
     ]
   ],
   "toxicomanos": [
@@ -18085,6 +18235,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-10",
       "Artículo 10. Tope máximo."
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title1",
+      "art-1",
+      "Artículo 1. Coeficientes reductores."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "torturas": [
@@ -18811,6 +18973,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Tiempo de actividad y descanso de los contr"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas para la valoración de las centrales "
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas para la valoración de las centrales"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas para la valoración de aeropuertos."
     ]
   ],
   "toxico": [
@@ -19571,6 +19751,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-24",
       "Artículo 24. Nomenclátor Geográfico Básico de España."
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title2",
+      "art-6",
+      "Artículo 6. Corte de hojas y numeración de cartografía "
     ]
   ],
   "topograficas": [
@@ -20953,6 +21139,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-122",
       "Artículo 122. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-13",
+      "Artículo 13. Concurrencia de ayudas financieras."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title7",
+      "art-46",
+      "Artículo 46. Incumplimiento de condiciones y graduación"
     ]
   ],
   "toxicidad": [
@@ -22017,6 +22215,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-8",
+      "Artículo 8. Actuación ante situaciones de contaminación"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-3",
+      "Artículo 3. Oferta obligatoria cuando se alcanza el con"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-7",
+      "Artículo 7. Tomas de control indirectas o sobrevenidas."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-8",
+      "Artículo 8. Supuestos excluidos de la oferta obligatori"
     ]
   ],
   "tolerancias": [
@@ -22379,6 +22607,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-32",
       "Artículo 32. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "tocante": [
@@ -22719,6 +22953,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
       "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-22",
+      "Artículo 22. Coeficiente corrector del módulo de coste "
     ]
   ],
   "tomarlos": [
@@ -23389,6 +23629,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para la creación de las Capitaní"
     ]
   ],
   "toleren": [
@@ -24761,6 +25007,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title2",
+      "art-3",
+      "Artículo 3. Cómputo de bonificaciones."
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title2",
+      "art-5",
+      "Artículo 5. Trabajos a bordo de embarcaciones extranjer"
     ]
   ],
   "tolerasen": [
@@ -26171,6 +26429,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ],
   "tontinas": [
@@ -27091,6 +27355,34 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ]
+  ],
+  "tonales": [
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title2",
+      "art-3",
+      "Artículo 3. Índices acústicos."
+    ]
+  ],
+  "tornos": [
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas especiales en competiciones o encu"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-13",
+      "Artículo 13. Habilitación a la imposición de nuevas obl"
     ]
   ]
 };

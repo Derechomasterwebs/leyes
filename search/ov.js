@@ -313,6 +313,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-5",
       "Artículo 5. Identificación de los animales."
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro general de movimientos de ganado."
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro general de identificación individu"
     ]
   ],
   "ovino": [
@@ -681,6 +693,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro general de movimientos de ganado."
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro general de identificación individu"
     ]
   ],
   "ovalos": [
@@ -1213,6 +1237,48 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "art-6",
       "Artículo 6. Proyectos de investigación y actividades su"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-32",
+      "Artículo 32. Donación de ovocitos y preembriones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-33",
+      "Artículo 33. Obtención de células de origen embrionario"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-34",
+      "Artículo 34. Garantías y requisitos para la investigaci"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-36",
+      "Artículo 36. Acceso a los ovocitos y a los preembriones"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-41",
+      "Artículo 41. Registro de proyectos."
     ]
   ],
   "ovoproductos": [
@@ -1403,6 +1469,20 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "ovocito": [
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones."
     ]
   ]
 };

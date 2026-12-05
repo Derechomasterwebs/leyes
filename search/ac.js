@@ -28053,6 +28053,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-48",
       "Artículo 48. Autorización excepcional del Consejo de Mi"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title8",
+      "art-47",
+      "Artículo 47. Emblema de los Agentes de la Propiedad Inm"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title8",
+      "art-48",
+      "Artículo 48. Distinciones corporativas."
     ]
   ],
   "accidente": [
@@ -35897,6 +35909,108 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-13",
       "Artículo 13. Comités de Coordinación Aeroportuaria"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title2",
+      "art-4",
+      "Artículo 4. Aplicación de los índices acústicos."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-5",
+      "Artículo 5. Delimitación de los distintos tipos de área"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-6",
+      "Artículo 6. Revisión de las áreas de acústicas."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-7",
+      "Artículo 7. Servidumbre acústica."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-11",
+      "Artículo 11. Servidumbres acústicas y planeamiento terr"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-12",
+      "Artículo 12. Zonas de servidumbres acústicas. Plazo de "
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonificación acústica y planeamiento."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-14",
+      "Artículo 14. Objetivos de calidad acústica para ruido a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-15",
+      "Artículo 15. Cumplimiento de los objetivos de calidad a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-17",
+      "Artículo 17. Cumplimiento de los objetivos de calidad a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-23",
+      "Artículo 23. Valores límite de inmisión de ruido aplica"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-24",
+      "Artículo 24. Valores límite de inmisión de ruido aplica"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title5",
+      "art-31",
+      "Artículo 31. Entidades que realizan la evaluación."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title6",
+      "art-32",
+      "Artículo 32. Elaboración de mapas de ruido."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title6",
+      "art-33",
+      "Artículo 33. Delimitación del ámbito territorial y cont"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title3",
+      "art-19",
+      "Artículo 19. Autocertificación anual."
     ]
   ],
   "aceptacion": [
@@ -46627,6 +46741,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-5",
       "Artículo 5. Fases preliminares de actuación al tratamie"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-3",
+      "Artículo 3. Solicitudes de colegiación."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title5",
+      "art-37",
+      "Artículo 37. Formas de liquidación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones de los productores en régimen"
     ]
   ],
   "acordes": [
@@ -48407,6 +48539,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para evitar actos violentos, racist"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title2",
+      "art-18",
+      "Artículo 18. Colaboración de la Comisión Nacional de lo"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-61",
+      "Artículo 61. Sujetos infractores."
     ]
   ],
   "actuar": [
@@ -55721,6 +55877,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-16",
       "Artículo 16. Productos a medida."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title8",
+      "art-47",
+      "Artículo 47. Emblema de los Agentes de la Propiedad Inm"
     ]
   ],
   "acreditadas": [
@@ -58843,6 +59005,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-25",
       "Artículo 25. Precios máximos de venta."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-16",
+      "Artículo 16. Presiones sobre las masas de agua subterrá"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-83-quinquies",
+      "Artículo 83 quinquies. Elaboración y aprobación de los "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title5",
+      "art-89-quater",
+      "Artículo 89 quater. Actualización del plan especial de "
     ]
   ],
   "accesible": [
@@ -62993,6 +63173,36 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Jubilación."
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de conservación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección de datos personales y garantías "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-51",
+      "Artículo 51. Deber de confidencialidad y derecho a la p"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-85",
+      "Artículo 85. Actividades investigadoras en los centros "
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la inscripción."
     ]
   ],
   "aceptado": [
@@ -64665,6 +64875,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas para la valoración de las centrales"
     ]
   ],
   "acorde": [
@@ -71947,6 +72163,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-6",
+      "Artículo 6. Equivalencias y exenciones."
     ]
   ],
   "accesibles": [
@@ -73933,6 +74155,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-34",
       "Artículo 34. Activaciones para participar en programas "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title5",
+      "art-89-bis",
+      "Artículo 89 bis. Aplicación de las previsiones del plan"
     ]
   ],
   "activados": [
@@ -79901,6 +80135,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas para promover la formación y educac"
     ]
   ],
   "aceptada": [
@@ -93361,6 +93601,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-59",
       "Artículo 59. Cese en la condición militar del reservist"
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de conservación."
     ]
   ],
   "acumulada": [
@@ -93969,6 +94215,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title3",
+      "art-11",
+      "Artículo 11. Porcentaje mínimo de trabajadores contrata"
     ]
   ],
   "acogido": [
@@ -96035,6 +96287,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-31",
       "Artículo 31. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones."
     ]
   ],
   "actuara": [
@@ -100607,6 +100865,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos previos y solicitud."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "acompanaran": [
@@ -103151,6 +103415,36 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-4",
+      "Artículo 4. Participación de control."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-7",
+      "Artículo 7. Tomas de control indirectas o sobrevenidas."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-8",
+      "Artículo 8. Supuestos excluidos de la oferta obligatori"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-9",
+      "Artículo 9. Precio equitativo."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-38",
+      "Artículo 38. Reglas de distribución y prorrateo."
     ]
   ],
   "actualicen": [
@@ -103425,6 +103719,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
     ]
   ],
   "acondicionamientos": [
@@ -103445,6 +103745,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-26",
       "Artículo 26. Tipos de instalaciones."
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "aclarar": [
@@ -103735,6 +104041,42 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-56",
       "Artículo 56. Forma y contenido de la notificación."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title4",
+      "art-33",
+      "Artículo 33. Cumplimiento de condiciones intermedias."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title4",
+      "art-34",
+      "Artículo 34. Cumplimiento de las condiciones finales."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title5",
+      "art-38",
+      "Artículo 38. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-36",
+      "Artículo 36. Plazo máximo de los procedimientos."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-51",
+      "Artículo 51. Procedimiento de resolución ante el Consej"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-53",
+      "Artículo 53. Resoluciones del Consejo de la Comisión Na"
     ]
   ],
   "aceptaciones": [
@@ -103821,6 +104163,48 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title9",
       "art-340",
       "Artículo 340. La aceptación."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title7",
+      "art-32",
+      "Artículo 32. Limitación de la actuación del oferente."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title7",
+      "art-33",
+      "Artículo 33. Desistimiento y cese de efectos de la ofer"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-35",
+      "Artículo 35. Información sobre las aceptaciones recibid"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-36",
+      "Artículo 36. Publicación del resultado de la oferta."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-38",
+      "Artículo 38. Reglas de distribución y prorrateo."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-39",
+      "Artículo 39. Resultado negativo de las ofertas voluntar"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title9",
+      "art-43",
+      "Artículo 43. Declaraciones de aceptación de las ofertas"
     ]
   ],
   "aceptara": [
@@ -106949,6 +107333,36 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. Determinación e inversión de tendencias sig"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-1",
+      "Artículo 1. Objetivos y criterios de la planificación h"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-18",
+      "Artículo 18. Caudales ecológicos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-43",
+      "Artículo 43. Programas de medidas."
     ]
   ],
   "academias": [
@@ -107667,6 +108081,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas para prevenir o limitar las entrada"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-1",
+      "Artículo 1. Objetivos y criterios de la planificación h"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-12",
+      "Artículo 12. Usos del agua."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-52",
+      "Artículo 52. Medidas para prevenir o reducir las reperc"
     ]
   ],
   "acompana": [
@@ -113281,6 +113713,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Techo máximo de las ayudas."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-13",
+      "Artículo 13. Concurrencia de ayudas financieras."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-36",
+      "Artículo 36. Del régimen de sanciones a imponer como co"
     ]
   ],
   "acoger": [
@@ -113589,6 +114033,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos para concertar las operaciones d"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "accionistas": [
@@ -115499,6 +115949,60 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-20",
       "Artículo 20. Servicios de emergencia aeronáuticos."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-9",
+      "Artículo 9. Precio equitativo."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas especiales en competiciones o encu"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-13",
+      "Artículo 13. Habilitación a la imposición de nuevas obl"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-14",
+      "Artículo 14. Coordinación de Seguridad."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-15",
+      "Artículo 15. Suspensión del encuentro o prueba y desalo"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión Estatal contra la Violencia, el R"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-21",
+      "Artículo 21. Infracciones de las personas organizadoras"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-29",
+      "Artículo 29. Registro de sanciones."
     ]
   ],
   "actual": [
@@ -117005,6 +117509,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-10",
       "Artículo 10. Información contenida en la inscripción de"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-36",
+      "Artículo 36. Plazo máximo de los procedimientos."
     ]
   ],
   "acojan": [
@@ -118847,6 +119357,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-106",
       "Artículo 106. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-9",
+      "Artículo 9. Precio equitativo."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title3",
+      "art-10",
+      "Artículo 10. Oferta por exclusión."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-10",
+      "Artículo 10. Promoción y calidad de la investigación bi"
     ]
   ],
   "acumulaciones": [
@@ -119115,6 +119643,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-8",
       "Artículo 8. Nacimiento, duración y extinción del derech"
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
     ]
   ],
   "acompanandose": [
@@ -120963,6 +121497,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-32",
       "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2007-13588",
+      "title1",
+      "art-8",
+      "Artículo 8. Subvenciones y cuantía de las mismas."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-75",
+      "Artículo 75. Sanciones."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-7",
+      "Artículo 7. Normas de diseño, construcción y mantenimie"
     ]
   ],
   "acreditando": [
@@ -121781,6 +122333,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Jubilación."
+    ],
+    [
+      "BOE-A-2007-13584",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-recomp",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "acogiendose": [
@@ -123071,6 +123629,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-48",
       "Artículo 48. Solicitudes abreviadas de exención."
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title4",
+      "art-22",
+      "Artículo 22. Aprobación y seguimiento de los planes eco"
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title5",
+      "art-28",
+      "Artículo 28. Base de Datos de Presupuestos y Liquidacio"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-53",
+      "Artículo 53. Resoluciones del Consejo de la Comisión Na"
     ]
   ],
   "acaezcan": [
@@ -124053,6 +124629,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-10",
       "Artículo 10. Retribución por acometidas."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "acabadas": [
@@ -126237,6 +126819,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
       "Artículo único. Modificación de la Ley 60/2003, de 23 d"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-53",
+      "Artículo 53. Resoluciones del Consejo de la Comisión Na"
     ]
   ],
   "aconsejan": [
@@ -127053,6 +127641,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-35",
       "Artículo 35. Análisis de riesgos medioambientales secto"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title3",
+      "art-36",
+      "Artículo 36. Competencias de los mandos interinos y acc"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-52",
+      "Artículo 52. Medidas para prevenir o reducir las reperc"
     ]
   ],
   "acopio": [
@@ -129671,6 +130271,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "acabado": [
@@ -129955,6 +130567,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-48",
+      "Artículo 48. Cumplimiento del rendimiento eléctrico equ"
     ]
   ],
   "accesorios": [
@@ -130967,6 +131585,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-13",
       "Artículo 13. . Facultades de inspección."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title2",
+      "art-18",
+      "Artículo 18. Colaboración de la Comisión Nacional de lo"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-40",
+      "Artículo 40. Facultades de inspección."
     ]
   ],
   "acondicionamiento": [
@@ -132225,6 +132855,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Articulo 2. Márgenes y deducciones correspondientes a l"
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ],
   "actualidad": [
@@ -132773,6 +133409,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. Colección."
+    ],
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-2",
+      "Artículo 2. La colección."
     ]
   ],
   "aceites": [
@@ -133459,6 +134101,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-13",
       "Artículo 13. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "aceitunas": [
@@ -133751,6 +134399,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-11",
       "Artículo 11. Delegados de las asociaciones profesionale"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-24",
+      "Artículo 24. Procedimiento especial de elecciones."
     ]
   ],
   "acoge": [
@@ -133903,6 +134557,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Derechos y obligaciones de los suministrado"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "acoja": [
@@ -135607,6 +136267,36 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-20",
       "Artículo 20. Sistema de registro."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-21",
+      "Artículo 21. Elección y duración de los miembros del Co"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-13",
+      "Artículo 13. Habilitación a la imposición de nuevas obl"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-20",
+      "Artículo 20. De la confidencialidad de las reuniones y "
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-12",
+      "Artículo 12. Misión, principios y valores de las biblio"
     ]
   ],
   "acceden": [
@@ -136213,6 +136903,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-75",
       "Artículo 75. Vinculación al fin."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-53",
+      "Artículo 53. Abstención y recusación."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-61",
+      "Artículo 61. Reducción de plazos."
     ]
   ],
   "acompanen": [
@@ -138473,6 +139175,48 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Incapacidad permanente."
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-10",
+      "Artículo 10. Perfil de las aguas de baño."
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de información y confidenciali"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-49-bis",
+      "Artículo 49 bis. Medidas para evitar o controlar la con"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-49-ter",
+      "Artículo 49 ter. Medidas para garantizar las condicione"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-15",
+      "Artículo 15. La cooperación bibliotecaria."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-44",
+      "Artículo 44. Actualización y revisión de tarifas, prima"
     ]
   ],
   "activaran": [
@@ -141289,6 +142033,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-cuarto-modificacion-del-reglamento-sobre-colaboraci",
       "Artículo cuarto. Modificación del Reglamento sobre cola"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-5",
+      "Artículo 5. Denegación de colegiación."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-9",
+      "Artículo 9. Conceptos de inversión incentivables."
     ]
   ],
   "accedieran": [
@@ -143923,6 +144679,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-16",
       "Artículo 16. Oferta motivada de indemnización."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-19",
+      "Artículo 19. Validez transfronteriza del folleto."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "acentuarse": [
@@ -144251,6 +145019,138 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title2",
+      "art-4",
+      "Artículo 4. Aplicación de los índices acústicos."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-5",
+      "Artículo 5. Delimitación de los distintos tipos de área"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-7",
+      "Artículo 7. Servidumbre acústica."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-8",
+      "Artículo 8. Delimitación de zonas de servidumbre acústi"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-9",
+      "Artículo 9. Delimitación de las zonas de servidumbre ac"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-10",
+      "Artículo 10. Delimitación de las zonas de servidumbre a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-11",
+      "Artículo 11. Servidumbres acústicas y planeamiento terr"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-12",
+      "Artículo 12. Zonas de servidumbres acústicas. Plazo de "
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonificación acústica y planeamiento."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-14",
+      "Artículo 14. Objetivos de calidad acústica para ruido a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-15",
+      "Artículo 15. Cumplimiento de los objetivos de calidad a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-16",
+      "Artículo 16. Objetivos de calidad acústica aplicables a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-17",
+      "Artículo 17. Cumplimiento de los objetivos de calidad a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-21",
+      "Artículo 21. Emisión de ruido de las aeronaves subsónic"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-23",
+      "Artículo 23. Valores límite de inmisión de ruido aplica"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-24",
+      "Artículo 24. Valores límite de inmisión de ruido aplica"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-26",
+      "Artículo 26. Valores límite de vibración aplicables a l"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title5",
+      "art-31",
+      "Artículo 31. Entidades que realizan la evaluación."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title6",
+      "art-32",
+      "Artículo 32. Elaboración de mapas de ruido."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title6",
+      "art-33",
+      "Artículo 33. Delimitación del ámbito territorial y cont"
     ]
   ],
   "accidental": [
@@ -144817,6 +145717,36 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-33",
       "Artículo 33. Garantía financiera obligatoria y comunica"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones del ámbito temporal de la gar"
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title2",
+      "art-8",
+      "Artículo 8. Protección y seguridad de los datos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-44",
+      "Artículo 44. Relación de medidas básicas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-52",
+      "Artículo 52. Medidas para prevenir o reducir las reperc"
     ]
   ],
   "aclaratorias": [
@@ -147351,6 +148281,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-37",
       "Artículo 37. Operadores exentos de constituir garantía "
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-28",
+      "Artículo 28. Exenciones de constitución de garantía fin"
     ]
   ],
   "actualizarlo": [
@@ -147603,6 +148539,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title15",
       "art-529-duodecies",
       "Artículo 529 duodecies. Categorías de consejeros."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-26",
+      "Artículo 26. Autorizaciones exigidas por otros organism"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title7",
+      "art-32",
+      "Artículo 32. Limitación de la actuación del oferente."
     ]
   ],
   "accionariado": [
@@ -147869,6 +148817,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "accedidos": [
@@ -148643,6 +149597,72 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-25",
       "Artículo 25. Agua."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-11",
+      "Artículo 11. Inventario de recursos hídricos naturales."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-19",
+      "Artículo 19. Sistemas de explotación."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-24",
+      "Artículo 24. Registro de zonas protegidas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-44",
+      "Artículo 44. Relación de medidas básicas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-53",
+      "Artículo 53. Directrices para la recarga de acuíferos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-54",
+      "Artículo 54. Directrices para la protección de acuífero"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenidos y elaboración del estudio gener"
     ]
   ],
   "acuifero": [
@@ -149047,6 +150067,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas para prevenir o limitar las entrada"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-16",
+      "Artículo 16. Presiones sobre las masas de agua subterrá"
     ]
   ],
   "acomodan": [
@@ -149085,6 +150123,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-21",
       "Artículo 21. De la intervención formal del pago, objeto"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-83",
+      "Artículo 83. Aprobación de los planes hidrológicos de c"
     ]
   ],
   "acueducto": [
@@ -149351,6 +150395,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores mensuales de los consumos de refere"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
     ]
   ],
   "acequia": [
@@ -149867,6 +150917,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-30",
       "Artículo 30. Informes preceptivos y verificación."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-24",
+      "Artículo 24. Registro de zonas protegidas."
     ]
   ],
   "acondicionar": [
@@ -150557,6 +151619,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-15",
       "Artículo 15. Abintestatos acaecidos fuera del territori"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-15",
+      "Artículo 15. Suspensión del encuentro o prueba y desalo"
     ]
   ],
   "accidentados": [
@@ -151075,6 +152143,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-2007-13584",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-recomp",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "acompanan": [
@@ -151383,6 +152457,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-13",
       "Artículo 13. Zona de recepción de cadáveres y restos hu"
+    ],
+    [
+      "BOE-A-2007-13179",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "acabados": [
@@ -151621,6 +152701,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-20",
       "Artículo 20. Competencias del Presidente."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "acoplados": [
@@ -152191,6 +153277,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title2",
+      "art-3",
+      "Artículo 3. Cómputo de bonificaciones."
     ]
   ],
   "acudan": [
@@ -153689,6 +154781,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-12-3",
       "Artículo 12. Información que deberá figurar en el instr"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-22",
+      "Artículo 22. Publicación de la oferta por el oferente."
     ]
   ],
   "acompanarles": [
@@ -154383,6 +155481,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición del umbral de exclusión."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title7",
+      "art-79",
+      "Artículo 79. Composición y designación de sus miembros."
     ]
   ],
   "accediendo": [
@@ -154619,6 +155723,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-23",
       "Artículo 23. Habilitación legal del gestor de cargas."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "acatar": [
@@ -155573,6 +156683,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Transporte marítimo."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "acometidas": [
@@ -156073,6 +157189,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-10",
       "Artículo 10. Conceptos de inversión."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "actitud": [
@@ -156459,6 +157581,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de acceso al recinto."
     ]
   ],
   "acometerse": [
@@ -157505,6 +158633,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "acumuladores": [
@@ -157983,6 +159117,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-9",
       "Artículo 9. Solicitud."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-40",
+      "Artículo 40. Parte disciplinario."
     ]
   ],
   "accionariales": [
@@ -158081,6 +159221,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-23",
       "Artículo 23. Habilitación legal del gestor de cargas."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "acoplarse": [
@@ -158855,6 +160001,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-28",
       "Artículo 28. Ayudas para la distribución de películas."
+    ],
+    [
+      "BOE-A-2007-13588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de empleo con apoyo."
     ]
   ],
   "acepto": [
@@ -159957,6 +161109,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-19",
       "Artículo 19. Controles."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-6",
+      "Artículo 6. Control de la calidad de las aguas de baño."
     ]
   ],
   "acodar": [
@@ -159973,6 +161131,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-74",
       "Artículo 74. Obligaciones de los distribuidores de gas "
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "acaparamiento": [
@@ -160931,6 +162095,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantías de la oferta."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-39",
+      "Artículo 39. Resultado negativo de las ofertas voluntar"
     ]
   ],
   "aceptante": [
@@ -160957,6 +162133,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title9",
+      "art-43",
+      "Artículo 43. Declaraciones de aceptación de las ofertas"
     ]
   ],
   "aceros": [
@@ -161439,6 +162621,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-7-2010-de-31-de-marzo-",
       "Artículo único. Modificación de la Ley 7/2010, de 31 de"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title2",
+      "art-4",
+      "Artículo 4. Aplicación de los índices acústicos."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-8",
+      "Artículo 8. Delimitación de zonas de servidumbre acústi"
     ]
   ],
   "acusticos": [
@@ -161549,6 +162749,54 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title2",
+      "art-3",
+      "Artículo 3. Índices acústicos."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title2",
+      "art-4",
+      "Artículo 4. Aplicación de los índices acústicos."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-10",
+      "Artículo 10. Delimitación de las zonas de servidumbre a"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-19",
+      "Artículo 19. Emisión de ruido de los vehículos de motor"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-25",
+      "Artículo 25. Cumplimiento de los valores límite de inmi"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-26",
+      "Artículo 26. Valores límite de vibración aplicables a l"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title5",
+      "art-27",
+      "Artículo 27. Métodos de evaluación de los índices acúst"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title5",
+      "art-30",
+      "Artículo 30. Instrumentos de medida."
     ]
   ],
   "aclaratorio": [
@@ -162351,6 +163599,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-19",
       "Artículo 19. Remisión a la Agencia «Boletín Oficial del"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-13",
+      "Artículo 13. Bibliotecas públicas."
     ]
   ],
   "accedieron": [
@@ -163349,6 +164603,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-71",
       "Artículo 71. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "acarrear": [
@@ -163885,6 +165145,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-7",
       "Artículo 7. Actualización extraordinaria de las entrega"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-44",
+      "Artículo 44. Actualización y revisión de tarifas, prima"
     ]
   ],
   "acnur": [
@@ -164815,6 +166081,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-41",
       "Artículo 41. De la enseñanza de la conducción."
+    ],
+    [
+      "BOE-A-2007-13179",
+      "title3",
+      "art-5",
+      "Artículo 5. El Consejo Rector."
     ]
   ],
   "acometa": [
@@ -167451,6 +168723,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title14",
       "art-313",
       "Artículo 313."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-41",
+      "Artículo 41. Infracciones."
     ]
   ],
   "aceituno": [
@@ -167611,6 +168889,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-35",
       "Artículo 35. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2007-11529",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento."
     ]
   ],
   "aceptablemente": [
@@ -168137,6 +169421,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-7",
+      "Artículo 7. Control de identidad en los movimientos de "
     ]
   ],
   "acatando": [
@@ -169183,6 +170473,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-14",
+      "Artículo 14. El Sistema Español de Bibliotecas."
     ]
   ],
   "activarlos": [
@@ -170133,6 +171429,22 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-17",
       "Artículo 17. Extracción de las pilas y acumuladores de "
+    ]
+  ],
+  "acreditadoras": [
+    [
+      "BOE-A-2007-16340",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ]
+  ],
+  "acreditadores": [
+    [
+      "BOE-A-2007-16340",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ]
 };

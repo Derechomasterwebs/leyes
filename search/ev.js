@@ -11013,6 +11013,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-15",
       "Artículo 15. Disposiciones especiales para las pruebas "
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-8",
+      "Artículo 8. Daños transfronterizos."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-17",
+      "Artículo 17. Cumplimiento de los objetivos de calidad a"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas informativas y de coordinación pol"
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-5",
+      "Artículo 5. Comunicación de movimientos de ganado por l"
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title1",
+      "art-7",
+      "Artículo 7. Coordinación con otros organismos y entidad"
     ]
   ],
   "evaluado": [
@@ -11873,6 +11903,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-31",
       "Artículo 31. Aplazamientos."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title2",
+      "art-4",
+      "Artículo 4. Aplicación de los índices acústicos."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-18",
+      "Artículo 18. Emisión de ruido de los vehículos de motor"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-54",
+      "Artículo 54. Cribado genético."
     ]
   ],
   "evaluativo": [
@@ -12971,6 +13019,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas en relación a su incorporación y p"
     ]
   ],
   "evidencia": [
@@ -14235,6 +14289,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones del Consejo de Cooperación Biblio"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-8",
+      "Artículo 8. Delimitación de zonas de servidumbre acústi"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-15",
+      "Artículo 15. La cooperación bibliotecaria."
     ]
   ],
   "evaluaciones": [
@@ -16197,6 +16263,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-10",
+      "Artículo 10. Promoción y calidad de la investigación bi"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-16",
+      "Artículo 16. Evaluación y autorización."
     ]
   ],
   "evita": [
@@ -17499,6 +17577,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-6",
       "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title4",
+      "art-26",
+      "Artículo 26. Valores límite de vibración aplicables a l"
     ]
   ],
   "evaluables": [
@@ -20413,6 +20497,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas generales de protección."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-37",
+      "Artículo 37. Objetivos medioambientales menos rigurosos"
     ]
   ],
   "evaluarle": [
@@ -21929,6 +22019,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-aprobacion-del-cuadro-medico-de-exclusiones-p",
       "Artículo único. Aprobación del cuadro médico de exclusi"
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title2",
+      "art-11",
+      "Artículo 11. Validez del informe de participación volun"
     ]
   ],
   "evasivas": [
@@ -22301,6 +22397,168 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-33",
       "Artículo 33. Garantía financiera obligatoria y comunica"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-5",
+      "Artículo 5. Daños a particulares."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-6",
+      "Artículo 6. Concurrencia entre la responsabilidad medio"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-8",
+      "Artículo 8. Daños transfronterizos."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title2",
+      "art-9",
+      "Artículo 9. Responsabilidad de los operadores."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title2",
+      "art-14",
+      "Artículo 14. Inexigibilidad de la obligación de sufraga"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title2",
+      "art-15",
+      "Artículo 15. Recuperación de costes."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title2",
+      "art-16",
+      "Artículo 16. Acciones frente a terceros."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones del operador en materia de pr"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title3",
+      "art-17-bis",
+      "Artículo 17 bis. Fomento de las medidas de prevención y"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title3",
+      "art-18",
+      "Artículo 18. Potestades administrativas en materia de p"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones del operador en materia de re"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title3",
+      "art-22",
+      "Artículo 22. Incumplimiento de las obligaciones de prev"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title3",
+      "art-23",
+      "Artículo 23. Actuación directa de la Administración."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-34",
+      "Artículo 34. Fondo estatal de reparación de daños medio"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title5",
+      "art-36",
+      "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title5",
+      "art-37",
+      "Artículo 37. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title5",
+      "art-38",
+      "Artículo 38. Sanciones."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title6",
+      "art-42",
+      "Artículo 42. Interesados."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title6",
+      "art-43",
+      "Artículo 43. Acceso a la información."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title6",
+      "art-44",
+      "Artículo 44. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title6",
+      "art-45",
+      "Artículo 45. Resolución."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title6",
+      "art-47",
+      "Artículo 47. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title6",
+      "art-48",
+      "Artículo 48. Recuperación de costes por parte de la Adm"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión Estatal contra la Violencia, el R"
     ]
   ],
   "evacuen": [
@@ -23887,6 +24145,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-21",
       "Artículo 21. Determinación de las zonas de escalafón."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-8",
+      "Artículo 8. Actuación ante situaciones de contaminación"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-28",
+      "Artículo 28. Exenciones de constitución de garantía fin"
     ]
   ],
   "evaluadoras": [
@@ -25617,6 +25887,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title6",
+      "art-42",
+      "Artículo 42. Mantenimiento de las condiciones."
     ]
   ],
   "evolucionen": [
@@ -25843,6 +26119,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-24",
       "Artículo 24. Estudio hidrológico del emplazamiento de u"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenidos y elaboración del estudio gener"
     ]
   ],
   "evaporitas": [

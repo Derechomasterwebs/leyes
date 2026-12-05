@@ -6345,6 +6345,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-7",
       "Artículo 7. El Secretario de la Junta Arbitral."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-25",
+      "Artículo 25. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-30",
+      "Artículo 30. Funciones de los miembros del Consejo Rect"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-26",
+      "Artículo 26. Clasificación del estado de las aguas supe"
     ]
   ],
   "bulto": [
@@ -7539,6 +7557,36 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title15",
       "art-504",
       "Artículo 504. Régimen de exclusión del derecho de suscr"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-22",
+      "Artículo 22. Publicación de la oferta por el oferente."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-23",
+      "Artículo 23. Plazo de aceptación."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-36",
+      "Artículo 36. Publicación del resultado de la oferta."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-37",
+      "Artículo 37. Liquidación de la oferta."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title9",
+      "art-45",
+      "Artículo 45. Desistimiento y modificación de las oferta"
     ]
   ],
   "busquen": [
@@ -7703,6 +7751,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "bulbos": [
@@ -8877,6 +8937,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-14",
       "Artículo 14. Acceso de los ciudadanos."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-40",
+      "Artículo 40. Facultades de inspección."
     ]
   ],
   "bursatiles": [
@@ -9839,6 +9905,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-22",
       "Artículo 22. Cancelación de inscripciones de medidas ca"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-12",
+      "Artículo 12. Misión, principios y valores de las biblio"
     ]
   ],
   "burgos": [
@@ -10597,6 +10669,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-13",
       "Artículo 13. Funcionamiento."
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de conservación."
     ]
   ],
   "buscadores": [
@@ -11565,6 +11643,22 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas generales de protección."
+    ]
+  ],
+  "butadieno": [
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
+    ]
+  ],
+  "butil": [
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ]
 };

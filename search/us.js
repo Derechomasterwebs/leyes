@@ -5065,6 +5065,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios para la estimación de las demand"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "usados": [
@@ -7159,6 +7171,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title2",
+      "art-10",
+      "Artículo 10. Finalidad, funciones y relaciones entre lo"
     ]
   ],
   "usando": [
@@ -8147,6 +8165,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title15",
       "art-532",
       "Artículo 532. Legitimación para publicidad de los pacto"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-5",
+      "Artículo 5. Cómputo de los derechos de voto."
     ]
   ],
   "usualmente": [
@@ -11605,6 +11629,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-21",
       "Artículo 21. Publicidad."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para evitar actos violentos, racist"
     ]
   ],
   "usurpacion": [

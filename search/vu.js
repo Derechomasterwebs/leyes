@@ -307,6 +307,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-19",
       "Artículo 19. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
     ]
   ],
   "vulnerar": [
@@ -501,6 +507,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-46",
       "Artículo 46. Reconocimiento contractual de la recapital"
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de los Jefes de Distritos Maríti"
     ]
   ],
   "vulnerado": [
@@ -6347,6 +6359,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-26",
       "Artículo 26. Requisitos para la validez en España de ad"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "vuelvan": [

@@ -6943,6 +6943,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-26",
       "Artículo 26. Autorizaciones de establecimiento de fábri"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-79",
+      "Artículo 79. Esquema de temas importantes en materia de"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-80",
+      "Artículo 80. Proyecto de plan hidrológico de cuenca."
     ]
   ],
   "ultramar": [

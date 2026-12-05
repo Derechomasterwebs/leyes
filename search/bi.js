@@ -2591,6 +2591,72 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-12",
       "Artículo 12. Derecho a conocer los orígenes biológicos."
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-5",
+      "Artículo 5. Laboratorios acreditados."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-26",
+      "Artículo 26. Clasificación del estado de las aguas supe"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-27",
+      "Artículo 27. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-28",
+      "Artículo 28. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-29",
+      "Artículo 29. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-30",
+      "Artículo 30. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-4",
+      "Artículo 4. Consentimiento informado y derecho a la inf"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-6",
+      "Artículo 6. No discriminación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-48",
+      "Artículo 48. Consentimiento."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-49",
+      "Artículo 49. Derecho a la información y derecho a no se"
     ]
   ],
   "bilateral": [
@@ -5063,6 +5129,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-24",
       "Artículo 24. Energías renovables."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-19",
+      "Artículo 19. Remisión de documentación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-41",
+      "Artículo 41. Tarifas y primas para instalaciones de la "
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-46",
+      "Artículo 46. Instalaciones de co-combustión de biomasa "
     ]
   ],
   "biologica": [
@@ -5713,6 +5809,54 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-9",
       "Artículo 9. Caracterización del agente causante del dañ"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de referencia de los tipos de m"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-28",
+      "Artículo 28. Donación de embriones y fetos humanos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-47",
+      "Artículo 47. Información previa a la realización de aná"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-53",
+      "Artículo 53. Análisis genéticos en preembriones, embrio"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-59",
+      "Artículo 59. Información previa a la utilización de la "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-60",
+      "Artículo 60. Consentimiento sobre la utilización de la "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-62",
+      "Artículo 62. Informe del Comité de Ética de la Investig"
     ]
   ],
   "bilaterales": [
@@ -7421,6 +7565,102 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de identificadores obtenidos a partir"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-6",
+      "Artículo 6. Ecorregiones y tipos de masas de agua super"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de referencia de los tipos de m"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y garantías de la investigación "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-4",
+      "Artículo 4. Consentimiento informado y derecho a la inf"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección de datos personales y garantías "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-7",
+      "Artículo 7. Gratuidad."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-11",
+      "Artículo 11. Entrada y salida de muestras biológicas."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-12",
+      "Artículo 12. Comités de Ética de la Investigación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-15",
+      "Artículo 15. Información a los sujetos participantes en"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-28",
+      "Artículo 28. Donación de embriones y fetos humanos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos relativos a la donación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-31",
+      "Artículo 31 Requisitos de utilización."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-34",
+      "Artículo 34. Garantías y requisitos para la investigaci"
     ]
   ],
   "billete": [
@@ -8481,6 +8721,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-39",
       "Artículo 39. Infracciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-11",
+      "Artículo 11. Control y gestión de accesos y de ventas d"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-13",
+      "Artículo 13. Habilitación a la imposición de nuevas obl"
     ]
   ],
   "bienal": [
@@ -11837,6 +12089,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones del Consejo de Cooperación Biblio"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-14",
+      "Artículo 14. El Sistema Español de Bibliotecas."
     ]
   ],
   "bibliografico": [
@@ -12061,6 +12325,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Colecciones y accesibilidad a las bibliotec"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-14",
+      "Artículo 14. El Sistema Español de Bibliotecas."
     ]
   ],
   "bibliograficos": [
@@ -12849,6 +13125,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos obligatorios mínimos de venta o c"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "bingo": [
@@ -13001,6 +13283,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-45",
       "Artículo 45. Iniciativa sectorial de investigación en s"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y garantías de la investigación "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title7",
+      "art-77",
+      "Artículo 77. Naturaleza del Comité."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title7",
+      "art-78",
+      "Artículo 78. Funciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-82",
+      "Artículo 82. Iniciativa Sectorial de Investigación en S"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-83",
+      "Artículo 83. Fomento de la actividad investigadora del "
     ]
   ],
   "bidireccional": [
@@ -13159,6 +13471,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title15",
       "art-521",
       "Artículo 521. Participación a distancia."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-39-bis",
+      "Artículo 39 bis. Entrevistas."
     ]
   ],
   "biotecnologia": [
@@ -14169,6 +14487,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-19",
       "Artículo 19. Planificación ambiental."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y garantías de la investigación "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-8",
+      "Artículo 8. Trazabilidad y seguridad."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-28",
+      "Artículo 28. Donación de embriones y fetos humanos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-53",
+      "Artículo 53. Análisis genéticos en preembriones, embrio"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-67",
+      "Artículo 67. Registro Nacional de Biobancos."
     ]
   ],
   "bibliografia": [
@@ -14383,6 +14737,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-16",
       "Artículo 16. De los medios."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-13",
+      "Artículo 13. Bibliotecas públicas."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-14",
+      "Artículo 14. El Sistema Español de Bibliotecas."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-15",
+      "Artículo 15. La cooperación bibliotecaria."
     ]
   ],
   "bibliotecarias": [
@@ -14471,6 +14849,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-38",
       "Artículo 38. Biblioteca."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title2",
+      "art-4",
+      "Artículo 4. Planes de fomento de la lectura."
     ]
   ],
   "bibliotecarios": [
@@ -14647,6 +15031,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-14",
+      "Artículo 14. El Sistema Español de Bibliotecas."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-15",
+      "Artículo 15. La cooperación bibliotecaria."
     ]
   ],
   "bicentenario": [
@@ -14839,6 +15235,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "biodiesel": [
@@ -14931,6 +15333,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "biocombustibles": [
@@ -15071,6 +15479,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-24",
       "Artículo 24. Energías renovables."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "bioetanol": [
@@ -15211,6 +15631,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "biogas": [
@@ -15531,6 +15957,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-73",
       "Artículo 73. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-19",
+      "Artículo 19. Remisión de documentación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-41",
+      "Artículo 41. Tarifas y primas para instalaciones de la "
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-46",
+      "Artículo 46. Instalaciones de co-combustión de biomasa "
     ]
   ],
   "biodegradable": [
@@ -15697,6 +16153,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-73",
       "Artículo 73. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "bituminosas": [
@@ -15829,6 +16291,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-39",
       "Artículo 39. Igualdad de derechos y oportunidades de la"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
     ]
   ],
   "bilateralmente": [
@@ -16165,6 +16633,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-19",
       "Artículo 19. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "biorresiduos": [
@@ -16995,6 +17469,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas para prevenir o limitar las entrada"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-28",
+      "Artículo 28. Exenciones de constitución de garantía fin"
     ]
   ],
   "biomedica": [
@@ -17327,6 +17807,174 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-6",
       "Artículo 6. Proyectos de investigación y actividades su"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y garantías de la investigación "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-4",
+      "Artículo 4. Consentimiento informado y derecho a la inf"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección de datos personales y garantías "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-6",
+      "Artículo 6. No discriminación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-8",
+      "Artículo 8. Trazabilidad y seguridad."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-10",
+      "Artículo 10. Promoción y calidad de la investigación bi"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-11",
+      "Artículo 11. Entrada y salida de muestras biológicas."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-12",
+      "Artículo 12. Comités de Ética de la Investigación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-16",
+      "Artículo 16. Evaluación y autorización."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-28",
+      "Artículo 28. Donación de embriones y fetos humanos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-38",
+      "Artículo 38. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-44",
+      "Artículo 44. Objeto."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-58",
+      "Artículo 58. Obtención de las muestras."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-59",
+      "Artículo 59. Información previa a la utilización de la "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-61",
+      "Artículo 61. Conservación y destrucción de las muestras"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-62",
+      "Artículo 62. Informe del Comité de Ética de la Investig"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-67",
+      "Artículo 67. Registro Nacional de Biobancos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-69",
+      "Artículo 69. Obtención y cesión de muestras."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-70",
+      "Artículo 70. Derechos de los sujetos fuente."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-72",
+      "Artículo 72. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-82",
+      "Artículo 82. Iniciativa Sectorial de Investigación en S"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-83",
+      "Artículo 83. Fomento de la actividad investigadora del "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-84",
+      "Artículo 84. Fomento y coordinación de la formación inv"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-85",
+      "Artículo 85. Actividades investigadoras en los centros "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-88",
+      "Artículo 88. Institutos y redes de investigación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-89",
+      "Artículo 89. Cooperación entre los sectores público y p"
     ]
   ],
   "bilingue": [
@@ -18059,6 +18707,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-39",
+      "Artículo 39. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title7",
+      "art-77",
+      "Artículo 77. Naturaleza del Comité."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title7",
+      "art-78",
+      "Artículo 78. Funciones."
     ]
   ],
   "bioliquido": [
@@ -18669,6 +19341,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-19",
       "Artículo 19. Criterios objetivos de otorgamiento de la "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-69",
+      "Artículo 69. Obtención y cesión de muestras."
     ]
   ],
   "bifobico": [
@@ -19563,6 +20241,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-91",
       "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2007-15788",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los puestos tipo a efectos"
     ]
   ],
   "bibliometricos": [
@@ -19691,6 +20375,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuación de los organismos notificados en"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-8",
+      "Artículo 8. Número internacional de libros y publicacio"
     ]
   ],
   "bibliometria": [
@@ -20137,6 +20827,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas para prevenir o limitar las entrada"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-31",
+      "Artículo 31. Evaluación y presentación del estado de la"
     ]
   ],
   "bioacumule": [
@@ -20221,6 +20917,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8",
       "Artículo 8. Administración del Banco Estatal de ADN."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title7",
+      "art-79",
+      "Artículo 79. Composición y designación de sus miembros."
     ]
   ],
   "biotico": [
@@ -20259,6 +20961,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenidos y elaboración del estudio gener"
     ]
   ],
   "bioquimica": [
@@ -20373,6 +21081,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "biogeneticas": [
@@ -21157,6 +21871,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de las Gerencias de Atención San"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title7",
+      "art-78",
+      "Artículo 78. Funciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title7",
+      "art-79",
+      "Artículo 79. Composición y designación de sus miembros."
     ]
   ],
   "bituminosos": [
@@ -21319,6 +22045,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-27",
       "Artículo 27. Contenido de la Infraestructura Nacional d"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-51",
+      "Artículo 51. Medidas respecto a las sustancias priorita"
     ]
   ],
   "biera": [
@@ -21649,6 +22381,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-26",
       "Artículo 26. Deporte, actividad física y educación depo"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
     ]
   ],
   "bison": [
@@ -21857,6 +22595,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-17",
       "Artículo 17. Responsable técnico y personal adscrito."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y garantías de la investigación "
     ]
   ],
   "biofisicas": [
@@ -21975,6 +22719,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos mínimos para la concesión de la "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-10",
+      "Artículo 10. Promoción y calidad de la investigación bi"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-63",
+      "Artículo 63. Interés científico."
     ]
   ],
   "bioestadistico": [
@@ -22141,6 +22897,54 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-37",
       "Artículo 37. Inscripción de datos en el Registro Nacion"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-63",
+      "Artículo 63. Interés científico."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-65",
+      "Artículo 65. Titularidad."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-66",
+      "Artículo 66. Organización del biobanco."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-67",
+      "Artículo 67. Registro Nacional de Biobancos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-69",
+      "Artículo 69. Obtención y cesión de muestras."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-71",
+      "Artículo 71. Clausura o cierre del biobanco."
     ]
   ],
   "biobancos": [
@@ -22275,6 +23079,54 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-39",
       "Artículo 39. Publicación y difusión del contenido del R"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-11",
+      "Artículo 11. Entrada y salida de muestras biológicas."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-44",
+      "Artículo 44. Objeto."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-64",
+      "Artículo 64. Autorización."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-67",
+      "Artículo 67. Registro Nacional de Biobancos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-68",
+      "Artículo 68. Inspecciones y medidas de control."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-70",
+      "Artículo 70. Derechos de los sujetos fuente."
     ]
   ],
   "bipartitas": [
@@ -22331,6 +23183,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-10",
       "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-10",
+      "Artículo 10. Exclusiones al precio fijo."
     ]
   ],
   "bipartito": [
@@ -22369,6 +23227,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-39",
+      "Artículo 39. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-73",
+      "Artículo 73. Responsabilidades."
     ]
   ],
   "bisabuela": [
@@ -22453,6 +23323,38 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ]
+  ],
+  "bicentenarios": [
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y dependencia orgánica."
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-4",
+      "Artículo 4. El Pleno."
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-6",
+      "Artículo 6. El Embajador Extraordinario y Plenipotencia"
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-7",
+      "Artículo 7. Apoyo organizativo."
     ]
   ]
 };

@@ -3821,6 +3821,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fermentacion": [
@@ -6361,6 +6379,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Descripción de las emisiones primarias."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-43",
+      "Artículo 43. Cómputo de los plazos."
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title3",
+      "art-11",
+      "Artículo 11. Porcentaje mínimo de trabajadores contrata"
     ]
   ],
   "fenomenos": [
@@ -6855,6 +6885,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-52",
+      "Artículo 52. Medidas para prevenir o reducir las reperc"
     ]
   ],
   "fechadas": [
@@ -12273,6 +12321,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Supresión de la entidad pública empresarial"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title11",
+      "art-50",
+      "Artículo 50. Deber de abstención."
     ]
   ],
   "ferial": [
@@ -12439,6 +12493,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-20",
       "Artículo 20. Artículos pirotécnicos con una finalidad e"
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ],
   "ferroviarios": [
@@ -14475,6 +14535,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Ordenación del personal del Cuerpo de Ayuda"
+    ],
+    [
+      "BOE-A-2007-19879",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 6/198"
     ]
   ],
   "fedatario": [
@@ -14801,6 +14867,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-61",
       "Artículo 61. Solicitud de suspensión."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-28",
+      "Artículo 28. Funciones del Secretario."
     ]
   ],
   "federal": [
@@ -14895,6 +14967,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-38",
       "Artículo 38. Bienes obtenidos por productores agrícolas"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ferricos": [
@@ -16601,6 +16679,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-43",
       "Artículo 43. Nacimiento, duración y extinción del derec"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-19",
+      "Artículo 19. Investigaciones durante el embarazo y lact"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-23",
+      "Artículo 23. Evaluación del estado de salud."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-30",
+      "Artículo 30. Limitaciones a la investigación con los em"
     ]
   ],
   "felicitaciones": [
@@ -16803,6 +16905,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de las entidades participantes"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-37",
+      "Artículo 37. Reglas específicas para la graduación de l"
     ]
   ],
   "fes": [
@@ -17151,6 +17259,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-15",
       "Artículo 15. Solicitud de adhesión de entidades religio"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración para el acceso a la"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-5",
+      "Artículo 5. Deportistas con discapacidad física, o inte"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-32",
+      "Artículo 32. Ámbito de aplicación del régimen disciplin"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-36",
+      "Artículo 36. Del régimen de sanciones a imponer como co"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "federativos": [
@@ -17243,6 +17381,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-36",
+      "Artículo 36. Del régimen de sanciones a imponer como co"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-37",
+      "Artículo 37. Reglas específicas para la graduación de l"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title5",
+      "art-38",
+      "Artículo 38. Concurrencia de procedimientos penales, ad"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición de la Subcomisión contra el Do"
     ]
   ],
   "federada": [
@@ -17295,6 +17463,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-23",
       "Artículo 23. Exención de la superación de la prueba de "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title5",
+      "art-38",
+      "Artículo 38. Concurrencia de procedimientos penales, ad"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-13",
+      "Artículo 13. La Presidencia."
     ]
   ],
   "federado": [
@@ -17369,6 +17549,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-70",
       "Artículo 70. Instalaciones destinadas a actividades dep"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
     ]
   ],
   "federados": [
@@ -19023,6 +19209,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-6",
       "Artículo 6. Proyectos de investigación y actividades su"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos relativos a la donación."
     ]
   ],
   "fertiles": [
@@ -22943,6 +23135,60 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-15",
       "Artículo 15. Medidas de protección de la maternidad."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-19",
+      "Artículo 19. Investigaciones durante el embarazo y lact"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-28",
+      "Artículo 28. Donación de embriones y fetos humanos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos relativos a la donación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-30",
+      "Artículo 30. Limitaciones a la investigación con los em"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-31",
+      "Artículo 31 Requisitos de utilización."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-48",
+      "Artículo 48. Consentimiento."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-53",
+      "Artículo 53. Análisis genéticos en preembriones, embrio"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones."
     ]
   ],
   "fenotipicas": [
@@ -23193,6 +23439,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-10",
       "Artículo 10. Registro de Proyectos de Investigación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-53",
+      "Artículo 53. Análisis genéticos en preembriones, embrio"
     ]
   ],
   "fenecidos": [
@@ -23217,6 +23469,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-263",
       "Artículo 263."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-41",
+      "Artículo 41. Registro de proyectos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-42",
+      "Artículo 42. El Banco Nacional de Líneas Celulares."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones."
     ]
   ],
   "ferrosos": [
@@ -23485,6 +23761,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-23",
+      "Artículo 23. Evaluación del estado de salud."
     ]
   ],
   "ferreos": [

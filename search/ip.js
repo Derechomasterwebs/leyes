@@ -301,6 +301,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-32",
       "Artículo 32. Viviendas protegidas para venta."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-44",
+      "Artículo 44. Actualización y revisión de tarifas, prima"
     ]
   ],
   "iprem": [

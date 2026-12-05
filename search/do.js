@@ -6005,6 +6005,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-9",
       "Artículo 9. Gestión de las subastas."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-31",
+      "Artículo 31. Participación en el mercado."
     ]
   ],
   "documentos": [
@@ -8009,6 +8015,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title11",
       "art-36",
       "Artículo 36. Patrocinio de reuniones científicas."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-28",
+      "Artículo 28. Donación de embriones y fetos humanos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-36",
+      "Artículo 36. Acceso a los ovocitos y a los preembriones"
     ]
   ],
   "donaciones": [
@@ -12387,6 +12405,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-262",
       "Artículo 262. Contenido del informe de gestión."
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ],
   "domicilio": [
@@ -13975,6 +13999,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-34",
+      "Artículo 34. Fondo estatal de reparación de daños medio"
     ]
   ],
   "dotaran": [
@@ -16191,6 +16221,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Enseñanzas de posgrado y líneas de investig"
+    ],
+    [
+      "BOE-A-2007-11589",
+      "title3",
+      "art-21",
+      "Artículo 21. De la Secretaría General."
     ]
   ],
   "doctora": [
@@ -21885,6 +21921,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-27",
       "Artículo 27. Actas de inspección y dictámenes técnicos."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-60-bis",
+      "Artículo 60 bis. Actuaciones específicas."
     ]
   ],
   "domingos": [
@@ -22127,6 +22169,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-81",
       "Artículo 81. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-43",
+      "Artículo 43. Cómputo de los plazos."
     ]
   ],
   "domingo": [
@@ -22515,6 +22563,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Depósito o precinto, público o domiciliario"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "dotados": [
@@ -23959,6 +24013,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-8",
       "Artículo 8. Obligaciones del coordinador de seguridad."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dota": [
@@ -28027,6 +28087,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del Museo Nacional de Escultura."
+    ],
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "domiciliado": [
@@ -29325,6 +29391,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-44",
+      "Artículo 44. Práctica de notificaciones."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-40",
+      "Artículo 40. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-49",
+      "Artículo 49. Iniciación del procedimiento."
     ]
   ],
   "domiciliada": [
@@ -29933,6 +30017,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title15",
       "art-540",
       "Artículo 540. Informe anual de gobierno corporativo."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-7",
+      "Artículo 7. Tomas de control indirectas o sobrevenidas."
     ]
   ],
   "documentaran": [
@@ -31119,6 +31209,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Acceso a la información contenida en el Reg"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title7",
+      "art-80",
+      "Artículo 80. Duración del mandato y ejercicio del cargo"
     ]
   ],
   "dominadas": [
@@ -34197,6 +34305,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-16",
       "Artículo 16. Rectificación de errores."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-41",
+      "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-15",
+      "Artículo 15. Información a los sujetos participantes en"
     ]
   ],
   "dolosa": [
@@ -34559,6 +34679,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9. Faltas leves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-41",
+      "Artículo 41. Infracciones."
     ]
   ],
   "dotandola": [
@@ -34859,6 +34991,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-7",
       "Artículo 7. Verificación de la información por el veter"
+    ],
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "donativos": [
@@ -35155,6 +35293,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title5",
+      "art-32",
+      "Artículo 32. Recursos económicos del Consejo General."
     ]
   ],
   "documenten": [
@@ -36829,6 +36973,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-11",
       "Artículo 11. Donaciones."
+    ],
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos relativos a la donación."
     ]
   ],
   "domestica": [
@@ -37715,6 +37871,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-10",
       "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-22",
+      "Artículo 22. Publicación de la oferta por el oferente."
     ]
   ],
   "doctrinal": [
@@ -39639,6 +39807,108 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8-bis",
       "Artículo 8 bis. El Consejo Superior de Deportes."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-15",
+      "Artículo 15. Pérdida de la condición de deportista de a"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-4",
+      "Artículo 4. Estructura."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-6",
+      "Artículo 6. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-7",
+      "Artículo 7. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-8",
+      "Artículo 8. Composición de la Subcomisión de Protección"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de la Subcomisión de Protección d"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-10",
+      "Artículo 10. Composición de la Subcomisión contra el Do"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones de la Subcomisión contra el Dopa"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-13",
+      "Artículo 13. La Presidencia."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-14",
+      "Artículo 14. La Secretaría."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-15",
+      "Artículo 15. Mandato de los integrantes de los órganos "
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-16",
+      "Artículo 16. Del Consejo de Cooperación Interterritoria"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-17",
+      "Artículo 17. Del Comité Asesor."
     ]
   ],
   "dominical": [
@@ -39743,6 +40013,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Instrucción del procedimiento y resolución."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-5",
+      "Artículo 5. Cómputo de los derechos de voto."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-6",
+      "Artículo 6. Designación de consejeros."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "dominada": [
@@ -39841,6 +40129,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Presunción de control."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "doctorados": [
@@ -42083,6 +42377,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title15",
       "art-529-duodecies",
       "Artículo 529 duodecies. Categorías de consejeros."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-6",
+      "Artículo 6. Designación de consejeros."
     ]
   ],
   "documentes": [
@@ -42329,6 +42629,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-349",
       "Artículo 349. Inscripción del acuerdo."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-4",
+      "Artículo 4. Censo de zonas de aguas de baño."
     ]
   ],
   "dolosas": [
@@ -43871,6 +44177,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Bonificación en las facturas domésticas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios para la estimación de las demand"
     ]
   ],
   "donantes": [
@@ -44173,6 +44485,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-14",
       "Artículo 14. Presentación de propuestas."
+    ],
+    [
+      "BOE-A-2007-18918",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales del sistema de calidad"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-7",
+      "Artículo 7. Gratuidad."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos relativos a la donación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-32",
+      "Artículo 32. Donación de ovocitos y preembriones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-34",
+      "Artículo 34. Garantías y requisitos para la investigaci"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-41",
+      "Artículo 41. Registro de proyectos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones."
     ]
   ],
   "dote": [
@@ -45933,6 +46293,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-110",
       "Artículo 110. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "donadas": [
@@ -45983,6 +46349,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo primero. Modificación de las letras b) y c), a"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-59",
+      "Artículo 59. Información previa a la utilización de la "
     ]
   ],
   "domain": [
@@ -48393,6 +48765,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-168",
       "Artículo 168."
+    ],
+    [
+      "BOE-A-2007-13584",
+      "title1",
+      "articulo-unico-modificacion-del-reglamento-general-de-recomp",
+      "Artículo único. Modificación del Reglamento general de "
     ]
   ],
   "dosimetricos": [
@@ -49195,6 +49573,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-38",
       "Artículo 38. Adquisición intervivos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-6",
+      "Artículo 6. No discriminación."
     ]
   ],
   "donador": [

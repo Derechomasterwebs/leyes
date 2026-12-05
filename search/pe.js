@@ -4455,6 +4455,60 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title1",
+      "art-1",
+      "Artículo 1. Coeficientes reductores."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-7",
+      "Artículo 7. Normas de diseño, construcción y mantenimie"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Construcción, integridad de estanqueidad y "
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-9",
+      "Artículo 9. Estabilidad y francobordo."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-13",
+      "Artículo 13. Dispositivos de salvamento y protección de"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-14",
+      "Artículo 14. Seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención de la contaminación."
     ]
   ],
   "perjudique": [
@@ -5261,6 +5315,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Información."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
     ]
   ],
   "perdida": [
@@ -12129,6 +12195,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Responsabilidades de los operadores de expl"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-19",
+      "Artículo 19. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "persistir": [
@@ -23843,6 +23927,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-14",
       "Artículo 14. Estructura orgánica básica periférica."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-20",
+      "Artículo 20. Comisión Estatal contra la Violencia, el R"
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title3",
+      "art-19",
+      "Artículo 19. Autocertificación anual."
     ]
   ],
   "periodos": [
@@ -33683,6 +33785,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-31",
       "Artículo 31. Inicio del procedimiento de inspección de "
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación subjetivo."
     ]
   ],
   "perjuicios": [
@@ -35283,6 +35391,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-37",
       "Artículo 37. Modificación de la Ley 3/2001, de 26 de ma"
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
     ]
   ],
   "pendencias": [
@@ -44439,6 +44553,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-14",
       "Artículo 14. Estructura orgánica básica periférica."
+    ],
+    [
+      "BOE-A-2007-10951",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "peculiaridades": [
@@ -50455,6 +50575,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-80",
       "Artículo 80. Entregas de tabaco."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-20",
+      "Artículo 20. Normas para la valoración de autopistas, c"
     ]
   ],
   "perfectamente": [
@@ -50817,6 +50943,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-14",
       "Artículo 14. Inspección de las instalaciones fotovoltai"
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido del informe de participación vol"
     ]
   ],
   "pequenas": [
@@ -56019,6 +56151,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-11",
       "Artículo 11. Condiciones básicas de accesibilidad a la "
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen administrativo de la reutilización."
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "permanezcan": [
@@ -57951,6 +58101,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-10",
       "Artículo 10. Libertad de pensamiento, de conciencia y d"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title2",
+      "art-3",
+      "Artículo 3. Promoción de la lectura."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-12",
+      "Artículo 12. Misión, principios y valores de las biblio"
     ]
   ],
   "persiguen": [
@@ -58139,6 +58301,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-54",
+      "Artículo 54. Cribado genético."
     ]
   ],
   "permitiendose": [
@@ -67725,6 +67893,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-12",
+      "Artículo 12. Clasificación anual y estado de la calidad"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas para evitar actos violentos, racist"
     ]
   ],
   "perdiendose": [
@@ -71469,6 +71649,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-45",
       "Artículo 45. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title5",
+      "art-67",
+      "Artículo 67. Ejecución de la sanción de pérdida de habe"
     ]
   ],
   "periodicas": [
@@ -75041,6 +75227,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-24",
       "Artículo 24. El área de asistencia a familiares y obten"
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title3",
+      "art-10",
+      "Artículo 10. Procedimiento de tramitación de solicitude"
     ]
   ],
   "permaneceran": [
@@ -75745,6 +75937,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-14",
       "Artículo 14. Acceso de los ciudadanos."
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-9",
+      "Artículo 9. Cancelación, rectificación y acceso a los d"
     ]
   ],
   "persista": [
@@ -77241,6 +77439,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-27",
       "Artículo 27. Paternidad, incapacidad temporal y extinci"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-15",
+      "Artículo 15. Suspensión del encuentro o prueba y desalo"
     ]
   ],
   "percibiendo": [
@@ -81667,6 +81871,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-46",
       "Artículo 46. Lista de personalidades independientes."
+    ],
+    [
+      "BOE-A-2007-13588",
+      "title1",
+      "art-8",
+      "Artículo 8. Subvenciones y cuantía de las mismas."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title2",
+      "art-13",
+      "Artículo 13. Caducidad y cancelación de la inscripción "
     ]
   ],
   "persistente": [
@@ -86795,6 +87011,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-49",
       "Artículo 49. Análisis de las muestras."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-44",
+      "Artículo 44. Procedimiento Sancionador."
     ]
   ],
   "pecuniaria": [
@@ -87685,6 +87907,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-20",
       "Artículo 20. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-36",
+      "Artículo 36. Del régimen de sanciones a imponer como co"
     ]
   ],
   "pecuniarias": [
@@ -88485,6 +88713,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title11",
       "art-35",
       "Artículo 35. Incentivos."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title2",
+      "art-12",
+      "Artículo 12. Muerte o extinción de las personas respons"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title2",
+      "art-13",
+      "Artículo 13. Responsables solidarios y subsidiarios."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title5",
+      "art-32",
+      "Artículo 32. Recursos económicos del Consejo General."
     ]
   ],
   "persistencia": [
@@ -102837,6 +103083,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-39",
       "Artículo 39. Infracciones."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-9",
+      "Artículo 9. El precio fijo."
     ]
   ],
   "penitenciario": [
@@ -103737,6 +103989,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Bonificación en las facturas domésticas."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-44",
+      "Artículo 44. Actualización y revisión de tarifas, prima"
     ]
   ],
   "perciban": [
@@ -107845,6 +108103,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-92",
       "Artículo 92. Concurso."
+    ],
+    [
+      "BOE-A-2007-19879",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 6/198"
     ]
   ],
   "perjudiquen": [
@@ -108459,6 +108723,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-9",
       "Artículo 9. Actividades de valorización de residuos de "
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title2",
+      "art-5",
+      "Artículo 5. Formatos disponibles para la reutilización."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-40",
+      "Artículo 40. Clasificación de las infracciones y órgano"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-37",
+      "Artículo 37. Liquidación de la oferta."
     ]
   ],
   "persistieran": [
@@ -111305,6 +111587,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-8",
       "Artículo 8. Retribución anual de la actividad de distri"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-29",
+      "Artículo 29. Régimen de energía reactiva."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-50",
+      "Artículo 50. Penalización por incumplimiento del rendim"
     ]
   ],
   "peor": [
@@ -111373,6 +111667,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-9",
       "Artículo 9. Servicios de transporte especial."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-26",
+      "Artículo 26. Clasificación del estado de las aguas supe"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-32",
+      "Artículo 32. Clasificación del estado de las aguas subt"
     ]
   ],
   "permitidos": [
@@ -112805,6 +113117,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-35",
       "Artículo 35. Investigación, Desarrollo e Innovación."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-47",
+      "Artículo 47. Medidas para fomentar un uso eficiente y s"
     ]
   ],
   "perteneciente": [
@@ -114255,6 +114573,42 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-8",
       "Artículo 8. Actividades reguladas."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-8",
+      "Artículo 8. Supuestos excluidos de la oferta obligatori"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title4",
+      "art-14",
+      "Artículo 14. Contraprestación ofrecida."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title7",
+      "art-31",
+      "Artículo 31. Modificación de las características de la "
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-37",
+      "Artículo 37. Liquidación de la oferta."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title9",
+      "art-42",
+      "Artículo 42. Condiciones de la oferta competidora."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title9",
+      "art-45",
+      "Artículo 45. Desistimiento y modificación de las oferta"
     ]
   ],
   "penalidades": [
@@ -115577,6 +115931,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las disposiciones adicional"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "perjudicando": [
@@ -116247,6 +116607,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras condiciones exigibles a los proyectos"
     ]
   ],
   "perjudicara": [
@@ -118207,6 +118573,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-30",
       "Artículo 30. Sanidad."
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title2",
+      "art-2",
+      "Artículo 2. Alcance subjetivo del Inventario de Entes d"
     ]
   ],
   "pequenos": [
@@ -121549,6 +121921,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-54",
+      "Artículo 54. Directrices para la protección de acuífero"
     ]
   ],
   "perfumes": [
@@ -122807,6 +123185,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las disposiciones adicional"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-3",
+      "Artículo 3. Valoración del suelo de los inmuebles de ca"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-5",
+      "Artículo 5. Valoración de las construcciones de los inm"
     ]
   ],
   "permanecido": [
@@ -126887,6 +127277,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-27",
       "Artículo 27. Distribución y venta."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-77",
+      "Artículo 77. Efectos de las soluciones extrajudiciales "
     ]
   ],
   "permanencias": [
@@ -128221,6 +128617,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-28",
       "Artículo 28. Documentación y pliego de condiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-9",
+      "Artículo 9. Límites de los análisis genéticos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-16",
+      "Artículo 16. Evaluación y autorización."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-34",
+      "Artículo 34. Garantías y requisitos para la investigaci"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-54",
+      "Artículo 54. Cribado genético."
     ]
   ],
   "personadas": [
@@ -131727,6 +132147,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-46",
       "Artículo 46. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2007-13588",
+      "title1",
+      "art-4",
+      "Artículo 4. Promotores de proyectos de empleo con apoyo"
     ]
   ],
   "perseguida": [
@@ -132129,6 +132555,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-cuarto-modificacion-real-decreto-661-2007-de-25-de-",
       "Artículo cuarto. Modificación Real Decreto 661/2007, de"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title2",
+      "art-11",
+      "Artículo 11. Inscripción previa."
     ]
   ],
   "permaneciera": [
@@ -132221,6 +132653,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-77",
       "Artículo 77. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-45",
+      "Artículo 45. Prescripción de infracciones y sanciones."
     ]
   ],
   "pericia": [
@@ -133107,6 +133545,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2007-11589",
+      "title2",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de Consejero."
     ]
   ],
   "pericialmente": [
@@ -133619,6 +134063,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-5",
+      "Artículo 5. Cómputo de los derechos de voto."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title4",
+      "art-14",
+      "Artículo 14. Contraprestación ofrecida."
     ]
   ],
   "perciben": [
@@ -133837,6 +134293,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios para la estimación de las demand"
     ]
   ],
   "peores": [
@@ -134039,6 +134501,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-5",
       "Artículo 5. Órganos de evaluación y sus funciones."
+    ],
+    [
+      "BOE-A-2007-11589",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejeros."
     ]
   ],
   "pedanias": [
@@ -136239,6 +136707,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-2",
       "Artículo 2. Derechos de Cobro susceptibles de cesión al"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "perjudiciales": [
@@ -137129,6 +137603,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title2",
+      "art-14",
+      "Artículo 14. Inexigibilidad de la obligación de sufraga"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title3",
+      "art-21",
+      "Artículo 21. Potestades administrativas en materia de r"
     ]
   ],
   "perpetue": [
@@ -137277,6 +137763,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas para prevenir o limitar las entrada"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-31",
+      "Artículo 31. Evaluación y presentación del estado de la"
     ]
   ],
   "perturben": [
@@ -139267,6 +139759,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Jubilación."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitaciones del ámbito temporal de la gar"
     ]
   ],
   "perjudican": [
@@ -140939,6 +141437,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de Referencia Geodésico."
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistema de Referencia Altimétrico."
     ]
   ],
   "peninsular": [
@@ -141535,6 +142045,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-7",
       "Artículo 7. Duración de la cobertura del seguro o de la"
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-27",
+      "Artículo 27. Prima."
     ]
   ],
   "pedagogico": [
@@ -142295,6 +142817,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "perimetros": [
@@ -142699,6 +143233,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas para prevenir o limitar las entrada"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4",
+      "Artículo 4. Contenido obligatorio de los planes hidroló"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-24",
+      "Artículo 24. Registro de zonas protegidas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-35",
+      "Artículo 35. Objetivos medioambientales."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-57",
+      "Artículo 57. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-81",
+      "Artículo 81. Estructura formal del plan hidrológico de "
     ]
   ],
   "perimetro": [
@@ -143463,6 +144027,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
     ]
   ],
   "personalisimo": [
@@ -145019,6 +145589,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-17",
       "Artículo 17. Acceso a la condición de reservista volunt"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-12",
+      "Artículo 12. Separación del servicio."
     ]
   ],
   "permanece": [
@@ -145255,6 +145831,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-41",
       "Artículo 41. Tipos de primas, cuantía y límites."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title2",
+      "art-6",
+      "Artículo 6. Prohibición de derechos exclusivos."
     ]
   ],
   "percebeiros": [
@@ -145269,6 +145851,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-10",
       "Artículo 10. Clasificación de personas trabajadoras."
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title1",
+      "art-1",
+      "Artículo 1. Coeficientes reductores."
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title1",
+      "art-2",
+      "Artículo 2. Períodos y actividades computables para la "
     ]
   ],
   "personados": [
@@ -145493,6 +146087,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title6",
+      "art-46",
+      "Artículo 46. Terminación convencional."
     ]
   ],
   "permitiera": [
@@ -148259,6 +148859,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-9691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "personalisima": [
@@ -148431,6 +149037,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title3",
+      "art-24",
+      "Artículo 24. Ejercicio de la potestad disciplinaria."
     ]
   ],
   "personar": [
@@ -149693,6 +150305,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-22",
       "Artículo 22. Modificación del Texto Articulado de la Le"
+    ],
+    [
+      "BOE-A-2007-11589",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejeros."
     ]
   ],
   "perteneceran": [
@@ -150957,6 +151575,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-14",
       "Artículo 14. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del Centro Documental de la Memori"
     ]
   ],
   "pedagogicos": [
@@ -152673,6 +153297,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title3",
+      "art-5",
+      "Artículo 5. Ajustes."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-6",
+      "Artículo 6. Equivalencias y exenciones."
     ]
   ],
   "periurbanas": [
@@ -152971,6 +153607,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-undecimo-modificacion-del-real-decreto-365-2005-de-",
       "Artículo undécimo. Modificación del Real Decreto 365/20"
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title1",
+      "art-1",
+      "Artículo 1. Coeficientes reductores."
     ]
   ],
   "periodificados": [
@@ -153839,6 +154481,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "peritajes": [
@@ -153877,6 +154525,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-8",
       "Artículo 8. Elementos sometidos al control metrológico "
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title4",
+      "art-33",
+      "Artículo 33. Cumplimiento de condiciones intermedias."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title4",
+      "art-34",
+      "Artículo 34. Cumplimiento de las condiciones finales."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title5",
+      "art-38",
+      "Artículo 38. Procedimiento de liquidación."
     ]
   ],
   "pertenecian": [
@@ -155167,6 +155833,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-31",
       "Artículo 31. Medidas para evitar la contaminación difus"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "periurbanos": [
@@ -155341,6 +156013,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title15",
       "art-526",
       "Artículo 526. Ejercicio del derecho de voto por adminis"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la adquisición y acreditaci"
     ]
   ],
   "perpetracion": [
@@ -155627,6 +156305,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title1",
+      "art-1",
+      "Artículo 1. Coeficientes reductores."
     ]
   ],
   "pesqueria": [
@@ -156795,6 +157479,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-50",
       "Artículo 50. Costes del procedimiento."
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-3",
+      "Artículo 3. El Patronato."
+    ],
+    [
+      "BOE-A-2007-11589",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejeros."
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-4",
+      "Artículo 4. El Pleno."
     ]
   ],
   "pelagicas": [
@@ -156991,6 +157693,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Ordenación Pesquera y"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-15",
+      "Artículo 15. Presiones sobre las masas de agua superfic"
     ]
   ],
   "pelagico": [
@@ -157113,6 +157821,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "peces": [
@@ -157427,6 +158141,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificados de Profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "percibiria": [
@@ -157550,6 +158270,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
     ],
     [
       "BOE-A-2010-17038",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10867",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -159115,6 +159841,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-8",
       "Artículo 8. Sistema Nacional de Empleo."
+    ],
+    [
+      "BOE-A-2007-9691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "perseguidas": [
@@ -160405,6 +161137,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes de los internos."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "perdiera": [
@@ -160767,6 +161505,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-14",
       "Artículo 14. Inspecciones ampliadas."
+    ],
+    [
+      "BOE-A-2007-18478",
+      "title1",
+      "art-1",
+      "Artículo 1. Coeficientes reductores."
     ]
   ],
   "permitirian": [
@@ -160987,6 +161731,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 34/2002, de 11 de ju"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-73",
+      "Artículo 73. Responsabilidad conjunta y solidaria."
     ]
   ],
   "pensamientos": [
@@ -161891,6 +162641,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-5",
       "Artículo 5. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas para la valoración de presas, salto"
     ]
   ],
   "peag": [
@@ -162267,6 +163023,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las personas embarcadas."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de acceso al recinto."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de permanencia en el recinto."
     ]
   ],
   "peldanos": [
@@ -163769,6 +164537,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-33",
       "Artículo 33. Junta general."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-5",
+      "Artículo 5. Protección de datos personales y garantías "
     ]
   ],
   "peseta": [
@@ -165339,6 +166113,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-9-4",
       "Artículo 9. Obligaciones de las usuarios y usuarios."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ],
   "penetrantes": [
@@ -166089,6 +166869,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-50",
       "Artículo 50. Entidades instrumentales."
+    ]
+  ],
+  "peregrinacion": [
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
+    ]
+  ],
+  "peregrinaciones": [
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-2",
+      "Artículo 2. La colección."
+    ]
+  ],
+  "penetrara": [
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

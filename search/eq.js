@@ -4353,6 +4353,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-47",
       "Artículo 47. Derecho a la tutela judicial efectiva y a "
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title1",
+      "art-1",
+      "Artículo 1. Conductas colusorias."
     ]
   ],
   "equivalencia": [
@@ -9795,6 +9801,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas para la valoración de aeropuertos."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-22",
+      "Artículo 22. Coeficiente corrector del módulo de coste "
     ]
   ],
   "equipamiento": [
@@ -11053,6 +11071,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-262",
       "Artículo 262. Contenido del informe de gestión."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-14",
+      "Artículo 14. El Sistema Español de Bibliotecas."
     ]
   ],
   "equilibrio": [
@@ -12861,6 +12885,60 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-14",
       "Artículo 14. Distribución del caudal hereditario."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-3",
+      "Artículo 3. Oferta obligatoria cuando se alcanza el con"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-4",
+      "Artículo 4. Participación de control."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-7",
+      "Artículo 7. Tomas de control indirectas o sobrevenidas."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-8",
+      "Artículo 8. Supuestos excluidos de la oferta obligatori"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-9",
+      "Artículo 9. Precio equitativo."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title3",
+      "art-10",
+      "Artículo 10. Oferta por exclusión."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title3",
+      "art-13",
+      "Artículo 13. Ofertas voluntarias."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title10",
+      "art-47",
+      "Artículo 47. Condiciones para las compraventas forzosas"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-54",
+      "Artículo 54. Cribado genético."
     ]
   ],
   "equiparada": [
@@ -13821,6 +13899,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-22",
       "Artículo 22. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-6",
+      "Artículo 6. Equivalencias y exenciones."
     ]
   ],
   "equiparable": [
@@ -15023,6 +15107,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title10",
       "art-147",
       "Artículo 147. Deber de actuación en interés de las IIC "
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title1",
+      "art-2",
+      "Artículo 2. Abuso de posición dominante."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title2",
+      "art-18",
+      "Artículo 18. Colaboración de la Comisión Nacional de lo"
     ]
   ],
   "equiparara": [
@@ -16221,6 +16317,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-82",
       "Artículo 82. Empresas de primera transformación de taba"
+    ],
+    [
+      "BOE-A-2007-10557",
+      "title1",
+      "art-2",
+      "Artículo 2. Excepciones."
     ]
   ],
   "equipar": [
@@ -17065,6 +17167,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-15",
+      "Artículo 15. Presiones sobre las masas de agua superfic"
     ]
   ],
   "equivalga": [
@@ -18943,6 +19051,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-25",
       "Artículo 25. Prelación de las ayudas."
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-5",
+      "Artículo 5. Comunicación de movimientos de ganado por l"
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-6",
+      "Artículo 6. Documento de movimiento."
     ]
   ],
   "equidae": [
@@ -19191,6 +19311,14 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones encaminadas a evitar o reduci"
+    ]
+  ],
+  "equilibradamente": [
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-1",
+      "Artículo 1. Concepto y ámbito de los incentivos regiona"
     ]
   ]
 };

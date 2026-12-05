@@ -12749,6 +12749,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-48",
       "Artículo 48. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title5",
+      "art-66",
+      "Artículo 66. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-18",
+      "Artículo 18. Funcionamiento."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-38",
+      "Artículo 38.Efectos del silencio administrativo."
     ]
   ],
   "ejes": [
@@ -13021,6 +13039,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-21",
       "Artículo 21. Ejes básicos y programas del Plan."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title6",
+      "art-32",
+      "Artículo 32. Elaboración de mapas de ruido."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
     ]
   ],
   "eje": [
@@ -13431,6 +13461,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-15",
       "Artículo 15. Controles a efectuar por los servicios de "
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas para la valoración de aeropuertos."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ejecutiva": [
@@ -23227,6 +23269,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-9",
       "Artículo 9. Servicios de transporte especial."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligación de notificación y suspensión de "
     ]
   ],
   "ejecutivos": [
@@ -29005,6 +29053,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-6",
       "Artículo 6. Régimen de participaciones significativas."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-40",
+      "Artículo 40. Facultades de inspección."
     ]
   ],
   "ejecuten": [
@@ -32367,6 +32421,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-cuarto-bonificacion-en-el-impuesto-sobre-actividade",
       "Artículo cuarto. Bonificación en el Impuesto sobre Acti"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title6",
+      "art-48",
+      "Artículo 48. Recuperación de costes por parte de la Adm"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-44",
+      "Artículo 44. Procedimiento Sancionador."
     ]
   ],
   "ejecutarla": [
@@ -32659,6 +32725,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title11",
       "art-222",
       "Artículo 222. Notificación a España de la intervención "
+    ],
+    [
+      "BOE-A-2007-13179",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "ejecutase": [
@@ -33299,6 +33371,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-10",
       "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title3",
+      "art-4",
+      "Artículo 4. Instrumentación del principio de estabilida"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
     ]
   ],
   "ejecutarlas": [
@@ -35077,6 +35161,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-38",
       "Artículo 38. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-24",
+      "Artículo 24. Procedimiento especial de elecciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title8",
+      "art-83",
+      "Artículo 83. Fomento de la actividad investigadora del "
     ]
   ],
   "ejercitadas": [
@@ -35385,6 +35481,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-80",
+      "Artículo 80. Acciones de daños ejercitadas por demandan"
     ]
   ],
   "ejercio": [
@@ -35851,6 +35959,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-11",
       "Artículo 11. Modificación de la Ley Hipotecaria de 8 de"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-75",
+      "Artículo 75. Efecto de las resoluciones de las autorida"
     ]
   ],
   "ejerciten": [
@@ -36747,6 +36861,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-11",
       "Artículo 11. Información contenida en las inscripciones"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-21",
+      "Artículo 21. Prescripción de las faltas."
     ]
   ],
   "ejecutorias": [
@@ -36981,6 +37101,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-19",
       "Artículo 19. Ejercicio de los derechos de tráfico."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title1",
+      "art-7",
+      "Artículo 7. Definición de concentración económica."
     ]
   ],
   "ejemplaridad": [
@@ -37073,6 +37199,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-42",
       "Artículo 42. Reducción de plazos."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-61",
+      "Artículo 61. Reducción de plazos."
     ]
   ],
   "ejercientes": [
@@ -37507,6 +37639,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-28",
       "Artículo 28. La Asamblea del Consejo General."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-18",
+      "Artículo 18. Funcionamiento."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-21",
+      "Artículo 21. Elección y duración de los miembros del Co"
     ]
   ],
   "ejerciente": [
@@ -37779,6 +37923,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-2",
+      "Artículo 2. Denominación de los colegiados."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-4",
+      "Artículo 4. Situaciones colegiales."
     ]
   ],
   "ejercitando": [
@@ -39977,6 +40133,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-14",
       "Artículo 14. Director de Coordinación."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-27",
+      "Artículo 27. Funciones del Vicepresidente."
     ]
   ],
   "ejecutor": [
@@ -41305,6 +41467,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2007-17490",
+      "title3",
+      "art-10",
+      "Artículo 10. Composición."
     ]
   ],
   "ejercieren": [
@@ -42631,6 +42799,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-31",
       "Artículo 31. Eficacia y ejecución de las sanciones. Com"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos relativos a la donación."
     ]
   ],
   "ejecutarlos": [

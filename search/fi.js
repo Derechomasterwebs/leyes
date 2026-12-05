@@ -40765,6 +40765,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-104",
       "Artículo 104. Subasta al alza."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title9",
+      "art-44",
+      "Artículo 44. Plazo de aceptación de las ofertas competi"
     ]
   ],
   "firmeza": [
@@ -45547,6 +45553,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de referencia de los tipos de m"
     ]
   ],
   "fiel": [
@@ -46353,6 +46365,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-20",
       "Artículo 20. Contenido de la comunicación."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-28",
+      "Artículo 28. Funciones del Secretario."
     ]
   ],
   "finalizado": [
@@ -48729,6 +48747,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-4",
       "Artículo 4. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title6",
+      "art-46",
+      "Artículo 46. Terminación convencional."
     ]
   ],
   "firmado": [
@@ -56023,6 +56047,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de fiscalización e intervención li"
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title3",
+      "art-6",
+      "Artículo 6. Compensaciones."
     ]
   ],
   "finalizadas": [
@@ -58255,6 +58291,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-39",
       "Artículo 39. Continuidad de la cobertura de la garantía"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-60-bis",
+      "Artículo 60 bis. Actuaciones específicas."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fijando": [
@@ -59381,6 +59429,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-27",
+      "Artículo 27. Prima."
     ]
   ],
   "ficheros": [
@@ -61571,6 +61625,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-22",
       "Artículo 22. Del funcionamiento del Pleno y las Comisio"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los colegiados."
     ]
   ],
   "financieramente": [
@@ -61819,6 +61879,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title4",
+      "art-14",
+      "Artículo 14. Contraprestación ofrecida."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras condiciones exigibles a los proyectos"
     ]
   ],
   "firmante": [
@@ -62349,6 +62421,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-21",
       "Artículo 21. Oficina Española de Aseguradores de Automó"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-41",
+      "Artículo 41. Denuncia."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-24-bis",
+      "Artículo 24 bis. Estructura informática del registro de"
     ]
   ],
   "fiscalizacion": [
@@ -64579,6 +64663,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-18",
       "Artículo 18. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-28",
+      "Artículo 28. Funciones del Secretario."
     ]
   ],
   "fiscalizador": [
@@ -65897,6 +65987,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-5",
       "Artículo 5. Clasificación de la cartografía oficial."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-13",
+      "Artículo 13. Zonificación acústica y planeamiento."
     ]
   ],
   "fiscalia": [
@@ -67741,6 +67837,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-28",
       "Artículo 28. Tesorería."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-19",
+      "Artículo 19. Validez transfronteriza del folleto."
     ]
   ],
   "financiarlas": [
@@ -72039,6 +72141,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-8",
       "Artículo 8. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title4",
+      "art-14",
+      "Artículo 14. Contraprestación ofrecida."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-58",
+      "Artículo 58. Obtención de las muestras."
     ]
   ],
   "financiado": [
@@ -74793,6 +74907,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title15",
       "art-521",
       "Artículo 521. Participación a distancia."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-4",
+      "Artículo 4. Censo de zonas de aguas de baño."
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title3",
+      "art-11",
+      "Artículo 11. Servidumbres acústicas y planeamiento terr"
     ]
   ],
   "financien": [
@@ -75671,6 +75797,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-50",
       "Artículo 50. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-3-2",
+      "Artículo 3.bis. Datos de investigación."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title3",
+      "art-10",
+      "Artículo 10. Procedimiento de tramitación de solicitude"
     ]
   ],
   "figurase": [
@@ -84775,6 +84913,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento general."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "ficticios": [
@@ -86593,6 +86737,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de referencia de los tipos de m"
     ]
   ],
   "fideicomiso": [
@@ -87761,6 +87911,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "finas": [
@@ -88509,6 +88665,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-82",
       "Artículo 82. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title5",
+      "art-30",
+      "Artículo 30. Instrumentos de medida."
     ]
   ],
   "figurativos": [
@@ -88689,6 +88851,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas de prevención contra la colisión."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fina": [
@@ -90107,6 +90275,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-4",
+      "Artículo 4. Validez de los RCE y URE a efectos de cumpl"
     ]
   ],
   "fideicomitente": [
@@ -94189,6 +94363,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title12",
       "art-53",
       "Artículo 53. Cálculo del indicador de uso individualiza"
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title2",
+      "art-6",
+      "Artículo 6. Corte de hojas y numeración de cartografía "
     ]
   ],
   "fiiapp": [
@@ -94441,6 +94621,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Diplomados sanitarios."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas para promover la formación y educac"
     ]
   ],
   "firmarlas": [
@@ -95129,6 +95315,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Diplomados sanitarios."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-8",
+      "Artículo 8. Composición de la Subcomisión de Protección"
     ]
   ],
   "filantropicas": [
@@ -96105,6 +96297,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-7",
+      "Artículo 7. Condiciones de referencia de los tipos de m"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-26",
+      "Artículo 26. Clasificación del estado de las aguas supe"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-27",
+      "Artículo 27. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-28",
+      "Artículo 28. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-29",
+      "Artículo 29. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-30",
+      "Artículo 30. Elementos de calidad para la clasificación"
     ]
   ],
   "figatells": [
@@ -96405,6 +96639,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-6",
+      "Artículo 6. Control de la calidad de las aguas de baño."
     ]
   ],
   "finiquitos": [

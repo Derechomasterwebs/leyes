@@ -4553,6 +4553,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-13",
+      "Artículo 13. Caracterización de las demandas de agua."
     ]
   ],
   "bruta": [
@@ -5203,6 +5209,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-25",
       "Artículo 25. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-20",
+      "Artículo 20. Cesión de la energía eléctrica generada en"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-48",
+      "Artículo 48. Cumplimiento del rendimiento eléctrico equ"
+    ],
+    [
+      "BOE-A-2007-9691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "brinda": [

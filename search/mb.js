@@ -142,5 +142,73 @@ window.BOE_SEARCH_SHARDS["mb"] = {
       "art-66",
       "Artículo 66. Financiación de las actuaciones protegidas"
     ]
+  ],
+  "mbc": [
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-2",
+      "Artículo 2. Coordinación de valores."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-5",
+      "Artículo 5. Valoración de las construcciones de los inm"
+    ]
+  ],
+  "mbr": [
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-2",
+      "Artículo 2. Coordinación de valores."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-3",
+      "Artículo 3. Valoración del suelo de los inmuebles de ca"
+    ]
+  ],
+  "mbpg": [
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-5",
+      "Artículo 5. Valoración de las construcciones de los inm"
+    ]
+  ],
+  "mbpe": [
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-5",
+      "Artículo 5. Valoración de las construcciones de los inm"
+    ]
+  ],
+  "mbc1": [
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-5",
+      "Artículo 5. Valoración de las construcciones de los inm"
+    ]
+  ],
+  "mbp": [
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-5",
+      "Artículo 5. Valoración de las construcciones de los inm"
+    ]
+  ],
+  "mbpr": [
+    [
+      "BOE-A-2007-19881",
+      "title1",
+      "art-5",
+      "Artículo 5. Valoración de las construcciones de los inm"
+    ]
   ]
 };

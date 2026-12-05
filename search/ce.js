@@ -10507,6 +10507,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-40",
       "Artículo 40. Clases de medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title7",
+      "art-30",
+      "Artículo 30. Irrevocabilidad y condiciones de la oferta"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-53",
+      "Artículo 53. Resoluciones del Consejo de la Comisión Na"
     ]
   ],
   "certificado": [
@@ -13051,6 +13063,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-12",
       "Artículo 12. Mantenimiento de la eficiencia energética "
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title5",
+      "art-33",
+      "Artículo 33. Acceso a la información centralizada por p"
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "cerdas": [
@@ -18417,6 +18441,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-114",
       "Artículo 114. Fondo especial de financiación a favor de"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-67",
+      "Artículo 67. Registro Nacional de Biobancos."
     ]
   ],
   "certificar": [
@@ -20289,6 +20319,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Cálculo del volumen de negocios."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-69",
+      "Artículo 69. Obtención y cesión de muestras."
     ]
   ],
   "celebrar": [
@@ -25101,6 +25137,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-69",
+      "Artículo 69. Obtención y cesión de muestras."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro administrativo de instalaciones de"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-16",
+      "Artículo 16. Contratos con las empresas de red."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-28",
+      "Artículo 28. Complemento por Eficiencia."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-33",
+      "Artículo 33. Participación en los servicios de ajuste d"
     ]
   ],
   "celeridad": [
@@ -25697,6 +25763,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-201",
       "Artículo 201. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-38",
+      "Artículo 38. Principios inspiradores del procedimiento."
     ]
   ],
   "cesionaria": [
@@ -26035,6 +26107,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-130",
       "Artículo 130. Publicidad de la cesión."
+    ],
+    [
+      "BOE-A-2007-13025",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación del Sistema Especial para Trabajad"
     ]
   ],
   "cedente": [
@@ -30147,6 +30225,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipología de las instalaciones."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cerrado": [
@@ -34181,6 +34271,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-15",
+      "Artículo 15. Suspensión del encuentro o prueba y desalo"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title4",
+      "art-36",
+      "Artículo 36. Del régimen de sanciones a imponer como co"
     ]
   ],
   "celebra": [
@@ -35233,6 +35335,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-17",
+      "Artículo 17. Funciones del Pleno del Consejo General."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-22",
+      "Artículo 22. Finalización del mandato del Consejo y de "
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-23",
+      "Artículo 23. Responsabilidad del Presidente y de los Co"
     ]
   ],
   "cesara": [
@@ -36623,6 +36743,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-17",
       "Artículo 17. Extinción de los permisos de investigación"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-72",
+      "Artículo 72. Derecho al pleno resarcimiento."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-78",
+      "Artículo 78. Sobrecostes y derecho al pleno resarcimien"
     ]
   ],
   "cesa": [
@@ -36997,6 +37129,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-24",
       "Artículo 24. Incorporación y relevos."
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title2",
+      "art-5",
+      "Artículo 5. Período de conservación de los datos."
     ]
   ],
   "cedido": [
@@ -40773,6 +40911,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-20",
       "Artículo 20. Comisión de convivencia."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "certificarse": [
@@ -40937,6 +41081,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-17",
       "Artículo 17. Certificación a petición del titular inter"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title5",
+      "art-72",
+      "Artículo 72. Efectos de la cancelación."
     ]
   ],
   "centralizados": [
@@ -41187,6 +41337,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-69",
+      "Artículo 69. Obtención y cesión de muestras."
     ]
   ],
   "ceder": [
@@ -43405,6 +43561,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-441",
       "Artículo 441. Comienzo y fin de la cobertura en el segu"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-77",
+      "Artículo 77. Efectos de las soluciones extrajudiciales "
     ]
   ],
   "ceda": [
@@ -45345,6 +45507,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones de los capitanes marítimos."
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title2",
+      "art-7",
+      "Artículo 7. Cancelación de la inscripción."
     ]
   ],
   "cerramientos": [
@@ -46381,6 +46549,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-117",
       "Artículo 117. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2007-18577",
+      "title5",
+      "art-15",
+      "Artículo 15. Ajuste por los Impuestos Especiales de Fab"
     ]
   ],
   "ceremonias": [
@@ -46839,6 +47013,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "certificadas": [
@@ -50349,6 +50529,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones de los capitanes marítimos."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-24",
+      "Artículo 24. Procedimiento especial de elecciones."
+    ],
+    [
+      "BOE-A-2007-11751",
+      "title1",
+      "art-6",
+      "Artículo 6. Sesiones del Patronato."
     ]
   ],
   "censal": [
@@ -51813,6 +52005,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-32",
       "Artículo 32. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-15",
+      "Artículo 15. Mandato de los integrantes de los órganos "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title7",
+      "art-80",
+      "Artículo 80. Duración del mandato y ejercicio del cargo"
     ]
   ],
   "cervantes": [
@@ -52031,6 +52235,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. De la cuenta de operaciones comerciales."
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-4",
+      "Artículo 4. El Pleno."
     ]
   ],
   "certificando": [
@@ -53853,6 +54063,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-10",
       "Artículo 10. Registro de Proyectos de Investigación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-34",
+      "Artículo 34. Garantías y requisitos para la investigaci"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-39",
+      "Artículo 39. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-41",
+      "Artículo 41. Registro de proyectos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-42",
+      "Artículo 42. El Banco Nacional de Líneas Celulares."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-43",
+      "Artículo 43. Utilización de líneas celulares."
     ]
   ],
   "cesce": [
@@ -54057,6 +54303,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-47",
       "Artículo 47. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-11",
+      "Artículo 11. Inventario de recursos hídricos naturales."
     ]
   ],
   "cercanias": [
@@ -54823,6 +55075,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-11",
       "Artículo 11. Modificación de la Ley Hipotecaria de 8 de"
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-7",
+      "Artículo 7. Uso y cesión de los datos contenidos en la "
     ]
   ],
   "cercanas": [
@@ -55011,6 +55269,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-58",
+      "Artículo 58. Medidas para evitar un aumento de la conta"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "centenario": [
@@ -55049,6 +55319,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-10",
       "Artículo 10. Sede."
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y dependencia orgánica."
     ]
   ],
   "cerebral": [
@@ -55219,6 +55495,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-8",
       "Artículo 8. Ampliación transitoria de las subvenciones "
+    ],
+    [
+      "BOE-A-2007-13588",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios finales."
+    ],
+    [
+      "BOE-A-2007-13588",
+      "title1",
+      "art-7",
+      "Artículo 7. Preparadores laborales."
     ]
   ],
   "ceso": [
@@ -55933,6 +56221,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-5",
+      "Artículo 5. Matrícula de los buques y embarcaciones."
     ]
   ],
   "cervezas": [
@@ -56937,6 +57231,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "celestes": [
@@ -57425,6 +57731,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-23",
       "Artículo 23. Infraestructuras, equipamientos y servicio"
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-5",
+      "Artículo 5. La playa."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-58",
+      "Artículo 58. Medidas para evitar un aumento de la conta"
     ]
   ],
   "cerramiento": [
@@ -58737,6 +59055,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Votación."
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-8",
+      "Artículo 8. Actuación ante situaciones de contaminación"
     ]
   ],
   "cesadas": [
@@ -58965,6 +59289,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-15",
       "Artículo 15. Hora oficial."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-31",
+      "Artículo 31. Vigencia de la garantía."
     ]
   ],
   "cercana": [
@@ -59129,6 +59459,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-19",
       "Artículo 19. Criterios objetivos de otorgamiento de la "
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cederlas": [
@@ -59185,6 +59521,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "cederlo": [
@@ -59429,6 +59771,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-24",
+      "Artículo 24. Mecanismos de retribución de la energía el"
     ]
   ],
   "centralizando": [
@@ -61009,6 +61357,102 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-8",
+      "Artículo 8. Trazabilidad y seguridad."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos relativos a la donación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title3",
+      "art-31",
+      "Artículo 31 Requisitos de utilización."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-33",
+      "Artículo 33. Obtención de células de origen embrionario"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-34",
+      "Artículo 34. Garantías y requisitos para la investigaci"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-37",
+      "Artículo 37. Creación de la Comisión."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-38",
+      "Artículo 38. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-39",
+      "Artículo 39. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-40",
+      "Artículo 40. Promoción y coordinación."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-41",
+      "Artículo 41. Registro de proyectos."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-43",
+      "Artículo 43. Utilización de líneas celulares."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-72",
+      "Artículo 72. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones."
     ]
   ],
   "ceguera": [
@@ -61169,6 +61613,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-75",
       "Artículo 75. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-35",
+      "Artículo 35. Informe de la Comisión de Garantías para l"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title4",
+      "art-39",
+      "Artículo 39. Composición de la Comisión."
     ]
   ],
   "certifican": [
@@ -61923,6 +62379,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-37",
       "Artículo 37. De la moción de censura."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-23",
+      "Artículo 23. Responsabilidad del Presidente y de los Co"
     ]
   ],
   "cenelec": [
@@ -62415,6 +62877,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-43",
       "Artículo 43. Derechos y deberes de carácter militar."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y dependencia orgánica."
     ]
   ],
   "certificante": [
@@ -62679,6 +63153,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-15",
       "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de conservación."
     ]
   ],
   "censadas": [
@@ -63623,6 +64103,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas para la valoración de presas, salto"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
     ]
   ],
   "cebra": [
@@ -67519,6 +68011,22 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ]
+  ],
+  "cenobios": [
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "celosamente": [
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los colegiados."
     ]
   ]
 };

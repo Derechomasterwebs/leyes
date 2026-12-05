@@ -193,6 +193,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-40",
       "Artículo 40. Clases de medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias administrativas."
     ]
   ],
   "iran": [
@@ -3085,6 +3091,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-17",
       "Artículo 17. Principios inspiradores del procedimiento."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-38",
+      "Artículo 38. Principios inspiradores del procedimiento."
     ]
   ],
   "irregulares": [
@@ -4303,6 +4315,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-53",
       "Artículo 53. Mecanismos de financiación y dotación pres"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title7",
+      "art-30",
+      "Artículo 30. Irrevocabilidad y condiciones de la oferta"
     ]
   ],
   "irrevocabilidad": [
@@ -4371,6 +4389,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title7",
+      "art-30",
+      "Artículo 30. Irrevocabilidad y condiciones de la oferta"
     ]
   ],
   "irregularidad": [
@@ -5257,6 +5281,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-26",
       "Artículo 26. Requisitos para la validez en España de ad"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title10",
+      "art-48",
+      "Artículo 48. Procedimiento para las compraventas forzos"
     ]
   ],
   "irse": [
@@ -5401,6 +5431,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-47",
+      "Artículo 47. Recurso administrativo contra las resoluci"
     ]
   ],
   "irrelevante": [
@@ -5831,6 +5867,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-113",
       "Artículo 113."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-5",
+      "Artículo 5. Daños a particulares."
     ]
   ],
   "irrespetuosas": [
@@ -6153,6 +6195,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras condiciones exigibles a los proyectos"
     ]
   ],
   "irrogarian": [
@@ -6535,6 +6583,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "irrogados": [
@@ -7439,6 +7493,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-6",
       "Artículo 6. Causas de inadmisión."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "irrevocablemente": [
@@ -7495,6 +7555,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-73",
+      "Artículo 73. Responsabilidad conjunta y solidaria."
     ]
   ],
   "irrupcion": [
@@ -7509,6 +7575,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "irredimible": [
@@ -7525,6 +7597,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title27",
       "art-1267",
       "Artículo 1267."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "irrogaren": [
@@ -7553,6 +7631,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title6",
+      "art-75",
+      "Artículo 75. Efecto de las resoluciones de las autorida"
     ]
   ],
   "irreconciliables": [
@@ -7671,6 +7755,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-20",
       "Artículo 20. Anverso y reverso de las entradas."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de permanencia en el recinto."
     ]
   ],
   "irresponsable": [
@@ -7779,6 +7869,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-4",
       "Artículo 4. Modo de ejercer el sufragio activo."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "irradiar": [

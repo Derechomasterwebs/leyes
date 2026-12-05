@@ -6101,6 +6101,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-27",
       "Artículo 27. Control de la validez de la adopción const"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-19",
+      "Artículo 19. Investigaciones durante el embarazo y lact"
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title2",
+      "art-23",
+      "Artículo 23. Evaluación del estado de salud."
     ]
   ],
   "nivelacion": [
@@ -6349,6 +6361,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistema de Referencia Altimétrico."
     ]
   ],
   "niquel": [
@@ -9083,6 +9101,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-14",
       "Artículo 14. Autocontroles."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-24",
+      "Artículo 24. Registro de zonas protegidas."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-45",
+      "Artículo 45. Medidas para aplicar la legislación sobre "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-45-bis",
+      "Artículo 45 bis. Medidas para aplicar el planteamiento "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-49-bis",
+      "Artículo 49 bis. Medidas para evitar o controlar la con"
     ]
   ],
   "nieve": [
@@ -9645,6 +9687,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-20",
       "Artículo 20. Contabilidad e información."
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "nica": [
@@ -10263,6 +10311,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-duodecimo-modificacion-del-real-decreto-888-2006-de",
       "Artículo duodécimo. Modificación del Real Decreto 888/2"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-49-bis",
+      "Artículo 49 bis. Medidas para evitar o controlar la con"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-15",
+      "Artículo 15. Prevención de la contaminación."
     ]
   ],
   "niif": [
@@ -10975,6 +11035,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-244-bis",
       "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
     ]
   ],
   "nivo": [

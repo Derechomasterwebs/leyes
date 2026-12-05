@@ -4795,6 +4795,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-9",
       "Artículo 9. Criterios adicionales para arsénico, cadmio"
+    ],
+    [
+      "BOE-A-2007-15822",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de Referencia Geodésico."
     ]
   ],
   "eutanasia": [
@@ -5747,6 +5753,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación del Plan General de Co"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-24",
+      "Artículo 24. Mecanismos de retribución de la energía el"
     ]
   ],
   "europa": [
@@ -7127,6 +7139,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-14",
       "Artículo 14. Notificaciones e informes a la Comisión Eu"
+    ],
+    [
+      "BOE-A-2007-13179",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Régimen jurídico."
     ]
   ],
   "eurogrupo": [

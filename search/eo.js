@@ -121,6 +121,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-24",
       "Artículo 24. Energías renovables."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-38",
+      "Artículo 38. Tarifas para instalaciones de la categoría"
     ]
   ],
   "eolicidad": [
@@ -267,6 +279,30 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 661/2007, de "
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title3",
+      "art-18",
+      "Artículo 18. Obligaciones de los productores en régimen"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-38",
+      "Artículo 38. Tarifas para instalaciones de la categoría"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-45",
+      "Artículo 45. Instalaciones con potencia superior a 50 M"
     ]
   ],
   "eod": [

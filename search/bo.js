@@ -3315,6 +3315,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Identificación de los animales."
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro general de movimientos de ganado."
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro general de identificación individu"
     ]
   ],
   "bonos": [
@@ -4777,6 +4789,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-12",
       "Artículo 12. Obligaciones del coordinador de seguridad "
+    ],
+    [
+      "BOE-A-2007-18581",
+      "title1",
+      "art-4",
+      "Artículo 4. Censo de zonas de aguas de baño."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-81",
+      "Artículo 81. Estructura formal del plan hidrológico de "
     ]
   ],
   "bolsa": [
@@ -5277,6 +5301,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-16",
       "Artículo 16. Tratamiento de los cadáveres no identifica"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-35",
+      "Artículo 35. Información sobre las aceptaciones recibid"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligación de notificación y suspensión de "
     ]
   ],
   "bolsas": [
@@ -6083,6 +6119,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las personas embarcadas."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-21",
+      "Artículo 21. Autorización de la oferta."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-22",
+      "Artículo 22. Publicación de la oferta por el oferente."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-36",
+      "Artículo 36. Publicación del resultado de la oferta."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title8",
+      "art-38",
+      "Artículo 38. Reglas de distribución y prorrateo."
     ]
   ],
   "bonificacion": [
@@ -8403,6 +8463,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-9",
       "Artículo 9. Tipos de obras, equipamiento y otras invers"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-15",
+      "Artículo 15. Presiones sobre las masas de agua superfic"
     ]
   ],
   "botanica": [
@@ -9049,6 +9115,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-8",
       "Artículo 8. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-71",
+      "Artículo 71. Disposiciones generales."
     ]
   ],
   "borrara": [
@@ -9497,6 +9569,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-58",
       "Artículo 58. Levantamiento de la suspensión de la ejecu"
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-36",
+      "Artículo 36. Plazo máximo de los procedimientos."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-42",
+      "Artículo 42. Tratamiento de la información confidencial"
     ]
   ],
   "bonificara": [
@@ -10029,6 +10113,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas para la valoración de las centrales "
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-10",
+      "Artículo 10. Instalaciones de máquinas."
     ]
   ],
   "bonald": [
@@ -10479,6 +10575,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-48",
+      "Artículo 48. Cumplimiento del rendimiento eléctrico equ"
     ]
   ],
   "bonificados": [
@@ -11247,6 +11349,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-31",
       "Artículo 31. Normas especiales para artefactos navales "
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas para la valoración de aeropuertos."
     ]
   ],
   "bombas": [
@@ -11657,6 +11765,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title10",
       "art-176",
       "Artículo 176. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-8",
+      "Artículo 8. Normas para la valoración de las centrales "
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-54",
+      "Artículo 54. Directrices para la protección de acuífero"
     ]
   ],
   "boquillas": [
@@ -14213,6 +14333,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro general de movimientos de ganado."
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro general de identificación individu"
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-5",
+      "Artículo 5. Comunicación de movimientos de ganado por l"
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-10",
+      "Artículo 10. Comunicación de datos de los animales bovi"
     ]
   ],
   "boleto": [
@@ -14737,6 +14881,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-26",
       "Artículo 26. Reconocimiento inicial."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title3",
+      "art-17",
+      "Artículo 17. Inspección y control para el abanderamient"
     ]
   ],
   "boro": [
@@ -14905,6 +15061,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de prevención contra la electrocuci"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas para la valoración de presas, salto"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-18",
+      "Artículo 18. Elementos constructivos que deben consider"
     ]
   ],
   "bocamina": [
@@ -16273,6 +16441,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-8",
+      "Artículo 8. Número internacional de libros y publicacio"
     ]
   ],
   "bombear": [
@@ -16289,6 +16463,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-20",
       "Artículo 20. Matrícula."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-5",
+      "Artículo 5. Matrícula de los buques y embarcaciones."
     ]
   ],
   "bocinas": [

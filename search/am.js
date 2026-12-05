@@ -1109,6 +1109,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de prevención contra la electrocuci"
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title2",
+      "art-8",
+      "Artículo 8. Construcción, integridad de estanqueidad y "
     ]
   ],
   "ambiente": [
@@ -8183,6 +8189,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title4",
+      "art-14",
+      "Artículo 14. Contraprestación ofrecida."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title9",
+      "art-42",
+      "Artículo 42. Condiciones de la oferta competidora."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-59",
+      "Artículo 59. Presentación de compromisos."
     ]
   ],
   "ambientales": [
@@ -10799,6 +10823,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-8",
+      "Artículo 8. De los derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title1",
+      "art-1",
+      "Artículo 1. Conductas colusorias."
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-6",
+      "Artículo 6. Documento de movimiento."
     ]
   ],
   "ampliar": [
@@ -12039,6 +12081,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-24",
+      "Artículo 24. Sanciones."
     ]
   ],
   "ampliando": [
@@ -12295,6 +12343,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-44",
+      "Artículo 44. Procedimiento Sancionador."
     ]
   ],
   "ampliables": [
@@ -14941,6 +14995,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-30",
       "Artículo 30. Servicios de información geográfica."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-5",
+      "Artículo 5. Daños a particulares."
     ]
   ],
   "ampliarse": [
@@ -15741,6 +15801,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-33",
       "Artículo 33. Financiación cinematográfica y audiovisual"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title4",
+      "art-34",
+      "Artículo 34. Fondo estatal de reparación de daños medio"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title7",
+      "art-32",
+      "Artículo 32. Limitación de la actuación del oferente."
+    ],
+    [
+      "BOE-A-2007-13588",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y duración de los proyectos de e"
     ]
   ],
   "amortizacion": [
@@ -17427,6 +17505,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-9",
       "Artículo 9. Extensión de las redes de distribución."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title5",
+      "art-23",
+      "Artículo 23. Plazo de aceptación."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title9",
+      "art-45",
+      "Artículo 45. Desistimiento y modificación de las oferta"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title5",
+      "art-39",
+      "Artículo 39. De las garantías."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la inscripción."
     ]
   ],
   "amortizar": [
@@ -20007,6 +20109,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-11",
       "Articulo 11. Dotación y finalidad del Fondo."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-17634",
+      "title1",
+      "art-9",
+      "Artículo 9. Cancelación, rectificación y acceso a los d"
     ]
   ],
   "amparandose": [
@@ -20093,6 +20207,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-11",
       "Artículo 11. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "amplia": [
@@ -20899,6 +21019,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-113",
       "Artículo 113. Financiación de instituciones del Municip"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13179",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "amplie": [
@@ -22487,6 +22619,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-8",
       "Artículo 8. Compensación por desistimiento."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-7",
+      "Artículo 7. Clases de proyectos promocionables."
     ]
   ],
   "ampliatorio": [
@@ -22647,6 +22785,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-37",
       "Artículo 37. Promoción exterior."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen administrativo de la reutilización."
     ]
   ],
   "ampararan": [
@@ -23307,6 +23451,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-117",
       "Artículo 117. Garantía de financiación de los servicios"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title3",
+      "art-26",
+      "Artículo 26. Concesión de incentivos regionales."
     ]
   ],
   "amenazados": [
@@ -24043,6 +24193,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-25",
       "Artículo 25. Obligaciones del centinela."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de acceso al recinto."
     ]
   ],
   "amplian": [
@@ -24849,6 +25011,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-114",
       "Artículo 114. Sanciones."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-17",
+      "Artículo 17. Reprensión."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-42",
+      "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title6",
+      "art-17",
+      "Artículo 17. Infracciones y sanciones en el ámbito del "
     ]
   ],
   "amparada": [
@@ -27173,6 +27353,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-49",
       "Artículo 49. Prueba de control de aptitudes y comportam"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones de otros sujetos."
     ]
   ],
   "amigo": [
@@ -27369,6 +27561,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title2",
+      "art-9",
+      "Artículo 9. Conceptos de inversión incentivables."
     ]
   ],
   "aminoradas": [
@@ -28503,6 +28701,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-21",
       "Artículo 21. Conservación de la naturaleza y gestión de"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "america": [
@@ -28685,6 +28889,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-11",
       "Artículo 11. Criterios geográficos de actuación."
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-4",
+      "Artículo 4. El Pleno."
     ]
   ],
   "amperios": [
@@ -28987,6 +29197,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-54",
       "Artículo 54. Prohibición del abuso de derecho."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-13",
+      "Artículo 13. Caracterización de las demandas de agua."
     ]
   ],
   "amistosas": [
@@ -30867,6 +31083,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-13",
       "Artículo 13. Medidas de prevención, de mejora del rendi"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title3",
+      "art-7",
+      "Artículo 7. Promoción de la industria editorial y del c"
     ]
   ],
   "amplificacion": [
@@ -31751,6 +31973,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas para la valoración de bienes inmueb"
     ]
   ],
   "amonio": [
@@ -32361,6 +32589,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-96",
       "Artículo 96."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title3",
+      "art-27",
+      "Artículo 27. Criterios modificativos de la responsabili"
     ]
   ],
   "ampliatoria": [
@@ -33147,6 +33381,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-9",
       "Artículo 9. Compensación por riesgo de tipo de interés."
+    ]
+  ],
+  "americanas": [
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-7",
+      "Artículo 7. Apoyo organizativo."
     ]
   ]
 };

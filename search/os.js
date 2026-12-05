@@ -3679,6 +3679,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-4",
       "Artículo 4. Mandatos al operador del sistema en relació"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title5",
+      "art-39",
+      "Artículo 39. De las garantías."
     ]
   ],
   "ostentaran": [
@@ -4283,6 +4289,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-7",
       "Artículo 7. Secretaría."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-4",
+      "Artículo 4. Participación de control."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión de Evaluación del Deporte de Alto "
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-15",
+      "Artículo 15. Mandato de los integrantes de los órganos "
     ]
   ],
   "ostenta": [
@@ -5883,6 +5907,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas en relación a su incorporación y p"
     ]
   ],
   "ostentando": [
@@ -6287,6 +6317,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-9",
       "Artículo 9. Patrimonio aeroportuario."
+    ],
+    [
+      "BOE-A-2007-17490",
+      "title3",
+      "art-12",
+      "Artículo 12. Órgano de apoyo."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title3",
+      "art-13",
+      "Artículo 13. Ofertas voluntarias."
     ]
   ],
   "ostentaria": [
@@ -6573,6 +6615,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Provisión de destinos en las Fuerzas y Cuer"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-10",
+      "Artículo 10. Medidas en relación a su incorporación y p"
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-11",
+      "Artículo 11. Medidas en relación a su incorporación y p"
     ]
   ],
   "oscilara": [
@@ -6761,6 +6815,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-7",
       "Artículo 7. Asignación de señales identificativas."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-5",
+      "Artículo 5. Matrícula de los buques y embarcaciones."
     ]
   ],
   "ostentarse": [
@@ -7009,6 +7069,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-9",
+      "Artículo 9. El precio fijo."
     ]
   ],
   "ostentare": [
@@ -7093,6 +7159,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-12",
       "Artículo 12. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2007-18397",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ospar": [
@@ -7451,6 +7523,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-63",
       "Artículo 63. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "osce": [
@@ -7527,6 +7605,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-7",
       "Artículo 7. Asignación de señales identificativas."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-53",
+      "Artículo 53. Resoluciones del Consejo de la Comisión Na"
     ]
   ],
   "ostracismo": [

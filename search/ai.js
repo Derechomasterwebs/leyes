@@ -2905,6 +2905,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-11",
       "Artículo 11. Compatibilidad de las subvenciones."
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title7",
+      "art-46",
+      "Artículo 46. Incumplimiento de condiciones y graduación"
+    ],
+    [
+      "BOE-A-2007-13588",
+      "title1",
+      "art-8",
+      "Artículo 8. Subvenciones y cuantía de las mismas."
     ]
   ],
   "aislada": [
@@ -3789,6 +3801,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-11",
       "Artículo 11. Actividades de eliminación de residuos de "
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aisladas": [
@@ -4343,6 +4361,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-11",
       "Artículo 11. Actividades de eliminación de residuos de "
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aislando": [
@@ -4997,6 +5021,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-4",
       "Artículo 4. Controles y toma de muestras previos al mov"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios para la estimación de las demand"
     ]
   ],
   "aires": [
@@ -5251,6 +5281,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen aplicable a los buques."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title3",
+      "art-17",
+      "Artículo 17. Inspección y control para el abanderamient"
     ]
   ],
   "aireacion": [

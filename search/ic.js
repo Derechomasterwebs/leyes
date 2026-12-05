@@ -2318,5 +2318,13 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "art-9",
       "Artículo 9. Publicidad de la calificación de las pelícu"
     ]
+  ],
+  "iconografica": [
+    [
+      "BOE-A-2007-12351",
+      "title5",
+      "art-12",
+      "Artículo 12. Misión, principios y valores de las biblio"
+    ]
   ]
 };

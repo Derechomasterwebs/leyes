@@ -2243,5 +2243,69 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2007-20275": {
     "fechaAct": "20251219T112115Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-19491": {
+    "fechaAct": "20251219T112110Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-19250": {
+    "fechaAct": "20251219T112108Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-18875": {
+    "fechaAct": "20251219T112105Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-17582": {
+    "fechaAct": "20251219T112056Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-17635": {
+    "fechaAct": "20251219T112056Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-16393": {
+    "fechaAct": "20251219T112048Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-14657": {
+    "fechaAct": "20251219T112033Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-14726": {
+    "fechaAct": "20251219T112033Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-13177": {
+    "fechaAct": "20251219T112021Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-12350": {
+    "fechaAct": "20251219T112014Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-12352": {
+    "fechaAct": "20251219T112014Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-11858": {
+    "fechaAct": "20251219T112012Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-11446": {
+    "fechaAct": "20251219T112008Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-11076": {
+    "fechaAct": "20251219T112006Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-11077": {
+    "fechaAct": "20251219T112006Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-9934": {
+    "fechaAct": "20251219T111957Z",
+    "motivo": "sin fecha informada"
   }
 };

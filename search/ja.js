@@ -805,6 +805,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-47",
+      "Artículo 47. Medidas para fomentar un uso eficiente y s"
     ]
   ],
   "jazz": [
@@ -1450,6 +1456,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
   "jardinerias": [
     [
       "BOE-A-2014-6123",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-10556",
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
@@ -2355,6 +2367,22 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ]
+  ],
+  "jacobeo": [
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
+    ]
+  ],
+  "jacobea": [
+    [
+      "BOE-A-2007-18308",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ]
 };

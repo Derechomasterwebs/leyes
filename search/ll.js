@@ -5321,6 +5321,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-2",
       "Artículo 2. Actividad de distribución."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-19",
+      "Artículo 19. Sistemas de explotación."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title5",
+      "art-64",
+      "Artículo 64. Criterios para la determinación del import"
     ]
   ],
   "llevarse": [
@@ -7739,6 +7751,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-19",
       "Artículo 19. De las deliberaciones."
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de conservación."
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligación de conservar datos."
     ]
   ],
   "llevando": [
@@ -9135,6 +9159,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-26",
       "Artículo 26. Concepto."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-17-bis",
+      "Artículo 17 bis. Declaración de utilidad pública."
     ]
   ],
   "llamamiento": [
@@ -9737,6 +9767,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-36",
       "Artículo 36. Reconocimiento, denegación, anulación y su"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
     ]
   ],
   "llegue": [
@@ -10549,6 +10585,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-23",
       "Artículo 23. Diligencias."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantías de la oferta."
+    ],
+    [
+      "BOE-A-2007-13179",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title5",
+      "art-47",
+      "Artículo 47. Información previa a la realización de aná"
     ]
   ],
   "llevadas": [
@@ -15539,6 +15593,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-98",
       "Artículo 98. Garantía, formalización y pago."
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-7",
+      "Artículo 7. Tomas de control indirectas o sobrevenidas."
     ]
   ],
   "llengua": [
@@ -16307,6 +16367,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-20",
       "Artículo 20. Plataformas de validación de certificados "
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title6",
+      "art-77",
+      "Artículo 77. Suspensión de las sanciones recurridas."
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos objeto de conservación."
+    ],
+    [
+      "BOE-A-2007-18243",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligación de conservar datos."
     ]
   ],
   "llamamientos": [
@@ -17067,6 +17145,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-18",
       "Artículo 18. Información a las Administraciones pública"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title4",
+      "art-44",
+      "Artículo 44. Práctica de notificaciones."
     ]
   ],
   "llamados": [
@@ -18573,6 +18657,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-6",
       "Artículo 6. Régimen de participaciones significativas."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title5",
+      "art-37",
+      "Artículo 37. Clasificación de las infracciones."
     ]
   ],
   "llevarlos": [
@@ -19135,6 +19225,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "llull": [
@@ -21301,6 +21397,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-39",
       "Artículo 39. Limpieza de los equipos de tratamiento."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-4-bis",
+      "Artículo 4 bis. Adaptación al cambio climático."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-10",
+      "Artículo 10. Caracterización de las masas de agua subte"
     ]
   ],
   "llevandolas": [
@@ -21615,6 +21723,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title10",
       "art-167",
       "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2007-10867",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "llantas": [

@@ -1659,6 +1659,18 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title6",
+      "art-38",
+      "Artículo 38. Fuentes de información."
     ]
   ],
   "ahorradores": [

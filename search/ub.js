@@ -5089,6 +5089,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-10",
       "Artículo 10. Potencia de los proyectos."
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-21",
+      "Artículo 21. Normas para la valoración de aeropuertos."
     ]
   ],
   "ubica": [
@@ -6467,6 +6473,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-12694",
+      "title1",
+      "art-8",
+      "Artículo 8. Código de identificación del movimiento."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias administrativas."
     ]
   ],
   "ubicarla": [
@@ -7969,6 +7987,14 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-4",
       "Artículo 4. Recursos humanos."
+    ]
+  ],
+  "ubicuas": [
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-31",
+      "Artículo 31. Evaluación y presentación del estado de la"
     ]
   ]
 };

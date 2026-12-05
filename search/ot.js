@@ -13267,6 +13267,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-6",
       "Artículo 6. Itinerario de inserción sociolaboral realiz"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-20",
+      "Artículo 20. Reserva de recursos."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-47",
+      "Artículo 47. Instalaciones que estuvieran sometidas al "
     ]
   ],
   "otorgaren": [
@@ -13531,6 +13543,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-21",
       "Artículo 21. Organización y funcionamiento del consejo "
+    ],
+    [
+      "BOE-A-2007-14231",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de deporte de alto nivel, de dep"
     ]
   ],
   "otc": [

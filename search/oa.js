@@ -218,5 +218,13 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "art-15",
       "Artículo 15. Funcionamiento de la OADIS."
     ]
+  ],
+  "oapee": [
+    [
+      "BOE-A-2007-13179",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Naturaleza jurídica, adscripción y fines."
+    ]
   ]
 };

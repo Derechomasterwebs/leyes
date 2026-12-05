@@ -285,6 +285,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito geográfico."
+    ],
+    [
+      "BOE-A-2007-15788",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los puestos tipo a efectos"
     ]
   ],
   "zanjas": [

@@ -633,6 +633,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-32",
       "Artículo 32. Vertido de desechos u otras materias desde"
+    ],
+    [
+      "BOE-A-2007-19881",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas para la valoración de presas, salto"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "les": [
@@ -3147,6 +3159,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Labores de vigilancia, inspección y control"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones del Presidente."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-39-bis",
+      "Artículo 39 bis. Entrevistas."
     ]
   ],
   "legales": [
@@ -12263,6 +12287,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-16",
       "Artículo 16. Marcado e identificación de pilas, acumula"
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen administrativo de la reutilización."
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title2",
+      "art-5",
+      "Artículo 5. Formatos disponibles para la reutilización."
     ]
   ],
   "legitimo": [
@@ -18923,6 +18959,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-65",
       "Artículo 65. Aportación de derecho de crédito."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-5",
+      "Artículo 5. Denegación de colegiación."
     ]
   ],
   "legitimacion": [
@@ -22207,6 +22249,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-44",
       "Artículo 44. Acceso al Inventario General de Bienes y D"
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los colegiados."
     ]
   ],
   "legislativas": [
@@ -23477,6 +23525,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-19",
       "Artículo 19. Facultad de ordenar la inserción."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-55",
+      "Artículo 55. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-86",
+      "Artículo 86. Aprobación del Plan Hidrológico Nacional."
     ]
   ],
   "legislador": [
@@ -24761,6 +24821,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-77",
       "Artículo 77. Datos que han de figurar en el Registro."
+    ],
+    [
+      "BOE-A-2007-12945",
+      "title6",
+      "art-74",
+      "Artículo 74. Infracciones."
     ]
   ],
   "legados": [
@@ -32309,6 +32375,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-12",
       "Artículo 12. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "legumbres": [
@@ -38735,6 +38807,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-64",
       "Artículo 64. Documentos que deben adjuntarse a la solic"
+    ],
+    [
+      "BOE-A-2007-15766",
+      "title4",
+      "art-14",
+      "Artículo 14. Habilitación del Libro de Subcontratación."
     ]
   ],
   "leerse": [
@@ -41753,6 +41831,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-10",
+      "Artículo 10. Finalidad de las sanciones."
     ]
   ],
   "lento": [
@@ -42047,6 +42131,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-12",
       "Artículo 12. Recursos económicos."
+    ],
+    [
+      "BOE-A-2007-18392",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "legitiman": [
@@ -42165,6 +42255,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-39",
       "Artículo 39. Igualdad de derechos y oportunidades de la"
+    ],
+    [
+      "BOE-A-2007-13408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
     ]
   ],
   "legatario": [
@@ -42753,6 +42849,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones generales para la lectura, fact"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title4",
+      "art-10",
+      "Artículo 10. Exclusiones al precio fijo."
     ]
   ],
   "leyenda": [
@@ -43503,6 +43605,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Formatos y datos comunes de las recetas méd"
+    ],
+    [
+      "BOE-A-2007-19814",
+      "title1",
+      "art-3-3",
+      "Artículo 3.ter. Conjuntos de datos de alto valor."
     ]
   ],
   "lenguajes": [
@@ -44065,6 +44173,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-41",
       "Artículo 41. Propiedad intelectual y publicación."
+    ],
+    [
+      "BOE-A-2007-12946",
+      "title4",
+      "art-40",
+      "Artículo 40. Facultades de inspección."
     ]
   ],
   "legitimara": [
@@ -44597,6 +44711,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2007-17490",
+      "title2",
+      "art-3",
+      "Artículo 3. Régimen de funcionamiento general."
     ]
   ],
   "leyendo": [
@@ -45559,6 +45679,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Composición y símbolos."
+    ],
+    [
+      "BOE-A-2007-9604",
+      "title1",
+      "art-5",
+      "Artículo 5. El Comité Ejecutivo."
     ]
   ],
   "letreros": [
@@ -47797,6 +47923,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de la compensación equitativa"
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title2",
+      "art-3",
+      "Artículo 3. Promoción de la lectura."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title2",
+      "art-4",
+      "Artículo 4. Planes de fomento de la lectura."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title3",
+      "art-7",
+      "Artículo 7. Promoción de la industria editorial y del c"
     ]
   ],
   "lector": [
@@ -47805,6 +47949,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title2",
+      "art-4",
+      "Artículo 4. Planes de fomento de la lectura."
+    ],
+    [
+      "BOE-A-2007-12351",
+      "title3",
+      "art-7",
+      "Artículo 7. Promoción de la industria editorial y del c"
     ]
   ],
   "leishmaniosis": [

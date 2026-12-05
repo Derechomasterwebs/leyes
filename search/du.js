@@ -3007,6 +3007,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. El Sistema Cartográfico Nacional."
+    ],
+    [
+      "BOE-A-2007-13178",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "duplicidades": [
@@ -8647,6 +8653,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-1",
       "Artículo 1. Comunicación informática por parte de los s"
+    ],
+    [
+      "BOE-A-2007-19813",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
+      "Artículo único. Modificación de la Ley 13/1985, de 25 d"
     ]
   ],
   "duraran": [
@@ -9257,6 +9269,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-71",
+      "Artículo 71. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-79",
+      "Artículo 79. Esquema de temas importantes en materia de"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
     ]
   ],
   "duplicadas": [
@@ -9755,6 +9785,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2007-14483",
+      "title2",
+      "art-5",
+      "Artículo 5. Cómputo de los derechos de voto."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Logro de los objetivos ambientales."
     ]
   ],
   "dudar": [
@@ -10925,6 +10967,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas para el saneamiento de los balances"
+    ],
+    [
+      "BOE-A-2007-11589",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de la Comisión Permanente."
     ]
   ],
   "dudosa": [
@@ -11183,6 +11231,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-67",
       "Artículo 67. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-17283",
+      "title7",
+      "art-43",
+      "Artículo 43. Suspensión provisional."
     ]
   ],
   "dura": [

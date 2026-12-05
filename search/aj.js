@@ -7471,6 +7471,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-12",
       "Artículo 12. Producción cartográfica oficial no planifi"
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-14053",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud."
     ]
   ],
   "ajustes": [
@@ -11429,6 +11441,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-14",
       "Artículo 14. Inspección de las instalaciones fotovoltai"
+    ],
+    [
+      "BOE-A-2007-19069",
+      "title3",
+      "art-4",
+      "Artículo 4. Instrumentación del principio de estabilida"
+    ],
+    [
+      "BOE-A-2007-13908",
+      "title4",
+      "art-33",
+      "Artículo 33. Cumplimiento de condiciones intermedias."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-51",
+      "Artículo 51. Inspección de las cogeneraciones."
     ]
   ],
   "ajusten": [
@@ -13967,6 +13997,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-16",
       "Artículo 16. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title2",
+      "art-14",
+      "Artículo 14. Inexigibilidad de la obligación de sufraga"
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title2",
+      "art-16",
+      "Artículo 16. Acciones frente a terceros."
     ]
   ],
   "ajeno": [
@@ -14761,6 +14803,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-21",
       "Artículo 21. Servicio de Prevención."
+    ],
+    [
+      "BOE-A-2007-18475",
+      "title2",
+      "art-14",
+      "Artículo 14. Inexigibilidad de la obligación de sufraga"
     ]
   ],
   "ajuar": [

@@ -130,5 +130,13 @@ window.BOE_SEARCH_SHARDS["md"] = {
       "art-5",
       "Artículo 5. Comercialización y registro."
     ]
+  ],
+  "mdl": [
+    [
+      "BOE-A-2007-14053",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

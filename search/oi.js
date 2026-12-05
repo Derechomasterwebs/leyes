@@ -2669,6 +2669,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-3",
       "Artículo 3. Derechos y deberes del obligado tributario."
+    ],
+    [
+      "BOE-A-2007-13182",
+      "title4",
+      "art-82",
+      "Artículo 82. Instrucciones y recomendaciones técnicas c"
     ]
   ],
   "oidas": [
@@ -4585,6 +4591,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title36",
       "art-8-9",
       "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "oirles": [

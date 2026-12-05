@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2007-18917 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2007-18917"] = {
+  "idBoe": "BOE-A-2007-18917",
+  "titulo": "Real Decreto 1370/2007, 19 de octubre, por el que se regula la Comisión Interministerial de Igualdad entre mujeres y hombres.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20071019",
+  "fechaPublicacion": "20071101",
+  "fechaVigencia": "20071102",
+  "fechaActualizacionBoe": "20251219T112106Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2007/10/19/1370",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Naturaleza.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-18917/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Finalidad.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-18917/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Funciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-18917/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Composición.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-18917/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Funcionamiento.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-18917/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Grupos de trabajo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2007-18917/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

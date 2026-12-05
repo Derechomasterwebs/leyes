@@ -391,6 +391,50 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title1",
       "articulo-unico-valor-unitario-especifico-por-central-a-aplic",
       "Artículo único. Valor unitario específico por central a"
+    ],
+    [
+      "BOE-A-2007-12869",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
+      "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-29",
+      "Artículo 29. Régimen de energía reactiva."
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-35",
+      "Artículo 35. Tarifas, y primas para instalaciones de la"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-36",
+      "Artículo 36. Tarifas y primas para instalaciones de la "
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-38",
+      "Artículo 38. Tarifas para instalaciones de la categoría"
+    ],
+    [
+      "BOE-A-2007-10556",
+      "title4",
+      "art-42",
+      "Artículo 42. Tarifas y primas para instalaciones de la "
+    ]
+  ],
+  "kwe": [
+    [
+      "BOE-A-2007-9691",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };
