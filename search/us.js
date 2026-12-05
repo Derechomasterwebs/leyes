@@ -5637,6 +5637,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones relativas a la prevención de r"
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-6",
+      "Artículo 6. Residuos y tratamientos no admisibles en un"
     ]
   ],
   "usuario": [
@@ -8443,6 +8455,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "articulo-decimotercero-modificacion-del-texto-refundido-de-l",
       "Artículo decimotercero. Modificación del texto refundid"
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title3",
+      "art-10",
+      "Artículo 10. Extensión de los planes de igualdad."
     ]
   ],
   "usen": [
@@ -8637,6 +8655,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-36",
       "Artículo 36. Consulta previa a la autoridad de protecci"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "usufructuario": [

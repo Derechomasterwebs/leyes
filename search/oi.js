@@ -4199,6 +4199,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-9",
       "Artículo 9. Toma de muestras y análisis."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title3",
+      "art-8",
+      "Artículo 8. Contrastación y evaluación de los estudios "
     ]
   ],
   "oip": [

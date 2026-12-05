@@ -5827,6 +5827,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-48",
       "Artículo 48. Deberes de información e identificación."
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de notificación de sucesos de la av"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "gravemente": [
@@ -7559,6 +7571,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-14",
       "Artículo 14. Incumplimiento, modificación de la resoluc"
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title5",
+      "art-19",
+      "Artículo 19. Sanciones."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title3",
+      "art-30",
+      "Artículo 30. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-34",
+      "Artículo 34. Criterios de graduación de los posibles in"
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-5",
+      "Artículo 5. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-13",
+      "Artículo 13. Liberación de garantías."
     ]
   ],
   "gratuito": [
@@ -11189,6 +11231,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "grosor": [
@@ -12047,6 +12095,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "graduado": [
@@ -19087,6 +19153,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-22",
       "Artículo 22. Ámbito del secreto profesional."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "gracias": [
@@ -19787,6 +19859,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-31-quater",
       "Artículo 31 quater. Procedimiento de registro simplific"
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-14",
+      "Artículo 14. Ámbito de aplicación."
     ]
   ],
   "gracia": [
@@ -20187,6 +20271,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-24",
       "Artículo 24. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2020-12355",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y objeto."
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y ámbito de aplicación."
     ]
   ],
   "gratuitas": [
@@ -21135,6 +21231,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title11",
       "art-75",
       "Artículo 75. Acción social de los Colegios de la Abogac"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "gramos": [
@@ -22389,6 +22491,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-28",
+      "Artículo 28. El Estandarte."
     ]
   ],
   "gravados": [
@@ -22919,6 +23027,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-30",
       "Artículo 30. Información sobre el cálculo de los impues"
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-34",
+      "Artículo 34. Características de las garantías mediante "
     ]
   ],
   "grasas": [
@@ -23915,6 +24029,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2020-12355",
+      "title1",
+      "art-9",
+      "Artículo 9. Devengo."
     ]
   ],
   "gravado": [
@@ -24085,6 +24205,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2020-12355",
+      "title1",
+      "art-13",
+      "Artículo 13. Obligaciones formales."
     ]
   ],
   "graven": [
@@ -25209,6 +25335,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción de la condecoración."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-28",
+      "Artículo 28. El Estandarte."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
     ]
   ],
   "graduara": [
@@ -25451,6 +25595,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-16",
       "Artículo 16. Reintegro y graduación de incumplimientos."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title3",
+      "art-30",
+      "Artículo 30. Graduación de las sanciones."
     ]
   ],
   "grabado": [
@@ -25663,6 +25813,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-7-6",
       "Artículo 7. Inspección periódica de las botellas."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title2",
+      "art-5",
+      "Artículo 5. Manipuladores de las placas."
     ]
   ],
   "graduandose": [
@@ -27347,6 +27509,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-21",
+      "Artículo 21. Publicidad."
     ]
   ],
   "granada": [
@@ -27517,6 +27685,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Sanidad de la Producci"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
     ]
   ],
   "graciable": [
@@ -28097,6 +28271,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-20",
       "Artículo 20. Controles sobre el terreno y mecanismos de"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-13",
+      "Artículo 13. Uso de leche cruda que supera los parámetr"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
     ]
   ],
   "graciosa": [
@@ -28217,6 +28403,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-33",
+      "Artículo 33. Pago de la ayuda a los beneficiarios."
     ]
   ],
   "grasos": [
@@ -28899,6 +29091,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-13",
       "Artículo 13. Contraseñas."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-7",
+      "Artículo 7. Residuos que podrán admitirse en las distin"
     ]
   ],
   "gradientes": [
@@ -29817,6 +30021,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-16",
+      "Artículo 16. Transporte de carne de ungulados doméstico"
     ]
   ],
   "griferia": [
@@ -29985,6 +30195,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-11",
       "Artículo 11. Líneas de fondeo."
+    ]
+  ],
+  "gres": [
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ]
 };

@@ -15731,6 +15731,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-23",
       "Artículo 23. De las campañas específicas de exportación"
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los prestadores de servicio"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-15",
+      "Artículo 15. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title1",
+      "art-2",
+      "Artículo 2. Modelo de organización y transformación dig"
     ]
   ],
   "ordinarios": [
@@ -21589,6 +21613,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-18",
       "Artículo 18. Las Secciones."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-9",
+      "Artículo 9. El Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title4",
+      "art-19",
+      "Artículo 19. La Fuerza."
     ]
   ],
   "orientara": [
@@ -21905,6 +21941,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "articulo-decimocuarto-modificacion-de-la-ley-23-2015-de-21-d",
       "Artículo decimocuarto. Modificación de la Ley 23/2015, "
+    ],
+    [
+      "BOE-A-2020-16346",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-23-2015-de-21-de-juli",
+      "Artículo quinto. Modificación de la Ley 23/2015, de 21 "
     ]
   ],
   "ordenadas": [
@@ -22291,6 +22333,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Puntos de recarga en concesiones en redes e"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-8",
+      "Artículo 8. Desarrollo del procedimiento de subasta."
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-5",
+      "Artículo 5. Base imponible."
     ]
   ],
   "orientada": [
@@ -23257,6 +23311,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. La etapa de Educación Infantil en el marco "
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "ordenados": [
@@ -27583,6 +27643,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8",
       "Artículo 8. Áreas."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title4",
+      "art-19",
+      "Artículo 19. La Fuerza."
     ]
   ],
   "ordenando": [
@@ -33293,6 +33359,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos para la organización de los cur"
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración de los planes de estudios."
     ]
   ],
   "orientados": [
@@ -33871,6 +33943,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Autoridades competentes y órganos de coordi"
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad de los planes de estudios."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-12",
+      "Artículo 12. Tratamiento de los datos PNR."
     ]
   ],
   "ordinariamente": [
@@ -34059,6 +34143,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title11",
       "art-111",
       "Artículo 111. Convocatoria."
+    ],
+    [
+      "BOE-A-2020-13490",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso extraordinario a la prestación por d"
     ]
   ],
   "ordenarle": [
@@ -34423,6 +34513,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-105",
       "Artículo 105. Modificación de la Disposición adicional "
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación del convenio concursal."
     ]
   ],
   "origino": [
@@ -35045,6 +35141,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-66",
       "Artículo 66. Definiciones."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-6",
+      "Artículo 6. Concepto y organización de la estructura op"
     ]
   ],
   "organicas": [
@@ -36351,6 +36453,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen de dependencia funcional del organi"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-6",
+      "Artículo 6. Unidad de Información sobre Pasajeros."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-10",
+      "Artículo 10. El Cuartel General."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title4",
+      "art-18",
+      "Artículo 18. El Cuartel General."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title4",
+      "art-21",
+      "Artículo 21. La Unidad Militar de Emergencias."
     ]
   ],
   "ordenan": [
@@ -37479,6 +37605,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "organizativa": [
@@ -38797,6 +38929,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-10",
       "Artículo 10. Servicios sociales."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-12",
+      "Artículo 12. Calendario previsto para el acceso a instr"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title5",
+      "art-24",
+      "Artículo 24. Registro electrónico del régimen económico"
     ]
   ],
   "orientar": [
@@ -39459,6 +39603,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-47",
       "Artículo 47. Independencia y libertad del profesional d"
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-4",
+      "Artículo 4. El Jefe de Estado Mayor de la Defensa."
     ]
   ],
   "originarios": [
@@ -39991,6 +40141,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-27",
+      "Artículo 27. Escudo."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-28",
+      "Artículo 28. El Estandarte."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-30",
+      "Artículo 30. Pasadores."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
     ]
   ],
   "originen": [
@@ -40809,6 +40989,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title11",
       "art-98",
       "Artículo 98. Recursos económicos del Consejo General de"
+    ],
+    [
+      "BOE-A-2020-12355",
+      "title1",
+      "art-9",
+      "Artículo 9. Devengo."
     ]
   ],
   "orienta": [
@@ -43123,6 +43309,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-7",
       "Artículo 7. Responsable de la seguridad de la informaci"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de evaluación de las solicitudes"
     ]
   ],
   "ordenadores": [
@@ -44149,6 +44341,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title11",
       "art-101",
       "Artículo 101. Competencias del Pleno."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-4",
+      "Artículo 4. Delitos de terrorismo y delitos graves."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-6",
+      "Artículo 6. Unidad de Información sobre Pasajeros."
     ]
   ],
   "orfandad": [
@@ -45659,6 +45869,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-9",
       "Artículo 9. Financiación y costes indirectos imputables"
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title2",
+      "art-5",
+      "Artículo 5. Revocación y suspensión de los certificados"
     ]
   ],
   "ordenador": [
@@ -46015,6 +46231,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2020-12355",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones."
     ]
   ],
   "ordenandose": [
@@ -46327,6 +46549,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-89",
       "Artículo 89. Reingreso desde situaciones que comportan "
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligación de declaración e ingreso y oblig"
     ]
   ],
   "originariamente": [
@@ -46521,6 +46749,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-10",
       "Artículo 10. Intercambio de información financiera y an"
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-37",
+      "Artículo 37. Cancelación y devolución de garantías medi"
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-38",
+      "Artículo 38. Incautación de garantías mediante valores "
     ]
   ],
   "ordenaran": [
@@ -46873,6 +47113,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title14",
       "art-334",
       "Artículo 334."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "origine": [
@@ -47433,6 +47679,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-4",
+      "Artículo 4. Devengo."
+    ],
+    [
+      "BOE-A-2020-8683",
+      "title1",
+      "articulo-primero-modificacion-del-estatuto-de-la-agencia-esp",
+      "Artículo primero. Modificación del Estatuto de la Agenc"
     ]
   ],
   "originan": [
@@ -47693,6 +47957,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-8",
       "Artículo 8. Exención en la cotización a favor de los tr"
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-5",
+      "Artículo 5. Base imponible."
     ]
   ],
   "ortopedias": [
@@ -49037,6 +49313,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-16",
       "Artículo 16. Otros sectores de actividad."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "origina": [
@@ -49409,6 +49691,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Autorización de un crédito extraordinario p"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "originadas": [
@@ -49939,6 +50227,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-30",
       "Artículo 30. Pago de las indemnizaciones."
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
     ]
   ],
   "orfebreria": [
@@ -50703,6 +50997,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo sexto. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de evaluación de las solicitudes"
     ]
   ],
   "ordinal": [
@@ -51127,6 +51427,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones generales y responsabilidades "
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos aplicables."
     ]
   ],
   "ordenaciones": [
@@ -52563,6 +52869,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-59",
       "Artículo 59. Deberes para con los otros profesionales d"
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title3",
+      "art-15",
+      "Artículo 15. Acceso a las salas de vistas."
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title3",
+      "art-17",
+      "Artículo 17. Dispensa de la utilización de togas."
     ]
   ],
   "originaron": [
@@ -52667,6 +52985,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-16",
       "Artículo 16. Informe del análisis de las quejas."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title6",
+      "art-20",
+      "Artículo 20. Autorizaciones excepcionales de productos "
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-12",
+      "Artículo 12. Condiciones generales."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title6",
+      "art-23",
+      "Artículo 23. Impedimentos."
     ]
   ],
   "ordeno": [
@@ -52879,6 +53215,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-20",
       "Artículo 20. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-27",
+      "Artículo 27. Requisitos adicionales para la comercializ"
     ]
   ],
   "originaran": [
@@ -55847,6 +56189,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-9",
       "Artículo 9. Financiación y costes indirectos imputables"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title2",
+      "art-9",
+      "Artículo 9. Financiación y costes indirectos imputables"
     ]
   ],
   "orlada": [
@@ -58353,6 +58701,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-35",
       "Artículo 35. Garantía de correcta identificación: nombr"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title7",
+      "art-22",
+      "Artículo 22. Envasado y etiquetado."
     ]
   ],
   "orejero": [
@@ -58453,6 +58807,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-28",
+      "Artículo 28. El Estandarte."
     ]
   ],
   "originare": [
@@ -58847,6 +59207,14 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del límite de altura de sobrev"
+    ]
+  ],
+  "oregano": [
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-15",
+      "Artículo 15. Conceptos de gasto financiable."
     ]
   ]
 };

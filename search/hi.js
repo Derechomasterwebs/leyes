@@ -385,6 +385,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-42",
       "Artículo 42. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title1",
+      "art-2",
+      "Artículo 2. Tramitación preferente de determinados proc"
     ]
   ],
   "historico": [
@@ -2295,6 +2301,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-24",
       "Artículo 24. Deber de constitución de una entidad de pa"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "hibrida": [
@@ -7347,6 +7359,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title5",
+      "art-33",
+      "Artículo 33. Tratamiento de los datos."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "historicos": [
@@ -8497,6 +8521,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "hidraulicos": [
@@ -10907,6 +10937,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-14",
+      "Artículo 14. El Centro Superior de Estudios de la Defen"
     ]
   ],
   "hidraulica": [
@@ -12989,6 +13031,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2020-8683",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1460-2009-de-",
+      "Artículo segundo. Modificación del Real Decreto 1460/20"
     ]
   ],
   "hidraulico": [
@@ -16003,6 +16051,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-11",
       "Artículo 11. Sujeción al Código de Buenas Prácticas por"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3",
+      "Artículo 3. Moratoria de préstamos hipotecarios otorgad"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud de la moratoria."
     ]
   ],
   "hidrologicos": [
@@ -16575,6 +16635,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title3",
+      "art-11",
+      "Artículo 11. Condiciones de autorización."
     ]
   ],
   "hicieron": [
@@ -18381,6 +18447,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-6",
+      "Artículo 6. Concesión y efectos de la moratoria."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-7",
+      "Artículo 7. Moratoria en el supuesto de arrendamiento d"
     ]
   ],
   "hipotesis": [
@@ -20043,6 +20121,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-54",
       "Artículo 54. Participación en procedimientos de contrat"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-5",
+      "Artículo 5. Datos del Registro de Nombres de Pasajeros "
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-12",
+      "Artículo 12. Condiciones generales."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-16",
+      "Artículo 16. Solicitudes de ingreso o ascenso."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title6",
+      "art-23",
+      "Artículo 23. Impedimentos."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "hipotecar": [
@@ -21555,6 +21663,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hicieren": [
@@ -22659,6 +22773,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-14",
       "Artículo 14. Reintegro e incumplimiento de objetivos e "
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title3",
+      "art-14",
+      "Artículo 14. Energía mínima de subasta."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title3",
+      "art-17",
+      "Artículo 17. Cómputo de la energía de subasta."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas para incentivar el cumplimiento de"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title5",
+      "art-24",
+      "Artículo 24. Registro electrónico del régimen económico"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de evaluación de las solicitudes"
     ]
   ],
   "hidroelectricos": [
@@ -23269,6 +23413,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-9",
       "Artículo 9. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-26",
+      "Artículo 26. Formalización y presentación de solicitude"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-31",
+      "Artículo 31. Modificación de la resolución de concesión"
     ]
   ],
   "hipocarbonicos": [
@@ -25659,6 +25815,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
     ]
   ],
   "hidrogeologica": [
@@ -27477,6 +27639,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas de reutilización."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-30",
+      "Artículo 30. Requisitos para los establecimientos de co"
     ]
   ],
   "hibridacion": [
@@ -27915,6 +28083,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-17",
       "Artículo 17. Creación del Fondo de recapitalización de "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "hibridaciones": [
@@ -28365,6 +28539,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "higienica": [
@@ -28457,6 +28637,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos específicos para las carnes fres"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-21",
+      "Artículo 21. Evisceración de piezas de caza silvestre."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-24",
+      "Artículo 24. Comercialización de carne de reses lidiada"
     ]
   ],
   "hidrogeno": [
@@ -28621,6 +28813,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-3-5",
       "Artículo 3. Clasificación de los depósitos criogénicos."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "historias": [
@@ -28861,6 +29059,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-36",
       "Artículo 36. Hitos, objetivos e indicadores."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title3",
+      "art-14",
+      "Artículo 14. Energía mínima de subasta."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas para incentivar el cumplimiento de"
     ]
   ],
   "hidrica": [
@@ -29123,6 +29333,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-177",
       "Artículo 177. Autorización para investigación de aguas "
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title3",
+      "art-11",
+      "Artículo 11. Condiciones de autorización."
     ]
   ],
   "hispano": [
@@ -29253,6 +29469,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-124",
       "Artículo 124. Deber particular de información en los se"
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hipoteticamente": [
@@ -29505,6 +29727,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "historicidad": [
@@ -29797,6 +30025,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-43",
       "Artículo 43. Archivo de documentación."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-17",
+      "Artículo 17. Procedimiento."
     ]
   ],
   "hipodermicas": [
@@ -31513,6 +31747,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-33",
       "Artículo 33. Sistema de balance de masa y transformació"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "hipotecantes": [
@@ -31901,6 +32141,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-273-quater",
       "Artículo 273 quater. Recarga artificial de acuíferos."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hispanohablante": [
@@ -32081,6 +32327,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-16",
+      "Artículo 16. Transporte de carne de ungulados doméstico"
     ]
   ],
   "hidraulicidad": [
@@ -32315,6 +32567,22 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ]
+  ],
+  "higos": [
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-ter",
+      "Artículo 5 ter. Métodos de producción tradicionales."
+    ]
+  ],
+  "hierven": [
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-27",
+      "Artículo 27. Requisitos adicionales para la comercializ"
     ]
   ]
 };

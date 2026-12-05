@@ -13427,6 +13427,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Normal funcionamiento de los servicios de i"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title3",
+      "art-11",
+      "Artículo 11. Contrastaciones de lotes y contrastaciones"
     ]
   ],
   "notificado": [
@@ -18029,6 +18035,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-25",
       "Artículo 25. Declaraciones de cumplimiento del diseño."
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-3",
+      "Artículo 3. Vigilancia de la cultura justa en la notifi"
     ]
   ],
   "notificacion": [
@@ -22473,6 +22485,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. Formalización en escritura pública."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title4",
+      "art-40",
+      "Artículo 40. Modalidades y régimen jurídico de los depó"
     ]
   ],
   "notarial": [
@@ -23997,6 +24015,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-10",
       "Artículo 10. Formalización de determinados actos y cont"
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-10",
+      "Artículo 10. El Cuartel General."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title4",
+      "art-18",
+      "Artículo 18. El Cuartel General."
     ]
   ],
   "notificar": [
@@ -25881,6 +25911,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "noventa": [
@@ -27929,6 +27965,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "notificadas": [
@@ -28663,6 +28705,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-48",
       "Artículo 48. Deberes de información e identificación."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-3",
+      "Artículo 3. Vigilancia de la cultura justa en la notifi"
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title3",
+      "art-9",
+      "Artículo 9. Oposición al traslado."
     ]
   ],
   "normalizada": [
@@ -31791,6 +31851,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Expedientes de regulación temporal de emple"
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nominativamente": [
@@ -34269,6 +34341,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Actividades del Instituto Nacional de Estad"
+    ],
+    [
+      "BOE-A-2020-7277",
+      "title1",
+      "art-3",
+      "Artículo 3. Listado de especies alóctonas potencialment"
     ]
   ],
   "normativos": [
@@ -40403,6 +40481,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-45",
       "Artículo 45. Notificaciones."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "normalizadas": [
@@ -40839,6 +40923,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-20",
       "Artículo 20. Tramitación de los procedimientos afectado"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-31",
+      "Artículo 31. Modificación de la resolución de concesión"
     ]
   ],
   "notoriamente": [
@@ -41465,6 +41555,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-17",
       "Artículo 17. Convergencia."
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-9",
+      "Artículo 9. Convocatorias y sesiones."
     ]
   ],
   "notificados": [
@@ -42543,6 +42639,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Establecimientos que no requieren autorizac"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "norte": [
@@ -43803,6 +43905,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-23",
       "Artículo 23. Confidencialidad de las comunicaciones ent"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-12",
+      "Artículo 12. Condiciones generales."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title6",
+      "art-23",
+      "Artículo 23. Impedimentos."
     ]
   ],
   "nominativo": [
@@ -45985,6 +46105,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
     ]
   ],
   "noticias": [
@@ -47227,6 +47353,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de suplencias."
     ]
   ],
   "nombrarlos": [
@@ -47813,6 +47945,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-15",
       "Artículo 15. Criterios para el establecimiento del núme"
+    ],
+    [
+      "BOE-A-2020-13021",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-877-2011-de-2",
+      "Artículo primero. Modificación del Real Decreto 877/201"
     ]
   ],
   "nomenclator": [
@@ -48243,6 +48381,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-8",
       "Artículo 8. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-38",
+      "Artículo 38. Incautación de garantías mediante valores "
     ]
   ],
   "notificarla": [
@@ -48341,6 +48485,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-14",
       "Artículo 14. Cuestiones generales."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-46",
+      "Artículo 46. Resolución y pago de las ayudas."
     ]
   ],
   "nocivos": [
@@ -48763,6 +48913,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-39",
       "Artículo 39. Extinción de la autorización o revocación "
+    ],
+    [
+      "BOE-A-2020-7277",
+      "title1",
+      "art-3",
+      "Artículo 3. Listado de especies alóctonas potencialment"
     ]
   ],
   "notifica": [
@@ -48921,6 +49077,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-20",
       "Artículo 20. Expedición de certificados fitosanitarios."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title5",
+      "art-24",
+      "Artículo 24. Registro electrónico del régimen económico"
     ]
   ],
   "notificante": [
@@ -49211,6 +49373,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-33",
       "Artículo 33. Obligación de información de los organismo"
+    ],
+    [
+      "BOE-A-2020-6233",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6233",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridad notificante."
     ]
   ],
   "noalcanzara": [
@@ -49557,6 +49731,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. Formalización en escritura pública."
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-6",
+      "Artículo 6. Concesión y efectos de la moratoria."
     ]
   ],
   "notoriedad": [
@@ -50129,6 +50315,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-34",
       "Artículo 34. Régimen de Seguridad social."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de financiación."
     ]
   ],
   "notifico": [
@@ -50441,6 +50633,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-134",
       "Artículo 134. Denuncia del hecho en el caso de valores "
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title5",
+      "art-18",
+      "Artículo 18. Expedición de certificados de inscripción "
     ]
   ],
   "notar": [
@@ -50807,6 +51005,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-37",
       "Artículo 37. Medidas cautelares respecto de la expedici"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title7",
+      "art-22",
+      "Artículo 22. Envasado y etiquetado."
     ]
   ],
   "nociva": [
@@ -52821,6 +53025,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "normalizadamente": [
@@ -52903,6 +53113,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-12",
       "Artículo 12. Información sobre incidentes."
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-3",
+      "Artículo 3. Vigilancia de la cultura justa en la notifi"
+    ],
+    [
+      "BOE-A-2020-6233",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de información de las autoridade"
     ]
   ],
   "noah": [
@@ -53603,6 +53825,22 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ]
+  ],
+  "noras": [
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-ter",
+      "Artículo 5 ter. Métodos de producción tradicionales."
+    ]
+  ],
+  "normalizaran": [
+    [
+      "BOE-A-2020-5190",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión de la Organización por Procesos de "
     ]
   ]
 };

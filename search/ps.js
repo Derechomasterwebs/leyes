@@ -439,6 +439,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-9",
       "Artículo 9. Estupefacientes y psicótropos."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-4",
+      "Artículo 4. Delitos de terrorismo y delitos graves."
     ]
   ],
   "psicologicos": [
@@ -965,6 +971,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Normal funcionamiento de los servicios de i"
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios generales de los planes de estudi"
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido y ámbitos formativos de los módul"
     ]
   ],
   "psiquiatricos": [
@@ -2101,6 +2119,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-16",
       "Artículo 16. Evaluación de riesgos y planificación de l"
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title3",
+      "art-16",
+      "Artículo 16. Exploraciones médico-forenses y de los equ"
     ]
   ],
   "psiquicas": [
@@ -2247,6 +2271,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-36",
       "Artículo 36. Sujetos perjudicados."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "psiquicos": [
@@ -2881,6 +2911,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-8",
       "Artículo 8. Disminución de la aptitud física y uso de s"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "psicofisicas": [
@@ -3483,6 +3519,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-8",
       "Artículo 8. Resultado de los reconocimientos médicos de"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "psiquiatrico": [
@@ -5057,6 +5099,26 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-11",
       "Artículo 11. Faltas muy graves."
+    ]
+  ],
+  "pseudonimo": [
+    [
+      "BOE-A-2020-14046",
+      "title2",
+      "art-6",
+      "Artículo 6. Identidad y atributos de los titulares de c"
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección de los datos personales."
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones."
     ]
   ]
 };

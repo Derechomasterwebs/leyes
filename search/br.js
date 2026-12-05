@@ -1029,6 +1029,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-13",
       "Artículo 13. Comunicación al Ministerio de Agricultura,"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-11",
+      "Artículo 11. Línea extraordinaria de financiación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-12",
+      "Artículo 12. Beneficiarios."
     ]
   ],
   "brazos": [
@@ -1073,6 +1091,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
     ]
   ],
   "brecha": [
@@ -2335,6 +2359,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-29",
       "Artículo 29. Plan de choque de ahorro y gestión energét"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
     ]
   ],
   "bruselas": [
@@ -3451,6 +3481,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-30",
       "Artículo 30. Enseñanza de formación."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-10",
+      "Artículo 10. Censor."
     ]
   ],
   "brigadas": [
@@ -4641,6 +4677,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-13",
       "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2020-13026",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación y objetivos del Observatorio «Muje"
+    ],
+    [
+      "BOE-A-2020-13026",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "brinden": [
@@ -5587,6 +5635,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-82-2015-de-13",
       "Artículo segundo. Modificación del Real Decreto 82/2015"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-12",
+      "Artículo 12. Uso de leche cruda procedente de rebaños q"
     ]
   ],
   "brucella": [

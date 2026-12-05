@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2020-13026 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2020-13026"] = {
+  "idBoe": "BOE-A-2020-13026",
+  "titulo": "Real Decreto 938/2020, de 27 de octubre, por el que se regula el Observatorio \"Mujeres, Ciencia e Innovación\".",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20201027",
+  "fechaPublicacion": "20201028",
+  "fechaVigencia": "20201029",
+  "fechaActualizacionBoe": "20251220T114229Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2020/10/27/938",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-13026/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Creación y objetivos del Observatorio «Mujeres, Ciencia e Innovación».",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-13026/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Naturaleza y adscripción.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-13026/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Composición.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-13026/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Funcionamiento y régimen jurídico.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-13026/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Funciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-13026/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

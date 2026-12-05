@@ -177,6 +177,18 @@ window.BOE_SEARCH_SHARDS["ea"] = {
       "title7",
       "art-60",
       "Artículo 60. Competencias en la aplicación del Reglamen"
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de notificación de sucesos de la av"
+    ],
+    [
+      "BOE-A-2020-4961",
+      "title3",
+      "art-15",
+      "Artículo 15. Cambios en la prestación del servicio, el "
     ]
   ]
 };

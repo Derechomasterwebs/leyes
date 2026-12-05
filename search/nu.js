@@ -9485,6 +9485,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-5",
       "Artículo 5. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "nuclear": [
@@ -11723,6 +11729,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-5",
       "Artículo 5. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "nucleo": [
@@ -12379,6 +12397,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "numerados": [
@@ -13599,6 +13623,48 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-3",
       "Artículo 3. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-3",
+      "Artículo 3. Establecimientos que producen alimentos con"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento para la concesión de adaptaci"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-14",
+      "Artículo 14. Carne pendiente del resultado de los análi"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-15",
+      "Artículo 15. Reducción de la frecuencia de muestreos mi"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-16",
+      "Artículo 16. Transporte de carne de ungulados doméstico"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-20",
+      "Artículo 20. Suministro directo de productos primarios."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title5",
+      "art-32",
+      "Artículo 32. Régimen sancionador."
     ]
   ],
   "numerador": [
@@ -14581,6 +14647,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Tratamiento integral de la seguridad."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "nucleares": [
@@ -15853,6 +15925,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "articulo-cuarto-modificacion-de-la-ley-41-1999-de-12-de-novi",
       "Artículo cuarto. Modificación de la Ley 41/1999, de 12 "
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "nutren": [
@@ -16533,6 +16611,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-13",
       "Artículo 13. Ordenación de las tramitaciones en nudos s"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
     ]
   ],
   "numeral": [
@@ -17671,6 +17755,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "nutrirse": [
@@ -18213,6 +18303,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-20",
       "Artículo 20. Expedición de certificados fitosanitarios."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-22",
+      "Artículo 22. Entrega de piezas de caza por los cazadore"
     ]
   ],
   "numerado": [
@@ -18317,6 +18413,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-199",
       "Artículo 199."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-22",
+      "Artículo 22. Entrega de piezas de caza por los cazadore"
     ]
   ],
   "numeraran": [
@@ -18403,6 +18505,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-17",
       "Artículo 17. Contenido del escrito de oposición."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "nuestros": [
@@ -18443,6 +18551,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones ante el tráfico no permitido qu"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "nucleoelectrica": [
@@ -19061,6 +19175,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-2",
       "Art. 2. Horchatas de chufa."
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title3",
+      "art-5",
+      "Artículo 5. Alimentación y agua potable."
     ]
   ],
   "nucleicos": [

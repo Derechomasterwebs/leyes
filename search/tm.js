@@ -51,6 +51,12 @@ window.BOE_SEARCH_SHARDS["tm"] = {
       "title1",
       "art-3",
       "Artículo 3. Servicios de acogida a víctimas de violenci"
+    ],
+    [
+      "BOE-A-2020-15870",
+      "title1",
+      "art-9",
+      "Artículo segundo. Modificación de la Orden TMA/378/2020"
     ]
   ],
   "tmn": [

@@ -10391,6 +10391,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-17",
       "Artículo 17. Creación del Fondo de recapitalización de "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
     ]
   ],
   "documento": [
@@ -13435,6 +13441,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-21",
       "Artículo 21. Planificación de la actividad."
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido y ámbitos formativos de los módul"
+    ],
+    [
+      "BOE-A-2020-8683",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1460-2009-de-",
+      "Artículo segundo. Modificación del Real Decreto 1460/20"
     ]
   ],
   "dotaran": [
@@ -14309,6 +14327,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de selección."
+    ],
+    [
+      "BOE-A-2020-12360",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "dominar": [
@@ -20035,6 +20059,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-41-2003-de-18-de-novi",
       "Artículo quinto. Modificación de la Ley 41/2003, de 18 "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-34",
+      "Artículo 34. Criterios de graduación de los posibles in"
     ]
   ],
   "documentara": [
@@ -20397,6 +20427,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-41",
       "Artículo 41. Posición del delegado de protección de dat"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "domingos": [
@@ -22631,6 +22667,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-16",
       "Artículo 16. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "dolor": [
@@ -23265,6 +23307,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-18",
+      "Artículo 18. Consumo doméstico privado de ungulados dom"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "doctrina": [
@@ -23711,6 +23765,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-15",
       "Artículo 15. Modificación de la Ley 29/1998, de 13 de j"
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-4",
+      "Artículo 4. El Jefe de Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-5",
+      "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-7",
+      "Artículo 7. Las organizaciones operativas y sus comanda"
     ]
   ],
   "documentales": [
@@ -24577,6 +24649,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones generales y responsabilidades "
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title3",
+      "art-6",
+      "Artículo 6. Autorización de apertura e inscripción regi"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimientos de tramitación de las autori"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title3",
+      "art-10",
+      "Artículo 10. Plazos de validez, renovación, modificació"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title4",
+      "art-12",
+      "Artículo 12. Declaración responsable para la apertura e"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title4",
+      "art-14",
+      "Artículo 14. Cambios de entidades."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title4",
+      "art-15",
+      "Artículo 15. Declaración responsable para la comerciali"
     ]
   ],
   "doblaje": [
@@ -24887,6 +24995,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-13",
       "Artículo 13. Criterio y directrices sobre el análisis y"
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la comisión negociadora."
     ]
   ],
   "documentar": [
@@ -26228,6 +26342,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
     ],
     [
       "BOE-A-2021-1192",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-14046",
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
@@ -27891,6 +28011,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "dominadas": [
@@ -29073,6 +29199,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-47",
       "Artículo 47. Transferencias directas de datos personale"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title5",
+      "art-31",
+      "Artículo 31. Controles oficiales."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-8",
+      "Artículo 8. Responsables del estudio."
     ]
   ],
   "dotar": [
@@ -29831,6 +29969,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9. Financiación y costes indirectos imputables"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title2",
+      "art-9",
+      "Artículo 9. Financiación y costes indirectos imputables"
     ]
   ],
   "documentado": [
@@ -30223,6 +30367,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-7",
       "Artículo 7. Conservación y acceso a las grabaciones del"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-17",
+      "Artículo 17. Comunicación."
     ]
   ],
   "documentada": [
@@ -30567,6 +30717,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones de realización de los controle"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "dolosa": [
@@ -33389,6 +33545,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
       "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "doctrinal": [
@@ -34085,6 +34247,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9. Financiación y costes indirectos imputables"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title2",
+      "art-9",
+      "Artículo 9. Financiación y costes indirectos imputables"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos obligados."
     ]
   ],
   "dora": [
@@ -37139,6 +37313,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-17",
       "Artículo 17. Principios generales para la valoración de"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-16",
+      "Artículo 16. Transporte de carne de ungulados doméstico"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-17",
+      "Artículo 17. Procedimiento."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de supervisión y sanción."
     ]
   ],
   "dolosas": [
@@ -38447,6 +38639,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2020-7277",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "donantes": [
@@ -38581,6 +38779,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "dote": [
@@ -40315,6 +40519,90 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-11",
       "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-5",
+      "Artículo 5. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-7",
+      "Artículo 7. Reparto de la ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-8",
+      "Artículo 8. Resolución."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-14",
+      "Artículo 14. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-15",
+      "Artículo 15. Beneficiarios de la ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-17",
+      "Artículo 17. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-19",
+      "Artículo 19. Resolución."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-25",
+      "Artículo 25. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-26",
+      "Artículo 26. Beneficiarios."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-27",
+      "Artículo 27. Requisitos de admisibilidad."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title5",
+      "art-37",
+      "Artículo 37. Restricciones para vinos con DOP."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title5",
+      "art-39",
+      "Artículo 39. Flexibilidad presupuestaria entre medidas."
     ]
   ],
   "doctorales": [
@@ -40617,6 +40905,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-59",
       "Artículo 59. Recurso especial en materia de contratació"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-12",
+      "Artículo 12. Condiciones generales."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "domicliaria": [
@@ -41155,6 +41455,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-6",
       "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "dormitorios": [
@@ -41175,6 +41481,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-54",
       "Artículo 54. Vigilancia del centro y control de accesos"
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title3",
+      "art-6",
+      "Artículo 6. Alojamiento a bordo de los buques pesqueros"
     ]
   ],
   "donada": [
@@ -42495,6 +42807,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8",
       "Artículo 8. Creación del organismo público ANECA."
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios generales de los planes de estudi"
     ]
   ],
   "dorados": [
@@ -42787,6 +43105,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-10",
       "Artículo 10. Mecanismos de información a la Comisión Eu"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "dones": [

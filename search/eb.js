@@ -517,6 +517,12 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title5",
       "art-20",
       "Artículo 20. Solicitud de la moratoria."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud de la moratoria."
     ]
   ],
   "ebola": [

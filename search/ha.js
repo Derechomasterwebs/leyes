@@ -12827,6 +12827,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos en medicina nuclear."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title6",
+      "art-17",
+      "Artículo 17. Inspección de vertederos."
     ]
   ],
   "halle": [
@@ -16521,6 +16527,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos para la colegiación."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-14370",
+      "title1",
+      "art-4",
+      "Artículo 4. Ejecución de los fondos."
+    ],
+    [
+      "BOE-A-2020-13971",
+      "title2",
+      "art-5",
+      "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "halla": [
@@ -18663,6 +18693,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-11",
+      "Artículo 11. Entidad supervisora de la subasta."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-33",
+      "Artículo 33. Pago de la ayuda a los beneficiarios."
     ]
   ],
   "habilitante": [
@@ -30185,6 +30227,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-178",
       "Artículo 178."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title6",
+      "art-20",
+      "Artículo 20. Autorizaciones excepcionales de productos "
     ]
   ],
   "haberla": [
@@ -30403,6 +30451,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-31",
       "Artículo 31. Línea directa de ayuda a personas físicas "
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "habil": [
@@ -31805,6 +31859,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-17",
       "Artículo 17. Presentación y formalización de solicitude"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación y formalización de solicitude"
     ]
   ],
   "hacersele": [
@@ -32873,6 +32933,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-3",
+      "Artículo 3. Características de los estudios observacion"
     ]
   ],
   "habiendo": [
@@ -42415,6 +42481,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-65",
       "Artículo 65. Formación especializada."
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de notificación de sucesos de la av"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-6",
+      "Artículo 6. Garantías de transparencia e información."
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title4",
+      "art-12",
+      "Artículo 12. Ejercicio de la actividad."
     ]
   ],
   "habido": [
@@ -44739,6 +44823,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title1",
+      "art-3",
+      "Artículo 3. Otorgamiento del régimen económico de energ"
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho de repatriación."
     ]
   ],
   "hallan": [
@@ -46563,6 +46659,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-9",
       "Artículo 9. Cantidad de agua de consumo suministrada."
+    ],
+    [
+      "BOE-A-2020-14370",
+      "title1",
+      "art-1",
+      "Artículo 1. Actualización de los criterios de distribuc"
     ]
   ],
   "hallada": [
@@ -46929,6 +47031,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-5",
+      "Artículo 5. Datos del Registro de Nombres de Pasajeros "
     ]
   ],
   "hallaran": [
@@ -48053,6 +48161,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-35",
       "Artículo 35. Fuentes de información en farmacovigilanci"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-3",
+      "Artículo 3. Características de los estudios observacion"
     ]
   ],
   "habeas": [
@@ -49099,6 +49213,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-130",
       "Artículo 130. Forma de la solicitud."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "hallar": [
@@ -50313,6 +50433,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones de la ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-23",
+      "Artículo 23. Liberación de garantías."
     ]
   ],
   "habitacional": [
@@ -52055,6 +52187,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-46",
       "Artículo 46. Condiciones fiscales de las Entidades Loca"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-33",
+      "Artículo 33. Incumplimientos, reintegros y sanciones."
     ]
   ],
   "haria": [
@@ -52717,6 +52855,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de Inteligencia Artificia"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-28",
+      "Artículo 28. La Comisión de Evaluación."
     ]
   ],
   "hazardous": [

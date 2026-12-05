@@ -2833,6 +2833,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-8-8",
       "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "media": [
@@ -4253,6 +4259,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-30",
+      "Artículo 30. Requisitos para los establecimientos de co"
     ]
   ],
   "medio": [
@@ -7267,6 +7279,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-16",
       "Artículo 16. Notificación previa de desechos de buques."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "medidas": [
@@ -21183,6 +21201,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-17",
       "Artículo 17. Creación del Fondo de recapitalización de "
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-7",
+      "Artículo 7. Producto a subastar y variable de oferta."
     ]
   ],
   "mecanismos": [
@@ -34601,6 +34625,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-51",
       "Artículo 51. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title2",
+      "art-9",
+      "Artículo 9. Tramitación preferente."
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title2",
+      "art-12",
+      "Artículo 12. Agilización de la tramitación del acuerdo "
     ]
   ],
   "mejorara": [
@@ -41033,6 +41069,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "merezcan": [
@@ -42539,6 +42587,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title12",
       "art-63",
       "Artículo 63. Relaciones con otros colegiados y colegiad"
+    ],
+    [
+      "BOE-A-2020-14370",
+      "title1",
+      "art-1",
+      "Artículo 1. Actualización de los criterios de distribuc"
     ]
   ],
   "mensuales": [
@@ -50653,6 +50707,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-16",
       "Artículo 16. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Materiales de las superficies en contac"
     ]
   ],
   "mediara": [
@@ -51159,6 +51225,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "medicion": [
@@ -52593,6 +52665,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-20",
       "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "medicos": [
@@ -55041,6 +55125,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "metropolitanas": [
@@ -56661,6 +56751,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-17",
       "Artículo 17. Entrega de los desechos de buques."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-33",
+      "Artículo 33. Pago de la ayuda a los beneficiarios."
     ]
   ],
   "meteorologia": [
@@ -56897,6 +56999,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-15",
       "Artículo 15. Regulación de usos que puedan dar lugar a "
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
     ]
   ],
   "medido": [
@@ -57157,6 +57271,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-11",
       "Artículo 11. Líneas de fondeo."
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-33",
+      "Artículo 33. Pago de la ayuda a los beneficiarios."
     ]
   ],
   "metodologias": [
@@ -60335,6 +60461,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-16",
       "Artículo 16. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "menoscabar": [
@@ -62071,6 +62209,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Vocalías."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-43",
+      "Artículo 43. Órganos competentes para instruir y resolv"
     ]
   ],
   "mediadores": [
@@ -64943,6 +65093,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "mecanica": [
@@ -65557,6 +65713,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-27",
+      "Artículo 27. Requisitos de admisibilidad."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-28",
+      "Artículo 28. Parámetros para el cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitudes de ayuda."
     ]
   ],
   "metalico": [
@@ -66321,6 +66507,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-30",
+      "Artículo 30. Pasadores."
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "menciona": [
@@ -67737,6 +67935,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-25",
       "Artículo 25. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-7",
+      "Artículo 7. Residuos que podrán admitirse en las distin"
     ]
   ],
   "mentalmente": [
@@ -67969,6 +68173,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-11",
       "Artículo 11. Académicos Supernumerarios."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
     ]
   ],
   "mecenazgo": [
@@ -69117,6 +69327,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales de los traslados."
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title2",
+      "art-6",
+      "Artículo 6. Documento de identificación."
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title3",
+      "art-9",
+      "Artículo 9. Oposición al traslado."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "medicinales": [
@@ -69873,6 +70107,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "menguadas": [
@@ -70375,6 +70615,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-21",
+      "Artículo 21. Publicidad."
     ]
   ],
   "mediare": [
@@ -70787,6 +71033,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-11",
       "Artículo 11. Académicos Supernumerarios."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-6",
+      "Artículo 6. Capítulo."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-7",
+      "Artículo 7. Asamblea Permanente."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-30",
+      "Artículo 30. Pasadores."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2020-8680",
+      "title1",
+      "articulo-unico-creacion-de-la-medalla-conmemorativa-de-la-op",
+      "Artículo único. Creación de la medalla conmemorativa de"
     ]
   ],
   "merecer": [
@@ -71994,6 +72270,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
     ],
     [
       "BOE-A-2021-10823",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2020-8297",
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
@@ -75295,6 +75577,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-16",
       "Artículo 16. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title3",
+      "art-11",
+      "Artículo 11. Aspectos de un estudio observacional con m"
     ]
   ],
   "medicas": [
@@ -76035,6 +76323,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-27",
       "Artículo 27. Asignación de recursos."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-5",
+      "Artículo 5. Consentimiento informado y protección de lo"
     ]
   ],
   "megavatios": [
@@ -78209,6 +78503,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-6",
+      "Artículo 6. Residuos y tratamientos no admisibles en un"
     ]
   ],
   "metalurgicos": [
@@ -79063,6 +79375,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-15",
       "Artículo 15. Externalización de funciones."
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho de repatriación."
     ]
   ],
   "menaje": [
@@ -79187,6 +79505,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-16",
       "Artículo 16. Expedición del parte de alta médica para e"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de evaluación de las solicitudes"
     ]
   ],
   "medidos": [
@@ -79563,6 +79887,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-13",
       "Artículo 13. Aspectos relacionados con la reintroducció"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "mentol": [
@@ -80141,6 +80471,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-11",
+      "Artículo 11. Justificación del destino del alcohol obte"
     ]
   ],
   "mejorarla": [
@@ -80615,6 +80957,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-79",
       "Artículo 79. Contenido de la prestación."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "menstrual": [
@@ -82213,6 +82561,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "merluza": [
@@ -82587,6 +82941,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-17",
       "Artículo 17. Competencias."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title3",
+      "art-4",
+      "Artículo 4. Acceso facilitado a los recursos fitogenéti"
     ]
   ],
   "mezcladas": [
@@ -83441,6 +83801,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos específicos para las carnes fres"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-25",
+      "Artículo 25. Requisitos de información alimentaria y de"
     ]
   ],
   "metanfetaminas": [
@@ -83697,6 +84063,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-30",
+      "Artículo 30. Requisitos para los establecimientos de co"
     ]
   ],
   "mediodia": [
@@ -83941,6 +84313,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-9",
       "Artículo 9. Recogida o eliminación de piensos medicamen"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "metabolica": [
@@ -84299,6 +84677,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Plan MECUIDA."
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title1",
+      "art-2",
+      "Artículo 2. Tramitación preferente de determinados proc"
     ]
   ],
   "mediterraneas": [
@@ -85873,6 +86257,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-94",
       "Artículo 94. Candidaturas."
+    ],
+    [
+      "BOE-A-2020-6925",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos para obtener la distinción de mi"
     ]
   ],
   "mecanograficamente": [
@@ -85963,6 +86353,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title13",
       "art-86",
       "Artículo 86. Funcionarios y miembros honorarios."
+    ],
+    [
+      "BOE-A-2020-6925",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para obtener la distinción de fu"
     ]
   ],
   "meteorizarse": [
@@ -86437,6 +86833,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-16",
       "Artículo 16. Inversiones elegibles."
+    ]
+  ],
+  "melocotones": [
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-ter",
+      "Artículo 5 ter. Métodos de producción tradicionales."
+    ]
+  ],
+  "medula": [
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-26",
+      "Artículo 26. Manipulación del material especificado de "
+    ]
+  ],
+  "mecha": [
+    [
+      "BOE-A-2020-7044",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

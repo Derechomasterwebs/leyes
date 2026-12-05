@@ -112,5 +112,13 @@ window.BOE_SEARCH_SHARDS["mh"] = {
       "art-3",
       "Art. 3. Definiciones."
     ]
+  ],
+  "mhl": [
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
   ]
 };

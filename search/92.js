@@ -97,6 +97,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title5",
       "art-15",
       "Artículo 15. Autorización para el otorgamiento de avale"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title1",
+      "art-1",
+      "Artículo 1. Aprobación de una Línea para la cobertura p"
     ]
   ],
   "923m": [
@@ -153,6 +159,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title3",
       "art-31",
       "Artículo 31. Línea directa de ayuda a personas físicas "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
     ]
   ],
   "923p": [

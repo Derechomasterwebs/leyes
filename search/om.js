@@ -2057,6 +2057,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-3",
       "Artículo 3. Fomento de la contratación a plazo mediante"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidad administradora de la subasta."
+    ],
+    [
+      "BOE-A-2020-13021",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-877-2011-de-2",
+      "Artículo primero. Modificación del Real Decreto 877/201"
     ]
   ],
   "omitidos": [
@@ -2885,6 +2897,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-25",
       "Artículo 25. Informe anual sobre transformación digital"
+    ],
+    [
+      "BOE-A-2020-13021",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-877-2011-de-2",
+      "Artículo primero. Modificación del Real Decreto 877/201"
     ]
   ],
   "omita": [
@@ -3039,6 +3057,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title6",
+      "art-23",
+      "Artículo 23. Impedimentos."
     ]
   ],
   "omitirse": [
@@ -3597,6 +3621,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-3",
       "Artículo 3. Fomento de la contratación a plazo mediante"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidad administradora de la subasta."
     ]
   ]
 };

@@ -105,6 +105,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-8683",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1460-2009-de-",
+      "Artículo segundo. Modificación del Real Decreto 1460/20"
     ]
   ],
   "fcr": [
@@ -395,6 +401,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title6",
       "art-69",
       "Artículo 69. Amortización acelerada de determinados veh"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "fchv": [
@@ -403,6 +415,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title6",
       "art-69",
       "Artículo 69. Amortización acelerada de determinados veh"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "fcc": [
@@ -419,6 +437,14 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title1",
       "art-20",
       "Artículo 20. Tasa por prestación de servicios y realiza"
+    ]
+  ],
+  "fco": [
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cuantía de las ayudas."
     ]
   ]
 };

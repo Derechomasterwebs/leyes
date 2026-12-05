@@ -283,6 +283,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title3",
+      "art-6",
+      "Artículo 6. Alojamiento a bordo de los buques pesqueros"
     ]
   ],
   "ilicitas": [
@@ -1313,6 +1325,54 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos para obtener la condición de de"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de de"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-4",
+      "Artículo 4. Delitos de terrorismo y delitos graves."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-12",
+      "Artículo 12. Beneficiarios."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-26",
+      "Artículo 26. Formalización y presentación de solicitude"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-29",
+      "Artículo 29. Instrucción del procedimiento y resolución"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-30",
+      "Artículo 30. Pago."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-40",
+      "Artículo 40. Beneficiarios."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Formalización y presentación de solicitudes"
     ]
   ],
   "ilegibilidad": [
@@ -1827,6 +1887,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title12",
       "art-60",
       "Artículo 60. De la publicidad."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "ilicito": [
@@ -2393,6 +2459,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-24",
       "Artículo 24. Entrada y registro en despachos profesiona"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-4",
+      "Artículo 4. Delitos de terrorismo y delitos graves."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "ilegalidad": [
@@ -3123,6 +3201,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "ilustrisima": [
@@ -4503,6 +4587,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "articulo-duodecimo-modificacion-de-ley-45-1999-de-29-de-novi",
       "Artículo duodécimo. Modificación de Ley 45/1999, de 29 "
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-4",
+      "Artículo 4. Delitos de terrorismo y delitos graves."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-4",
+      "Artículo 4. Instrumentos para la promoción al cambio a "
     ]
   ],
   "ilegitimamente": [
@@ -5601,6 +5697,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title32",
       "art-733",
       "Artículo 733."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-6",
+      "Artículo 6. Capítulo."
     ]
   ],
   "ilustrar": [

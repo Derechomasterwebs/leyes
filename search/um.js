@@ -1849,6 +1849,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title10",
       "art-84",
       "Artículo 84. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title4",
+      "art-21",
+      "Artículo 21. La Unidad Militar de Emergencias."
     ]
   ],
   "umbria": [

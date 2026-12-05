@@ -151,6 +151,18 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho Imponible."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-32",
+      "Artículo 32. Justificación, seguimiento y control de la"
     ]
   ]
 };

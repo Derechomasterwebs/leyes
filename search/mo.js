@@ -8949,6 +8949,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-17",
       "Artículo 17. Creación del Fondo de recapitalización de "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
     ]
   ],
   "modificara": [
@@ -10719,6 +10725,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-concesion-por-las-delegaciones-de-economia-y-",
       "Artículo único. Concesión por las Delegaciones de Econo"
+    ],
+    [
+      "BOE-A-2020-7277",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro de especies sometidas a evaluación"
     ]
   ],
   "motivo": [
@@ -19527,6 +19539,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "mortalidad": [
@@ -20257,6 +20275,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones del investigador."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de las instalaciones acogidas "
     ]
   ],
   "modulos": [
@@ -30407,6 +30437,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-129-bis",
       "Artículo 129 bis."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de las entidades avalistas."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-30",
+      "Artículo 30. Requisitos de las entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3",
+      "Artículo 3. Moratoria de préstamos hipotecarios otorgad"
     ]
   ],
   "motivaran": [
@@ -32121,6 +32169,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-12",
       "Artículo 12. Juntas Generales ordinarias y extraordinar"
+    ],
+    [
+      "BOE-A-2020-7277",
+      "title1",
+      "art-3",
+      "Artículo 3. Listado de especies alóctonas potencialment"
     ]
   ],
   "moderar": [
@@ -32423,6 +32477,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones de la Presidencia del Patronato."
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-7",
+      "Artículo 7. Presidencia de la Comisión."
     ]
   ],
   "motivar": [
@@ -40391,6 +40451,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-4",
+      "Artículo 4. El Jefe de Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-5",
+      "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
     ]
   ],
   "movimiento": [
@@ -43597,6 +43669,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-12",
       "Artículo 12. Condiciones especiales."
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title3",
+      "art-9",
+      "Artículo 9. Oposición al traslado."
     ]
   ],
   "motivara": [
@@ -46371,6 +46449,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-45",
       "Artículo 45. Procedimiento de suspensión y revocación a"
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title3",
+      "art-9",
+      "Artículo 9. Oposición al traslado."
     ]
   ],
   "monte": [
@@ -47277,6 +47361,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title3",
+      "art-7",
+      "Artículo 7. Disposiciones mínimas de seguridad y salud "
     ]
   ],
   "montada": [
@@ -47303,6 +47405,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title18",
       "art-89",
       "Artículo 89. Vehículos excluidos."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-30",
+      "Artículo 30. Pasadores."
     ]
   ],
   "monumentos": [
@@ -48291,6 +48399,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title3",
+      "art-6",
+      "Artículo 6. Alojamiento a bordo de los buques pesqueros"
     ]
   ],
   "mortis": [
@@ -49299,6 +49431,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-19",
       "Artículo 19. Normas de circulación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Distribución del presupuesto total de las a"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "modificase": [
@@ -49951,6 +50107,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-18",
       "Artículo 18. Transporte marítimo."
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-5",
+      "Artículo 5. Diseño general de los planes de estudios."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title4",
+      "art-19",
+      "Artículo 19. La Fuerza."
     ]
   ],
   "mostrado": [
@@ -51509,6 +51677,54 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Duración total de las moratorias y suspensi"
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title1",
+      "art-2",
+      "Artículo 2. Tramitación preferente de determinados proc"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3",
+      "Artículo 3. Moratoria de préstamos hipotecarios otorgad"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito objetivo de aplicación de la morator"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud de la moratoria."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-6",
+      "Artículo 6. Concesión y efectos de la moratoria."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-7",
+      "Artículo 7. Moratoria en el supuesto de arrendamiento d"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-8",
+      "Artículo 8. Consecuencias de la aplicación indebida por"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de supervisión y sanción."
     ]
   ],
   "modulo": [
@@ -52883,6 +53099,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos para obtener la condición de de"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-21",
+      "Artículo 21. Evisceración de piezas de caza silvestre."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-10",
+      "Artículo 10. Momentos de la transmisión de datos."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-16",
+      "Artículo 16. Intercambio de información entre Estados m"
     ]
   ],
   "modernizar": [
@@ -53127,6 +53379,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Duración total de las moratorias y suspensi"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3",
+      "Artículo 3. Moratoria de préstamos hipotecarios otorgad"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud de la moratoria."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de supervisión y sanción."
     ]
   ],
   "mobiliarias": [
@@ -53846,6 +54116,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2021-10823",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2020-8297",
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
@@ -55973,6 +56249,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos y obligaciones comunes."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-12",
+      "Artículo 12. Uso de leche cruda procedente de rebaños q"
     ]
   ],
   "monodosis": [
@@ -56143,6 +56425,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-44",
       "Artículo 44. Trato a las víctimas, testigos y colectivo"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-15",
+      "Artículo 15. Protección de los datos de carácter person"
     ]
   ],
   "montar": [
@@ -58087,6 +58375,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-10",
       "Artículo 10. Inspección ante mortem de aves de corral."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-20",
+      "Artículo 20. Suministro directo de productos primarios."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-29",
+      "Artículo 29. Comercialización de moluscos gasterópodos "
     ]
   ],
   "molido": [
@@ -58495,6 +58795,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "moridor": [
@@ -59709,6 +60015,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-4",
+      "Artículo 4. Notificación de sucesos en las actividades "
     ]
   ],
   "monomarentales": [
@@ -60169,6 +60481,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Compartimentos de la Línea y asignación ent"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-8",
+      "Artículo 8. Desarrollo del procedimiento de subasta."
     ]
   ],
   "motociclismo": [
@@ -60249,6 +60567,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-10",
       "Artículo 10. Inspección ante mortem de aves de corral."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-7",
+      "Artículo 7. Evisceración parcial de canales en los mata"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-23",
+      "Artículo 23. Comercialización de carne de ungulados dom"
     ]
   ],
   "moderada": [
@@ -60597,6 +60933,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
     ]
   ],
   "montado": [
@@ -60617,6 +60959,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-27",
+      "Artículo 27. Escudo."
     ]
   ],
   "mota": [
@@ -62595,6 +62943,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-326-ter",
       "Artículo 326 ter. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mostrarles": [
@@ -62829,6 +63183,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-27",
       "Artículo 27. Modificación del Real Decreto 266/2021, de"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "molestos": [
@@ -62945,6 +63305,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "montarse": [
@@ -63017,6 +63383,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "mortero": [
@@ -63505,6 +63877,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-15",
       "Artículo 15. Extintores portátiles."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cuantía de las ayudas."
     ]
   ],
   "monederos": [
@@ -63521,6 +63899,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-5",
       "Artículo 5. Obligaciones relativas a la entrega y recog"
+    ]
+  ],
+  "molleja": [
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-7",
+      "Artículo 7. Evisceración parcial de canales en los mata"
+    ]
+  ],
+  "mostrarla": [
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
+    ]
+  ],
+  "monoliticos": [
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-7",
+      "Artículo 7. Residuos que podrán admitirse en las distin"
     ]
   ]
 };

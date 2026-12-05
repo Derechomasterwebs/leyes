@@ -2851,6 +2851,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title8",
       "art-10-7",
       "Artículo 10. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-segundo-aprobacion-de-las-instrucciones-tecnicas-co",
+      "Artículo segundo. Aprobación de las Instrucciones técni"
     ]
   ],
   "italianos": [
@@ -3157,6 +3169,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "items": [

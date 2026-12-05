@@ -9303,6 +9303,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-15",
       "Artículo 15. Constitución."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title5",
+      "art-19",
+      "Artículo 19. Funciones y régimen jurídico de la Comisió"
     ]
   ],
   "quejas": [
@@ -12671,6 +12677,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-18",
       "Artículo 18. Las Secciones."
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales de los traslados."
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title3",
+      "art-8",
+      "Artículo 8. Notificación previa de traslado."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quioscos": [
@@ -13625,6 +13649,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-50",
       "Artículo 50. Registro y cancelación de sanciones."
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-3",
+      "Artículo 3. Vigilancia de la cultura justa en la notifi"
     ]
   ],
   "quinto": [
@@ -14699,6 +14729,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-18",
       "Artículo 18. Planes empresariales de prevención y ecodi"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-9",
+      "Artículo 9. Costes del vertido de residuos."
     ]
   ],
   "quintos": [
@@ -15471,6 +15507,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-25",
       "Artículo 25. Fondos de la Academia."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitudes de ayuda."
     ]
   ],
   "quebrantos": [
@@ -17083,6 +17125,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-12",
       "Artículo 12. Diseño del producto, requisitos y condicio"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quimicos": [
@@ -17859,6 +17907,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-9",
       "Artículo 9. Garantía de la coordinación interdepartamen"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "quesos": [
@@ -17909,6 +17969,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-72",
       "Artículo 72.Tipo impositivo aplicable temporalmente del"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-13",
+      "Artículo 13. Uso de leche cruda que supera los parámetr"
     ]
   ],
   "quinque": [
@@ -18033,6 +18099,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-18",
       "Artículo 18. Enseñanzas de bachillerato, enseñanzas pro"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quepa": [
@@ -18599,6 +18671,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Penalizaciones."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-39",
+      "Artículo 39. Características, compatibilidad y concurre"
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title2",
+      "art-4",
+      "Artículo 4. Derecho de repatriación."
     ]
   ],
   "quaterdecies": [
@@ -19221,6 +19305,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-30",
       "Artículo 30. Declaración de la persona investigada."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones de la ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitudes de ayuda."
     ]
   ],
   "quisiera": [
@@ -21023,6 +21119,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-3",
       "Artículo 3. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-27",
+      "Artículo 27. Requisitos de admisibilidad."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-28",
+      "Artículo 28. Parámetros para el cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-29",
+      "Artículo 29. Solicitudes de ayuda."
     ]
   ],
   "quimico": [
@@ -24347,6 +24467,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-objeto-y-ambito-de-aplicacion",
       "Artículo único. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-12",
+      "Artículo 12. Uso de leche cruda procedente de rebaños q"
     ]
   ],
   "quebranten": [
@@ -25283,6 +25409,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title3",
+      "art-7",
+      "Artículo 7. Disposiciones mínimas de seguridad y salud "
     ]
   ],
   "queridos": [
@@ -25585,6 +25723,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "quote": [
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-5",
+      "Artículo 5. Datos del Registro de Nombres de Pasajeros "
     ]
   ]
 };

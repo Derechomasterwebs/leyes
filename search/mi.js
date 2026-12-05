@@ -18693,6 +18693,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-24",
       "Artículo 24. Infracciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-21",
+      "Artículo 21. Evisceración de piezas de caza silvestre."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-24",
+      "Artículo 24. Comercialización de carne de reses lidiada"
     ]
   ],
   "ministerial": [
@@ -21697,6 +21715,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Asunción de fines, funciones y competencias"
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "minerales": [
@@ -22449,6 +22473,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "minas": [
@@ -25969,6 +26005,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-17",
       "Artículo 17. Creación del Fondo de recapitalización de "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
     ]
   ],
   "mitigacion": [
@@ -26631,6 +26673,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title10",
       "art-35",
       "Artículo 35. Baja o suspensión de exportadores, parcela"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de notificación de sucesos de la av"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-4",
+      "Artículo 4. Instrumentos para la promoción al cambio a "
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title3",
+      "art-6",
+      "Artículo 6. Alojamiento a bordo de los buques pesqueros"
     ]
   ],
   "minorara": [
@@ -27763,6 +27829,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrucción y trámites para la concesión de"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "minusvalia": [
@@ -33121,6 +33193,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-17",
       "Artículo 17. Creación del Fondo de recapitalización de "
+    ],
+    [
+      "BOE-A-2020-8680",
+      "title1",
+      "articulo-unico-creacion-de-la-medalla-conmemorativa-de-la-op",
+      "Artículo único. Creación de la medalla conmemorativa de"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-22",
+      "Artículo 22. Órganos competentes para instruir y resolv"
     ]
   ],
   "microempresas": [
@@ -34023,6 +34113,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-8",
       "Artículo 8. Gestión de incidentes de seguridad."
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de notificación de sucesos de la av"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title3",
+      "art-30",
+      "Artículo 30. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4961",
+      "title3",
+      "art-14",
+      "Artículo 14. Cambios en un sistema funcional."
     ]
   ],
   "minimamente": [
@@ -36513,6 +36627,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-8-8",
       "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title3",
+      "art-8",
+      "Artículo 8. Trazabilidad de placas y caracteres."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
     ]
   ],
   "mililitro": [
@@ -37619,6 +37745,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-20",
       "Artículo 20. Medios de achique."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-27",
+      "Artículo 27. Requisitos adicionales para la comercializ"
     ]
   ],
   "minimicen": [
@@ -37973,6 +38105,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-55",
       "Artículo 55. Control adecuado de las aguas en las zonas"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-15",
+      "Artículo 15. Reducción de la frecuencia de muestreos mi"
     ]
   ],
   "mitiguen": [
@@ -39647,6 +39785,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-19",
       "Artículo 19. Régimen jurídico aplicable."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de financiación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-39",
+      "Artículo 39. Características, compatibilidad y concurre"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "mibgas": [
@@ -40151,6 +40307,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-30",
+      "Artículo 30. Requisitos para los establecimientos de co"
     ]
   ],
   "migas": [
@@ -40675,6 +40837,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización de los transportistas."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-20",
+      "Artículo 20. Suministro directo de productos primarios."
     ]
   ],
   "microbios": [
@@ -41369,6 +41537,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-17",
       "Artículo 17. Creación del Fondo de recapitalización de "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
     ]
   ],
   "microcapsulas": [
@@ -42219,6 +42393,38 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-36",
       "Artículo 36. Consulta previa a la autoridad de protecci"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-5",
+      "Artículo 5. Consentimiento informado y protección de lo"
+    ]
+  ],
+  "mincotur": [
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-24",
+      "Artículo 24. Representación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-26",
+      "Artículo 26. Formalización y presentación de solicitude"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-29",
+      "Artículo 29. Instrucción del procedimiento y resolución"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-46",
+      "Artículo 46. Resolución y pago de las ayudas."
     ]
   ]
 };

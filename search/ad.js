@@ -3145,6 +3145,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-15",
       "Artículo 15. Devolución a iniciativa del perceptor."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-12",
+      "Artículo 12. Constitución de las garantías."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-19",
+      "Artículo 19. Constitución de las garantías en efectivo."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "administrativo": [
@@ -9425,6 +9443,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16346",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-12-2013-de-2-de-agos",
+      "Artículo primero. Modificación de la Ley 12/2013, de 2 "
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones y adaptaciones en pequeños mata"
     ]
   ],
   "adquisicion": [
@@ -33037,6 +33067,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-11",
       "Artículo 11. De las Direcciones Territoriales de Ceuta "
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración de los planes de estudios."
     ]
   ],
   "adecuacion": [
@@ -39455,6 +39491,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "adicion": [
@@ -40147,6 +40189,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title5",
+      "art-18",
+      "Artículo 18. Sello y certificación de los Traductores J"
     ]
   ],
   "adultos": [
@@ -49697,6 +49745,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "adoptandose": [
@@ -51155,6 +51209,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-14",
+      "Artículo 14. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "admitidos": [
@@ -54411,6 +54477,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cuantía de las ayudas."
     ]
   ],
   "adverso": [
@@ -57745,6 +57823,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-80",
       "Artículo 80. Sanciones y criterios de graduación."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title2",
+      "art-5",
+      "Artículo 5. Responsabilidades y obligaciones del titula"
     ]
   ],
   "adversos": [
@@ -58485,6 +58569,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-14",
+      "Artículo 14. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title3",
+      "art-30",
+      "Artículo 30. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-7277",
+      "title1",
+      "art-3",
+      "Artículo 3. Listado de especies alóctonas potencialment"
     ]
   ],
   "adelante": [
@@ -59521,6 +59623,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-13",
       "Artículo 13. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cuantía de las ayudas."
     ]
   ],
   "adjudicara": [
@@ -63269,6 +63377,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-47",
       "Artículo 47. Faltas disciplinarias muy graves."
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-8",
+      "Artículo 8. Cancillería."
     ]
   ],
   "admitidas": [
@@ -66203,6 +66323,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-32",
       "Artículo 32. Toma de captación."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-38",
+      "Artículo 38. Objeto y ámbito de aplicación."
     ]
   ],
   "adscribe": [
@@ -66829,6 +66961,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Adscripción."
+    ],
+    [
+      "BOE-A-2020-12360",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza."
     ]
   ],
   "adscribira": [
@@ -72151,6 +72289,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-9",
       "Artículo 9. Financiación y costes indirectos imputables"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title2",
+      "art-9",
+      "Artículo 9. Financiación y costes indirectos imputables"
     ]
   ],
   "adopta": [
@@ -74761,6 +74905,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-81",
       "Artículo 81. Actos de determinación inicial del subsidi"
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido y ámbitos formativos de los módul"
     ]
   ],
   "advirtiendole": [
@@ -75419,6 +75569,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-3",
       "Artículo 3. Fomento de la contratación a plazo mediante"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento de inscripción en el Registr"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title5",
+      "art-28",
+      "Artículo 28. Procedimiento de inscripción en el Registr"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "adheridos": [
@@ -76425,6 +76593,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-7",
       "Artículo 7. Conocimientos necesarios."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-8682",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de formación."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-7",
+      "Artículo 7. Las organizaciones operativas y sus comanda"
     ]
   ],
   "adhieran": [
@@ -76619,6 +76805,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Acuerdos marco sectoriales promovidos por l"
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación del convenio concursal."
     ]
   ],
   "adecue": [
@@ -76893,6 +77085,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-7",
       "Artículo 7. Objetivos del procedimiento de autorización"
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-5",
+      "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
     ]
   ],
   "administren": [
@@ -78937,6 +79135,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-7",
+      "Artículo 7. Residuos que podrán admitirse en las distin"
     ]
   ],
   "adheridas": [
@@ -80653,6 +80857,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-55",
       "Artículo 55. Procedimiento de autorización y resolución"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "advertencia": [
@@ -82719,6 +82929,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones del promotor."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones del investigador."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title4",
+      "art-15",
+      "Artículo 15. Comunicación de sospechas de reacciones ad"
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "administrado": [
@@ -83533,6 +83773,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-7",
       "Artículo 7. Cumplimiento de hitos y objetivos y otras o"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-8",
+      "Artículo 8. Desarrollo del procedimiento de subasta."
     ]
   ],
   "adjudiquen": [
@@ -87771,6 +88017,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Seguimiento y control de las ayudas directa"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-8",
+      "Artículo 8. Desarrollo del procedimiento de subasta."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento de inscripción en el Registr"
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title3",
+      "art-7",
+      "Artículo 7. Disposiciones mínimas de seguridad y salud "
     ]
   ],
   "adopto": [
@@ -88273,6 +88537,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Autorización de prórroga de los expedientes"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title4",
+      "art-16",
+      "Artículo 16. Modificaciones."
     ]
   ],
   "adquieran": [
@@ -90119,6 +90389,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-20",
+      "Artículo 20. Contratos."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-27",
+      "Artículo 27. Requisitos de admisibilidad."
     ]
   ],
   "adjudicarlos": [
@@ -90833,6 +91115,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-105",
       "Artículo 105. Modificación de la Disposición adicional "
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen especial de la solicitud de declara"
     ]
   ],
   "adjudicando": [
@@ -91037,6 +91325,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title2",
+      "art-6",
+      "Artículo 6. Identidad y atributos de los titulares de c"
     ]
   ],
   "adjudicandose": [
@@ -91557,6 +91851,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-5",
       "Artículo 5. Formalización de las operaciones de novació"
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación del convenio concursal."
     ]
   ],
   "adyacentes": [
@@ -92229,6 +92529,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-38",
       "Artículo 38. Acceso al procedimiento."
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de de"
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title2",
+      "art-4",
+      "Artículo 4. Aplazamiento del deber de solicitar la aper"
     ]
   ],
   "adorno": [
@@ -93837,6 +94149,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title6",
+      "art-20",
+      "Artículo 20. Procedimiento de acceso a los recursos fit"
     ]
   ],
   "adoptivos": [
@@ -95401,6 +95719,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-11",
       "Artículo 11. Itinerario de acogida."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-16",
+      "Artículo 16. Transporte de carne de ungulados doméstico"
     ]
   ],
   "adjuntado": [
@@ -95943,6 +96267,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Perfil de los especialistas."
+    ],
+    [
+      "BOE-A-2020-13026",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "administradoras": [
@@ -98107,6 +98437,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-12",
       "Artículo 12. Oficina de Asuntos Económicos y G-20."
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title2",
+      "art-5",
+      "Artículo 5. Adscripción de puestos de trabajo al Cuerpo"
     ]
   ],
   "adoptarla": [
@@ -98391,6 +98727,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-20",
       "Artículo 20. Otros órganos directivos."
+    ],
+    [
+      "BOE-A-2020-4961",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución del procedimiento de expedición"
     ]
   ],
   "administrara": [
@@ -98691,6 +99033,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title2",
+      "art-5",
+      "Artículo 5. Revocación y suspensión de los certificados"
     ]
   ],
   "aducidas": [
@@ -98921,6 +99269,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-9",
       "Artículo 9. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2020-7277",
+      "title2",
+      "art-9",
+      "Artículo 9. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-29",
+      "Artículo 29. Instrucción del procedimiento y resolución"
     ]
   ],
   "adoptasen": [
@@ -99051,6 +99411,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-14",
       "Artículo 14. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "adiestramiento": [
@@ -99329,6 +99695,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-14-2",
       "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-4",
+      "Artículo 4. Elaboración de los planes de estudios."
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido y ámbitos formativos de los módul"
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-7",
+      "Artículo 7. Duración de los planes de estudios."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-11",
+      "Artículo 11. El Mando de Operaciones."
     ]
   ],
   "aduciendo": [
@@ -100223,6 +100619,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-44",
       "Artículo 44. Excepciones en las zonas geográficas de UA"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "administradas": [
@@ -100505,6 +100907,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title4",
+      "art-15",
+      "Artículo 15. Comunicación de sospechas de reacciones ad"
     ]
   ],
   "adaptable": [
@@ -101501,6 +101915,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-14",
       "Artículo 14. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "adquirirlo": [
@@ -101879,6 +102299,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "adeude": [
@@ -102093,6 +102525,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-28",
       "Artículo 28. Procedimiento de autorización y registro."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "adquirirla": [
@@ -103723,6 +104161,42 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-3",
       "Artículo 3. Fomento de la contratación a plazo mediante"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-8",
+      "Artículo 8. Desarrollo del procedimiento de subasta."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-9",
+      "Artículo 9. Resultado de la subasta y precio de adjudic"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidad administradora de la subasta."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title5",
+      "art-25",
+      "Artículo 25. Garantías para la inscripción en el Regist"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento de inscripción en el Registr"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title5",
+      "art-28",
+      "Artículo 28. Procedimiento de inscripción en el Registr"
     ]
   ],
   "adjudicada": [
@@ -104031,6 +104505,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-3",
       "Artículo 3. Fomento de la contratación a plazo mediante"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-9",
+      "Artículo 9. Resultado de la subasta y precio de adjudic"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento de inscripción en el Registr"
     ]
   ],
   "adjudicadora": [
@@ -106755,6 +107241,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Financiación del Plan."
+    ],
+    [
+      "BOE-A-2020-7277",
+      "title1",
+      "art-3",
+      "Artículo 3. Listado de especies alóctonas potencialment"
     ]
   ],
   "adjunten": [
@@ -106787,6 +107279,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-10",
       "Artículo 10. Aspectos específicos de la evaluación clín"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "adicione": [
@@ -107143,6 +107641,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-8",
       "Artículo 8. Prohibiciones y requisitos especiales."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-27",
+      "Artículo 27. Escudo."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-28",
+      "Artículo 28. El Estandarte."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
     ]
   ],
   "adherira": [
@@ -107379,6 +107895,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-24",
       "Artículo 24. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-8",
+      "Artículo 8. Desarrollo del procedimiento de subasta."
     ]
   ],
   "adoquin": [
@@ -107573,6 +108095,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "admitirlo": [
@@ -108173,6 +108701,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-10",
       "Artículo 10. Formalización y presentación de solicitude"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-26",
+      "Artículo 26. Formalización y presentación de solicitude"
     ]
   ],
   "adveracion": [
@@ -109963,6 +110497,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-13",
       "Artículo 13. Perros de asistencia."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-5",
+      "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
     ]
   ],
   "admitirlas": [
@@ -110063,6 +110603,14 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Proyectos financiables."
+    ]
+  ],
+  "adornar": [
+    [
+      "BOE-A-2020-9133",
+      "title6",
+      "art-25",
+      "Artículo 25. Baja de personal retirado, o con la condic"
     ]
   ]
 };

@@ -225,6 +225,12 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-12360",
+      "title1",
+      "art-6",
+      "Artículo 6. Grupos de trabajo."
     ]
   ],
   "cpll": [

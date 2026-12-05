@@ -2437,6 +2437,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-10",
+      "Artículo 10. Dimensiones y caracteres de la marca sanit"
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
     ]
   ],
   "unicamente": [
@@ -14181,6 +14193,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title11",
       "art-54",
       "Artículo 54. De la Junta Directiva."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
     ]
   ],
   "uniones": [
@@ -17643,6 +17661,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Propuesta de modificación de los límites."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-4",
+      "Artículo 4. El Jefe de Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-5",
+      "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
     ]
   ],
   "unitario": [
@@ -22471,6 +22501,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-15",
       "Artículo 15. Prohibiciones y limitaciones generales sob"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title5",
+      "art-20",
+      "Artículo 20. Uso y empleo de las condecoraciones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-30",
+      "Artículo 30. Pasadores."
     ]
   ],
   "univoca": [
@@ -22509,6 +22551,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-13",
       "Artículo 13. Tratamiento de categorías especiales de da"
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title2",
+      "art-6",
+      "Artículo 6. Identidad y atributos de los titulares de c"
     ]
   ],
   "undecimo": [
@@ -23591,6 +23639,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-15",
       "Artículo 15. Comunicaciones electrónicas."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title4",
+      "art-20",
+      "Artículo 20. El Apoyo a la Fuerza."
     ]
   ],
   "unit": [
@@ -25485,6 +25539,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title5",
+      "art-20",
+      "Artículo 20. Uso y empleo de las condecoraciones."
     ]
   ],
   "unan": [
@@ -26193,6 +26259,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Zona periférica de protección."
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones de la Oficina de Interpretación d"
     ]
   ],
   "unira": [
@@ -27013,6 +27085,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
     ]
   ],
   "unificadas": [
@@ -27563,6 +27641,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-22",
       "Artículo 22. Complementos económicos para las pensiones"
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title3",
+      "art-21",
+      "Artículo 21. Actuaciones dentro de un mismo centro de d"
     ]
   ],
   "unifican": [
@@ -28247,6 +28331,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-5",
       "Artículo 5. Realización del mantenimiento."
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "uniformados": [
@@ -28543,6 +28633,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos de temperatura de los productos "
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-7",
+      "Artículo 7. Evisceración parcial de canales en los mata"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para el transporte de cabezas y "
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-16",
+      "Artículo 16. Transporte de carne de ungulados doméstico"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-18",
+      "Artículo 18. Consumo doméstico privado de ungulados dom"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-23",
+      "Artículo 23. Comercialización de carne de ungulados dom"
     ]
   ],
   "univoco": [

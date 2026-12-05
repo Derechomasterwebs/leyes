@@ -35,6 +35,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title8",
       "art-95",
       "Artículo 95. Cometido y fines."
+    ],
+    [
+      "BOE-A-2020-13026",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "sts": [
@@ -837,6 +843,14 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "stp": [
+    [
+      "BOE-A-2020-8683",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1460-2009-de-",
+      "Artículo segundo. Modificación del Real Decreto 1460/20"
     ]
   ]
 };

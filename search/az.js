@@ -1071,6 +1071,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-22",
       "Artículo 22. Actuaciones de comprobación y control."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
     ]
   ],
   "azudes": [
@@ -1337,6 +1343,18 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-12",
       "Art. 12."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "azud": [
@@ -1413,6 +1431,24 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-27",
+      "Artículo 27. Escudo."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
     ]
   ],
   "azoteas": [

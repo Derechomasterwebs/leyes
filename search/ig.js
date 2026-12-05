@@ -5299,6 +5299,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de suplencias."
     ]
   ],
   "ignorando": [
@@ -5637,6 +5649,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-42",
       "Artículo 42. Verificación del cumplimiento basada en la"
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-14",
+      "Artículo 14. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-15",
+      "Artículo 15. Beneficiarios de la ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-17",
+      "Artículo 17. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-19",
+      "Artículo 19. Resolución."
     ]
   ],
   "igualase": [
@@ -5963,6 +5999,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "igea": [

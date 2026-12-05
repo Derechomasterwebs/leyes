@@ -10745,6 +10745,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-11",
+      "Artículo 11. Justificación del destino del alcohol obte"
     ]
   ],
   "sancionadora": [
@@ -13165,6 +13177,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-20",
       "Artículo 20. Principios generales."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-11",
+      "Artículo 11. Justificación del destino del alcohol obte"
     ]
   ],
   "salvaguardar": [
@@ -16659,6 +16677,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title13",
       "art-138",
       "Artículo 138. Cancelación de la anotación de las sancio"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title6",
+      "art-23",
+      "Artículo 23. Impedimentos."
     ]
   ],
   "sancionado": [
@@ -19173,6 +19197,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2020-16346",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-12-2013-de-2-de-agos",
+      "Artículo primero. Modificación de la Ley 12/2013, de 2 "
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title5",
+      "art-19",
+      "Artículo 19. Sanciones."
     ]
   ],
   "salazones": [
@@ -19477,6 +19513,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento normalizado de trabajo."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-7",
+      "Artículo 7. Evisceración parcial de canales en los mata"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-23",
+      "Artículo 23. Comercialización de carne de ungulados dom"
     ]
   ],
   "sacrificio": [
@@ -20469,6 +20529,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema de Videovigilancia del Bienestar de"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-ter",
+      "Artículo 5 ter. Métodos de producción tradicionales."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
     ]
   ],
   "salazon": [
@@ -26099,6 +26171,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-12",
       "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de financiación."
     ]
   ],
   "salarial": [
@@ -29499,6 +29577,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-31",
       "Artículo 31. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title4",
+      "art-21",
+      "Artículo 21. Participación en el mercado de las instala"
     ]
   ],
   "satisfaga": [
@@ -30023,6 +30107,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-3",
+      "Artículo 3. Vigilancia de la cultura justa en la notifi"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-8",
+      "Artículo 8. Desarrollo del procedimiento de subasta."
     ]
   ],
   "satisfechas": [
@@ -32477,6 +32573,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación del convenio concursal."
     ]
   ],
   "sabado": [
@@ -33851,6 +33953,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-39",
       "Artículo 39. Cuotas."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-8",
+      "Artículo 8. Desarrollo del procedimiento de subasta."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de financiación."
     ]
   ],
   "sancionarse": [
@@ -34925,6 +35039,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-13",
       "Artículo 13. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-9",
+      "Artículo 9. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title3",
+      "art-24",
+      "Artículo 24. Concurso de normas."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title6",
+      "art-18",
+      "Artículo 18. Régimen sancionador."
     ]
   ],
   "sancionada": [
@@ -35587,6 +35719,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title3",
+      "art-24",
+      "Artículo 24. Concurso de normas."
     ]
   ],
   "sanguesa": [
@@ -35837,6 +35975,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-19",
       "Artículo 19. Suministro de información sobre la protecc"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-16",
+      "Artículo 16. Transporte de carne de ungulados doméstico"
     ]
   ],
   "sanitario": [
@@ -37313,6 +37457,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-9",
       "Artículo 9. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "salvaguardando": [
@@ -40649,6 +40799,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitación del ámbito de aplicación del r"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-15",
+      "Artículo 15. Conceptos de gasto financiable."
     ]
   ],
   "sanguineo": [
@@ -41343,6 +41499,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-16",
       "Artículo 16. Notificación previa de desechos de buques."
+    ],
+    [
+      "BOE-A-2020-13021",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-877-2011-de-2",
+      "Artículo primero. Modificación del Real Decreto 877/201"
     ]
   ],
   "sake": [
@@ -42011,6 +42173,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-36",
+      "Artículo 36. Publicidad."
     ]
   ],
   "satisfara": [
@@ -43149,6 +43317,132 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del Reglamento."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title2",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title2",
+      "art-2",
+      "Artículo 2. Categorías."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-4",
+      "Artículo 4. Soberano de la Orden."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-5",
+      "Artículo 5. Órganos rectores y administrativos."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-7",
+      "Artículo 7. Asamblea Permanente."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-8",
+      "Artículo 8. Cancillería."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-9",
+      "Artículo 9. Gran Canciller."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-10",
+      "Artículo 10. Censor."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-11",
+      "Artículo 11. Dietas y pasaportes."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-12",
+      "Artículo 12. Condiciones generales."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-13",
+      "Artículo 13. Tiempos para ingreso o ascensos."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-15",
+      "Artículo 15. Ingreso del Heredero o la Heredera de la C"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-16",
+      "Artículo 16. Solicitudes de ingreso o ascenso."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title5",
+      "art-20",
+      "Artículo 20. Uso y empleo de las condecoraciones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title5",
+      "art-22",
+      "Artículo 22. Derechos económicos."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title6",
+      "art-24",
+      "Artículo 24. Resolución de baja en la Orden."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title6",
+      "art-26",
+      "Artículo 26. Efectos de la exclusión."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-27",
+      "Artículo 27. Escudo."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-28",
+      "Artículo 28. El Estandarte."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
     ]
   ],
   "sancionar": [
@@ -43619,6 +43913,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-31",
       "Artículo 31. Colaboración con las autoridades judiciale"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "sabados": [
@@ -43899,6 +44199,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title3",
+      "art-24",
+      "Artículo 24. Concurso de normas."
     ]
   ],
   "saliente": [
@@ -44141,6 +44447,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-4",
       "Artículo 4. Duración del mandato."
+    ],
+    [
+      "BOE-A-2020-13971",
+      "title3",
+      "art-8",
+      "Artículo 8. Renovación."
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "salientes": [
@@ -44233,6 +44551,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-49",
       "Artículo 49. Información a las administraciones pública"
+    ],
+    [
+      "BOE-A-2020-13971",
+      "title3",
+      "art-8",
+      "Artículo 8. Renovación."
     ]
   ],
   "salvaguardia": [
@@ -44799,6 +45123,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-12",
+      "Artículo 12. Condiciones generales."
     ]
   ],
   "salubridad": [
@@ -49109,6 +49439,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "salvadas": [
@@ -49597,6 +49933,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Plantilla reglamentaria."
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-8",
+      "Artículo 8. Efectos de la superación de los planes de e"
     ]
   ],
   "sat": [
@@ -49755,6 +50097,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-271",
       "Artículo 271."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones y facultades."
     ]
   ],
   "sareb": [
@@ -50685,6 +51033,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-179",
       "Artículo 179. Protección de los créditos por contrato d"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de financiación."
     ]
   ],
   "sardina": [
@@ -50993,6 +51347,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title26",
       "art-1106",
       "Artículo 1106."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "saldadas": [
@@ -51167,6 +51527,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-14",
+      "Artículo 14. Ámbito de aplicación."
     ]
   ],
   "sahara": [
@@ -51851,6 +52217,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
     ]
   ],
   "sancionando": [
@@ -52527,6 +52899,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-30",
+      "Artículo 30. Pasadores."
     ]
   ],
   "sangonera": [
@@ -53243,6 +53621,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "salmonela": [
@@ -53327,6 +53711,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title29",
       "art-364",
       "Artículo 364."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
     ]
   ],
   "sacrifico": [
@@ -53769,6 +54159,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-19",
       "Artículo 19. Certificación de operadores de UAS de LCI "
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "salinetas": [
@@ -54143,6 +54539,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-24",
+      "Artículo 24. Comercialización de carne de reses lidiada"
     ]
   ],
   "sacrificarlos": [
@@ -54305,6 +54713,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
     ]
   ],
   "satisficiere": [
@@ -54825,6 +55239,22 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "sangradas": [
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-24",
+      "Artículo 24. Comercialización de carne de reses lidiada"
+    ]
+  ],
+  "sabotaje": [
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-4",
+      "Artículo 4. Delitos de terrorismo y delitos graves."
     ]
   ]
 };

@@ -2815,6 +2815,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-1",
       "Artículo 1. Control sanitario de los pasajeros internac"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de transmisión de datos."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-10",
+      "Artículo 10. Momentos de la transmisión de datos."
     ]
   ],
   "aeronaves": [
@@ -4487,6 +4505,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-16",
       "Artículo 16. Solicitud del certificado fitosanitario."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-5",
+      "Artículo 5. Datos del Registro de Nombres de Pasajeros "
     ]
   ],
   "aeroportuarios": [
@@ -4819,6 +4843,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-16",
       "Artículo 16. Solicitud de establecimiento o modificació"
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "aeroportuarias": [
@@ -7963,6 +7999,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-1",
       "Artículo 1. Control sanitario de los pasajeros internac"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos obligados."
     ]
   ],
   "aeronautica": [
@@ -8517,6 +8571,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-4",
       "Artículo 4. Estructuras de espacio aéreo permanentes."
+    ],
+    [
+      "BOE-A-2020-4961",
+      "title2",
+      "art-9",
+      "Artículo 9. Supervisión del cumplimiento de requisitos."
+    ],
+    [
+      "BOE-A-2020-4961",
+      "title3",
+      "art-12",
+      "Artículo 12. Control normativo continuado."
     ]
   ],
   "aerodromo": [
@@ -8849,6 +8915,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-18",
       "Artículo 18. Coordinaciones entre los principales actor"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "aerodromos": [
@@ -9289,6 +9361,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-22",
       "Artículo 22. Mantenimiento continuo y revisión periódic"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "aesa": [
@@ -9893,6 +9971,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-24",
       "Artículo 24. Coordinación con otros instrumentos de car"
+    ],
+    [
+      "BOE-A-2020-11193",
+      "title1",
+      "articulo-unico-aprobacion-de-la-directriz-basica-de-planific",
+      "Artículo único. Aprobación de la Directriz básica de pl"
     ]
   ],
   "aeroespaciales": [
@@ -10019,6 +10103,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-8",
       "Artículo 8. Plan de Prevención y Control de Legionella "
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "aeepp": [
@@ -11889,6 +11979,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-22",
       "Artículo 22. Mantenimiento continuo y revisión periódic"
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de notificación de sucesos de la av"
     ]
   ],
   "aeronautico": [
@@ -12625,6 +12721,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Licencia de mecánico de a bordo."
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-4",
+      "Artículo 4. Notificación de sucesos en las actividades "
     ]
   ],
   "aeroclubes": [
@@ -13477,6 +13579,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-7",
       "Artículo 7. Funcionalidades del Observatorio de la Sost"
+    ],
+    [
+      "BOE-A-2020-8683",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1460-2009-de-",
+      "Artículo segundo. Modificación del Real Decreto 1460/20"
     ]
   ],
   "aerodeslizadores": [
@@ -14127,6 +14235,22 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-7-4",
       "Artículo 7. Reparaciones."
+    ]
+  ],
+  "aerobias": [
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "aeronomia": [
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
     ]
   ]
 };

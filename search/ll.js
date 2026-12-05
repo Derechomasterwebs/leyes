@@ -8481,6 +8481,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "llamamiento": [
@@ -9035,6 +9047,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-43",
       "Artículo 43. Declaración testifical."
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title3",
+      "art-23",
+      "Artículo 23. Sustitución y refuerzo de letrados de la A"
     ]
   ],
   "llegue": [
@@ -9625,6 +9643,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title11",
       "art-87",
       "Artículo 87. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2020-13971",
+      "title2",
+      "art-4",
+      "Artículo 4. Publicidad del procedimiento."
+    ],
+    [
+      "BOE-A-2020-4961",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "llevadas": [
@@ -11713,6 +11743,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-10",
       "Artículo 10. Análisis y estudio."
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones."
     ]
   ],
   "llegasen": [
@@ -13383,6 +13419,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-36",
       "Artículo 36. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de notificación de sucesos de la av"
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-3",
+      "Artículo 3. Vigilancia de la cultura justa en la notifi"
     ]
   ],
   "llevaron": [
@@ -13903,6 +13951,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Control sanitario de los pasajeros internac"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-21",
+      "Artículo 21. Evisceración de piezas de caza silvestre."
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title2",
+      "art-6",
+      "Artículo 6. Documento de identificación."
     ]
   ],
   "llegaren": [
@@ -14289,6 +14349,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones de realización de los controle"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones del promotor."
     ]
   ],
   "llamada": [
@@ -16211,6 +16277,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los proyectos de inversión y "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-38",
+      "Artículo 38. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "llamaran": [
@@ -16649,6 +16727,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-150",
       "Artículo 150. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "llenado": [
@@ -16897,6 +16981,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-27",
+      "Artículo 27. Requisitos adicionales para la comercializ"
     ]
   ],
   "llull": [
@@ -17389,6 +17479,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-46",
       "Artículo 46. Aparatos de tratamiento en instalaciones i"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "llaves": [
@@ -18097,6 +18199,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-9",
       "Artículo 9. Apilamiento temporal de estiércoles, produc"
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-33",
+      "Artículo 33. Pago de la ayuda a los beneficiarios."
     ]
   ],
   "llego": [

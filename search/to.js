@@ -2871,6 +2871,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-78",
       "Artículo 78. Represión del tráfico de estupefacientes."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "totalmente": [
@@ -6819,6 +6825,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-21",
       "Artículo 21. Sanciones."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "tomo": [
@@ -9541,6 +9553,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-23",
       "Artículo 23. Descarga de aguas sucias."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "tomaran": [
@@ -12457,6 +12475,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-24",
       "Artículo 24. Prohibición de concesión de complementos e"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title4",
+      "art-14",
+      "Artículo 14. Procedimiento de admisión de residuos."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title4",
+      "art-11",
+      "Artículo 11. Contenido de la información previa."
     ]
   ],
   "toman": [
@@ -15007,6 +15043,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-8",
       "Artículo 8. Académicos Numerarios."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title5",
+      "art-20",
+      "Artículo 20. Uso y empleo de las condecoraciones."
     ]
   ],
   "toxicomanos": [
@@ -15721,6 +15763,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title3",
+      "art-7",
+      "Artículo 7. Disposiciones mínimas de seguridad y salud "
     ]
   ],
   "torturas": [
@@ -16825,6 +16897,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "toponimia": [
@@ -17195,6 +17273,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title5",
+      "art-30",
+      "Artículo 30. Cancelación de la inscripción en el Regist"
     ]
   ],
   "toxicos": [
@@ -19767,6 +19851,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-14",
       "Artículo 14. Propuesta final de medidas normativas para"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-28",
+      "Artículo 28. El Estandarte."
     ]
   ],
   "tortugas": [
@@ -19859,6 +19949,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title10",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2020-13490",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso extraordinario a la prestación por d"
     ]
   ],
   "toros": [
@@ -21617,6 +21713,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-62",
       "Artículo 62. Contenido mínimo de los contratos o, en el"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-ter",
+      "Artículo 5 ter. Métodos de producción tradicionales."
     ]
   ],
   "tolerados": [
@@ -22067,6 +22169,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-3",
       "Artículo 3. Tratamiento y honores."
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title3",
+      "art-17",
+      "Artículo 17. Dispensa de la utilización de togas."
     ]
   ],
   "totalizadora": [
@@ -22147,6 +22255,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-24",
+      "Artículo 24. Comercialización de carne de reses lidiada"
     ]
   ],
   "torilero": [
@@ -22321,6 +22441,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-17",
       "Artículo 17. Presentación y formalización de solicitude"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación y formalización de solicitude"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-41",
+      "Artículo 41. Régimen de concesión, financiación y cuant"
     ]
   ],
   "tornillo": [
@@ -22329,6 +22461,22 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "tonalidad": [
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
+    ]
+  ],
+  "tonfas": [
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ]
 };

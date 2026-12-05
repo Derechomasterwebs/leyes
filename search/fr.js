@@ -181,6 +181,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-11",
       "Artículo 11. Identificación de los productos elaborados"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-15",
+      "Artículo 15. Reducción de la frecuencia de muestreos mi"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
     ]
   ],
   "frecuencias": [
@@ -909,6 +921,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "articulo-noveno-modificacion-de-la-ley-9-2014-de-9-de-mayo-g",
       "Artículo noveno. Modificación de la Ley 9/2014, de 9 de"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-15",
+      "Artículo 15. Reducción de la frecuencia de muestreos mi"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-9",
+      "Artículo 9. Costes del vertido de residuos."
     ]
   ],
   "frente": [
@@ -2259,6 +2283,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-10",
       "Artículo 10. Zonas de degustación en el comercio al por"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-29",
+      "Artículo 29. Comercialización de moluscos gasterópodos "
     ]
   ],
   "frondosas": [
@@ -5553,6 +5583,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fraccionada": [
@@ -6687,6 +6723,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-24",
       "Artículo 24. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title5",
+      "art-18",
+      "Artículo 18. Expedición de certificados de inscripción "
     ]
   ],
   "fraudulentas": [
@@ -8483,6 +8525,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-5",
+      "Artículo 5. Datos del Registro de Nombres de Pasajeros "
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-19",
+      "Artículo 19. Período de conservación de los datos y des"
     ]
   ],
   "francesa": [
@@ -11521,6 +11575,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-13",
       "Artículo 13. Beneficiarios y requisitos para la obtenci"
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "franqueados": [
@@ -11661,6 +11721,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-22",
       "Artículo 22. Requisitos de instalaciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-16",
+      "Artículo 16. Transporte de carne de ungulados doméstico"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-30",
+      "Artículo 30. Requisitos para los establecimientos de co"
     ]
   ],
   "franco": [
@@ -11873,6 +11951,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "frances": [
@@ -11971,6 +12055,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-27",
       "Artículo 27. Nombramiento y cese de los puntos de conta"
+    ],
+    [
+      "BOE-A-2020-13971",
+      "title4",
+      "art-11",
+      "Artículo 11. Requisitos."
     ]
   ],
   "fronteras": [
@@ -12621,6 +12711,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Control sanitario de los pasajeros internac"
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido y ámbitos formativos de los módul"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-13",
+      "Artículo 13. Consecuencias de la evaluación."
     ]
   ],
   "fronterizo": [
@@ -15611,6 +15713,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-concesion-por-las-delegaciones-de-economia-y-",
       "Artículo único. Concesión por las Delegaciones de Econo"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-30",
+      "Artículo 30. Requisitos para los establecimientos de co"
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligación de declaración e ingreso y oblig"
     ]
   ],
   "francisco": [
@@ -15781,6 +15895,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-15",
+      "Artículo 15. Conceptos de gasto financiable."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "fraccionamientos": [
@@ -16091,6 +16217,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title3",
+      "art-6",
+      "Artículo 6. Alojamiento a bordo de los buques pesqueros"
     ]
   ],
   "frigorificos": [
@@ -16389,6 +16521,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-26",
       "Artículo 26. Tipos de instalaciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
     ]
   ],
   "frenado": [
@@ -19631,6 +19775,20 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-2-4",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "frutadas": [
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-27",
+      "Artículo 27. Escudo."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
     ]
   ]
 };

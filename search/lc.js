@@ -27,6 +27,20 @@ window.BOE_SEARCH_SHARDS["lc"] = {
       "title3",
       "art-19",
       "Artículo 19. Certificación de operadores de UAS de LCI "
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "lco": [
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cuantía de las ayudas."
     ]
   ]
 };

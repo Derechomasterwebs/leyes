@@ -3189,6 +3189,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-20",
       "Artículo 20. Otorgamiento de licencias previas de funci"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "ayuntamiento": [

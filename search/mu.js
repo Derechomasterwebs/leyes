@@ -8853,6 +8853,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-24",
+      "Artículo 24. Comercialización de carne de reses lidiada"
     ]
   ],
   "muladares": [
@@ -9789,6 +9795,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-10",
       "Artículo 10. Normas de aplicación a la gestión y contro"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-7",
+      "Artículo 7. Evisceración parcial de canales en los mata"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-14",
+      "Artículo 14. Carne pendiente del resultado de los análi"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-15",
+      "Artículo 15. Reducción de la frecuencia de muestreos mi"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title2",
+      "art-10",
+      "Artículo 10. Cofinanciación con fondos de la Unión Euro"
+    ],
+    [
+      "BOE-A-2020-4961",
+      "title2",
+      "art-9",
+      "Artículo 9. Supervisión del cumplimiento de requisitos."
+    ],
+    [
+      "BOE-A-2020-4961",
+      "title3",
+      "art-12",
+      "Artículo 12. Control normativo continuado."
     ]
   ],
   "muestre": [
@@ -10703,6 +10745,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-12",
+      "Artículo 12. Uso de leche cruda procedente de rebaños q"
     ]
   ],
   "multidisciplinares": [
@@ -23333,6 +23381,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-38",
       "Artículo 38. Inspección."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title3",
+      "art-7",
+      "Artículo 7. Acceso."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title3",
+      "art-8",
+      "Artículo 8. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title3",
+      "art-10",
+      "Artículo 10. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title3",
+      "art-11",
+      "Artículo 11. Presentación y contenido de la solicitud d"
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title3",
+      "art-12",
+      "Artículo 12. Tramitación y resolución."
     ]
   ],
   "mutua": [
@@ -25113,6 +25203,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Áreas."
+    ],
+    [
+      "BOE-A-2020-12355",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones."
     ]
   ],
   "multilateralidad": [
@@ -25705,6 +25801,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Agencia Estatal Comisión Española para la L"
+    ],
+    [
+      "BOE-A-2020-7277",
+      "title1",
+      "art-3",
+      "Artículo 3. Listado de especies alóctonas potencialment"
     ]
   ],
   "multiplex": [
@@ -28275,6 +28377,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento de inscripción en el Registr"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title5",
+      "art-28",
+      "Artículo 28. Procedimiento de inscripción en el Registr"
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-5",
+      "Artículo 5. Base imponible."
     ]
   ],
   "mutilacion": [
@@ -29891,6 +30017,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-13",
       "Artículo 13. De la Comisión Permanente de Sequía de la "
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones de la ayuda."
     ]
   ],
   "musical": [
@@ -33079,6 +33211,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "mueran": [
@@ -33481,6 +33619,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-5",
       "Artículo 5. Derecho a percepción del bono social por pa"
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "multigrupo": [
@@ -35347,6 +35491,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Otorgamiento de la garantía del Estado a la"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "museografia": [
@@ -35934,6 +36084,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
     ],
     [
       "BOE-A-2021-10823",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2020-8297",
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
@@ -37083,6 +37239,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-24",
       "Artículo 24. Otros supuestos de no exigibilidad transit"
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-4",
+      "Artículo 4. El Jefe de Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-5",
+      "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-7",
+      "Artículo 7. Las organizaciones operativas y sus comanda"
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-9",
+      "Artículo 9. El Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-15",
+      "Artículo 15. Representaciones militares nacionales y ot"
     ]
   ],
   "muflon": [
@@ -37797,6 +37983,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-4",
+      "Artículo 4. El Jefe de Estado Mayor de la Defensa."
     ]
   ],
   "multiplicadas": [
@@ -38219,6 +38411,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-9",
       "Artículo 9. Programas de muestreo y seguimiento de la c"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-15",
+      "Artículo 15. Reducción de la frecuencia de muestreos mi"
     ]
   ],
   "mudas": [
@@ -38421,6 +38619,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-4",
+      "Artículo 4. Delitos de terrorismo y delitos graves."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "mutacion": [
@@ -38571,6 +38781,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Limitaciones y condicionantes a las activid"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "multipunto": [
@@ -40041,6 +40257,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "museografica": [
@@ -40641,6 +40863,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "multifacetica": [
+    [
+      "BOE-A-2020-12355",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones."
+    ]
+  ],
+  "multifuncionales": [
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
+    ]
+  ],
+  "multiuso": [
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cuantía de las ayudas."
     ]
   ]
 };

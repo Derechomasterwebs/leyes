@@ -12699,6 +12699,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones de los titulares de las explo"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones y adaptaciones en pequeños mata"
     ]
   ],
   "cerdo": [
@@ -12985,6 +12991,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-12",
       "Artículo 12. Reducción de emisiones en la explotación."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-14",
+      "Artículo 14. Carne pendiente del resultado de los análi"
     ]
   ],
   "certificacion": [
@@ -18251,6 +18263,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-56",
       "Artículo 56. De las altas, bajas y registro de colegiad"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las comunidades autónomas y"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title2",
+      "art-10",
+      "Artículo 10. Cofinanciación con fondos de la Unión Euro"
     ]
   ],
   "celebradas": [
@@ -18909,6 +18933,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "articulo-undecimo-modificacion-de-la-ley-14-1994-de-1-de-jun",
       "Artículo undécimo. Modificación de la Ley 14/1994, de 1"
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title3",
+      "art-7",
+      "Artículo 7. Diagnóstico de situación."
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title3",
+      "art-10",
+      "Artículo 10. Extensión de los planes de igualdad."
     ]
   ],
   "celebrar": [
@@ -23371,6 +23407,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-20",
       "Artículo 20. Sesiones."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-20",
+      "Artículo 20. Contratos."
     ]
   ],
   "cedida": [
@@ -24137,6 +24179,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-18",
       "Artículo 18. Principios del procedimiento disciplinario"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title2",
+      "art-5",
+      "Artículo 5. Responsabilidades y obligaciones del titula"
     ]
   ],
   "cesionaria": [
@@ -32009,6 +32057,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-24",
+      "Artículo 24. Comercialización de carne de reses lidiada"
     ]
   ],
   "celebra": [
@@ -33627,6 +33687,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-62",
       "Artículo 62. Relaciones con los clientes y las clientas"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
     ]
   ],
   "cesante": [
@@ -35629,6 +35695,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-17",
       "Artículo 17. Acreditación en el certificado fitosanitar"
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title5",
+      "art-18",
+      "Artículo 18. Sello y certificación de los Traductores J"
     ]
   ],
   "centrales": [
@@ -36755,6 +36827,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-23",
       "Artículo 23. Obligaciones de los agentes económicos."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title4",
+      "art-14",
+      "Artículo 14. Procedimiento de admisión de residuos."
     ]
   ],
   "certificada": [
@@ -37411,6 +37489,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-22",
       "Artículo 22. Prevención de la contaminación por las agu"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title2",
+      "art-7",
+      "Artículo 7. Comprobación de la identidad y otras circun"
     ]
   ],
   "celebrando": [
@@ -37631,6 +37721,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las comunidades autónomas y"
     ]
   ],
   "centralizados": [
@@ -39935,6 +40031,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios del sistema de información conta"
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title4",
+      "art-20",
+      "Artículo 20. El Apoyo a la Fuerza."
     ]
   ],
   "celebro": [
@@ -40523,6 +40625,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-44",
       "Artículo 44. Valoración de los activos de cobertura."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-4",
+      "Artículo 4. Soberano de la Orden."
     ]
   ],
   "cedula": [
@@ -41083,6 +41191,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-19",
+      "Artículo 19. Real Cédula."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title5",
+      "art-21",
+      "Artículo 21. Imposición."
     ]
   ],
   "cesen": [
@@ -42255,6 +42375,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-8",
       "Artículo 8. Personal retirado."
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido y ámbitos formativos de los módul"
+    ],
+    [
+      "BOE-A-2020-6925",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos inherentes a las distinciones de f"
     ]
   ],
   "cementerios": [
@@ -42767,6 +42899,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-10",
       "Artículo 10. Luces, marcas y señales acústicas."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title5",
+      "art-17",
+      "Artículo 17. Traducciones o interpretaciones con caráct"
     ]
   ],
   "cesionarios": [
@@ -44167,6 +44317,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "certifiquen": [
@@ -45267,6 +45423,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-82",
       "Artículo 82. Juntas Generales."
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title4",
+      "art-10",
+      "Artículo 10. Exámenes y requisitos para acceder a los t"
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-20",
+      "Artículo 20. Contratos."
     ]
   ],
   "censal": [
@@ -46681,6 +46849,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "articulo-sesenta-y-tres",
       "Artículo sesenta y tres"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "cesare": [
@@ -47439,6 +47613,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title3",
+      "art-10",
+      "Artículo 10. Plazos de validez, renovación, modificació"
     ]
   ],
   "censales": [
@@ -48611,6 +48791,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-17",
       "Artículo 17. Las unidades de valoración forense integra"
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "cederse": [
@@ -49525,6 +49711,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-12",
       "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-28",
+      "Artículo 28. El Estandarte."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
     ]
   ],
   "cervezas": [
@@ -50479,6 +50677,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-22",
       "Artículo 22. Prevención de la contaminación por las agu"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones y adaptaciones en pequeños mata"
     ]
   ],
   "centrada": [
@@ -50915,6 +51119,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-24",
       "Artículo 24. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "certificat": [
@@ -51111,6 +51321,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-4-3",
       "Artículo 4. Prescripciones de seguridad."
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title3",
+      "art-9",
+      "Artículo 9. Oposición al traslado."
     ]
   ],
   "certificable": [
@@ -51651,6 +51867,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-13",
       "Artículo 13. Dotación y recursos del FIDI."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title3",
+      "art-16",
+      "Artículo 16. Plazo máximo de entrega y fechas de inicio"
     ]
   ],
   "cercana": [
@@ -52023,6 +52245,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-5",
       "Artículo 5. Definición de potencia instalada a efectos "
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-5",
+      "Artículo 5. Clases de vertederos."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-7",
+      "Artículo 7. Residuos que podrán admitirse en las distin"
     ]
   ],
   "cerciorara": [
@@ -52235,6 +52469,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Art. 7.º Características de los plaguicidas."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "centralizadamente": [
@@ -52879,6 +53119,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-13",
+      "Artículo 13. Uso de leche cruda que supera los parámetr"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-28",
+      "Artículo 28. Criterios relativos al calostro."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "ceguera": [
@@ -52951,6 +53209,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-9",
       "Artículo 9. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2020-6233",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y obligaciones relativas a los o"
     ]
   ],
   "centrifugacion": [
@@ -53415,6 +53679,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "cerda": [
@@ -53877,6 +54147,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-8",
+      "Artículo 8. Cancillería."
     ]
   ],
   "certificante": [
@@ -53943,6 +54219,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-15",
       "Artículo 15. Arresto por falta leve."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "censadas": [
@@ -54043,6 +54325,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title22",
       "art-239",
       "Artículo 239."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "cena": [
@@ -54485,6 +54779,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-16",
+      "Artículo 16. Transporte de carne de ungulados doméstico"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-24",
+      "Artículo 24. Comercialización de carne de reses lidiada"
     ]
   ],
   "cetic": [
@@ -55131,6 +55449,66 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-30",
       "Artículo 30. Investigaciones clínicas realizadas para d"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-3",
+      "Artículo 3. Características de los estudios observacion"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos previos al inicio de los estudio"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-5",
+      "Artículo 5. Consentimiento informado y protección de lo"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-7",
+      "Artículo 7. Aspectos económicos."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones del promotor."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title3",
+      "art-11",
+      "Artículo 11. Aspectos de un estudio observacional con m"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title3",
+      "art-12",
+      "Artículo 12. Solicitud de evaluación al CEIm y validaci"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title3",
+      "art-13",
+      "Artículo 13. Evaluación y emisión del dictamen por el C"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificaciones del protocolo."
     ]
   ],
   "certificativos": [
@@ -56663,6 +57041,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Prórroga de las medidas de protección de la"
+    ],
+    [
+      "BOE-A-2020-13490",
+      "title2",
+      "art-3",
+      "Artículo 3. Subsidio por desempleo excepcional para per"
     ]
   ],
   "cepc": [
@@ -57023,6 +57407,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title13",
       "art-284",
       "Artículo 284."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-7",
+      "Artículo 7. Asamblea Permanente."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-8",
+      "Artículo 8. Cancillería."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-10",
+      "Artículo 10. Censor."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-17",
+      "Artículo 17. Procedimiento."
     ]
   ],
   "cesi": [
@@ -57347,6 +57755,22 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-108",
       "Artículo 108. Designación de los Vicepresidentes, Presi"
+    ]
+  ],
+  "ceramico": [
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ]
+  ],
+  "cerrojo": [
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ]
 };

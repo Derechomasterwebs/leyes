@@ -7455,6 +7455,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones del Comité Nacional de la RECAN y"
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title3",
+      "art-7",
+      "Artículo 7. El deber de información en emergencia nucle"
     ]
   ],
   "taquillas": [
@@ -8041,6 +8047,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title3",
+      "art-22",
+      "Artículo 22. Jornada laboral."
     ]
   ],
   "tacita": [
@@ -9181,6 +9193,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title11",
       "art-100",
       "Artículo 100. Elección de sus miembros."
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title4",
+      "art-14",
+      "Artículo 14. Listado de Traductores Jurados e Intérpret"
     ]
   ],
   "tasacion": [
@@ -13543,6 +13561,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "taxonomia": [
@@ -16107,6 +16131,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "talones": [
@@ -16773,6 +16803,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Operación de auxilio."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "tabletas": [
@@ -17351,6 +17387,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-24",
+      "Artículo 24. Comercialización de carne de reses lidiada"
+    ],
+    [
+      "BOE-A-2020-13490",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso extraordinario a la prestación por d"
     ]
   ],
   "tarjeta": [
@@ -18563,6 +18617,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "tableros": [
@@ -19873,6 +19933,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title1",
+      "art-2",
+      "Artículo 2. Modelo de organización y transformación dig"
     ]
   ],
   "tamanos": [
@@ -20887,6 +20953,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-19",
       "Artículo 19. Alumnado con integración tardía en el sist"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title3",
+      "art-17",
+      "Artículo 17. Cómputo de la energía de subasta."
     ]
   ],
   "tacha": [
@@ -21097,6 +21169,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-12",
       "Artículo 12. Estructuras de espacio aéreo temporales."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-6",
+      "Artículo 6. Concepto y organización de la estructura op"
     ]
   ],
   "tachas": [
@@ -23729,6 +23807,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-104",
       "Artículo 104. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-24",
+      "Artículo 24. Comercialización de carne de reses lidiada"
     ]
   ],
   "tampon": [
@@ -24739,6 +24823,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-6",
       "Artículo 6. Gestión del AMP y de la ZEC de El Cachucho."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "tariamente": [
@@ -24945,6 +25035,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción de la condecoración."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
     ]
   ],
   "taxon": [
@@ -25001,6 +25097,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-5",
       "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2020-7277",
+      "title1",
+      "art-3",
+      "Artículo 3. Listado de especies alóctonas potencialment"
     ]
   ],
   "tando": [
@@ -25035,6 +25137,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "tavernes": [
@@ -25493,6 +25601,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-39",
       "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Materiales de las superficies en contac"
     ]
   ],
   "talave": [
@@ -26481,6 +26595,22 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Entidades colaboradoras."
+    ]
+  ],
+  "tajos": [
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Materiales de las superficies en contac"
+    ]
+  ],
+  "tambor": [
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ]
 };

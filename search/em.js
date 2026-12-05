@@ -8025,6 +8025,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la prestación de cese de activida"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-8",
+      "Artículo 8. Resolución."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-19",
+      "Artículo 19. Resolución."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-30",
+      "Artículo 30. Resolución."
     ]
   ],
   "emitir": [
@@ -10323,6 +10347,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title11",
       "art-104",
       "Artículo 104. Funciones."
+    ],
+    [
+      "BOE-A-2020-12360",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2020-8683",
+      "title1",
+      "articulo-primero-modificacion-del-estatuto-de-la-agencia-esp",
+      "Artículo primero. Modificación del Estatuto de la Agenc"
     ]
   ],
   "emergencias": [
@@ -16683,6 +16719,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-4",
+      "Artículo 4. El Jefe de Estado Mayor de la Defensa."
     ]
   ],
   "empleados": [
@@ -22873,6 +22915,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los fabricantes."
     ]
   ],
   "emplearan": [
@@ -23247,6 +23295,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-3",
+      "Artículo 3. Características de los estudios observacion"
     ]
   ],
   "embutida": [
@@ -24099,6 +24153,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-12",
       "Artículo 12. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "empleadas": [
@@ -24881,6 +24941,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido de la memoria descriptiva del Imp"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title5",
+      "art-26",
+      "Artículo 26. Procedimiento de inscripción en el Registr"
     ]
   ],
   "emas": [
@@ -24997,6 +25063,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-7",
       "Artículo 7. Instalaciones y operaciones de tratamiento."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "emitidas": [
@@ -26399,6 +26471,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-11",
       "Artículo 11. Plataforma Nacional de Notificación y Segu"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones a la tenencia de determinados "
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "emplean": [
@@ -29831,6 +29915,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-10",
       "Artículo 10. Procedimientos de notificación de incident"
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title2",
+      "art-4",
+      "Artículo 4. Vigencia y caducidad de los certificados el"
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "empleando": [
@@ -30271,6 +30367,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title3",
+      "art-14",
+      "Artículo 14. Energía mínima de subasta."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title3",
+      "art-15",
+      "Artículo 15. Energía máxima de subasta."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title3",
+      "art-18",
+      "Artículo 18. Retribución de las instalaciones acogidas "
     ]
   ],
   "emitio": [
@@ -30387,6 +30501,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-20",
       "Artículo 20. Expedición de certificados fitosanitarios."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-35",
+      "Artículo 35. Constitución de garantías mediante valores"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones del promotor."
     ]
   ],
   "emitirse": [
@@ -31115,6 +31241,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-16",
       "Artículo 16. Evaluación de riesgos y planificación de l"
+    ],
+    [
+      "BOE-A-2020-13021",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-877-2011-de-2",
+      "Artículo primero. Modificación del Real Decreto 877/201"
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title3",
+      "art-10",
+      "Artículo 10. Tramitación y resolución."
     ]
   ],
   "empleador": [
@@ -33125,6 +33263,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-62",
       "Artículo 62. Medidas de protección frente a la discrimi"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-7",
+      "Artículo 7. Aspectos económicos."
     ]
   ],
   "embarazadas": [
@@ -34193,6 +34337,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title11",
       "art-56",
       "Artículo 56. De las altas, bajas y registro de colegiad"
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-9",
+      "Artículo 9. Convocatorias y sesiones."
     ]
   ],
   "emisiones": [
@@ -38185,6 +38335,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-42",
       "Artículo 42. Ejercicio colectivo en forma no societaria"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-26",
+      "Artículo 26. Formalización y presentación de solicitude"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Formalización y presentación de solicitudes"
     ]
   ],
   "emanan": [
@@ -39421,6 +39589,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "emprendedor": [
@@ -41881,6 +42055,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Instalación."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "empieza": [
@@ -42107,6 +42287,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-20",
       "Artículo 20. Dependencia orgánica y funcional."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "embargables": [
@@ -48023,6 +48209,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-11",
       "Artículo 11. Plan de protección del puerto."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-10",
+      "Artículo 10. Momentos de la transmisión de datos."
     ]
   ],
   "embarquen": [
@@ -49445,6 +49637,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-13",
       "Artículo 13. Resultados e informe de evaluación."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-8",
+      "Artículo 8. Desarrollo del procedimiento de subasta."
     ]
   ],
   "emancipadas": [
@@ -50149,6 +50347,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-11",
       "Artículo 11. Exclusión de instalaciones que emiten meno"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "emergente": [
@@ -50355,6 +50559,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Responsabilidades en materia de higiene, bi"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title3",
+      "art-11",
+      "Artículo 11. Contrastaciones de lotes y contrastaciones"
     ]
   ],
   "emblematicos": [
@@ -50717,6 +50927,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-8",
       "Artículo 8. Otras obligaciones de las comunidades autón"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2020-6925",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos inherentes a las distinciones de f"
     ]
   ],
   "emprestito": [
@@ -53223,6 +53445,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrucción y trámites para la concesión de"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-16",
+      "Artículo 16. Transporte de carne de ungulados doméstico"
     ]
   ],
   "emplazados": [
@@ -54183,6 +54411,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-30",
       "Artículo 30. Parámetros de clasificación de los vehícul"
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-4",
+      "Artículo 4. Notificación de sucesos en las actividades "
     ]
   ],
   "empoderamiento": [
@@ -54313,6 +54547,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2020-14370",
+      "title1",
+      "art-1",
+      "Artículo 1. Actualización de los criterios de distribuc"
     ]
   ],
   "emprendidas": [
@@ -55411,6 +55651,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-27",
       "Artículo 27. Otorgamiento de las concesiones y autoriza"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "emitirlos": [
@@ -55517,6 +55763,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-10",
+      "Artículo 10. Momentos de la transmisión de datos."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "embarcada": [
@@ -56373,6 +56631,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-12",
       "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "empiricas": [
@@ -57059,6 +57329,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-10",
       "Artículo 10. Determinación de la altura significativa d"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-12",
+      "Artículo 12. Tratamiento de los datos PNR."
     ]
   ],
   "emprendida": [
@@ -57783,6 +58059,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligación de etiquetar."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-14",
+      "Artículo 14. Ámbito de aplicación."
     ]
   ],
   "embotellador": [
@@ -58189,6 +58471,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "emprenden": [
@@ -58221,6 +58509,14 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-11",
       "Artículo 11. Líneas de fondeo."
+    ]
+  ],
+  "emanando": [
+    [
+      "BOE-A-2020-9271",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones de la Oficina de Interpretación d"
     ]
   ]
 };

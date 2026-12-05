@@ -3191,6 +3191,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
     ]
   ],
   "clase": [
@@ -11913,6 +11919,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-5",
+      "Artículo 5. Clases de vertederos."
     ]
   ],
   "clases": [
@@ -13543,6 +13555,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-54",
       "Artículo 54. Medidas cautelares aplicables a las person"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-9",
+      "Artículo 9. Costes del vertido de residuos."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title4",
+      "art-14",
+      "Artículo 14. Procedimiento de admisión de residuos."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title5",
+      "art-16",
+      "Artículo 16. Procedimiento de clausura y mantenimiento "
     ]
   ],
   "clandestinamente": [
@@ -14309,6 +14345,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-unico-condiciones-especiales-de-aplicacion-del-regi",
       "Artículo único. Condiciones especiales de aplicación de"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "clara": [
@@ -18135,6 +18177,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title1",
+      "art-3",
+      "Artículo 3. Otorgamiento del régimen económico de energ"
     ]
   ],
   "clasificaciones": [
@@ -19895,6 +19943,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-5",
+      "Artículo 5. Clases de vertederos."
     ]
   ],
   "clasificadoras": [
@@ -21001,6 +21061,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "clinicos": [
@@ -21825,6 +21897,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title9",
       "art-74",
       "Artículo 74. Obligaciones del promotor, monitor e inves"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-6",
+      "Artículo 6. Garantías de transparencia e información."
     ]
   ],
   "climatizacion": [
@@ -22040,6 +22124,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
     ],
     [
       "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-9273",
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
@@ -22597,6 +22687,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title9",
       "art-74",
       "Artículo 74. Obligaciones del promotor, monitor e inves"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cliches": [
@@ -23417,6 +23513,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-7",
       "Artículo 7. Investigación."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title7",
+      "art-23",
+      "Artículo 23. Distribución."
     ]
   ],
   "clientelares": [
@@ -24051,6 +24159,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title18",
       "art-86",
       "Artículo 86. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-12",
+      "Artículo 12. Calendario previsto para el acceso a instr"
     ]
   ],
   "clientela": [
@@ -25247,6 +25367,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "climaticamente": [
@@ -26007,6 +26133,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Marco básico de los requisitos de elegibili"
+    ],
+    [
+      "BOE-A-2020-7277",
+      "title1",
+      "art-3",
+      "Artículo 3. Listado de especies alóctonas potencialment"
     ]
   ],
   "clasifique": [
@@ -27487,6 +27619,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "clorofila": [
@@ -27983,6 +28121,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title3",
+      "art-7",
+      "Artículo 7. Autorización para la comercialización de re"
     ]
   ],
   "cl2006m": [
@@ -28157,6 +28301,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-10",
       "Artículo 10. Cancelación de las garantías."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title5",
+      "art-16",
+      "Artículo 16. Procedimiento de clausura y mantenimiento "
     ]
   ],
   "climate": [

@@ -3207,6 +3207,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-19",
       "Artículo 19. Puntos de entrada designados de vehículos "
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bonos": [
@@ -4049,6 +4061,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho Imponible."
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-5",
+      "Artículo 5. Base imponible."
     ]
   ],
   "boletines": [
@@ -4845,6 +4869,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-7",
       "Artículo 7. Cumplimiento de hitos y objetivos y otras o"
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
     ]
   ],
   "bolsas": [
@@ -7563,6 +7593,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-7277",
+      "title1",
+      "art-3",
+      "Artículo 3. Listado de especies alóctonas potencialment"
+    ],
+    [
+      "BOE-A-2020-7277",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido y presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2020-7277",
+      "title2",
+      "art-11",
+      "Artículo 11. Resolución."
     ]
   ],
   "botanica": [
@@ -7945,6 +7993,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-9-6",
       "Artículo 9. Condiciones previas a la recarga."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-14",
+      "Artículo 14. Ámbito de aplicación."
     ]
   ],
   "borja": [
@@ -10115,6 +10169,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-91",
       "Artículo 91. Requisitos de los envases."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "bombeos": [
@@ -10641,6 +10701,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-26",
+      "Artículo 26. Manipulación del material especificado de "
     ]
   ],
   "bonn": [
@@ -10779,6 +10845,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-17",
       "Artículo 17. Acreditación en el certificado fitosanitar"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-ter",
+      "Artículo 5 ter. Métodos de producción tradicionales."
     ]
   ],
   "bolsos": [
@@ -10923,6 +10995,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Navegación de cabotaje."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-17",
+      "Artículo 17. Solicitudes de ayuda."
     ]
   ],
   "boyas": [
@@ -11915,6 +11999,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-12",
       "Artículo 12. Formación en materia de protección de los "
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-26",
+      "Artículo 26. Manipulación del material especificado de "
     ]
   ],
   "boleto": [
@@ -12033,6 +12123,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
     ]
   ],
   "bordes": [
@@ -13027,6 +13123,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title25",
       "art-974",
       "Artículo 974."
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title1",
+      "art-2",
+      "Artículo 2. Tramitación preferente de determinados proc"
     ]
   ],
   "boda": [
@@ -13335,6 +13437,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Materiales de las superficies en contac"
     ]
   ],
   "bona": [
@@ -13403,6 +13511,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-20-2007-de-11-de-jul",
       "Artículo primero. Modificación de la Ley 20/2007, de 11"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-14",
+      "Artículo 14. Cuantía de las ayudas."
     ]
   ],
   "bombon": [
@@ -13523,6 +13637,26 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-10",
       "Artículo 10. Luces, marcas y señales acústicas."
+    ]
+  ],
+  "bordura": [
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-27",
+      "Artículo 27. Escudo."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
     ]
   ]
 };

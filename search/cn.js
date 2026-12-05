@@ -487,6 +487,36 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la prestación de cese de activida"
+    ],
+    [
+      "BOE-A-2020-13490",
+      "title2",
+      "art-3",
+      "Artículo 3. Subsidio por desempleo excepcional para per"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3",
+      "Artículo 3. Moratoria de préstamos hipotecarios otorgad"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud de la moratoria."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen de supervisión y sanción."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-12",
+      "Artículo 12. Beneficiarios."
     ]
   ],
   "cnig": [

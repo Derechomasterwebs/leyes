@@ -7463,6 +7463,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title12",
       "art-63",
       "Artículo 63. Relaciones con otros colegiados y colegiad"
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title5",
+      "art-19",
+      "Artículo 19. Funciones y régimen jurídico de la Comisió"
     ]
   ],
   "importacion": [
@@ -10369,6 +10375,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-6",
       "Artículo 6. Medidas para el cumplimiento de las obligac"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-44",
+      "Artículo 44. Gestión de las ayudas."
     ]
   ],
   "imponible": [
@@ -23025,6 +23037,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-9",
       "Artículo 9. Programas de muestreo y seguimiento de la c"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "implicara": [
@@ -27327,6 +27345,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-unico-concesion-por-las-delegaciones-de-economia-y-",
       "Artículo único. Concesión por las Delegaciones de Econo"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-39",
+      "Artículo 39. Características, compatibilidad y concurre"
     ]
   ],
   "impugnacion": [
@@ -29983,6 +30007,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas p"
     ]
   ],
   "implementados": [
@@ -31193,6 +31223,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-11",
       "Artículo 11. Oferta de Grados D."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "impidan": [
@@ -32927,6 +32963,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-31",
       "Artículo 31. Realización de la inspección de exportació"
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-5",
+      "Artículo 5. Diseño general de los planes de estudios."
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "impartirse": [
@@ -35858,6 +35906,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
     ],
     [
       "BOE-A-2021-10823",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-8297",
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
@@ -41259,6 +41319,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-11",
       "Artículo 11. Incapacidad para el ejercicio de la Abogac"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title6",
+      "art-23",
+      "Artículo 23. Impedimentos."
     ]
   ],
   "impagados": [
@@ -41417,6 +41483,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-16",
       "Artículo 16. Régimen de cobranza."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de las entidades avalistas."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-30",
+      "Artículo 30. Requisitos de las entidades aseguradoras."
     ]
   ],
   "implicando": [
@@ -43779,6 +43857,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-117",
       "Artículo 117. Escrito de defensa."
+    ],
+    [
+      "BOE-A-2020-4961",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencia y recursos."
     ]
   ],
   "impugnar": [
@@ -47317,6 +47401,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "articulo-duodecimo-modificacion-de-ley-45-1999-de-29-de-novi",
       "Artículo duodécimo. Modificación de Ley 45/1999, de 29 "
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los fabricantes."
     ]
   ],
   "impugnable": [
@@ -48657,6 +48747,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-121",
       "Artículo 121. Traslado a las partes."
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title2",
+      "art-8",
+      "Artículo 8. Impugnación del inventario y de la lista de"
     ]
   ],
   "imponerse": [
@@ -50449,6 +50545,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "articulo-decimotercero-modificacion-del-texto-refundido-de-l",
       "Artículo decimotercero. Modificación del texto refundid"
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title4",
+      "art-41",
+      "Artículo 41. Constitución."
     ]
   ],
   "impuesto": [
@@ -60977,6 +61079,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-9",
       "Artículo 9. Financiación y costes indirectos imputables"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title2",
+      "art-9",
+      "Artículo 9. Financiación y costes indirectos imputables"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-15",
+      "Artículo 15. Conceptos de gasto financiable."
     ]
   ],
   "imposible": [
@@ -63677,6 +63791,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "implicaciones": [
@@ -66055,6 +66175,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-9",
       "Artículo 9. Financiación y costes indirectos imputables"
+    ],
+    [
+      "BOE-A-2020-16346",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-35-2006-de-28-de-nov",
+      "Artículo segundo. Modificación de la Ley 35/2006, de 28"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-15",
+      "Artículo 15. Conceptos de gasto financiable."
     ]
   ],
   "imputados": [
@@ -66693,6 +66825,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-9",
       "Artículo 9. Financiación y costes indirectos imputables"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title2",
+      "art-9",
+      "Artículo 9. Financiación y costes indirectos imputables"
     ]
   ],
   "implantada": [
@@ -67141,6 +67279,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title12",
       "art-59",
       "Artículo 59. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-33",
+      "Artículo 33. Incumplimientos, reintegros y sanciones."
     ]
   ],
   "impugnadas": [
@@ -68579,6 +68723,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-11",
+      "Artículo 11. Sacrificio de reses de lidia fuera del mat"
     ]
   ],
   "impracticable": [
@@ -72289,6 +72439,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title4",
+      "art-15",
+      "Artículo 15. Declaración responsable para la comerciali"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title6",
+      "art-19",
+      "Artículo 19. Excepciones a la inscripción en el Registr"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "importado": [
@@ -74247,6 +74415,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Marco básico de los requisitos de elegibili"
+    ],
+    [
+      "BOE-A-2020-12355",
+      "title1",
+      "art-10",
+      "Artículo 10. Base imponible."
     ]
   ],
   "importarse": [
@@ -77411,6 +77585,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Financiación."
+    ],
+    [
+      "BOE-A-2020-16346",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-35-2006-de-28-de-nov",
+      "Artículo segundo. Modificación de la Ley 35/2006, de 28"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-15",
+      "Artículo 15. Conceptos de gasto financiable."
     ]
   ],
   "imposiciones": [
@@ -78255,6 +78441,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-10",
       "Artículo 10. Procedimientos de notificación de incident"
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title6",
+      "art-20",
+      "Artículo 20. Procedimiento de acceso a los recursos fit"
     ]
   ],
   "imserso": [
@@ -78395,6 +78593,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "articulo-noveno",
       "Artículo noveno."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "impulsen": [
@@ -78827,6 +79031,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title3",
+      "art-9",
+      "Artículo 9. Actualización del contenido de la informaci"
     ]
   ],
   "implicitas": [
@@ -80147,6 +80363,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-16",
       "Artículo 16. Derecho a distribuir publicaciones referid"
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido y ámbitos formativos de los módul"
     ]
   ],
   "implicado": [
@@ -80539,6 +80761,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title12",
       "art-63",
       "Artículo 63. Relaciones con otros colegiados y colegiad"
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-4",
+      "Artículo 4. Notificación de sucesos en las actividades "
     ]
   ],
   "imponerla": [
@@ -82359,6 +82587,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-46",
       "Artículo 46. Conciencia informativa e investigaciones."
+    ],
+    [
+      "BOE-A-2020-16346",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-12-2013-de-2-de-agos",
+      "Artículo primero. Modificación de la Ley 12/2013, de 2 "
     ]
   ],
   "impulsadas": [
@@ -83595,6 +83829,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-30",
       "Artículo 30. Ayudas de Estado por el incremento de los "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-18",
+      "Artículo 18. Importe total del apoyo financiero convoca"
     ]
   ],
   "impedida": [
@@ -84213,6 +84453,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "articulo-sesenta-y-nueve",
       "Artículo sesenta y nueve."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-10",
+      "Artículo 10. Destino del alcohol."
     ]
   ],
   "impugnabilidad": [
@@ -85837,6 +86083,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-2",
       "Artículo 2. Composición del Colegio."
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title4",
+      "art-11",
+      "Artículo 11. Otorgamiento de los títulos mediante el re"
     ]
   ],
   "implantados": [
@@ -86251,6 +86503,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-21",
       "Artículo 21. Obligaciones contables y deber de informac"
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-4",
+      "Artículo 4. El Jefe de Estado Mayor de la Defensa."
     ]
   ],
   "imprimiran": [
@@ -86589,6 +86847,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title11",
       "art-252",
       "Artículo 252."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title5",
+      "art-25",
+      "Artículo 25. Garantías para la inscripción en el Regist"
     ]
   ],
   "importadoras": [
@@ -86633,6 +86897,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-25",
       "Artículo 25. Incentivos a la inversión."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "impartirlos": [
@@ -87037,6 +87307,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-48",
       "Artículo 48. De la aportación de los colegios."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-6",
+      "Artículo 6. Concesión y efectos de la moratoria."
     ]
   ],
   "impagado": [
@@ -87469,6 +87745,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-11",
       "Artículo 11. Actos de imitación."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "impositiva": [
@@ -87947,6 +88229,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-63",
       "Artículo 63. Ámbito competencial y colaboración entre a"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "imo": [
@@ -88709,6 +88997,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-165",
       "Artículo 165."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-21",
+      "Artículo 21. Evisceración de piezas de caza silvestre."
     ]
   ],
   "imposibilitara": [
@@ -89653,6 +89947,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title4",
+      "art-16",
+      "Artículo 16. Modificaciones."
     ]
   ],
   "imprescindibilidad": [
@@ -89931,6 +90231,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-260-bis",
       "Artículo 260 bis. Control de la contaminación por almac"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title3",
+      "art-11",
+      "Artículo 11. Condiciones de autorización."
     ]
   ],
   "impedancia": [
@@ -90495,6 +90801,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas adicionales y acciones reforzadas."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "implicaron": [
@@ -90605,6 +90917,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-14",
       "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title2",
+      "art-5",
+      "Artículo 5. Manipuladores de las placas."
     ]
   ],
   "imputarle": [
@@ -90633,6 +90951,14 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Expedientes de regulación temporal de emple"
+    ]
+  ],
+  "imprimacion": [
+    [
+      "BOE-A-2020-12767",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los fabricantes."
     ]
   ]
 };

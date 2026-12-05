@@ -87,6 +87,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title1",
       "art-25",
       "Artículo 25. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "rco": [
@@ -397,6 +403,14 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title7",
       "art-108",
       "Artículo 108. Participación de los Municipios en los Tr"
+    ]
+  ],
+  "rce": [
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ]
 };

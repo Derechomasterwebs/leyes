@@ -5335,6 +5335,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title12",
       "art-63",
       "Artículo 63. Relaciones con otros colegiados y colegiad"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-12",
+      "Artículo 12. Tratamiento de los datos PNR."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-14",
+      "Artículo 14. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-15",
+      "Artículo 15. Protección de los datos de carácter person"
     ]
   ],
   "radial": [
@@ -6547,6 +6565,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-17",
       "Artículo 17. Órgano colegiado."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "raciales": [
@@ -9869,6 +9893,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-62",
       "Artículo 62. Escuelas de práctica jurídica."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-27",
+      "Artículo 27. Escudo."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y adscripción."
     ]
   ],
   "razonable": [
@@ -13319,6 +13367,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Efectos del reconocimiento oficial."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title4",
+      "art-12",
+      "Artículo 12. Declaración responsable para la apertura e"
     ]
   ],
   "ratificados": [
@@ -15473,6 +15533,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title5",
+      "art-19",
+      "Artículo 19. Funciones y régimen jurídico de la Comisió"
     ]
   ],
   "ratificado": [
@@ -15703,6 +15775,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ratificar": [
@@ -20253,6 +20331,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-12",
       "Artículo 12. Laboratorios y métodos de análisis."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-11",
+      "Artículo 11. Línea extraordinaria de financiación."
     ]
   ],
   "ratificadas": [
@@ -20399,6 +20483,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-128",
       "Artículo 128. Testimonios para el expediente del juicio"
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
     ]
   ],
   "ratificase": [
@@ -22313,6 +22403,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-37",
       "Artículo 37. Seguridad del tratamiento."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-12",
+      "Artículo 12. Uso de leche cruda procedente de rebaños q"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-11",
+      "Artículo 11. Línea extraordinaria de financiación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-12",
+      "Artículo 12. Beneficiarios."
     ]
   ],
   "racionalizar": [
@@ -23105,6 +23213,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-84",
       "Artículo 84. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title2",
+      "art-4",
+      "Artículo 4. El deber de información previa."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title3",
+      "art-7",
+      "Artículo 7. El deber de información en emergencia nucle"
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title4",
+      "art-12",
+      "Artículo 12. Actualización de la información previa."
     ]
   ],
   "rasante": [
@@ -23341,6 +23473,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-75",
       "Artículo 75. Obligaciones del titular."
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "razonamiento": [
@@ -24325,6 +24463,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-2-3",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "racistas": [
@@ -24929,6 +25073,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-16",
       "Artículo 16. Subordinación."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "racionales": [
@@ -26257,6 +26407,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-26",
       "Artículo 26. Tipos de instalaciones."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title3",
+      "art-6",
+      "Artículo 6. Autorización de apertura e inscripción regi"
     ]
   ],
   "radicara": [
@@ -30565,6 +30721,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-2-3",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-4",
+      "Artículo 4. Delitos de terrorismo y delitos graves."
     ]
   ],
   "rating": [
@@ -31253,6 +31415,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-82",
       "Artículo 82. Régimen de inspección."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "radiacion": [
@@ -31663,6 +31831,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-16",
       "Artículo 16. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rastreo": [
@@ -31689,6 +31863,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-23",
       "Artículo 23. Repoblación de la explotación."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "ramales": [
@@ -32165,6 +32345,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-97",
       "Artículo 97. Prerrogativas, tratamiento y distinciones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
     ]
   ],
   "raya": [
@@ -32341,6 +32527,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-48",
       "Artículo 48. Reducciones de la ayuda en la intervención"
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-25",
+      "Artículo 25. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-28",
+      "Artículo 28. Parámetros para el cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-33",
+      "Artículo 33. Pago de la ayuda a los beneficiarios."
     ]
   ],
   "radioactivos": [
@@ -32391,6 +32595,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title34",
       "art-574",
       "Artículo 574."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "razonando": [
@@ -35567,6 +35777,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-84",
       "Artículo 84. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title3",
+      "art-7",
+      "Artículo 7. El deber de información en emergencia nucle"
     ]
   ],
   "radiofaros": [
@@ -36095,6 +36311,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title13",
       "art-305",
       "Art. 305."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-30",
+      "Artículo 30. Requisitos para los establecimientos de co"
     ]
   ],
   "radioinmunoensayo": [
@@ -36993,6 +37215,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-84",
       "Artículo 84. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title2",
+      "art-4",
+      "Artículo 4. El deber de información previa."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title2",
+      "art-6",
+      "Artículo 6. Actualización del contenido de la informaci"
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title4",
+      "art-12",
+      "Artículo 12. Actualización de la información previa."
     ]
   ],
   "radionucleido": [
@@ -37169,6 +37421,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-81",
       "Artículo 81. Obligaciones de las compañías aéreas."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title2",
+      "art-4",
+      "Artículo 4. El deber de información previa."
     ]
   ],
   "radiofisica": [
@@ -38745,6 +39003,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de presentación."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "radicantes": [
@@ -39149,6 +39413,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-24",
       "Artículo 24. Infracciones."
+    ]
+  ],
+  "rai": [
+    [
+      "BOE-A-2020-13490",
+      "title1",
+      "art-1",
+      "Artículo 1. Subsidio especial por desempleo."
     ]
   ]
 };

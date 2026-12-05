@@ -6199,6 +6199,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-17",
       "Artículo 17. Creación del Fondo de recapitalización de "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
     ]
   ],
   "asignarse": [
@@ -6561,6 +6567,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-7",
+      "Artículo 7. Reparto de la ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-18",
+      "Artículo 18. Reparto de la ayuda."
     ]
   ],
   "asistencia": [
@@ -8221,6 +8245,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-17",
       "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-13971",
+      "title2",
+      "art-6",
+      "Artículo 6. Comité de selección."
+    ],
+    [
+      "BOE-A-2020-8683",
+      "title1",
+      "articulo-primero-modificacion-del-estatuto-de-la-agencia-esp",
+      "Artículo primero. Modificación del Estatuto de la Agenc"
+    ],
+    [
+      "BOE-A-2020-8683",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1460-2009-de-",
+      "Artículo segundo. Modificación del Real Decreto 1460/20"
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "asigna": [
@@ -8805,6 +8859,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title4",
+      "art-15",
+      "Artículo 15. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2020-12355",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos y definiciones."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-4",
+      "Artículo 4. El Jefe de Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-7",
+      "Artículo 7. Las organizaciones operativas y sus comanda"
     ]
   ],
   "asignados": [
@@ -13125,6 +13209,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-29",
       "Artículo 29. Cometido de los Peritos."
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los prestadores de servicio"
     ]
   ],
   "asimilables": [
@@ -22333,6 +22423,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas para la reducción de su endeudamien"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones del promotor."
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title3",
+      "art-10",
+      "Artículo 10. Responsabilidad de los prestadores de serv"
+    ],
+    [
+      "BOE-A-2020-8682",
+      "title1",
+      "art-5",
+      "Artículo 5. Convocatoria pública."
     ]
   ],
   "asumidos": [
@@ -26799,6 +26907,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Compartimentos de la Línea y asignación ent"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "aspecto": [
@@ -27665,6 +27779,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los proyectos de inversión y "
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asici": [
@@ -34237,6 +34363,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-14",
       "Artículo 14. Sanciones."
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios generales de los planes de estudi"
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-5",
+      "Artículo 5. Diseño general de los planes de estudios."
     ]
   ],
   "asignaturas": [
@@ -34857,6 +34995,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Atribución docente."
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios generales de los planes de estudi"
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-5",
+      "Artículo 5. Diseño general de los planes de estudios."
     ]
   ],
   "asociadas": [
@@ -38445,6 +38595,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-25",
       "Artículo 25. Determinación del Juez de garantías y reas"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones del investigador."
     ]
   ],
   "ascendientes": [
@@ -41719,6 +41875,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title3",
+      "art-7",
+      "Artículo 7. Diagnóstico de situación."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-12",
+      "Artículo 12. Condiciones generales."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-13",
+      "Artículo 13. Tiempos para ingreso o ascensos."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-17",
+      "Artículo 17. Procedimiento."
     ]
   ],
   "asumira": [
@@ -44955,6 +45135,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title11",
       "art-54",
       "Artículo 54. De la Junta Directiva."
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title4",
+      "art-15",
+      "Artículo 15. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de negociación de los planes "
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title3",
+      "art-17",
+      "Artículo 17. Dispensa de la utilización de togas."
     ]
   ],
   "asamblea": [
@@ -46261,6 +46459,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-7",
+      "Artículo 7. Asamblea Permanente."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title6",
+      "art-24",
+      "Artículo 24. Resolución de baja en la Orden."
     ]
   ],
   "asunto": [
@@ -55019,6 +55229,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-11",
       "Artículo 11. Patronato del Parque Nacional de la Sierra"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title3",
+      "art-21",
+      "Artículo 21. Actuaciones dentro de un mismo centro de d"
     ]
   ],
   "asesorar": [
@@ -56617,6 +56845,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-12",
+      "Artículo 12. Condiciones generales."
     ]
   ],
   "ascensores": [
@@ -57215,6 +57449,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivo y fines."
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-3",
+      "Artículo 3. Vigilancia de la cultura justa en la notifi"
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title2",
+      "art-3",
+      "Artículo 3. Excepciones."
     ]
   ],
   "asesoria": [
@@ -57781,6 +58027,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-10",
+      "Artículo 10. El Cuartel General."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title4",
+      "art-18",
+      "Artículo 18. El Cuartel General."
     ]
   ],
   "aspira": [
@@ -61365,6 +61623,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos para la organización de los cur"
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-4",
+      "Artículo 4. El Jefe de Estado Mayor de la Defensa."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-11",
+      "Artículo 11. El Mando de Operaciones."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-12",
+      "Artículo 12. El Centro de Inteligencia de las Fuerzas A"
     ]
   ],
   "asociarse": [
@@ -63433,6 +63709,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2020-13490",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso extraordinario a la prestación por d"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "asignan": [
@@ -65349,6 +65637,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-5",
+      "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
     ]
   ],
   "asegurado": [
@@ -68365,6 +68665,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-17",
       "Artículo 17. Exenciones."
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
     ]
   ],
   "asesor": [
@@ -70743,6 +71049,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "asimiladas": [
@@ -71333,6 +71645,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Prórroga de los expedientes de regulación t"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "asilados": [
@@ -72403,6 +72721,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-28",
+      "Artículo 28. El Estandarte."
     ]
   ],
   "asumirlas": [
@@ -74611,6 +74935,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title11",
       "art-108",
       "Artículo 108. Designación de los Vicepresidentes, Presi"
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title5",
+      "art-19",
+      "Artículo 19. Funciones y régimen jurídico de la Comisió"
     ]
   ],
   "asistieren": [
@@ -75227,6 +75557,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Financiación y cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-12",
+      "Artículo 12. Condiciones generales."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title6",
+      "art-23",
+      "Artículo 23. Impedimentos."
     ]
   ],
   "asciendan": [
@@ -76521,6 +76863,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-1",
       "Artículo 1. La Abogacía y sus principios rectores."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-12",
+      "Artículo 12. Condiciones generales."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-4",
+      "Artículo 4. El Jefe de Estado Mayor de la Defensa."
     ]
   ],
   "asequible": [
@@ -77501,6 +77861,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-13",
       "Artículo 13. Representación en la Junta General."
+    ],
+    [
+      "BOE-A-2020-10367",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-146-2019-de-1",
+      "Artículo primero. Modificación del Real Decreto 146/201"
     ]
   ],
   "asemejaran": [
@@ -78913,6 +79279,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "asistent": [
@@ -80649,6 +81021,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Condiciones contractuales."
+    ],
+    [
+      "BOE-A-2020-16346",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-12-2013-de-2-de-agos",
+      "Artículo primero. Modificación de la Ley 12/2013, de 2 "
     ]
   ],
   "ascienden": [
@@ -80949,6 +81327,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "asimetrica": [
@@ -81127,6 +81511,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-36",
       "Artículo 36. Facultades de las autoridades competentes "
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asas": [
@@ -81585,6 +81975,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-17",
       "Artículo 17. Creación del Fondo de recapitalización de "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
     ]
   ],
   "asimilar": [
@@ -82097,6 +82493,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-26",
       "Artículo 26. Procedimiento de designación de los LNR."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title4",
+      "art-20",
+      "Artículo 20. El Apoyo a la Fuerza."
     ]
   ],
   "asignandose": [
@@ -82147,6 +82549,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-21",
       "Artículo 21. Composición, elección y mandato."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-16",
+      "Artículo 16. Solicitudes de ingreso o ascenso."
     ]
   ],
   "asimilen": [
@@ -82697,6 +83105,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-22",
+      "Artículo 22. Entrega de piezas de caza por los cazadore"
     ]
   ],
   "aseveraciones": [
@@ -83393,6 +83807,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-5",
+      "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
     ]
   ],
   "ascenciendo": [
@@ -83639,6 +84059,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-23",
       "Artículo 23. Nombramiento."
+    ],
+    [
+      "BOE-A-2020-6925",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para obtener la distinción de fu"
     ]
   ],
   "ascendida": [
@@ -83725,6 +84151,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title45",
       "art-803-bis-f",
       "Artículo 803 bis f. Notificación del auto y citación de"
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
     ]
   ],
   "asambleayalajunta": [
@@ -84023,6 +84455,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ascendia": [
@@ -84057,6 +84495,14 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-25",
       "Artículo 25. Sanciones."
+    ]
+  ],
+  "asignacio": [
+    [
+      "BOE-A-2020-14370",
+      "title1",
+      "art-1",
+      "Artículo 1. Actualización de los criterios de distribuc"
     ]
   ]
 };

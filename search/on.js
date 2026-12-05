@@ -2095,6 +2095,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-13",
       "Artículo 13. Inscripción registral."
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho Imponible."
     ]
   ],
   "onzas": [
@@ -2645,6 +2651,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-6",
       "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "ondas": [
@@ -2911,6 +2923,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
     ]
   ],
   "ondeara": [

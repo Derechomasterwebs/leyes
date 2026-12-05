@@ -2417,6 +2417,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-9",
       "Artículo 9. Garantía de la coordinación interdepartamen"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bilateral": [
@@ -3271,6 +3277,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-14",
       "Artículo 14. Revalorización de las pensiones reconocida"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de transmisión de datos."
     ]
   ],
   "biodiversidad": [
@@ -4655,6 +4667,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title1",
+      "art-3",
+      "Artículo 3. Otorgamiento del régimen económico de energ"
     ]
   ],
   "biologica": [
@@ -5143,6 +5167,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bilaterales": [
@@ -5991,6 +6033,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos de las Cámaras."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title4",
+      "art-21",
+      "Artículo 21. Participación en el mercado de las instala"
     ]
   ],
   "biologicas": [
@@ -6497,6 +6545,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-24",
+      "Artículo 24. Comercialización de carne de reses lidiada"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-5",
+      "Artículo 5. Consentimiento informado y protección de lo"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title3",
+      "art-11",
+      "Artículo 11. Aspectos de un estudio observacional con m"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "billete": [
@@ -6829,6 +6901,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-11",
       "Artículo 11. Reducción del precio de los títulos multiv"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-5",
+      "Artículo 5. Datos del Registro de Nombres de Pasajeros "
     ]
   ],
   "billetes": [
@@ -7425,6 +7503,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Control sanitario de los pasajeros internac"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-5",
+      "Artículo 5. Datos del Registro de Nombres de Pasajeros "
     ]
   ],
   "bienal": [
@@ -11655,6 +11739,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Producciones y Mercado"
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "bim": [
@@ -11705,6 +11795,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo sobre la Calidad de la Arquitectura"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "biomecanica": [
@@ -12357,6 +12453,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-25",
       "Artículo 25. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-7",
+      "Artículo 7. Residuos que podrán admitirse en las distin"
     ]
   ],
   "bibliografia": [
@@ -13861,6 +13963,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-7",
+      "Artículo 7. Residuos que podrán admitirse en las distin"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos de vertido y normas de cálculo."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title7",
+      "art-19",
+      "Artículo 19. Obligaciones de información."
     ]
   ],
   "biorresiduos": [
@@ -13911,6 +14037,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-11",
       "Artículo 11. Medidas para la promoción del reciclado de"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bisfenol": [
@@ -14571,6 +14703,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-21",
       "Artículo 21. Medidas en materia de biocidas."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "biomedica": [
@@ -14681,6 +14819,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-14-2007-de-3-de-juli",
       "Artículo segundo. Modificación de la Ley 14/2007, de 3 "
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bilingue": [
@@ -15163,6 +15307,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-6",
+      "Artículo 6. Residuos y tratamientos no admisibles en un"
     ]
   ],
   "bianualmente": [
@@ -16529,6 +16679,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-6",
+      "Artículo 6. Garantías de transparencia e información."
     ]
   ],
   "bibliometria": [
@@ -16861,6 +17017,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title5",
+      "art-18",
+      "Artículo 18. Expedición de certificados de inscripción "
     ]
   ],
   "biocidal": [
@@ -17045,6 +17207,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Órgano asesor."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "bioticos": [
@@ -17293,6 +17461,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "bia": [
@@ -18125,6 +18299,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-10",
       "Artículo 10. Inspección ante mortem de aves de corral."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-20",
+      "Artículo 20. Suministro directo de productos primarios."
     ]
   ],
   "birf": [
@@ -18171,6 +18351,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "bigote": [
@@ -18209,6 +18395,14 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-24",
       "Artículo 24. Infracciones."
+    ]
+  ],
+  "bifuel": [
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ]
 };

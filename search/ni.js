@@ -6875,6 +6875,48 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-11",
       "Artículo 11. Objeto y finalidad del Registro Estatal de"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title2",
+      "art-5",
+      "Artículo 5. Manipuladores de las placas."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-40",
+      "Artículo 40. Beneficiarios."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-17",
+      "Artículo 17. Solicitudes de ayuda."
     ]
   ],
   "nie": [
@@ -7123,6 +7165,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-5",
       "Artículo 5. Derecho a percepción del bono social por pa"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
     ]
   ],
   "nietos": [
@@ -8039,6 +8087,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-13",
       "Artículo 13. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-2020-13026",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "nina": [
@@ -10013,6 +10067,28 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-unico-condiciones-especiales-de-aplicacion-del-regi",
       "Artículo único. Condiciones especiales de aplicación de"
+    ]
+  ],
+  "nico": [
+    [
+      "BOE-A-2020-14370",
+      "title1",
+      "art-1",
+      "Artículo 1. Actualización de los criterios de distribuc"
+    ]
+  ],
+  "nidpb": [
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-6",
+      "Artículo 6. Solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-17",
+      "Artículo 17. Solicitudes de ayuda."
     ]
   ]
 };

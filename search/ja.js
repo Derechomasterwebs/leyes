@@ -957,6 +957,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-13",
       "Artículo 13. Comunicación al Ministerio de Agricultura,"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "jaen": [
@@ -1165,6 +1171,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-5",
       "Artículo 5. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-8",
+      "Artículo 8. Responsable de protección de datos."
     ]
   ],
   "javier": [

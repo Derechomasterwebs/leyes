@@ -680,5 +680,13 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "art-1",
       "Artículo 1. Integración del Servicio Militar de Constru"
     ]
+  ],
+  "smart": [
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
+    ]
   ]
 };

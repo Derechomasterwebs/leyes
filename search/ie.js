@@ -229,6 +229,18 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-8",
       "Artículo 8. Entidades Colaboradoras en materia de segur"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title6",
+      "art-17",
+      "Artículo 17. Inspección de vertederos."
+    ],
+    [
+      "BOE-A-2020-6233",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y obligaciones relativas a los o"
     ]
   ],
   "iet": [

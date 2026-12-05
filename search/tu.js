@@ -4193,6 +4193,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Servicios de acogida a víctimas de violenci"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-3",
+      "Artículo 3. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes de Sostenibilidad Turística en Dest"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "tuvieran": [
@@ -5713,6 +5731,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title13",
       "art-141",
       "Artículo 141. Régimen aplicable a los profesionales de "
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title3",
+      "art-23",
+      "Artículo 23. Sustitución y refuerzo de letrados de la A"
     ]
   ],
   "tutora": [
@@ -12909,6 +12933,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "tutelado": [
@@ -13739,6 +13769,42 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Servicios de acogida a víctimas de violenci"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito objetivo de aplicación de la morator"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud de la moratoria."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-7",
+      "Artículo 7. Moratoria en el supuesto de arrendamiento d"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-11",
+      "Artículo 11. Línea extraordinaria de financiación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-12",
+      "Artículo 12. Beneficiarios."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "tumultuosos": [
@@ -14231,6 +14297,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-6",
       "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title6",
+      "art-19",
+      "Artículo 19. Excepciones a la inscripción en el Registr"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-11",
+      "Artículo 11. Línea extraordinaria de financiación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-28",
+      "Artículo 28. La Comisión de Evaluación."
     ]
   ],
   "tumbas": [
@@ -14903,6 +14993,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-5",
+      "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
     ]
   ],
   "turistica": [
@@ -15289,6 +15385,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-8",
       "Artículo 8. Solicitantes de los préstamos."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3",
+      "Artículo 3. Moratoria de préstamos hipotecarios otorgad"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes de Sostenibilidad Turística en Dest"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-12",
+      "Artículo 12. Beneficiarios."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-28",
+      "Artículo 28. La Comisión de Evaluación."
     ]
   ],
   "tuberia": [
@@ -15849,6 +15975,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-73",
       "Artículo 73. Impuesto sobre vehículos de tracción mecán"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Distribución del presupuesto total de las a"
     ]
   ],
   "turba": [
@@ -17315,6 +17453,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-82-2015-de-13",
       "Artículo segundo. Modificación del Real Decreto 82/2015"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-12",
+      "Artículo 12. Uso de leche cruda procedente de rebaños q"
     ]
   ],
   "tuberosum": [
@@ -17423,6 +17567,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-6",
       "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "tundido": [
@@ -17489,6 +17639,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
     ]
   ],
   "tupidos": [
@@ -17627,6 +17789,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-66",
       "Artículo 66. Subvenciones de apoyo al desplazamiento."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "turia": [
@@ -18133,6 +18301,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-18",
       "Artículo 18. Condiciones de los equipos y materiales."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos aplicables."
     ]
   ],
   "tunelillos": [
@@ -18299,6 +18473,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-7-4",
       "Artículo 7. Reparaciones."
+    ]
+  ],
+  "tunicados": [
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-20",
+      "Artículo 20. Suministro directo de productos primarios."
     ]
   ]
 };

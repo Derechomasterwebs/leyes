@@ -1725,6 +1725,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Compartimentos de la Línea y asignación ent"
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "bases": [
@@ -12799,6 +12805,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-16346",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-12-2013-de-2-de-agos",
+      "Artículo primero. Modificación de la Ley 12/2013, de 2 "
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-8",
+      "Artículo 8. Desarrollo del procedimiento de subasta."
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title3",
+      "art-16",
+      "Artículo 16. Exploraciones médico-forenses y de los equ"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de evaluación de las solicitudes"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title5",
+      "art-15",
+      "Artículo 15. Procedimientos de control y vigilancia dur"
     ]
   ],
   "basicas": [
@@ -13739,6 +13781,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-4-6",
       "Artículo 4. Centros de inspección periódica de botellas"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "basica": [
@@ -15135,6 +15183,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-14",
       "Artículo 14. Selección de los candidatos para el nombra"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-14",
+      "Artículo 14. Autoridades competentes."
     ]
   ],
   "baremar": [
@@ -24849,6 +24903,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de los prestadores de servicio"
     ]
   ],
   "basaran": [
@@ -25277,6 +25337,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-6",
       "Artículo 6. Medidas para el cumplimiento de las obligac"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-12",
+      "Artículo 12. Tratamiento de los datos PNR."
     ]
   ],
   "bastantes": [
@@ -26189,6 +26255,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
       "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-24",
+      "Artículo 24. Representación."
     ]
   ],
   "basen": [
@@ -27605,6 +27677,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-30",
       "Artículo 30. Parámetros de clasificación de los vehícul"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-28",
+      "Artículo 28. El Estandarte."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
     ]
   ],
   "baremo": [
@@ -28303,6 +28387,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-28",
+      "Artículo 28. Parámetros para el cálculo de la ayuda."
     ]
   ],
   "barnices": [
@@ -28909,6 +28999,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-8",
       "Artículo 8. Requisitos previos para participar en los c"
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-8",
+      "Artículo 8. Efectos de la superación de los planes de e"
     ]
   ],
   "bachillerato": [
@@ -32333,6 +32429,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "bajada": [
@@ -32623,6 +32725,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-27",
       "Artículo 27. Casilleros concentrados pluridomiciliarios"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "basura": [
@@ -32871,6 +32979,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-38",
       "Artículo 38. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "barata": [
@@ -35735,6 +35849,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-58",
       "Artículo 58. Poderes en avales y seguro de caución."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title2",
+      "art-7",
+      "Artículo 7. Presentación de poderes ante la Caja."
     ]
   ],
   "balonmano": [
@@ -37273,6 +37393,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "bajadas": [
@@ -38309,6 +38435,38 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-25",
       "Artículo 25. Sanciones."
+    ]
+  ],
+  "bambu": [
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-28",
+      "Artículo 28. El Estandarte."
+    ]
+  ],
+  "basculante": [
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ]
+  ],
+  "bala": [
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ]
+  ],
+  "balmis": [
+    [
+      "BOE-A-2020-8680",
+      "title1",
+      "articulo-unico-creacion-de-la-medalla-conmemorativa-de-la-op",
+      "Artículo único. Creación de la medalla conmemorativa de"
     ]
   ]
 };

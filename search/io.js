@@ -583,6 +583,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title9",
       "art-82",
       "Artículo 82. Régimen de inspección."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ion": [

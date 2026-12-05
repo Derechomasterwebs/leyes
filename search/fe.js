@@ -4003,6 +4003,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Materiales de las superficies en contac"
     ]
   ],
   "febrero": [
@@ -6599,6 +6605,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-77",
       "Artículo 77. Las asambleas de trabajadores."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-30",
+      "Artículo 30. Requisitos para los establecimientos de co"
     ]
   ],
   "federadas": [
@@ -11093,6 +11105,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-12",
       "Artículo 12. Funciones de las Cámaras."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
     ]
   ],
   "ferrocarriles": [
@@ -11793,6 +11811,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-17",
       "Artículo 17. Creación del Fondo de recapitalización de "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
     ]
   ],
   "ferial": [
@@ -12795,6 +12819,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-10",
       "Artículo 10. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2020-13490",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso extraordinario a la prestación por d"
     ]
   ],
   "ferrocarril": [
@@ -13881,6 +13911,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title3",
+      "art-7",
+      "Artículo 7. Diagnóstico de situación."
     ]
   ],
   "fedatario": [
@@ -14659,6 +14695,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-23",
       "Artículo 23. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2020-16346",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-12-2013-de-2-de-agos",
+      "Artículo primero. Modificación de la Ley 12/2013, de 2 "
+    ],
+    [
+      "BOE-A-2020-6233",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "fermentada": [
@@ -14825,6 +14873,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-24",
+      "Artículo 24. Comercialización de carne de reses lidiada"
     ]
   ],
   "feder": [
@@ -14893,6 +14953,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-18",
       "Artículo 18. Dirección de Programación y Seguimiento Ec"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las comunidades autónomas y"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title2",
+      "art-10",
+      "Artículo 10. Cofinanciación con fondos de la Unión Euro"
     ]
   ],
   "fermentadas": [
@@ -16495,6 +16567,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-26",
       "Artículo 26. Publicidad de la subasta."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title4",
+      "art-21",
+      "Artículo 21. Participación en el mercado de las instala"
     ]
   ],
   "festivo": [
@@ -17039,6 +17117,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6233",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fechado": [
@@ -17101,6 +17185,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-38",
       "Artículo 38. Gases medicinales."
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title5",
+      "art-18",
+      "Artículo 18. Sello y certificación de los Traductores J"
     ]
   ],
   "feminizadas": [
@@ -17297,6 +17387,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-30",
       "Artículo 30. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-7",
+      "Artículo 7. Asamblea Permanente."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-8",
+      "Artículo 8. Cancillería."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-9",
+      "Artículo 9. Gran Canciller."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title5",
+      "art-20",
+      "Artículo 20. Uso y empleo de las condecoraciones."
     ]
   ],
   "feminista": [
@@ -18229,6 +18343,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-31",
       "Artículo 31. Créditos extraordinarios en el Ministerio "
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorización de destiladores."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-8",
+      "Artículo 8. Resolución."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-19",
+      "Artículo 19. Resolución."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-30",
+      "Artículo 30. Resolución."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-31",
+      "Artículo 31. Reparto de la ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title5",
+      "art-36",
+      "Artículo 36. Controles y financiación."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title5",
+      "art-40",
+      "Artículo 40. Incompatibilidad."
     ]
   ],
   "fempa": [
@@ -19311,6 +19467,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "ferreteria": [
@@ -20855,6 +21017,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-20",
       "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "feminizacion": [
@@ -21109,6 +21277,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fertilizadas": [
@@ -21195,6 +21369,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-20",
       "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "fenotipica": [

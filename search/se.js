@@ -8727,6 +8727,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Prevalencia de la Seguridad durante todas l"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
     ]
   ],
   "seran": [
@@ -12107,6 +12113,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-16",
       "Artículo 16. La Junta Directiva."
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title2",
+      "art-10",
+      "Artículo 10. Cofinanciación con fondos de la Unión Euro"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-44",
+      "Artículo 44. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Formalización y presentación de solicitudes"
     ]
   ],
   "sentido": [
@@ -35245,6 +35269,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-9",
       "Artículo 9. Organización del cuarto curso."
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title3",
+      "art-11",
+      "Artículo 11. Aspectos de un estudio observacional con m"
+    ],
+    [
+      "BOE-A-2020-13971",
+      "title4",
+      "art-12",
+      "Artículo 12. Propuesta y comunicación de candidaturas."
     ]
   ],
   "semiespinal": [
@@ -37607,6 +37643,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title11",
       "art-56",
       "Artículo 56. De las altas, bajas y registro de colegiad"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-7",
+      "Artículo 7. Duración de los planes de estudios."
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
     ]
   ],
   "secretaria": [
@@ -42607,6 +42667,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-11",
       "Artículo 11. Justificación, liquidación del pago y rein"
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title5",
+      "art-18",
+      "Artículo 18. Sello y certificación de los Traductores J"
     ]
   ],
   "separados": [
@@ -44249,6 +44315,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-5",
+      "Artículo 5. Consentimiento informado y protección de lo"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-4",
+      "Artículo 4. Delitos de terrorismo y delitos graves."
     ]
   ],
   "sesgo": [
@@ -45235,6 +45313,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "servidores": [
@@ -51389,6 +51473,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-18",
       "Artículo 18. Transporte marítimo."
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-7",
+      "Artículo 7. Duración de los planes de estudios."
     ]
   ],
   "sesenta": [
@@ -53543,6 +53633,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-13",
       "Artículo 13. Suministro directo de alimentos preparados"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
     ]
   ],
   "semestral": [
@@ -54495,6 +54591,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-5",
+      "Artículo 5. Consentimiento informado y protección de lo"
     ]
   ],
   "sesgos": [
@@ -54671,6 +54773,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2020-13026",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "separadamente": [
@@ -56133,6 +56241,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas extraordinarias de desarrollo del a"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
     ]
   ],
   "senalar": [
@@ -56975,6 +57089,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-8",
       "Artículo 8. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title2",
+      "art-4",
+      "Artículo 4. Confidencialidad y protección de informació"
     ]
   ],
   "senor": [
@@ -57941,6 +58061,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-8",
       "Artículo 8. Gestión de incidentes de seguridad."
+    ],
+    [
+      "BOE-A-2020-13021",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-357-2015-de-8",
+      "Artículo segundo. Modificación del Real Decreto 357/201"
     ]
   ],
   "seguirse": [
@@ -58639,6 +58765,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-45",
       "Artículo 45. Bases del procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-15",
+      "Artículo 15. Conceptos de gasto financiable."
     ]
   ],
   "secreto": [
@@ -59813,6 +59945,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-30",
+      "Artículo 30. Requisitos para los establecimientos de co"
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "secretos": [
@@ -60499,6 +60643,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title2",
+      "art-4",
+      "Artículo 4. Confidencialidad y protección de informació"
     ]
   ],
   "setecientos": [
@@ -61367,6 +61517,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-14",
+      "Artículo 14. Ámbito de aplicación."
     ]
   ],
   "secreta": [
@@ -61831,6 +61987,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title11",
       "art-53",
       "Artículo 53. De la Junta General."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-6",
+      "Artículo 6. Capítulo."
     ]
   ],
   "senale": [
@@ -63245,6 +63407,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-131",
       "Artículo 131. Tramitación y efectos."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "seguros": [
@@ -69441,6 +69609,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title3",
+      "art-23",
+      "Artículo 23. Sustitución y refuerzo de letrados de la A"
     ]
   ],
   "selectivas": [
@@ -72605,6 +72779,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-16",
       "Artículo 16. Constitución de sociedades de responsabili"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2020-6233",
+      "title1",
+      "art-8",
+      "Artículo 8. Coordinación de los organismos notificados."
     ]
   ],
   "serle": [
@@ -73303,6 +73489,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-21",
       "Artículo 21. Procedimiento para la revalorización."
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de notificación de sucesos de la av"
     ]
   ],
   "seleccionan": [
@@ -75265,6 +75457,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-123",
       "Artículo 123. Motivos de sobreseimiento."
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title3",
+      "art-9",
+      "Artículo 9. Vigencia, seguimiento, evaluación y revisió"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-34",
+      "Artículo 34. Criterios de graduación de los posibles in"
     ]
   ],
   "sextuplo": [
@@ -75437,6 +75641,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-ter",
+      "Artículo 5 ter. Métodos de producción tradicionales."
     ]
   ],
   "senalizadas": [
@@ -76367,6 +76577,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8. El Patronato."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
     ]
   ],
   "senadores": [
@@ -78021,6 +78237,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title11",
       "art-78",
       "Artículo 78. Atribuciones de la Junta de Gobierno y del"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cuantía de las ayudas."
     ]
   ],
   "servidumbres": [
@@ -79043,6 +79265,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Entidades adheridas."
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido mínimo de los planes de igualdad."
     ]
   ],
   "selectivos": [
@@ -80619,6 +80847,42 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-9",
       "Artículo 9. Garantía de la coordinación interdepartamen"
+    ],
+    [
+      "BOE-A-2020-16346",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-12-2013-de-2-de-agos",
+      "Artículo primero. Modificación de la Ley 12/2013, de 2 "
+    ],
+    [
+      "BOE-A-2020-7277",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title6",
+      "art-20",
+      "Artículo 20. Procedimiento de acceso a los recursos fit"
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title6",
+      "art-22",
+      "Artículo 22. Productores de material vegetal de reprodu"
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title7",
+      "art-24",
+      "Artículo 24. Régimen sancionador."
     ]
   ],
   "sensibilizacion": [
@@ -83435,6 +83699,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-6",
+      "Artículo 6. Concesión y efectos de la moratoria."
     ]
   ],
   "segregacion": [
@@ -84121,6 +84391,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-6",
       "Artículo 6. Medidas para el cumplimiento de las obligac"
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title3",
+      "art-7",
+      "Artículo 7. Diagnóstico de situación."
     ]
   ],
   "secundario": [
@@ -86231,6 +86507,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-10",
       "Artículo 10. Plan Rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-18",
+      "Artículo 18. Consumo doméstico privado de ungulados dom"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "separables": [
@@ -89659,6 +89953,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-18",
       "Artículo 18. Órganos competentes para ordenar e instrui"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-8",
+      "Artículo 8. Desarrollo del procedimiento de subasta."
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-18",
+      "Artículo 18. Órganos competentes para ordenar e instrui"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-44",
+      "Artículo 44. Gestión de las ayudas."
     ]
   ],
   "seleccionara": [
@@ -89901,6 +90213,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Reglas para el llamamiento de candidatos i"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2020-6233",
+      "title1",
+      "art-8",
+      "Artículo 8. Coordinación de los organismos notificados."
     ]
   ],
   "seguidos": [
@@ -90401,6 +90725,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-58",
       "Artículo 58. Protección de la libertad e independencia "
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "serviran": [
@@ -90823,6 +91153,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-15",
       "Artículo 15. Extintores portátiles."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-30",
+      "Artículo 30. Requisitos para los establecimientos de co"
     ]
   ],
   "secuencia": [
@@ -91565,6 +91901,42 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title3",
+      "art-11",
+      "Artículo 11. Aspectos de un estudio observacional con m"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-8",
+      "Artículo 8. Desarrollo del procedimiento de subasta."
+    ],
+    [
+      "BOE-A-2020-13971",
+      "title4",
+      "art-13",
+      "Artículo 13. Jueces ad hoc."
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title2",
+      "art-10",
+      "Artículo 10. Cofinanciación con fondos de la Unión Euro"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-28",
+      "Artículo 28. La Comisión de Evaluación."
     ]
   ],
   "segundas": [
@@ -92019,6 +92391,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-4",
+      "Artículo 4. Delitos de terrorismo y delitos graves."
     ]
   ],
   "servirles": [
@@ -93693,6 +94071,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-37",
       "Artículo 37. Escrutinio, proclamación del resultado de "
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "secundaria": [
@@ -97383,6 +97767,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-3",
       "Artículo 3. Identificación de los colegiados y las cole"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "seminaristas": [
@@ -98605,6 +98995,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "senalandose": [
@@ -98759,6 +99155,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-30",
+      "Artículo 30. Requisitos para los establecimientos de co"
     ]
   ],
   "servida": [
@@ -99271,6 +99673,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-12",
       "Artículo 12. Criterios de evaluación de las solicitudes"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-8",
+      "Artículo 8. Desarrollo del procedimiento de subasta."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-31",
+      "Artículo 31. Reparto de la ayuda."
     ]
   ],
   "senador": [
@@ -103955,6 +104369,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-12",
       "Artículo 12. Financiación."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-33",
+      "Artículo 33. Pago de la ayuda a los beneficiarios."
     ]
   ],
   "sebastian": [
@@ -104573,6 +104993,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-ter",
+      "Artículo 5 ter. Métodos de producción tradicionales."
     ]
   ],
   "seco": [
@@ -104893,6 +105319,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-15",
       "Artículo 15. Extintores portátiles."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-ter",
+      "Artículo 5 ter. Métodos de producción tradicionales."
     ]
   ],
   "secundariamente": [
@@ -105475,6 +105907,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2020-7277",
+      "title2",
+      "art-11",
+      "Artículo 11. Resolución."
     ]
   ],
   "serias": [
@@ -106497,6 +106935,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de circulación."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title3",
+      "art-16",
+      "Artículo 16. Plazo máximo de entrega y fechas de inicio"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "semiurbanas": [
@@ -107265,6 +107721,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-54",
       "Artículo 54. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2020-8683",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-1460-2009-de-",
+      "Artículo segundo. Modificación del Real Decreto 1460/20"
     ]
   ],
   "sellarse": [
@@ -107537,6 +107999,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sedimentos": [
@@ -107659,6 +108127,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "separarlos": [
@@ -108819,6 +109293,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-28",
       "Artículo 28. Protección de datos desde el diseño y por "
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-5",
+      "Artículo 5. Consentimiento informado y protección de lo"
     ]
   ],
   "sexologica": [
@@ -109685,6 +110165,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-99",
       "Artículo 99. Autorización para que la Sociedad Estatal "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
     ]
   ],
   "secundara": [
@@ -109743,6 +110229,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14-2",
       "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-ter",
+      "Artículo 5 ter. Métodos de producción tradicionales."
     ]
   ],
   "segmentacion": [
@@ -110033,6 +110525,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-24",
       "Artículo 24. Adquisiciones derivadas del ejercicio de l"
+    ],
+    [
+      "BOE-A-2020-14370",
+      "title1",
+      "art-1",
+      "Artículo 1. Actualización de los criterios de distribuc"
     ]
   ],
   "sencillez": [
@@ -112037,6 +112535,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-102",
       "Artículo 102. Grados de perjuicio estético."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
     ]
   ],
   "separable": [
@@ -112111,6 +112615,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-281",
       "Artículo 281."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-28",
+      "Artículo 28. El Estandarte."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
     ]
   ],
   "sentarse": [
@@ -112321,6 +112837,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-24",
       "Artículo 24. Tramitación electrónica."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-23",
+      "Artículo 23. Tramitación electrónica."
     ]
   ],
   "serena": [
@@ -112685,6 +113207,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "senalizarse": [
@@ -113697,6 +114231,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-2",
       "Artículo 2. Objeto, secciones, y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-38",
+      "Artículo 38. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "sedavi": [
@@ -113937,6 +114483,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-3",
       "Art. 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-ter",
+      "Artículo 5 ter. Métodos de producción tradicionales."
     ]
   ],
   "separatorias": [
@@ -114207,6 +114759,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Suministros directos de setas por parte del"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-20",
+      "Artículo 20. Suministro directo de productos primarios."
     ]
   ],
   "semiconfinado": [
@@ -115903,6 +116461,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-42",
       "Artículo 42. Descripción de la práctica de cubiertas ve"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
     ]
   ],
   "segar": [
@@ -116949,6 +117513,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-28",
+      "Artículo 28. La Comisión de Evaluación."
     ]
   ],
   "sedentaria": [
@@ -117325,6 +117895,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "sextante": [
@@ -117369,6 +117945,74 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ]
+  ],
+  "serotipos": [
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
+    ]
+  ],
+  "secretari": [
+    [
+      "BOE-A-2020-14370",
+      "title1",
+      "art-1",
+      "Artículo 1. Actualización de los criterios de distribuc"
+    ]
+  ],
+  "servirian": [
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-19",
+      "Artículo 19. Período de conservación de los datos y des"
+    ]
+  ],
+  "semiautomaticas": [
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ]
+  ],
+  "seccionadas": [
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ]
+  ],
+  "semiautomatica": [
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ]
+  ],
+  "seminuevos": [
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ]
 };

@@ -2361,6 +2361,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-20",
       "Artículo 20. Medios de achique."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "globos": [
@@ -2429,6 +2435,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-14",
       "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
     ]
   ],
   "globalizador": [
@@ -2767,6 +2779,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-1",
       "Artículo 1. Títulos."
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title2",
+      "art-9",
+      "Artículo 9. Tramitación preferente."
     ]
   ],
   "glacial": [
@@ -2833,6 +2851,14 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-1",
       "Artículo 1. Localización de los dispositivos de los usu"
+    ]
+  ],
+  "glosarios": [
+    [
+      "BOE-A-2020-9271",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones de la Oficina de Interpretación d"
     ]
   ]
 };

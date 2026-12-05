@@ -5237,6 +5237,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Control sanitario de los pasajeros internac"
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "naviera": [
@@ -11699,6 +11705,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-5",
       "Artículo 5. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2020-13490",
+      "title1",
+      "art-1",
+      "Artículo 1. Subsidio especial por desempleo."
+    ],
+    [
+      "BOE-A-2020-13490",
+      "title2",
+      "art-3",
+      "Artículo 3. Subsidio por desempleo excepcional para per"
+    ],
+    [
+      "BOE-A-2020-13490",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso extraordinario a la prestación por d"
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantificación del número de personas traba"
     ]
   ],
   "navidad": [
@@ -14559,6 +14589,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las Cámaras."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "navarra": [
@@ -16365,6 +16407,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-17",
       "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones a la tenencia de determinados "
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "nace": [
@@ -17611,6 +17665,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title1",
+      "art-2",
+      "Artículo 2. Tramitación preferente de determinados proc"
     ]
   ],
   "naturalmente": [
@@ -18297,6 +18357,66 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-69",
       "Artículo 69. Solicitud de autorización de ensayo clínic"
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title3",
+      "art-7",
+      "Artículo 7. Acceso."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title3",
+      "art-8",
+      "Artículo 8. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title3",
+      "art-10",
+      "Artículo 10. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title3",
+      "art-12",
+      "Artículo 12. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title4",
+      "art-14",
+      "Artículo 14. Control y seguimiento de la utilización."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title4",
+      "art-16",
+      "Artículo 16. Acciones específicas en relación con las m"
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title4",
+      "art-17",
+      "Artículo 17. Medidas de control en el caso de acceso a "
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title5",
+      "art-19",
+      "Artículo 19. Funciones y régimen jurídico de la Comisió"
     ]
   ],
   "nacen": [

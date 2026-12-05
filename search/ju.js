@@ -16043,6 +16043,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-18",
       "Artículo 18. Órganos competentes para ordenar e instrui"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-18",
+      "Artículo 18. Órganos competentes para ordenar e instrui"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2020-4961",
+      "title2",
+      "art-8",
+      "Artículo 8. Disposiciones específicas sobre la solicitu"
     ]
   ],
   "jurisdiccional": [
@@ -23641,6 +23659,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2020-13490",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso extraordinario a la prestación por d"
     ]
   ],
   "jugada": [
@@ -24295,6 +24319,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. De las medidas de prevención y respuesta fr"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "justifican": [
@@ -25185,6 +25215,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de notificación de sucesos de la av"
     ]
   ],
   "jubilacion": [
@@ -26359,6 +26395,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-141",
       "Artículo 141. Jubilación voluntaria y anticipada."
+    ],
+    [
+      "BOE-A-2020-6925",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos para obtener la distinción de fu"
     ]
   ],
   "justifique": [
@@ -28007,6 +28049,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "justificaron": [
@@ -28375,6 +28429,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento especial de rectificación de"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-32",
+      "Artículo 32. Justificación, seguimiento y control de la"
     ]
   ],
   "justificado": [
@@ -31323,6 +31389,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-9",
       "Artículo 9. Financiación y costes indirectos imputables"
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos previos al inicio de los estudio"
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title2",
+      "art-9",
+      "Artículo 9. Financiación y costes indirectos imputables"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-15",
+      "Artículo 15. Conceptos de gasto financiable."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-31",
+      "Artículo 31. Modificación de la resolución de concesión"
     ]
   ],
   "justificandolo": [
@@ -43469,6 +43559,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "justificables": [
@@ -43731,6 +43827,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-9",
       "Artículo 9. Programas de muestreo y seguimiento de la c"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen de compatibilidad con ayudas para l"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-7",
+      "Artículo 7. Residuos que podrán admitirse en las distin"
     ]
   ],
   "jurado": [
@@ -44099,6 +44207,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-48",
       "Artículo 48. De la aportación de los colegios."
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title3",
+      "art-8",
+      "Artículo 8. Otorgamiento del título de Traductor Jurado"
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title4",
+      "art-9",
+      "Artículo 9. Definición."
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title4",
+      "art-10",
+      "Artículo 10. Exámenes y requisitos para acceder a los t"
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title4",
+      "art-11",
+      "Artículo 11. Otorgamiento de los títulos mediante el re"
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title4",
+      "art-12",
+      "Artículo 12. Ejercicio de la actividad."
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title5",
+      "art-17",
+      "Artículo 17. Traducciones o interpretaciones con caráct"
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title5",
+      "art-18",
+      "Artículo 18. Sello y certificación de los Traductores J"
     ]
   ],
   "justifica": [
@@ -45063,6 +45213,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2020-14370",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen aplicable a los remanentes de los f"
     ]
   ],
   "justificase": [
@@ -47009,6 +47165,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title3",
+      "art-14",
+      "Artículo 14. Celebración de actos procesales mediante p"
     ]
   ],
   "jubilados": [
@@ -47361,6 +47523,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-62",
       "Artículo 62. Examen de las oposiciones."
+    ],
+    [
+      "BOE-A-2020-13971",
+      "title2",
+      "art-6",
+      "Artículo 6. Comité de selección."
     ]
   ],
   "juro": [
@@ -48485,6 +48653,60 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-16",
       "Artículo 16. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones de la Oficina de Interpretación d"
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title4",
+      "art-9",
+      "Artículo 9. Definición."
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title4",
+      "art-12",
+      "Artículo 12. Ejercicio de la actividad."
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title4",
+      "art-13",
+      "Artículo 13. Registro de Traductores Jurados e Intérpre"
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title4",
+      "art-14",
+      "Artículo 14. Listado de Traductores Jurados e Intérpret"
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title4",
+      "art-15",
+      "Artículo 15. Carné."
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title4",
+      "art-16",
+      "Artículo 16. Honorarios."
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title5",
+      "art-17",
+      "Artículo 17. Traducciones o interpretaciones con caráct"
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title5",
+      "art-18",
+      "Artículo 18. Sello y certificación de los Traductores J"
     ]
   ],
   "juan": [
@@ -50977,6 +51199,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-31",
       "Artículo 31. Exención de la superación de la prueba de "
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "jurais": [
@@ -51023,6 +51251,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-22",
       "Artículo 22. Sujetos obligados a cotizar."
+    ],
+    [
+      "BOE-A-2020-6925",
+      "title3",
+      "art-6",
+      "Artículo 6. Reconocimiento de funcionaria o funcionario"
     ]
   ],
   "jubilen": [
@@ -51283,6 +51517,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title11",
       "art-78",
       "Artículo 78. Atribuciones de la Junta de Gobierno y del"
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title1",
+      "art-2",
+      "Artículo 2. Tramitación preferente de determinados proc"
     ]
   ],
   "juantegui": [

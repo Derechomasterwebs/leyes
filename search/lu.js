@@ -5909,6 +5909,36 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title2",
+      "art-5",
+      "Artículo 5. Responsabilidades y obligaciones del titula"
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5",
+      "Artículo 5. Solicitud de la moratoria."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title3",
+      "art-11",
+      "Artículo 11. Condiciones de autorización."
     ]
   ],
   "lucrativas": [

@@ -123,6 +123,12 @@ window.BOE_SEARCH_SHARDS["43"] = {
       "title1",
       "art-16",
       "Artículo 16. Plan extraordinario de promoción internaci"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-18",
+      "Artículo 18. Importe total del apoyo financiero convoca"
     ]
   ],
   "431o": [

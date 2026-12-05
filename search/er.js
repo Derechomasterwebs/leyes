@@ -2887,6 +2887,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2020-12355",
+      "title1",
+      "art-8",
+      "Artículo 8. Contribuyentes."
     ]
   ],
   "erradicar": [
@@ -3093,6 +3099,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2020-13026",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación y objetivos del Observatorio «Muje"
+    ],
+    [
+      "BOE-A-2020-13026",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "eran": [
@@ -3655,6 +3673,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-6",
+      "Artículo 6. Contribuyentes, sujetos pasivos y responsab"
     ]
   ],
   "eruptivos": [
@@ -3941,6 +3965,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-22",
       "Artículo 22. Ámbito del secreto profesional."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title3",
+      "art-10",
+      "Artículo 10. Plazos de validez, renovación, modificació"
     ]
   ],
   "erasmus": [
@@ -4265,6 +4295,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title9",
       "art-67",
       "Artículo 67. Suspensión y revocación de la calificación"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title3",
+      "art-10",
+      "Artículo 10. Plazos de validez, renovación, modificació"
     ]
   ],
   "erupcion": [

@@ -1672,5 +1672,13 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "art-8",
       "Artículo 8. Clasificación de las instalaciones portuari"
     ]
+  ],
+  "oles": [
+    [
+      "BOE-A-2020-14370",
+      "title1",
+      "art-1",
+      "Artículo 1. Actualización de los criterios de distribuc"
+    ]
   ]
 };

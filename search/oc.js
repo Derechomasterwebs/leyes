@@ -1511,6 +1511,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Asunción de fines, funciones y competencias"
+    ],
+    [
+      "BOE-A-2020-12360",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
     ]
   ],
   "ocasionados": [
@@ -4339,6 +4357,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-9",
+      "Artículo 9. Costes del vertido de residuos."
     ]
   ],
   "ocasion": [
@@ -6813,6 +6843,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-23",
       "Artículo 23. Descarga de aguas sucias."
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title4",
+      "art-15",
+      "Artículo 15. Actuaciones inspectoras."
     ]
   ],
   "ocupabilidad": [
@@ -7147,6 +7183,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-58",
       "Artículo 58. Carné radiológico."
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title3",
+      "art-7",
+      "Artículo 7. Diagnóstico de situación."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ocupaciones": [
@@ -10651,6 +10699,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Zonas vulnerables."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-7",
+      "Artículo 7. Evisceración parcial de canales en los mata"
     ]
   ],
   "ocupe": [
@@ -11879,6 +11933,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
     ]
   ],
   "ochenta": [
@@ -13903,6 +13963,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "articulo-octavo-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo octavo. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
     ]
   ],
   "ocupen": [
@@ -17185,6 +17257,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Personal en otras situaciones, sujeto al ré"
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title5",
+      "art-21",
+      "Artículo 21. Imposición."
     ]
   ],
   "oculten": [
@@ -19695,6 +19773,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-12355",
+      "title1",
+      "art-8",
+      "Artículo 8. Contribuyentes."
     ]
   ],
   "ocurrencia": [
@@ -20591,6 +20675,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-20",
       "Artículo 20. Sesiones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-9",
+      "Artículo 9. Gran Canciller."
     ]
   ],
   "ocasionan": [
@@ -20989,6 +21079,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-56",
       "Artículo 56. Ubicación en las Salas y dependencias judi"
+    ],
+    [
+      "BOE-A-2020-6925",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos inherentes a las distinciones de f"
     ]
   ],
   "ocuparen": [
@@ -21957,6 +22053,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. Prestaciones causadas por las y los profesi"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title2",
+      "art-3",
+      "Artículo 3. Limitaciones a la tenencia de determinados "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3",
+      "Artículo 3. Moratoria de préstamos hipotecarios otorgad"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito objetivo de aplicación de la morator"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "ocultando": [
@@ -22019,6 +22145,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-33",
+      "Artículo 33. Incumplimientos, reintegros y sanciones."
     ]
   ],
   "ocultado": [
@@ -23327,6 +23459,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "ocasionara": [
@@ -23835,6 +23973,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-39",
+      "Artículo 39. Características, compatibilidad y concurre"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-42",
+      "Artículo 42. Vigencia del programa y plazos para la pre"
     ]
   ],
   "oceania": [
@@ -24407,6 +24557,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title13",
       "articulo-ciento-veintitres",
       "Artículo ciento veintitrés."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ocana": [

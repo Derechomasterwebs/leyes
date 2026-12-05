@@ -3623,6 +3623,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-14",
       "Artículo 14. Suministradores 5G de alto riesgo y de rie"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "goce": [
@@ -5425,6 +5431,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-6",
       "Artículo 6. Concesión de la licencia."
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de notificación de sucesos de la av"
     ]
   ],
   "gocen": [
@@ -5913,6 +5925,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-13",
+      "Artículo 13. Consecuencias de la evaluación."
     ]
   ],
   "gob": [
@@ -6461,6 +6479,36 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-10",
       "Artículo 10. Resolución."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-23",
+      "Artículo 23. Tramitación electrónica."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-24",
+      "Artículo 24. Representación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-26",
+      "Artículo 26. Formalización y presentación de solicitude"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-29",
+      "Artículo 29. Instrucción del procedimiento y resolución"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-46",
+      "Artículo 46. Resolución y pago de las ayudas."
     ]
   ],
   "goya": [
@@ -7103,6 +7151,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "gomera": [
@@ -7330,6 +7384,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
     ],
     [
       "BOE-A-2021-10823",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2020-8297",
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."

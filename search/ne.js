@@ -5099,6 +5099,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-14",
+      "Artículo 14. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-15",
+      "Artículo 15. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "necesario": [
@@ -10693,6 +10711,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-59",
       "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title3",
+      "art-11",
+      "Artículo 11. Limitaciones de responsabilidad de los pre"
     ]
   ],
   "negarse": [
@@ -11121,6 +11145,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "negra": [
@@ -11195,6 +11225,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-14-2",
       "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "negro": [
@@ -12015,6 +12051,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-59",
       "Artículo 59. Deberes para con los otros profesionales d"
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de negociación de los planes "
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title2",
+      "art-5",
+      "Artículo 5. Acuerdos de refinanciación."
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen especial de la solicitud de declara"
     ]
   ],
   "necrofaga": [
@@ -13525,6 +13579,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-14",
       "Artículo 14. Contenido mínimo y condiciones esenciales "
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantificación del número de personas traba"
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title2",
+      "art-4",
+      "Artículo 4. Plazo para llevar a cabo la negociación."
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de negociación de los planes "
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la comisión negociadora."
     ]
   ],
   "negociadoras": [
@@ -13686,6 +13764,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
     ],
     [
       "BOE-A-2024-20402",
+      "title3",
+      "art-9",
+      "Artículo 9. Vigencia, seguimiento, evaluación y revisió"
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de negociación de los planes "
+    ],
+    [
+      "BOE-A-2020-12214",
       "title3",
       "art-9",
       "Artículo 9. Vigencia, seguimiento, evaluación y revisió"
@@ -15945,6 +16035,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2020-13021",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-877-2011-de-2",
+      "Artículo primero. Modificación del Real Decreto 877/201"
     ]
   ],
   "negociar": [
@@ -16655,6 +16751,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title12",
       "art-63",
       "Artículo 63. Relaciones con otros colegiados y colegiad"
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantificación del número de personas traba"
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title2",
+      "art-4",
+      "Artículo 4. Plazo para llevar a cabo la negociación."
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de negociación de los planes "
     ]
   ],
   "neonato": [
@@ -19937,6 +20051,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-14",
       "Artículo 14. Mandato de negociación."
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title2",
+      "art-4",
+      "Artículo 4. Plazo para llevar a cabo la negociación."
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "negociaran": [
@@ -20333,6 +20471,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-10",
       "Artículo 10. Solicitud de autorización y comunicación a"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "negociadores": [
@@ -20469,6 +20613,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-138",
       "Artículo 138. Obligaciones de información de los gestor"
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-5",
+      "Artículo 5. Base imponible."
     ]
   ],
   "negara": [
@@ -20761,6 +20911,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido y ámbitos formativos de los módul"
     ]
   ],
   "negociara": [
@@ -20823,6 +20979,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento de negociación de las medidas"
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de negociación de los planes "
     ]
   ],
   "negligentes": [
@@ -21473,6 +21635,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-34",
+      "Artículo 34. Características de las garantías mediante "
     ]
   ],
   "neta": [
@@ -26159,6 +26327,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title3",
+      "art-12",
+      "Artículo 12. Inicio de la prestación de servicios elect"
     ]
   ],
   "negar": [
@@ -27117,6 +27291,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-20",
       "Artículo 20. Obligaciones del productor inicial u otro "
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "negociantes": [
@@ -27185,6 +27365,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Constitución de la fianza."
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "negados": [
@@ -27273,6 +27459,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title3",
+      "art-13",
+      "Artículo 13. Energía de subasta."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title3",
+      "art-17",
+      "Artículo 17. Cómputo de la energía de subasta."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title3",
+      "art-18",
+      "Artículo 18. Retribución de las instalaciones acogidas "
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title3",
+      "art-18-bis",
+      "Artículo 18 bis. Adhesión a la retribución del régimen "
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title4",
+      "art-22",
+      "Artículo 22. Entidad responsable de la liquidación de l"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title4",
+      "art-23",
+      "Artículo 23. Liquidación de la energía de subasta."
     ]
   ],
   "neutro": [
@@ -28255,6 +28477,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-98",
       "Artículo 98. Negociación algorítmica como estrategia de"
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title3",
+      "art-10",
+      "Artículo 10. Tramitación y resolución."
     ]
   ],
   "negligencias": [
@@ -28737,6 +28965,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-11",
       "Artículo 11. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-6",
+      "Artículo 6. Residuos y tratamientos no admisibles en un"
     ]
   ],
   "network": [
@@ -30167,6 +30401,22 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-3-5",
       "Artículo 3. Clasificación de los depósitos criogénicos."
+    ]
+  ],
+  "nero": [
+    [
+      "BOE-A-2020-14370",
+      "title1",
+      "art-1",
+      "Artículo 1. Actualización de los criterios de distribuc"
+    ]
+  ],
+  "nedc": [
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ]
 };

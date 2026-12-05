@@ -11751,6 +11751,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de selección."
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title4",
+      "art-10",
+      "Artículo 10. Exámenes y requisitos para acceder a los t"
     ]
   ],
   "limitacion": [
@@ -16883,6 +16889,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-14",
       "Artículo 14. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
     ]
   ],
   "libertades": [
@@ -18009,6 +18021,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-10",
       "Artículo 10. Pago de las ayudas."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes de Sostenibilidad Turística en Dest"
     ]
   ],
   "listado": [
@@ -20021,6 +20039,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-42",
       "Artículo 42. Liderazgo."
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido y ámbitos formativos de los módul"
     ]
   ],
   "ligados": [
@@ -20437,6 +20461,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-9",
+      "Artículo 9. Costes del vertido de residuos."
     ]
   ],
   "licito": [
@@ -20703,6 +20733,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-11",
       "Artículo 11. Licitud del tratamiento."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-8",
+      "Artículo 8. Responsable de protección de datos."
     ]
   ],
   "limitada": [
@@ -24971,6 +25007,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-17",
+      "Artículo 17. Plazo de realización de las actuaciones."
     ]
   ],
   "librar": [
@@ -29609,6 +29651,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title11",
       "art-104",
       "Artículo 104. Funciones."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title5",
+      "art-18",
+      "Artículo 18. Expedición de certificados de inscripción "
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title2",
+      "art-5",
+      "Artículo 5. Revocación y suspensión de los certificados"
+    ],
+    [
+      "BOE-A-2020-14046",
+      "title2",
+      "art-6",
+      "Artículo 6. Identidad y atributos de los titulares de c"
     ]
   ],
   "liquidar": [
@@ -32103,6 +32163,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias clave y Perfil de salida del a"
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios generales de los planes de estudi"
     ]
   ],
   "linguisticos": [
@@ -32273,6 +32339,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones de los organismos notificados"
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones de la Oficina de Interpretación d"
     ]
   ],
   "libres": [
@@ -38267,6 +38339,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "liquidativo": [
@@ -39566,6 +39644,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
     ],
     [
       "BOE-A-2021-10823",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2020-8297",
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
@@ -41197,6 +41287,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-18",
       "Artículo 18. Anticipos de pagos."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-13",
+      "Artículo 13. Liberación de garantías."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-23",
+      "Artículo 23. Liberación de garantías."
     ]
   ],
   "listados": [
@@ -41523,6 +41625,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-36",
       "Artículo 36. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-8",
+      "Artículo 8. Resolución."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-19",
+      "Artículo 19. Resolución."
     ]
   ],
   "licitante": [
@@ -41845,6 +41959,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-33",
       "Artículo 33. Permuta de bienes y derechos."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-29",
+      "Artículo 29. Características del contrato de seguro de "
     ]
   ],
   "libradas": [
@@ -42543,6 +42663,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-34",
       "Artículo 34. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-5",
+      "Artículo 5. Importe de la ayuda."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-7",
+      "Artículo 7. Reparto de la ayuda."
     ]
   ],
   "litros": [
@@ -43271,6 +43403,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-20",
       "Artículo 20. Medios de achique."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-7",
+      "Artículo 7. Reparto de la ayuda."
     ]
   ],
   "ligadas": [
@@ -43687,6 +43825,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía variable."
     ]
   ],
   "lingotes": [
@@ -44489,6 +44633,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-14",
       "Artículo 14. Clasificación de combustibles."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "litografias": [
@@ -47535,6 +47685,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-21",
+      "Artículo 21. Régimen de garantías."
     ]
   ],
   "libere": [
@@ -48349,6 +48505,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-19",
       "Artículo 19. Medidas en materia de medicamentos."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-13",
+      "Artículo 13. Liberación de garantías."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-23",
+      "Artículo 23. Liberación de garantías."
     ]
   ],
   "liberar": [
@@ -48531,6 +48699,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-17",
       "Artículo 17. Presentación y formalización de solicitude"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación y formalización de solicitude"
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-13",
+      "Artículo 13. Liberación de garantías."
     ]
   ],
   "librara": [
@@ -49769,6 +49955,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Financiación y costes indirectos imputable"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes de Sostenibilidad Turística en Dest"
     ]
   ],
   "librados": [
@@ -50333,6 +50525,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Materiales de las superficies en contac"
     ]
   ],
   "limpio": [
@@ -50749,6 +50953,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title18",
       "art-88",
       "Artículo 88. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "ligas": [
@@ -51487,6 +51697,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. De la persona titular del registro central."
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de suplencias."
     ]
   ],
   "liquidan": [
@@ -53031,6 +53247,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title18",
       "art-91",
       "Artículo 91. Obligaciones de cooperación e información."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-29",
+      "Artículo 29. Comercialización de moluscos gasterópodos "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-38",
+      "Artículo 38. Objeto y ámbito de aplicación."
     ]
   ],
   "lisboa": [
@@ -53747,6 +53975,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title3",
+      "art-18-bis",
+      "Artículo 18 bis. Adhesión a la retribución del régimen "
     ]
   ],
   "liquidatorias": [
@@ -55181,6 +55415,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "articulo-cuarto-modificacion-de-la-ley-41-1999-de-12-de-novi",
       "Artículo cuarto. Modificación de la Ley 41/1999, de 12 "
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-5",
+      "Artículo 5. Base imponible."
     ]
   ],
   "liar": [
@@ -55531,6 +55771,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-14",
       "Artículo 14. Clasificación de combustibles."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Distribución del presupuesto total de las a"
     ]
   ],
   "licuado": [
@@ -55863,6 +56115,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-14",
       "Artículo 14. Clasificación de combustibles."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "linealmente": [
@@ -55939,6 +56197,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Características y cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-41",
+      "Artículo 41. Régimen de concesión, financiación y cuant"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Formalización y presentación de solicitudes"
     ]
   ],
   "litisconsorcio": [
@@ -57919,6 +58189,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Contenido y forma de las reivindicaciones."
+    ],
+    [
+      "BOE-A-2020-12355",
+      "title1",
+      "art-7",
+      "Artículo 7. Lugar de realización de las prestaciones de"
     ]
   ],
   "licenciatario": [
@@ -59315,6 +59591,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-110",
       "Artículo 110. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2020-14370",
+      "title1",
+      "art-3",
+      "Artículo 3. Distribución de los fondos."
     ]
   ],
   "libretas": [
@@ -59447,6 +59729,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-12",
       "Artículo 12. Productos fertilizantes nitrogenados."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-7",
+      "Artículo 7. Residuos que podrán admitirse en las distin"
     ]
   ],
   "lias": [
@@ -60539,6 +60833,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5",
+      "Artículo 5. Excepciones y adaptaciones en pequeños mata"
     ]
   ],
   "limpien": [
@@ -60981,6 +61281,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-3",
       "Artículo 3. Plan de restauración: requisitos generales "
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lixiviabilidad": [
@@ -61079,6 +61385,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title5",
+      "art-16",
+      "Artículo 16. Procedimiento de clausura y mantenimiento "
     ]
   ],
   "limpian": [
@@ -61643,6 +61961,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-13",
       "Artículo 13. Movimiento de los animales de las explotac"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-11",
+      "Artículo 11. Sacrificio de reses de lidia fuera del mat"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-24",
+      "Artículo 24. Comercialización de carne de reses lidiada"
     ]
   ],
   "ligamento": [
@@ -61969,6 +62305,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Denegación de las solicitudes de autorizaci"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Distribución del presupuesto total de las a"
     ]
   ],
   "liechtenstein": [
@@ -62093,6 +62441,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "lirica": [
@@ -62551,6 +62905,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-11",
+      "Artículo 11. Sacrificio de reses de lidia fuera del mat"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-24",
+      "Artículo 24. Comercialización de carne de reses lidiada"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-25",
+      "Artículo 25. Requisitos de información alimentaria y de"
     ]
   ],
   "lidie": [
@@ -62815,6 +63193,42 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-25",
       "Artículo 25. Sanciones."
+    ]
+  ],
+  "listaran": [
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-16",
+      "Artículo 16. Transporte de carne de ungulados doméstico"
+    ]
+  ],
+  "liadas": [
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-27",
+      "Artículo 27. Escudo."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
+    ]
+  ],
+  "litio": [
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ]
 };

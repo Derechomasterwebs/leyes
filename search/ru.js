@@ -259,6 +259,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-6",
       "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipo de proyectos."
     ]
   ],
   "rural": [
@@ -2357,6 +2369,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
       "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2020-10129",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-505-1985-de-6",
+      "Artículo segundo. Modificación del Real Decreto 505/198"
+    ],
+    [
+      "BOE-A-2020-10129",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1383-2008-de-",
+      "Artículo tercero. Modificación del Real Decreto 1383/20"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "rurales": [
@@ -4815,6 +4845,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "rubi": [
@@ -5529,6 +5565,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-7",
       "Artículo 7. Tanteo y retracto."
+    ],
+    [
+      "BOE-A-2020-8297",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "ruinas": [
@@ -5769,6 +5811,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title3",
+      "art-6",
+      "Artículo 6. Alojamiento a bordo de los buques pesqueros"
     ]
   ],
   "rumania": [
@@ -6431,6 +6479,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-7",
       "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para los estómagos de rumiantes "
     ]
   ],
   "ruleta": [
@@ -6841,6 +6895,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title9",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-24",
+      "Artículo 24. Comercialización de carne de reses lidiada"
     ]
   ],
   "rumasa": [

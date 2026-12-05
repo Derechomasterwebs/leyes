@@ -97,6 +97,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-6",
       "Artículo 6. Incardinación del informe de compatibilidad"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "drogas": [
@@ -1591,6 +1597,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-25",
       "Artículo 25. El Catálogo Español de Hábitats en Peligro"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title3",
+      "art-10",
+      "Artículo 10. Plazos de validez, renovación, modificació"
     ]
   ],
   "drenar": [

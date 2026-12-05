@@ -538,5 +538,13 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "art-14",
       "Artículo 14. Dirección General para Iberoamérica y el C"
     ]
+  ],
+  "oevv": [
+    [
+      "BOE-A-2020-4915",
+      "title6",
+      "art-21",
+      "Artículo 21. Inclusión de Variedades de conservación y "
+    ]
   ]
 };

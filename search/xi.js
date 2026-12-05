@@ -487,6 +487,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title3",
       "art-7",
       "Artículo 7. Conocimientos necesarios."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "xiv": [

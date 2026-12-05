@@ -2469,6 +2469,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-9",
       "Artículo 9. Coordinación."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "educacion": [
@@ -13269,6 +13275,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-23",
       "Artículo 23. Criterios y límites del valor catastral."
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "editen": [

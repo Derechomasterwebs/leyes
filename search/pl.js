@@ -9777,6 +9777,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-12",
+      "Artículo 12. El Centro de Inteligencia de las Fuerzas A"
     ]
   ],
   "planeamiento": [
@@ -14331,6 +14343,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-26",
       "Artículo 26. Aplicación de los fondos."
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-8",
+      "Artículo 8. Efectos de la superación de los planes de e"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-6",
+      "Artículo 6. Concesión y efectos de la moratoria."
     ]
   ],
   "plenamente": [
@@ -20175,6 +20199,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-14",
       "Artículo 14. Tramitación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de evaluación de las solicitudes"
     ]
   ],
   "pluralidad": [
@@ -21703,6 +21733,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Vocalías."
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title1",
+      "art-2",
+      "Artículo 2. Tramitación preferente de determinados proc"
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title2",
+      "art-9",
+      "Artículo 9. Tramitación preferente."
     ]
   ],
   "pluriprovinciales": [
@@ -22635,6 +22677,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-21",
       "Artículo 21. Junta de Inversiones Exteriores."
+    ],
+    [
+      "BOE-A-2020-14370",
+      "title1",
+      "art-2",
+      "Artículo 2. Destino de los fondos."
     ]
   ],
   "plenas": [
@@ -27067,6 +27115,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción de la condecoración."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
     ]
   ],
   "platino": [
@@ -27517,6 +27577,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-21",
       "Artículo 21. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "plasma": [
@@ -28141,6 +28207,54 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Tratamiento y honores."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos aplicables."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title2",
+      "art-5",
+      "Artículo 5. Manipuladores de las placas."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title3",
+      "art-7",
+      "Artículo 7. Procedimiento de evaluación de la conformid"
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title3",
+      "art-8",
+      "Artículo 8. Trazabilidad de placas y caracteres."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title4",
+      "art-9",
+      "Artículo 9. Vigilancia del mercado."
     ]
   ],
   "plastico": [
@@ -28647,6 +28761,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "plaguicidas": [
@@ -28865,6 +28985,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "plantacion": [
@@ -30141,6 +30267,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-26",
+      "Artículo 26. Beneficiarios."
     ]
   ],
   "plantas": [
@@ -31267,6 +31399,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-17",
       "Artículo 17. Creación del Fondo de recapitalización de "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
     ]
   ],
   "planchas": [
@@ -32031,6 +32169,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-6",
       "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pluripatologias": [
@@ -32679,6 +32823,102 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-7",
       "Artículo 7. Instalaciones y operaciones de tratamiento."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos aplicables."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title2",
+      "art-5",
+      "Artículo 5. Manipuladores de las placas."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title3",
+      "art-6",
+      "Artículo 6. Declaración de conformidad."
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title3",
+      "art-7",
+      "Artículo 7. Procedimiento de evaluación de la conformid"
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title3",
+      "art-8",
+      "Artículo 8. Trazabilidad de placas y caracteres."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title2",
+      "art-2",
+      "Artículo 2. Categorías."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title2",
+      "art-3",
+      "Artículo 3. Concesión."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-6",
+      "Artículo 6. Capítulo."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-8",
+      "Artículo 8. Cancillería."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title4",
+      "art-13",
+      "Artículo 13. Tiempos para ingreso o ascensos."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-28",
+      "Artículo 28. El Estandarte."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-30",
+      "Artículo 30. Pasadores."
+    ],
+    [
+      "BOE-A-2020-6925",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos inherentes a las distinciones de f"
     ]
   ],
   "pleito": [
@@ -37159,6 +37399,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-5-ter",
+      "Artículo 5 ter. Métodos de producción tradicionales."
     ]
   ],
   "plurilateral": [
@@ -37513,6 +37759,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-12",
       "Artículo 12. Establecimiento de los valores regionales "
+    ],
+    [
+      "BOE-A-2020-14960",
+      "title2",
+      "art-3",
+      "Artículo 3. Características de los estudios observacion"
     ]
   ],
   "pleamar": [
@@ -37765,6 +38017,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-27",
       "Artículo 27. Actividades susceptibles de subvención."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title4",
+      "art-27",
+      "Artículo 27. Requisitos de admisibilidad."
     ]
   ],
   "plantados": [
@@ -38683,6 +38941,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-13",
       "Art. 13º. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title5",
+      "art-18",
+      "Artículo 18. Expedición de certificados de inscripción "
     ]
   ],
   "plurianualmente": [
@@ -39067,6 +39331,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-15",
       "Artículo 15. Externalización de funciones."
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de negociación de los planes "
     ]
   ],
   "placebo": [
@@ -39625,6 +39895,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-347-2019-de-17-",
       "Artículo único. Modificación del Real Decreto 347/2019,"
+    ],
+    [
+      "BOE-A-2020-10367",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-347-2019-de-1",
+      "Artículo tercero. Modificación del Real Decreto 347/201"
+    ],
+    [
+      "BOE-A-2020-10367",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-orden-de-19-de-septiembre",
+      "Artículo cuarto. Modificación de la Orden de 19 de sept"
     ]
   ],
   "plioceno": [
@@ -39649,6 +39931,22 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ]
+  ],
+  "plegable": [
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ]
+  ],
+  "planea": [
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-13",
+      "Artículo 13. El Mando Conjunto del Ciberespacio."
     ]
   ]
 };

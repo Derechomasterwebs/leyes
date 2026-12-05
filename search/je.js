@@ -1731,6 +1731,36 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-7",
       "Artículo 7. Instalaciones y operaciones de tratamiento."
+    ],
+    [
+      "BOE-A-2020-6422",
+      "title3",
+      "art-9",
+      "Artículo 9. Oposición al traslado."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-4",
+      "Artículo 4. Instrumentos para la promoción al cambio a "
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title2",
+      "art-7",
+      "Artículo 7. Residuos que podrán admitirse en las distin"
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de suplencias."
     ]
   ],
   "jerarquica": [
@@ -3141,6 +3171,42 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimientos de tramitación de las autori"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title3",
+      "art-10",
+      "Artículo 10. Plazos de validez, renovación, modificació"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title4",
+      "art-13",
+      "Artículo 13. Procedimiento para la inscripción de entid"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title4",
+      "art-17",
+      "Artículo 17. Plazo y validez de las inscripciones."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title6",
+      "art-19",
+      "Artículo 19. Excepciones a la inscripción en el Registr"
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title6",
+      "art-21",
+      "Artículo 21. Plazo máximo para resolver una solicitud y"
     ]
   ],
   "jefatura": [
@@ -5229,6 +5295,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Lealtad."
+    ],
+    [
+      "BOE-A-2020-12214",
+      "title3",
+      "art-7",
+      "Artículo 7. Diagnóstico de situación."
     ]
   ],
   "jefa": [
@@ -5785,6 +5857,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-4",
       "Artículo 4. Efectos del reconocimiento oficial."
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title4",
+      "art-20",
+      "Artículo 20. El Apoyo a la Fuerza."
     ]
   ],
   "jerez": [

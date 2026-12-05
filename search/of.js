@@ -9885,6 +9885,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2020-16346",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-12-2013-de-2-de-agos",
+      "Artículo primero. Modificación de la Ley 12/2013, de 2 "
     ]
   ],
   "oficina": [
@@ -12175,6 +12181,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-70",
       "Artículo 70. Criterios especiales para la provisión de "
+    ],
+    [
+      "BOE-A-2020-8682",
+      "title1",
+      "art-5",
+      "Artículo 5. Convocatoria pública."
     ]
   ],
   "ofertada": [
@@ -15239,6 +15251,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-11",
       "Artículo 11. Cobertura por cuenta del Estado de los rie"
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones."
     ]
   ],
   "ofrecera": [
@@ -15957,6 +15975,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Presupuesto previo."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title2",
+      "art-8",
+      "Artículo 8. Desarrollo del procedimiento de subasta."
     ]
   ],
   "ofreceran": [
@@ -17311,6 +17335,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento de fijación de precio del mer"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title4",
+      "art-21",
+      "Artículo 21. Participación en el mercado de las instala"
     ]
   ],
   "ofendido": [

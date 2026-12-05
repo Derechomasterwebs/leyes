@@ -355,6 +355,18 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title1",
       "art-11",
       "Artículo 11. Objeto y finalidad del Registro Estatal de"
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title2",
+      "art-5",
+      "Artículo 5. Manipuladores de las placas."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Formalización y presentación de solicitudes"
     ]
   ],
   "dnsh": [

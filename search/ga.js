@@ -6605,6 +6605,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-44",
       "Artículo 44. Transferencias basadas en una decisión de "
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title3",
+      "art-14",
+      "Artículo 14. Celebración de actos procesales mediante p"
+    ],
+    [
+      "BOE-A-2020-5190",
+      "title2",
+      "art-5",
+      "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
     ]
   ],
   "garantizara": [
@@ -10713,6 +10725,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-15",
       "Artículo 15. Evaluación."
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "garantizando": [
@@ -16823,6 +16841,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-37",
       "Artículo 37. Financiación y distribución territorial de"
+    ],
+    [
+      "BOE-A-2020-16346",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-12-2013-de-2-de-agos",
+      "Artículo primero. Modificación de la Ley 12/2013, de 2 "
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-11424",
+      "title5",
+      "art-18",
+      "Artículo 18. Expedición de certificados de inscripción "
     ]
   ],
   "garantiza": [
@@ -18549,6 +18585,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-19",
       "Artículo 19. Derechos colectivos de las personas que tr"
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title3",
+      "art-14",
+      "Artículo 14. Celebración de actos procesales mediante p"
+    ],
+    [
+      "BOE-A-2020-7044",
+      "title4",
+      "art-8",
+      "Artículo 8. Protección de la salud y atención médica."
+    ],
+    [
+      "BOE-A-2020-6622",
+      "title3",
+      "art-8",
+      "Artículo 8. Contenido de la información en emergencia n"
     ]
   ],
   "garantizado": [
@@ -19657,6 +19711,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-6",
       "Artículo 6. Inversiones en suelo."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-segundo-aprobacion-de-las-instrucciones-tecnicas-co",
+      "Artículo segundo. Aprobación de las Instrucciones técni"
     ]
   ],
   "ganaderia": [
@@ -23971,6 +24037,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Integración de estructuras."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title2",
+      "art-11",
+      "Artículo 11. Solicitud de información."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento de cancelación y devolución "
     ]
   ],
   "garante": [
@@ -24399,6 +24477,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-55",
       "Artículo 55. Deber general de cooperación."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-13",
+      "Artículo 13. Incidencias."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de incautación de las garant"
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de las entidades avalistas."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-26",
+      "Artículo 26. Constitución de garantías mediante aval."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-28",
+      "Artículo 28. Incautación de garantías mediante aval."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-30",
+      "Artículo 30. Requisitos de las entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-31",
+      "Artículo 31. Constitución de garantías mediante seguro "
+    ],
+    [
+      "BOE-A-2020-14962",
+      "title3",
+      "art-33",
+      "Artículo 33. Incautación de garantías mediante seguro d"
     ]
   ],
   "garantes": [
@@ -27097,6 +27229,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del límite de altura de sobrev"
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones de la ayuda."
     ]
   ],
   "gallego": [
@@ -28979,6 +29117,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-18",
       "Artículo 18. Sistemas de ventilación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cuantía de las ayudas."
     ]
   ],
   "gasoleo": [
@@ -29515,6 +29665,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-20",
       "Artículo 20. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "gaseoso": [
@@ -33009,6 +33165,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-11",
       "Artículo 11. Líneas de fondeo."
+    ]
+  ],
+  "gallus": [
+    [
+      "BOE-A-2020-15872",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro directo de pequeñas cantidades "
+    ]
+  ],
+  "gasteropodos": [
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-20",
+      "Artículo 20. Suministro directo de productos primarios."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-29",
+      "Artículo 29. Comercialización de moluscos gasterópodos "
+    ]
+  ],
+  "galopando": [
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-27",
+      "Artículo 27. Escudo."
     ]
   ]
 };

@@ -30,5 +30,13 @@ window.BOE_SEARCH_SHARDS["gc"] = {
       "art-3",
       "Artículo 3. Definiciones."
     ]
+  ],
+  "gco2": [
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
+    ]
   ]
 };

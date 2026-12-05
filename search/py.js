@@ -439,6 +439,24 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-6",
       "Artículo 6. Características y cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2020-16346",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-12-2013-de-2-de-agos",
+      "Artículo primero. Modificación de la Ley 12/2013, de 2 "
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-41",
+      "Artículo 41. Régimen de concesión, financiación y cuant"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cuantía de las ayudas."
     ]
   ],
   "pymes": [
@@ -813,6 +831,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-8",
       "Artículo 8. Documentación requerida con la solicitud."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen de financiación."
     ]
   ],
   "pygmaeus": [
@@ -821,6 +845,14 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title4",
       "art-21",
       "Artículo 21. Primates."
+    ]
+  ],
+  "pymf": [
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cuantía de las ayudas."
     ]
   ]
 };

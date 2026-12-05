@@ -159,6 +159,12 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "title4",
       "art-26",
       "Artículo 26. Procedimiento de designación de los LNR."
+    ],
+    [
+      "BOE-A-2020-15874",
+      "title1",
+      "art-4",
+      "Artículo 4. Notificación de sucesos en las actividades "
     ]
   ],
   "sng": [

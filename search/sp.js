@@ -262,5 +262,13 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "art-25",
       "Artículo 25. Servicios y Unidades Técnicas de Protecció"
     ]
+  ],
+  "sprays": [
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
+    ]
   ]
 };

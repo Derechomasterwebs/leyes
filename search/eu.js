@@ -5267,6 +5267,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2020-12355",
+      "title1",
+      "art-8",
+      "Artículo 8. Contribuyentes."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-4",
+      "Artículo 4. Delitos de terrorismo y delitos graves."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
     ]
   ],
   "europa": [
@@ -5953,6 +5971,36 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-17",
       "Artículo 17. Creación del Fondo de recapitalización de "
+    ],
+    [
+      "BOE-A-2020-13971",
+      "title2",
+      "art-3",
+      "Artículo 3. Convocatoria."
+    ],
+    [
+      "BOE-A-2020-13971",
+      "title4",
+      "art-12",
+      "Artículo 12. Propuesta y comunicación de candidaturas."
+    ],
+    [
+      "BOE-A-2020-13971",
+      "title4",
+      "art-13",
+      "Artículo 13. Jueces ad hoc."
+    ],
+    [
+      "BOE-A-2020-9273",
+      "title3",
+      "art-21",
+      "Artículo 21. Publicidad."
+    ],
+    [
+      "BOE-A-2020-13025",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido y ámbitos formativos de los módul"
     ]
   ],
   "euromediterranea": [
@@ -5993,6 +6041,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-5",
       "Artículo 5. Diseño de estructuras de espacio aéreo perm"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
     ]
   ],
   "eurorregion": [
@@ -6445,6 +6499,36 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-12",
       "Artículo 12. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones y facultades."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-12",
+      "Artículo 12. Tratamiento de los datos PNR."
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-15",
+      "Artículo 15. Protección de los datos de carácter person"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-17",
+      "Artículo 17. Transferencia de datos a Europol."
     ]
   ],
   "eurotaxi": [
@@ -7129,6 +7213,14 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-20",
       "Artículo 20. Muestras."
+    ]
+  ],
+  "eudravigilance": [
+    [
+      "BOE-A-2020-14960",
+      "title4",
+      "art-15",
+      "Artículo 15. Comunicación de sospechas de reacciones ad"
     ]
   ]
 };

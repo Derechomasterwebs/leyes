@@ -121,6 +121,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title7",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-29",
+      "Artículo 29. Condecoraciones."
     ]
   ],
   "izquierda": [

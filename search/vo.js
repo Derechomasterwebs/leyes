@@ -11557,6 +11557,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-18",
       "Artículo 18. Las Secciones."
+    ],
+    [
+      "BOE-A-2020-9133",
+      "title3",
+      "art-6",
+      "Artículo 6. Capítulo."
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-9",
+      "Artículo 9. Convocatorias y sesiones."
     ]
   ],
   "voten": [
@@ -11643,6 +11655,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-26",
       "Artículo 26. Forma de adoptar acuerdos."
+    ],
+    [
+      "BOE-A-2020-10923",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación del convenio concursal."
     ]
   ],
   "volviendo": [
@@ -16701,6 +16719,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-30",
+      "Artículo 30. Requisitos para los establecimientos de co"
     ]
   ],
   "votantes": [
@@ -16881,6 +16905,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2020-4913",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
     ]
   ],
   "volcanica": [
@@ -18137,6 +18167,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-13",
       "Artículo 13. Desarrollo de proyectos para la investigac"
+    ],
+    [
+      "BOE-A-2020-13026",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "voladizas": [
@@ -18363,6 +18399,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-76",
       "Artículo 76. Impuesto sobre la cerveza."
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title2",
+      "art-11",
+      "Artículo 11. Justificación del destino del alcohol obte"
     ]
   ],
   "vocalia": [
@@ -18839,6 +18881,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-24",
       "Artículo 24. Composición."
+    ],
+    [
+      "BOE-A-2020-13026",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "voluminosos": [
@@ -18871,6 +18919,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos de temperatura de los productos "
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "volviendose": [
@@ -20089,6 +20143,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-5",
       "Artículo 5. Derecho a percepción del bono social por pa"
+    ]
+  ],
+  "volutas": [
+    [
+      "BOE-A-2020-9133",
+      "title7",
+      "art-31",
+      "Artículo 31. Insignias."
+    ]
+  ],
+  "volveria": [
+    [
+      "BOE-A-2020-7277",
+      "title1",
+      "art-3",
+      "Artículo 3. Listado de especies alóctonas potencialment"
+    ]
+  ],
+  "volcaran": [
+    [
+      "BOE-A-2020-5190",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión de la Organización por Procesos de "
     ]
   ]
 };

@@ -62,5 +62,19 @@ window.BOE_SEARCH_SHARDS["mm"] = {
       "art-9",
       "Artículo 9. Defectos."
     ]
+  ],
+  "mmta": [
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Cuantía de las ayudas."
+    ]
   ]
 };

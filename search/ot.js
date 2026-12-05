@@ -889,6 +889,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-18",
       "Artículo 18. Órganos competentes para ordenar e instrui"
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen de compatibilidad con ayudas para l"
     ]
   ],
   "otorgado": [
@@ -6595,6 +6607,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-25",
       "Artículo 25. Condiciones específicas de acceso a la res"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-3",
+      "Artículo 3. Establecimientos que producen alimentos con"
     ]
   ],
   "otorgue": [
@@ -10109,6 +10127,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-5",
       "Artículo 5. Facultades en la instrucción de los procedi"
+    ],
+    [
+      "BOE-A-2020-13971",
+      "title3",
+      "art-10",
+      "Artículo 10. Propuesta y comunicación de candidaturas."
+    ],
+    [
+      "BOE-A-2020-13971",
+      "title4",
+      "art-12",
+      "Artículo 12. Propuesta y comunicación de candidaturas."
     ]
   ],
   "otorgantes": [
@@ -11247,6 +11277,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-6",
       "Artículo 6. Financiación."
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-39",
+      "Artículo 39. Características, compatibilidad y concurre"
     ]
   ],
   "otorgarlos": [
@@ -12073,6 +12109,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-6",
       "Artículo 6. Prestaciones causadas por las y los profesi"
+    ],
+    [
+      "BOE-A-2020-9271",
+      "title5",
+      "art-17",
+      "Artículo 17. Traducciones o interpretaciones con caráct"
+    ],
+    [
+      "BOE-A-2020-10776",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias de la Agencia Española de Pro"
     ]
   ],
   "otorgable": [
@@ -12727,6 +12775,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-25",
       "Artículo 25. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-2020-4915",
+      "title3",
+      "art-8",
+      "Artículo 8. Autoridades competentes."
     ]
   ],
   "otc": [

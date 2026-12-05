@@ -1535,6 +1535,24 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-8",
       "Artículo 8. Entidades Colaboradoras en materia de segur"
+    ],
+    [
+      "BOE-A-2020-12767",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title6",
+      "art-17",
+      "Artículo 17. Inspección de vertederos."
+    ],
+    [
+      "BOE-A-2020-6233",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y obligaciones relativas a los o"
     ]
   ],
   "isla": [
@@ -2371,6 +2389,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-4",
       "Artículo 4. Seguimiento y control de las ayudas directa"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title4",
+      "art-14",
+      "Artículo 14. Procedimiento de admisión de residuos."
     ]
   ],
   "islenos": [
@@ -3879,6 +3909,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-8",
       "Artículo 8. Documentación requerida con la solicitud."
+    ]
+  ],
+  "isr": [
+    [
+      "BOE-A-2020-5190",
+      "title3",
+      "art-12",
+      "Artículo 12. El Centro de Inteligencia de las Fuerzas A"
     ]
   ]
 };

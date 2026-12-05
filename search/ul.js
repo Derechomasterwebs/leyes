@@ -5243,6 +5243,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-43",
       "Artículo 43. Principios generales de las transferencias"
+    ],
+    [
+      "BOE-A-2020-7311",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Documentación a presentar."
     ]
   ],
   "ultimaran": [
@@ -5445,6 +5451,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-43",
       "Artículo 43. Principios generales de las transferencias"
+    ],
+    [
+      "BOE-A-2020-13591",
+      "title5",
+      "art-33",
+      "Artículo 33. Tratamiento de los datos."
     ]
   ],
   "ultimacion": [
@@ -6249,6 +6261,30 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-16347",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
+      "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-15",
+      "Artículo 15. Reducción de la frecuencia de muestreos mi"
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ultrarrapida": [

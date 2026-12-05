@@ -1005,6 +1005,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-5",
       "Artículo 5. Vehículos de auxilio."
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-22",
+      "Artículo 22. Entrega de piezas de caza por los cazadore"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-23",
+      "Artículo 23. Comercialización de carne de ungulados dom"
+    ],
+    [
+      "BOE-A-2020-15872",
+      "title4",
+      "art-24",
+      "Artículo 24. Comercialización de carne de reses lidiada"
     ]
   ],
   "ira": [
@@ -2755,6 +2773,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-53",
       "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-7438",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "irrecurrible": [
@@ -4577,6 +4601,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-39",
       "Artículo 39. Extinción de la autorización o revocación "
+    ],
+    [
+      "BOE-A-2020-5898",
+      "title5",
+      "art-36",
+      "Artículo 36. Controles y financiación."
+    ],
+    [
+      "BOE-A-2020-4961",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones y clasificación de las no conf"
     ]
   ],
   "irrevocable": [
@@ -5445,6 +5481,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento para solicitar el reconocimie"
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "irrogarian": [
@@ -6447,6 +6489,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
+      "Artículo primero. Modificación del Reglamento de Armas,"
     ]
   ],
   "irrita": [
@@ -6883,6 +6931,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-16",
       "Artículo 16. Inversiones elegibles."
+    ]
+  ],
+  "irreversiblemente": [
+    [
+      "BOE-A-2020-9134",
+      "title1",
+      "articulo-segundo-aprobacion-de-las-instrucciones-tecnicas-co",
+      "Artículo segundo. Aprobación de las Instrucciones técni"
     ]
   ]
 };

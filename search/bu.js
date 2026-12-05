@@ -7017,6 +7017,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-12356",
+      "title1",
+      "art-2",
+      "Artículo 2. Hecho Imponible."
     ]
   ],
   "busquen": [
@@ -10519,6 +10525,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-35",
       "Artículo 35. Ejercicio como titular de un despacho."
+    ]
+  ],
+  "bufalas": [
+    [
+      "BOE-A-2020-15872",
+      "title2",
+      "art-12",
+      "Artículo 12. Uso de leche cruda procedente de rebaños q"
     ]
   ]
 };
