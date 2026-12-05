@@ -5797,6 +5797,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-16",
       "Artículo 16. Autorizaciones especiales de uso de espaci"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-48",
+      "Artículo 48. Interceptación de las comunicaciones y med"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-18",
+      "Artículo 18. Tratamiento y conservación de las imágenes"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-22",
+      "Artículo 22. Ámbito del secreto profesional."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title6",
+      "art-48",
+      "Artículo 48. Deberes de información e identificación."
     ]
   ],
   "gravemente": [
@@ -7511,6 +7541,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-16",
       "Artículo 16. Reintegro y graduación de incumplimientos."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de la resolución y reintegro "
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-25",
+      "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-14",
+      "Artículo 14. Incumplimiento, modificación de la resoluc"
     ]
   ],
   "gratuito": [
@@ -8823,6 +8871,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "gratuita": [
@@ -11963,6 +12017,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-12",
       "Artículo 12. Faltas graves."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-48",
+      "Artículo 48. Interceptación de las comunicaciones y med"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-15",
+      "Artículo 15. Sistemas de grabación de imágenes y sonido"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-16",
+      "Artículo 16. Instalación de sistemas fijos."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-18",
+      "Artículo 18. Tratamiento y conservación de las imágenes"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "graduado": [
@@ -14637,6 +14721,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-52",
       "Artículo 52. Letrados habilitados."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title7",
+      "art-26",
+      "Artículo 26. Aplicación de los fondos."
     ]
   ],
   "gran": [
@@ -15869,6 +15959,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-14",
       "Artículo 14. Sanciones."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ],
   "gravedad": [
@@ -17021,6 +17117,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2021-12614",
+      "title1",
+      "art-14",
+      "Artículo 14. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2021-6391",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones y sanciones."
     ]
   ],
   "grandes": [
@@ -18967,6 +19075,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-9-5",
       "Artículo 9. Inspección visual."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-22",
+      "Artículo 22. Ámbito del secreto profesional."
     ]
   ],
   "gracias": [
@@ -20447,6 +20567,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-10",
       "Artículo 10. Zonas de degustación en el comercio al por"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title6",
+      "art-51",
+      "Artículo 51. Asistencia entre autoridades de protección"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-30",
+      "Artículo 30. Ámbito."
     ]
   ],
   "graficos": [
@@ -20991,6 +21129,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-26",
       "Artículo 26. Publicidad de la subasta."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-75",
+      "Artículo 75. Acción social de los Colegios de la Abogac"
     ]
   ],
   "gramos": [
@@ -22135,6 +22279,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-5",
       "Artículo 5. Formalización de las operaciones de novació"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones generales de ejercicio de los "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "grabados": [
@@ -22227,6 +22383,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-49",
       "Artículo 49. Informes de investigación."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen disciplinario."
     ]
   ],
   "gravados": [
@@ -23747,6 +23909,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-10",
       "Artículo 10. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "gravado": [
@@ -23911,6 +24079,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-210",
       "Artículo 210."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "graven": [
@@ -24875,6 +25049,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title26",
       "art-1176",
       "Artículo 1176."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "grabara": [
@@ -25527,6 +25707,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-128",
+      "Artículo 128. Regla general."
     ]
   ],
   "gravar": [
@@ -25727,6 +25913,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-9",
       "Artículo 9. Potestades administrativas."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "gravimetrica": [
@@ -26491,6 +26683,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos ante los tribunales y en sus rela"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-80",
+      "Artículo 80. Solicitud."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-82",
+      "Artículo 82. Resolución judicial."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-86",
+      "Artículo 86. Control judicial de las medidas."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "gravosas": [
@@ -26577,6 +26793,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-82",
+      "Artículo 82. Resolución judicial."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-87",
+      "Artículo 87. Incumplimiento de las medidas."
     ]
   ],
   "graficas": [
@@ -26893,6 +27121,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Señalética informativa de los parques nacio"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "graneles": [
@@ -28681,6 +28915,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-53",
       "Artículo 53. Subvención por inversión fija generadora d"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-141",
+      "Artículo 141. Régimen aplicable a los profesionales de "
     ]
   ],
   "grabo": [
@@ -29737,6 +29977,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-9-6",
       "Artículo 9. Condiciones previas a la recarga."
+    ]
+  ],
+  "grillete": [
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-11",
+      "Artículo 11. Líneas de fondeo."
     ]
   ]
 };

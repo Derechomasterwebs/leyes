@@ -78,5 +78,21 @@ window.BOE_SEARCH_SHARDS["42"] = {
       "art-10",
       "Artículo 10. Financiación y costes indirectos imputable"
     ]
+  ],
+  "420c": [
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación."
+    ]
+  ],
+  "423o": [
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación."
+    ]
   ]
 };

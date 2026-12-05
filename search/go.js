@@ -4075,6 +4075,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-27",
+      "Artículo 27. Primera comparecencia para el traslado de "
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-123",
+      "Artículo 123. Motivos de sobreseimiento."
     ]
   ],
   "gozara": [
@@ -4671,6 +4683,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-5",
       "Artículo 5. Facultades en la instrucción de los procedi"
+    ],
+    [
+      "BOE-A-2021-5031",
+      "title1",
+      "art-7",
+      "Artículo 7. Integración de medios económicos y presupue"
     ]
   ],
   "gozan": [
@@ -5889,6 +5907,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de las personas cooperantes."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "gob": [
@@ -6389,6 +6413,54 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-17",
       "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-16",
+      "Artículo 16. Solicitud del certificado fitosanitario."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title7",
+      "art-23",
+      "Artículo 23. De las campañas específicas de exportación"
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-10",
+      "Artículo 10. Resolución."
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y trámites para la concesión de"
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-10",
+      "Artículo 10. Resolución."
     ]
   ],
   "goya": [
@@ -8527,6 +8599,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title8",
       "art-40",
       "Artículo 40. De las faltas."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-125",
+      "Artículo 125. Infracciones graves."
     ]
   ],
   "gonadal": [

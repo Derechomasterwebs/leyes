@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["dv"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "dvb": [

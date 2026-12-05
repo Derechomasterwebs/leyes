@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["a3"] = {
       "title4",
       "art-6",
       "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "a32": [
@@ -23,6 +29,12 @@ window.BOE_SEARCH_SHARDS["a3"] = {
       "title4",
       "art-6",
       "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ]
 };

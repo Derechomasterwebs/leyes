@@ -2881,6 +2881,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-10-7",
       "Artículo 10. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación y actuaciones financia"
     ]
   ],
   "erradicar": [
@@ -3203,6 +3209,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-24",
       "Artículo 24. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "erupciones": [
@@ -3637,6 +3649,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "eruptivos": [
@@ -3917,6 +3935,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-4",
       "Artículo 4. Requisitos de cada grupo de vehículo."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-22",
+      "Artículo 22. Ámbito del secreto profesional."
     ]
   ],
   "erasmus": [
@@ -4159,6 +4183,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-14",
       "Artículo 14. Franqueo y pago de los servicios postales."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-20",
+      "Artículo 20. Intervención para rectificaciones y alusio"
     ]
   ],
   "erha": [
@@ -4765,6 +4795,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Acciones formativas vinculadas a las exenci"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-5",
+      "Artículo 5. Derecho a percepción del bono social por pa"
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-2",
+      "Artículo 2. Normal funcionamiento de los servicios de i"
     ]
   ],
   "eras": [
@@ -4973,6 +5015,30 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-8-8",
       "Artículo 8. Reparaciones."
+    ]
+  ],
+  "ergonomicos": [
+    [
+      "BOE-A-2021-11472",
+      "title3",
+      "art-16",
+      "Artículo 16. Evaluación de riesgos y planificación de l"
+    ]
+  ],
+  "ero": [
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-15",
+      "Artículo 15. Certificado fitosanitario de exportación o"
+    ]
+  ],
+  "ertes": [
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-2",
+      "Artículo 2. Compartimentos de la Línea y asignación ent"
     ]
   ]
 };

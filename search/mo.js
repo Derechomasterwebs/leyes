@@ -8943,6 +8943,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-25",
       "Artículo 25. Condiciones específicas de acceso a la res"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación del Fondo de recapitalización de "
     ]
   ],
   "modificara": [
@@ -9461,6 +9467,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Prestación extraordinaria por cese de activ"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestación extraordinaria por cese de activ"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-5",
+      "Artículo 5. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestación extraordinaria de cese de activi"
     ]
   ],
   "motor": [
@@ -10689,6 +10713,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-71",
       "Artículo 71. Cese."
+    ],
+    [
+      "BOE-A-2021-6305",
+      "title1",
+      "articulo-unico-concesion-por-las-delegaciones-de-economia-y-",
+      "Artículo único. Concesión por las Delegaciones de Econo"
     ]
   ],
   "motivo": [
@@ -19437,6 +19467,66 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-10",
       "Artículo 10. Solicitud de autorización de uso de una em"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-14",
+      "Artículo 14. Clasificación de combustibles."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-15",
+      "Artículo 15. Extintores portátiles."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-16",
+      "Artículo 16. Sistemas fijos de extinción de incendios."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-17",
+      "Artículo 17. Sistemas de detección de gases."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-18",
+      "Artículo 18. Sistemas de ventilación."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-20",
+      "Artículo 20. Medios de achique."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-24",
+      "Artículo 24. Infracciones."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "mortalidad": [
@@ -19667,6 +19757,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-4",
       "Artículo 4. Responsabilidades en materia de higiene, bi"
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
     ]
   ],
   "monitorizacion": [
@@ -20155,6 +20251,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "modulos": [
@@ -23549,6 +23651,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title1",
+      "art-4",
+      "Artículo 4. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "modificar": [
@@ -28175,6 +28289,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-108",
       "Art. 108."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title3",
+      "art-7",
+      "Artículo 7. Instalaciones y operaciones de tratamiento."
     ]
   ],
   "motivaron": [
@@ -31995,6 +32115,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-8-8",
       "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-12",
+      "Artículo 12. Juntas Generales ordinarias y extraordinar"
     ]
   ],
   "moderar": [
@@ -35609,6 +35735,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos para obtener la condición de de"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-30",
+      "Artículo 30. Declaración de la persona investigada."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-73",
+      "Artículo 73. Ampliación a nuevos hechos o personas."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "motivarlo": [
@@ -35725,6 +35869,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-36",
       "Artículo 36. Conformidad del menor."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "modifique": [
@@ -37175,6 +37325,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-39",
       "Artículo 39. Moción de censura."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-80",
+      "Artículo 80. Cese."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-105",
+      "Artículo 105. Cese del Presidente."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-106",
+      "Artículo 106. Moción de censura."
     ]
   ],
   "mociones": [
@@ -38279,6 +38447,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Criterios objetivos de concesión de las sub"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "montes": [
@@ -39103,6 +39277,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-6",
       "Artículo 6. Gestión de las unidades de conservación gen"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title4",
+      "art-9",
+      "Artículo 9. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-22",
+      "Artículo 22. Facultades de actuación de los inspectores"
     ]
   ],
   "monetaria": [
@@ -39489,6 +39675,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-14",
       "Artículo 14. Límites al derecho de acceso."
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso del Instituto de Crédito Oficial a c"
     ]
   ],
   "moral": [
@@ -40193,6 +40385,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-49",
       "Artículo 49. Funciones docentes."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "movimiento": [
@@ -42609,6 +42807,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-15",
       "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "mobiliarios": [
@@ -43013,6 +43217,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-32",
       "Artículo 32. Custodia de los bienes."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "motivados": [
@@ -43665,6 +43875,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-12",
       "Artículo 12. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "movilizarlo": [
@@ -45065,6 +45281,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-35",
       "Artículo 35. Depósito y tratamiento de los envíos posta"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "mostrando": [
@@ -45193,6 +45415,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-33",
       "Artículo 33. Relaciones con la ciudadanía."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "montadas": [
@@ -45967,6 +46195,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-40",
       "Artículo 40. Documentación de las actuaciones de la ins"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-103",
+      "Artículo 103. Supuestos de urgencia."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "motivando": [
@@ -46367,6 +46607,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-6",
       "Artículo 6. Gestión de las unidades de conservación gen"
+    ],
+    [
+      "BOE-A-2021-11237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-11237",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del límite de altura de sobrev"
     ]
   ],
   "monaco": [
@@ -47019,6 +47271,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-segundo-modificacion-del-reglamento-por-el-que-se-r",
       "Artículo segundo. Modificación del Reglamento por el qu"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "montada": [
@@ -47203,6 +47461,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-14",
+      "Artículo 14. Equipamientos culturales, espectáculos púb"
     ]
   ],
   "mobiliario": [
@@ -48533,6 +48797,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-31",
       "Artículo 31. Cesiones de derechos de ayuda básica a la "
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "motorizados": [
@@ -48669,6 +48945,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "moleculares": [
@@ -49663,6 +49945,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title3",
+      "art-18",
+      "Artículo 18. Transporte marítimo."
     ]
   ],
   "mostrado": [
@@ -49987,6 +50275,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-74",
       "Artículo 74. Obligaciones del promotor, monitor e inves"
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-7",
+      "Artículo 7. Investigación."
     ]
   ],
   "monitoras": [
@@ -50227,6 +50521,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-37",
       "Artículo 37. Financiación y distribución territorial de"
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento de reconocimiento de los cono"
     ]
   ],
   "monitorios": [
@@ -51197,6 +51497,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito de aplicación y desarrollo mediante "
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title2",
+      "art-7",
+      "Artículo 7. Extensión del plazo de solicitud y de durac"
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title2",
+      "art-8",
+      "Artículo 8. Duración total de las moratorias y suspensi"
     ]
   ],
   "modulo": [
@@ -52559,6 +52871,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos para obtener la condición de de"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-20",
+      "Artículo 20. Publicidad."
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de de"
     ]
   ],
   "modernizar": [
@@ -52791,6 +53115,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-33",
       "Artículo 33. Mantenimiento de la condición de convenido"
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title2",
+      "art-7",
+      "Artículo 7. Extensión del plazo de solicitud y de durac"
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title2",
+      "art-8",
+      "Artículo 8. Duración total de las moratorias y suspensi"
     ]
   ],
   "mobiliarias": [
@@ -53028,6 +53364,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2022-1189",
+      "title2",
+      "art-9",
+      "Artículo 9. Concurrencia de pensiones."
+    ],
+    [
+      "BOE-A-2021-1135",
       "title2",
       "art-9",
       "Artículo 9. Concurrencia de pensiones."
@@ -53373,6 +53715,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
     ]
   ],
   "monoparental": [
@@ -54121,6 +54469,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-13",
       "Artículo 13. Condiciones de seguridad de los nuevos uso"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "moto": [
@@ -54457,6 +54811,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-118",
       "Artículo 118. Derechos profesionales."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-14",
+      "Artículo 14. Moderación de los intereses moratorios."
     ]
   ],
   "modificaran": [
@@ -54691,6 +55051,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-18",
       "Artículo 18. Base de cálculo. Determinación de la cuant"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-14",
+      "Artículo 14. Moderación de los intereses moratorios."
     ]
   ],
   "mostrare": [
@@ -55929,6 +56295,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, ámbito y competencia del Colegi"
     ]
   ],
   "motriz": [
@@ -56653,6 +57025,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-16",
       "Artículo 16. Las Direcciones Funcionales."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "motivaria": [
@@ -56759,6 +57137,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Expediente de regulación temporal de empleo"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title1",
+      "art-2",
+      "Artículo 2. Expedientes de regulación temporal de emple"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title1",
+      "art-2",
+      "Artículo 2. Expedientes de regulación temporal de emple"
     ]
   ],
   "moralidad": [
@@ -57101,6 +57491,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-13",
       "Artículo 13. Fijación de la renta."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "monitorizables": [
@@ -57253,6 +57649,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-13",
       "Artículo 13. Competencias del Pleno."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-23",
+      "Artículo 23. Decreto de incoación."
     ]
   ],
   "morales": [
@@ -57479,6 +57881,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-4",
       "Artículo 4. Sujeción al Código de Buenas Prácticas."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-13",
+      "Artículo 13. Formalización en escritura pública."
     ]
   ],
   "moluscos": [
@@ -57843,6 +58251,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "moradores": [
@@ -58883,6 +59297,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-16",
+      "Artículo 16. Instalación de sistemas fijos."
     ]
   ],
   "montepio": [
@@ -59601,6 +60021,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones en el ámbito de la responsabil"
     ]
   ],
   "mortuoria": [
@@ -59731,6 +60157,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-14",
       "Artículo 14. Características del procedimiento de concu"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title5",
+      "art-23",
+      "Artículo 23. Descarga de aguas sucias."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-2",
+      "Artículo 2. Compartimentos de la Línea y asignación ent"
     ]
   ],
   "motociclismo": [
@@ -59885,6 +60323,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-61",
       "Artículo 61. Reglas generales."
+    ],
+    [
+      "BOE-A-2021-5867",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de solicitar la clasificación de"
     ]
   ],
   "monitorizada": [
@@ -62891,6 +63335,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-15",
       "Artículo 15. Inaplicación de intereses moratorios."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-14",
+      "Artículo 14. Moderación de los intereses moratorios."
     ]
   ],
   "mostrarlas": [
@@ -63017,6 +63467,60 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ]
+  ],
+  "monfrague": [
+    [
+      "BOE-A-2021-11237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-11237",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del límite de altura de sobrev"
+    ]
+  ],
+  "molesten": [
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
+    ]
+  ],
+  "montan": [
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
+    ]
+  ],
+  "motorizacion": [
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-15",
+      "Artículo 15. Extintores portátiles."
+    ]
+  ],
+  "monederos": [
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ]
+  ],
+  "motopropulsor": [
+    [
+      "BOE-A-2021-5868",
+      "title3",
+      "art-5",
+      "Artículo 5. Obligaciones relativas a la entrega y recog"
     ]
   ]
 };

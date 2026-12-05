@@ -4649,6 +4649,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title10",
       "art-228",
       "Artículo 228."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-44",
+      "Artículo 44. Dictamen pericial."
     ]
   ],
   "niegue": [
@@ -4813,6 +4819,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title12",
       "articulo-ciento-nueve",
       "Artículo ciento nueve."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "ninos": [
@@ -6833,6 +6845,36 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-7",
       "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-8",
+      "Artículo 8. Documentación requerida con la solicitud."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-4",
+      "Artículo 4. Garantía de suministro de agua y energía a "
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-5",
+      "Artículo 5. Derecho a percepción del bono social por pa"
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-8",
+      "Artículo 8. Documentación a presentar por los interesad"
+    ],
+    [
+      "BOE-A-2021-4194",
+      "title1",
+      "art-11",
+      "Artículo 11. Objeto y finalidad del Registro Estatal de"
     ]
   ],
   "nie": [
@@ -7069,6 +7111,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-4",
+      "Artículo 4. Garantía de suministro de agua y energía a "
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-5",
+      "Artículo 5. Derecho a percepción del bono social por pa"
     ]
   ],
   "nietos": [
@@ -9467,6 +9521,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-26",
       "Artículo 26. Obligación de las aeronaves en el agua de "
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-10",
+      "Artículo 10. Luces, marcas y señales acústicas."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
     ]
   ],
   "nieblas": [
@@ -9883,6 +9949,70 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "nieves": [
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-4",
+      "Artículo 4. Zona periférica de protección."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-5",
+      "Artículo 5. Área de influencia socioeconómica."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-8",
+      "Artículo 8. Gestión del Parque Nacional."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-10",
+      "Artículo 10. Plan Rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-11",
+      "Artículo 11. Patronato del Parque Nacional de la Sierra"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
+    ]
+  ],
+  "nisr": [
+    [
+      "BOE-A-2020-16842",
+      "title1",
+      "articulo-unico-condiciones-especiales-de-aplicacion-del-regi",
+      "Artículo único. Condiciones especiales de aplicación de"
     ]
   ]
 };

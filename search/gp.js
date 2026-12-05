@@ -15,6 +15,12 @@ window.BOE_SEARCH_SHARDS["gp"] = {
       "title3",
       "art-18",
       "Artículo 18. Otras obligaciones del conductor."
+    ],
+    [
+      "BOE-A-2021-9559",
+      "title1",
+      "art-1",
+      "Artículo 1. Localización de los dispositivos de los usu"
     ]
   ]
 };

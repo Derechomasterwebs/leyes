@@ -6187,6 +6187,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-17",
       "Artículo 17. Autorizaciones de uso terapéutico."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-20",
+      "Artículo 20. Otorgamiento de licencias previas de funci"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación del Fondo de recapitalización de "
     ]
   ],
   "asignarse": [
@@ -6543,6 +6555,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-21",
       "Artículo 21. Financiación y distribución territorial de"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "asistencia": [
@@ -8185,6 +8203,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Oficina de Coordinación para la Presidencia"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
     ]
   ],
   "asigna": [
@@ -12871,6 +12907,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones avícolas"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-100",
+      "Artículo 100. Escrito de solicitud."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-106",
+      "Artículo 106. Incidente para la ampliación de la prueba"
     ]
   ],
   "aseguradas": [
@@ -22267,6 +22315,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-6",
       "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title5",
+      "art-35",
+      "Artículo 35. Ejercicio como titular de un despacho."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-2",
+      "Artículo 2. Compartimentos de la Línea y asignación ent"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas para la reducción de su endeudamien"
     ]
   ],
   "asumidos": [
@@ -26727,6 +26793,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Créditos extraordinarios."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-2",
+      "Artículo 2. Compartimentos de la Línea y asignación ent"
     ]
   ],
   "aspecto": [
@@ -38367,6 +38439,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
       "Artículo primero. Modificación del Reglamento del Impue"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-25",
+      "Artículo 25. Determinación del Juez de garantías y reas"
     ]
   ],
   "ascendientes": [
@@ -41635,6 +41713,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-85",
       "Artículo 85. Efectos económicos y administrativos de la"
+    ],
+    [
+      "BOE-A-2021-4907",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
     ]
   ],
   "asumira": [
@@ -44853,6 +44937,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-7",
       "Artículo 7. Sesiones del Patronato."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title2",
+      "art-3",
+      "Artículo 3. Tratamiento y honores."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-108",
+      "Artículo 108. Designación de los Vicepresidentes, Presi"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title11",
+      "art-54",
+      "Artículo 54. De la Junta Directiva."
     ]
   ],
   "asamblea": [
@@ -46153,6 +46255,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Personal en las situaciones de servicio act"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "asunto": [
@@ -50159,6 +50267,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones de realización de los controle"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-23",
+      "Artículo 23. Decreto de incoación."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-27",
+      "Artículo 27. Primera comparecencia para el traslado de "
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-30",
+      "Artículo 30. Declaración de la persona investigada."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "asistentes": [
@@ -51345,6 +51483,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-75",
       "Artículo 75. Estudios posteriores a la autorización."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
     ]
   ],
   "asistenciales": [
@@ -54857,6 +55013,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10",
       "Artículo 10. Financiación y costes indirectos imputable"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-11",
+      "Artículo 11. Patronato del Parque Nacional de la Sierra"
     ]
   ],
   "asesorar": [
@@ -56025,6 +56187,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-44",
       "Artículo 44. Procedimiento para la rectificación regist"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-27",
+      "Artículo 27. Primera comparecencia para el traslado de "
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-30",
+      "Artículo 30. Declaración de la persona investigada."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-31",
+      "Artículo 31. Declaración de la persona investigada con "
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-81",
+      "Artículo 81. Comparecencia de las partes."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title6",
+      "art-53",
+      "Artículo 53. Relación del profesional de la Abogacía co"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-125",
+      "Artículo 125. Infracciones graves."
     ]
   ],
   "asimila": [
@@ -57011,6 +57209,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Consejo de Gestores de Reservas de la Biosf"
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivo y fines."
     ]
   ],
   "asesoria": [
@@ -57571,6 +57775,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-12",
       "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "aspira": [
@@ -59997,6 +60207,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Prestación extraordinaria de cese de activ"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestación extraordinaria por cese de activ"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-7",
+      "Artículo 7. Prestación por cese de actividad compatible"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-8",
+      "Artículo 8. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-5",
+      "Artículo 5. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la prestación de cese de activida"
     ]
   ],
   "asociativas": [
@@ -60443,6 +60689,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Destinatarios y requisitos."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-6",
+      "Artículo 6. Características y cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-8",
+      "Artículo 8. Documentación requerida con la solicitud."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title4",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones."
     ]
   ],
   "asociativa": [
@@ -60715,6 +60985,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-6",
+      "Artículo 6. Características y cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-8",
+      "Artículo 8. Documentación requerida con la solicitud."
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title6",
+      "art-51",
+      "Artículo 51. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito de aplicación del r"
     ]
   ],
   "asesora": [
@@ -61041,6 +61347,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-16",
       "Artículo 16. De la asistencia de personas expertas y as"
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones generales en materia de formac"
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title3",
+      "art-7",
+      "Artículo 7. Conocimientos necesarios."
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para la organización de los cur"
     ]
   ],
   "asociarse": [
@@ -61205,6 +61529,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title5",
+      "art-43",
+      "Artículo 43. Ejercicio de la Abogacía en régimen de col"
     ]
   ],
   "asume": [
@@ -63091,6 +63421,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Prestación extraordinaria de cese de activ"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-9",
+      "Artículo 9. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-8",
+      "Artículo 8. Prestación extraordinaria de cese de activi"
     ]
   ],
   "asignan": [
@@ -65001,6 +65343,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Desempeño de la sustitución o medida de ap"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "asegurado": [
@@ -69017,6 +69365,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-46",
       "Artículo 46. Comité Sancionador Antidopaje."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-62",
+      "Artículo 62. Relaciones con los clientes y las clientas"
     ]
   ],
   "asignable": [
@@ -69907,6 +70261,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Oficina de Coordinación para la Presidencia"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-26",
+      "Artículo 26. Derechos de la persona investigada."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "asientan": [
@@ -70127,6 +70511,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-8",
       "Artículo 8. Naturaleza de los órganos arbitrales."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "asegurables": [
@@ -70347,6 +70737,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Puesta en servicio."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "asimiladas": [
@@ -70925,6 +71321,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Beneficios en materia de cotización de los "
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title1",
+      "art-1",
+      "Artículo 1. Prórroga de los expedientes de regulación t"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title1",
+      "art-1",
+      "Artículo 1. Prórroga de los expedientes de regulación t"
     ]
   ],
   "asilados": [
@@ -71453,6 +71861,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-23",
       "Artículo 23. Medidas de apoyo al sector agrario a travé"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "astillado": [
@@ -71871,6 +72285,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-104",
+      "Artículo 104. Aseguramiento de la fuente de prueba."
     ]
   ],
   "asentadas": [
@@ -72825,6 +73245,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title11",
       "art-39",
       "Artículo 39. Supuestos especiales de aplazamiento y fra"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "asegurarles": [
@@ -72915,6 +73353,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-11",
       "Artículo 11. Efectos por variación en las competencias "
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title3",
+      "art-22",
+      "Artículo 22. Derecho de acceso del interesado a sus dat"
     ]
   ],
   "asturias": [
@@ -73727,6 +74171,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Historial militar."
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, carácter singular de las ayudas y f"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-12",
+      "Artículo 12. Obligaciones de los beneficiarios."
     ]
   ],
   "asistiran": [
@@ -74131,6 +74599,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-24",
+      "Artículo 24. Entrada y registro en despachos profesiona"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-108",
+      "Artículo 108. Designación de los Vicepresidentes, Presi"
     ]
   ],
   "asistieren": [
@@ -74437,6 +74917,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-31",
       "Artículo 31. Recursos económicos."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-27",
+      "Artículo 27. Funciones del Presidente o la Presidenta."
     ]
   ],
   "ascienda": [
@@ -75651,6 +76143,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-51",
       "Artículo 51. Requisitos de los solicitantes."
+    ],
+    [
+      "BOE-A-2021-7842",
+      "title1",
+      "articulo-unico-aprobacion-del-cuadro-medico-de-exclusiones-p",
+      "Artículo único. Aprobación del cuadro médico de exclusi"
     ]
   ],
   "asignarle": [
@@ -76017,6 +76515,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-22",
       "Artículo 22. Auditoría relativa al sistema de evaluació"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title2",
+      "art-1",
+      "Artículo 1. La Abogacía y sus principios rectores."
     ]
   ],
   "asequible": [
@@ -76979,6 +77483,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-82",
       "Artículo 82. Servicios especiales."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-51",
+      "Artículo 51. Investigaciones transfronterizas."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-13",
+      "Artículo 13. Representación en la Junta General."
     ]
   ],
   "asemejaran": [
@@ -77205,6 +77727,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "asegurandose": [
@@ -77324,6 +77852,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
     ],
     [
       "BOE-A-2025-8649",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-42",
+      "Artículo 42. Facultad investigadora de los Fiscales eur"
+    ],
+    [
+      "BOE-A-2020-16258",
       "title2",
       "art-5",
       "Artículo 5. Funciones."
@@ -78211,6 +78751,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-16",
       "Artículo 16. De la asistencia de personas expertas y as"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title6",
+      "articulo-decimocuarto-modificacion-de-la-ley-23-2015-de-21-d",
+      "Artículo decimocuarto. Modificación de la Ley 23/2015, "
     ]
   ],
   "asumirse": [
@@ -78651,6 +79197,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-30",
+      "Artículo 30. Ámbito."
     ]
   ],
   "asesoro": [
@@ -79477,6 +80029,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-16",
       "Artículo 16. Reintegro y graduación de incumplimientos."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "asentara": [
@@ -80191,6 +80755,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-25",
       "Artículo 25. Terminación y efectos del acuerdo."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "asesoradas": [
@@ -80973,6 +81543,48 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2021-12614",
+      "title1",
+      "art-8",
+      "Artículo 8. Cuantía y financiación."
+    ],
+    [
+      "BOE-A-2021-6391",
+      "title1",
+      "art-8",
+      "Artículo 8. Cuantía y financiación."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-octavo-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo octavo. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, ámbito de aplicación y creación de "
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-10",
+      "Artículo 10. Creación de la «Línea para la reestructura"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación del Fondo de recapitalización de "
     ]
   ],
   "asimilar": [
@@ -81189,6 +81801,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-22",
       "Artículo 22. Comisión de coordinación."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-18",
+      "Artículo 18. Incompatibilidades."
     ]
   ],
   "aspiracion": [
@@ -81603,6 +82221,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title8",
+      "art-26",
+      "Artículo 26. Tipos de instalaciones."
     ]
   ],
   "asesorando": [
@@ -81647,6 +82271,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title7",
+      "art-55",
+      "Artículo 55. Deber general de cooperación."
     ]
   ],
   "asilada": [
@@ -82381,6 +83011,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Unidad de cobertura."
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
     ]
   ],
   "asignarlo": [
@@ -82671,6 +83307,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-18",
       "Artículo 18. Recuperación de las inversiones, o su valo"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-11",
+      "Artículo 11. Líneas de fondeo."
     ]
   ],
   "aserraderos": [
@@ -83069,6 +83711,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-175",
       "Artículo 175."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-60",
+      "Artículo 60. Ampliación y reducción."
     ]
   ],
   "asesorarse": [
@@ -83259,6 +83907,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "assistance": [
@@ -83377,6 +84031,32 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10",
       "Artículo 10. Actualización de las pensiones concurrente"
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title2",
+      "art-10",
+      "Artículo 10. Revalorización de las pensiones concurrent"
+    ]
+  ],
+  "astronomica": [
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-24",
+      "Artículo 24. Infracciones."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ]
 };

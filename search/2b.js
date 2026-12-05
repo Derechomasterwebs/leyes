@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["2b"] = {
       "title5",
       "art-15",
       "Artículo 15. Instalación de puntos de recarga eléctrica"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ]
 };

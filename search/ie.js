@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title2",
       "art-13-2",
       "Artículo 13. Operadores u operadoras de calderas."
+    ],
+    [
+      "BOE-A-2021-5867",
+      "title1",
+      "art-8",
+      "Artículo 8. Entidades Colaboradoras en materia de segur"
     ]
   ],
   "iet": [
@@ -297,6 +303,18 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title3",
       "art-19",
       "Artículo 19. Limitación del precio máximo de venta de l"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y trámites para la concesión de"
     ]
   ],
   "ie2004": [
@@ -337,6 +355,18 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title4",
       "art-26-bis",
       "Artículo 26 bis. Creación de los Centros Nacionales Ins"
+    ],
+    [
+      "BOE-A-2021-5031",
+      "title1",
+      "art-2",
+      "Artículo 2. Reorganización de determinados organismos p"
+    ],
+    [
+      "BOE-A-2021-5031",
+      "title1",
+      "art-4",
+      "Artículo 4. Integración de estructuras."
     ]
   ],
   "ief": [

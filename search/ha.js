@@ -16503,6 +16503,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title3",
+      "art-7",
+      "Artículo 7. Adquisición de la condición de Abogado cole"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title3",
+      "art-9",
+      "Artículo 9. Requisitos para la colegiación."
     ]
   ],
   "halla": [
@@ -17033,6 +17051,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-1",
       "Artículo 1. Denominación, naturaleza, carácter y objeto"
+    ],
+    [
+      "BOE-A-2021-12614",
+      "title1",
+      "art-10",
+      "Artículo 10. Pago."
+    ],
+    [
+      "BOE-A-2021-6391",
+      "title1",
+      "art-9",
+      "Artículo 9. Pago."
     ]
   ],
   "haciendo": [
@@ -18621,6 +18651,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-32",
       "Artículo 32. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "habilitante": [
@@ -22351,6 +22393,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-65",
       "Artículo 65. Imposibilidad de concursar."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "haciendose": [
@@ -22893,6 +22947,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-51",
       "Artículo 51. Requisitos del medicamento objeto de comer"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title11",
+      "art-54",
+      "Artículo 54. De la Junta Directiva."
     ]
   ],
   "habilitadas": [
@@ -25185,6 +25245,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Colaboración entre administraciones pública"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-10",
+      "Artículo 10. Plan Rector de Uso y Gestión."
     ]
   ],
   "habitadas": [
@@ -26583,6 +26655,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-44",
       "Artículo 44. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-74",
+      "Artículo 74. Ejecución de la medida y supervisión judic"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas en materia de medicamentos."
     ]
   ],
   "hardware": [
@@ -26699,6 +26783,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-12",
       "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "habilitados": [
@@ -27993,6 +28083,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
     ]
   ],
   "habilidades": [
@@ -31697,6 +31793,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-18",
       "Artículo 18. Sistemas de recuperación de costes."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title6",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 29/1998, de 13 de j"
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación y formalización de solicitude"
     ]
   ],
   "hacersele": [
@@ -31989,6 +32097,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-81",
       "Artículo 81. Servicio activo."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title5",
+      "art-23",
+      "Artículo 23. Descarga de aguas sucias."
     ]
   ],
   "habituales": [
@@ -37255,6 +37375,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-11",
       "Artículo 11. Diligencias."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "habilitada": [
@@ -38645,6 +38771,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
     ]
   ],
   "habilitarse": [
@@ -42271,6 +42409,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-13",
       "Artículo 13. Registro de Mejores Técnicas Disponibles ("
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title10",
+      "art-65",
+      "Artículo 65. Formación especializada."
     ]
   ],
   "habido": [
@@ -42789,6 +42933,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Actualización de las pensiones del sistema"
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title2",
+      "art-11",
+      "Artículo 11. Revalorización de las pensiones del sistem"
     ]
   ],
   "hacerlas": [
@@ -44577,6 +44727,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-12",
       "Artículo 12. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title5",
+      "art-22",
+      "Artículo 22. Prevención de la contaminación por las agu"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "hallan": [
@@ -45271,6 +45433,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-141",
+      "Artículo 141. Régimen aplicable a los profesionales de "
     ]
   ],
   "habiendolos": [
@@ -45515,6 +45683,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Prestación extraordinaria de cese de activ"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-7",
+      "Artículo 7. Prestación por cese de actividad compatible"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-8",
+      "Artículo 8. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 2/2021, d"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la prestación de cese de activida"
     ]
   ],
   "habria": [
@@ -46111,6 +46309,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-28",
       "Artículo 28. Reincidencia y concurso de infracciones."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "habitante": [
@@ -46719,6 +46923,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-27",
       "Artículo 27. Administraciones públicas."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "hallaran": [
@@ -47047,6 +47257,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-11",
       "Artículo 11. Acreditación de las condiciones subjetivas"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "habilitando": [
@@ -47483,6 +47705,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-5",
       "Artículo 5. Derecho a exponer anuncios o comunicaciones"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-36",
+      "Artículo 36. Procedimiento electoral."
     ]
   ],
   "habilitaba": [
@@ -48945,6 +49173,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title52",
       "art-868",
       "Artículo 868."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "habite": [
@@ -48989,6 +49223,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "habiten": [
@@ -49443,6 +49683,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-5",
       "Artículo 5. Declaración de las inversiones extranjeras "
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-63",
+      "Artículo 63. Relaciones con otros colegiados y colegiad"
     ]
   ],
   "hablantes": [
@@ -50061,6 +50307,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-presentacion-de-nuevas-coberturas-para-la-exe",
       "Artículo único. Presentación de nuevas coberturas para "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "habitacional": [
@@ -50267,6 +50519,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-12",
       "Artículo 12. Derechos y deberes de las personas destina"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "habilitare": [
@@ -50517,6 +50775,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1-bis",
       "Artículo 1 bis. Suspensión hasta el 31 de diciembre de "
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "halones": [
@@ -52159,6 +52423,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-15",
+      "Artículo 15. Extintores portátiles."
     ]
   ],
   "habitaculos": [
@@ -52547,6 +52823,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title21",
       "art-520",
       "Artículo 520."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-26",
+      "Artículo 26. Derechos de la persona investigada."
     ]
   ],
   "habas": [
@@ -52933,6 +53215,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-25",
       "Artículo 25. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-7",
+      "Artículo 7. Cumplimiento de hitos y objetivos y otras o"
     ]
   ],
   "habituar": [

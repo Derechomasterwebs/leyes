@@ -26399,6 +26399,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimientos de revisión de la asignació"
+    ],
+    [
+      "BOE-A-2021-11233",
+      "title1",
+      "art-2",
+      "Artículo 2. Procesos de estabilización de empleo tempor"
     ]
   ],
   "portal": [
@@ -33851,6 +33857,42 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-6",
       "Artículo 6. Gestión del AMP y de la ZEC de El Cachucho."
+    ],
+    [
+      "BOE-A-2021-11472",
+      "title3",
+      "art-16",
+      "Artículo 16. Evaluación de riesgos y planificación de l"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones a prevención."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-78",
+      "Artículo 78. Detención."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title6",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 29/1998, de 13 de j"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title9",
+      "art-47",
+      "Artículo 47. Faltas disciplinarias muy graves."
     ]
   ],
   "potestativamente": [
@@ -34315,6 +34357,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-17",
       "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title12",
+      "art-115",
+      "Artículo 115. Recursos."
     ]
   ],
   "pondran": [
@@ -43703,6 +43751,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-13",
       "Artículo 13. Seguro colectivo."
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title4",
+      "art-15",
+      "Artículo 15. Libros-registro contables de los corredore"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-13",
+      "Artículo 13. Formalización en escritura pública."
     ]
   ],
   "ponderar": [
@@ -44779,6 +44845,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "potenciara": [
@@ -47043,6 +47115,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-36",
+      "Artículo 36. Personación de la acusación particular."
     ]
   ],
   "positos": [
@@ -47955,6 +48033,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "pobreza": [
@@ -48667,6 +48751,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-71",
       "Artículo 71. Competencias de desarrollo normativo y de "
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-19",
+      "Artículo 19. Inicio del procedimiento por el ejercicio "
     ]
   ],
   "pobladas": [
@@ -51723,6 +51813,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-39",
       "Artículo 39. Acciones previas frente a empresarios y pr"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "ponderara": [
@@ -52741,6 +52837,42 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-8-8",
       "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title3",
+      "art-21",
+      "Artículo 21. Información que debe ponerse a disposición"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-37",
+      "Artículo 37. Seguridad del tratamiento."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title6",
+      "art-48",
+      "Artículo 48. Deberes de información e identificación."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-62",
+      "Artículo 62. Relaciones con los clientes y las clientas"
     ]
   ],
   "poseer": [
@@ -55249,6 +55381,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-20",
       "Artículo 20. Controles sobre el terreno y mecanismos de"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-legislativo-1-",
+      "Artículo quinto. Modificación del Real Decreto Legislat"
     ]
   ],
   "ponderarse": [
@@ -55805,6 +55943,42 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-11",
       "Artículo 11. Criterios de evaluación de las solicitudes"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones generales en materia de formac"
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para la organización de los cur"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title6",
+      "art-51",
+      "Artículo 51. Conflicto de intereses."
     ]
   ],
   "ponderado": [
@@ -57665,6 +57839,42 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-14-2",
       "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title6",
+      "articulo-decimotercero-modificacion-del-texto-refundido-de-l",
+      "Artículo decimotercero. Modificación del texto refundid"
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-35-2003-de-4-de-novi",
+      "Artículo primero. Modificación de la Ley 35/2003, de 4 "
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "potable": [
@@ -58323,6 +58533,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "podrian": [
@@ -58835,6 +59069,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Aguas afectadas por la contaminación por ni"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "postal": [
@@ -61061,6 +61307,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-46",
       "Artículo 46. Liquidación del patrimonio separado."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-19",
+      "Artículo 19. Inicio del procedimiento por el ejercicio "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "ponderaciones": [
@@ -61135,6 +61399,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Distribución del Fondo COVID-19 entre las c"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-2",
+      "Artículo 2. Compartimentos de la Línea y asignación ent"
     ]
   ],
   "posventa": [
@@ -61197,6 +61467,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-32",
       "Artículo 32. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "ponderada": [
@@ -61565,6 +61841,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-7",
       "Artículo 7. Características del sistema de acogida de p"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-2",
+      "Artículo 2. Compartimentos de la Línea y asignación ent"
     ]
   ],
   "pormenorizado": [
@@ -63021,6 +63309,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-33",
       "Artículo 33. Procedimientos de determinación de la conf"
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "ponerla": [
@@ -65329,6 +65623,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-14",
       "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-15",
+      "Artículo 15. Extintores portátiles."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-16",
+      "Artículo 16. Sistemas fijos de extinción de incendios."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-24",
+      "Artículo 24. Infracciones."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para obtener la subvención."
     ]
   ],
   "portes": [
@@ -65675,6 +65999,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-15",
+      "Artículo 15. Extintores portátiles."
     ]
   ],
   "porrata": [
@@ -66381,6 +66711,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-8",
       "Artículo 8. Contratación pública en los proyectos trans"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "potencias": [
@@ -68499,6 +68841,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones de las entidades beneficiarias"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-101",
+      "Artículo 101. Competencias del Pleno."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-104",
+      "Artículo 104. Funciones."
     ]
   ],
   "potenciarse": [
@@ -69557,6 +69911,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-10-7",
       "Artículo 10. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title5",
+      "art-26",
+      "Artículo 26. Provisión de información esencial para la "
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación del Fondo de recapitalización de "
     ]
   ],
   "podre": [
@@ -71247,6 +71619,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-10",
       "Artículo 10. Fin de la vía administrativa."
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title9",
+      "art-18",
+      "Artículo 18. Actos y resoluciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title12",
+      "art-115",
+      "Artículo 115. Recursos."
     ]
   ],
   "poblada": [
@@ -72609,6 +72993,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-7",
+      "Artículo 7. Centros de trabajo."
     ]
   ],
   "potenciando": [
@@ -72767,6 +73157,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-5031",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "postura": [
@@ -73071,6 +73473,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-11",
       "Artículo 11. Criterios de evaluación de las solicitudes"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-19",
+      "Artículo 19. Inspecciones físicas y de identidad."
+    ],
+    [
+      "BOE-A-2021-9559",
+      "title1",
+      "art-1",
+      "Artículo 1. Localización de los dispositivos de los usu"
     ]
   ],
   "potencien": [
@@ -74755,6 +75169,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-7",
       "Artículo 7. Cálculo de la cuantía de la minoración."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "porosas": [
@@ -74923,6 +75343,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-15",
       "Artículo 15. Reintegro de los gastos suplidos."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "poseerla": [
@@ -75203,6 +75629,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-37",
       "Artículo 37. Prescripción y uso de medicamentos en el e"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-10",
+      "Artículo 10. Verificación de la calidad de los datos pe"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "pormenorizada": [
@@ -76123,6 +76561,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-46",
       "Artículo 46. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-126",
+      "Artículo 126. Efectos del sobreseimiento."
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos previos para participar en los c"
     ]
   ],
   "postores": [
@@ -77079,6 +77529,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-12",
       "Artículo 12. Eficiencia energética, energías renovables"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "poliuretano": [
@@ -77691,6 +78147,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-13",
       "Artículo 13. Secretaría de Estado de Comunicación."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-90",
+      "Artículo 90. Funciones."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-104",
+      "Artículo 104. Funciones."
     ]
   ],
   "potencialidad": [
@@ -78229,6 +78697,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-7-7",
       "Artículo 7. Centros de recarga de gases."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-37",
+      "Artículo 37. Seguridad del tratamiento."
     ]
   ],
   "poderdantes": [
@@ -78391,6 +78865,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-16",
       "Artículo 16. Recarga de botellas mediante compresores p"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-15",
+      "Artículo 15. Extintores portátiles."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ],
   "postautorizacion": [
@@ -78993,6 +79479,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-45",
       "Artículo 45. Concesión directa de subvenciones para est"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "posei": [
@@ -79421,6 +79913,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-13",
       "Artículo 13. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "poblacionales": [
@@ -84603,6 +85101,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-98",
       "Artículo 98. Contraposición de intereses en el desempeñ"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
     ]
   ],
   "portones": [
@@ -84951,6 +85455,48 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-16",
       "Artículo 16. Inversiones elegibles."
+    ]
+  ],
+  "portulanos": [
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
+    ]
+  ],
+  "posfragmentacion": [
+    [
+      "BOE-A-2021-5868",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title3",
+      "art-7",
+      "Artículo 7. Instalaciones y operaciones de tratamiento."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones en el ámbito de la responsabil"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title6",
+      "art-11",
+      "Artículo 11. Obligaciones de información."
+    ]
+  ],
+  "polimerasa": [
+    [
+      "BOE-A-2021-4908",
+      "title5",
+      "art-24",
+      "Artículo 24. Detección y notificación."
     ]
   ]
 };

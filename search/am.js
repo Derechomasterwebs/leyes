@@ -1055,6 +1055,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-10",
       "Artículo 10. Solicitud de autorización de uso de una em"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-13",
+      "Artículo 13. Material diverso."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-24",
+      "Artículo 24. Infracciones."
     ]
   ],
   "ambiente": [
@@ -7333,6 +7345,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-55",
       "Artículo 55. Potestad de inspección."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title5",
+      "art-43",
+      "Artículo 43. Principios generales de las transferencias"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title5",
+      "art-46",
+      "Artículo 46. Excepciones para situaciones específicas."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "ampararse": [
@@ -7425,6 +7455,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "articulo-ochenta-y-cuatro-numero-de-identificacion-fiscal",
       "Artículo ochenta y cuatro. Número de Identificación Fis"
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-6",
+      "Artículo 6. Características y cuantía de la subvención."
     ]
   ],
   "ampliara": [
@@ -7925,6 +7961,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-2",
       "Artículo 2. Concesión de una ampliación de crédito dest"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-20",
+      "Artículo 20. Expedición de certificados fitosanitarios."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title6",
+      "articulo-duodecimo-modificacion-de-ley-45-1999-de-29-de-novi",
+      "Artículo duodécimo. Modificación de Ley 45/1999, de 29 "
     ]
   ],
   "ambientales": [
@@ -10337,6 +10385,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title12",
       "art-71",
       "Artículo 71. Uso de obras y prestaciones fuera del circ"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title4",
+      "art-9",
+      "Artículo 9. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-20",
+      "Artículo 20. Publicidad."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title7",
+      "art-58",
+      "Artículo 58. Protección de la libertad e independencia "
     ]
   ],
   "ampliar": [
@@ -13305,6 +13371,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-16",
       "Artículo 16. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-16",
+      "Artículo 16. Solicitud del certificado fitosanitario."
     ]
   ],
   "ambulancias": [
@@ -13945,6 +14017,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-20",
       "Artículo 20. Infracciones en materia de dopaje."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-22",
+      "Artículo 22. Ámbito del secreto profesional."
     ]
   ],
   "ampliarse": [
@@ -14511,6 +14589,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-19",
       "Artículo 19. Pago y control de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-7",
+      "Artículo 7. Convocatoria, solicitud de las subvenciones"
+    ],
+    [
+      "BOE-A-2021-8749",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación del Real Decreto 1529/2012, de"
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-7",
+      "Artículo 7. Convocatoria, solicitud y plazo de presenta"
+    ],
+    [
+      "BOE-A-2021-4570",
+      "title1",
+      "art-2",
+      "Artículo 2. Plazo y tramitación de procedimientos sanci"
     ]
   ],
   "amortizacion": [
@@ -15517,6 +15619,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "ampliado": [
@@ -15945,6 +16053,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-10",
       "Artículo 10. Financiación y costes indirectos imputable"
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title2",
+      "art-9",
+      "Artículo 9. Financiación y costes indirectos imputables"
     ]
   ],
   "amortizar": [
@@ -16109,6 +16223,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Reglas comunes para los activos de cobertur"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "ambulancia": [
@@ -16727,6 +16847,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-6",
+      "Artículo 6. Características y cuantía de la subvención."
     ]
   ],
   "ampliada": [
@@ -17937,6 +18063,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6. Agencia Estatal Comisión Española para la L"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title8",
+      "art-57",
+      "Artículo 57. Concurso de normas."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "amparandose": [
@@ -18875,6 +19019,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-19",
       "Artículo 19. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "amortizados": [
@@ -18967,6 +19117,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-10-bis",
       "Artículo 10 bis. Requisito de sobregarantía."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "amueblados": [
@@ -19543,6 +19699,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "amparara": [
@@ -19787,6 +19949,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos de cobertura."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "ampliatorio": [
@@ -19925,6 +20093,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title3",
+      "art-6",
+      "Artículo 6. Derecho de defensa y de asistencia por los "
     ]
   ],
   "amonestados": [
@@ -20561,6 +20735,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-9",
       "Artículo 9. Banco Nacional de Germoplasma Forestal y de"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ],
   "amojonamiento": [
@@ -21585,6 +21765,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-21",
       "Artículo 21. Sanciones."
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title9",
+      "art-46",
+      "Artículo 46. De las sanciones."
     ]
   ],
   "amparada": [
@@ -21929,6 +22121,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6. Forma de acceso a la información contenida "
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-22",
+      "Artículo 22. Facultades de actuación de los inspectores"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-4",
+      "Artículo 4. Seguimiento y control de las ayudas directa"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, ámbito y competencia del Colegi"
     ]
   ],
   "amortizadas": [
@@ -22033,6 +22243,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-154",
       "Artículo 154."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "amparadas": [
@@ -22443,6 +22659,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-22",
       "Artículo 22. Autorización de la información contenida e"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-22",
+      "Artículo 22. Ámbito del secreto profesional."
     ]
   ],
   "amplios": [
@@ -22727,6 +22949,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-28",
       "Artículo 28. Designación de los Peritos."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-63",
+      "Artículo 63. Relaciones con otros colegiados y colegiad"
     ]
   ],
   "ambulantes": [
@@ -23049,6 +23277,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-4",
       "Artículo 4. Licencias."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title7",
+      "art-58",
+      "Artículo 58. Protección de la libertad e independencia "
     ]
   ],
   "amenace": [
@@ -24195,6 +24429,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-32",
       "Artículo 32. Destino de rentas e ingresos."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "amnistia": [
@@ -25323,6 +25563,48 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Monitorización y desafección de las unidade"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-13",
+      "Artículo 13. Tratamiento de categorías especiales de da"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-15",
+      "Artículo 15. Sistemas de grabación de imágenes y sonido"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title8",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title5",
+      "art-27",
+      "Artículo 27. Protección de datos de carácter personal."
     ]
   ],
   "amparan": [
@@ -25415,6 +25697,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-15",
       "Artículo 15. Exención del canon de regulación y de la t"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-16",
+      "Artículo 16. Solicitud del certificado fitosanitario."
+    ],
+    [
+      "BOE-A-2021-5771",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas extraordinarias para la protección "
     ]
   ],
   "amigable": [
@@ -25777,6 +26071,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-2",
       "Artículo 2. Aplazamiento en el ingreso de cuotas de la "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "amortizando": [
@@ -25797,6 +26097,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "amuras": [
@@ -26071,6 +26377,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-14",
       "Artículo 14. Inspecciones ampliadas."
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen aplicable a los remanentes no compr"
     ]
   ],
   "amarillas": [
@@ -26207,6 +26519,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Amortización de excedentes."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "amosita": [
@@ -27179,6 +27497,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title14",
       "art-171",
       "Artículo 171."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-96",
+      "Artículo 96. Objeto del incidente y supuestos en que pr"
     ]
   ],
   "amenazan": [
@@ -27359,6 +27683,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Convenios de indemnización directa. Declara"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-63",
+      "Artículo 63. Relaciones con otros colegiados y colegiad"
     ]
   ],
   "amputaciones": [
@@ -27529,6 +27859,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de infracciones y sanciones."
+    ]
+  ],
+  "amparos": [
+    [
+      "BOE-A-2021-4568",
+      "title7",
+      "art-58",
+      "Artículo 58. Protección de la libertad e independencia "
     ]
   ]
 };

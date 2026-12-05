@@ -7761,6 +7761,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos y obligaciones comunes."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-10",
+      "Artículo 10. Plan Rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ],
   "economias": [
@@ -8993,6 +9005,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
     ]
   ],
   "economatos": [
@@ -9819,6 +9843,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-14",
       "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, carácter singular de las ayudas y f"
     ]
   ],
   "economizando": [
@@ -10147,6 +10177,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y trámites para la concesión de"
     ]
   ],
   "economistas": [
@@ -11355,6 +11391,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-96",
       "Artículo 96. Sanciones por infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "ecp": [

@@ -3051,6 +3051,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-32",
       "Artículo 32. Cuidado de la salud."
+    ],
+    [
+      "BOE-A-2021-5867",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones del titular de una presa vincu"
     ]
   ],
   "optimizacion": [
@@ -3659,6 +3665,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones relativas a la prevención de r"
     ]
   ],
   "operen": [
@@ -9649,6 +9661,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-3-8",
       "Artículo 3. Clasificación de equipos."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title3",
+      "art-7",
+      "Artículo 7. Instalaciones y operaciones de tratamiento."
     ]
   ],
   "operador": [
@@ -10769,6 +10787,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-20",
       "Artículo 20. Publicidad."
+    ],
+    [
+      "BOE-A-2021-8747",
+      "title1",
+      "art-7",
+      "Artículo 7. Acuerdos de colaboración con otros deposita"
     ]
   ],
   "operadores": [
@@ -12647,6 +12671,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2021-4194",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-4194",
+      "title1",
+      "art-7",
+      "Artículo 7. Operarios de auxilio en vías públicas."
+    ],
+    [
+      "BOE-A-2021-4194",
+      "title1",
+      "art-8",
+      "Artículo 8. Actuaciones de auxilio."
+    ],
+    [
+      "BOE-A-2021-4194",
+      "title1",
+      "art-9",
+      "Artículo 9. Condiciones de la retirada y depósito de ve"
     ]
   ],
   "opciones": [
@@ -16795,6 +16843,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-30",
       "Artículo 30. Control y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-36",
+      "Artículo 36. Consulta previa a la autoridad de protecci"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title5",
+      "art-45",
+      "Artículo 45. Asientos registrales."
     ]
   ],
   "optara": [
@@ -16917,6 +16977,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-102",
       "Artículo 102. Permiso del progenitor diferente de la ma"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-39",
+      "Artículo 39. Comunicación de una violación de la seguri"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "optar": [
@@ -19515,6 +19587,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
       "Artículo primero. Modificación del Reglamento del Impue"
+    ],
+    [
+      "BOE-A-2021-8747",
+      "title1",
+      "art-3",
+      "Artículo 3. Presentación e ingreso de las autoliquidaci"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title2",
+      "art-8",
+      "Artículo 8. Revalorización de las pensiones del extingu"
     ]
   ],
   "opta": [
@@ -19919,6 +20009,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-66",
       "Artículo 66. Fiscales víctimas de violencia de género."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-35",
+      "Artículo 35. Candidaturas."
     ]
   ],
   "opte": [
@@ -20719,6 +20821,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-13",
       "Artículo 13. Frecuencia mínima de muestreo."
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-7",
+      "Artículo 7. Cumplimiento de hitos y objetivos y otras o"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "opiniones": [
@@ -21303,6 +21417,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-8",
       "Artículo 8. Derechos y deberes relativos al desarrollo "
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-13",
+      "Artículo 13. Tratamiento de categorías especiales de da"
     ]
   ],
   "oportunidad": [
@@ -25245,6 +25365,66 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
       "Artículo primero. Modificación del Reglamento del Impue"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-35-2003-de-4-de-novi",
+      "Artículo primero. Modificación de la Ley 35/2003, de 4 "
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-6",
+      "Artículo 6. Características y cuantía de la subvención."
     ]
   ],
   "operar": [
@@ -26989,6 +27169,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-13",
       "Artículo 13. Pruebas de innovación de espacio aéreo."
+    ],
+    [
+      "BOE-A-2021-5867",
+      "title1",
+      "art-7",
+      "Artículo 7. Prevalencia de la Seguridad durante todas l"
     ]
   ],
   "operativas": [
@@ -28513,6 +28699,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title13",
       "art-73",
       "Artículo 73. Uso de contenidos protegidos por parte de "
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "opcionalmente": [
@@ -29335,6 +29527,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-19",
       "Artículo 19. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-41",
+      "Artículo 41. Posición del delegado de protección de dat"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-126",
+      "Artículo 126. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title2",
+      "art-4",
+      "Artículo 4. Cooperación y coordinación de los CSIRT de "
     ]
   ],
   "optase": [
@@ -30307,6 +30517,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-36",
       "Artículo 36. Acción exterior."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-hipotecaria-aprobada",
+      "Artículo tercero. Modificación de la Ley Hipotecaria, a"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title3",
+      "art-6",
+      "Artículo 6. Derecho de defensa y de asistencia por los "
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-16",
+      "Artículo 16. Contenido de la Junta."
     ]
   ],
   "oponga": [
@@ -30789,6 +31017,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-26",
       "Artículo 26. Eficacia de la inscripción."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-41",
+      "Artículo 41. Posición del delegado de protección de dat"
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title6",
+      "art-15",
+      "Artículo 15. Disolución de la Cámara."
     ]
   ],
   "oponen": [
@@ -32095,6 +32335,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-14-2",
       "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2021-5031",
+      "title1",
+      "art-4",
+      "Artículo 4. Integración de estructuras."
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title2",
+      "art-4",
+      "Artículo 4. Cooperación y coordinación de los CSIRT de "
     ]
   ],
   "optimicen": [
@@ -33459,6 +33711,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo sexto. Modificación de la Ley 20/2011, de 21 d"
     ]
   ],
   "opusiera": [
@@ -33563,6 +33821,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Solicitud de inscripción como residente."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-18",
+      "Artículo 18. Admisión de proposiciones."
     ]
   ],
   "opuesto": [
@@ -33787,6 +34051,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-7",
       "Artículo 7. Apantallamiento."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
     ]
   ],
   "opuestas": [
@@ -33929,6 +34199,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-117",
+      "Artículo 117. Escrito de defensa."
     ]
   ],
   "optare": [
@@ -34679,6 +34955,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-51",
       "Artículo 51. Adecuación de documentos al cambio de nomb"
+    ],
+    [
+      "BOE-A-2021-5031",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen patrimonial."
     ]
   ],
   "operantes": [
@@ -34757,6 +35039,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-10",
       "Artículo 10. Publicidad de la limitación de responsabil"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo sexto. Modificación de la Ley 20/2011, de 21 d"
     ]
   ],
   "oponente": [
@@ -34967,6 +35255,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-7",
       "Artículo 7. Finalidad y funciones."
+    ],
+    [
+      "BOE-A-2021-5031",
+      "title1",
+      "art-5",
+      "Artículo 5. Integración de medios personales de los org"
     ]
   ],
   "operculos": [
@@ -35161,6 +35455,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-14-2",
       "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2021-4194",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "opinar": [
@@ -35169,6 +35469,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividad."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-63",
+      "Artículo 63. Relaciones con otros colegiados y colegiad"
     ]
   ],
   "opuesta": [
@@ -35331,6 +35637,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-18",
       "Artículo 18. El Centro Nacional de Seguimiento y Coordi"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "opticas": [
@@ -35693,6 +36005,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "oponerlo": [
@@ -36015,6 +36333,22 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-14-2",
       "Artículo 14. Calderas de recuperación de lejías negras."
+    ]
+  ],
+  "operable": [
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-20",
+      "Artículo 20. Medios de achique."
+    ]
+  ],
+  "operase": [
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
     ]
   ]
 };

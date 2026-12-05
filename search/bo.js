@@ -4043,6 +4043,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-61-ter",
       "Artículo 61 ter. Infracciones."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "boletines": [
@@ -4465,6 +4471,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-50",
       "Artículo 50. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-16",
+      "Artículo 16. Solicitud del certificado fitosanitario."
     ]
   ],
   "bolsa": [
@@ -4821,6 +4833,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-10",
       "Artículo 10. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-7",
+      "Artículo 7. Cumplimiento de hitos y objetivos y otras o"
     ]
   ],
   "bolsas": [
@@ -7095,6 +7119,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Tipo impositivo aplicable del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-4",
+      "Artículo 4. Garantía de suministro de agua y energía a "
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-5",
+      "Artículo 5. Derecho a percepción del bono social por pa"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-6",
+      "Artículo 6. Consecuencias de la aplicación indebida del"
     ]
   ],
   "botanicos": [
@@ -7509,6 +7557,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-6",
       "Artículo 6. Gestión del AMP y de la ZEC de El Cachucho."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "botanica": [
@@ -8351,6 +8405,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-22",
       "Artículo 22. De la convocatoria."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "bonificara": [
@@ -8703,6 +8763,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-7",
       "Artículo 7. Cálculo de la cuantía de la minoración."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-20",
+      "Artículo 20. Medios de achique."
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "bonald": [
@@ -8845,6 +8917,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-55",
       "Artículo 55. Potestad de inspección."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-13",
+      "Artículo 13. Material diverso."
     ]
   ],
   "bocas": [
@@ -9797,6 +9875,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-1-8",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-20",
+      "Artículo 20. Medios de achique."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-24",
+      "Artículo 24. Infracciones."
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "boquillas": [
@@ -10147,6 +10243,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "bordeando": [
@@ -10671,6 +10773,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-17",
+      "Artículo 17. Acreditación en el certificado fitosanitar"
     ]
   ],
   "bolsos": [
@@ -11097,6 +11205,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-4",
       "Artículo 4. Sujeción al Código de Buenas Prácticas."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-13",
+      "Artículo 13. Formalización en escritura pública."
     ]
   ],
   "bomba": [
@@ -11159,6 +11273,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-14-2",
       "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-20",
+      "Artículo 20. Medios de achique."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ],
   "bonifica": [
@@ -12175,6 +12301,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-11",
       "Artículo 11. Medidas para la promoción del reciclado de"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-15",
+      "Artículo 15. Extintores portátiles."
     ]
   ],
   "boro": [
@@ -12473,6 +12611,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-41",
       "Artículo 41. Registro de tratamientos con medicamentos "
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-13",
+      "Artículo 13. Material diverso."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-24",
+      "Artículo 24. Infracciones."
     ]
   ],
   "borrado": [
@@ -12849,6 +12999,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-8-3",
       "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
     ]
   ],
   "boat": [
@@ -13359,6 +13515,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Otorgamiento de la garantía del Estado a la"
+    ]
+  ],
+  "bocina": [
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-10",
+      "Artículo 10. Luces, marcas y señales acústicas."
     ]
   ]
 };

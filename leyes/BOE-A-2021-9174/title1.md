@@ -1,0 +1,488 @@
+<!-- ART:art-1 -->
+# Artículo 1. Objeto y finalidad.
+
+1. Mediante este real decreto se establecen las bases reguladoras de subvenciones estatales destinadas a sufragar el coste de los avales concedidos por la Sociedad Anónima Estatal de Caución Agraria, S.M.E. (SAECA) a titulares de explotaciones agrarias, tanto agrícolas como ganaderas, a operadores económicos del sector pesquero y a pequeñas y medianas empresas (PYMES) que desarrollen su actividad en la industria agroalimentaria, necesarios para la obtención de préstamos de entidades financieras en las condiciones y términos regulados en el mismo.
+
+Asimismo se financiará la comisión de estudio del aval en los supuestos establecidos en el artículo 6.2.
+
+2. La finalidad de las subvenciones es facilitar el acceso a la financiación de las citadas actividades, que se vean afectadas por adversidades climáticas y situaciones desfavorables de mercado.
+
+<!-- ART:art-2 -->
+# Artículo 2. Régimen de concesión.
+
+1. Las ayudas se concederán por riguroso orden de presentación de las solicitudes a través del enlace correspondiente en la página web de la Sociedad Anónima Estatal de Caución Agraria, S.M.E., como entidad colaboradora en la gestión de estas subvenciones según lo dispuesto en el artículo 9.2, hasta el agotamiento de los fondos disponibles.
+
+2. Las presentes ayudas se concederán en régimen de concesión directa, conforme al artículo 22.2.c) de la Ley 38/2003, de 17 de noviembre.
+
+<!-- ART:art-3 -->
+# Artículo 3. Beneficiarios.
+
+1. Podrán acogerse a estas ayudas las siguientes entidades que suscriban avales con SAECA en el marco de préstamos con entidades financieras avalados por dicha entidad:
+
+a) Los titulares de explotaciones agrarias que podrán ser personas físicas o jurídicas, inscritos en el Registro General de Explotaciones Ganaderas regulado por Real Decreto 479/2004, de 26 de marzo, o en el Registro General de la Producción Agrícola regulado por Real Decreto 9/2015, de 16 de enero, que hubieran obtenido al menos el 25 por ciento de sus ingresos de actividades agrarias en el año anterior al de la presentación de la solicitud, o en los tres años anteriores al de la solicitud teniendo en cuenta el dato medio, y suscriban avales con SAECA en el marco de préstamos con entidades financieras avalados por dicha entidad. El requisito de obtener al menos el 25 por ciento de sus ingresos de actividades agrarias, o en los tres años anteriores al de la solicitud teniendo en cuenta el dato medio, no se aplicará a los titulares de explotación que hayan iniciado la actividad agraria dentro de los tres años anteriores a la convocatoria.
+
+b) Las PYMES encuadradas en las divisiones C10 y C11 de la Clasificación Económica de Actividades Económicas (CNAE 2009), que suscriban avales con SAECA en el marco de préstamos con entidades financieras avalados por dicha entidad.
+
+c) Los operadores económicos encuadrados en las divisiones A311 y A32 de la Clasificación Económica de Actividades Económicas (CNAE 2009), que suscriban avales con SAECA en el marco de préstamos con entidades financieras avalados por dicha entidad.
+
+d) Los armadores o propietarios de buques pesqueros de la lista tercera del Registro de Buques y Empresas Navieras que estén dados de alta en el Registro General de la Flota Pesquera y en posesión de la licencia de pesca en vigor al inicio del periodo de referencia.
+
+e) Las entidades asociativas pesqueras.
+
+f) Las cooperativas agroalimentarias.
+
+g) Quienes sean operadores económicos encuadrados en las divisiones CNAE de la Clasificación Económica de Actividades Económicas (CNAE 2009) 4631 y 1310 (en este último caso exclusivamente los autorizadas en base al artículo 75 del Real Decreto 1048/2022, de 27 de diciembre).
+
+2. En los casos previstos en el apartado 1.a), si el titular de la explotación es una entidad asociativa, sus miembros podrán acogerse a las ayudas cuando suscriban préstamos con entidades financieras avalados por SAECA, con el objeto de aportar el capital prestado a su entidad asociativa.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2023-06-29 — en vigor desde 2021-06-03 | redacción BOE-A-2021-9174)
+
+# Artículo 3. Beneficiarios.
+
+1. Podrán acogerse a estas ayudas las siguientes entidades que suscriban avales con SAECA en el marco de préstamos con entidades financieras avalados por dicha entidad:
+
+a) Los titulares de explotaciones agrarias que podrán ser personas físicas o jurídicas, inscritos en el Registro General de Explotaciones Ganaderas regulado por Real Decreto 479/2004, de 26 de marzo, o en el Registro General de la Producción Agrícola regulado por Real Decreto 9/2015, de 16 de enero, que hubieran obtenido al menos el 25 por ciento de sus ingresos de actividades agrarias en el año anterior al de la presentación de la solicitud, o en los tres años anteriores al de la solicitud teniendo en cuenta el dato medio, y suscriban avales con SAECA en el marco de préstamos con entidades financieras avalados por dicha entidad. El requisito de obtener al menos el 25 por ciento de sus ingresos de actividades agrarias, o en los tres años anteriores al de la solicitud teniendo en cuenta el dato medio, no se aplicará a los titulares de explotación que hayan iniciado la actividad agraria dentro de los tres años anteriores a la convocatoria.
+
+b) Las PYMES encuadradas en las divisiones C10 y C11 de la Clasificación Económica de Actividades Económicas (CNAE 2009), que suscriban avales con SAECA en el marco de préstamos con entidades financieras avalados por dicha entidad.
+
+c) Los operadores económicos encuadrados en las divisiones A311 y A32 de la Clasificación Económica de Actividades Económicas (CNAE 2009), que suscriban avales con SAECA en el marco de préstamos con entidades financieras avalados por dicha entidad.
+
+d) Los armadores o propietarios de buques pesqueros de la lista tercera del Registro de Buques y Empresas Navieras que estén dados de alta en el Registro General de la Flota Pesquera y en posesión de la licencia de pesca en vigor al inicio del periodo de referencia.
+
+e) Las entidades asociativas pesqueras.
+
+2. En los casos previstos en el apartado 1.a), si el titular de la explotación es una entidad asociativa, sus miembros podrán acogerse a las ayudas cuando suscriban préstamos con entidades financieras avalados por SAECA, con el objeto de aportar el capital prestado a su entidad asociativa.
+
+<!-- ART:art-4 -->
+# Artículo 4. Requisitos para obtener la condición de beneficiario.
+
+1. Con carácter general, los beneficiarios deberán cumplir los requisitos establecidos en el artículo 13 de Ley 38/2003, de 17 de noviembre.
+
+2. De modo específico deberán dar cumplimiento a los requisitos previstos en el presente real decreto y, en particular, a los siguientes:
+
+a) En el caso de los beneficiarios contemplados en el artículo 3.1.a), acreditar ante el órgano competente la titularidad de la explotación con base en la cual se solicita la ayuda en el momento de presentar la solicitud, así como, mediante una declaración responsable, la condición de obtener al menos el 25 por ciento de sus ingresos de actividades agrarias establecida en el artículo 3.1.a).
+
+b) En el caso de los beneficiarios contemplados en el artículo 3.1.b), acreditar ante el órgano competente la condición de PYME y estar encuadradas en las divisiones correspondientes de la CNAE 2009.
+
+c) En el caso de los beneficiarios contemplados en el artículo 3.1.c), acreditar ante el órgano competente la titularidad de la entidad beneficiaria y estar encuadradas en las divisiones correspondientes de la CNAE 2009.
+
+d) No superar los límites establecidos para las ayudas obtenidas durante los dos ejercicios fiscales anteriores y durante el ejercicio fiscal en curso que estén sujetas al Reglamento (UE) n.º 1407/2013, de 18 de diciembre de 2013, relativo a la aplicación de los artículos 107 y 108 del Tratado de Funcionamiento de la Unión Europea a las ayudas de minimis, o al Reglamento (UE) n.º 1408/2013, de 18 de diciembre de 2013, relativo a la aplicación de los artículos 107 y 108 del Tratado de Funcionamiento de la Unión Europea a las ayudas de minimis en el sector agrícola, según lo establecido en el artículo 6.9.
+
+En caso de los beneficiarios relativos al 3.1 b), c) y d), que sean empresas del Sector de Pesca y Acuicultura, cumplir las obligaciones y límites establecidas en el Reglamento (UE) n.º 717/2014 de la Comisión de 27 de junio de 2014 relativo a la aplicación de los artículos 107 y 108 del Tratado de Funcionamiento de la Unión Europea a las ayudas de minimis en el sector de la pesca y de la acuicultura.
+
+En el caso de operadores del sector pesquero y acuícola, no serán subvencionables las actuaciones que expresamente excluya de su aplicación el Reglamento (UE) n.º 717/2014 de la Comisión de 27 de junio de 2014, y que se recogen en su artículo 1.1.
+
+e) Formalizar el crédito al que hace referencia el apartado 1 en el plazo de dos meses desde la aprobación del aval de SAECA.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2023-06-29 — en vigor desde 2021-06-03 | redacción BOE-A-2021-9174)
+
+# Artículo 4. Requisitos para obtener la condición de beneficiario.
+
+1. Con carácter general, los beneficiarios deberán cumplir los requisitos establecidos en el artículo 13 de Ley 38/2003, de 17 de noviembre.
+
+2. De modo específico deberán dar cumplimiento a los requisitos previstos en el presente real decreto y, en particular, a los siguientes:
+
+a) En el caso de los beneficiarios contemplados en el artículo 3.1.a), acreditar ante el órgano competente la titularidad de la explotación con base en la cual se solicita la ayuda en el momento de presentar la solicitud, así como, mediante una declaración responsable, la condición de obtener al menos el 25 por ciento de sus ingresos de actividades agrarias establecida en el artículo 3.1.a).
+
+b) En el caso de los beneficiarios contemplados en el artículo 3.1.b), acreditar ante el órgano competente la condición de PYME y estar encuadradas en las divisiones correspondientes de la CNAE 2009.
+
+c) En el caso de los beneficiarios contemplados en el artículo 3.1.c), acreditar ante el órgano competente la titularidad de la entidad beneficiaria y estar encuadradas en las divisiones correspondientes de la CNAE 2009.
+
+d) No superar los límites establecidos para las ayudas obtenidas durante los dos ejercicios fiscales anteriores y durante el ejercicio fiscal en curso que estén sujetas al Reglamento (UE) n.º 1407/2013, de 18 de diciembre de 2013, relativo a la aplicación de los artículos 107 y 108 del Tratado de Funcionamiento de la Unión Europea a las ayudas de minimis, o al Reglamento (UE) n.º 1408/2013, de 18 de diciembre de 2013, relativo a la aplicación de los artículos 107 y 108 del Tratado de Funcionamiento de la Unión Europea a las ayudas de minimis en el sector agrícola, según lo establecido en el artículo 6.9.
+
+En caso de los beneficiarios relativos al 3.1 b), c) y d), que sean empresas del Sector de Pesca y Acuicultura, cumplir las obligaciones y límites establecidas en el Reglamento (UE) n.º 717/2014 de la Comisión de 27 de junio de 2014 relativo a la aplicación de los artículos 107 y 108 del Tratado de Funcionamiento de la Unión Europea a las ayudas de minimis en el sector de la pesca y de la acuicultura.
+
+En el caso de operadores del sector pesquero y acuícola, no serán subvencionables las actuaciones que expresamente excluya de su aplicación el Reglamento (UE) n.º 717/2014 de la Comisión de 27 de junio de 2014, y que se recogen en su artículo 1.1.
+
+<!-- ART:art-5 -->
+# Artículo 5. Obligaciones de los beneficiarios.
+
+1. Con carácter general, los beneficiarios deberán cumplir las obligaciones establecidas en el artículo 14 de Ley 38/2003, de 17 de noviembre.
+
+2. De modo específico, deberán dar cumplimiento a las obligaciones previstas en el presente real decreto, y en particular:
+
+a) Someterse a las actuaciones de comprobación y supervisión que efectúe el órgano competente y las de control financiero que corresponden a la Intervención General de la Administración del Estado y a las previstas en la legislación del Tribunal de Cuentas al que facilitarán cuanta información les sea requerida.
+
+b) Comunicar al órgano competente la obtención de otras subvenciones, ayudas, ingresos o recursos para la misma finalidad o sujetas al régimen de ayudas de minimis, procedentes de cualquiera de las Administraciones o entes públicos o privados, nacionales, de la Unión Europea o de organismos internacionales, según modelo del anexo II, así como facilitar toda la información requerida por el órgano gestor de la subvención.
+
+3. La resolución de concesión concretará dichas obligaciones y en particular detallará, si procede, el modo en que se les dará cumplimiento.
+
+<!-- ART:art-6 -->
+# Artículo 6. Características y cuantía de la subvención.
+
+1. Las ayudas establecidas en el presente real decreto consistirán en la financiación del importe total de la comisión del aval de SAECA para los préstamos que soliciten los beneficiarios señalados en el artículo 3.
+
+2. Se financiará, además, la comisión de estudio del aval de SAECA en cualquiera de los siguientes supuestos:
+
+a) Cuando las explotaciones hayan suscrito un seguro en las líneas de seguros agrícolas o pecuarios en el marco del Plan de Seguros Agrarios Combinados vigente en el año en que se convoquen las ayudas, o en el del año anterior.
+
+b) Cuando el titular de la explotación sea un joven agricultor, considerándose como tales a efectos del presente real decreto a los solicitantes que no tengan más de cuarenta años de edad en el año de presentación de la solicitud de la ayuda. Tendrán también la consideración de joven agricultor las personas jurídicas cuando los socios menores de cuarenta años en el año de presentación de la solicitud ostenten más del 50% del capital, y en los casos de titularidad compartida cuando uno de los cónyuges tenga menos de cuarenta años en el año de presentación de la solicitud.
+
+c) Cuando, en el caso del sector de la pesca y acuicultura, el armador o propietario del buque pesqueros no tenga más de cuarenta años.
+
+d) Cuando se trate de un solicitante integrado en una entidad asociativa prioritaria conforme al Ley 13/2013, de 2 de agosto, de fomento de la integración de cooperativas y de otras entidades asociativas de carácter agroalimentario, o en una organización de productores reconocida.
+
+e) Cuando las explotaciones agrarias se ubiquen en los ámbitos declarados zona afectada gravemente por una emergencia de protección civil en el año natural en el que se publique la convocatoria.
+
+f) Cuando explotaciones agrarias se hallen inscritas en situación de alta en el Registro de explotaciones agrarias de titularidad compartida del Ministerio de Agricultura, Pesca y Alimentación, según la información suministrada por las distintas comunidades autónomas en cumplimiento del artículo 7 de la Ley 35/2011, de 4 de octubre, sobre titularidad compartida de las explotaciones agrarias, con, al menos, un mes de antelación a la fecha en que se publique el extracto de cada convocatoria.
+
+g) En el caso de las cooperativas agroalimentarias que procedan de una fusión de al menos dos entidades cooperativas en los últimos dos años.
+
+3. El Ministerio de Agricultura, Pesca y Alimentación subvencionará el coste del aval por un importe máximo de hasta 75.000 euros por titular de explotación, operador económico, armador o propietario, o por componente de entidad asociativa previstos respectivamente en el artículo 3.1.a), 3.1.c) y 3.1.d) y 3.1.e) y cuyo plazo no supere los seis años, pudiéndose incluir en éste un año de carencia.
+
+4. El Ministerio de Agricultura, Pesca y Alimentación subvencionará el coste del aval por un importe máximo de hasta 120.000 euros por pyme agroalimentaria prevista en el artículo 3.1.b), y cuyo plazo no supere los seis años, pudiéndose incluir en éste un año de carencia.
+
+5. El coste de los avales objeto de subvención será, para la comisión de estudio, el 0,50% del importe avalado, por una sola vez a la formalización del préstamo, y para la comisión del aval, el 1,15% anual sobre el saldo vivo del préstamo avalado.
+
+6. Las limitaciones en cuanto a los importes y los plazos máximos de amortización establecidos en el apartado 3 no se aplicarán a los créditos concedidos en el marco de las líneas establecidas entre el Instituto de Crédito Oficial (ICO) y SAECA, ni a los beneficiarios recogidos en la letra b) del apartado 2, teniéndose en cuenta en estos casos los límites propios de estas líneas en las operaciones avaladas por SAECA.
+
+7. La subvención y pago del aval se concederá en una sola anualidad, y para su cálculo se considerarán solo los seis primeros años comprendidos en el plazo de amortización del crédito.
+
+8. Las condiciones del aval figurarán en el convenio que se suscriba conforme a la disposición adicional única.
+
+9. La cuantía de la subvención a cada solicitante estará limitada por lo establecido en el artículo 12 de este real decreto así como en el Reglamento (UE) n.º 1407/2013, de 18 de diciembre de 2013, que en su artículo 3.2 establece en 200.000 euros la cuantía total de las ayudas de minimis concedidas a una empresa durante cualquier periodo de tres ejercicios fiscales, y en el Reglamento (UE) n.º 1408/2013, de 18 de diciembre de 2013, que en su artículo 3.2 establece en 20.000 euros la cuantía total de las ayudas de minimis concedidas a una empresa dedicada a la producción primaria agrícola durante cualquier periodo de tres ejercicios fiscales. El régimen a aplicar dependerá de la naturaleza de la actividad del solicitante, conforme determinen dichos reglamentos.
+
+La cuantía de la subvención cuando el solicitante sea una empresa del Sector de la Pesca y la Acuicultura estará limitada por lo establecido en el artículo 12 de este real decreto así como en el Reglamento (UE) n.º 717/2014 de la Comisión de 27 de junio de 2014, que en su artículo 3.2 establece en 30.000 euros la cuantía total de las ayudas de minimis concedidas a una empresa en el sector de la pesca y de la acuicultura durante cualquier periodo de tres ejercicios fiscales.
+
+10. Se considerará agotado el presupuesto disponible habilitado cuando se efectúe la última reserva de presupuesto que totalice el importe correspondiente al mismo. Con posterioridad a ese momento, se podrán seguir presentando solicitudes, que entrarán a formar parte de una lista de espera, y que serán atendidas por riguroso orden de presentación de las mismas, supeditado a que se hayan producido anulaciones en reservas anteriores que liberen presupuesto. La posibilidad de continuar presentando solicitudes finalizará definitivamente en el plazo establecido en la convocatoria. En ningún caso la solicitud presentada y que forme parte de la lista de espera señalada en este apartado generará derecho alguno a la percepción de subvenciones.
+
+En el caso de que se agote el presupuesto de una convocatoria y, además, se apruebe una posterior convocatoria con base en este mismo real decreto sin que haya finalizado el plazo de solicitud de la primera convocatoria, las solicitudes que se encuentren en lista de espera de la primera convocatoria por haberse agotado el crédito, se considerarán automáticamente presentadas en la segunda convocatoria, con independencia del estado de tramitación de dichas convocatorias, siempre y cuando no se hubiera emitido resolución expresa en relación con dicha solicitud. A tal efecto, se considerará de oficio como fecha de entrada para considerar su orden de presentación, aquella en la que se presentó la primera solicitud. El órgano instructor, a través de SAECA en su calidad de entidad colaboradora de las subvenciones, incorporará al expediente la documentación ya aportada, si esta no se hubiese visto modificada o expirada su validez. SAECA determinará para cada solicitud si la documentación aportada ha visto modificada o expirada su validez, dando un plazo de diez días al solicitante para que aporte la documentación que subsane dicha circunstancia o presente una nueva solicitud.
+
+11. En caso de amortización anticipada voluntaria, total o parcial, de la operación de financiación en el primer año de vigencia del crédito, sin contar el primer año de carencia si la hubiera, el beneficiario deberá reintegrar el importe total de la subvención recibida en el plazo de un mes desde que se produzca la amortización. A estos efectos, SAECA comunicará al Ministerio de Agricultura, Pesca y Alimentación las amortizaciones anticipadas voluntarias que se produzcan.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2024-01-01 — en vigor desde 2023-06-29 | redacción BOE-A-2023-15135 | Se añade la letra g) al apartado 2 y se añade el 11 por el art. 194.3 y 4 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a1-106)
+
+# Artículo 6. Características y cuantía de la subvención.
+
+1. Las ayudas establecidas en el presente real decreto consistirán en la financiación del importe total de la comisión del aval de SAECA para los préstamos que soliciten los beneficiarios señalados en el artículo 3.
+
+2. Se financiará, además, la comisión de estudio del aval de SAECA en cualquiera de los siguientes supuestos:
+
+a) Cuando las explotaciones hayan suscrito un seguro en las líneas de seguros agrícolas o pecuarios en el marco del Plan de Seguros Agrarios Combinados vigente en el año en que se convoquen las ayudas, o en el del año anterior.
+
+b) Cuando el titular de la explotación sea un joven agricultor, considerándose como tales a efectos del presente real decreto a los solicitantes que no tengan más de cuarenta años de edad en el año de presentación de la solicitud de la ayuda. Tendrán también la consideración de joven agricultor las personas jurídicas cuando los socios menores de cuarenta años en el año de presentación de la solicitud ostenten más del 50% del capital, y en los casos de titularidad compartida cuando uno de los cónyuges tenga menos de cuarenta años en el año de presentación de la solicitud.
+
+c) Cuando, en el caso del sector de la pesca y acuicultura, el armador o propietario del buque pesqueros no tenga más de cuarenta años.
+
+d) Cuando se trate de un solicitante integrado en una entidad asociativa prioritaria conforme al Ley 13/2013, de 2 de agosto, de fomento de la integración de cooperativas y de otras entidades asociativas de carácter agroalimentario, o en una organización de productores reconocida.
+
+e) Cuando las explotaciones agrarias se ubiquen en los ámbitos declarados zona afectada gravemente por una emergencia de protección civil en el año natural en el que se publique la convocatoria.
+
+f) Cuando explotaciones agrarias se hallen inscritas en situación de alta en el Registro de explotaciones agrarias de titularidad compartida del Ministerio de Agricultura, Pesca y Alimentación, según la información suministrada por las distintas comunidades autónomas en cumplimiento del artículo 7 de la Ley 35/2011, de 4 de octubre, sobre titularidad compartida de las explotaciones agrarias, con, al menos, un mes de antelación a la fecha en que se publique el extracto de cada convocatoria.
+
+g) En el caso de las cooperativas agroalimentarias que procedan de una fusión de al menos dos entidades cooperativas en los últimos dos años.
+
+3. El Ministerio de Agricultura, Pesca y Alimentación subvencionará el coste del aval por un importe máximo de hasta 75.000 euros por titular de explotación, operador económico, armador o propietario, o por componente de entidad asociativa previstos respectivamente en el artículo 3.1.a), 3.1.c) y 3.1.d) y 3.1.e) y cuyo plazo no supere los seis años, pudiéndose incluir en éste un año de carencia.
+
+4. El Ministerio de Agricultura, Pesca y Alimentación subvencionará el coste del aval por un importe máximo de hasta 120.000 euros por pyme agroalimentaria prevista en el artículo 3.1.b), y cuyo plazo no supere los seis años, pudiéndose incluir en éste un año de carencia.
+
+5. El coste de los avales objeto de subvención será, para la comisión de estudio, el 0,50% del importe avalado, por una sola vez a la formalización del préstamo, y para la comisión del aval, el 1,15% anual sobre el saldo vivo del préstamo avalado.
+
+6. Las limitaciones en cuanto a los importes y los plazos máximos de amortización establecidos en el apartado 3 no se aplicarán a los créditos concedidos en el marco de las líneas establecidas entre el Instituto de Crédito Oficial (ICO) y SAECA, ni a los beneficiarios recogidos en la letra b) del apartado 2, teniéndose en cuenta en estos casos los límites propios de estas líneas en las operaciones avaladas por SAECA.
+
+7. La subvención y pago del aval se concederá en una sola anualidad, y para su cálculo se considerarán solo los seis primeros años comprendidos en el plazo de amortización del crédito.
+
+8. Las condiciones del aval figurarán en el convenio que se suscriba conforme a la disposición adicional única.
+
+9. La cuantía de la subvención a cada solicitante estará limitada por lo establecido en el artículo 12 de este real decreto así como en el Reglamento (UE) n.º 1407/2013, de 18 de diciembre de 2013, que en su artículo 3.2 establece en 200.000 euros la cuantía total de las ayudas de minimis concedidas a una empresa durante cualquier periodo de tres ejercicios fiscales, y en el Reglamento (UE) n.º 1408/2013, de 18 de diciembre de 2013, que en su artículo 3.2 establece en 20.000 euros la cuantía total de las ayudas de minimis concedidas a una empresa dedicada a la producción primaria agrícola durante cualquier periodo de tres ejercicios fiscales. El régimen a aplicar dependerá de la naturaleza de la actividad del solicitante, conforme determinen dichos reglamentos.
+
+La cuantía de la subvención cuando el solicitante sea una empresa del Sector de la Pesca y la Acuicultura estará limitada por lo establecido en el artículo 12 de este real decreto así como en el Reglamento (UE) n.º 717/2014 de la Comisión de 27 de junio de 2014, que en su artículo 3.2 establece en 30.000 euros la cuantía total de las ayudas de minimis concedidas a una empresa en el sector de la pesca y de la acuicultura durante cualquier periodo de tres ejercicios fiscales.
+
+10. Se considerará agotado el presupuesto disponible habilitado cuando se efectúe la última reserva de presupuesto que totalice el importe correspondiente al mismo. Con posterioridad a ese momento, se podrán seguir presentando solicitudes, que entrarán a formar parte de una lista de espera, y que serán atendidas por riguroso orden de presentación de las mismas, supeditado a que se hayan producido anulaciones en reservas anteriores que liberen presupuesto. La posibilidad de continuar presentando solicitudes finalizará definitivamente en el plazo establecido en la convocatoria. En ningún caso la solicitud presentada y que forme parte de la lista de espera señalada en este apartado generará derecho alguno a la percepción de subvenciones.
+
+11. En caso de amortización anticipada voluntaria, total o parcial, de la operación de financiación en el primer año de vigencia del crédito, sin contar el primer año de carencia si la hubiera, el beneficiario deberá reintegrar el importe total de la subvención recibida en el plazo de un mes desde que se produzca la amortización. A estos efectos, SAECA comunicará al Ministerio de Agricultura, Pesca y Alimentación las amortizaciones anticipadas voluntarias que se produzcan.
+
+---
+
+### Anterior (vigente hasta el 2023-06-29 — en vigor desde 2022-03-17 | redacción BOE-A-2022-4136 | Se añade la letra f) al apartado 2 y se modifica el apartado 6 por la disposición final 4 del Real Decreto-ley 4/2022, de 15 de marzo. Ref. BOE-A-2022-4136#df-4)
+
+# Artículo 6. Características y cuantía de la subvención.
+
+1. Las ayudas establecidas en el presente real decreto consistirán en la financiación del importe total de la comisión del aval de SAECA para los préstamos que soliciten los beneficiarios señalados en el artículo 3.
+
+2. Se financiará, además, la comisión de estudio del aval de SAECA en cualquiera de los siguientes supuestos:
+
+a) Cuando las explotaciones hayan suscrito un seguro en las líneas de seguros agrícolas o pecuarios en el marco del Plan de Seguros Agrarios Combinados vigente en el año en que se convoquen las ayudas, o en el del año anterior.
+
+b) Cuando el titular de la explotación sea un joven agricultor, considerándose como tales a efectos del presente real decreto a los solicitantes que no tengan más de cuarenta años de edad en el año de presentación de la solicitud de la ayuda. Tendrán también la consideración de joven agricultor las personas jurídicas cuando los socios menores de cuarenta años en el año de presentación de la solicitud ostenten más del 50% del capital, y en los casos de titularidad compartida cuando uno de los cónyuges tenga menos de cuarenta años en el año de presentación de la solicitud.
+
+c) Cuando, en el caso del sector de la pesca y acuicultura, el armador o propietario del buque pesqueros no tenga más de cuarenta años.
+
+d) Cuando se trate de un solicitante integrado en una entidad asociativa prioritaria conforme al Ley 13/2013, de 2 de agosto, de fomento de la integración de cooperativas y de otras entidades asociativas de carácter agroalimentario, o en una organización de productores reconocida.
+
+e) Cuando las explotaciones agrarias se ubiquen en los ámbitos declarados zona afectada gravemente por una emergencia de protección civil en el año natural en el que se publique la convocatoria.
+
+f) Cuando explotaciones agrarias se hallen inscritas en situación de alta en el Registro de explotaciones agrarias de titularidad compartida del Ministerio de Agricultura, Pesca y Alimentación, según la información suministrada por las distintas comunidades autónomas en cumplimiento del artículo 7 de la Ley 35/2011, de 4 de octubre, sobre titularidad compartida de las explotaciones agrarias, con, al menos, un mes de antelación a la fecha en que se publique el extracto de cada convocatoria.
+
+3. El Ministerio de Agricultura, Pesca y Alimentación subvencionará el coste del aval por un importe máximo de hasta 75.000 euros por titular de explotación, operador económico, armador o propietario, o por componente de entidad asociativa previstos respectivamente en el artículo 3.1.a), 3.1.c) y 3.1.d) y 3.1.e) y cuyo plazo no supere los seis años, pudiéndose incluir en éste un año de carencia.
+
+4. El Ministerio de Agricultura, Pesca y Alimentación subvencionará el coste del aval por un importe máximo de hasta 120.000 euros por pyme agroalimentaria prevista en el artículo 3.1.b), y cuyo plazo no supere los seis años, pudiéndose incluir en éste un año de carencia.
+
+5. El coste de los avales objeto de subvención será, para la comisión de estudio, el 0,50% del importe avalado, por una sola vez a la formalización del préstamo, y para la comisión del aval, el 1,15% anual sobre el saldo vivo del préstamo avalado.
+
+6. Las limitaciones en cuanto a los importes y los plazos máximos de amortización establecidos en el apartado 3 no se aplicarán a los créditos concedidos en el marco de las líneas establecidas entre el Instituto de Crédito Oficial (ICO) y SAECA, ni a los beneficiarios recogidos en la letra b) del apartado 2, teniéndose en cuenta en estos casos los límites propios de estas líneas en las operaciones avaladas por SAECA.
+
+7. La subvención y pago del aval se concederá en una sola anualidad, y para su cálculo se considerarán solo los seis primeros años comprendidos en el plazo de amortización del crédito.
+
+8. Las condiciones del aval figurarán en el convenio que se suscriba conforme a la disposición adicional única.
+
+9. La cuantía de la subvención a cada solicitante estará limitada por lo establecido en el artículo 12 de este real decreto así como en el Reglamento (UE) n.º 1407/2013, de 18 de diciembre de 2013, que en su artículo 3.2 establece en 200.000 euros la cuantía total de las ayudas de minimis concedidas a una empresa durante cualquier periodo de tres ejercicios fiscales, y en el Reglamento (UE) n.º 1408/2013, de 18 de diciembre de 2013, que en su artículo 3.2 establece en 20.000 euros la cuantía total de las ayudas de minimis concedidas a una empresa dedicada a la producción primaria agrícola durante cualquier periodo de tres ejercicios fiscales. El régimen a aplicar dependerá de la naturaleza de la actividad del solicitante, conforme determinen dichos reglamentos.
+
+La cuantía de la subvención cuando el solicitante sea una empresa del Sector de la Pesca y la Acuicultura estará limitada por lo establecido en el artículo 12 de este real decreto así como en el Reglamento (UE) n.º 717/2014 de la Comisión de 27 de junio de 2014, que en su artículo 3.2 establece en 30.000 euros la cuantía total de las ayudas de minimis concedidas a una empresa en el sector de la pesca y de la acuicultura durante cualquier periodo de tres ejercicios fiscales.
+
+10. Se considerará agotado el presupuesto disponible habilitado cuando se efectúe la última reserva de presupuesto que totalice el importe correspondiente al mismo. Con posterioridad a ese momento, se podrán seguir presentando solicitudes, que entrarán a formar parte de una lista de espera, y que serán atendidas por riguroso orden de presentación de las mismas, supeditado a que se hayan producido anulaciones en reservas anteriores que liberen presupuesto. La posibilidad de continuar presentando solicitudes finalizará definitivamente en el plazo establecido en la convocatoria. En ningún caso la solicitud presentada y que forme parte de la lista de espera señalada en este apartado generará derecho alguno a la percepción de subvenciones.
+
+---
+
+### Anterior (vigente hasta el 2022-03-17 — en vigor desde 2021-06-03 | redacción BOE-A-2021-9174)
+
+# Artículo 6. Características y cuantía de la subvención.
+
+1. Las ayudas establecidas en el presente real decreto consistirán en la financiación del importe total de la comisión del aval de SAECA para los préstamos que soliciten los beneficiarios señalados en el artículo 3.
+
+2. Se financiará, además, la comisión de estudio del aval de SAECA en cualquiera de los siguientes supuestos:
+
+a) Cuando las explotaciones hayan suscrito un seguro en las líneas de seguros agrícolas o pecuarios en el marco del Plan de Seguros Agrarios Combinados vigente en el año en que se convoquen las ayudas, o en el del año anterior.
+
+b) Cuando el titular de la explotación sea un joven agricultor, considerándose como tales a efectos del presente real decreto a los solicitantes que no tengan más de cuarenta años de edad en el año de presentación de la solicitud de la ayuda. Tendrán también la consideración de joven agricultor las personas jurídicas cuando los socios menores de cuarenta años en el año de presentación de la solicitud ostenten más del 50% del capital, y en los casos de titularidad compartida cuando uno de los cónyuges tenga menos de cuarenta años en el año de presentación de la solicitud.
+
+c) Cuando, en el caso del sector de la pesca y acuicultura, el armador o propietario del buque pesqueros no tenga más de cuarenta años.
+
+d) Cuando se trate de un solicitante integrado en una entidad asociativa prioritaria conforme al Ley 13/2013, de 2 de agosto, de fomento de la integración de cooperativas y de otras entidades asociativas de carácter agroalimentario, o en una organización de productores reconocida.
+
+e) Cuando las explotaciones agrarias se ubiquen en los ámbitos declarados zona afectada gravemente por una emergencia de protección civil en el año natural en el que se publique la convocatoria.
+
+3. El Ministerio de Agricultura, Pesca y Alimentación subvencionará el coste del aval por un importe máximo de hasta 75.000 euros por titular de explotación, operador económico, armador o propietario, o por componente de entidad asociativa previstos respectivamente en el artículo 3.1.a), 3.1.c) y 3.1.d) y 3.1.e) y cuyo plazo no supere los seis años, pudiéndose incluir en éste un año de carencia.
+
+4. El Ministerio de Agricultura, Pesca y Alimentación subvencionará el coste del aval por un importe máximo de hasta 120.000 euros por pyme agroalimentaria prevista en el artículo 3.1.b), y cuyo plazo no supere los seis años, pudiéndose incluir en éste un año de carencia.
+
+5. El coste de los avales objeto de subvención será, para la comisión de estudio, el 0,50% del importe avalado, por una sola vez a la formalización del préstamo, y para la comisión del aval, el 1,15% anual sobre el saldo vivo del préstamo avalado.
+
+6. Las limitaciones en cuanto a los importes y los plazos máximos de amortización establecidos en el apartado 3 no se aplicarán a los créditos concedidos en el marco de las líneas establecidas entre el Instituto de Crédito Oficial (ICO) y SAECA, teniéndose en cuenta en este caso los límites propios de estas líneas en las operaciones avaladas por SAECA.
+
+7. La subvención y pago del aval se concederá en una sola anualidad, y para su cálculo se considerarán solo los seis primeros años comprendidos en el plazo de amortización del crédito.
+
+8. Las condiciones del aval figurarán en el convenio que se suscriba conforme a la disposición adicional única.
+
+9. La cuantía de la subvención a cada solicitante estará limitada por lo establecido en el artículo 12 de este real decreto así como en el Reglamento (UE) n.º 1407/2013, de 18 de diciembre de 2013, que en su artículo 3.2 establece en 200.000 euros la cuantía total de las ayudas de minimis concedidas a una empresa durante cualquier periodo de tres ejercicios fiscales, y en el Reglamento (UE) n.º 1408/2013, de 18 de diciembre de 2013, que en su artículo 3.2 establece en 20.000 euros la cuantía total de las ayudas de minimis concedidas a una empresa dedicada a la producción primaria agrícola durante cualquier periodo de tres ejercicios fiscales. El régimen a aplicar dependerá de la naturaleza de la actividad del solicitante, conforme determinen dichos reglamentos.
+
+La cuantía de la subvención cuando el solicitante sea una empresa del Sector de la Pesca y la Acuicultura estará limitada por lo establecido en el artículo 12 de este real decreto así como en el Reglamento (UE) n.º 717/2014 de la Comisión de 27 de junio de 2014, que en su artículo 3.2 establece en 30.000 euros la cuantía total de las ayudas de minimis concedidas a una empresa en el sector de la pesca y de la acuicultura durante cualquier periodo de tres ejercicios fiscales.
+
+10. Se considerará agotado el presupuesto disponible habilitado cuando se efectúe la última reserva de presupuesto que totalice el importe correspondiente al mismo. Con posterioridad a ese momento, se podrán seguir presentando solicitudes, que entrarán a formar parte de una lista de espera, y que serán atendidas por riguroso orden de presentación de las mismas, supeditado a que se hayan producido anulaciones en reservas anteriores que liberen presupuesto. La posibilidad de continuar presentando solicitudes finalizará definitivamente en el plazo establecido en la convocatoria. En ningún caso la solicitud presentada y que forme parte de la lista de espera señalada en este apartado generará derecho alguno a la percepción de subvenciones
+
+<!-- ART:art-7 -->
+# Artículo 7. Convocatoria, solicitud de las subvenciones y plazo de presentación.
+
+1. Las ayudas se convocarán, en función de las disponibilidades presupuestarias, por el Subsecretario de Agricultura, Pesca, y Alimentación.
+
+2. Estas subvenciones serán objeto de publicidad en la Base de Datos Nacional de Subvenciones, de conformidad con lo establecido en el Real Decreto 130/2019, de 8 de marzo, por el que se regula la Base de Datos Nacional de Subvenciones y la publicidad de las subvenciones y demás ayudas públicas.
+
+3. Las solicitudes se presentarán en el plazo máximo indicado en la correspondiente convocatoria, a partir del día siguiente al de la publicación en el «Boletín Oficial del Estado» del extracto de la misma, que no podrá ser inferior a diez días, sin perjuicio de que dicho plazo pueda ampliarse, en su caso, de acuerdo con lo dispuesto en el artículo 32 de la Ley 39/2015, de 1 de octubre, mediante resolución de la Subsecretaría de Agricultura, Alimentación y Pesca, que será publicada en el «Boletín Oficial del Estado» y comunicada a la Base de Datos Nacional de Subvenciones.
+
+4. Las solicitudes se dirigirán al Subsecretario de Agricultura, Pesca y Alimentación, y se realizarán mediante el mismo documento en que se solicite el aval ante SAECA, a cuyo efecto éste llevará incorporada una casilla específica con la solicitud. El documento en el que se solicita el aval ante SAECA, cuando se marque la citada casilla específica, constituirá el modelo de solicitud de estas subvenciones, no siendo necesario que se realice ninguna otra actuación, dándose por cumplimentada su petición.
+
+5. Todos los interesados están obligados a relacionarse electrónicamente con la Administración para realizar cualquier trámite de este procedimiento, bien por la obligación existente para los sujetos a que se refiere el artículo 14.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de la Administraciones Públicas, bien, para el resto de sujetos, porque en atención a sus características profesionales concurren los requisitos para imponerlo conforme al artículo 14.3 de dicha norma. Ello comprende tanto la presentación de solicitudes y documentos como las notificaciones que se cursarán al interesado necesariamente por vía electrónica.
+
+<!-- ART:art-8 -->
+# Artículo 8. Documentación requerida con la solicitud.
+
+1. El solicitante deberá acompañar a la solicitud de la siguiente documentación:
+
+a) En el caso de los titulares de explotación agraria recogidos en el artículo 3.1.a), el documento acreditativo de inscripción en el Registro General de Explotaciones Ganaderas regulado por Real Decreto 479/2004, de 26 de marzo, o en el Registro General de la Producción Agrícola regulado por Real Decreto 9/2015, de 16 de enero, por el que se regulan las condiciones de aplicación de la normativa comunitaria en materia de higiene en la producción primaria agrícola.
+
+b) En el caso de los titulares de explotación agraria recogidos en el artículo 3.1.a), la declaración responsable de que el solicitante obtiene al menos el 25 por ciento de sus ingresos de actividades agrarias, según lo establecido en el artículo 3.1.a).
+
+c) En el caso de los titulares de las Pymes agroalimentarias recogidas en el artículo 3.1.b), el documento acreditativo de estar incluida en una de las CNAE previstas en el artículo 3.1.b).
+
+d) En el caso de los operadores económicos del sector pesquero recogidos en el artículo 3.1.c), el documento acreditativo de ser titular de la entidad y de estar incluido en una de las CNAE previstas en el artículo 3.1.c)
+
+e) En el caso de los operadores recogidos en el artículo 3.1.d):
+
+i. Hoja de asiento de inscripción marítima actualizada del buque, completa, literal y certificada en todas sus páginas.
+
+ii. Declaración responsable de que la hoja de asiento contiene la información actualizada y que el armador está dado de alta en el Instituto Social de la Marina (ISM), en el Registro General de la Flota Pesquera y en posesión de la licencia de pesca en vigor al inicio del periodo de referencia.
+
+f) En el caso 3.1.e) relativo a las entidades asociativas pesqueras, documentación justificativa emitida por la autoridad competente en la que conste la fecha de reconocimiento de la entidad asociativa.
+
+g) El anexo I debidamente cumplimentado, que contendrá un modelo de declaración sobre la no concurrencia de las circunstancias del artículo 13.2 de la Ley 38/2003, de 17 de noviembre, de acuerdo con lo señalado por el artículo 4.
+
+h) Una declaración referida a las ayudas de minimis obtenidas durante los dos ejercicios fiscales anteriores y durante el ejercicio fiscal en curso que estén sujetas al Reglamento (UE) n.º 1407/2013, de 18 de diciembre de 2013, al Reglamento (UE) n.º 1408/2013, de 18 de diciembre de 2013, al Reglamento (UE) n.º 717/2014 de la Comisión de 27 de junio de 2014, o a otros reglamentos de minimis, según corresponda.
+
+i) Una declaración de no ser deudor por procedencia de reintegro de cualquier subvención pública.
+
+j) En el caso de empresas del sector de la pesca y la acuicultura, una declaración tal y como recoge el anexo III, indicando que las operaciones subvencionables no se encuentran excluidas expresamente de la aplicación del artículo 1, apartado 1, Reglamento (UE) n.º 717/2014 de la Comisión de 27 de junio de 2014.
+
+2. La presentación de la solicitud implica:
+
+a) La autorización a SAECA para recabar de la Tesorería General de la Seguridad Social información relativa al cumplimiento de las obligaciones de la Seguridad Social en los términos previstos en el artículo 23.3 de la Ley 38/2003, de 17 de noviembre. No obstante, el solicitante podrá denegar expresamente el consentimiento, debiendo aportar los correspondientes certificados junto con la solicitud en los términos previstos en el artículo 22 del Reglamento de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, aprobado por el Real Decreto 887/2006, de 21 de julio. A estos efectos, cuando la cuantía de la subvención concedida no supere los 3.000 euros, el solicitante podrá presentar declaración responsable de encontrarse al corriente en el cumplimiento de las obligaciones con la Seguridad Social, que substituirá a la presentación de las certificaciones. En este caso, con anterioridad a la propuesta de resolución de concesión de la subvención se deberá requerir la presentación de la documentación que acredite la realidad de los datos contenidos en la citada declaración, en un plazo no superior a 15 días.
+
+b) La potestad de SAECA de comprobar los datos de identidad del representante de la entidad o de la persona física, mediante consulta al Sistema de Verificación de Datos de Identidad previsto en el artículo único, apartado 3, del Real Decreto 522/2006, de 28 de abril, por el que se suprime la aportación de fotocopias de documentos de identidad en los procedimientos administrativos de la Administración General del Estado y de sus organismos públicos vinculados o dependientes. No obstante, el interesado podrá denegar expresamente el consentimiento debiendo aportar entonces copia del DNI, NIF o pasaporte o documento equivalente en caso de extranjeros, de acuerdo con lo previsto en el citado artículo.
+
+c) Recabar de la Entidad Estatal de Seguros Agrarios (ENESA) información relativa a la contratación del seguro, y de la Dirección General de Desarrollo Rural, Innovación y Formación Agroalimentaria información relativa a la inscripción de los solicitantes en el registro de explotaciones de titularidad compartida, en ambos casos ello siempre que la referida documentación no haya sido aportada por el propio solicitante, y siempre que éste no manifieste su oposición.
+
+d) Asimismo, el interesado podrá dar su conformidad expresa para que el órgano instructor recabe de la Agencia Estatal de Administración Tributaria información relativa al cumplimiento de las obligaciones tributarias en los términos previstos en el artículo 23.3 de la Ley 38/2003, de 17 de noviembre. No obstante, el solicitante podrá denegar expresamente el consentimiento, debiendo aportar los correspondientes certificados junto con la solicitud en los términos previstos en el artículo 22 del Reglamento de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, aprobado por el Real Decreto 887/2006, de 21 de julio.
+
+3. Cuando la documentación a la que se refiere el apartado 2 sea aportada por el propio solicitante, la Subdirección General de Análisis, Coordinación y Estadística, a través de SAECA, podrá efectuar las verificaciones necesarias para comprobar la exactitud de los datos.
+
+4. En el documento mediante el que se realicen las declaraciones relativas al cumplimiento de las obligaciones tributarias y de la Seguridad Social, en su caso, y en el de no ser deudor por procedencia de reintegro de cualquier subvención pública, el interesado manifestará, bajo su responsabilidad, que no concurre con las circunstancias previstas en las letras e) y g), respectivamente, del artículo 13.2 de la Ley 38/2003, de 17 de noviembre, que dispone de la documentación que así lo acredita, que la pondrá a disposición de la Administración cuando le sea requerida, y que se compromete a mantener el cumplimiento de las anteriores obligaciones durante el período de tiempo inherente a dicho reconocimiento o ejercicio, de acuerdo con lo señalado por el artículo 4.
+
+<!-- ART:art-9 -->
+# Artículo 9. Instrucción del procedimiento.
+
+1. El órgano competente para la ordenación e instrucción del procedimiento es la Subdirección General de Análisis, Coordinación y Estadística, que realizará de oficio cuantas actuaciones estime necesarias para la determinación, conocimiento y comprobación de los datos en virtud de los cuales deba pronunciarse la resolución, de acuerdo con lo establecido en el artículo 24 de la Ley 38/2003, de 17 de noviembre.
+
+2. SAECA actuará como entidad colaboradora de las subvenciones en el marco del convenio al que se refiere la disposición adicional única, a cuyo efecto participará en la tramitación del procedimiento y la colaboración en la gestión de las mismas, incluida la justificación y control.
+
+3. Si la solicitud no reúne los requisitos establecidos en la convocatoria, se requerirá al interesado para que la subsane en el plazo máximo e improrrogable de diez días hábiles, indicándole que si no lo hiciese se le tendrá por desistido de su solicitud, previa resolución que deberá ser dictada en los términos previstos en el artículo el artículo 23.5 de la Ley 38/2003, de 17 de noviembre, así como en el artículo 68 de la Ley 39/2015, de 1 de octubre.
+
+4. El órgano instructor, a la vista del expediente formulará la propuesta de resolución provisional debidamente motivada, que se notificará a los interesados mediante su publicación, según se señala en el apartado 5.
+
+Se podrá prescindir del trámite de audiencia cuando no figuren en procedimiento ni sean tenidos en cuenta otros hechos ni otras alegaciones y pruebas que las aducidas por los interesados. En este caso, la propuesta de resolución formulada tendrá el carácter de definitiva.
+
+Examinadas las alegaciones aducidas en su caso por los interesados, se formulará la propuesta de resolución definitiva, que deberá expresar la relación de solicitantes para los que se propone la concesión de la subvención, y su cuantía, especificando su evaluación y los criterios de valoración seguidos para efectuarla, así como la desestimación expresa del resto de solicitudes.
+
+Las citadas propuestas de resolución se emitirán hasta el agotamiento de los créditos presupuestarios destinados a esta ayuda en cada convocatoria.
+
+5. Las propuestas de resolución provisional y definitiva serán publicadas en el tablón de anuncios de la sede electrónica del Ministerio de Agricultura, Pesca y Alimentación (https://sede.mapa.gob.es/) durante un plazo no inferior a diez días hábiles, de acuerdo con lo dispuesto por el artículo 45.1 de la Ley 39/2015, de 1 de octubre, surtiendo la publicación los efectos de la notificación.
+
+<!-- ART:art-10 -->
+# Artículo 10. Resolución.
+
+1. El Subsecretario de Agricultura, Pesca y Alimentación, según lo establecido en el capítulo I de la Orden APA/21/2019, de 10 de enero, de fijación de límites para administrar ciertos gastos y de delegación de competencias en el Ministerio de Agricultura, Pesca y Alimentación, dictará resolución motivada a la vista de la propuesta de resolución definitiva formulada por el órgano instructor.
+
+2. La resolución del procedimiento se publicará en el tablón de anuncios de la sede electrónica del Ministerio de Agricultura, Pesca y Alimentación (https://sede.mapa.gob.es/), de acuerdo con lo dispuesto por el artículo 45.1 de la Ley 39/2015, de 1 de octubre, surtiendo la publicación los efectos de la notificación.
+
+Asimismo, la resolución se comunicará a la Base de Datos Nacional de Subvenciones (BDNS), de acuerdo con lo dispuesto en los artículos 18 y 20 de la Ley 38/2003, de 17 de noviembre.
+
+Las propuestas de resolución provisional y definitiva no crean derecho alguno a favor del beneficiario propuesto frente a la Administración, mientras no se le haya publicado la resolución de concesión.
+
+3. El plazo máximo para resolver y publicar la resolución será de seis meses, y se computará a partir de la publicación del extracto de la convocatoria en el «Boletín Oficial del Estado». Transcurrido dicho plazo sin que se hubiera publicado la resolución se podrá entender desestimada la solicitud de ayuda por silencio administrativo, sin perjuicio de la obligación de dictar resolución expresa, conforme al artículo 25 de la Ley 38/2003, de 17 de noviembre.
+
+4. La resolución del procedimiento no pone fin a la vía administrativa, pudiendo recurrirse en alzada ante el Ministro, en el plazo de un mes, contado a partir del día siguiente al de su publicación en dicha página web, si hubiese recaído resolución expresa.
+
+Si el acto no fuera expreso el solicitante y otros posibles interesados podrán interponer recurso de alzada en cualquier momento a partir del día siguiente a aquél en que, de acuerdo con su normativa específica, se produzcan los efectos del silencio administrativo.
+
+<!-- ART:art-11 -->
+# Artículo 11. Justificación y pago.
+
+1. Antes del pago de la subvención, SAECA certificará ante el Ministerio de Agricultura, Pesca y Alimentación, con objeto de justificar el cumplimiento de la finalidad para el que se conceden las subvenciones y de la aplicación de los fondos percibidos, el listado de beneficiarios que han suscrito nuevos préstamos avalados por cumplir los requisitos previstos en este real decreto y que son beneficiarios de la subvención establecida para cubrir los costes derivados de dichos avales, así como la cuantía a subvencionar por el Ministerio de Agricultura, Pesca y Alimentación.
+
+2. El pago de la subvención al beneficiario se producirá el día en que el Ministerio de Agricultura, Pesca y Alimentación notifique a SAECA las resoluciones correspondientes a la línea que se aprueben.
+
+3. El convenio que se suscriba conforme a la disposición adicional única recogerá que SAECA no podrá cobrar a los solicitantes la parte del coste del aval por la que se solicita la subvención antes de la publicación de la resolución definitiva. También reflejará el convenio que, una vez publicada la resolución, SAECA no podrá cobrar a los solicitantes que resulten beneficiarios la parte del coste del aval para el que se haya concedido la subvención.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2023-06-29 — en vigor desde 2021-06-03 | redacción BOE-A-2021-9174)
+
+# Artículo 11. Justificación y pago.
+
+1. Antes del pago de la subvención, SAECA certificará ante el Ministerio de Agricultura, Pesca y Alimentación antes del 1 de octubre del año de publicación de la correspondiente convocatoria, con objeto de justificar el cumplimiento de la finalidad para el que se conceden las subvenciones y de la aplicación de los fondos percibidos, el listado de beneficiarios que han suscrito nuevos préstamos avalados por cumplir los requisitos previstos en este real decreto y que son beneficiarios de la subvención establecida para cubrir los costes derivados de dichos avales, así como la cuantía a subvencionar por el Ministerio de Agricultura, Pesca y Alimentación.
+
+2. El pago de la subvención al beneficiario se producirá el día en que el Ministerio de Agricultura, Pesca y Alimentación liquide a SAECA los importes certificados por dicha entidad según lo dispuesto en el apartado 1.
+
+3. El Convenio que se suscriba conforme a la disposición adicional única recogerá que SAECA no podrá cobrar a los solicitantes la parte del coste del aval por la que se solicita la subvención antes de la publicación de la resolución definitiva. También reflejará el Convenio que, una vez publicada la resolución, SAECA no podrá cobrar a los solicitantes que resulten beneficiarios la parte del coste del aval para el que se haya concedido la subvención, que será abonada a SAECA por el Ministerio de Agricultura, Pesca y Alimentación según lo establecido en el apartado 1.
+
+4. SAECA certificará ante el Ministerio de Agricultura, Pesca y Alimentación la relación de beneficiarios que han recibido efectivamente el pago de la subvención en un plazo máximo de dos meses desde que se efectúe dicho pago.
+
+5. No se prevé efectuar pagos a cuenta o pagos anticipados, ni la constitución de garantías por parte de los beneficiarios.
+
+<!-- ART:art-12 -->
+# Artículo 12. Financiación.
+
+1. La financiación se efectuará con cargo al crédito disponible en la aplicación presupuestaria 21.01.411M.770, ''Apoyo financiero por daño ocasionados por sequía y otras causas extraordinarias'', de los vigentes Presupuestos Generales del Estado, o la que la substituya, estando condicionada la concesión de las subvenciones a la existencia de crédito adecuado y suficiente en el momento de la concesión.
+
+Conforme al artículo 67.4 del Reglamento de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, aprobado por Real Decreto 887/2006, de 21 de julio, las cuantías recogidas en la correspondiente convocatoria podrán incrementarse condicionado a la existencia de crédito presupuestario suficiente y adecuado.
+
+2. El Ministerio de Agricultura, Pesca y Alimentación transferirá a SAECA el importe correspondiente a la dotación destinada a financiar cada convocatoria de la línea, previamente a la publicación de la misma. Una vez SAECA reciba los fondos transferidos el Ministerio de Agricultura, Pesca y Alimentación notificará a SAECA las resoluciones correspondientes a la línea que se aprueben, momento a partir del cual se considerará realizado el pago correspondiente a los beneficiarios que figuren en dichas resoluciones, según lo dispuesto en el artículo 11.2.
+
+3. SAECA devolverá al Tesoro Público los fondos transferidos por el Ministerio de Agricultura, Pesca y Alimentación que superen el importe correspondiente al total de las resoluciones aprobadas para cada convocatoria, más los rendimientos generados por los mismos hasta el momento de la devolución, en el plazo máximo de 2 meses desde que el Ministerio de Agricultura, Pesca y Alimentación comunique a la última resolución aprobada en cada convocatoria.
+
+4. Los pagos de ayudas derivados de recursos o cualquier otra circunstancia que deban realizarse posteriormente a que el Ministerio de Agricultura, Pesca y Alimentación hubiere comunicado SAECA las resoluciones previstas en el apartado 2 serán realizados por el Ministerio de Agricultura, Pesca y Alimentación.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2024-01-01 — en vigor desde 2023-06-30 | redacción BOE-A-2023-15135 | Se modifica por el art. 194.6 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a1-106)
+
+# Artículo 12. Financiación.
+
+1. La financiación se efectuará con cargo al crédito disponible en la aplicación presupuestaria 21.01.411M.770, ''Apoyo financiero por daño ocasionados por sequía y otras causas extraordinarias'', de los vigentes Presupuestos Generales del Estado, o la que la substituya, estando condicionada la concesión de las subvenciones a la existencia de crédito adecuado y suficiente en el momento de la concesión.
+
+2. El Ministerio de Agricultura, Pesca y Alimentación transferirá a SAECA el importe correspondiente a la dotación destinada a financiar cada convocatoria de la línea, previamente a la publicación de la misma. Una vez SAECA reciba los fondos transferidos el Ministerio de Agricultura, Pesca y Alimentación notificará a SAECA las resoluciones correspondientes a la línea que se aprueben, momento a partir del cual se considerará realizado el pago correspondiente a los beneficiarios que figuren en dichas resoluciones, según lo dispuesto en el artículo 11.2.
+
+3. SAECA devolverá al Tesoro Público los fondos transferidos por el Ministerio de Agricultura, Pesca y Alimentación que superen el importe correspondiente al total de las resoluciones aprobadas para cada convocatoria, más los rendimientos generados por los mismos hasta el momento de la devolución, en el plazo máximo de 2 meses desde que el Ministerio de Agricultura, Pesca y Alimentación comunique a la última resolución aprobada en cada convocatoria.
+
+4. Los pagos de ayudas derivados de recursos o cualquier otra circunstancia que deban realizarse posteriormente a que el Ministerio de Agricultura, Pesca y Alimentación hubiere comunicado SAECA las resoluciones previstas en el apartado 2 serán realizados por el Ministerio de Agricultura, Pesca y Alimentación.
+
+---
+
+### Anterior (vigente hasta el 2023-06-30 — en vigor desde 2021-06-03 | redacción BOE-A-2021-9174)
+
+# Artículo 12. Financiación.
+
+La financiación se efectuará con cargo al crédito disponible en la aplicación presupuestaria 21.01.411M.770, «Apoyo financiero por daño ocasionados por sequía y otras causas extraordinarias», de los vigentes Presupuestos Generales del Estado, o la que la substituya, estando condicionada la concesión de las subvenciones a la existencia de crédito adecuado y suficiente en el momento de la concesión.
+
+<!-- ART:art-13 -->
+# Artículo 13. Compatibilidad.
+
+1. Las subvenciones previstas en este real decreto serán compatibles con otras subvenciones, ayudas, ingresos o recursos para la misma finalidad, procedentes de cualesquiera Administraciones o entes públicos o privados, nacionales, de la Unión Europea o de organismos internacionales.
+
+2. No obstante, el importe acumulado de las subvenciones en ningún caso podrá ser de tal cuantía que, aisladamente o en concurrencia con otras subvenciones, ayudas, ingresos o recursos, supere el coste de la actividad subvencionada ni los límites establecidos en el Reglamento (UE) n.º 1407/2013, de la Comisión, de 18 de diciembre de 2013, o en el Reglamento (UE) n.º 1408/2013, de la Comisión, de 18 de diciembre de 2013, o en el Reglamento (UE) n.º 717/2014, de la Comisión, de 27 de junio de 2014, en función del tipo de perceptor.
+
+3. Asimismo, en caso de obtención concurrente de ayudas otorgadas para la misma finalidad por otras Administraciones o entes públicos o privados, nacionales o internacionales, cuando el importe total de las subvenciones percibidas por cada beneficiario supere el coste de toda la actividad subvencionable que se vaya a desarrollar para el período de que se trate, dará lugar a la reducción que corresponda en el importe de las subvenciones reguladas en este real decreto.
+
+<!-- ART:art-14 -->
+# Artículo 14. Modificación de la resolución y reintegro de la subvención.
+
+1. De acuerdo con lo establecido por el artículo 17.3.l) de la Ley 38/2003, de 17 de noviembre, podrá dar lugar a la modificación de la resolución toda alteración de las condiciones tenidas en cuenta para la concesión de la subvención. Las circunstancias que podrán dar lugar la modificación de la resolución son la pérdida por parte del beneficiario de la condición de titular de una explotación agraria, la cancelación del préstamo suscrito por el cual se solicita la ayuda y, en todo caso, la obtención concurrente de otras aportaciones fuera de los casos permitidos en este real decreto.
+
+2. De conformidad con lo establecido en el artículo 17.3.n) de la citada ley, sobre los criterios de graduación de los posibles incumplimientos de las condiciones impuestas con motivo de la concesión de las subvenciones, en caso de incumplimiento total de una obligación se deberá reintegrar el 100%. Si se produce un incumplimiento parcial de una obligación, entre las que cabe considerar el acontecimiento de una de las circunstancias previstas en el apartado 1 a lo largo de la vida del crédito, para el cálculo del reintegro exigible se deberán tener en cuenta las previsiones del apartado segundo del artículo 37 de la Ley 38/2003, de 17 de noviembre, para la aplicación del principio de proporcionalidad.
+
+3. Asimismo, el incumplimiento de los requisitos establecidos en este real decreto y demás normas aplicables, dará lugar, previo el oportuno procedimiento, a la obligación de reintegrar, total o parcialmente, las subvenciones y los intereses de demora correspondientes, conforme a lo dispuesto en el artículo 37.1 de la Ley 38/2003, de 17 de noviembre.
+
+<!-- ART:art-15 -->
+# Artículo 15. Devolución a iniciativa del perceptor.
+
+1. El beneficiario podrá efectuar la devolución voluntaria de los importes recibidos sin previo requerimiento de la Administración, conforme a lo establecido en el artículo 90 del Reglamento de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, aprobado por el Real Decreto 887/2006, de 21 de julio.
+
+2. La devolución se realizará de acuerdo al procedimiento de recaudación de los ingresos no tributarios regulados por la Orden PRE/1064/2016, de 29 de junio, por la que se desarrolla parcialmente el Reglamento General de Recaudación, aprobado por el Real Decreto 939/2005, de 29 de julio, en lo relativo al procedimiento de recaudación de recursos no tributarios ni aduaneros de titularidad de la Administración General del Estado a través de entidades colaboradoras, a través del modelo que establezca la Subsecretaría de Agricultura, Pesca y Alimentación.
+
+<!-- ART:art-16 -->
+# Artículo 16. Publicidad.
+
+1. Las subvenciones convocadas o concedidas al amparo del presente real decreto, les será de aplicación lo previsto en los artículos 18 y 20 de la vigente Ley 38/2003, de 17 de noviembre, en materia de publicidad y transparencia.
+
+2. Asimismo, los beneficiarios deberán dar publicidad de las subvenciones y ayudas percibidas en los términos y condiciones establecidos en la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno.
+
+<!-- ART:art-17 -->
+# Artículo 17. Seguimiento de las ayudas.
+
+El seguimiento de las ayudas se llevará a cabo por la Subsecretaría de Agricultura, Pesca y Alimentación acuerdo con lo dispuesto el capítulo V del título I de la Ley 38/2003, de 17 de noviembre, y el artículo 88 de su Reglamento, aprobado por Real Decreto 887/2006, de 21 de julio.
+
+<!-- ART:art-18 -->
+# Artículo 18. Régimen sancionador.
+
+El régimen de infracciones y sanciones por los incumplimientos que, en su caso, se produzcan se ajustará a lo dispuesto por el título IV de la Ley 38/2003, de 17 de noviembre, y por el título IV del Reglamento de la misma, aprobado por Real Decreto 887/2006, de 21 de julio.
+
+<!-- ART:art-19 -->
+# Artículo 19. Régimen jurídico aplicable.
+
+1. Las subvenciones reguladas en este real decreto se regirán, además de por lo particularmente dispuesto en el mismo, por la Ley 38/2003, de 17 de noviembre, y por su Reglamento de desarrollo, aprobado por Real Decreto 887/2006, de 21 de julio, y la Ley 39/2015, de 1 de octubre, y demás normas de derecho interno que resulten de aplicación.
+
+2. Asimismo, estarán sujetas a lo establecido por el Reglamento (UE) n.º 1407/2013, de 18 de diciembre de 2013, por el Reglamento (UE) n.º 1408/2013 de la Comisión, de 18 de diciembre de 2013, por el Reglamento (UE) n.º 717/2014 de la Comisión de 27 de junio de 2014, y a la normativa concordante que resulte de aplicación.

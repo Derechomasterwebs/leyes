@@ -475,6 +475,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-14",
       "Artículo 14. Seguimiento del Sello de Inclusión Social."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title3",
+      "art-7",
+      "Artículo 7. Conocimientos necesarios."
     ]
   ],
   "xiv": [
@@ -765,6 +777,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title9",
       "art-83",
       "Artículo 83. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "xiii": [

@@ -2189,6 +2189,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-15",
       "Artículo 15. La Secretaría General."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "edicto": [
@@ -8215,6 +8221,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "edificio": [
@@ -11013,6 +11025,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title9",
       "art-24",
       "Artículo 24. Secretaría General."
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "editor": [
@@ -11805,6 +11829,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-12-5",
       "Artículo 12. Normas UNE para la aplicación de la ITC."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title7",
+      "art-26",
+      "Artículo 26. Aplicación de los fondos."
     ]
   ],
   "ediciones": [
@@ -13763,6 +13793,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "edu": [

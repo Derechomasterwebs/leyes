@@ -73,6 +73,18 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title3",
       "art-66",
       "Artículo 66. Obligaciones de notificación y publicidad "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "eiesc": [
@@ -411,6 +423,12 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title5",
       "art-96",
       "Artículo 96. Sanciones por infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "eiccp": [

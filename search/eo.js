@@ -151,6 +151,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-22",
       "Artículo 22. Procedimiento de determinación de afección"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
     ]
   ],
   "eolicas": [

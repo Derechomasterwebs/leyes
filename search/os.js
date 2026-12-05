@@ -4029,6 +4029,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-30",
       "Artículo 30. Enseñanza de formación."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title2",
+      "art-3",
+      "Artículo 3. Tratamiento y honores."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen de cobranza."
     ]
   ],
   "ostentada": [
@@ -5571,6 +5583,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-5",
       "Artículo 5. Funcionamiento del Patronato."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-11",
+      "Artículo 11. Académicos Supernumerarios."
     ]
   ],
   "ostentando": [
@@ -5855,6 +5879,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-59",
       "Artículo 59. Competencias del Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-5",
+      "Artículo 5. Derecho a percepción del bono social por pa"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-27",
+      "Artículo 27. Funciones del Presidente o la Presidenta."
     ]
   ],
   "ostentaria": [
@@ -6063,6 +6099,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-7",
       "Artículo 7. Cálculo de la cuantía de la minoración."
+    ],
+    [
+      "BOE-A-2021-11472",
+      "title1",
+      "art-4",
+      "Artículo 4. Igualdad de trato y de oportunidades y no d"
     ]
   ],
   "oscilara": [
@@ -6533,6 +6575,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-29",
       "Artículo 29. Deber de información."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "oscile": [
@@ -6819,6 +6867,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-14",
       "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "ostracismo": [

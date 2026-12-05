@@ -499,6 +499,30 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title1",
       "art-7",
       "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-16",
+      "Artículo 16. Solicitud del certificado fitosanitario."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title7",
+      "art-23",
+      "Artículo 23. De las campañas específicas de exportación"
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ]
 };

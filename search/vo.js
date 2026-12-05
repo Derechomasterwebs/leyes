@@ -11485,6 +11485,78 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-18",
       "Artículo 18. Funcionamiento."
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-35-2003-de-4-de-novi",
+      "Artículo primero. Modificación de la Ley 35/2003, de 4 "
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-15",
+      "Artículo 15. Constitución."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-27",
+      "Artículo 27. Funciones del Presidente o la Presidenta."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-37",
+      "Artículo 37. Escrutinio, proclamación del resultado de "
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title11",
+      "art-53",
+      "Artículo 53. De la Junta General."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title4",
+      "art-15",
+      "Artículo 15. El Pleno."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title4",
+      "art-18",
+      "Artículo 18. Las Secciones."
     ]
   ],
   "voten": [
@@ -11753,6 +11825,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title10",
       "art-130",
       "Artículo 130"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title8",
+      "art-28",
+      "Artículo 28. Procedimiento de autorización y registro."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title8",
+      "art-63",
+      "Artículo 63. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-137",
+      "Artículo 137. Prescripción de las sanciones."
     ]
   ],
   "votado": [
@@ -12223,6 +12313,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-20",
       "Artículo 20. Ejercicio, derechos, obligaciones y respon"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-11",
+      "Artículo 11. Carácter, composición y competencias."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-36",
+      "Artículo 36. Procedimiento electoral."
     ]
   ],
   "vote": [
@@ -14645,6 +14753,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-5",
       "Artículo 5. Medios alternativos de solución de los conf"
+    ],
+    [
+      "BOE-A-2021-11472",
+      "title2",
+      "art-5",
+      "Artículo 5. Voluntariedad del trabajo a distancia y acu"
     ]
   ],
   "volado": [
@@ -15029,6 +15143,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-157",
       "Artículo 157. Prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-20",
+      "Artículo 20. Expedición de certificados fitosanitarios."
     ]
   ],
   "voluntarios": [
@@ -16259,6 +16379,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-105",
       "Artículo 105. Modificación de la Disposición adicional "
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-100",
+      "Artículo 100. Elección de sus miembros."
     ]
   ],
   "votarse": [
@@ -16703,6 +16835,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-18",
       "Artículo 18. Acuerdos."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title4",
+      "art-15",
+      "Artículo 15. El Pleno."
     ]
   ],
   "volantes": [
@@ -17985,6 +18123,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-161",
       "Artículo 161. Limitación de la presentación de informac"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "vocaciones": [
@@ -18689,6 +18833,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-6",
       "Artículo 6. Vocalías."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-24",
+      "Artículo 24. Composición."
     ]
   ],
   "voluminosos": [
@@ -18991,6 +19141,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2021-8747",
+      "title1",
+      "art-5",
+      "Artículo 5. Comunicación de información por el sujeto p"
     ]
   ],
   "volviesen": [
@@ -19039,6 +19201,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "articulo-ochenta-y-seis",
       "Artículo ochenta y seis"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-36",
+      "Artículo 36. Procedimiento electoral."
     ]
   ],
   "volviese": [
@@ -19367,6 +19535,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-9",
       "Artículo 9. Procedimiento para cubrir vacantes en el co"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-100",
+      "Artículo 100. Elección de sus miembros."
     ]
   ],
   "votasen": [
@@ -19579,6 +19753,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-15",
+      "Artículo 15. Extintores portátiles."
     ]
   ],
   "vodka": [
@@ -19823,6 +20003,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-18",
+      "Artículo 18. Admisión de proposiciones."
     ]
   ],
   "volverlos": [
@@ -19895,6 +20081,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-9-6",
       "Artículo 9. Condiciones previas a la recarga."
+    ]
+  ],
+  "volverlo": [
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-5",
+      "Artículo 5. Derecho a percepción del bono social por pa"
     ]
   ]
 };

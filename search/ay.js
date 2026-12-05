@@ -3165,6 +3165,30 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-15",
       "Artículo 15. Criterio y directrices sobre el mantenimie"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title5",
+      "art-12",
+      "Artículo 12. Flexibilización temporal del uso del Fondo"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-20",
+      "Artículo 20. Otorgamiento de licencias previas de funci"
     ]
   ],
   "ayuntamiento": [
@@ -4655,6 +4679,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-17",
       "Artículo 17. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title4",
+      "art-12",
+      "Artículo 12. Funciones de las Cámaras."
     ]
   ],
   "ayudantia": [
@@ -4697,6 +4727,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title12",
       "art-249",
       "Artículo 249."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "ayuno": [

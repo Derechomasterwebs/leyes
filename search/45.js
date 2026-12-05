@@ -128,5 +128,13 @@ window.BOE_SEARCH_SHARDS["45"] = {
       "art-67",
       "Artículo 67. Tasa por reserva del dominio público radio"
     ]
+  ],
+  "456n": [
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación."
+    ]
   ]
 };

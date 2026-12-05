@@ -3199,6 +3199,24 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-6",
+      "Artículo 6. Características y cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-83",
+      "Artículo 83. Agrupaciones y Secciones en el seno del Co"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-109",
+      "Artículo 109. Comisión Consultiva."
     ]
   ],
   "joyas": [

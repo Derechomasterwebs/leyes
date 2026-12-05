@@ -953,6 +953,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-16",
       "Artículo 16. Actuaciones."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-2",
+      "Artículo 2. Normal funcionamiento de los servicios de i"
     ]
   ],
   "psiquiatricos": [
@@ -1419,6 +1431,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-12",
       "Artículo 12. Igualdad y no discriminación."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-41-2003-de-18-de-novi",
+      "Artículo quinto. Modificación de la Ley 41/2003, de 18 "
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "psicologos": [
@@ -2065,6 +2095,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-10",
       "Artículo 10. Valoración de las necesidades de las perso"
+    ],
+    [
+      "BOE-A-2021-11472",
+      "title3",
+      "art-16",
+      "Artículo 16. Evaluación de riesgos y planificación de l"
     ]
   ],
   "psiquicas": [

@@ -4229,6 +4229,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Habilitaciones de tipo y habilitación de in"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title5",
+      "art-22",
+      "Artículo 22. Prevención de la contaminación por las agu"
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "medio": [
@@ -21153,6 +21177,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación del Fondo de recapitalización de "
     ]
   ],
   "mecanismos": [
@@ -25101,6 +25131,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
     ]
   ],
   "mencion": [
@@ -34547,6 +34583,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-33",
       "Artículo 33. Procedimiento de mediación."
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title3",
+      "art-5",
+      "Artículo 5. Ámbito del ejercicio profesional."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title6",
+      "art-51",
+      "Artículo 51. Conflicto de intereses."
     ]
   ],
   "mejorara": [
@@ -35103,6 +35157,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-38",
       "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2021-11237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title3",
+      "art-7",
+      "Artículo 7. Instalaciones y operaciones de tratamiento."
     ]
   ],
   "metodos": [
@@ -38899,6 +38965,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones generales del productor del p"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-2",
+      "Artículo 2. Normal funcionamiento de los servicios de i"
     ]
   ],
   "mensajes": [
@@ -39357,6 +39435,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-6",
+      "Artículo 6. Campañas institucionales para prevenir la v"
     ]
   ],
   "meces": [
@@ -40901,6 +40997,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title4",
+      "art-7",
+      "Artículo 7. Presidencia."
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title4",
+      "art-9",
+      "Artículo 9. Dirección del Organismo Autónomo."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title6",
+      "art-11",
+      "Artículo 11. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "merezcan": [
@@ -42383,6 +42515,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-29",
       "Artículo 29. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-51",
+      "Artículo 51. Investigaciones transfronterizas."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title6",
+      "art-110",
+      "Artículo 110. Conformidad."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title11",
+      "art-54",
+      "Artículo 54. De la Junta Directiva."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-63",
+      "Artículo 63. Relaciones con otros colegiados y colegiad"
     ]
   ],
   "mensuales": [
@@ -49533,6 +49689,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-40",
       "Artículo 40. Rehabilitación en el supuesto de jubilació"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "meteorologicos": [
@@ -50991,6 +51153,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-6-5",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "medicion": [
@@ -54861,6 +55029,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Programas formativos y unidades docentes."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "metropolitanas": [
@@ -56971,6 +57151,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-7",
       "Artículo 7. Cálculo de la cuantía de la minoración."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-11",
+      "Artículo 11. Líneas de fondeo."
     ]
   ],
   "metodologias": [
@@ -62331,6 +62517,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-32",
       "Artículo 32. Establecimiento y funciones."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-4",
+      "Artículo 4. Garantía de suministro de agua y energía a "
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title3",
+      "art-7",
+      "Artículo 7. Conocimientos necesarios."
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento de reconocimiento de los cono"
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
     ]
   ],
   "metricas": [
@@ -63883,6 +64105,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-17",
       "Artículo 17. Responsabilidad."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "mencionar": [
@@ -65323,6 +65551,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "metalico": [
@@ -66075,6 +66309,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "menciona": [
@@ -67711,6 +67957,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-29",
       "Artículo 29. Anulación de resultados."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title2",
+      "art-3",
+      "Artículo 3. Tratamiento y honores."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-11",
+      "Artículo 11. Académicos Supernumerarios."
     ]
   ],
   "mecenazgo": [
@@ -70517,6 +70775,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-12",
       "Artículo 12. Efectos de la revocación."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-8",
+      "Artículo 8. Académicos Numerarios."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-11",
+      "Artículo 11. Académicos Supernumerarios."
     ]
   ],
   "merecer": [
@@ -71381,6 +71651,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la actualización de las pensio"
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title2",
+      "art-3",
+      "Artículo 3. Importe de la revalorización."
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la revalorización de las pensi"
     ]
   ],
   "mediadora": [
@@ -72583,6 +72865,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2021-12614",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de las beneficiarias."
     ]
   ],
   "medibles": [
@@ -73451,6 +73739,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-8-8",
       "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas en materia de biocidas."
     ]
   ],
   "mejorando": [
@@ -78555,6 +78849,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-20",
       "Artículo 20. Publicidad."
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-21",
+      "Artículo 21. Publicidad."
     ]
   ],
   "meros": [
@@ -79832,6 +80132,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
     ],
     [
       "BOE-A-2021-10824",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2021-3702",
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de concesión de las ayudas p"
@@ -81805,6 +82111,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12614",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "mercator": [
@@ -82337,6 +82649,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-40",
       "Artículo 40. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title5",
+      "art-23",
+      "Artículo 23. Descarga de aguas sucias."
     ]
   ],
   "mercurio": [
@@ -82363,6 +82681,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-12",
       "Artículo 12. Diseño del producto, requisitos y condicio"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones relativas a la prevención de r"
     ]
   ],
   "membrete": [
@@ -82745,6 +83069,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-11",
+      "Artículo 11. Establecimientos comerciales."
     ]
   ],
   "mejorandolas": [
@@ -82903,6 +83233,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-10",
+      "Artículo 10. Luces, marcas y señales acústicas."
     ]
   ],
   "menosprecio": [
@@ -82971,6 +83307,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title14",
       "art-313",
       "Artículo 313."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-125",
+      "Artículo 125. Infracciones graves."
     ]
   ],
   "mercadotecnia": [
@@ -83551,6 +83893,54 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-3",
+      "Artículo 3. Control de la homogeneidad y de la contamin"
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de autorización."
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-5",
+      "Artículo 5. Establecimientos que no requieren autorizac"
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-6",
+      "Artículo 6. Comercialización de piensos medicamentosos "
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-7",
+      "Artículo 7. Investigación."
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-8",
+      "Artículo 8. Exportación."
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-9",
+      "Artículo 9. Recogida o eliminación de piensos medicamen"
     ]
   ],
   "metabolica": [
@@ -83947,6 +84337,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-revision-y-actualizacion-de-",
       "Artículo único. Aprobación de la revisión y actualizaci"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
     ]
   ],
   "memorandums": [
@@ -85281,6 +85677,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-7",
+      "Artículo 7. Investigación."
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-8",
+      "Artículo 8. Exportación."
     ]
   ],
   "menoscabando": [

@@ -2027,6 +2027,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-17",
       "Artículo 17. Entrega de los desechos de buques."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
     ]
   ],
   "nacional": [
@@ -3443,6 +3449,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas de navegación y categorías de diseño."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title5",
+      "art-23",
+      "Artículo 23. Descarga de aguas sucias."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-24",
+      "Artículo 24. Infracciones."
     ]
   ],
   "navegaciones": [
@@ -3703,6 +3739,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title2",
+      "art-7",
+      "Artículo 7. Chalecos salvavidas."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-10",
+      "Artículo 10. Luces, marcas y señales acústicas."
     ]
   ],
   "nacionales": [
@@ -5177,6 +5225,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title1",
+      "art-1",
+      "Artículo 1. Control sanitario de los pasajeros internac"
     ]
   ],
   "naviera": [
@@ -6661,6 +6721,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-6",
       "Artículo 6. Vocalías."
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos del reconocimiento oficial."
     ]
   ],
   "naviero": [
@@ -7885,6 +7951,54 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title2",
+      "art-6",
+      "Artículo 6. Balsas salvavidas."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title2",
+      "art-7",
+      "Artículo 7. Chalecos salvavidas."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title2",
+      "art-8",
+      "Artículo 8. Aros salvavidas."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-10",
+      "Artículo 10. Luces, marcas y señales acústicas."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-13",
+      "Artículo 13. Material diverso."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title3",
+      "art-18",
+      "Artículo 18. Transporte marítimo."
     ]
   ],
   "nautica": [
@@ -8097,6 +8211,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-10",
+      "Artículo 10. Luces, marcas y señales acústicas."
     ]
   ],
   "naval": [
@@ -8971,6 +9091,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Limitación general de emisiones para buques"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas de navegación y categorías de diseño."
     ]
   ],
   "navegabilidad": [
@@ -11561,6 +11687,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9",
       "Artículo 9. Prestación extraordinaria por cese de activ"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestación extraordinaria por cese de activ"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-5",
+      "Artículo 5. Prestación extraordinaria de cese de activi"
     ]
   ],
   "navidad": [
@@ -12175,6 +12313,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-89",
       "Artículo 89. Reingreso desde situaciones que comportan "
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "nacion": [
@@ -14403,6 +14553,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-14",
       "Artículo 14. Suministradores 5G de alto riesgo y de rie"
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las Cámaras."
     ]
   ],
   "navarra": [
@@ -16191,6 +16347,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-17",
       "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-33",
+      "Artículo 33. Duración de los cargos. Reelección."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
     ]
   ],
   "nace": [
@@ -17239,6 +17413,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-69",
       "Artículo 69. Presunción de nacionalidad española."
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "nacionalizado": [
@@ -17297,6 +17483,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
     ]
   ],
   "nacimientos": [
@@ -17609,6 +17801,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-18",
       "Art. 18. Responsabilidades familiares."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "nacionalizacion": [
@@ -17853,6 +18051,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "narraran": [
@@ -18179,6 +18383,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "naceran": [
@@ -18855,6 +19065,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "nazantini": [
@@ -19585,6 +19807,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-107",
       "Artículo 107"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title2",
+      "art-9",
+      "Artículo 9. Señales de socorro."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-20",
+      "Artículo 20. Medios de achique."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title5",
+      "art-23",
+      "Artículo 23. Descarga de aguas sucias."
     ]
   ],
   "navio": [
@@ -19921,6 +20173,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-10",
+      "Artículo 10. Resolución."
     ]
   ],
   "nados": [
@@ -20045,6 +20309,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-10",
       "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas de navegación y categorías de diseño."
     ]
   ],
   "nascencia": [

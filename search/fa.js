@@ -2791,6 +2791,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
     ]
   ],
   "facilitando": [
@@ -6929,6 +6935,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-13",
       "Artículo 13. Resolución y notificación."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-119",
+      "Artículo 119. Calificación provisional de la defensa."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title6",
+      "articulo-duodecimo-modificacion-de-ley-45-1999-de-29-de-novi",
+      "Artículo duodécimo. Modificación de Ley 45/1999, de 29 "
     ]
   ],
   "favorecer": [
@@ -8217,6 +8235,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-17",
       "Artículo 17. Actuaciones de comprobación, control e ins"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "facultada": [
@@ -8585,6 +8609,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-16",
       "Artículo 16. Puesta en servicio y ejecución de sondeos "
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
     ]
   ],
   "facturar": [
@@ -12719,6 +12749,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Remisión de información."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
     ]
   ],
   "facultado": [
@@ -13333,6 +13375,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-36",
       "Artículo 36. Facultades de las autoridades competentes "
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "faciliten": [
@@ -15125,6 +15179,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-26",
       "Artículo 26. Publicidad de la subasta."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title2",
+      "art-12",
+      "Artículo 12. Gestión documental."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "familiar": [
@@ -23245,6 +23311,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "facilitara": [
@@ -24383,6 +24455,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-9559",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de los registros del Impuesto sob"
+    ],
+    [
+      "BOE-A-2021-9559",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido de la memoria descriptiva del Imp"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "factores": [
@@ -26795,6 +26885,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las comunidades autónomas y"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-11",
+      "Artículo 11. Sujeción al Código de Buenas Prácticas por"
     ]
   ],
   "facilitado": [
@@ -27577,6 +27679,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title13",
       "art-73",
       "Artículo 73. Uso de contenidos protegidos por parte de "
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title5",
+      "art-14",
+      "Artículo 14. Planes de auditoría de los laboratorios de"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-7",
+      "Artículo 7. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "familia": [
@@ -30051,6 +30177,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-14",
       "Artículo 14. Los servicios."
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "facultadas": [
@@ -30323,6 +30461,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-60",
       "Artículo 60. Competencias en la aplicación del Reglamen"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas de navegación y categorías de diseño."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "fabricacion": [
@@ -32183,6 +32333,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-11",
       "Artículo 11. Denegación de solicitudes de autorización "
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title10",
+      "art-37",
+      "Artículo 37. Medidas cautelares respecto de la expedici"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title10",
+      "art-38",
+      "Artículo 38. Medidas cautelares respecto de entidades a"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title10",
+      "art-39",
+      "Artículo 39. Extinción de la autorización o revocación "
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-125",
+      "Artículo 125. Infracciones graves."
     ]
   ],
   "falseados": [
@@ -32889,6 +33075,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-18",
       "Artículo 18. Autorización y registro de nuevas explotac"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales y responsabilidades "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title6",
+      "articulo-decimotercero-modificacion-del-texto-refundido-de-l",
+      "Artículo decimotercero. Modificación del texto refundid"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "favorecida": [
@@ -37507,6 +37717,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-del-notariado-de-28-",
+      "Artículo primero. Modificación de la Ley del Notariado,"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones generales de ejercicio de los "
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-15",
+      "Artículo 15. Extintores portátiles."
     ]
   ],
   "faculta": [
@@ -38629,6 +38869,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-44",
       "Artículo 44. Búsqueda de la protección social precisa."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "favoreceran": [
@@ -39951,6 +40197,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title6",
+      "art-52",
+      "Artículo 52. Obligaciones en materia de reclamaciones."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title11",
+      "art-56",
+      "Artículo 56. De las altas, bajas y registro de colegiad"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-65",
+      "Artículo 65. Relaciones con el COAPI."
     ]
   ],
   "favoritismo": [
@@ -43115,6 +43379,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
       "Artículo primero. Modificación del Reglamento del Impue"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title3",
+      "art-22",
+      "Artículo 22. Derecho de acceso del interesado a sus dat"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "facilitadas": [
@@ -43357,6 +43633,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
       "Artículo primero. Modificación del Reglamento del Impue"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-141",
+      "Artículo 141. Régimen aplicable a los profesionales de "
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-36",
+      "Artículo 36. Procedimiento electoral."
     ]
   ],
   "favorecera": [
@@ -44113,6 +44413,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-20",
+      "Artículo 20. Otorgamiento de licencias previas de funci"
     ]
   ],
   "facturacion": [
@@ -45071,6 +45383,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-63",
       "Artículo 63. Normas para la adjudicación de los subcont"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title4",
+      "articulo-noveno-modificacion-de-la-ley-9-2014-de-9-de-mayo-g",
+      "Artículo noveno. Modificación de la Ley 9/2014, de 9 de"
     ]
   ],
   "factoring": [
@@ -46261,6 +46579,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-43",
       "Artículo 43. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "fachada": [
@@ -46353,6 +46677,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-122",
       "Artículo 122. Cajas fuertes, dispensadores de efectivo "
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-16",
+      "Artículo 16. Instalación de sistemas fijos."
     ]
   ],
   "facial": [
@@ -46723,6 +47053,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-105",
       "Artículo 105. Reducción de tasas del apartado 1 del art"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "facture": [
@@ -48779,6 +49115,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. De las medidas de prevención y respuesta fr"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones relativas a la prevención de r"
     ]
   ],
   "falsificacion": [
@@ -50525,6 +50867,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-53",
       "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "farmaceuticas": [
@@ -51505,6 +51853,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-12-2",
       "Artículo 12. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-37",
+      "Artículo 37. Seguridad del tratamiento."
     ]
   ],
   "facilitados": [
@@ -52293,6 +52647,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Partes de entrada en establecimientos de ho"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "fallado": [
@@ -52471,6 +52831,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-20",
       "Artículo 20. Partes omitidas de la descripción o dibujo"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-141",
+      "Artículo 141. Régimen aplicable a los profesionales de "
     ]
   ],
   "facultativos": [
@@ -53871,6 +54237,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-34",
       "Artículo 34. Moratoria de las cotizaciones sociales a l"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title9",
+      "art-49",
+      "Artículo 49. Faltas disciplinarias leves."
     ]
   ],
   "facultara": [
@@ -54409,6 +54787,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-7-bis",
       "Artículo 7 bis. Ajustes para personas con discapacidad."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
     ]
   ],
   "facticos": [
@@ -54913,6 +55303,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-25",
       "Artículo 25. Respuesta a la solicitud de contacto recib"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-76",
+      "Artículo 76. Comunicación a la persona investigada."
     ]
   ],
   "facilitarlo": [
@@ -55079,6 +55475,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-32",
       "Artículo 32. Otras condiciones especiales de entrega de"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title1",
+      "art-3",
+      "Artículo 3. Datos de personas fallecidas."
     ]
   ],
   "fair": [
@@ -55571,6 +55979,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-20",
       "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title8",
+      "art-60",
+      "Artículo 60. Infracciones leves."
     ]
   ],
   "fallecido": [
@@ -56449,6 +56863,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-34",
       "Artículo 34. Imposibilidad de entrega."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-123",
+      "Artículo 123. Motivos de sobreseimiento."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-41-2003-de-18-de-novi",
+      "Artículo quinto. Modificación de la Ley 41/2003, de 18 "
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
     ]
   ],
   "fabriles": [
@@ -56773,6 +57211,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-24",
       "Artículo 24. Gestión de seguridad por los suministrador"
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-7",
+      "Artículo 7. Investigación."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones relativas a la prevención de r"
     ]
   ],
   "fabricarse": [
@@ -56847,6 +57297,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "fabricados": [
@@ -57527,6 +57983,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-13-4",
       "Artículo 13. Instalaciones para mezclas respirable de g"
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-8",
+      "Artículo 8. Exportación."
     ]
   ],
   "fabricadas": [
@@ -58065,6 +58527,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-20",
       "Artículo 20. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-11",
+      "Artículo 11. Académicos Supernumerarios."
     ]
   ],
   "fallarse": [
@@ -58257,6 +58725,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "favorecidos": [
@@ -58705,6 +59179,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-13",
       "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "facturando": [
@@ -59073,6 +59553,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios comunes de elegibilidad de los co"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-5",
+      "Artículo 5. Derecho a percepción del bono social por pa"
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "faltan": [
@@ -59405,6 +59897,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-32",
       "Artículo 32. Autorización de comercialización."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas en materia de biocidas."
     ]
   ],
   "factible": [
@@ -59605,6 +60103,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para la instalación y funcionami"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-10",
+      "Artículo 10. Verificación de la calidad de los datos pe"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "fabrique": [
@@ -59775,6 +60285,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-7",
+      "Artículo 7. Investigación."
     ]
   ],
   "farmaceutico": [
@@ -61781,6 +62297,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Comisión de Seguimiento del Fondo de Reser"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "facilitarle": [
@@ -61921,6 +62443,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-52",
       "Artículo 52. Obligaciones del distribuidor mayorista."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title10",
+      "art-63",
+      "Artículo 63. Régimen de participación de los profesiona"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-141",
+      "Artículo 141. Régimen aplicable a los profesionales de "
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title2",
+      "art-10",
+      "Artículo 10. Normas de aplicación a la gestión y contro"
     ]
   ],
   "facilitarlos": [
@@ -62039,6 +62579,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "factu": [
@@ -62103,6 +62649,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "favorecerse": [
@@ -63973,6 +64525,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-13-3",
       "Artículo 13. Otros controles."
+    ],
+    [
+      "BOE-A-2021-11472",
+      "title3",
+      "art-18",
+      "Artículo 18. Derecho a la desconexión digital."
     ]
   ],
   "familiarizado": [
@@ -64055,6 +64613,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-81",
       "Artículo 81. Fábrica Nacional de Moneda y Timbre."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "face": [
@@ -64385,6 +64949,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "familiarmente": [
@@ -64491,6 +65061,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title14",
       "art-302",
       "Artículo 302."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "fabrico": [

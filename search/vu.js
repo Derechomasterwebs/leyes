@@ -423,6 +423,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-38",
       "Artículo 38. Protección internacional."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "vulnerado": [
@@ -1607,6 +1613,48 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-13",
       "Artículo 13. Planificación de los controles."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-41",
+      "Artículo 41. Posición del delegado de protección de dat"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title8",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title6",
+      "art-51",
+      "Artículo 51. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-125",
+      "Artículo 125. Infracciones graves."
     ]
   ],
   "vulneraciones": [
@@ -1681,6 +1729,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title6",
+      "art-50",
+      "Artículo 50. Potestades."
     ]
   ],
   "vulnerables": [
@@ -4361,6 +4415,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-11",
       "Artículo 11. Reducción del precio de los títulos multiv"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title6",
+      "art-29",
+      "Artículo 29. Planes de contingencia ante COVID-19."
     ]
   ],
   "vulnerabilidad": [
@@ -5495,6 +5561,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title6",
+      "art-51",
+      "Artículo 51. Asistencia entre autoridades de protección"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title8",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "vuelvan": [
@@ -5623,6 +5701,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-25",
       "Artículo 25. Medidas extraordinarias en materia de prot"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "vuelen": [
@@ -6137,6 +6221,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-1",
       "Artículo 1. Tipo impositivo aplicable del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-4",
+      "Artículo 4. Garantía de suministro de agua y energía a "
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-5",
+      "Artículo 5. Derecho a percepción del bono social por pa"
     ]
   ],
   "vui": [
@@ -6159,6 +6255,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-97",
       "Artículo 97. Prerrogativas, tratamiento y distinciones."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title2",
+      "art-3",
+      "Artículo 3. Tratamiento y honores."
     ]
   ],
   "vulnerados": [
@@ -6415,6 +6517,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-22",
       "Artículo 22. Análisis de riesgos en el Esquema Nacional"
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title4",
+      "art-11",
+      "Artículo 11. Plataforma Nacional de Notificación y Segu"
     ]
   ],
   "vuelven": [

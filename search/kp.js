@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["kp"] = {
       "title5",
       "art-16",
       "Artículo 16. Requisitos técnicos de las instalaciones q"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-20",
+      "Artículo 20. Medios de achique."
     ]
   ],
   "kpv": [

@@ -439,6 +439,54 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title3",
       "art-11",
       "Artículo 11. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para obtener la condición de ben"
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-8",
+      "Artículo 8. Documentación requerida con la solicitud."
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-7",
+      "Artículo 7. Prestación por cese de actividad compatible"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-8",
+      "Artículo 8. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-3",
+      "Artículo 3. Marco básico de los requisitos de elegibili"
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 2/2021, d"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la prestación de cese de activida"
     ]
   ],
   "cnig": [
@@ -465,6 +513,30 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title5",
       "art-48",
       "Artículo 48. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Naturaleza del organismo autónomo."
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title4",
+      "art-7",
+      "Artículo 7. Presidencia."
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title4",
+      "art-8",
+      "Artículo 8. Consejo Rector."
     ]
   ],
   "cnmv": [

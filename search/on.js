@@ -3217,6 +3217,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-14",
+      "Artículo 14. Clasificación de combustibles."
     ]
   ],
   "onobrychis": [

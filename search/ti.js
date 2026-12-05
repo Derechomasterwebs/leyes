@@ -12135,6 +12135,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-7-4",
       "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia de los Fiscales europeos delega"
     ]
   ],
   "tiempos": [
@@ -13315,6 +13321,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-55",
       "Artículo 55. Infracciones en materia de evaluación de i"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia de los Fiscales europeos delega"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "titulados": [
@@ -13947,6 +13965,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-59",
       "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "tituladas": [
@@ -14491,6 +14515,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-24",
       "Artículo 24. Solicitud de contacto a la autoridad compe"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "tipicidad": [
@@ -14547,6 +14577,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-8",
       "Artículo 8. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-121",
+      "Artículo 121. Principio de tipicidad."
     ]
   ],
   "tipificar": [
@@ -15866,6 +15902,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
     ],
     [
       "BOE-A-2021-10824",
+      "title3",
+      "art-14",
+      "Artículo 14. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-3702",
       "title3",
       "art-14",
       "Artículo 14. Cuantía de las ayudas."
@@ -19611,6 +19653,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-39",
       "Artículo 39. Alegaciones y medios de prueba."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-132",
+      "Artículo 132. Sanciones para las sociedades profesional"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title9",
+      "art-47",
+      "Artículo 47. Faltas disciplinarias muy graves."
     ]
   ],
   "tie": [
@@ -20629,6 +20689,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "tipologicas": [
@@ -21145,6 +21211,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-19",
       "Artículo 19. Publicidad de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-hipotecaria-aprobada",
+      "Artículo tercero. Modificación de la Ley Hipotecaria, a"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "tireostatico": [
@@ -21175,6 +21253,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-73",
       "Artículo 73. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "tickets": [
@@ -22447,6 +22531,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-noveno",
       "Artículo noveno."
+    ],
+    [
+      "BOE-A-2021-11237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-11237",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del límite de altura de sobrev"
     ]
   ],
   "tinajo": [

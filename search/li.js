@@ -5509,6 +5509,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Excepciones relativas al transporte de mate"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-10",
+      "Artículo 10. Plan Rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-5",
+      "Artículo 5. Derecho a percepción del bono social por pa"
     ]
   ],
   "libremente": [
@@ -17991,6 +18003,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-13",
       "Artículo 13. Recursos económicos y patrimonio."
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-10",
+      "Artículo 10. Pago de las ayudas."
     ]
   ],
   "listado": [
@@ -19555,6 +19573,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo sexto. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-8",
+      "Artículo 8. Documentación requerida con la solicitud."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-cuarto-modificacion-de-la-ley-41-1999-de-12-de-novi",
+      "Artículo cuarto. Modificación de la Ley 41/1999, de 12 "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-legislativo-1-",
+      "Artículo quinto. Modificación del Real Decreto Legislat"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
     ]
   ],
   "lineales": [
@@ -20631,6 +20691,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-16",
       "Artículo 16. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-126",
+      "Artículo 126. Efectos del sobreseimiento."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-11",
+      "Artículo 11. Licitud del tratamiento."
     ]
   ],
   "limitada": [
@@ -24875,6 +24947,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-29",
       "Artículo 29. Nombramiento y adjudicación de destino de "
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title8",
+      "art-29",
+      "Artículo 29. Contenido de la autorización."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-10",
+      "Artículo 10. Verificación de la calidad de los datos pe"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-39",
+      "Artículo 39. Comunicación de una violación de la seguri"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "librar": [
@@ -25949,6 +26045,42 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Destinatarios y requisitos."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title3",
+      "art-5",
+      "Artículo 5. Ámbito del ejercicio profesional."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-31",
+      "Artículo 31. Organización y control."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-68",
+      "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "litigiosa": [
@@ -26137,6 +26269,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-24",
       "Artículo 24. Pliegos de condiciones."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title6",
+      "art-51",
+      "Artículo 51. Conflicto de intereses."
     ]
   ],
   "licenciados": [
@@ -26993,6 +27131,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-24",
+      "Artículo 24. Entrada y registro en despachos profesiona"
     ]
   ],
   "liquidador": [
@@ -28315,6 +28465,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-20",
       "Artículo 20. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-2",
+      "Artículo 2. Compartimentos de la Línea y asignación ent"
     ]
   ],
   "limitara": [
@@ -29417,6 +29579,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-29",
       "Artículo 29. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios relativos al tratamiento de dato"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title5",
+      "art-43",
+      "Artículo 43. Ejercicio de la Abogacía en régimen de col"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-86",
+      "Artículo 86. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-90",
+      "Artículo 90. Funciones."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-104",
+      "Artículo 104. Funciones."
     ]
   ],
   "liquidar": [
@@ -31393,6 +31585,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-24",
       "Artículo 24. Programas de diversificación curricular."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "linguistica": [
@@ -35607,6 +35805,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "liquidez": [
@@ -38961,6 +39171,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title6",
+      "art-48",
+      "Artículo 48. Deberes de información e identificación."
     ]
   ],
   "ligada": [
@@ -39565,6 +39781,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title10",
       "art-39",
       "Artículo 39. Anuncios sujetos al pago de la tasa."
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-7",
+      "Artículo 7. Cumplimiento de hitos y objetivos y otras o"
     ]
   ],
   "licitadores": [
@@ -41283,6 +41505,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-13",
       "Artículo 13. Plan anual de sustituciones y desempeño de"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title3",
+      "art-17",
+      "Artículo 17. Transporte público de viajeros."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title3",
+      "art-18",
+      "Artículo 18. Transporte marítimo."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-36",
+      "Artículo 36. Procedimiento electoral."
     ]
   ],
   "licitante": [
@@ -41839,6 +42079,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title14",
       "art-56",
       "Artículo 56. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
     ]
   ],
   "liberales": [
@@ -41895,6 +42141,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-265",
       "Artículo 265. Circunstancias de la primera inscripción."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title5",
+      "art-43",
+      "Artículo 43. Ejercicio de la Abogacía en régimen de col"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title2",
+      "art-2",
+      "Artículo 2. Composición del Colegio."
     ]
   ],
   "libranzas": [
@@ -43007,6 +43265,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-20",
+      "Artículo 20. Medios de achique."
     ]
   ],
   "ligadas": [
@@ -43405,6 +43669,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-5",
       "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title3",
+      "art-7",
+      "Artículo 7. Autorización y registro de entidades audito"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title8",
+      "art-26",
+      "Artículo 26. Tipos de instalaciones."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "lingotes": [
@@ -44201,6 +44483,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-2-8",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-14",
+      "Artículo 14. Clasificación de combustibles."
     ]
   ],
   "litografias": [
@@ -44703,6 +44991,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-18",
       "Artículo 18. Sistemas de recuperación de costes."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "lienzos": [
@@ -45151,6 +45445,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Administración financiera y órgano cuentada"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "liquidadas": [
@@ -46989,6 +47289,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-27",
       "Artículo 27. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-31",
+      "Artículo 31. Organización y control."
     ]
   ],
   "litigioso": [
@@ -47217,6 +47529,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-4",
       "Artículo 4. Ajustes por cobertura de la inversión neta "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "libere": [
@@ -48019,6 +48337,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas en materia de medicamentos."
     ]
   ],
   "liberar": [
@@ -48195,6 +48525,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-17",
+      "Artículo 17. Presentación y formalización de solicitude"
     ]
   ],
   "librara": [
@@ -48823,6 +49159,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Clasificación de las instalaciones portuari"
+    ],
+    [
+      "BOE-A-2021-6305",
+      "title1",
+      "articulo-unico-concesion-por-las-delegaciones-de-economia-y-",
+      "Artículo único. Concesión por las Delegaciones de Econo"
     ]
   ],
   "liberado": [
@@ -49905,6 +50247,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Prescripción de fórmulas magistrales tipifi"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación del Fondo de recapitalización de "
     ]
   ],
   "limpias": [
@@ -51023,6 +51371,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-30",
       "Artículo 30. Efectos de las sanciones."
+    ],
+    [
+      "BOE-A-2020-16842",
+      "title1",
+      "articulo-unico-condiciones-especiales-de-aplicacion-del-regi",
+      "Artículo único. Condiciones especiales de aplicación de"
     ]
   ],
   "licenciatura": [
@@ -51317,6 +51671,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-28",
       "Artículo 28. Repudiación y renuncia a la herencia."
+    ],
+    [
+      "BOE-A-2021-8747",
+      "title1",
+      "art-9",
+      "Artículo 9. Fecha de liquidación de las operaciones."
     ]
   ],
   "liquidable": [
@@ -53375,6 +53735,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
       "Artículo primero. Modificación del Reglamento del Impue"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-123",
+      "Artículo 123. Motivos de sobreseimiento."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "liquidatorias": [
@@ -54803,6 +55175,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-79",
       "Artículo 79. Ejecución de sentencias."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-cuarto-modificacion-de-la-ley-41-1999-de-12-de-novi",
+      "Artículo cuarto. Modificación de la Ley 41/1999, de 12 "
     ]
   ],
   "liar": [
@@ -55147,6 +55525,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title18",
       "art-90",
       "Artículo 90. Objetivos mínimos de contratación pública "
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-14",
+      "Artículo 14. Clasificación de combustibles."
     ]
   ],
   "licuado": [
@@ -55473,6 +55857,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-2-8",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-14",
+      "Artículo 14. Clasificación de combustibles."
     ]
   ],
   "linealmente": [
@@ -55543,6 +55933,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-6",
+      "Artículo 6. Características y cuantía de la subvención."
     ]
   ],
   "litisconsorcio": [
@@ -56869,6 +57265,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-19",
       "Artículo 19. Régimen de autorización previa para invers"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-8",
+      "Artículo 8. Mantenimiento del aval público en caso de l"
     ]
   ],
   "liberaliza": [
@@ -57915,6 +58317,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-65",
       "Artículo 65. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title5",
+      "art-40",
+      "Artículo 40. Ejercicio colectivo de la Abogacía."
     ]
   ],
   "libranza": [
@@ -57973,6 +58381,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title10",
       "art-234",
       "Artículo 234."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-17",
+      "Artículo 17. Acreditación en el certificado fitosanitar"
     ]
   ],
   "liberalista": [
@@ -58139,6 +58553,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "licitadas": [
@@ -58449,6 +58869,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Expediente de regulación temporal de empleo"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title1",
+      "art-2",
+      "Artículo 2. Expedientes de regulación temporal de emple"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title1",
+      "art-2",
+      "Artículo 2. Expedientes de regulación temporal de emple"
     ]
   ],
   "li2i": [
@@ -58951,6 +59383,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-122",
       "Artículo 122. Cajas fuertes, dispensadores de efectivo "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "listadas": [
@@ -59163,6 +59601,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "liberaran": [
@@ -59339,6 +59783,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-217",
       "Artículo 217."
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-11",
+      "Artículo 11. Justificación y pago."
     ]
   ],
   "lince": [
@@ -59417,6 +59867,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-16",
       "Artículo 16. Derecho de desistimiento de los participan"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-11",
+      "Artículo 11. Licitud del tratamiento."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title6",
+      "art-49",
+      "Artículo 49. Funciones."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title8",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title7",
+      "art-40",
+      "Artículo 40. Licitud de la publicidad."
     ]
   ],
   "licitatorio": [
@@ -62213,6 +62693,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-18",
       "Artículo 18. Acuerdos."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-18",
+      "Artículo 18. Tipos de declaraciones adicionales o suple"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "limitadoras": [
@@ -62297,6 +62789,32 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title18",
       "art-91",
       "Artículo 91. Obligaciones de cooperación e información."
+    ]
+  ],
+  "linterna": [
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-10",
+      "Artículo 10. Luces, marcas y señales acústicas."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-24",
+      "Artículo 24. Infracciones."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ]
 };

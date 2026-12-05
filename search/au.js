@@ -22699,6 +22699,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos de temperatura de los productos "
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title3",
+      "art-6",
+      "Artículo 6. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title7",
+      "art-24",
+      "Artículo 24. Sistema auditado de control de campañas es"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title7",
+      "art-25",
+      "Artículo 25. Actuaciones en las campañas específicas de"
     ]
   ],
   "automatico": [
@@ -23331,6 +23349,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title3",
+      "art-11",
+      "Artículo 11. Incapacidad para el ejercicio de la Abogac"
     ]
   ],
   "auditoria": [
@@ -26339,6 +26363,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title2",
+      "art-11",
+      "Artículo 11. Documentación del procedimiento de investi"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-105",
+      "Artículo 105. Constancia documental."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "autos": [
@@ -31219,6 +31261,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos específicos para la autorización"
+    ],
+    [
+      "BOE-A-2021-11472",
+      "title3",
+      "art-17",
+      "Artículo 17. Derecho a la intimidad y a la protección d"
     ]
   ],
   "audiovisual": [
@@ -35245,6 +35293,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13-2",
       "Artículo 13. Operadores u operadoras de calderas."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title11",
+      "art-54",
+      "Artículo 54. De la Junta Directiva."
     ]
   ],
   "automatizados": [
@@ -35613,6 +35673,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Acciones formativas vinculadas a las exenci"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-33",
+      "Artículo 33. Registro de operaciones."
     ]
   ],
   "automaticamente": [
@@ -38691,6 +38763,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-25",
       "Artículo 25. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title3",
+      "art-9",
+      "Artículo 9. Asamblea general de personas socias."
     ]
   ],
   "autoricen": [
@@ -39515,6 +39593,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-30",
       "Artículo 30. Control y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title8",
+      "art-26",
+      "Artículo 26. Tipos de instalaciones."
     ]
   ],
   "autorice": [
@@ -42909,6 +42993,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-18",
       "Artículo 18. Asistencia a juicios, vistas y comparecenc"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "autorizante": [
@@ -43331,6 +43421,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title16",
       "art-328",
       "Artículo 328."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "auditados": [
@@ -43561,6 +43657,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligaciones de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "aumentar": [
@@ -45553,6 +45655,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-47",
       "Artículo 47. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title1",
+      "art-4",
+      "Artículo 4. Autoridades competentes y órganos de coordi"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title7",
+      "art-25",
+      "Artículo 25. Actuaciones en las campañas específicas de"
     ]
   ],
   "automoviles": [
@@ -46233,6 +46347,54 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-104",
       "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones relativas a la prevención de r"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title3",
+      "art-5",
+      "Artículo 5. Obligaciones relativas a la entrega y recog"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title4",
+      "art-8",
+      "Artículo 8. Objetivos de preparación para la reutilizac"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones en el ámbito de la responsabil"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title5",
+      "art-10",
+      "Artículo 10. Sistemas individuales y colectivos de resp"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title6",
+      "art-11",
+      "Artículo 11. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2021-4194",
+      "title1",
+      "art-4",
+      "Artículo 4. Operación de auxilio."
     ]
   ],
   "aumentos": [
@@ -46505,6 +46667,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-36",
       "Artículo 36. Convenios de cooperación."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2020-16842",
+      "title1",
+      "articulo-unico-condiciones-especiales-de-aplicacion-del-regi",
+      "Artículo único. Condiciones especiales de aplicación de"
     ]
   ],
   "auditores": [
@@ -48959,6 +49133,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14",
       "Artículo 14. Obligaciones de los perceptores de peaje."
+    ],
+    [
+      "BOE-A-2021-4194",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "autoconsumo": [
@@ -50153,6 +50333,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-94",
       "Artículo 94. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones relativas a la prevención de r"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title3",
+      "art-5",
+      "Artículo 5. Obligaciones relativas a la entrega y recog"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones en el ámbito de la responsabil"
     ]
   ],
   "audio": [
@@ -50293,6 +50497,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "autoliquidaciones": [
@@ -50949,6 +51159,66 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Autoliquidaciones rectificativas."
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-8",
+      "Artículo 8. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2021-8747",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-8747",
+      "title1",
+      "art-2",
+      "Artículo 2. Supuestos de presentación e ingreso de las "
+    ],
+    [
+      "BOE-A-2021-8747",
+      "title1",
+      "art-3",
+      "Artículo 3. Presentación e ingreso de las autoliquidaci"
+    ],
+    [
+      "BOE-A-2021-8747",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación e ingreso de las autoliquidaci"
+    ],
+    [
+      "BOE-A-2021-8747",
+      "title1",
+      "art-5",
+      "Artículo 5. Comunicación de información por el sujeto p"
+    ],
+    [
+      "BOE-A-2021-8747",
+      "title1",
+      "art-6",
+      "Artículo 6. Presentación e ingreso de las autoliquidaci"
+    ],
+    [
+      "BOE-A-2021-8747",
+      "title1",
+      "art-7",
+      "Artículo 7. Acuerdos de colaboración con otros deposita"
+    ],
+    [
+      "BOE-A-2021-8747",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento especial de rectificación de"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestación extraordinaria de cese de activi"
     ]
   ],
   "autoturismos": [
@@ -52031,6 +52301,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-97",
       "Artículo 97. Otros permisos por causas justificadas."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-17",
+      "Artículo 17. Dispositivos móviles."
     ]
   ],
   "autorizo": [
@@ -52267,6 +52543,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Autorización de prórroga de los expedientes"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title3",
+      "art-7",
+      "Artículo 7. Autorización y registro de entidades audito"
     ]
   ],
   "ausentado": [
@@ -52697,6 +52979,84 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Identificación de tráfico no permitido y tr"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title1",
+      "art-4",
+      "Artículo 4. Autoridades competentes y órganos de coordi"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title3",
+      "art-6",
+      "Artículo 6. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title3",
+      "art-7",
+      "Artículo 7. Autorización y registro de entidades audito"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title3",
+      "art-8",
+      "Artículo 8. Planes de auditoría y supervisión a las ent"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-17",
+      "Artículo 17. Acreditación en el certificado fitosanitar"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-22",
+      "Artículo 22. Facultades de actuación de los inspectores"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title7",
+      "art-24",
+      "Artículo 24. Sistema auditado de control de campañas es"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title7",
+      "art-25",
+      "Artículo 25. Actuaciones en las campañas específicas de"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title9",
+      "art-34",
+      "Artículo 34. Registros."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title10",
+      "art-35",
+      "Artículo 35. Baja o suspensión de exportadores, parcela"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title10",
+      "art-38",
+      "Artículo 38. Medidas cautelares respecto de entidades a"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title10",
+      "art-39",
+      "Artículo 39. Extinción de la autorización o revocación "
     ]
   ],
   "autocar": [
@@ -52833,6 +53193,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-8",
       "Artículo 8. El Consejo Rector. Composición y funciones."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title7",
+      "art-56",
+      "Artículo 56. Ubicación en las Salas y dependencias judi"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-104",
+      "Artículo 104. Funciones."
     ]
   ],
   "auditiva": [
@@ -53291,6 +53663,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2021-8749",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Real Decreto 870/2007, de "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "aumentandose": [
@@ -53753,6 +54149,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "autorizare": [
@@ -53779,6 +54187,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Del requerimiento de inhibición al Fiscal d"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
     ]
   ],
   "auxiliarla": [
@@ -55573,6 +55987,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-22",
       "Artículo 22. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos y procedimiento para otorgar el "
     ]
   ],
   "automatizacion": [
@@ -55789,6 +56209,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-21",
       "Artículo 21. Transportes."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-26",
+      "Artículo 26. Derechos de la persona investigada."
     ]
   ],
   "auditora": [
@@ -55893,6 +56319,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-31",
       "Artículo 31. Elaboración de las cuentas anuales, plan d"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-17",
+      "Artículo 17. Acreditación en el certificado fitosanitar"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title7",
+      "art-24",
+      "Artículo 24. Sistema auditado de control de campañas es"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title9",
+      "art-34",
+      "Artículo 34. Registros."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title10",
+      "art-35",
+      "Artículo 35. Baja o suspensión de exportadores, parcela"
     ]
   ],
   "autorizando": [
@@ -56315,6 +56765,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-32",
       "Artículo 32. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title4",
+      "articulo-noveno-modificacion-de-la-ley-9-2014-de-9-de-mayo-g",
+      "Artículo noveno. Modificación de la Ley 9/2014, de 9 de"
     ]
   ],
   "autocartera": [
@@ -57003,6 +57465,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title12",
       "art-109",
       "Artículo 109. Prueba de aptitud."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-11",
+      "Artículo 11. Líneas de fondeo."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "automaticidad": [
@@ -57515,6 +57989,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Registro de los proveedores del SET."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title7",
+      "art-24",
+      "Artículo 24. Sistema auditado de control de campañas es"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title9",
+      "art-33",
+      "Artículo 33. Programa anual de control de procedimiento"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title10",
+      "art-35",
+      "Artículo 35. Baja o suspensión de exportadores, parcela"
     ]
   ],
   "autoconsumidos": [
@@ -58161,6 +58659,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-11",
       "Artículo 11. Elección de los cargos."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
     ]
   ],
   "autoproductores": [
@@ -59213,6 +59729,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-68",
       "Artículo 68. Intervención en caso de emergencia nuclear"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-10",
+      "Artículo 10. Plan Rector de Uso y Gestión."
     ]
   ],
   "autoestima": [
@@ -59603,6 +60125,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-16",
       "Artículo 16. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-8",
+      "Artículo 8. Plazos de conservación y revisión."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-14",
+      "Artículo 14. Mecanismo de decisión individual automatiz"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-37",
+      "Artículo 37. Seguridad del tratamiento."
     ]
   ],
   "autocontratacion": [
@@ -60383,6 +60935,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title8",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones graves."
     ]
   ],
   "autolesion": [
@@ -60971,6 +61535,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title18",
       "art-89",
       "Artículo 89. Vehículos excluidos."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "autismo": [
@@ -61123,6 +61693,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-70",
       "Artículo 70. Muestreo, laboratorios y métodos de anális"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales y responsabilidades "
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title9",
+      "art-33",
+      "Artículo 33. Programa anual de control de procedimiento"
     ]
   ],
   "autenticado": [
@@ -62545,6 +63133,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-del-notariado-de-28-",
+      "Artículo primero. Modificación de la Ley del Notariado,"
     ]
   ],
   "automovilistas": [
@@ -63567,6 +64161,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title12",
       "art-273",
       "Artículo 273."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "audifonos": [
@@ -64625,6 +65225,14 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ]
+  ],
+  "auxiliandole": [
+    [
+      "BOE-A-2021-4568",
+      "title3",
+      "art-6",
+      "Artículo 6. Derecho de defensa y de asistencia por los "
     ]
   ]
 };

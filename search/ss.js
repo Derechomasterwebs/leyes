@@ -172,5 +172,67 @@ window.BOE_SEARCH_SHARDS["ss"] = {
       "art-7",
       "Artículo 7. Órganos ejecutivos del FEGA."
     ]
+  ],
+  "ssvca": [
+    [
+      "BOE-A-2021-10588",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title1",
+      "art-4",
+      "Artículo 4. Autoridades competentes y órganos de coordi"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales y responsabilidades "
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title3",
+      "art-6",
+      "Artículo 6. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title4",
+      "art-9",
+      "Artículo 9. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title4",
+      "art-10",
+      "Artículo 10. Autorización y registro de agentes de cont"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-17",
+      "Artículo 17. Acreditación en el certificado fitosanitar"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-18",
+      "Artículo 18. Tipos de declaraciones adicionales o suple"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-21",
+      "Artículo 21. Expedición de certificados previos a la ex"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title10",
+      "art-35",
+      "Artículo 35. Baja o suspensión de exportadores, parcela"
+    ]
   ]
 };

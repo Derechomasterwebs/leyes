@@ -14801,6 +14801,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-7-8",
       "Artículo 7. Disposición de las anomalías detectadas."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title6",
+      "art-23",
+      "Artículo 23. Modificación de los Estatutos."
     ]
   ],
   "afiliado": [
@@ -15269,6 +15275,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-11",
       "Artículo 11. Prestación extraordinaria de cese de activ"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-7",
+      "Artículo 7. Prestación por cese de actividad compatible"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-8",
+      "Artículo 8. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 2/2021, d"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la prestación de cese de activida"
     ]
   ],
   "afirmativo": [
@@ -16193,6 +16229,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-9",
       "Artículo 9. Prestación extraordinaria por cese de activ"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestación extraordinaria por cese de activ"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-2",
+      "Artículo 2. Compartimentos de la Línea y asignación ent"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-5",
+      "Artículo 5. Prestación extraordinaria de cese de activi"
     ]
   ],
   "afectarles": [
@@ -16273,6 +16327,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Monitorización y desafección de las unidade"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-26",
+      "Artículo 26. De las funciones de la Junta Directiva."
     ]
   ],
   "afronta": [
@@ -17187,6 +17247,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para la obtención de las ayudas."
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y trámites para la concesión de"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title2",
+      "art-3",
+      "Artículo 3. Tratamiento y honores."
     ]
   ],
   "afectiva": [
@@ -17509,6 +17581,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-34",
       "Artículo 34"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencia judicial."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-92",
+      "Artículo 92. Órgano competente."
     ]
   ],
   "afectarle": [
@@ -18353,6 +18437,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-17",
       "Artículo 17. Actualización de las pensiones no contribu"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title3",
+      "art-17",
+      "Artículo 17. Revalorización de las pensiones no contrib"
     ]
   ],
   "afluencia": [
@@ -18517,6 +18619,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-5",
       "Artículo 5. Objeto y funciones de Enaire, E.P.E."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-7",
+      "Artículo 7. Centros de trabajo."
     ]
   ],
   "afirmada": [
@@ -18991,6 +19099,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2021-6305",
+      "title1",
+      "articulo-unico-concesion-por-las-delegaciones-de-economia-y-",
+      "Artículo único. Concesión por las Delegaciones de Econo"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title1",
+      "art-5",
+      "Artículo 5. Planes y estrategias de actuación para afro"
     ]
   ],
   "afirmativos": [
@@ -19463,6 +19589,42 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-23",
       "Artículo 23. Bienes y servicios de carácter cultural e "
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-11",
+      "Artículo 11. Establecimientos comerciales."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-12",
+      "Artículo 12. Hoteles y alojamientos turísticos."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-13",
+      "Artículo 13. Actividades de hostelería y restauración."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-14",
+      "Artículo 14. Equipamientos culturales, espectáculos púb"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-15",
+      "Artículo 15. Instalaciones para las actividades y compe"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-16",
+      "Artículo 16. Otros sectores de actividad."
     ]
   ],
   "aficiones": [
@@ -22163,6 +22325,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-21",
       "Artículo 21. Prácticas engañosas sobre códigos de condu"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-del-notariado-de-28-",
+      "Artículo primero. Modificación de la Ley del Notariado,"
     ]
   ],
   "afectaria": [
@@ -22189,6 +22357,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title11",
       "art-176",
       "Artículo 176. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "afiliada": [
@@ -23239,6 +23413,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-27",
+      "Artículo 27. Primera comparecencia para el traslado de "
     ]
   ],
   "afirmar": [

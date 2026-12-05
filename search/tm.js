@@ -45,6 +45,12 @@ window.BOE_SEARCH_SHARDS["tm"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios de acogida a víctimas de violenci"
     ]
   ],
   "tmn": [

@@ -312,5 +312,41 @@ window.BOE_SEARCH_SHARDS["c1"] = {
       "art-14",
       "Artículo 14. Racionalización de las fechas de consumo p"
     ]
+  ],
+  "c10": [
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ]
+  ],
+  "c11": [
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ]
+  ],
+  "c10i1": [
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-7",
+      "Artículo 7. Cumplimiento de hitos y objetivos y otras o"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-12",
+      "Artículo 12. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-14",
+      "Artículo 14. Reintegro e incumplimiento de objetivos e "
+    ]
   ]
 };

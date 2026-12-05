@@ -8815,6 +8815,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de cobertura del Registro Estatal de"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-141",
+      "Artículo 141. Régimen aplicable a los profesionales de "
     ]
   ],
   "quorum": [
@@ -9279,6 +9285,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-15",
       "Artículo 15. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-106",
+      "Artículo 106. Moción de censura."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-15",
+      "Artículo 15. Constitución."
     ]
   ],
   "quejas": [
@@ -12623,6 +12647,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-6-5",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas en materia de biocidas."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de los Académicos."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title4",
+      "art-18",
+      "Artículo 18. Las Secciones."
     ]
   ],
   "quioscos": [
@@ -13529,6 +13577,54 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title11",
       "art-165",
       "Artículo 165. Inexistencia de indicios de responsabilid"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title7",
+      "art-57",
+      "Artículo 57. Retrasos en las actuaciones judiciales."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title7",
+      "art-58",
+      "Artículo 58. Protección de la libertad e independencia "
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-74",
+      "Artículo 74. Gobierno corporativo y Memoria Anual."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-93",
+      "Artículo 93. Servicio de atención a los ciudadanos."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-94",
+      "Artículo 94. Gobierno corporativo y Memoria Anual."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-23",
+      "Artículo 23. Memoria Anual."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title9",
+      "art-50",
+      "Artículo 50. Registro y cancelación de sanciones."
     ]
   ],
   "quinto": [
@@ -15363,6 +15459,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-13-2",
       "Artículo 13. Operadores u operadoras de calderas."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-79",
+      "Artículo 79. Elección del Decano y los demás miembros d"
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title7",
+      "art-25",
+      "Artículo 25. Fondos de la Academia."
     ]
   ],
   "quebrantos": [
@@ -17745,6 +17853,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-5-7",
       "Artículo 5. Condiciones de utilización de los recipient"
+    ],
+    [
+      "BOE-A-2021-5031",
+      "title1",
+      "art-9",
+      "Artículo 9. Garantía de la coordinación interdepartamen"
     ]
   ],
   "quesos": [
@@ -18571,6 +18685,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
       "Artículo primero. Modificación del Reglamento del Impue"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "quinquiesdecies": [
@@ -18617,6 +18743,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-163-10",
       "Artículo 163 octovicies. Derecho a la deducción de las "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "quinvicies": [
@@ -18637,6 +18769,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
       "Artículo primero. Modificación del Reglamento del Impue"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "quiera": [
@@ -19077,6 +19215,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipos de bonos garantizados."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-30",
+      "Artículo 30. Declaración de la persona investigada."
     ]
   ],
   "quisiera": [
@@ -19621,6 +19765,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title11",
       "art-144",
       "Artículo 144. Deber de informar y actuación de oficio d"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-18",
+      "Artículo 18. Inicio del procedimiento por investigación"
     ]
   ],
   "quebrantamiento": [
@@ -19965,6 +20115,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-37",
       "Artículo 37. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-137",
+      "Artículo 137. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title9",
+      "art-47",
+      "Artículo 47. Faltas disciplinarias muy graves."
     ]
   ],
   "quebrantado": [
@@ -20161,6 +20329,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title18",
       "art-631",
       "Artículo 631. Decisión de los socios sobre la aprobació"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "quitas": [
@@ -20289,6 +20463,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Aprobación de una línea de avales para la c"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen de cobranza."
     ]
   ],
   "quimica": [
@@ -20837,6 +21017,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-9-6",
       "Artículo 9. Condiciones previas a la recarga."
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title2",
+      "art-3",
+      "Artículo 3. Autoridades competentes."
     ]
   ],
   "quimico": [
@@ -21721,6 +21907,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-292",
       "Artículo 292. Infracciones por incumplimiento de obliga"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "quintuplo": [
@@ -22269,6 +22467,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-20",
+      "Artículo 20. Otorgamiento de licencias previas de funci"
     ]
   ],
   "queriendo": [
@@ -22875,6 +23079,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Aprobación de una línea de avales para la c"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-16",
+      "Artículo 16. Régimen de cobranza."
     ]
   ],
   "quebrantare": [
@@ -23387,6 +23597,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-69",
       "Artículo 69. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-137",
+      "Artículo 137. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-60",
+      "Artículo 60. De la publicidad."
     ]
   ],
   "quisieren": [
@@ -24139,6 +24361,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-8",
       "Artículo 8. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title9",
+      "art-48",
+      "Artículo 48. Faltas disciplinarias graves."
     ]
   ],
   "quitaran": [
@@ -24791,6 +25019,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title25",
       "art-742",
       "Artículo 742."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "quiso": [
@@ -25343,6 +25577,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-14-2",
       "Artículo 14. Calderas de recuperación de lejías negras."
+    ]
+  ],
+  "quejigares": [
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

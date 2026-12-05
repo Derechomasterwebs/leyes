@@ -2213,6 +2213,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-10",
+      "Artículo 10. Plan Rector de Uso y Gestión."
     ]
   ],
   "zonificaran": [

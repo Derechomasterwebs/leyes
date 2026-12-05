@@ -477,6 +477,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-24",
       "Artículo 24. Objetos prohibidos para circular como enví"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "chipre": [
@@ -911,6 +917,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-45",
       "Artículo 45. Modificación de la fecha de efectos de las"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-14",
+      "Artículo 14. Clasificación de combustibles."
     ]
   ],
   "chocolate": [
@@ -1113,6 +1125,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-101",
       "Artículo 101. Tipos impositivos en el Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ],
   "children": [
@@ -1541,6 +1559,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-87",
       "Artículo 87. Condiciones para el ejercicio profesional "
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title2",
+      "art-7",
+      "Artículo 7. Chalecos salvavidas."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-24",
+      "Artículo 24. Infracciones."
     ]
   ],
   "chasis": [
@@ -2205,6 +2235,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-11",
       "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title2",
+      "art-7",
+      "Artículo 7. Chalecos salvavidas."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ],
   "charters": [

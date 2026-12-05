@@ -1505,6 +1505,12 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "title11",
       "art-356",
       "Artículo 356. Requisito de inversión en renta variable."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-35-2003-de-4-de-novi",
+      "Artículo primero. Modificación de la Ley 35/2003, de 4 "
     ]
   ],
   "iiciicil": [

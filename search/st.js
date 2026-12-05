@@ -313,6 +313,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title4",
       "art-17",
       "Artículo 17. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas en materia de medicamentos."
     ]
   ],
   "statu": [

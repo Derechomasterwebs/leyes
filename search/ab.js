@@ -157,6 +157,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-35",
       "Artículo 35. Campana húmeda."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas de navegación y categorías de diseño."
     ]
   ],
   "abanderamiento": [
@@ -6497,6 +6503,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-34",
       "Artículo 34. Imposibilidad de entrega."
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
     ]
   ],
   "abandono": [
@@ -7757,6 +7769,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-66",
       "Artículo 66. Pagos a subcontratistas y suministradores."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "abono": [
@@ -10543,6 +10561,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-79",
       "Artículo 79. Gastos específicos."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title6",
+      "articulo-duodecimo-modificacion-de-ley-45-1999-de-29-de-novi",
+      "Artículo duodécimo. Modificación de Ley 45/1999, de 29 "
     ]
   ],
   "abandonarla": [
@@ -14139,6 +14163,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-22",
       "Artículo 22. Complementos económicos para las pensiones"
+    ],
+    [
+      "BOE-A-2021-12614",
+      "title1",
+      "art-10",
+      "Artículo 10. Pago."
+    ],
+    [
+      "BOE-A-2021-6391",
+      "title1",
+      "art-9",
+      "Artículo 9. Pago."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas para la reducción de su endeudamien"
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title4",
+      "art-22",
+      "Artículo 22. Complementos económicos para las pensiones"
     ]
   ],
   "abonara": [
@@ -16755,6 +16803,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-7-7",
       "Artículo 7. Centros de recarga de gases."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title5",
+      "art-45",
+      "Artículo 45. Asientos registrales."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-17",
+      "Artículo 17. Formulación de proposiciones."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title11",
+      "art-56",
+      "Artículo 56. De las altas, bajas y registro de colegiad"
     ]
   ],
   "abonando": [
@@ -19677,6 +19743,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-89",
       "Artículo 89. Reingreso desde situaciones que comportan "
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-19",
+      "Artículo 19. Inicio del procedimiento por el ejercicio "
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title4",
+      "art-9",
+      "Artículo 9. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title6",
+      "art-51",
+      "Artículo 51. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title6",
+      "art-53",
+      "Artículo 53. Relación del profesional de la Abogacía co"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title8",
+      "art-59",
+      "Artículo 59. Deberes para con los otros profesionales d"
     ]
   ],
   "abstencion": [
@@ -21461,6 +21563,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-32",
       "Artículo 32. Procedimiento para la adjudicación directa"
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-11",
+      "Artículo 11. Justificación y pago."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title11",
+      "art-55",
+      "Artículo 55. De las cuotas colegiales."
     ]
   ],
   "abogacia": [
@@ -26261,6 +26375,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-10",
       "Artículo 10. Pago de la cuantía resultante de la revisi"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title5",
+      "art-42",
+      "Artículo 42. Ejercicio colectivo en forma no societaria"
     ]
   ],
   "absoluto": [
@@ -26689,6 +26809,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-10",
       "Artículo 10. Defensa de la Constitución."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title3",
+      "art-14",
+      "Artículo 14. Selección de los candidatos para el nombra"
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title8",
+      "art-59",
+      "Artículo 59. Deberes para con los otros profesionales d"
     ]
   ],
   "absorbidas": [
@@ -26829,6 +26967,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-17",
       "Artículo 17. Programa de mantenimiento."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "abonos": [
@@ -28281,6 +28425,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-111",
       "Artículo 111. Permisos extraordinarios."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title6",
+      "art-51",
+      "Artículo 51. Asistencia entre autoridades de protección"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "abran": [
@@ -28693,6 +28849,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-26",
       "Artículo 26. Fuentes de financiación del Fondo RED de F"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "abstractas": [
@@ -29361,6 +29523,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9. Concurrencia de pensiones."
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title2",
+      "art-9",
+      "Artículo 9. Concurrencia de pensiones."
     ]
   ],
   "abonables": [
@@ -29807,6 +29975,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-37",
       "Artículo 37. Procedimiento a seguir respecto de los obj"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title3",
+      "art-5",
+      "Artículo 5. Obligaciones relativas a la entrega y recog"
     ]
   ],
   "abstractos": [
@@ -30451,6 +30631,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Personal retirado."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-131",
+      "Artículo 131. Emplazamiento de las partes ante el tribu"
     ]
   ],
   "abusivo": [
@@ -31149,6 +31341,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-152",
       "Artículo 152. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-41-2003-de-18-de-novi",
+      "Artículo quinto. Modificación de la Ley 41/2003, de 18 "
     ]
   ],
   "abstendra": [
@@ -31541,6 +31745,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8",
       "Artículo 8. Disminución de la aptitud física y uso de s"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title8",
+      "art-65",
+      "Artículo 65. Carácter subsidiario del procedimiento adm"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "absolutoria": [
@@ -31995,6 +32211,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-56",
       "Artículo 56. Sanciones."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title6",
+      "art-108",
+      "Artículo 108. Acomodación del procedimiento."
     ]
   ],
   "abstenido": [
@@ -32051,6 +32273,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-24",
       "Artículo 24. Reuniones."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-44",
+      "Artículo 44. Dictamen pericial."
     ]
   ],
   "absueltos": [
@@ -32583,6 +32811,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-42",
       "Artículo 42. Suspensión cautelar de funciones."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title3",
+      "art-4",
+      "Artículo 4. Los profesionales de la Abogacía."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title3",
+      "art-5",
+      "Artículo 5. Ámbito del ejercicio profesional."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-15",
+      "Artículo 15. Acreditación de la condición de Abogado y "
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title5",
+      "art-39",
+      "Artículo 39. El Abogado y Abogada de Empresa."
     ]
   ],
   "absteniendose": [
@@ -32741,6 +32993,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-29",
       "Artículo 29. Personal instructor, examinador y evaluado"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-19",
+      "Artículo 19. Inicio del procedimiento por el ejercicio "
     ]
   ],
   "abstracta": [
@@ -32849,6 +33107,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-26",
       "Artículo 26. Ejecución de garantías reales."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title6",
+      "articulo-duodecimo-modificacion-de-ley-45-1999-de-29-de-novi",
+      "Artículo duodécimo. Modificación de Ley 45/1999, de 29 "
     ]
   ],
   "abonandose": [
@@ -33315,6 +33579,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-12",
       "Artículo 12. Prestación extraordinaria de cese de activ"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-9",
+      "Artículo 9. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-8",
+      "Artículo 8. Prestación extraordinaria de cese de activi"
     ]
   ],
   "abreviados": [
@@ -33553,6 +33829,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "abreviaturas": [
@@ -33993,6 +34275,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-14",
       "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-34",
+      "Artículo 34. Aportación de elementos de descargo."
     ]
   ],
   "abastezca": [
@@ -34417,6 +34705,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-37",
       "Artículo 37. Depósitos."
+    ],
+    [
+      "BOE-A-2021-5867",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de solicitar la clasificación de"
     ]
   ],
   "abonasen": [
@@ -36371,6 +36665,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title2",
+      "art-4",
+      "Artículo 4. Cooperación y coordinación de los CSIRT de "
     ]
   ],
   "absolvire": [
@@ -36629,6 +36935,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-16",
+      "Artículo 16. Sistemas fijos de extinción de incendios."
     ]
   ],
   "abordando": [
@@ -36999,6 +37311,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-11",
       "Artículo 11. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "abandonaron": [
@@ -37655,6 +37979,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-29",
       "Artículo 29. Procedimiento de declaración de sucursales"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "abra": [
@@ -38781,6 +39111,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-22",
       "Artículo 22. Complementos económicos para las pensiones"
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title2",
+      "art-6",
+      "Artículo 6. Límite de ingresos y otros requisitos."
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title4",
+      "art-22",
+      "Artículo 22. Complementos económicos para las pensiones"
     ]
   ],
   "absorbible": [
@@ -38909,6 +39251,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-13",
       "Artículo 13. Actualización de las pensiones del extingu"
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title2",
+      "art-13",
+      "Artículo 13. Revalorización de las pensiones del exting"
     ]
   ],
   "abocadas": [
@@ -39231,6 +39579,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title8",
+      "art-57",
+      "Artículo 57. Concurso de normas."
     ]
   ],
   "aborigenes": [
@@ -39313,6 +39667,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-10",
       "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-10",
+      "Artículo 10. Luces, marcas y señales acústicas."
     ]
   ],
   "abordada": [
@@ -39543,6 +39903,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-9",
       "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "abundancia": [
@@ -40169,6 +40535,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2021-5031",
+      "title1",
+      "art-5",
+      "Artículo 5. Integración de medios personales de los org"
     ]
   ],
   "absorbiendo": [
@@ -40273,6 +40645,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-70",
       "Artículo 70. Perjuicio particular por convivencia del p"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "abortivas": [
@@ -40663,6 +41041,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-9",
       "Artículo 9. Elementos de seguridad."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas de navegación y categorías de diseño."
     ]
   ],
   "abonadoras": [
@@ -40749,6 +41133,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-10",
       "Artículo 10. Actualización de las pensiones concurrente"
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title2",
+      "art-10",
+      "Artículo 10. Revalorización de las pensiones concurrent"
     ]
   ],
   "abonadora": [
@@ -40773,6 +41163,22 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "abandonas": [
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, carácter singular de las ayudas y f"
+    ]
+  ],
+  "abonarselos": [
+    [
+      "BOE-A-2021-4568",
+      "title5",
+      "art-35",
+      "Artículo 35. Ejercicio como titular de un despacho."
     ]
   ]
 };

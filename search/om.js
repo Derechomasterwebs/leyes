@@ -2155,6 +2155,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-20",
       "Artículo 20. Partes omitidas de la descripción o dibujo"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-67",
+      "Artículo 67. Régimen del secreto."
     ]
   ],
   "omitir": [
@@ -2367,6 +2373,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-segundo-modificacion-del-reglamento-por-el-que-se-r",
       "Artículo segundo. Modificación del Reglamento por el qu"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title3",
+      "art-24",
+      "Artículo 24. Restricciones a los derechos de informació"
     ]
   ],
   "omitido": [
@@ -2811,6 +2823,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title7",
       "art-151",
       "Artículo 151."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "omitiendo": [
@@ -3149,6 +3167,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas de control."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-39",
+      "Artículo 39. Comunicación de una violación de la seguri"
     ]
   ],
   "omfn": [
@@ -3415,6 +3439,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-20",
       "Artículo 20. Partes omitidas de la descripción o dibujo"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title3",
+      "art-24",
+      "Artículo 24. Restricciones a los derechos de informació"
     ]
   ],
   "omnivoros": [

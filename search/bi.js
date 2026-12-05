@@ -2405,6 +2405,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para la obtención de las ayudas."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2021-5031",
+      "title1",
+      "art-9",
+      "Artículo 9. Garantía de la coordinación interdepartamen"
     ]
   ],
   "bilateral": [
@@ -3235,6 +3247,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-14",
       "Artículo 14. Actualización de las pensiones reconocidas"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title3",
+      "art-6",
+      "Artículo 6. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title7",
+      "art-23",
+      "Artículo 23. De las campañas específicas de exportación"
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title2",
+      "art-14",
+      "Artículo 14. Revalorización de las pensiones reconocida"
     ]
   ],
   "biodiversidad": [
@@ -4613,6 +4649,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-37",
       "Artículo 37. Financiación y distribución territorial de"
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "biologica": [
@@ -5083,6 +5125,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-68",
       "Artículo 68. Autorización para la realización de un ens"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "bilaterales": [
@@ -5895,6 +5955,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-26",
       "Artículo 26. Actualización de las pensiones reconocidas"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title3",
+      "art-6",
+      "Artículo 6. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title2",
+      "art-14",
+      "Artículo 14. Revalorización de las pensiones reconocida"
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title4",
+      "art-26",
+      "Artículo 26. Revalorización de las pensiones reconocida"
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Cámara Oficial de Comerci"
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de las Cámaras."
     ]
   ],
   "biologicas": [
@@ -6395,6 +6491,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-55",
       "Artículo 55. Potestad de inspección."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
     ]
   ],
   "billete": [
@@ -7317,6 +7419,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Compatibilidad de las medidas de apoyo."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title1",
+      "art-1",
+      "Artículo 1. Control sanitario de los pasajeros internac"
     ]
   ],
   "bienal": [
@@ -8443,6 +8551,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title7",
+      "art-26",
+      "Artículo 26. Aplicación de los fondos."
     ]
   ],
   "bibliotecas": [
@@ -9273,6 +9399,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-14",
+      "Artículo 14. Equipamientos culturales, espectáculos púb"
     ]
   ],
   "biotica": [
@@ -10277,6 +10409,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-86",
       "Artículo 86. Servicio de Publicaciones."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title4",
+      "art-16",
+      "Artículo 16. La Junta Directiva."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
     ]
   ],
   "bibliografico": [
@@ -10619,6 +10763,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. El Registro de Matrícula Consular."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-13",
+      "Artículo 13. Tratamiento de categorías especiales de da"
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
     ]
   ],
   "biometricas": [
@@ -10687,6 +10849,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-48",
       "Artículo 48. Bases técnicas actuariales."
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
     ]
   ],
   "biocarburantes": [
@@ -11253,6 +11421,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
       "Artículo primero. Modificación del Reglamento del Impue"
+    ],
+    [
+      "BOE-A-2021-8747",
+      "title1",
+      "art-5",
+      "Artículo 5. Comunicación de información por el sujeto p"
     ]
   ],
   "biomedicina": [
@@ -11413,6 +11587,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-118",
       "Artículo 118. Derechos profesionales."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "biotecnologia": [
@@ -12889,6 +13069,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas en materia de biocidas."
     ]
   ],
   "biogas": [
@@ -14379,6 +14565,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas en materia de biocidas."
     ]
   ],
   "biomedica": [
@@ -16873,6 +17065,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-9",
       "Artículo 9. Inscripción, actualización y baja en el reg"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "bioticas": [
@@ -16981,6 +17179,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title7",
+      "art-23",
+      "Artículo 23. De las campañas específicas de exportación"
     ]
   ],
   "binomio": [
@@ -17681,6 +17885,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-36",
       "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "bies": [
@@ -17985,6 +18195,20 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "bichero": [
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-13",
+      "Artículo 13. Material diverso."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-24",
+      "Artículo 24. Infracciones."
     ]
   ]
 };

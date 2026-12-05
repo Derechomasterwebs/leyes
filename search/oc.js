@@ -1499,6 +1499,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2021-5031",
+      "title1",
+      "art-2",
+      "Artículo 2. Reorganización de determinados organismos p"
+    ],
+    [
+      "BOE-A-2021-5031",
+      "title1",
+      "art-3",
+      "Artículo 3. Asunción de fines, funciones y competencias"
     ]
   ],
   "ocasionados": [
@@ -2991,6 +3003,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-31",
       "Artículo 31. Línea directa de ayuda a personas físicas "
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "octubre": [
@@ -4315,6 +4333,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-7",
       "Artículo 7. Obligaciones de las empresas conservadoras "
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "ocasion": [
@@ -5717,6 +5741,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title9",
+      "art-47",
+      "Artículo 47. Faltas disciplinarias muy graves."
     ]
   ],
   "ocupada": [
@@ -6765,6 +6801,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-13",
       "Artículo 13. Accidentes."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title5",
+      "art-23",
+      "Artículo 23. Descarga de aguas sucias."
     ]
   ],
   "ocupabilidad": [
@@ -7869,6 +7917,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-14",
       "Artículo 14. Exposición especialmente autorizada."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "ocupadas": [
@@ -8375,6 +8429,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2021-11233",
+      "title1",
+      "art-2",
+      "Artículo 2. Procesos de estabilización de empleo tempor"
     ]
   ],
   "octies": [
@@ -8617,6 +8677,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "ocupados": [
@@ -9297,6 +9363,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-20",
       "Artículo 20. Prórroga de las actuaciones de las Adminis"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones a prevención."
+    ],
+    [
+      "BOE-A-2021-8749",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas con capacidad intelectual límite d"
     ]
   ],
   "ocasional": [
@@ -11795,6 +11873,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-13",
       "Artículo 13. Suministro directo de alimentos preparados"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "ochenta": [
@@ -12945,6 +13029,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-122",
       "Artículo 122. Deberes de los fiscales."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "ocurra": [
@@ -13801,6 +13891,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-8",
       "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-octavo-modificacion-del-codigo-de-comercio",
+      "Artículo octavo. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-octavo-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo octavo. Modificación del texto refundido de la"
     ]
   ],
   "ocupen": [
@@ -16245,6 +16347,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-13-2",
       "Artículo 13. Operadores u operadoras de calderas."
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-5867",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de solicitar la clasificación de"
     ]
   ],
   "ocurridas": [
@@ -16697,6 +16811,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. El Cachucho como Área Marina Protegida, Zon"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-63",
+      "Artículo 63. Relaciones con otros colegiados y colegiad"
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-7",
+      "Artículo 7. Elegibilidad."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-10",
+      "Artículo 10. Académicos Extranjeros."
     ]
   ],
   "ocupando": [
@@ -17147,6 +17279,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-45",
       "Artículo 45. Intervención de los medios de pago."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "ocio": [
@@ -17971,6 +18109,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación y actuaciones financia"
     ]
   ],
   "octava": [
@@ -18819,6 +18969,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-2-2007-de-15-de-marz",
       "Artículo segundo. Modificación de la Ley 2/2007, de 15 "
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-5031",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
     ]
   ],
   "ochocientos": [
@@ -19685,6 +19853,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Análisis territorial."
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title4",
+      "art-15",
+      "Artículo 15. Libros-registro contables de los corredore"
     ]
   ],
   "ocultas": [
@@ -19997,6 +20171,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-18",
       "Artículo 18. Plan Nacional de control de las pérdidas y"
+    ],
+    [
+      "BOE-A-2021-4194",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "octiesdecies": [
@@ -20011,6 +20191,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-79",
       "Artículo 79. Servicios de telecomunicaciones, de radiod"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "octovicies": [
@@ -20019,6 +20205,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title10",
       "art-163-10",
       "Artículo 163 octovicies. Derecho a la deducción de las "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "ocasiones": [
@@ -20375,6 +20567,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-27",
       "Artículo 27. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title6",
+      "articulo-decimotercero-modificacion-del-texto-refundido-de-l",
+      "Artículo decimotercero. Modificación del texto refundid"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title2",
+      "art-3",
+      "Artículo 3. Tratamiento y honores."
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title5",
+      "art-20",
+      "Artículo 20. Sesiones."
     ]
   ],
   "ocasionan": [
@@ -20389,6 +20605,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-11",
       "Artículo 11. Actualización de las pensiones del sistema"
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title2",
+      "art-11",
+      "Artículo 11. Revalorización de las pensiones del sistem"
     ]
   ],
   "ocupare": [
@@ -20519,6 +20741,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-10",
       "Artículo 10. Régimen del traslado temporal."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title3",
+      "art-15",
+      "Artículo 15. Situación administrativa de los Fiscales e"
     ]
   ],
   "ocuparan": [
@@ -20755,6 +20983,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-121",
       "Artículo 121. Honores, tratamiento y protocolo."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title7",
+      "art-56",
+      "Artículo 56. Ubicación en las Salas y dependencias judi"
     ]
   ],
   "ocuparen": [
@@ -21239,6 +21473,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-80",
       "Artículo 80. Obligaciones de los suministradores de mat"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas de navegación y categorías de diseño."
     ]
   ],
   "ocasionadas": [
@@ -21639,6 +21879,84 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 2/2021, de 29 de mar"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title1",
+      "art-1",
+      "Artículo 1. Control sanitario de los pasajeros internac"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 1/2021, de 24 de ma"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title5",
+      "art-13",
+      "Artículo 13. Compatibilidad de la pensión de jubilación"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title5",
+      "art-14",
+      "Artículo 14. Compatibilidad de la pensión de jubilación"
+    ],
+    [
+      "BOE-A-2021-5771",
+      "title1",
+      "art-1",
+      "Artículo 1. Mantenimiento de actividad y del empleo en "
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas en materia de medicamentos."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-20",
+      "Artículo 20. Otorgamiento de licencias previas de funci"
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración de servicio esencial."
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios de acogida a víctimas de violenci"
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title2",
+      "art-8",
+      "Artículo 8. Proyectos o programas financiados con fondo"
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-6",
+      "Artículo 6. Prestaciones causadas por las y los profesi"
     ]
   ],
   "ocultando": [
@@ -22759,6 +23077,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-14",
       "Artículo 14. Los servicios."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de los conocimientos y apti"
     ]
   ],
   "octanaje": [
@@ -23407,6 +23737,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-11",
       "Artículo 11. Funciones y composición del Comité Científ"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-62",
+      "Artículo 62. Relaciones con los clientes y las clientas"
     ]
   ],
   "ocvv": [
@@ -23493,6 +23829,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-100",
       "Artículo 100."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "oceania": [
@@ -23523,6 +23865,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title10",
       "art-61-3",
       "Artículo 61 octodecies. Gestión de los pagos a cuenta d"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "oceanograficas": [
@@ -24003,6 +24351,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-63",
+      "Artículo 63. Relaciones con otros colegiados y colegiad"
     ]
   ],
   "ocurre": [
@@ -24949,6 +25303,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Coordinación y Estudio"
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title2",
+      "art-4",
+      "Artículo 4. Cooperación y coordinación de los CSIRT de "
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title4",
+      "art-13",
+      "Artículo 13. Actuaciones ante incidentes con carácter p"
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title4",
+      "art-14",
+      "Artículo 14. Consulta con otras autoridades."
     ]
   ],
   "ocupandola": [

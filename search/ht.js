@@ -457,6 +457,36 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title1",
       "art-17",
       "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-10",
+      "Artículo 10. Resolución."
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y trámites para la concesión de"
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-10",
+      "Artículo 10. Resolución."
     ]
   ],
   "http": [

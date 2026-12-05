@@ -1797,6 +1797,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title11",
       "art-173",
       "Artículo 173. Suspensión cautelar."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-131",
+      "Artículo 131. Emplazamiento de las partes ante el tribu"
     ]
   ],
   "oidos": [
@@ -2519,6 +2525,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-17",
       "Artículo 17. Alumnado con necesidades educativas especi"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title7",
+      "art-58",
+      "Artículo 58. Protección de la libertad e independencia "
     ]
   ],
   "oidas": [
@@ -3271,6 +3289,30 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-10",
       "Artículo 10. Informe de situación."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-86",
+      "Artículo 86. Control judicial de las medidas."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-122",
+      "Artículo 122. Audiencia preliminar."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de las Cámaras."
     ]
   ],
   "oicvm": [
@@ -3865,6 +3907,30 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-39",
       "Artículo 39. Tramitación del cese."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-122",
+      "Artículo 122. Audiencia preliminar."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
     ]
   ],
   "oiran": [

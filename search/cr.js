@@ -3523,6 +3523,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-22",
       "Artículo 22. Actuaciones de comprobación y control."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title3",
+      "art-16",
+      "Artículo 16. Oficina de la Fiscalía Europea y medios de"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title9",
+      "art-34",
+      "Artículo 34. Registros."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title5",
+      "art-44",
+      "Artículo 44. Registros colegiales."
     ]
   ],
   "creacion": [
@@ -5267,6 +5297,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-20",
       "Artículo 20. Controles sobre el terreno y mecanismos de"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-7",
+      "Artículo 7. Cumplimiento de hitos y objetivos y otras o"
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
     ]
   ],
   "creditos": [
@@ -8311,6 +8359,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-13",
       "Artículo 13. Propuesta de resolución provisional y defi"
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-10",
+      "Artículo 10. Resolución."
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-10",
+      "Artículo 10. Resolución."
+    ],
+    [
+      "BOE-A-2021-5031",
+      "title1",
+      "art-2",
+      "Artículo 2. Reorganización de determinados organismos p"
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title2",
+      "art-7",
+      "Artículo 7. Complementos por mínimos en función de las "
     ]
   ],
   "crudo": [
@@ -10675,6 +10747,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title13",
       "art-73",
       "Artículo 73. Uso de contenidos protegidos por parte de "
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title4",
+      "art-9",
+      "Artículo 9. Obligaciones de notificación de incidentes "
     ]
   ],
   "criticos": [
@@ -11031,6 +11109,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-30",
       "Artículo 30. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title2",
+      "art-3",
+      "Artículo 3. Autoridades competentes."
     ]
   ],
   "creadas": [
@@ -11855,6 +11945,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-90",
+      "Artículo 90. Funciones."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-3",
+      "Artículo 3. Marco básico de los requisitos de elegibili"
     ]
   ],
   "crediticia": [
@@ -13709,6 +13823,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-4",
       "Artículo 4. Estructura."
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y trámites para la concesión de"
     ]
   ],
   "crearse": [
@@ -14317,6 +14437,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-17",
       "Artículo 17. Las unidades de valoración forense integra"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-66",
+      "Artículo 66. Colegios de la Abogacía. Régimen jurídico "
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-68",
+      "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-62",
+      "Artículo 62. Relaciones con los clientes y las clientas"
     ]
   ],
   "creen": [
@@ -14829,6 +14967,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos mínimos de las organizaciones de"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "cree": [
@@ -15143,6 +15293,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento para la determinación de la s"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title5",
+      "art-40",
+      "Artículo 40. Ejercicio colectivo de la Abogacía."
     ]
   ],
   "creados": [
@@ -15931,6 +16093,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title5",
+      "art-44",
+      "Artículo 44. Registros colegiales."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-66",
+      "Artículo 66. Colegios de la Abogacía. Régimen jurídico "
     ]
   ],
   "criminal": [
@@ -17485,6 +17671,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-27",
       "Artículo 27. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "creatividad": [
@@ -18909,6 +19101,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-2",
       "Artículo 2. Personalidad jurídica."
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso del Instituto de Crédito Oficial a c"
     ]
   ],
   "criticas": [
@@ -19373,6 +19571,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-28",
       "Artículo 28. Facultades para la aplicación del Esquema "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-5867",
+      "title1",
+      "art-7",
+      "Artículo 7. Prevalencia de la Seguridad durante todas l"
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title2",
+      "art-4",
+      "Artículo 4. Cooperación y coordinación de los CSIRT de "
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title4",
+      "art-10",
+      "Artículo 10. Procedimientos de notificación de incident"
     ]
   ],
   "criados": [
@@ -21179,6 +21407,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title10",
       "art-40",
       "Artículo 40. Anuncios exentos del pago de la tasa."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-45",
+      "Artículo 45. Protección de testigos y peritos."
     ]
   ],
   "crucen": [
@@ -21497,6 +21731,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-14",
       "Artículo 14. Los servicios."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title6",
+      "art-110",
+      "Artículo 110. Conformidad."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-123",
+      "Artículo 123. Motivos de sobreseimiento."
     ]
   ],
   "credenciales": [
@@ -22053,6 +22299,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-13",
       "Artículo 13. Resultados e informe de evaluación."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title6",
+      "art-11",
+      "Artículo 11. Obligaciones de información."
     ]
   ],
   "creciente": [
@@ -22673,6 +22925,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-39",
       "Artículo 39. Alegaciones y medios de prueba."
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title2",
+      "art-4",
+      "Artículo 4. Cooperación y coordinación de los CSIRT de "
     ]
   ],
   "crecidas": [
@@ -23441,6 +23699,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-15",
       "Artículo 15. Declaración de suministradores 5G de alto "
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title4",
+      "art-11",
+      "Artículo 11. Plataforma Nacional de Notificación y Segu"
     ]
   ],
   "credit": [
@@ -24015,6 +24279,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-22",
       "Artículo 22. Acuerdos de cooperación y fusión entre org"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, carácter singular de las ayudas y f"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title6",
+      "articulo-duodecimo-modificacion-de-ley-45-1999-de-29-de-novi",
+      "Artículo duodécimo. Modificación de Ley 45/1999, de 29 "
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "creativa": [
@@ -24717,6 +24999,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-10",
       "Artículo 10. Zonas de degustación en el comercio al por"
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-3",
+      "Artículo 3. Control de la homogeneidad y de la contamin"
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-6",
+      "Artículo 6. Comercialización de piensos medicamentosos "
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-7",
+      "Artículo 7. Investigación."
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-9",
+      "Artículo 9. Recogida o eliminación de piensos medicamen"
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-10",
+      "Artículo 10. Controles y otras actividades de las autor"
     ]
   ],
   "cronologica": [
@@ -25719,6 +26031,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Tabla de niveles de crucero."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title3",
+      "art-18",
+      "Artículo 18. Transporte marítimo."
     ]
   ],
   "creo": [
@@ -25971,6 +26289,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-12",
       "Artículo 12. Criterios de evaluación de las solicitudes"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y trámites para la concesión de"
     ]
   ],
   "creador": [
@@ -26509,6 +26833,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-13",
+      "Artículo 13. Régimen sancionador."
     ]
   ],
   "criadora": [
@@ -26767,6 +27097,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-106",
+      "Artículo 106. Incidente para la ampliación de la prueba"
     ]
   ],
   "cromatografico": [
@@ -27117,6 +27453,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-42-quater",
       "Artículo 42 quater. Obligación de informar acerca de la"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "crujia": [
@@ -27807,6 +28149,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-33",
       "Artículo 33. De las embarcaciones de las escuelas."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-24",
+      "Artículo 24. Infracciones."
     ]
   ],
   "cruzarse": [
@@ -28199,6 +28553,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-12",
       "Artículo 12. Diseño del producto, requisitos y condicio"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones relativas a la prevención de r"
     ]
   ],
   "cruza": [
@@ -28455,6 +28815,14 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-3-5",
       "Artículo 3. Clasificación de los depósitos criogénicos."
+    ]
+  ],
+  "criminis": [
+    [
+      "BOE-A-2021-10957",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen general de comunicaciones y consul"
     ]
   ]
 };

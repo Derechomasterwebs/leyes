@@ -11981,6 +11981,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-54",
       "Artículo 54. Liquidación a los concesionarios de servic"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title5",
+      "art-12",
+      "Artículo 12. Obligaciones y responsabilidades."
     ]
   ],
   "vayan": [
@@ -13689,6 +13695,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-11",
       "Artículo 11. Criterios de evaluación de las solicitudes"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title5",
+      "art-12",
+      "Artículo 12. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-17",
+      "Artículo 17. Acreditación en el certificado fitosanitar"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "validada": [
@@ -13907,6 +13931,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "valorada": [
@@ -14287,6 +14317,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Gestión del AMP y de la ZEC de El Cachucho."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-39",
+      "Artículo 39. Comunicación de una violación de la seguri"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-7",
+      "Artículo 7. Centros de trabajo."
     ]
   ],
   "validaciones": [
@@ -21007,6 +21049,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-32",
       "Artículo 32. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title6",
+      "articulo-duodecimo-modificacion-de-ley-45-1999-de-29-de-novi",
+      "Artículo duodécimo. Modificación de Ley 45/1999, de 29 "
     ]
   ],
   "vacantes": [
@@ -22409,6 +22457,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-19",
       "Artículo 19. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-26",
+      "Artículo 26. Derechos de la persona investigada."
     ]
   ],
   "valoraciones": [
@@ -24635,6 +24689,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-44",
       "Artículo 44. Publicación de las resoluciones sancionado"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "valorando": [
@@ -26791,6 +26851,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-21",
       "Artículo 21. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas p"
     ]
   ],
   "valorado": [
@@ -27835,6 +27901,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-13",
       "Artículo 13. Intensidad máxima y cuantía de la subvenci"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-16",
+      "Artículo 16. Solicitud del certificado fitosanitario."
     ]
   ],
   "valorativas": [
@@ -29285,6 +29357,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-12-5",
       "Artículo 12. Normas UNE para la aplicación de la ITC."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "variantes": [
@@ -31047,6 +31131,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones relativas a la prevención de r"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title3",
+      "art-7",
+      "Artículo 7. Instalaciones y operaciones de tratamiento."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title4",
+      "art-8",
+      "Artículo 8. Objetivos de preparación para la reutilizac"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title5",
+      "art-9",
+      "Artículo 9. Obligaciones en el ámbito de la responsabil"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title6",
+      "art-11",
+      "Artículo 11. Obligaciones de información."
     ]
   ],
   "vaciados": [
@@ -32683,6 +32803,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas en materia de medicamentos."
     ]
   ],
   "valorarlo": [
@@ -34473,6 +34599,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-130",
       "Artículo 130. Forma de la solicitud."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "variedades": [
@@ -35871,6 +36003,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title20",
       "art-458",
       "Artículo 458."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "valorarlos": [
@@ -36303,6 +36441,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-27",
       "Artículo 27. Eliminación de residuos."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones relativas a la prevención de r"
     ]
   ],
   "vainilla": [
@@ -36855,6 +36999,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-11-5",
       "Artículo 11. Inspección periódica de los centros de rec"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title5",
+      "art-22",
+      "Artículo 22. Prevención de la contaminación por las agu"
     ]
   ],
   "valorizable": [
@@ -36947,6 +37097,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-18",
       "Artículo 18. Planes empresariales de prevención y ecodi"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title3",
+      "art-7",
+      "Artículo 7. Instalaciones y operaciones de tratamiento."
     ]
   ],
   "valoricen": [
@@ -37923,6 +38079,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-72",
       "Artículo 72. Vacaciones."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "vacunas": [
@@ -38191,6 +38353,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-14",
       "Artículo 14. Evaluación."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "valide": [
@@ -38839,6 +39007,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title5",
+      "art-27",
+      "Artículo 27. Protección de datos de carácter personal."
     ]
   ],
   "varsovia": [
@@ -40129,6 +40303,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-16",
       "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
     ]
   ],
   "valuta": [
@@ -42303,6 +42483,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-20",
       "Artículo 20. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "vater": [

@@ -19791,6 +19791,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Estrategia Nacional sobre Adicciones."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "electronicas": [
@@ -24843,6 +24849,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Zonas vulnerables."
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title2",
+      "art-5",
+      "Artículo 5. Punto de contacto único."
     ]
   ],
   "elegir": [
@@ -26469,6 +26481,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-34",
+      "Artículo 34. Convocatoria electoral."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-10",
+      "Artículo 10. Académicos Extranjeros."
     ]
   ],
   "electorales": [
@@ -27667,6 +27691,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-25",
       "Artículo 25. Aprobación de la lista de abogados fiscale"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "electoral": [
@@ -32259,6 +32289,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Personal retirado."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-79",
+      "Artículo 79. Elección del Decano y los demás miembros d"
     ]
   ],
   "electronicamente": [
@@ -33415,6 +33451,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-12",
       "Artículo 12. Órganos arbitrales unipersonales."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "eluda": [
@@ -34535,6 +34577,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-30",
       "Artículo 30. Normas particulares para la subasta al alz"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-11",
+      "Artículo 11. Carácter, composición y competencias."
     ]
   ],
   "elegira": [
@@ -37221,6 +37269,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-14",
       "Artículo 14. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales y responsabilidades "
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-14",
+      "Artículo 14. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-35",
+      "Artículo 35. Candidaturas."
     ]
   ],
   "elevaran": [
@@ -38921,6 +38993,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-16",
       "Artículo 16. Procedimiento para el establecimiento del "
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title3",
+      "art-22",
+      "Artículo 22. Derecho de acceso del interesado a sus dat"
     ]
   ],
   "electivos": [
@@ -39247,6 +39325,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-76",
       "Artículo 76. Desplazamientos de los vocales del Consejo"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-99",
+      "Artículo 99. Composición del Pleno. Mandato."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-100",
+      "Artículo 100. Elección de sus miembros."
     ]
   ],
   "elaborarlo": [
@@ -41415,6 +41505,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "elevarse": [
@@ -42393,6 +42489,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios generales del servicio de recarg"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-110",
+      "Artículo 110. Comisiones de Trabajo."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-26",
+      "Artículo 26. De las funciones de la Junta Directiva."
     ]
   ],
   "elevando": [
@@ -42557,6 +42665,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-35",
       "Artículo 35. Evaluación de las actitudes y valores del "
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-84",
+      "Artículo 84. Reglas especiales en caso de detención."
     ]
   ],
   "electas": [
@@ -42807,6 +42921,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-6",
       "Artículo 6. Secretario o Secretaria y Secretario o Secr"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-108",
+      "Artículo 108. Designación de los Vicepresidentes, Presi"
     ]
   ],
   "eliminatorias": [
@@ -45699,6 +45825,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-3",
+      "Artículo 3. Marco básico de los requisitos de elegibili"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación del Fondo de recapitalización de "
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-7",
+      "Artículo 7. Elegibilidad."
     ]
   ],
   "elusion": [
@@ -46141,6 +46297,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title18",
       "art-88",
       "Artículo 88. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "eliminarse": [
@@ -46711,6 +46873,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-17",
       "Artículo 17. Competencias."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title12",
+      "art-116",
+      "Artículo 116. Recursos ante el Consejo General de la Ab"
     ]
   ],
   "elevarla": [
@@ -47009,6 +47177,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-21",
       "Artículo 21. Obligaciones generales de los sistemas de "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "eliminado": [
@@ -47457,6 +47631,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-74",
       "Artículo 74. Infracciones consideradas leves."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title8",
+      "art-60",
+      "Artículo 60. Infracciones leves."
     ]
   ],
   "eliminatorio": [
@@ -49381,6 +49561,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-84-2015-de-13",
       "Artículo tercero. Modificación del Real Decreto 84/2015"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "eligio": [
@@ -49441,6 +49627,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-40",
       "Artículo 40. Uso prudente de medicamentos."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "eludirlo": [
@@ -50003,6 +50195,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-133",
       "Artículo 133."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "elevase": [

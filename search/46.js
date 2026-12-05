@@ -340,5 +340,19 @@ window.BOE_SEARCH_SHARDS["46"] = {
       "art-37",
       "Artículo 37. Concesión de créditos extraordinarios en e"
     ]
+  ],
+  "460a": [
+    [
+      "BOE-A-2021-12614",
+      "title1",
+      "art-8",
+      "Artículo 8. Cuantía y financiación."
+    ],
+    [
+      "BOE-A-2021-6391",
+      "title1",
+      "art-8",
+      "Artículo 8. Cuantía y financiación."
+    ]
   ]
 };

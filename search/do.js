@@ -1109,6 +1109,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-6",
       "Artículo 6. Habilitaciones de tipo y habilitación de in"
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title3",
+      "art-7",
+      "Artículo 7. Conocimientos necesarios."
     ]
   ],
   "dominio": [
@@ -7907,6 +7913,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-21",
       "Artículo 21. Trámites previos."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
     ]
   ],
   "donaciones": [
@@ -9561,6 +9573,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-3",
       "Artículo 3. Recursos económicos."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "dolo": [
@@ -10337,6 +10361,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-61-ter",
       "Artículo 61 ter. Infracciones."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title10",
+      "art-39",
+      "Artículo 39. Extinción de la autorización o revocación "
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-octavo-modificacion-del-codigo-de-comercio",
+      "Artículo octavo. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-41",
+      "Artículo 41. Posición del delegado de protección de dat"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación del Fondo de recapitalización de "
     ]
   ],
   "documento": [
@@ -13369,6 +13423,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Comisión de Seguimiento de las compensacion"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación del Fondo de recapitalización de "
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title5",
+      "art-21",
+      "Artículo 21. Planificación de la actividad."
     ]
   ],
   "dotaran": [
@@ -13659,6 +13725,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-26",
       "Artículo 26. Control, seguimiento y evaluación de la ca"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "doctorado": [
@@ -15021,6 +15093,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de selección."
+    ],
+    [
+      "BOE-A-2021-6391",
+      "title1",
+      "art-8",
+      "Artículo 8. Cuantía y financiación."
     ]
   ],
   "doctora": [
@@ -15203,6 +15281,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de selección."
+    ],
+    [
+      "BOE-A-2021-6391",
+      "title1",
+      "art-8",
+      "Artículo 8. Cuantía y financiación."
     ]
   ],
   "docente": [
@@ -18231,6 +18315,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
       "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "documental": [
@@ -19939,6 +20029,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-27",
       "Artículo 27. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-41-2003-de-18-de-novi",
+      "Artículo quinto. Modificación de la Ley 41/2003, de 18 "
     ]
   ],
   "documentara": [
@@ -20277,6 +20373,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-39",
       "Artículo 39. Tramitación del cese."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-105",
+      "Artículo 105. Constancia documental."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title3",
+      "art-24",
+      "Artículo 24. Restricciones a los derechos de informació"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-38",
+      "Artículo 38. Notificación a la autoridad de protección "
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-41",
+      "Artículo 41. Posición del delegado de protección de dat"
     ]
   ],
   "domingos": [
@@ -20781,6 +20901,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-103",
       "Artículo 103. Permiso por fallecimiento, accidente o en"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-7",
+      "Artículo 7. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-6",
+      "Artículo 6. Campañas institucionales para prevenir la v"
     ]
   ],
   "dotados": [
@@ -21509,6 +21641,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-10",
       "Artículo 10. Financiación y costes indirectos imputable"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "dotadas": [
@@ -21871,6 +22009,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-11233",
+      "title1",
+      "art-2",
+      "Artículo 2. Procesos de estabilización de empleo tempor"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-10",
+      "Artículo 10. Luces, marcas y señales acústicas."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title5",
+      "art-22",
+      "Artículo 22. Prevención de la contaminación por las agu"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación."
     ]
   ],
   "dota": [
@@ -23097,6 +23259,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "doctrina": [
@@ -23537,6 +23705,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-30",
       "Artículo 30. Enseñanza de formación."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title6",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 29/1998, de 13 de j"
     ]
   ],
   "documentales": [
@@ -24397,6 +24571,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-19",
       "Artículo 19. Obligaciones de los titulares de las explo"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales y responsabilidades "
     ]
   ],
   "doblaje": [
@@ -25153,6 +25333,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-23",
       "Artículo 23. Activos de cobertura admisibles para las c"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "domiciliado": [
@@ -25623,6 +25809,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-38",
       "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2021-6305",
+      "title1",
+      "articulo-unico-concesion-por-las-delegaciones-de-economia-y-",
+      "Artículo único. Concesión por las Delegaciones de Econo"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "domiciliados": [
@@ -25991,6 +26195,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-31",
       "Artículo 31. Línea directa de ayuda a personas físicas "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title3",
+      "art-7",
+      "Artículo 7. Conocimientos necesarios."
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title3",
+      "art-9",
+      "Artículo 9. Procedimiento de reconocimiento de los cono"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-24",
+      "Artículo 24. Composición."
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "dolencia": [
@@ -26145,6 +26385,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de un suplemento de crédito en el"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-7",
+      "Artículo 7. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-2",
+      "Artículo 2. Normal funcionamiento de los servicios de i"
     ]
   ],
   "domiciliada": [
@@ -27627,6 +27885,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-11",
       "Artículo 11. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "dominadas": [
@@ -28791,6 +29055,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9. Registro de servicios de recepción de desec"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title5",
+      "art-45",
+      "Artículo 45. Transferencias mediante garantías apropiad"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title5",
+      "art-46",
+      "Artículo 46. Excepciones para situaciones específicas."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title5",
+      "art-47",
+      "Artículo 47. Transferencias directas de datos personale"
     ]
   ],
   "dotar": [
@@ -29513,6 +29795,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-10",
       "Artículo 10. Financiación y costes indirectos imputable"
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-3-2013-de-4-de-junio",
+      "Artículo segundo. Modificación de la Ley 3/2013, de 4 d"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title5",
+      "art-12",
+      "Artículo 12. Flexibilización temporal del uso del Fondo"
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas relativas al personal que presta se"
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title2",
+      "art-9",
+      "Artículo 9. Financiación y costes indirectos imputables"
     ]
   ],
   "documentado": [
@@ -30515,6 +30833,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-10",
       "Artículo 10. Facultad de repetición."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title9",
+      "art-47",
+      "Artículo 47. Faltas disciplinarias muy graves."
     ]
   ],
   "dotandola": [
@@ -30967,6 +31291,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-31",
       "Artículo 31. Recursos económicos."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-85",
+      "Artículo 85. Recursos económicos de los Colegios de la "
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-98",
+      "Artículo 98. Recursos económicos del Consejo General de"
     ]
   ],
   "documenten": [
@@ -32631,6 +32967,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisión permanente."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "domicilios": [
@@ -33041,6 +33383,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-23",
       "Artículo 23. Composición y régimen electoral."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
     ]
   ],
   "doctrinal": [
@@ -33725,6 +34073,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title5",
+      "art-22",
+      "Artículo 22. Prevención de la contaminación por las agu"
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title2",
+      "art-9",
+      "Artículo 9. Financiación y costes indirectos imputables"
     ]
   ],
   "dora": [
@@ -34853,6 +35213,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-7",
       "Artículo 7. Elegibilidad."
+    ],
+    [
+      "BOE-A-2021-6391",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "doctoras": [
@@ -35007,6 +35373,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-28",
       "Artículo 28. Requisitos generales."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-124",
+      "Artículo 124. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-125",
+      "Artículo 125. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title9",
+      "art-47",
+      "Artículo 47. Faltas disciplinarias muy graves."
     ]
   ],
   "domesticos": [
@@ -35903,6 +36287,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-4",
+      "Artículo 4. Garantía de suministro de agua y energía a "
     ]
   ],
   "domino": [
@@ -36469,6 +36859,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-30",
       "Artículo 30. Presupuestos y cuentas."
+    ],
+    [
+      "BOE-A-2021-6305",
+      "title1",
+      "articulo-unico-concesion-por-las-delegaciones-de-economia-y-",
+      "Artículo único. Concesión por las Delegaciones de Econo"
     ]
   ],
   "dolencias": [
@@ -39345,6 +39741,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-111",
       "Artículo 111. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2021-8749",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Real Decreto 870/2007, de "
     ]
   ],
   "donadas": [
@@ -40123,6 +40525,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-19",
       "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-8",
+      "Artículo 8. Académicos Numerarios."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-11",
+      "Artículo 11. Académicos Supernumerarios."
     ]
   ],
   "documentaciones": [
@@ -40393,6 +40807,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-28",
       "Artículo 28. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-5",
+      "Artículo 5. Derecho a percepción del bono social por pa"
     ]
   ],
   "dotan": [
@@ -42297,6 +42717,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-17",
       "Artículo 17. Recepción de informaciones."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title8",
+      "art-60",
+      "Artículo 60. Infracciones leves."
     ]
   ],
   "domados": [
@@ -42493,6 +42919,20 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-19",
       "Artículo 19. Evaluación ambiental."
+    ]
+  ],
+  "donana": [
+    [
+      "BOE-A-2021-11237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-11237",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del límite de altura de sobrev"
     ]
   ]
 };

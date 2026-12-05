@@ -4915,6 +4915,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración de servicio esencial."
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-2",
+      "Artículo 2. Normal funcionamiento de los servicios de i"
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios de acogida a víctimas de violenci"
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title4",
+      "art-22",
+      "Artículo 22. Complementos económicos para las pensiones"
     ]
   ],
   "hijos": [
@@ -6925,6 +6967,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-32",
       "Artículo 32. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "historica": [
@@ -7281,6 +7335,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. El Patronato."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "historicos": [
@@ -8425,6 +8491,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-26",
       "Artículo 26. Cancelación de la matrícula de oficio."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "hidraulicos": [
@@ -8865,6 +8937,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-13",
       "Artículo 13. De la Comisión Permanente de Sequía de la "
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
     ]
   ],
   "hierbas": [
@@ -10823,6 +10901,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-16",
       "Artículo 16. Competencia y registro de tratamientos méd"
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "hidraulica": [
@@ -12899,6 +12983,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-12",
       "Artículo 12. Medidas administrativas excepcionales."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
     ]
   ],
   "hidraulico": [
@@ -15907,6 +15997,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-59",
       "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-11",
+      "Artículo 11. Sujeción al Código de Buenas Prácticas por"
     ]
   ],
   "hidrologicos": [
@@ -16473,6 +16569,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-9",
       "Artículo 9. Programas de muestreo y seguimiento de la c"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
     ]
   ],
   "hicieron": [
@@ -18273,6 +18375,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-59",
       "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "hipotesis": [
@@ -18809,6 +18917,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-6305",
+      "title1",
+      "articulo-unico-concesion-por-las-delegaciones-de-economia-y-",
+      "Artículo único. Concesión por las Delegaciones de Econo"
     ]
   ],
   "hipotecados": [
@@ -19243,6 +19369,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-23",
       "Artículo 23. Activos de cobertura admisibles para las c"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-hipotecaria-aprobada",
+      "Artículo tercero. Modificación de la Ley Hipotecaria, a"
     ]
   ],
   "historial": [
@@ -19905,6 +20037,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-29",
       "Artículo 29. Informe personal por traslado."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title6",
+      "art-54",
+      "Artículo 54. Participación en procedimientos de contrat"
     ]
   ],
   "hipotecar": [
@@ -21411,6 +21549,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-32",
       "Artículo 32. Asignación de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
     ]
   ],
   "hicieren": [
@@ -21629,6 +21773,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-33",
       "Artículo 33. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "hicieran": [
@@ -21901,6 +22051,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-15",
       "Artículo 15. Presentación y subsanación de las solicitu"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "hitos": [
@@ -22473,6 +22629,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-10",
       "Artículo 10. Financiación y costes indirectos imputable"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-7",
+      "Artículo 7. Cumplimiento de hitos y objetivos y otras o"
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-9",
+      "Artículo 9. Concesión de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-12",
+      "Artículo 12. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2021-8270",
+      "title1",
+      "art-14",
+      "Artículo 14. Reintegro e incumplimiento de objetivos e "
     ]
   ],
   "hidroelectricos": [
@@ -22751,6 +22937,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-12",
       "Artículo 12. Medidas administrativas excepcionales."
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
     ]
   ],
   "hiciese": [
@@ -23059,6 +23251,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-7",
       "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento."
     ]
   ],
   "hipocarbonicos": [
@@ -26449,6 +26659,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-133",
       "Artículo 133. Inicio de la tramitación para aprovechami"
+    ],
+    [
+      "BOE-A-2021-5867",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones del titular de una presa vincu"
     ]
   ],
   "hidroelectrica": [
@@ -27681,6 +27897,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-octavo-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo octavo. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title3",
+      "art-7",
+      "Artículo 7. Instalaciones y operaciones de tratamiento."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación del Fondo de recapitalización de "
     ]
   ],
   "hibridaciones": [
@@ -32041,6 +32275,46 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-2-4",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "hidroplaneadores": [
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "hidrocarburado": [
+    [
+      "BOE-A-2021-8268",
+      "title4",
+      "art-14",
+      "Artículo 14. Clasificación de combustibles."
+    ]
+  ],
+  "hidroalcoholicos": [
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-7",
+      "Artículo 7. Centros de trabajo."
+    ]
+  ],
+  "hidroalcoholicas": [
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas en materia de biocidas."
+    ]
+  ],
+  "hidrotermia": [
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ]
 };

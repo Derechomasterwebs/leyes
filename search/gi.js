@@ -545,6 +545,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-4",
       "Artículo 4. Presunciones de hechos imponibles."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "giros": [
@@ -1387,6 +1393,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title5",
+      "art-27",
+      "Artículo 27. Protección de datos de carácter personal."
     ]
   ],
   "ginecologicas": [

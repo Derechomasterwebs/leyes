@@ -9493,6 +9493,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title14",
       "art-76",
       "Artículo 76. Aplicación del principio del «país de orig"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title3",
+      "art-22",
+      "Artículo 22. Derecho de acceso del interesado a sus dat"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "ofertados": [
@@ -9867,6 +9879,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-5",
       "Artículo 5. Flexibilización de la oferta formativa de t"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "oficina": [
@@ -11443,6 +11461,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title14",
       "art-76",
       "Artículo 76. Aplicación del principio del «país de orig"
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito objetivo de los conocimientos y apti"
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de los conocimientos y apti"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "ofertan": [
@@ -13117,6 +13153,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-3",
       "Artículo 3. Implantación del servicio europeo de telepe"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de los conocimientos y apti"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "ofensas": [
@@ -13173,6 +13227,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title9",
+      "art-49",
+      "Artículo 49. Faltas disciplinarias leves."
     ]
   ],
   "ofrezca": [
@@ -14539,6 +14599,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-165",
       "Artículo 165."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
     ]
   ],
   "ofrecen": [
@@ -15105,6 +15171,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-8",
       "Artículo 8. Reglas comunes para los activos de cobertur"
+    ],
+    [
+      "BOE-A-2021-6309",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito objetivo de los conocimientos y apti"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title2",
+      "art-2",
+      "Artículo 2. Composición del Colegio."
     ]
   ],
   "oferentes": [
@@ -15577,6 +15655,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-23",
       "Artículo 23. Información y formación."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-91",
+      "Artículo 91. Página web y ventanilla única."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title2",
+      "art-4",
+      "Artículo 4. Pérdida de la condición de colegiado y cole"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title3",
+      "art-7",
+      "Artículo 7. Ventanilla Única."
     ]
   ],
   "ofertado": [
@@ -16199,6 +16301,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-71",
+      "Artículo 71. Página web y ventanilla única."
     ]
   ],
   "ofreciera": [
@@ -16745,6 +16853,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-69",
       "Artículo 69. Resolución del concurso."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-20",
+      "Artículo 20. Otorgamiento de licencias previas de funci"
     ]
   ],
   "oficinales": [
@@ -17533,6 +17653,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-28",
       "Artículo 28. Nombramiento y adjudicación de destino."
+    ],
+    [
+      "BOE-A-2021-11233",
+      "title1",
+      "art-2",
+      "Artículo 2. Procesos de estabilización de empleo tempor"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "oficios": [
@@ -18171,6 +18303,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-11",
       "Artículo 11. Régimen común de las autorizaciones."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "ofreciese": [
@@ -18459,6 +18597,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-11",
       "Artículo 11. Reducción del precio de los títulos multiv"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-quinto-modificacion-de-la-ley-41-2003-de-18-de-novi",
+      "Artículo quinto. Modificación de la Ley 41/2003, de 18 "
     ]
   ],
   "ofrecerla": [
@@ -18501,6 +18645,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Respeto a la autonomía de las personas con "
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title4",
+      "art-12",
+      "Artículo 12. Funciones de las Cámaras."
     ]
   ],
   "ofrecerseles": [
@@ -19269,6 +19419,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-40",
       "Artículo 40. De las faltas."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-125",
+      "Artículo 125. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-126",
+      "Artículo 126. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title9",
+      "art-47",
+      "Artículo 47. Faltas disciplinarias muy graves."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title9",
+      "art-48",
+      "Artículo 48. Faltas disciplinarias graves."
     ]
   ],
   "oftalmologo": [
@@ -19291,6 +19465,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title33",
       "art-525",
       "Artículo 525."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-126",
+      "Artículo 126. Infracciones leves."
     ]
   ],
   "ofensivos": [
@@ -19317,6 +19497,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title14",
       "art-172-quater",
       "Artículo 172 quater."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-63",
+      "Artículo 63. Relaciones con otros colegiados y colegiad"
     ]
   ],
   "ofreciesen": [
@@ -19569,6 +19755,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-60",
       "Artículo 60. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-36",
+      "Artículo 36. Personación de la acusación particular."
     ]
   ],
   "ofensores": [

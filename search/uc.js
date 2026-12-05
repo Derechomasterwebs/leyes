@@ -649,6 +649,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title1",
       "art-1",
       "Artículo 1. Especialidades en la práctica de la nota ma"
+    ],
+    [
+      "BOE-A-2021-6305",
+      "title1",
+      "articulo-unico-concesion-por-las-delegaciones-de-economia-y-",
+      "Artículo único. Concesión por las Delegaciones de Econo"
     ]
   ],
   "ucranianas": [

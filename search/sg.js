@@ -603,6 +603,12 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "title5",
       "art-102",
       "Artículo 102. Medidas de intervención y sustitución."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "sgico": [

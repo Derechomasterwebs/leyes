@@ -741,6 +741,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Financiación y costes indirectos imputable"
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "homologaciones": [
@@ -2553,6 +2565,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-61",
       "Artículo 61. Sanciones."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-17",
+      "Artículo 17. Acreditación en el certificado fitosanitar"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-20",
+      "Artículo 20. Publicidad."
     ]
   ],
   "hospital": [
@@ -5351,6 +5375,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-9",
       "Artículo 9. Supuestos de subsanación."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title7",
+      "art-25",
+      "Artículo 25. Actuaciones en las campañas específicas de"
     ]
   ],
   "homogeneo": [
@@ -6237,6 +6267,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-51",
       "Artículo 51. Evaluación y gestión del riesgo de las zon"
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-3",
+      "Artículo 3. Control de la homogeneidad y de la contamin"
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-10",
+      "Artículo 10. Controles y otras actividades de las autor"
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title5",
+      "art-24",
+      "Artículo 24. Detección y notificación."
     ]
   ],
   "hombre": [
@@ -7249,6 +7309,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-59",
       "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title5",
+      "art-22",
+      "Artículo 22. Prevención de la contaminación por las agu"
     ]
   ],
   "homologara": [
@@ -10835,6 +10901,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-14-2",
       "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2021-5771",
+      "title1",
+      "art-1",
+      "Artículo 1. Mantenimiento de actividad y del empleo en "
     ]
   ],
   "honor": [
@@ -11533,6 +11605,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-22",
       "Artículo 22. Espíritu de Cuerpo y compañerismo."
+    ],
+    [
+      "BOE-A-2021-11472",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones formales del acuerdo de trabaj"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-15",
+      "Artículo 15. Sistemas de grabación de imágenes y sonido"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title2",
+      "art-2",
+      "Artículo 2. Composición del Colegio."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title9",
+      "art-48",
+      "Artículo 48. Faltas disciplinarias graves."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title9",
+      "art-49",
+      "Artículo 49. Faltas disciplinarias leves."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-12",
+      "Artículo 12. Académicos de Honor."
     ]
   ],
   "horario": [
@@ -13265,6 +13373,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones de realización de los controle"
+    ],
+    [
+      "BOE-A-2021-11472",
+      "title3",
+      "art-14",
+      "Artículo 14. Derecho al registro horario adecuado."
     ]
   ],
   "hospitalizacion": [
@@ -14219,6 +14333,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-30",
       "Artículo 30. Disposiciones específicas para los Servici"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title5",
+      "art-13",
+      "Artículo 13. Compatibilidad de la pensión de jubilación"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title6",
+      "art-29",
+      "Artículo 29. Planes de contingencia ante COVID-19."
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-5",
+      "Artículo 5. Compatibilidad de la pensión de jubilación "
     ]
   ],
   "hospitalizado": [
@@ -14571,6 +14703,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-22",
       "Artículo 22. Comisión de coordinación."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "homogenea": [
@@ -15089,6 +15227,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-20",
       "Artículo 20. Controles sobre el terreno y mecanismos de"
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "homogeneizar": [
@@ -15363,6 +15507,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-12",
+      "Artículo 12. Hoteles y alojamientos turísticos."
     ]
   ],
   "hostales": [
@@ -15781,6 +15931,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-18",
       "Artículo 18. Empleo de recipientes reutilizables aptos "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-13",
+      "Artículo 13. Actividades de hostelería y restauración."
     ]
   ],
   "homofobia": [
@@ -16151,6 +16313,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-9-bis",
       "Artículo 9 bis. Dirección General de Cuentas Nacionales"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "honorabilidad": [
@@ -16945,6 +17113,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-31",
       "Artículo 31. Designación y cese."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title2",
+      "art-1",
+      "Artículo 1. La Abogacía y sus principios rectores."
     ]
   ],
   "hospitalario": [
@@ -18127,6 +18313,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-4",
       "Artículo 4. Partes de entrada en establecimientos de ho"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-27",
+      "Artículo 27. Encargo profesional."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title5",
+      "art-42",
+      "Artículo 42. Ejercicio colectivo en forma no societaria"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title5",
+      "art-45",
+      "Artículo 45. Asientos registrales."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-62",
+      "Artículo 62. Relaciones con los clientes y las clientas"
     ]
   ],
   "hospitales": [
@@ -19595,6 +19811,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-11",
       "Artículo 11. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title2",
+      "art-2",
+      "Artículo 2. Suspensión de obligaciones y prórrogas."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title2",
+      "art-3",
+      "Artículo 3. Posibilidad de celebrar reuniones."
     ]
   ],
   "honorarios": [
@@ -20589,6 +20817,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title2",
+      "art-6",
+      "Artículo 6. Balsas salvavidas."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-10",
+      "Artículo 10. Luces, marcas y señales acústicas."
     ]
   ],
   "homologada": [
@@ -20753,6 +20993,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-17",
       "Artículo 17. Principios generales para la valoración de"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title5",
+      "art-22",
+      "Artículo 22. Prevención de la contaminación por las agu"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title10",
+      "art-65",
+      "Artículo 65. Formación especializada."
     ]
   ],
   "hotelera": [
@@ -21745,6 +21997,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Financiación y costes indirectos imputable"
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title2",
+      "art-9",
+      "Artículo 9. Financiación y costes indirectos imputables"
     ]
   ],
   "homologables": [
@@ -22199,6 +22457,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title10",
       "art-138",
       "Artículo 138. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title2",
+      "art-3",
+      "Artículo 3. Tratamiento y honores."
     ]
   ],
   "horarias": [
@@ -22495,6 +22759,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-7",
+      "Artículo 7. Centros de trabajo."
     ]
   ],
   "honorifica": [
@@ -22569,6 +22839,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-181",
       "Artículo 181. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title2",
+      "art-3",
+      "Artículo 3. Tratamiento y honores."
     ]
   ],
   "honradez": [
@@ -23257,6 +23533,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-11",
       "Artículo 11. Sistema de controles."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title7",
+      "art-23",
+      "Artículo 23. De las campañas específicas de exportación"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title9",
+      "art-47",
+      "Artículo 47. Faltas disciplinarias muy graves."
     ]
   ],
   "homologuen": [
@@ -23723,6 +24011,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-10",
       "Artículo 10. Acuerdo complementario de destino a un paí"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title6",
+      "art-29",
+      "Artículo 29. Planes de contingencia ante COVID-19."
     ]
   ],
   "hospederia": [
@@ -24343,6 +24637,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-78",
       "Artículo 78. Homologaciones en el ámbito de la enseñanz"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-90",
+      "Artículo 90. Funciones."
     ]
   ],
   "homologarse": [
@@ -24689,6 +24989,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-23",
       "Artículo 23. Clases de recompensas, prohibición específ"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title2",
+      "art-3",
+      "Artículo 3. Tratamiento y honores."
     ]
   ],
   "honorifico": [
@@ -25051,6 +25357,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title15",
       "art-173",
       "Artículo 173."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "hormonal": [
@@ -25943,6 +26255,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "hongos": [
@@ -26301,6 +26619,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8. Consideración del domicilio en supuestos es"
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
     ]
   ],
   "hormigonado": [
@@ -26373,6 +26697,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title8",
+      "art-26",
+      "Artículo 26. Tipos de instalaciones."
     ]
   ],
   "hostias": [
@@ -26455,6 +26785,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-3",
       "Artículo 3. Normas de ética."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title2",
+      "art-2",
+      "Artículo 2. Composición del Colegio."
     ]
   ],
   "hortofruticolas": [
@@ -26709,6 +27045,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Solicitud de inscripción como residente."
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos del reconocimiento oficial."
     ]
   ],
   "homotetica": [

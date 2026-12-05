@@ -23,6 +23,12 @@ window.BOE_SEARCH_SHARDS["20"] = {
       "title2",
       "art-48-bis",
       "Artículo 48 bis. Incumplimiento del requisito combinado"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "2023m": [

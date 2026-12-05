@@ -1719,6 +1719,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-17",
       "Artículo 17. Órgano colegiado."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title3",
+      "art-7",
+      "Artículo 7. Instalaciones y operaciones de tratamiento."
     ]
   ],
   "jerarquica": [
@@ -3123,6 +3135,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-13",
       "Artículo 13. Plan anual de sustituciones y desempeño de"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "jefatura": [
@@ -5755,6 +5773,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-30",
       "Artículo 30. Enseñanza de formación."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title3",
+      "art-6",
+      "Artículo 6. Documentación de la entrega."
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos del reconocimiento oficial."
     ]
   ],
   "jerez": [

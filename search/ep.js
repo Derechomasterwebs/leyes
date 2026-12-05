@@ -435,6 +435,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-9",
       "Artículo 9. Programas de muestreo y seguimiento de la c"
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "epidemiologica": [
@@ -749,6 +755,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title5",
+      "art-22",
+      "Artículo 22. Declaración obligatoria de COVID-19."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title5",
+      "art-23",
+      "Artículo 23. Obligación de información."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title6",
+      "art-28",
+      "Artículo 28. Recursos humanos."
     ]
   ],
   "epigrafes": [
@@ -1369,6 +1393,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-8",
       "Artículo 8. Solicitantes de los préstamos."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-3",
+      "Artículo 3. Marco básico de los requisitos de elegibili"
     ]
   ],
   "epigrafe": [
@@ -2473,6 +2509,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-7",
       "Artículo 7. Autovacunas de uso veterinario."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title5",
+      "art-24",
+      "Artículo 24. Detección y notificación."
     ]
   ],
   "epidemiologicos": [
@@ -3069,6 +3111,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title5",
+      "art-25",
+      "Artículo 25. Comunicación de datos de pruebas diagnósti"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title5",
+      "art-27",
+      "Artículo 27. Protección de datos de carácter personal."
     ]
   ],
   "epresa": [
@@ -4013,6 +4067,14 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-18",
       "Artículo 18. Coordinación con otras administraciones."
+    ]
+  ],
+  "epidemica": [
+    [
+      "BOE-A-2021-4908",
+      "title6",
+      "art-29",
+      "Artículo 29. Planes de contingencia ante COVID-19."
     ]
   ]
 };

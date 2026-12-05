@@ -1321,6 +1321,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2021-12614",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title5",
+      "art-13",
+      "Artículo 13. Compatibilidad de la pensión de jubilación"
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "breve": [
@@ -3125,6 +3149,36 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-17",
+      "Artículo 17. Dispositivos móviles."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-18",
+      "Artículo 18. Tratamiento y conservación de las imágenes"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title8",
+      "art-60",
+      "Artículo 60. Sustitución del profesional de la Abogacía"
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title4",
+      "art-13",
+      "Artículo 13. Actuaciones ante incidentes con carácter p"
     ]
   ],
   "brigada": [
@@ -4445,6 +4499,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title14",
       "art-129-bis",
       "Artículo 129 bis. Derechos de las editoriales de public"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title6",
+      "articulo-duodecimo-modificacion-de-ley-45-1999-de-29-de-novi",
+      "Artículo duodécimo. Modificación de Ley 45/1999, de 29 "
     ]
   ],
   "brillo": [
@@ -4595,6 +4655,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-34",
       "Artículo 34. Obligación de declarar."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "brindar": [
@@ -5001,6 +5067,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-25",
       "Artículo 25. Requisitos generales."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-del-notariado-de-28-",
+      "Artículo primero. Modificación de la Ley del Notariado,"
     ]
   ],
   "brea": [
@@ -5263,6 +5335,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-15",
       "Artículo 15. Actuaciones ante casos o brotes de legione"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title5",
+      "art-24",
+      "Artículo 24. Detección y notificación."
     ]
   ],
   "bromo": [

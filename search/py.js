@@ -427,6 +427,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para obtener la condición de ben"
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-6",
+      "Artículo 6. Características y cuantía de la subvención."
     ]
   ],
   "pymes": [
@@ -783,6 +795,24 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title3",
       "art-20",
       "Artículo 20. Publicidad."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-8",
+      "Artículo 8. Documentación requerida con la solicitud."
     ]
   ],
   "pygmaeus": [

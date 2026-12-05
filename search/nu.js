@@ -6363,6 +6363,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2021-5867",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligación de solicitar la clasificación de"
     ]
   ],
   "numericos": [
@@ -7985,6 +7991,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-14",
       "Artículo 14. Cuestiones generales."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "nulas": [
@@ -8377,6 +8389,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-64",
       "Artículo 64. Nulidad de los contratos y negocios jurídi"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-68",
+      "Artículo 68. Alzamiento del secreto."
     ]
   ],
   "nulos": [
@@ -9105,6 +9123,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-22",
       "Artículo 22. Participaciones significativas en el capit"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title12",
+      "art-114",
+      "Artículo 114. Actos nulos y anulables."
     ]
   ],
   "numerosa": [
@@ -9455,6 +9479,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-5",
+      "Artículo 5. Prestación extraordinaria de cese de activi"
     ]
   ],
   "nuclear": [
@@ -11687,6 +11717,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-5",
+      "Artículo 5. Prestación extraordinaria de cese de activi"
     ]
   ],
   "nucleo": [
@@ -12681,6 +12717,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "numismatico": [
@@ -13515,6 +13557,48 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2021-1133",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y objeto de la Comisió"
+    ],
+    [
+      "BOE-A-2021-1133",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen de dependencia funcional del organi"
+    ],
+    [
+      "BOE-A-2021-1133",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Comisión de Coordinación."
+    ],
+    [
+      "BOE-A-2021-1133",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición de la Comisión de Coordinación."
+    ],
+    [
+      "BOE-A-2021-1133",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de funcionamiento y apoyo a la Comi"
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title2",
+      "art-3",
+      "Artículo 3. Autoridades competentes."
     ]
   ],
   "numerador": [
@@ -13861,6 +13945,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido del informe técnico del Servicio"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-115",
+      "Artículo 115. Calificación provisional de las acusacion"
     ]
   ],
   "numericas": [
@@ -14075,6 +14165,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-53",
       "Artículo 53. Competencia, legitimación y postulación."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "nuestro": [
@@ -15751,6 +15847,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones de los titulares de las explo"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-cuarto-modificacion-de-la-ley-41-1999-de-12-de-novi",
+      "Artículo cuarto. Modificación de la Ley 41/1999, de 12 "
     ]
   ],
   "nutren": [
@@ -16079,6 +16181,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-4",
       "Artículo 4. Contenido del Catálogo."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title9",
+      "art-34",
+      "Artículo 34. Registros."
     ]
   ],
   "nuda": [
@@ -16577,6 +16685,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo tercero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "numerales": [
@@ -16663,6 +16783,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "nudos": [
@@ -16971,6 +17097,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-13",
       "Artículo 13. Ordenación de las tramitaciones en nudos s"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title5",
+      "art-23",
+      "Artículo 23. Descarga de aguas sucias."
     ]
   ],
   "numericamente": [
@@ -17113,6 +17245,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-15",
       "Artículo 15. Dirección General del Español en el Mundo."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-51",
+      "Artículo 51. Investigaciones transfronterizas."
     ]
   ],
   "nube": [
@@ -17187,6 +17325,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-66",
       "Artículo 66. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "nutritiva": [
@@ -17627,6 +17783,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-6",
       "Artículo 6. Secretario o Secretaria y Secretario o Secr"
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de los Académicos."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-7",
+      "Artículo 7. Elegibilidad."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-11",
+      "Artículo 11. Académicos Supernumerarios."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-14",
+      "Artículo 14. Previsiones de género y edad."
     ]
   ],
   "numerarse": [
@@ -17725,6 +17905,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-12-2013-de-2-de-agosto",
       "Artículo único. Modificación de la Ley 12/2013, de 2 de"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "numerarios": [
@@ -17799,6 +17985,60 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-20",
       "Artículo 20. Quórum de asistencia."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-6",
+      "Artículo 6. Régimen de los Académicos."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-8",
+      "Artículo 8. Académicos Numerarios."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-9",
+      "Artículo 9. Académicos Correspondientes."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title3",
+      "art-11",
+      "Artículo 11. Académicos Supernumerarios."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title4",
+      "art-15",
+      "Artículo 15. El Pleno."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title4",
+      "art-19",
+      "Artículo 19. Las Juntas de Sección."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title5",
+      "art-20",
+      "Artículo 20. Sesiones."
+    ],
+    [
+      "BOE-A-2020-16258",
+      "title6",
+      "art-23",
+      "Artículo 23. Modificación de los Estatutos."
     ]
   ],
   "numeran": [
@@ -17967,6 +18207,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-35",
       "Artículo 35. Contenido de la receta veterinaria."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-20",
+      "Artículo 20. Expedición de certificados fitosanitarios."
     ]
   ],
   "numerado": [

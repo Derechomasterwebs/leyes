@@ -259,6 +259,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-10",
       "Artículo 10. Inspección ante mortem de aves de corral."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-24",
+      "Artículo 24. Infracciones."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-25",
+      "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "ilicitas": [
@@ -459,6 +483,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-27",
       "Artículo 27. Casilleros concentrados pluridomiciliarios"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "ilegal": [
@@ -1253,6 +1289,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos para obtener la condición de de"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title6",
+      "articulo-duodecimo-modificacion-de-ley-45-1999-de-29-de-novi",
+      "Artículo duodécimo. Modificación de Ley 45/1999, de 29 "
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-87",
+      "Artículo 87. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-90",
+      "Artículo 90. Funciones."
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de de"
     ]
   ],
   "ilegibilidad": [
@@ -1743,6 +1803,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-3",
       "Artículo 3. Punto de Contacto Nacional."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title9",
+      "art-48",
+      "Artículo 48. Faltas disciplinarias graves."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-60",
+      "Artículo 60. De la publicidad."
     ]
   ],
   "ilicito": [
@@ -2285,6 +2369,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios relativos al tratamiento de dato"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title8",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title8",
+      "art-65",
+      "Artículo 65. Carácter subsidiario del procedimiento adm"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-24",
+      "Artículo 24. Entrada y registro en despachos profesiona"
     ]
   ],
   "ilegalidad": [
@@ -2553,6 +2661,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-30",
       "Artículo 30. Validez de los certificados de aeronavegab"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas de navegación y categorías de diseño."
     ]
   ],
   "ilegalidades": [
@@ -2707,6 +2821,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-55",
       "Artículo 55. Medidas provisionales anteriores al proced"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-10",
+      "Artículo 10. Verificación de la calidad de los datos pe"
     ]
   ],
   "ilicitos": [
@@ -2991,6 +3111,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-14",
       "Artículo 14. Límites al derecho de acceso."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-126",
+      "Artículo 126. Efectos del sobreseimiento."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "ilustrisima": [
@@ -4365,6 +4497,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-74",
       "Artículo 74. Personas intersexuales."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title6",
+      "articulo-duodecimo-modificacion-de-ley-45-1999-de-29-de-novi",
+      "Artículo duodécimo. Modificación de Ley 45/1999, de 29 "
     ]
   ],
   "ilegitimamente": [
@@ -4755,6 +4893,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-11",
       "Artículo 11. Funciones y composición del Comité Científ"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title2",
+      "art-3",
+      "Artículo 3. Tratamiento y honores."
     ]
   ],
   "ilustrativa": [
@@ -4929,6 +5073,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-20",
       "Artículo 20. Convocatorias."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title5",
+      "art-42",
+      "Artículo 42. Ejercicio colectivo en forma no societaria"
     ]
   ],
   "iluminadores": [
@@ -5173,6 +5323,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-51",
       "Artículo 51. Oficina de Información y Asistencia a las "
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-15",
+      "Artículo 15. Sistemas de grabación de imágenes y sonido"
     ]
   ],
   "ilegitimidad": [

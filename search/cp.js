@@ -219,6 +219,12 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 14/1994, de 1 de jun"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cpll": [

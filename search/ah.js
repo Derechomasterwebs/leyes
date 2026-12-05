@@ -1371,6 +1371,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-5",
       "Artículo 5. Principio de eficiencia energética primero."
+    ],
+    [
+      "BOE-A-2020-16842",
+      "title1",
+      "articulo-unico-condiciones-especiales-de-aplicacion-del-regi",
+      "Artículo único. Condiciones especiales de aplicación de"
     ]
   ],
   "ahorradores": [

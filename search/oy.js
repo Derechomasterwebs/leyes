@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title13",
       "art-275",
       "Artículo 275."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-82",
+      "Artículo 82. Resolución judicial."
     ]
   ],
   "oyente": [
@@ -263,6 +269,12 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title5",
       "art-37",
       "Artículo 37. Celebración de la audiencia."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-81",
+      "Artículo 81. Comparecencia de las partes."
     ]
   ]
 };

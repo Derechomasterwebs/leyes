@@ -521,6 +521,24 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title2",
       "art-9",
       "Artículo 9. Condiciones financieras de los préstamos."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-6",
+      "Artículo 6. Características y cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-6",
+      "Artículo 6. Características y cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación."
     ]
   ],
   "icom": [
@@ -723,6 +741,18 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos y procedimiento para otorgar el "
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las Cámaras."
     ]
   ],
   "icts": [
@@ -731,6 +761,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title2",
       "art-8",
       "Artículo 8. Consejo de Política Científica, Tecnológica"
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "icac": [

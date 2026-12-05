@@ -1701,6 +1701,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-6",
       "Artículo 6. Gestión de las unidades de conservación gen"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title5",
+      "art-12",
+      "Artículo 12. Obligaciones y responsabilidades."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-3",
+      "Artículo 3. Marco básico de los requisitos de elegibili"
     ]
   ],
   "ubicados": [
@@ -4025,6 +4037,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios generales del servicio de recarg"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-8",
+      "Artículo 8. Centros, servicios y establecimientos sanit"
     ]
   ],
   "ubiquen": [
@@ -4669,6 +4687,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-16",
       "Artículo 16. Registro de explotaciones avícolas."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-6",
+      "Artículo 6. Características y cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-10",
+      "Artículo 10. Servicios sociales."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title7",
+      "art-56",
+      "Artículo 56. Ubicación en las Salas y dependencias judi"
     ]
   ],
   "ubica": [

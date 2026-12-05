@@ -2581,6 +2581,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-50",
       "Artículo 50. Excusa."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "tuviere": [
@@ -4169,6 +4175,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title1",
+      "art-1",
+      "Artículo 1. Control sanitario de los pasajeros internac"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-12",
+      "Artículo 12. Hoteles y alojamientos turísticos."
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios de acogida a víctimas de violenci"
     ]
   ],
   "tuvieran": [
@@ -5665,6 +5689,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-13",
       "Artículo 13. Tutoría y orientación."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title10",
+      "art-63",
+      "Artículo 63. Régimen de participación de los profesiona"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-68",
+      "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-122",
+      "Artículo 122. Sanciones."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-141",
+      "Artículo 141. Régimen aplicable a los profesionales de "
     ]
   ],
   "tutora": [
@@ -9203,6 +9251,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-11-3",
       "Artículo 11. Condiciones de operación."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-7",
+      "Artículo 7. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-19",
+      "Artículo 19. Orden de los debates."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-34",
+      "Artículo 34. Convocatoria electoral."
     ]
   ],
   "tuviese": [
@@ -10027,6 +10093,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-19",
       "Artículo 19. Responsabilidad del deportista y de las de"
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title2",
+      "art-4",
+      "Artículo 4. Aplicación de la revalorización."
     ]
   ],
   "turno": [
@@ -11627,6 +11699,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-105",
       "Artículo 105. Modificación de la Disposición adicional "
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-del-notariado-de-28-",
+      "Artículo primero. Modificación de la Ley del Notariado,"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title2",
+      "art-3",
+      "Artículo 3. Tratamiento y honores."
     ]
   ],
   "tuvo": [
@@ -12169,6 +12265,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-26",
       "Artículo 26. Actualización de las pensiones reconocidas"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title4",
+      "art-22",
+      "Artículo 22. Complementos económicos para las pensiones"
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title4",
+      "art-26",
+      "Artículo 26. Revalorización de las pensiones reconocida"
     ]
   ],
   "tuviesen": [
@@ -12789,6 +12903,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-23",
       "Artículo 23. Garantía de correcta identificación: nombr"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "tutelado": [
@@ -12965,6 +13085,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-51",
       "Artículo 51. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
     ]
   ],
   "tudela": [
@@ -13185,6 +13317,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-12",
       "Artículo 12. Evaluación."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-10",
+      "Artículo 10. Servicios sociales."
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios de acogida a víctimas de violenci"
     ]
   ],
   "turistico": [
@@ -13589,6 +13733,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios de acogida a víctimas de violenci"
     ]
   ],
   "tumultuosos": [
@@ -14465,6 +14615,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-87-ter",
       "Artículo 87 ter."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title6",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 29/1998, de 13 de j"
     ]
   ],
   "turnar": [
@@ -14611,6 +14767,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-40",
       "Artículo 40. Anotaciones registrales."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "tuteladas": [
@@ -16417,6 +16579,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterio y directrices sobre la orientació"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title10",
+      "art-63",
+      "Artículo 63. Régimen de participación de los profesiona"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-141",
+      "Artículo 141. Régimen aplicable a los profesionales de "
     ]
   ],
   "tutoras": [

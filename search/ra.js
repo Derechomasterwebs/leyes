@@ -271,6 +271,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-42",
       "Artículo 42. Obligaciones."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title5",
+      "art-14",
+      "Artículo 14. Convocatoria."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title11",
+      "art-56",
+      "Artículo 56. De las altas, bajas y registro de colegiad"
     ]
   ],
   "razon": [
@@ -2069,6 +2081,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-46",
       "Artículo 46. Recursos económicos ordinarios del Consorc"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "razones": [
@@ -3393,6 +3411,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-12",
       "Artículo 12. Condiciones de utilización, circulación y "
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
     ]
   ],
   "radioelectronico": [
@@ -3579,6 +3603,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-9",
       "Artículo 9. Elementos de seguridad."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonas de navegación y categorías de diseño."
     ]
   ],
   "rango": [
@@ -5293,6 +5323,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipologías del Sello de Inclusión Social."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-13",
+      "Artículo 13. Tratamiento de categorías especiales de da"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-63",
+      "Artículo 63. Relaciones con otros colegiados y colegiad"
     ]
   ],
   "radial": [
@@ -8569,6 +8611,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-27",
       "Artículo 27. Competencias."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones a prevención."
     ]
   ],
   "razonables": [
@@ -9809,6 +9857,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-9",
       "Artículo 9. Organización del cuarto curso."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title10",
+      "art-62",
+      "Artículo 62. Escuelas de práctica jurídica."
     ]
   ],
   "razonable": [
@@ -10779,6 +10839,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "razonado": [
@@ -13229,6 +13295,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-30",
       "Artículo 30. Información sobre el cálculo de los impues"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-5",
+      "Artículo 5. Área de influencia socioeconómica."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-17",
+      "Artículo 17. Dispositivos móviles."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-4",
+      "Artículo 4. Seguimiento y control de las ayudas directa"
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos del reconocimiento oficial."
     ]
   ],
   "ratificados": [
@@ -13759,6 +13849,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-1",
       "Artículo 1. Definición y objeto del Registro."
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la Ley "
     ]
   ],
   "razonablemente": [
@@ -15353,6 +15455,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-55",
       "Artículo 55. Potestad de inspección."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title6",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 29/1998, de 13 de j"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "ratificado": [
@@ -16687,6 +16807,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title14",
       "art-79",
       "Artículo 79. Transmisión de programas mediante inyecció"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "radio": [
@@ -19403,6 +19535,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-80",
       "Artículo 80. Obligaciones de los suministradores de mat"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-78",
+      "Artículo 78. Atribuciones de la Junta de Gobierno y del"
     ]
   ],
   "ratifican": [
@@ -20255,6 +20393,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-24",
       "Artículo 24. Expedientes sancionadores y medidas provis"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-128",
+      "Artículo 128. Testimonios para el expediente del juicio"
     ]
   ],
   "ratificase": [
@@ -21075,6 +21219,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-50",
       "Artículo 50. Órganos competentes, procedimiento y presc"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-64",
+      "Artículo 64. Supuestos."
     ]
   ],
   "ratio": [
@@ -21491,6 +21641,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-10",
       "Artículo 10. Requisitos de cobertura."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "ratios": [
@@ -22145,6 +22307,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructuras intragrupo de bonos garantizad"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-37",
+      "Artículo 37. Seguridad del tratamiento."
     ]
   ],
   "racionalizar": [
@@ -22815,6 +22983,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-45",
       "Artículo 45. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
     ]
   ],
   "radiologicas": [
@@ -23265,6 +23439,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title52",
       "art-855",
       "Artículo 855."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "ratifique": [
@@ -23399,6 +23579,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-44",
       "Artículo 44. Procedimiento para la rectificación regist"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title6",
+      "art-110",
+      "Artículo 110. Conformidad."
     ]
   ],
   "radiactivas": [
@@ -25165,6 +25351,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Especialidades en la práctica de la nota ma"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-53",
+      "Artículo 53. Medidas de aseguramiento de las responsabi"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-54",
+      "Artículo 54. Medidas cautelares aplicables a las person"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-55",
+      "Artículo 55. Medidas cautelares aplicables a los tercer"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title6",
+      "art-110",
+      "Artículo 110. Conformidad."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-123",
+      "Artículo 123. Motivos de sobreseimiento."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "razonar": [
@@ -25617,6 +25845,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-7",
       "Artículo 7. Obligaciones de las empresas conservadoras "
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title3",
+      "art-10",
+      "Artículo 10. Junta Directiva."
     ]
   ],
   "radiotelevision": [
@@ -26005,6 +26245,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-19",
       "Artículo 19. Distribución y venta."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-19",
+      "Artículo 19. Inspecciones físicas y de identidad."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title8",
+      "art-26",
+      "Artículo 26. Tipos de instalaciones."
     ]
   ],
   "radicara": [
@@ -26127,6 +26379,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Domicilio."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-89",
+      "Artículo 89. Definición, domicilio y órganos rectores."
     ]
   ],
   "radioelectrico": [
@@ -28749,6 +29007,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-22",
       "Artículo 22. Habilitación de Servicios Técnicos de Vehí"
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos y procedimiento para otorgar el "
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title4",
+      "art-12",
+      "Artículo 12. Funciones de las Cámaras."
     ]
   ],
   "ratificarla": [
@@ -32529,6 +32799,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-16",
       "Artículo 16. Autoridad laboral competente."
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito de aplicación del r"
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de las Cámaras."
     ]
   ],
   "radioavisos": [
@@ -33257,6 +33539,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-33",
       "Artículo 33. De las embarcaciones de las escuelas."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-24",
+      "Artículo 24. Infracciones."
     ]
   ],
   "rabera": [
@@ -35675,6 +35969,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. Disponibilidad de instalaciones portuarias "
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title6",
+      "art-29",
+      "Artículo 29. Planes de contingencia ante COVID-19."
     ]
   ],
   "radiofonicas": [
@@ -38047,6 +38347,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-98",
       "Artículo 98. Otros Impuestos Locales."
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de las Cámaras."
     ]
   ],
   "ramillas": [
@@ -38391,6 +38697,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-25",
       "Artículo 25. Potestad legislativa."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title6",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 29/1998, de 13 de j"
     ]
   ],
   "rabo": [
@@ -38807,6 +39119,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-8-8",
       "Artículo 8. Reparaciones."
+    ]
+  ],
+  "rabiza": [
+    [
+      "BOE-A-2021-8268",
+      "title2",
+      "art-8",
+      "Artículo 8. Aros salvavidas."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-25",
+      "Artículo 25. Sanciones."
+    ]
+  ],
+  "radiosenales": [
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-12",
+      "Artículo 12. Material náutico."
+    ]
+  ],
+  "rabizas": [
+    [
+      "BOE-A-2021-8268",
+      "title6",
+      "art-24",
+      "Artículo 24. Infracciones."
     ]
   ]
 };

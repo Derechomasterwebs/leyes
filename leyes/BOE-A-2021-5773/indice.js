@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2021-5773 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2021-5773"] = {
+  "idBoe": "BOE-A-2021-5773",
+  "titulo": "Ley 5/2021, de 12 de abril, por la que se modifica el texto refundido de la Ley de Sociedades de Capital, aprobado por el Real Decreto Legislativo 1/2010, de 2 de julio, y otras normas financieras, en lo que respecta al fomento de la implicación a largo plazo de los accionistas en las sociedades cotizadas.",
+  "rango": "Ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20210412",
+  "fechaPublicacion": "20210413",
+  "fechaVigencia": "20210503",
+  "fechaActualizacionBoe": "20251220T143925Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/l/2021/04/12/5",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "articulo-primero-modificacion-de-la-ley-35-2003-de-4-de-novi",
+      "titulo": "Artículo primero. Modificación de la Ley 35/2003, de 4 de noviembre, de Instituciones de Inversión Colectiva.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-5773/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-segundo-modificacion-del-codigo-de-comercio",
+      "titulo": "Artículo segundo. Modificación del Código de Comercio.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-5773/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "titulo": "Artículo tercero. Modificación del Texto Refundido de la Ley de Sociedades de Capital, aprobado por Real Decreto Legislativo 1/2010, de 2 de julio.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-5773/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-cuarto",
+      "titulo": "Artículo cuarto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-5773/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-quinto",
+      "titulo": "Artículo quinto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-5773/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "titulo": "Artículo sexto. Modificación del Texto Refundido de la Ley del Mercado de Valores, aprobado por Real Decreto Legislativo 4/2015, de 23 de octubre.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-5773/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["93"] = {
       "title1",
       "art-14",
       "Artículo 14. Autorización para firmar los acuerdos con "
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title2",
+      "art-10",
+      "Artículo 10. Creación de la «Línea para la reestructura"
     ]
   ],
   "93mm": [

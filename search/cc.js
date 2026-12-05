@@ -147,6 +147,18 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title8",
       "art-39",
       "Artículo 39. Competencia para la aplicación del ENS5G."
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title2",
+      "art-4",
+      "Artículo 4. Cooperación y coordinación de los CSIRT de "
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title4",
+      "art-11",
+      "Artículo 11. Plataforma Nacional de Notificación y Segu"
     ]
   ],
   "ccsc": [

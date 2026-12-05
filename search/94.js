@@ -577,6 +577,12 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-117",
       "Artículo 117. Dotación adicional de recursos para las C"
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, ámbito de aplicación y creación de "
     ]
   ],
   "942a": [

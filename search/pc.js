@@ -275,6 +275,18 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title1",
       "art-2",
       "Artículo 2. Distribución del Fondo COVID-19 entre las c"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title5",
+      "art-24",
+      "Artículo 24. Detección y notificación."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title5",
+      "art-25",
+      "Artículo 25. Comunicación de datos de pruebas diagnósti"
     ]
   ],
   "pcm": [
@@ -301,6 +313,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title1",
       "art-4",
       "Artículo 4. Solicitud de inscripción como residente."
+    ],
+    [
+      "BOE-A-2021-6305",
+      "title1",
+      "articulo-unico-concesion-por-las-delegaciones-de-economia-y-",
+      "Artículo único. Concesión por las Delegaciones de Econo"
     ]
   ],
   "pca": [
@@ -329,6 +347,42 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de control en las partidas present"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-16",
+      "Artículo 16. Solicitud del certificado fitosanitario."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-19",
+      "Artículo 19. Inspecciones físicas y de identidad."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-20",
+      "Artículo 20. Expedición de certificados fitosanitarios."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title8",
+      "art-26",
+      "Artículo 26. Tipos de instalaciones."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title8",
+      "art-32",
+      "Artículo 32. Instalaciones situadas bajo control aduane"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title9",
+      "art-34",
+      "Artículo 34. Registros."
     ]
   ],
   "pct": [

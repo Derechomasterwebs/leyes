@@ -1293,6 +1293,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-8",
       "Artículo 8. El Consejo Rector. Composición y funciones."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title8",
+      "art-26",
+      "Artículo 26. Tipos de instalaciones."
     ]
   ],
   "lograr": [
@@ -2419,6 +2425,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-20",
       "Artículo 20. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title8",
+      "art-31",
+      "Artículo 31. Realización de la inspección de exportació"
     ]
   ],
   "localizada": [
@@ -6279,6 +6291,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-54",
       "Artículo 54. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas en materia de medicamentos."
     ]
   ],
   "lonchas": [
@@ -6571,6 +6589,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2021-12614",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad."
+    ],
+    [
+      "BOE-A-2021-6391",
+      "title1",
+      "art-11",
+      "Artículo 11. Publicidad."
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title2",
+      "art-3",
+      "Artículo 3. Identificación de los colegiados y las cole"
     ]
   ],
   "localizara": [
@@ -6823,6 +6859,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title3",
+      "art-7",
+      "Artículo 7. Responsable de la seguridad de la informaci"
     ]
   ],
   "logico": [
@@ -6897,6 +6939,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "logicas": [
@@ -7967,6 +8015,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12614",
+      "title1",
+      "art-13",
+      "Artículo 13. Incumplimientos y reintegros."
     ]
   ],
   "lograrlos": [
@@ -8008,6 +8062,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
     ],
     [
       "BOE-A-2025-8649",
+      "title5",
+      "art-21",
+      "Artículo 21. Planificación de la actividad."
+    ],
+    [
+      "BOE-A-2020-16258",
       "title5",
       "art-21",
       "Artículo 21. Planificación de la actividad."
@@ -8805,6 +8865,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-37",
       "Artículo 37. Financiación y distribución territorial de"
+    ],
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico de protección."
     ]
   ],
   "logistico": [
@@ -10271,6 +10337,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-70",
       "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title8",
+      "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
+      "Artículo decimosexto. Modificación del texto refundido "
     ]
   ],
   "logopedas": [
@@ -10337,6 +10409,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-24",
       "Artículo 24. Cancelación de la matrícula."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-hipotecaria-aprobada",
+      "Artículo tercero. Modificación de la Ley Hipotecaria, a"
     ]
   ],
   "localidades": [
@@ -12653,6 +12731,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-8-8",
       "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-9559",
+      "title1",
+      "art-1",
+      "Artículo 1. Localización de los dispositivos de los usu"
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-11",
+      "Artículo 11. Líneas de fondeo."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title3",
+      "art-13",
+      "Artículo 13. Material diverso."
     ]
   ],
   "logrados": [
@@ -12691,6 +12787,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-20",
       "Artículo 20. Funciones."
+    ],
+    [
+      "BOE-A-2021-5868",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones relativas a la prevención de r"
     ]
   ],
   "lograse": [
@@ -13401,6 +13503,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-15",
       "Artículo 15. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-9559",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido de la memoria descriptiva del Imp"
+    ],
+    [
+      "BOE-A-2021-9559",
+      "title1",
+      "art-5",
+      "Artículo 5. Sistemas, mecanismos o acuerdos para la loc"
     ]
   ],
   "logo": [
@@ -13585,6 +13699,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-17",
       "Artículo 17. Publicidad."
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de las Cámaras."
     ]
   ],
   "lobo": [

@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2021-1133 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2021-1133"] = {
+  "idBoe": "BOE-A-2021-1133",
+  "titulo": "Real Decreto 44/2021, de 26 de enero, por el que se crea la Comisión de Coordinación entre el Ministerio de Consumo, el Ministerio de Sanidad y el Ministerio de Agricultura, Pesca y Alimentación, en relación con la Agencia Española de Seguridad Alimentaria y Nutrición.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20210126",
+  "fechaPublicacion": "20210127",
+  "fechaVigencia": "20210128",
+  "fechaActualizacionBoe": "20251220T143857Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2021/01/26/44",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Creación, naturaleza y objeto de la Comisión de Coordinación entre el Ministerio de Consumo, el Ministerio de Sanidad y el Ministerio de Agricultura, Pesca y Alimentación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-1133/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Régimen de dependencia funcional del organismo autónomo Agencia Española de Seguridad Alimentaria y Nutrición de los Ministerios de Consumo, de Sanidad y de Agricultura, Pesca y Alimentación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-1133/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Funciones de la Comisión de Coordinación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-1133/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Composición de la Comisión de Coordinación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-1133/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Régimen de funcionamiento y apoyo a la Comisión de Coordinación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-1133/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Régimen económico.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-1133/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

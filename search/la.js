@@ -5371,6 +5371,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-25",
       "Artículo 25. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2021-4194",
+      "title1",
+      "art-4",
+      "Artículo 4. Operación de auxilio."
     ]
   ],
   "lavado": [
@@ -6961,6 +6967,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-33",
       "Artículo 33. Convenios de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "laudos": [
@@ -7197,6 +7209,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-30",
       "Artículo 30. Efectos de las sanciones."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-78",
+      "Artículo 78. Atribuciones de la Junta de Gobierno y del"
     ]
   ],
   "lactancia": [
@@ -11759,6 +11777,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-21",
       "Artículo 21. La Dirección de Usuarios, Servicios y Apli"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "laterales": [
@@ -11975,6 +11999,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-27",
       "Artículo 27. Deberes académicos del alumnado."
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
     ]
   ],
   "lamina": [
@@ -12793,6 +12823,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-10",
       "Artículo 10. Promoción del agua de grifo."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "largas": [
@@ -13205,6 +13241,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-27",
       "Artículo 27. Sistema de notificaciones."
+    ],
+    [
+      "BOE-A-2021-9559",
+      "title1",
+      "art-1",
+      "Artículo 1. Localización de los dispositivos de los usu"
     ]
   ],
   "lazo": [
@@ -14235,6 +14277,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-18",
+      "Artículo 18. Tipos de declaraciones adicionales o suple"
     ]
   ],
   "largometrajes": [

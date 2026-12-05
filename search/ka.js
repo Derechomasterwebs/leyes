@@ -23,6 +23,12 @@ window.BOE_SEARCH_SHARDS["ka"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-8268",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "kayak": [
@@ -75,6 +81,14 @@ window.BOE_SEARCH_SHARDS["ka"] = {
       "title7",
       "art-326-ter",
       "Artículo 326 ter. Valoración de daños al dominio públic"
+    ]
+  ],
+  "karstico": [
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

@@ -775,6 +775,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2021-4908",
+      "title2",
+      "art-7",
+      "Artículo 7. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-6",
+      "Artículo 6. Campañas institucionales para prevenir la v"
     ]
   ],
   "aire": [
@@ -2333,6 +2345,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title7",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo sexto. Modificación del Texto Refundido de la "
     ]
   ],
   "aisladamente": [
@@ -2581,6 +2605,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-6",
       "Artículo 6. Compatibilidad con otras ayudas."
+    ],
+    [
+      "BOE-A-2021-9174",
+      "title1",
+      "art-13",
+      "Artículo 13. Compatibilidad."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title1",
+      "art-1",
+      "Artículo 1. Control sanitario de los pasajeros internac"
+    ],
+    [
+      "BOE-A-2021-5397",
+      "title1",
+      "art-13",
+      "Artículo 13. Compatibilidad."
     ]
   ],
   "aislada": [
@@ -3309,6 +3351,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
+      "Artículo tercero. Modificación de la Ley 10/2010, de 28"
     ]
   ],
   "aisladas": [
@@ -4313,6 +4361,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-9495",
+      "title1",
+      "art-9",
+      "Artículo 9. Recogida o eliminación de piensos medicamen"
     ]
   ],
   "aires": [
@@ -5015,6 +5069,20 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-14",
       "Artículo 14. Cuantía de las ayudas."
+    ]
+  ],
+  "aiguestortes": [
+    [
+      "BOE-A-2021-11237",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-11237",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del límite de altura de sobrev"
     ]
   ]
 };

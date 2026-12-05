@@ -5225,6 +5225,24 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-28",
       "Artículo 28. Reincidencia y concurso de infracciones."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title2",
+      "art-9",
+      "Artículo 9. Distinción entre categorías de interesados."
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title4",
+      "art-39",
+      "Artículo 39. Comunicación de una violación de la seguri"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title5",
+      "art-43",
+      "Artículo 43. Principios generales de las transferencias"
     ]
   ],
   "ultimaran": [
@@ -5421,6 +5439,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-63",
       "Artículo 63. Normas para la adjudicación de los subcont"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title5",
+      "art-43",
+      "Artículo 43. Principios generales de las transferencias"
     ]
   ],
   "ultimacion": [
@@ -5639,6 +5663,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-72",
       "Artículo 72. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title5",
+      "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
+      "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
     ]
   ],
   "ultraperifericas": [

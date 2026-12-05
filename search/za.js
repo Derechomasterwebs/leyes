@@ -542,5 +542,13 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
+  ],
+  "zambrano": [
+    [
+      "BOE-A-2021-6391",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ]
   ]
 };

@@ -296,5 +296,19 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "art-13",
       "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
+  ],
+  "snd": [
+    [
+      "BOE-A-2021-7351",
+      "title5",
+      "art-13",
+      "Artículo 13. Compatibilidad de la pensión de jubilación"
+    ],
+    [
+      "BOE-A-2021-4629",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios de acogida a víctimas de violenci"
+    ]
   ]
 };

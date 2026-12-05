@@ -16013,6 +16013,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-17",
       "Artículo 17. Órganos competentes para ordenar e instrui"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-91",
+      "Artículo 91. Procedimiento."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-94",
+      "Artículo 94. Interposición y plazo."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-95",
+      "Artículo 95. Procedimiento."
+    ],
+    [
+      "BOE-A-2021-6391",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de justificación."
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-18",
+      "Artículo 18. Órganos competentes para ordenar e instrui"
     ]
   ],
   "jurisdiccional": [
@@ -25119,6 +25149,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-17",
       "Artículo 17. Actuaciones de comprobación, control e ins"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-57",
+      "Artículo 57. Procedimiento."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-80",
+      "Artículo 80. Solicitud."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title6",
+      "art-113",
+      "Artículo 113. Reapertura del procedimiento de investiga"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-118",
+      "Artículo 118. Escrito promoviendo la impugnación de la "
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-16",
+      "Artículo 16. Solicitud del certificado fitosanitario."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
     ]
   ],
   "jubilacion": [
@@ -27923,6 +27989,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-22",
       "Artículo 22. Actuaciones de comprobación y control."
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title8",
+      "art-28",
+      "Artículo 28. Procedimiento de autorización y registro."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 20/2020, "
     ]
   ],
   "justificaron": [
@@ -28273,6 +28357,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-27",
       "Artículo 27. Control de eficacia y supervisión."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-75",
+      "Artículo 75. Cese de la medida."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-88",
+      "Artículo 88. Extinción de las medidas acordadas en el p"
+    ],
+    [
+      "BOE-A-2021-8747",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento especial de rectificación de"
     ]
   ],
   "justificado": [
@@ -29429,6 +29531,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-22",
       "Artículo 22. Actuaciones de comprobación y control."
+    ],
+    [
+      "BOE-A-2021-11472",
+      "title2",
+      "art-5",
+      "Artículo 5. Voluntariedad del trabajo a distancia y acu"
+    ],
+    [
+      "BOE-A-2021-5771",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas extraordinarias para la protección "
     ]
   ],
   "juntas": [
@@ -31197,6 +31311,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-8",
       "Artículo 8. Iniciación del procedimiento y presentación"
+    ],
+    [
+      "BOE-A-2021-6310",
+      "title1",
+      "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
+      "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title2",
+      "art-9",
+      "Artículo 9. Financiación y costes indirectos imputables"
     ]
   ],
   "justificandolo": [
@@ -33349,6 +33475,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento para la solicitud de las sust"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-30",
+      "Artículo 30. Declaración de la persona investigada."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-99",
+      "Artículo 99. Petición de las acusaciones en la investig"
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-118",
+      "Artículo 118. Escrito promoviendo la impugnación de la "
     ]
   ],
   "justificados": [
@@ -34541,6 +34685,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-6",
       "Artículo 6. Medida de mitigación considerada equivalent"
+    ],
+    [
+      "BOE-A-2021-8806",
+      "title5",
+      "art-45",
+      "Artículo 45. Transferencias mediante garantías apropiad"
     ]
   ],
   "jueces": [
@@ -36845,6 +36995,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones de la autoridad laboral durante"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
+      "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
     ]
   ],
   "juvenil": [
@@ -37201,6 +37357,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-34",
       "Artículo 34. Instituto de la Juventud O.A."
+    ],
+    [
+      "BOE-A-2021-3946",
+      "title1",
+      "art-2",
+      "Artículo 2. Compartimentos de la Línea y asignación ent"
     ]
   ],
   "junta": [
@@ -38585,6 +38747,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-29",
       "Artículo 29. Toma de posesión y juramento o promesa."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title3",
+      "art-10",
+      "Artículo 10. Juramento o promesa de acatamiento a la Co"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-79",
+      "Artículo 79. Elección del Decano y los demás miembros d"
     ]
   ],
   "juventud": [
@@ -41329,6 +41503,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-8",
       "Artículo 8. Supuestos excluidos de evaluación ambiental"
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "justificarlo": [
@@ -41385,6 +41565,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-21",
       "Artículo 21. Nombramiento de la misma persona por un te"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-20",
+      "Artículo 20. Expedición de certificados fitosanitarios."
     ]
   ],
   "jurada": [
@@ -41621,6 +41807,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-11",
       "Artículo 11. Prestación extraordinaria de cese de activ"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestación extraordinaria por cese de activ"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-7",
+      "Artículo 7. Prestación por cese de actividad compatible"
+    ],
+    [
+      "BOE-A-2021-8877",
+      "title2",
+      "art-8",
+      "Artículo 8. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-5",
+      "Artículo 5. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2021-1130",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la prestación de cese de activida"
     ]
   ],
   "justificante": [
@@ -43229,6 +43451,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación de la resolución."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-87",
+      "Artículo 87. Incumplimiento de las medidas."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-106",
+      "Artículo 106. Incidente para la ampliación de la prueba"
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "justificables": [
@@ -44281,6 +44521,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-46",
       "Artículo 46. Liquidación del patrimonio separado."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title5",
+      "art-100",
+      "Artículo 100. Escrito de solicitud."
     ]
   ],
   "justificaciones": [
@@ -45165,6 +45411,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-90",
+      "Artículo 90. Funciones."
+    ],
+    [
+      "BOE-A-2020-17275",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Cámara Oficial de Comerci"
     ]
   ],
   "juveniles": [
@@ -46733,6 +46997,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-25",
       "Artículo 25. Serenidad, prudencia y firmeza."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
     ]
   ],
   "jubilados": [
@@ -47011,6 +47287,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-140",
       "Artículo 140. Jubilación por incapacidad permanente."
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-5",
+      "Artículo 5. Compatibilidad de la pensión de jubilación "
     ]
   ],
   "jurista": [
@@ -47163,6 +47445,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-107",
       "Artículo 107. Permiso para la realización de estudios."
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title12",
+      "art-59",
+      "Artículo 59. Disposiciones generales."
     ]
   ],
   "jubilarse": [
@@ -48327,6 +48621,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-33",
       "Artículo 33. Comunicación de las cesiones de derechos a"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title5",
+      "art-14",
+      "Artículo 14. Compatibilidad de la pensión de jubilación"
+    ],
+    [
+      "BOE-A-2021-1529",
+      "title1",
+      "art-5",
+      "Artículo 5. Compatibilidad de la pensión de jubilación "
     ]
   ],
   "juzgada": [
@@ -48629,6 +48935,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-15",
       "Artículo 15. De la entrega a la Corte."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-123",
+      "Artículo 123. Motivos de sobreseimiento."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "juzgador": [
@@ -49417,6 +49735,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-87",
       "Artículo 87. Ámbito de aplicación, competencia y legiti"
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
     ]
   ],
   "justipreciada": [
@@ -50947,6 +51271,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Formación militar y concesión de empleos ev"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title4",
+      "art-29",
+      "Artículo 29. Criterios orientativos a efectos de tasaci"
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title11",
+      "art-78",
+      "Artículo 78. Atribuciones de la Junta de Gobierno y del"
     ]
   ],
   "juantegui": [
@@ -50975,6 +51311,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-26",
       "Artículo 26. Convocatoria y presentación de solicitudes"
+    ]
+  ],
+  "justiciables": [
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-127",
+      "Artículo 127. Auto de apertura del juicio oral."
+    ]
+  ],
+  "juzgadas": [
+    [
+      "BOE-A-2021-10957",
+      "title7",
+      "art-127",
+      "Artículo 127. Auto de apertura del juicio oral."
+    ]
+  ],
+  "juncales": [
+    [
+      "BOE-A-2021-10958",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

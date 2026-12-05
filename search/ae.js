@@ -2129,6 +2129,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-18",
       "Artículo 18. Coordinaciones entre los principales actor"
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title1",
+      "art-1",
+      "Artículo 1. Control sanitario de los pasajeros internac"
     ]
   ],
   "aereas": [
@@ -2797,6 +2803,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-8452",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title1",
+      "art-1",
+      "Artículo 1. Control sanitario de los pasajeros internac"
     ]
   ],
   "aeronaves": [
@@ -4463,6 +4481,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-20",
       "Artículo 20. Aprobación de los procedimientos civiles d"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title6",
+      "art-16",
+      "Artículo 16. Solicitud del certificado fitosanitario."
     ]
   ],
   "aeroportuarios": [
@@ -7933,6 +7957,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-12",
       "Artículo 12. Estructuras de espacio aéreo temporales."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title1",
+      "art-1",
+      "Artículo 1. Control sanitario de los pasajeros internac"
     ]
   ],
   "aeronautica": [
@@ -11095,6 +11125,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-5",
       "Artículo 5. Objeto y funciones de Enaire, E.P.E."
+    ],
+    [
+      "BOE-A-2021-7351",
+      "title1",
+      "art-1",
+      "Artículo 1. Control sanitario de los pasajeros internac"
     ]
   ],
   "aede": [
@@ -11513,6 +11549,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-16",
       "Artículo 16. Cooperación con autoridades de otros Estad"
+    ],
+    [
+      "BOE-A-2021-6872",
+      "title3",
+      "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
     ]
   ],
   "aeat": [
@@ -13747,6 +13789,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen económico."
+    ],
+    [
+      "BOE-A-2021-1192",
+      "title2",
+      "art-3",
+      "Artículo 3. Autoridades competentes."
     ]
   ],
   "aerotermia": [
@@ -13761,6 +13809,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-36",
       "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-3702",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "aerobica": [

@@ -4243,6 +4243,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-22",
       "Artículo 22. Espíritu de Cuerpo y compañerismo."
+    ],
+    [
+      "BOE-A-2021-11472",
+      "title4",
+      "art-22",
+      "Artículo 22. Facultades de control empresarial."
+    ],
+    [
+      "BOE-A-2021-10957",
+      "title4",
+      "art-26",
+      "Artículo 26. Derechos de la persona investigada."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title3",
+      "art-10",
+      "Artículo 10. Juramento o promesa de acatamiento a la Co"
     ]
   ],
   "guardadoras": [
@@ -4523,6 +4541,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-104",
       "Artículo 104. Reducciones de jornada para conciliar la "
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-octavo-modificacion-del-codigo-de-comercio",
+      "Artículo octavo. Modificación del Código de Comercio."
     ]
   ],
   "guardador": [
@@ -4675,6 +4705,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-104",
       "Artículo 104. Reducciones de jornada para conciliar la "
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-civil",
+      "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2021-9233",
+      "title1",
+      "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
+      "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
     ]
   ],
   "guardadora": [
@@ -4937,6 +4979,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-8",
       "Artículo 8. Plan de Prevención y Control de Legionella "
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title13",
+      "art-123",
+      "Artículo 123. Principio de proporcionalidad."
     ]
   ],
   "guardar": [
@@ -7225,6 +7273,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la actualización de las pensio"
+    ],
+    [
+      "BOE-A-2021-10588",
+      "title10",
+      "art-37",
+      "Artículo 37. Medidas cautelares respecto de la expedici"
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title2",
+      "art-11",
+      "Artículo 11. Revalorización de las pensiones del sistem"
+    ],
+    [
+      "BOE-A-2021-1135",
+      "title4",
+      "art-20",
+      "Artículo 20. Reglas para la revalorización de las pensi"
     ]
   ],
   "guie": [
@@ -7245,6 +7311,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-26",
       "Artículo 26. Convenios."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title3",
+      "art-6",
+      "Artículo 6. Derecho de defensa y de asistencia por los "
     ]
   ],
   "gubernamentales": [
@@ -9119,6 +9191,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title17",
       "art-82",
       "Artículo 82. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2021-5773",
+      "title1",
+      "articulo-segundo-modificacion-del-codigo-de-comercio",
+      "Artículo segundo. Modificación del Código de Comercio."
     ]
   ],
   "guarderia": [
@@ -9825,6 +9903,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-13",
       "Artículo 13. Funciones de la Inspección Fiscal."
+    ],
+    [
+      "BOE-A-2021-4568",
+      "title7",
+      "art-58",
+      "Artículo 58. Protección de la libertad e independencia "
     ]
   ],
   "guardias": [
@@ -10933,6 +11017,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-19",
       "Artículo 19. Obligaciones de los titulares de las explo"
+    ],
+    [
+      "BOE-A-2021-3308",
+      "title11",
+      "art-54",
+      "Artículo 54. De la Junta Directiva."
     ]
   ],
   "guiara": [
