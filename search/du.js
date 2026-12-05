@@ -2763,6 +2763,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Mesa Nacional del Regadío."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-14",
+      "Artículo 14. Concurrencia de subvenciones."
     ]
   ],
   "duplo": [
@@ -3739,6 +3745,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. Pericia en vuelo."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-6-6",
+      "Artículo 6. Recarga de botellas de otros países."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-7-6",
+      "Artículo 7. Inspección periódica de las botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-9-5",
+      "Artículo 9. Inspección visual."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-10-6",
+      "Artículo 10. Recarga de recipientes de otros países."
+    ],
+    [
+      "BOE-A-2021-10026",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
+      "Artículo primero. Modificación del Reglamento del Impue"
     ]
   ],
   "durara": [
@@ -4589,6 +4625,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos y obligaciones del operador del pu"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-15",
+      "Artículo 15. Justificación y pago de la ayuda."
     ]
   ],
   "duplicados": [
@@ -5331,6 +5373,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-19",
       "Artículo 19. Publicidad."
+    ],
+    [
+      "BOE-A-2021-10026",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
+      "Artículo primero. Modificación del Reglamento del Impue"
     ]
   ],
   "duren": [
@@ -6375,6 +6423,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-21",
       "Artículo 21. Términos tradicionales."
+    ],
+    [
+      "BOE-A-2021-10026",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
+      "Artículo primero. Modificación del Reglamento del Impue"
     ]
   ],
   "duodecies": [
@@ -6431,6 +6485,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-24",
       "Artículo 24. Régimen especial de devengo del Impuesto G"
+    ],
+    [
+      "BOE-A-2021-10026",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
+      "Artículo primero. Modificación del Reglamento del Impue"
     ]
   ],
   "duotricies": [
@@ -7768,6 +7828,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "BOE-A-2022-10852",
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-de",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2021-21006",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-so",
       "Artículo único. Modificación del texto refundido de la "
     ]
   ],
@@ -9543,6 +9609,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-14",
       "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-25",
+      "Artículo 25. Publicidad."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title6",
+      "art-27",
+      "Artículo 27. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación, gastos subvencionables, límit"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-20",
+      "Artículo 20. Publicidad."
     ]
   ],
   "duraderos": [
@@ -10349,6 +10451,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "dudara": [

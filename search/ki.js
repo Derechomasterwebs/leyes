@@ -657,6 +657,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación temporal de la fórmula aplica"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "kilovatio": [
@@ -677,6 +683,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-18",
       "Artículo 18. Tarifas de último recurso."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-5",
+      "Artículo 5. Cuantía de las subvenciones."
     ]
   ],
   "kilometros": [

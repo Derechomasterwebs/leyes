@@ -3387,6 +3387,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-16",
       "Artículo 16. Tecnologías admisibles en el SET."
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title6",
+      "art-12",
+      "Artículo 12. Condiciones de utilización, circulación y "
     ]
   ],
   "radioelectronico": [
@@ -5687,6 +5693,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title3",
+      "art-7",
+      "Artículo 7. Entidad colaboradora."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de la entidad colaboradora."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "raza": [
@@ -6415,6 +6457,54 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-12",
       "Artículo 12. Igualdad y no discriminación."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-27",
+      "Artículo 27. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-16",
+      "Artículo 16. Ordenación e instrucción del procedimiento"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-17",
+      "Artículo 17. Órgano colegiado."
     ]
   ],
   "raciales": [
@@ -15257,6 +15347,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-14",
       "Artículo 14. Facultades de la inspección."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-55",
+      "Artículo 55. Potestad de inspección."
     ]
   ],
   "ratificado": [
@@ -15771,6 +15867,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-14",
       "Artículo 14. Facultades de la Presidencia y de la Vicep"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-56",
+      "Artículo 56. Decomiso."
     ]
   ],
   "rastrojeras": [
@@ -16555,6 +16657,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-66",
+      "Artículo 66. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title14",
+      "art-76",
+      "Artículo 76. Aplicación del principio del «país de orig"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title14",
+      "art-77",
+      "Artículo 77. Ejercicio de los derechos de retransmisión"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title14",
+      "art-78",
+      "Artículo 78. Ejercicio de los derechos de retransmisión"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title14",
+      "art-79",
+      "Artículo 79. Transmisión de programas mediante inyecció"
     ]
   ],
   "radio": [
@@ -17867,6 +17999,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-16",
       "Artículo 16. Autoridad laboral competente."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-8",
+      "Artículo 8. Reglas comunes para los activos de cobertur"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-18",
+      "Artículo 18. Valoración de inmuebles en garantía de pré"
+    ],
+    [
+      "BOE-A-2021-17461",
+      "title2",
+      "art-7",
+      "Artículo 7. Tratamiento de datos de carácter personal."
     ]
   ],
   "racismo": [
@@ -20913,6 +21063,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-176",
       "Artículo 176. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-44",
+      "Artículo 44. Publicación de las resoluciones sancionado"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-50",
+      "Artículo 50. Órganos competentes, procedimiento y presc"
     ]
   ],
   "ratio": [
@@ -21323,6 +21485,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos y criterios exigibles a las ins"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de cobertura."
     ]
   ],
   "ratios": [
@@ -21971,6 +22139,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas adicionales y acciones reforzadas."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructuras intragrupo de bonos garantizad"
     ]
   ],
   "racionalizar": [
@@ -23953,6 +24127,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-84",
       "Artículo 84. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-1-3",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-2-3",
+      "Artículo 2. Definiciones."
     ]
   ],
   "racistas": [
@@ -24051,6 +24237,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-27",
+      "Artículo 27. Circunstancias agravantes."
     ]
   ],
   "rapido": [
@@ -28029,6 +28221,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-39",
       "Artículo 39. Obligaciones de los profesionales sanitari"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "racionalmente": [
@@ -30091,6 +30289,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-84",
       "Artículo 84. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-2-3",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rating": [
@@ -31183,6 +31387,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-84",
       "Artículo 84. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
     ]
   ],
   "rastreo": [
@@ -31483,6 +31693,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-9",
       "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "rampa": [
@@ -31539,6 +31755,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-2-6",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-3-6",
+      "Artículo 3. Centro de recarga de botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-11-4",
+      "Artículo 11. Inspección periódica de los centros de rec"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-13-4",
+      "Artículo 13. Instalaciones para mezclas respirable de g"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-14-3",
+      "Artículo 14. Componentes de las instalaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "radiofarmaceuticas": [
@@ -32839,6 +33091,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-12",
       "Artículo 12. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title6",
+      "art-12",
+      "Artículo 12. Condiciones de utilización, circulación y "
     ]
   ],
   "rasantes": [
@@ -33935,6 +34193,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title6",
+      "art-12",
+      "Artículo 12. Condiciones de utilización, circulación y "
     ]
   ],
   "ralentizaran": [
@@ -35567,6 +35831,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-19",
       "Artículo 19. Importación de cisternas, vehículos baterí"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-8-3",
+      "Artículo 8. Reparaciones."
     ]
   ],
   "raros": [
@@ -37103,6 +37373,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-22",
       "Artículo 22. Exención de la superación de la prueba de "
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los y las deportistas a lo"
     ]
   ],
   "raquetas": [
@@ -37877,6 +38153,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-174",
       "Artículo 174."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title2",
+      "art-7",
+      "Artículo 7. Inversiones subvencionables."
     ]
   ],
   "rabioso": [
@@ -38029,6 +38311,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-14-3",
+      "Artículo 14. Componentes de las instalaciones."
     ]
   ],
   "radiodiagnostico": [
@@ -38301,6 +38589,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos de temperatura de los productos "
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "rasve": [
@@ -38463,6 +38763,50 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-14",
       "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title6",
+      "art-27",
+      "Artículo 27. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación, gastos subvencionables, límit"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
+    ]
+  ],
+  "radiograficas": [
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-8-3",
+      "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-8-8",
+      "Artículo 8. Reparaciones."
     ]
   ]
 };

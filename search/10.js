@@ -30,5 +30,13 @@ window.BOE_SEARCH_SHARDS["10"] = {
       "art-85",
       "Artículo 85. Tipo Impositivo."
     ]
+  ],
+  "10y": [
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-5-7",
+      "Artículo 5. Condiciones de utilización de los recipient"
+    ]
   ]
 };

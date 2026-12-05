@@ -242,5 +242,19 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "art-9",
       "Artículo 9. Garantía."
     ]
+  ],
+  "iap": [
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de evaluación de las solicitudes"
+    ]
   ]
 };

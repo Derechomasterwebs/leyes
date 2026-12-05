@@ -3753,6 +3753,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-12",
       "Artículo 12. Evaluación."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación y costes indirectos imputable"
     ]
   ],
   "rigen": [
@@ -6015,6 +6021,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos mínimos de las organizaciones de"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico aplicable."
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title5",
+      "art-15",
+      "Artículo 15. Prohibiciones y limitaciones generales sob"
     ]
   ],
   "riego": [
@@ -7827,6 +7845,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-79",
       "Artículo 79. Sustitución de los miembros del Ministerio"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de las comunidades autónomas "
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las comunidades autónomas y"
     ]
   ],
   "rigurosa": [
@@ -9501,6 +9531,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-7",
       "Artículo 7. Empresas de alquiler de motos náuticas por "
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
     ]
   ],
   "rin": [
@@ -9799,6 +9835,54 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-28",
       "Artículo 28. Llamamiento y efectos de la renuncia al mi"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-6",
+      "Artículo 6. Convocatoria y régimen de concesión."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios comunes de elegibilidad de los co"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-7-6",
+      "Artículo 7. Inspección periódica de las botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-9-5",
+      "Artículo 9. Inspección visual."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-13-4",
+      "Artículo 13. Instalaciones para mezclas respirable de g"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas p"
     ]
   ],
   "ritmos": [
@@ -10230,6 +10314,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
     ],
     [
       "BOE-A-2022-2852",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2021-10823",
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
@@ -11335,6 +11425,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rivera": [
@@ -11439,6 +11535,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
       "Artículo decimotercero. Tasa por la prestación de Servi"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-10",
+      "Artículo 10. Inversiones elegibles."
     ]
   ],
   "rigidas": [
@@ -11483,6 +11585,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-10",
+      "Artículo 10. Inversiones elegibles."
     ]
   ],
   "riaza": [

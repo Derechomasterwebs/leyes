@@ -571,6 +571,48 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "art-14",
       "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-5",
+      "Artículo 5. Cuantía de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación, gastos subvencionables, límit"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación por cese de actividad compatibl"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-11",
+      "Artículo 11. Prestación extraordinaria de cese de activ"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-10026",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
+      "Artículo primero. Modificación del Reglamento del Impue"
     ]
   ],
   "ive": [

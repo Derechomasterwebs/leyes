@@ -7505,6 +7505,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-15",
       "Artículo 15. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-16",
+      "Artículo 16. Reintegro y graduación de incumplimientos."
     ]
   ],
   "gratuito": [
@@ -9973,6 +9979,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-7-6",
+      "Artículo 7. Inspección periódica de las botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-9-5",
+      "Artículo 9. Inspección visual."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-13-4",
+      "Artículo 13. Instalaciones para mezclas respirable de g"
     ]
   ],
   "gradual": [
@@ -10377,6 +10407,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-43",
       "Artículo 43. Empleo de la fuerza."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la obtención de las ayudas."
     ]
   ],
   "grafica": [
@@ -18919,6 +18955,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para la instalación y funcionami"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-7-6",
+      "Artículo 7. Inspección periódica de las botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-9-5",
+      "Artículo 9. Inspección visual."
     ]
   ],
   "gracias": [
@@ -20937,6 +20985,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-12",
       "Artículo 12. Solicitudes de asignación gratuita de dere"
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad de la subasta."
     ]
   ],
   "gramos": [
@@ -23107,6 +23161,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones avícolas"
     ]
   ],
   "grano": [
@@ -25199,6 +25259,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-21",
       "Artículo 21. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-31",
+      "Artículo 31. Modificación de la resolución, incumplimie"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-16",
+      "Artículo 16. Reintegro y graduación de incumplimientos."
     ]
   ],
   "grabado": [
@@ -25405,6 +25477,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-9",
       "Artículo 9. Actuación del Servicio Técnico de Vehículos"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-7-6",
+      "Artículo 7. Inspección periódica de las botellas."
     ]
   ],
   "graduandose": [
@@ -25643,6 +25721,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-2",
       "Artículo 2. Personalidad jurídica."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-9",
+      "Artículo 9. Potestades administrativas."
     ]
   ],
   "gravimetrica": [
@@ -26159,6 +26243,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-68",
       "Artículo 68. Autorización para la realización de un ens"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-13",
+      "Artículo 13. Registro de Mejores Técnicas Disponibles ("
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title5",
+      "art-20",
+      "Artículo 20. Controles sobre el terreno y mecanismos de"
     ]
   ],
   "gravan": [
@@ -26699,6 +26801,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-11",
       "Artículo 11. Facultades y compromisos de las personas f"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-18",
+      "Artículo 18. Resolución y notificación."
     ]
   ],
   "grande": [
@@ -27183,6 +27297,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-53",
       "Artículo 53. Estilo de mando."
+    ],
+    [
+      "BOE-A-2021-18275",
+      "title1",
+      "art-2",
+      "Artículo 2. Financiación de las ampliaciones de crédito"
+    ],
+    [
+      "BOE-A-2021-18275",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación de las ampliaciones de crédito"
     ]
   ],
   "grooming": [
@@ -27453,6 +27579,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo quinto. Modificación de la Instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-89",
+      "Artículo 89. Vehículos excluidos."
     ]
   ],
   "grua": [
@@ -27707,6 +27839,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-11",
+      "Artículo 11. Intensidad máxima y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title5",
+      "art-20",
+      "Artículo 20. Controles sobre el terreno y mecanismos de"
     ]
   ],
   "graciosa": [
@@ -28679,6 +28835,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
     ]
   ],
   "grosellas": [
@@ -28773,6 +28935,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-120",
       "Artículo 120. Incentivos."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-7",
+      "Artículo 7. Naturaleza y régimen del conjunto de cobert"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-37",
+      "Artículo 37. Requerimiento de modificación de las polít"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-44",
+      "Artículo 44. Valoración de los activos de cobertura."
     ]
   ],
   "granulacion": [
@@ -28923,6 +29103,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title4",
+      "art-23",
+      "Artículo 23. Activos de cobertura admisibles para las c"
     ]
   ],
   "gravarlos": [
@@ -29225,6 +29411,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad subvencionable y requisitos de la"
     ]
   ],
   "grosera": [
@@ -29523,6 +29715,28 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-61",
       "Artículo 61. Plan Sanitario del Agua en edificios prior"
+    ]
+  ],
+  "griferias": [
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-7-6",
+      "Artículo 7. Inspección periódica de las botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-9-5",
+      "Artículo 9. Inspección visual."
+    ]
+  ],
+  "granallado": [
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-9-6",
+      "Artículo 9. Condiciones previas a la recarga."
     ]
   ]
 };

@@ -184,5 +184,13 @@ window.BOE_SEARCH_SHARDS["tp"] = {
       "art-43",
       "Artículo 43. Sustancias y medios filtrantes para el tra"
     ]
+  ],
+  "tpo": [
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-10",
+      "Artículo 10. Inversiones elegibles."
+    ]
   ]
 };

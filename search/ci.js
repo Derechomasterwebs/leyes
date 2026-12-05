@@ -8023,6 +8023,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos bajo los que se pueden conceder e"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-65",
+      "Artículo 65. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-10",
+      "Artículo 10. Instrucciones Técnicas Complementarias (IT"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-13-3",
+      "Artículo 13. Otros controles."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-9-4",
+      "Artículo 9. Obligaciones de las usuarios y usuarios."
     ]
   ],
   "citados": [
@@ -10561,6 +10591,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Vocalías."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "cincuenta": [
@@ -17425,6 +17461,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-11",
+      "Artículo 11. Destinatarios últimos de las ayudas."
     ]
   ],
   "ciclo": [
@@ -21575,6 +21617,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento para la solicitud de las sust"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-15",
+      "Artículo 15. Estructuras de vencimiento prorrogable."
+    ],
+    [
+      "BOE-A-2021-17461",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "citara": [
@@ -22629,6 +22683,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-15",
       "Artículo 15. Derecho a la libre circulación por las dep"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title1",
+      "art-7",
+      "Artículo 7. Prórroga de las medidas de protección por d"
     ]
   ],
   "circunscrita": [
@@ -32047,6 +32107,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-41",
       "Artículo 41. Solicitud de revocación o limitación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "cinematograficas": [
@@ -32475,6 +32541,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos específicos de la solicitud par"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title12",
+      "art-71",
+      "Artículo 71. Uso de obras y prestaciones fuera del circ"
     ]
   ],
   "ciegos": [
@@ -36263,6 +36335,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-19",
       "Artículo 19. Puntos de entrada designados de vehículos "
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title2",
+      "art-6",
+      "Artículo 6. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cines": [
@@ -37047,6 +37137,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-8",
       "Artículo 8. Plan de Prevención y Control de Legionella "
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title12",
+      "art-71",
+      "Artículo 71. Uso de obras y prestaciones fuera del circ"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-11-4",
+      "Artículo 11. Inspección periódica de los centros de rec"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-14-3",
+      "Artículo 14. Componentes de las instalaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-11-5",
+      "Artículo 11. Inspección periódica de los centros de rec"
     ]
   ],
   "circunstanciada": [
@@ -39309,6 +39429,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-66",
+      "Artículo 66. Definiciones."
     ]
   ],
   "cisternas": [
@@ -39731,6 +39857,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-65",
       "Artículo 65. Criterios de calidad para el agua de consu"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad subvencionable y requisitos de la"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-5",
+      "Artículo 5. Cuantía de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cisterna": [
@@ -40027,6 +40177,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-35",
       "Artículo 35. Características de las cisternas o depósit"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad subvencionable y requisitos de la"
     ]
   ],
   "circularan": [
@@ -40515,6 +40671,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-42",
       "Artículo 42. Incoación e instrucción de los expedientes"
+    ],
+    [
+      "BOE-A-2021-21311",
+      "title1",
+      "art-7",
+      "Artículo 7. Carácter de la información."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title13",
+      "art-73",
+      "Artículo 73. Uso de contenidos protegidos por parte de "
     ]
   ],
   "cite": [
@@ -40677,6 +40845,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-102-bis",
       "Artículo 102 bis."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-10-7",
+      "Artículo 10. Obligaciones de las usuarias y usuarios."
     ]
   ],
   "citando": [
@@ -41819,6 +41993,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-60",
       "Artículo 60. Requisitos de los edificios objeto de las "
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-10",
+      "Artículo 10. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones subvencionables."
     ]
   ],
   "citi": [
@@ -42145,6 +42331,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-11",
       "Artículo 11. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-55",
+      "Artículo 55. Potestad de inspección."
     ]
   ],
   "cic": [
@@ -43497,6 +43689,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "cinematograficos": [
@@ -44653,6 +44851,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "ciclismo": [
@@ -45477,6 +45687,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios objetivos de concesión de las su"
     ]
   ],
   "ciruelas": [
@@ -46055,6 +46277,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-8-3",
+      "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-8-8",
+      "Artículo 8. Reparaciones."
     ]
   ],
   "cihuri": [
@@ -46139,6 +46379,54 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-16",
       "Artículo 16. Subdirecciones generales."
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones de la Presidencia y de la Secreta"
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-7",
+      "Artículo 7. Grupos de trabajo y colaboración con tercer"
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen económico."
     ]
   ],
   "citco": [
@@ -46507,6 +46795,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-8-3",
+      "Artículo 8. Reparaciones."
     ]
   ],
   "cirujanos": [
@@ -46717,6 +47011,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-23",
       "Artículo 23. Interacción entre los cambios de espacio a"
+    ]
+  ],
+  "cincel": [
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad subvencionable y requisitos de la"
+    ]
+  ],
+  "circunferenciales": [
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-8-8",
+      "Artículo 8. Reparaciones."
+    ]
+  ],
+  "cilindro": [
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

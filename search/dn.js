@@ -319,6 +319,24 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title1",
       "art-7",
       "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-9",
+      "Artículo 9. Ordenación e instrucción."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de bienestar de las aves de cor"
     ]
   ],
   "dnsh": [
@@ -369,6 +387,114 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title1",
       "art-25",
       "Artículo 25. Cumplimiento del principio de no causar da"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos para obtener la condición de de"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-18",
+      "Artículo 18. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-24",
+      "Artículo 24. Incumplimiento de condiciones."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y obligaciones generales."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title6",
+      "art-26",
+      "Artículo 26. Obligaciones específicas de las comunidade"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title6",
+      "art-27",
+      "Artículo 27. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos y obligaciones comunes."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-33",
+      "Artículo 33. Normas de aplicación a la gestión y contro"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación, gastos subvencionables, límit"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-8",
+      "Artículo 8. Iniciación del procedimiento y presentación"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-16",
+      "Artículo 16. Reintegro y graduación de incumplimientos."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-22",
+      "Artículo 22. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los proyectos de inversión y "
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-15",
+      "Artículo 15. Subcontratación."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-24",
+      "Artículo 24. Incumplimiento y reintegro."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-25",
+      "Artículo 25. Cumplimiento del principio de «no causar d"
     ]
   ],
   "dns": [

@@ -3511,6 +3511,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-22",
       "Artículo 22. Actuaciones de comprobación y control."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-17",
+      "Artículo 17. Actuaciones de comprobación, control e ins"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-22",
+      "Artículo 22. Actuaciones de comprobación y control."
     ]
   ],
   "creacion": [
@@ -5243,6 +5255,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-24",
       "Artículo 24. Financiación de las medidas de apoyo al se"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-13",
+      "Artículo 13. Registro de Mejores Técnicas Disponibles ("
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title5",
+      "art-20",
+      "Artículo 20. Controles sobre el terreno y mecanismos de"
     ]
   ],
   "creditos": [
@@ -8275,6 +8299,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Complementos por mínimos en función de las "
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-13",
+      "Artículo 13. Propuesta de resolución provisional y defi"
     ]
   ],
   "crudo": [
@@ -8559,6 +8595,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos específicos para los alimentos e"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-2-4",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cruzados": [
@@ -9357,6 +9399,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de bienestar de las aves de cor"
     ]
   ],
   "cria": [
@@ -10615,6 +10669,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-16",
       "Artículo 16. Autoevaluación del centro docente militar."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title13",
+      "art-73",
+      "Artículo 73. Uso de contenidos protegidos por parte de "
     ]
   ],
   "criticos": [
@@ -12397,6 +12457,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-6",
       "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-11",
+      "Artículo 11. Colchón de liquidez del conjunto de cobert"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructuras intragrupo de bonos garantizad"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-17",
+      "Artículo 17. Principios generales para la valoración de"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title4",
+      "art-27",
+      "Artículo 27. Activos de cobertura admisibles para otros"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-31",
+      "Artículo 31. Designación y cese."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-44",
+      "Artículo 44. Valoración de los activos de cobertura."
     ]
   ],
   "criterio": [
@@ -17383,6 +17479,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-11",
       "Artículo 11. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-27",
+      "Artículo 27. Circunstancias agravantes."
     ]
   ],
   "creatividad": [
@@ -19453,6 +19555,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de bienestar de las aves de cor"
     ]
   ],
   "crudos": [
@@ -19619,6 +19733,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-21",
       "Artículo 21. Actualización de la cartera de servicios d"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-20",
+      "Artículo 20. Inversiones elegibles."
     ]
   ],
   "crisis": [
@@ -20700,6 +20820,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
     ],
     [
       "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-13263",
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
@@ -21915,6 +22041,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-9",
       "Artículo 9. Registro de servicios de recepción de desec"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-13",
+      "Artículo 13. Resultados e informe de evaluación."
     ]
   ],
   "creciente": [
@@ -22529,6 +22667,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-10",
       "Artículo 10. Características de las cualificaciones de "
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-39",
+      "Artículo 39. Alegaciones y medios de prueba."
     ]
   ],
   "crecidas": [
@@ -24379,6 +24523,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title21",
       "art-231",
       "Artículo 231."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de bienestar de las aves de cor"
     ]
   ],
   "criminalizacion": [
@@ -25333,6 +25483,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-13",
       "Artículo 13. Deber de información."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos de la entidad colaboradora."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "criadoras": [
@@ -25773,6 +25953,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-12",
       "Artículo 12. Segunda fase de evaluación de las solicitu"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de evaluación de las solicitudes"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios de evaluación de las solicitudes"
     ]
   ],
   "creador": [
@@ -25961,6 +26159,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "crowdfunding": [
@@ -26195,6 +26411,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "criaran": [
@@ -26735,6 +26957,60 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-equipos-a-presio",
+      "Artículo único. Aprobación del Reglamento de equipos a "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-1-3",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-1-5",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-2-5",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-3-5",
+      "Artículo 3. Clasificación de los depósitos criogénicos."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-8-5",
+      "Artículo 8. Obligaciones de las usuarias y los usuarios"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-1-7",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-4-7",
+      "Artículo 4. Etiquetado y Colores de identificación."
     ]
   ],
   "crimenes": [
@@ -27445,6 +27721,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipologías del Sello de Inclusión Social."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-7-8",
+      "Artículo 7. Disposición de las anomalías detectadas."
     ]
   ],
   "crustacea": [
@@ -27783,6 +28065,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-2-5",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-3-5",
+      "Artículo 3. Clasificación de los depósitos criogénicos."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-7-5",
+      "Artículo 7. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "crearlos": [
@@ -28021,6 +28327,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-12",
       "Artículo 12. Derivados cárnicos oreados."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de bienestar de las aves de cor"
     ]
   ],
   "cronologia": [
@@ -28121,6 +28433,28 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de selección."
+    ]
+  ],
+  "criteria": [
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico aplicable."
+    ]
+  ],
+  "cripton": [
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-1-5",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-3-5",
+      "Artículo 3. Clasificación de los depósitos criogénicos."
     ]
   ]
 };

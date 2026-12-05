@@ -835,6 +835,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-4",
       "Artículo 4. Créditos extraordinarios."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-17",
+      "Artículo 17. Autorizaciones de uso terapéutico."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-22",
+      "Artículo 22. Órganos competentes para ordenar e instrui"
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de la Unión Europea, competencia y "
+    ],
+    [
+      "BOE-A-2021-11677",
+      "title1",
+      "art-2",
+      "Artículo 2. Otorgamiento de la garantía del Estado a la"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-17",
+      "Artículo 17. Órganos competentes para ordenar e instrui"
     ]
   ],
   "otorgado": [
@@ -10037,6 +10067,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-37",
       "Artículo 37. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title3",
+      "art-5",
+      "Artículo 5. Facultades en la instrucción de los procedi"
     ]
   ],
   "otorgantes": [
@@ -11151,6 +11187,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-5",
       "Artículo 5. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-14",
+      "Artículo 14. Concurrencia de subvenciones."
     ]
   ],
   "otorgarlos": [
@@ -11953,6 +11995,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-8",
       "Artículo 8. Formalización del seguro de responsabilidad"
+    ],
+    [
+      "BOE-A-2021-11677",
+      "title1",
+      "art-2",
+      "Artículo 2. Otorgamiento de la garantía del Estado a la"
     ]
   ],
   "otorgable": [
@@ -12803,6 +12851,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title22",
       "art-251",
       "Artículo 251."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-44",
+      "Artículo 44. Publicación de las resoluciones sancionado"
     ]
   ],
   "otrosi": [
@@ -12901,6 +12955,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-59",
       "Artículo 59. Ejercicio de la potestad de desahucio."
+    ],
+    [
+      "BOE-A-2021-11677",
+      "title1",
+      "art-2",
+      "Artículo 2. Otorgamiento de la garantía del Estado a la"
     ]
   ],
   "otor": [
@@ -12961,6 +13021,14 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-8",
       "Artículo 8. Estado de salud de los buceadores."
+    ]
+  ],
+  "other": [
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico aplicable."
     ]
   ]
 };

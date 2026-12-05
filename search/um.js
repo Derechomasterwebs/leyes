@@ -1920,5 +1920,13 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "art-40",
       "Artículo 40. Requisitos y modo de utilización de la cam"
     ]
+  ],
+  "umbraculos": [
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
   ]
 };

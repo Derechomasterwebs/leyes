@@ -840,5 +840,13 @@ window.BOE_SEARCH_SHARDS["rd"] = {
       "art-52",
       "Artículo 52. Crédito extraordinario para la financiació"
     ]
+  ],
+  "rde": [
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-88",
+      "Artículo 88. Definiciones."
+    ]
   ]
 };

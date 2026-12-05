@@ -6351,6 +6351,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-10",
       "Artículo 10. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "numericos": [
@@ -7449,6 +7461,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-8",
       "Artículo 8. Incorporación progresiva del coste de ajust"
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title3",
+      "art-7",
+      "Artículo 7. Cálculo de la cuantía de la minoración."
     ]
   ],
   "nula": [
@@ -9081,6 +9099,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-5",
       "Artículo 5. Eficacia de la inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title3",
+      "art-22",
+      "Artículo 22. Participaciones significativas en el capit"
     ]
   ],
   "numerosa": [
@@ -9422,6 +9446,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
     ],
     [
       "BOE-A-2022-2852",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2021-10823",
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
@@ -11645,6 +11675,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "nucleo": [
@@ -12295,6 +12337,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-7",
       "Artículo 7. Registro y Catálogo nacionales de unidades "
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "numerados": [
@@ -13455,6 +13503,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas a incorporar en los programas de ac"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-54",
+      "Artículo 54. Información sobre la comercialización de d"
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción."
     ]
   ],
   "numerador": [
@@ -16505,6 +16565,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2021-20727",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-civil-publicado-por",
+      "Artículo primero. Modificación del Código Civil, public"
+    ],
+    [
+      "BOE-A-2021-20727",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo tercero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "numerales": [
@@ -17109,6 +17181,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-66",
+      "Artículo 66. Definiciones."
     ]
   ],
   "nutritiva": [
@@ -17347,6 +17425,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-10",
       "Artículo 10. Sistemas informáticos del CUE."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
     ]
   ],
   "numera": [
@@ -17629,6 +17713,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Reglamento General de las "
+    ],
+    [
+      "BOE-A-2021-20727",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-civil-publicado-por",
+      "Artículo primero. Modificación del Código Civil, public"
+    ],
+    [
+      "BOE-A-2021-20630",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-12-2013-de-2-de-agosto",
+      "Artículo único. Modificación de la Ley 12/2013, de 2 de"
     ]
   ],
   "numerarios": [

@@ -1473,6 +1473,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title18",
       "art-62-3",
       "Artículo 62. Directrices para la recuperación de los co"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title2",
+      "art-7",
+      "Artículo 7. Inversiones subvencionables."
     ]
   ],
   "ahorradoras": [

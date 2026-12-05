@@ -3113,6 +3113,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title9",
       "art-66",
       "Artículo 66. Modificación de la calificación de un medi"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-51",
+      "Artículo 51. Información de las sanciones a la Autorida"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "brigada": [
@@ -3893,6 +3905,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación, gastos subvencionables, límit"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
     ]
   ],
   "bruta": [
@@ -4345,6 +4369,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-20",
       "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de la Unión Europea, competencia y "
     ]
   ],
   "brinda": [
@@ -5611,6 +5641,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de las usuarias y usuarios."
     ]
   ],
   "bravas": [

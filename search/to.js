@@ -4977,6 +4977,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento para la determinación de la s"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas p"
     ]
   ],
   "torax": [
@@ -6759,6 +6777,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-7",
       "Artículo 7. Evaluación ambiental de cambios de espacio "
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-21",
+      "Artículo 21. Sanciones."
     ]
   ],
   "tomo": [
@@ -6929,6 +6953,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-35",
       "Artículo 35. Contenido de la receta veterinaria."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-18",
+      "Artículo 18. Titularidad y conservación de las muestras"
     ]
   ],
   "toxicomania": [
@@ -9433,6 +9463,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-21",
       "Artículo 21. Consideraciones específicas en relación co"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-16",
+      "Artículo 16. Recarga de botellas mediante compresores p"
     ]
   ],
   "tomaran": [
@@ -11105,6 +11147,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-9",
       "Artículo 9. Programas de muestreo y seguimiento de la c"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-18",
+      "Artículo 18. Titularidad y conservación de las muestras"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title4",
+      "art-19",
+      "Artículo 19. Obligaciones de los titulares de las explo"
     ]
   ],
   "toxinas": [
@@ -14363,6 +14417,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-18",
+      "Artículo 18. Titularidad y conservación de las muestras"
     ]
   ],
   "tomen": [
@@ -14797,6 +14857,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-14",
       "Artículo 14. Control de la calidad del agua."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-46",
+      "Artículo 46. Comité Sancionador Antidopaje."
     ]
   ],
   "toxicomanos": [
@@ -15499,6 +15565,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-88",
+      "Artículo 88. Definiciones."
     ]
   ],
   "torturas": [
@@ -17167,6 +17239,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "totalizacion": [
@@ -17709,6 +17787,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos específicos."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-3-4",
+      "Artículo 3. Clasificación de recipientes."
     ]
   ],
   "toxica": [
@@ -18597,6 +18681,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Empleos."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "topograficamente": [
@@ -21987,6 +22077,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ]
+  ],
+  "tomase": [
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-28",
+      "Artículo 28. Reincidencia y concurso de infracciones."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración en la detección de la utiliza"
+    ]
+  ],
+  "totalice": [
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
+    ]
+  ],
+  "tornillo": [
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

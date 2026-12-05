@@ -55,6 +55,12 @@ window.BOE_SEARCH_SHARDS["sy"] = {
       "title2",
       "art-4",
       "Artículo 4. Mandatos al operador del sistema en relació"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
     ]
   ],
   "symbols": [

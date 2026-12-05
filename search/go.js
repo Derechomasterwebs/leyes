@@ -4659,6 +4659,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, régimen jurídico, adscripción, "
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-4",
+      "Artículo 4. Reserva de actividad y denominación."
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title3",
+      "art-5",
+      "Artículo 5. Facultades en la instrucción de los procedi"
     ]
   ],
   "gozan": [
@@ -6317,6 +6329,66 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title9",
       "art-60",
       "Artículo 60. Solicitudes."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-17",
+      "Artículo 17. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-27",
+      "Artículo 27. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-8",
+      "Artículo 8. Iniciación del procedimiento y presentación"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-21",
+      "Artículo 21. Lucha contra el fraude."
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title3",
+      "art-6",
+      "Artículo 6. Normas comunes de los procedimientos."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-16",
+      "Artículo 16. Propuesta de resolución provisional y defi"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-17",
+      "Artículo 17. Resolución."
     ]
   ],
   "goya": [
@@ -7180,6 +7252,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
     ],
     [
       "BOE-A-2022-2852",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2021-10823",
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
@@ -8059,6 +8137,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-33",
       "Artículo 33. Inversiones susceptibles de subvención."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-13",
+      "Artículo 13. Beneficiarios y requisitos para la obtenci"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
     ]
   ],
   "golpearse": [
@@ -8453,6 +8543,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ]
+  ],
+  "gotico": [
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

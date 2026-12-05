@@ -5213,6 +5213,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-105",
       "Artículo 105. Modificación de la Disposición adicional "
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-26",
+      "Artículo 26. Criterios para la imposición de sanciones "
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-28",
+      "Artículo 28. Reincidencia y concurso de infracciones."
     ]
   ],
   "ultimaran": [
@@ -7165,6 +7177,14 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ]
+  ],
+  "ultrasonidos": [
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-9-5",
+      "Artículo 9. Inspección visual."
     ]
   ]
 };

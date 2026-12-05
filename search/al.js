@@ -11677,6 +11677,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-33",
       "Artículo 33. Procedimiento y órgano competente en mater"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Clasificación de las calderas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-4-7",
+      "Artículo 4. Etiquetado y Colores de identificación."
     ]
   ],
   "alteraciones": [
@@ -14649,6 +14679,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-2",
       "Artículo 2. Ayudas directas al transporte de viajeros."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-27",
+      "Artículo 27. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title11",
+      "art-67",
+      "Artículo 67. Minería de textos y datos."
     ]
   ],
   "alimentados": [
@@ -14717,6 +14759,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "albaranes": [
@@ -15615,6 +15663,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-57",
+      "Artículo 57. Comercialización y utilización de producto"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones avícolas"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "alusion": [
@@ -15707,6 +15773,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Actos de comparación."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
     ]
   ],
   "alimentaria": [
@@ -16665,6 +16737,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "alimenticias": [
@@ -16963,6 +17047,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-11",
       "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2021-16032",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas de control."
     ]
   ],
   "almacen": [
@@ -17603,6 +17693,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "aleatoriedad": [
@@ -21041,6 +21137,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-17",
       "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-17",
+      "Artículo 17. Resolución."
     ]
   ],
   "altas": [
@@ -24027,6 +24129,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-11",
       "Artículo 11. El Consejo Académico. Composición y funcio"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-14",
+      "Artículo 14. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas p"
     ]
   ],
   "alternativos": [
@@ -26303,6 +26417,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación de la resolución."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-20",
+      "Artículo 20. Modificación de la resolución, incumplimie"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución."
     ]
   ],
   "alegarse": [
@@ -27829,6 +27961,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación de la resolución."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificaciones."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución."
     ]
   ],
   "alcanzados": [
@@ -28727,6 +28877,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Protocolo de pruebas."
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title1",
+      "art-7",
+      "Artículo 7. Prórroga de las medidas de protección por d"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title5",
+      "art-20",
+      "Artículo 20. Controles sobre el terreno y mecanismos de"
     ]
   ],
   "alterara": [
@@ -29047,6 +29209,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. Corresponsales nacionales de Eurojust."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-15",
+      "Artículo 15. Estructuras de vencimiento prorrogable."
     ]
   ],
   "alegar": [
@@ -29727,6 +29895,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-19",
       "Artículo 19. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title3",
+      "art-6",
+      "Artículo 6. Normas comunes de los procedimientos."
     ]
   ],
   "alterada": [
@@ -31281,6 +31455,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Autorización de almacenistas de gases fluor"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-11",
+      "Artículo 11. Gestión de estiércoles en la explotación."
     ]
   ],
   "almacenaran": [
@@ -31379,6 +31559,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title11",
+      "art-67",
+      "Artículo 67. Minería de textos y datos."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "almacenados": [
@@ -35322,6 +35514,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "BOE-A-2022-2465",
       "title1",
       "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-66",
+      "Artículo 66. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-2-5",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-2-6",
       "Artículo 2. Definiciones."
     ]
   ],
@@ -39381,6 +39597,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-17",
       "Artículo 17. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
     ]
   ],
   "altera": [
@@ -41015,6 +41237,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-49",
+      "Artículo 49. Recursos contra las resoluciones del Comit"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-12",
+      "Artículo 12. Reducción de emisiones en la explotación."
     ]
   ],
   "alojado": [
@@ -42337,6 +42583,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "aludida": [
@@ -42513,6 +42765,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-90",
       "Artículo 90. Régimen de aplicación de la modificación d"
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-21",
+      "Artículo 21. Trámites previos."
     ]
   ],
   "alza": [
@@ -42815,6 +43073,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Pago de la cuantía resultante de la revisi"
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-22",
+      "Artículo 22. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-30",
+      "Artículo 30. Normas particulares para la subasta al alz"
     ]
   ],
   "alzado": [
@@ -43381,6 +43651,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. Aplicación de los complementos por mínimos"
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title2",
+      "art-9",
+      "Artículo 9. Condiciones financieras de los préstamos."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de cobertura."
     ]
   ],
   "alterando": [
@@ -43485,6 +43767,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-48",
       "Artículo 48. Concepto y alcance del derecho preferente."
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title4",
+      "art-12",
+      "Artículo 12. Signos externos de policía personal y aspe"
     ]
   ],
   "alzando": [
@@ -44171,6 +44459,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-34",
       "Artículo 34. Financiación de las operaciones de gestión"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-8-3",
+      "Artículo 8. Reparaciones."
     ]
   ],
   "alimentario": [
@@ -44785,6 +45079,42 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición de la Mesa Nacional del Regadío"
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-7",
+      "Artículo 7. Grupos de trabajo y colaboración con tercer"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-5-7",
+      "Artículo 5. Condiciones de utilización de los recipient"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-9-6",
+      "Artículo 9. Condiciones previas a la recarga."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-11",
+      "Artículo 11. Gestión de estiércoles en la explotación."
     ]
   ],
   "alquileres": [
@@ -45395,6 +45725,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "alojados": [
@@ -45577,6 +45913,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-20",
       "Artículo 20. Puntos de Entrada de Viajeros."
+    ],
+    [
+      "BOE-A-2021-10026",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
+      "Artículo primero. Modificación del Reglamento del Impue"
     ]
   ],
   "aland": [
@@ -45757,6 +46099,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Reconocimiento de la revisión excepcional d"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-4-6",
+      "Artículo 4. Centros de inspección periódica de botellas"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-5-6",
+      "Artículo 5. Centros de inspección visual de botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-7-6",
+      "Artículo 7. Inspección periódica de las botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-9-5",
+      "Artículo 9. Inspección visual."
     ]
   ],
   "alcanza": [
@@ -46263,6 +46629,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-22",
       "Artículo 22. Complementos económicos para las pensiones"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-8-8",
+      "Artículo 8. Reparaciones."
     ]
   ],
   "alojamiento": [
@@ -47570,6 +47948,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
     ],
     [
       "BOE-A-2022-2852",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2021-10823",
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
@@ -51099,6 +51483,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Gestión de estiércoles de la explotación."
+    ],
+    [
+      "BOE-A-2021-17461",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alimento": [
@@ -52829,6 +53219,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-15",
       "Artículo 15. Modificación del Real Decreto-ley 8/2021, "
+    ],
+    [
+      "BOE-A-2021-21307",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Real Decreto-ley 8/2021, d"
+    ],
+    [
+      "BOE-A-2021-17456",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-ley-8-2021-de",
+      "Artículo primero. Modificación del Real Decreto-ley 8/2"
     ]
   ],
   "alimentar": [
@@ -52957,6 +53359,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-16",
+      "Artículo 16. Convocatoria y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-26",
+      "Artículo 26. Convocatoria y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-19",
+      "Artículo 19. Publicidad de las subvenciones."
     ]
   ],
   "alumno": [
@@ -54873,6 +55293,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-34",
       "Artículo 34. Derechos."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-26",
+      "Artículo 26. Criterios para la imposición de sanciones "
     ]
   ],
   "alegasen": [
@@ -54997,6 +55423,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-13",
       "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-16",
+      "Artículo 16. Recarga de botellas mediante compresores p"
     ]
   ],
   "alava": [
@@ -56847,6 +57279,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Vocalías."
+    ],
+    [
+      "BOE-A-2021-16479",
+      "title1",
+      "art-3",
+      "Artículo 3. El Patronato."
     ]
   ],
   "aldea": [
@@ -58097,6 +58535,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos bajo los que se pueden conceder e"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisitos de la entidad colaboradora."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas p"
     ]
   ],
   "alquilen": [
@@ -59029,6 +59485,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-15",
+      "Artículo 15. Estructuras de vencimiento prorrogable."
     ]
   ],
   "almacenadas": [
@@ -59277,6 +59739,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-18",
+      "Artículo 18. Titularidad y conservación de las muestras"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title11",
+      "art-67",
+      "Artículo 67. Minería de textos y datos."
     ]
   ],
   "alivio": [
@@ -59665,6 +60139,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8",
       "Artículo 8. Control oficial del cumplimiento de la norm"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "alianzas": [
@@ -60517,6 +60997,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-2-5",
+      "Artículo 2. Definiciones."
     ]
   ],
   "almagro": [
@@ -61307,6 +61793,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "albergues": [
@@ -61763,6 +62255,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos de temperatura de los productos "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-14-3",
+      "Artículo 14. Componentes de las instalaciones."
     ]
   ],
   "alambiques": [
@@ -63443,6 +63941,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7. Cumplimiento de los compromisos adquiridos."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-55",
+      "Artículo 55. Potestad de inspección."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones avícolas"
     ]
   ],
   "alimentarias": [
@@ -63829,6 +64339,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-6",
       "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title4",
+      "art-16",
+      "Artículo 16. Registro de explotaciones avícolas."
     ]
   ],
   "alineacion": [
@@ -64083,6 +64605,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-10",
       "Artículo 10. Funciones de las demás unidades de la estr"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-2-5",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alteradores": [
@@ -68573,6 +69101,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-14",
       "Artículo 14. Mayoría de edad del condenado."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-46",
+      "Artículo 46. Comité Sancionador Antidopaje."
     ]
   ],
   "alfabeticamente": [
@@ -69013,6 +69547,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-11",
       "Artículo 11. Horario."
+    ],
+    [
+      "BOE-A-2021-19798",
+      "title1",
+      "art-3",
+      "Artículo 3. Especialidades del segundo tramo de la carr"
     ]
   ],
   "alert": [
@@ -69303,6 +69843,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-31",
       "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "albergue": [
@@ -69829,6 +70375,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aloja": [
@@ -70221,6 +70773,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-21",
       "Artículo 21. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-16",
+      "Artículo 16. Recarga de botellas mediante compresores p"
     ]
   ],
   "almudena": [
@@ -70321,6 +70879,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-20",
       "Artículo 20. Comunicación pública."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-66",
+      "Artículo 66. Definiciones."
     ]
   ],
   "alcaidia": [
@@ -71623,6 +72187,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-8",
       "Artículo 8. Información a efectos de tratamiento médico"
+    ],
+    [
+      "BOE-A-2021-16479",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, finalidad y sede."
+    ],
+    [
+      "BOE-A-2021-16479",
+      "title1",
+      "art-3",
+      "Artículo 3. El Patronato."
     ]
   ],
   "alzira": [
@@ -73923,6 +74499,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-20",
+      "Artículo 20. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alelado": [
@@ -73951,6 +74539,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-77",
       "Artículo 77. Límite de circulación de moneda metálica."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-7-6",
+      "Artículo 7. Inspección periódica de las botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-9-5",
+      "Artículo 9. Inspección visual."
     ]
   ],
   "allowance": [
@@ -74082,6 +74682,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
     ],
     [
       "BOE-A-2022-3717",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -74785,6 +75391,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title14",
+      "art-76",
+      "Artículo 76. Aplicación del principio del «país de orig"
     ]
   ],
   "alambrico": [
@@ -75119,6 +75731,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-9",
       "Artículo 9. Métodos de análisis."
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-5",
+      "Artículo 5. Funciones de la Presidencia y de la Secreta"
     ]
   ],
   "alergologia": [
@@ -75917,6 +76541,14 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ]
+  ],
+  "aliviada": [
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-4-8",
+      "Artículo 4. Instalación."
     ]
   ]
 };

@@ -7071,6 +7071,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-8",
       "Artículo 8. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio."
     ]
   ],
   "atribuciones": [
@@ -8035,6 +8041,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-26",
+      "Artículo 26. Criterios para la imposición de sanciones "
     ]
   ],
   "atender": [
@@ -10429,6 +10441,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-71",
       "Artículo 71. Cese."
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title2",
+      "art-17",
+      "Artículo 17. Gestión de derechos de cobro del Fondo."
     ]
   ],
   "atienden": [
@@ -10641,6 +10659,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-10",
       "Artículo 10. Currículo."
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
     ]
   ],
   "atiendan": [
@@ -12477,6 +12501,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-10",
       "Artículo 10. Informe de situación."
+    ],
+    [
+      "BOE-A-2021-10026",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
+      "Artículo primero. Modificación del Reglamento del Impue"
     ]
   ],
   "atenuar": [
@@ -13189,6 +13219,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-22",
       "Artículo 22. Tratamiento de datos."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-35",
+      "Artículo 35. Competencia en materia de procedimientos s"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de de"
     ]
   ],
   "atribuyendose": [
@@ -13873,6 +13915,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-14",
       "Artículo 14. Establecimiento de la región de los derech"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos para obtener la condición de de"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de de"
     ]
   ],
   "atribuyen": [
@@ -15035,6 +15089,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-41",
       "Artículo 41. Autoridad y acción de mando."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de de"
     ]
   ],
   "atendera": [
@@ -18481,6 +18541,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Aguas afectadas por la contaminación por ni"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-2-6",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-14-3",
+      "Artículo 14. Componentes de las instalaciones."
     ]
   ],
   "atestigua": [
@@ -19111,6 +19183,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-19",
       "Artículo 19. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-12-2",
+      "Artículo 12. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title5",
+      "art-21",
+      "Artículo 21. Régimen sancionador."
     ]
   ],
   "atendido": [
@@ -19923,6 +20007,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisión de evaluación."
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen económico."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisión de valoración."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-17",
+      "Artículo 17. Órgano colegiado."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión de Valoración."
     ]
   ],
   "atengan": [
@@ -20537,6 +20645,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencia y registro de tratamientos méd"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-26",
+      "Artículo 26. Criterios para la imposición de sanciones "
     ]
   ],
   "atribuible": [
@@ -20959,6 +21079,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de la prestación de servicios ga"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-9",
+      "Artículo 9. Costes indirectos."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-38",
+      "Artículo 38. Costes indirectos imputables."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación y costes indirectos imputable"
     ]
   ],
   "atribuyera": [
@@ -21317,6 +21455,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-13",
       "Artículo 13. Tutorización individual, asesoramiento con"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-5",
+      "Artículo 5. Compatibilidad con otras ayudas."
     ]
   ],
   "atraido": [
@@ -21585,6 +21729,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-4",
       "Artículo 4. Acceso y consulta al Fichero de Titularidad"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-7-8",
+      "Artículo 7. Disposición de las anomalías detectadas."
     ]
   ],
   "atribuyendola": [
@@ -21985,6 +22135,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Programas de actuación."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-90",
+      "Artículo 90. Objetivos mínimos de contratación pública "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-2-4",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-2-5",
+      "Artículo 2. Definiciones."
     ]
   ],
   "athos": [
@@ -22187,6 +22361,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-1",
+      "Artículo 1. El Cachucho como Área Marina Protegida, Zon"
     ]
   ],
   "atomica": [
@@ -22665,6 +22845,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Constancia documental de la inscripción en "
+    ],
+    [
+      "BOE-A-2021-19798",
+      "title1",
+      "art-4",
+      "Artículo 4. Cursos de especialización para la obtención"
+    ],
+    [
+      "BOE-A-2021-16479",
+      "title1",
+      "art-8",
+      "Artículo 8. Normativa de funcionamiento del Patronato."
     ]
   ],
   "atribuyese": [
@@ -23345,6 +23537,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios comunes de elegibilidad de los co"
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
     ]
   ],
   "atribuyendoles": [
@@ -23743,6 +23947,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-4",
       "Artículo 4. Integración e interoperabilidad de datos y "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-4-7",
+      "Artículo 4. Etiquetado y Colores de identificación."
     ]
   ],
   "atenuando": [
@@ -24045,6 +24255,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Funciones del CAPECC."
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-4",
+      "Artículo 4. Aprobación de la propuesta de ampliación de"
     ]
   ],
   "atribuirsele": [
@@ -24789,6 +25005,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title5",
+      "art-16",
+      "Artículo 16. Procedimiento para la solicitud y autoriza"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-11-2",
+      "Artículo 11. Modificaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-8-4",
+      "Artículo 8. Modificaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-16",
+      "Artículo 16. Recarga de botellas mediante compresores p"
     ]
   ],
   "atentar": [
@@ -24947,6 +25193,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title4",
+      "art-13",
+      "Artículo 13. Exhibición de tatuajes."
     ]
   ],
   "atane": [
@@ -25189,6 +25441,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-16",
       "Artículo 16. Obligaciones de la agrupación beneficiaria"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-11",
+      "Artículo 11. Colchón de liquidez del conjunto de cobert"
     ]
   ],
   "atraviesen": [
@@ -25803,6 +26061,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-15",
       "Artículo 15. Enajenación. Requisitos y formas."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-32",
+      "Artículo 32. Procedimiento para la adjudicación directa"
     ]
   ],
   "atribuirseles": [
@@ -26143,6 +26407,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-5",
       "Artículo 5. Accesibilidad."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-88",
+      "Artículo 88. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-13",
+      "Artículo 13. Registro de Mejores Técnicas Disponibles ("
     ]
   ],
   "atenderlo": [
@@ -26493,6 +26781,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-57",
       "Artículo 57. Medidas de gestión de riesgos en las zonas"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-29",
+      "Artículo 29. Anulación de resultados."
     ]
   ],
   "atenderlas": [
@@ -29705,6 +29999,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-17",
+      "Artículo 17. La Dirección de la Gerencia."
     ]
   ],
   "atenido": [
@@ -30047,6 +30347,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Programas de actuación."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
     ]
   ],
   "atomos": [
@@ -30901,6 +31207,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-21",
+      "Artículo 21. Sanciones."
     ]
   ],
   "atribuyendosele": [
@@ -30949,6 +31261,14 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Licencia de mecánico de a bordo."
+    ]
+  ],
+  "atemperaciones": [
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
     ]
   ]
 };

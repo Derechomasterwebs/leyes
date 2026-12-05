@@ -235,6 +235,24 @@ window.BOE_SEARCH_SHARDS["mw"] = {
       "title1",
       "art-10",
       "Artículo 10. Prestación de garantías."
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title2",
+      "art-3",
+      "Artículo 3. Fomento de la contratación a plazo mediante"
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title3",
+      "art-7",
+      "Artículo 7. Cálculo de la cuantía de la minoración."
+    ],
+    [
+      "BOE-A-2021-10584",
+      "title1",
+      "art-1",
+      "Artículo 1. Tipo impositivo aplicable del Impuesto sobr"
     ]
   ],
   "mw2": [

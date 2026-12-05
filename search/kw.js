@@ -283,6 +283,12 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title1",
       "art-9",
       "Artículo 9. Uso de los almacenamientos subterráneos bás"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-88",
+      "Artículo 88. Definiciones."
     ]
   ]
 };

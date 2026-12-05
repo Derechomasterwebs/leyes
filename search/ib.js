@@ -183,6 +183,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "iberico": [
@@ -377,6 +383,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-12",
       "Artículo 12. Supervisión del mecanismo de ajuste de los"
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title3",
+      "art-7",
+      "Artículo 7. Cálculo de la cuantía de la minoración."
     ]
   ],
   "ibericas": [
@@ -465,6 +477,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title12",
       "art-214",
       "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2021-10026",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
+      "Artículo primero. Modificación del Reglamento del Impue"
     ]
   ],
   "ibiza": [
@@ -698,6 +722,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
     ],
     [
       "BOE-A-2022-2852",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2021-10823",
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."

@@ -253,6 +253,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-9",
       "Artículo 9. Orden Ministerial por la que se aprueban la"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ]
 };

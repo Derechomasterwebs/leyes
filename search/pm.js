@@ -75,6 +75,72 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title3",
       "art-43",
       "Artículo 43. Declaración completa de superficies."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Clasificación de las calderas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Instalación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-4-3",
+      "Artículo 4. Prescripciones de seguridad."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-10-3",
+      "Artículo 10. Valores de presión de pruebas posteriores "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-4-4",
+      "Artículo 4. Instalación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-11-5",
+      "Artículo 11. Inspección periódica de los centros de rec"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-4-8",
+      "Artículo 4. Instalación."
     ]
   ],
   "pmrs": [

@@ -4743,6 +4743,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-66",
+      "Artículo 66. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "luchar": [
@@ -5819,6 +5831,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-27",
       "Artículo 27. Control de eficacia y supervisión."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-31",
+      "Artículo 31. Colaboración con las autoridades judiciale"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title13",
+      "art-73",
+      "Artículo 73. Uso de contenidos protegidos por parte de "
     ]
   ],
   "lucrativas": [
@@ -6389,6 +6413,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-145",
       "Artículo 145. Señales de reglamentación. Objeto, clases"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-4-6",
+      "Artículo 4. Centros de inspección periódica de botellas"
     ]
   ],
   "luminiscencia": [
@@ -7345,6 +7375,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-7",
       "Artículo 7. Derivados cárnicos pasteurizados."
+    ]
+  ],
+  "luminicos": [
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
     ]
   ]
 };

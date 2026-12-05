@@ -409,6 +409,24 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-5",
       "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios y requisitos."
     ]
   ],
   "pymes": [
@@ -723,6 +741,48 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title3",
       "art-31",
       "Artículo 31. La Estrategia Nacional de Contratación Púb"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-25",
+      "Artículo 25. Publicidad."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-8",
+      "Artículo 8. Beneficiarios y requisitos para la obtenció"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-22",
+      "Artículo 22. Beneficiarios y requisitos para la obtenci"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-20",
+      "Artículo 20. Publicidad."
     ]
   ],
   "pygmaeus": [

@@ -247,6 +247,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para la instalación y funcionami"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-10",
+      "Artículo 10. Inspección ante mortem de aves de corral."
     ]
   ],
   "ilicitas": [
@@ -1151,6 +1163,96 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-5",
       "Artículo 5. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos para obtener la condición de de"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y obligaciones generales."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-16",
+      "Artículo 16. Convocatoria y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-19",
+      "Artículo 19. Pago y control de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos y obligaciones comunes."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-30",
+      "Artículo 30. Control y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la obtención de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-9",
+      "Artículo 9. Ordenación e instrucción."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisión de valoración."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-17",
+      "Artículo 17. Actuaciones de comprobación, control e ins"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-20",
+      "Artículo 20. Protección de datos."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de de"
     ]
   ],
   "ilegibilidad": [
@@ -2171,6 +2273,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-control-de-las-e",
+      "Artículo único. Aprobación del Reglamento de control de"
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ilegalidad": [
@@ -4501,6 +4615,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title11",
+      "art-68",
+      "Artículo 68. Utilización de obras y otras prestaciones "
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title13",
+      "art-73",
+      "Artículo 73. Uso de contenidos protegidos por parte de "
     ]
   ],
   "ilegibles": [
@@ -4885,6 +5011,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-28",
       "Artículo 28. Requisitos generales."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title5",
+      "art-50",
+      "Artículo 50. Responsabilidad del personal que presta se"
     ]
   ],
   "ilmo": [
@@ -5361,6 +5493,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitación de alturas."
+    ]
+  ],
+  "iles": [
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

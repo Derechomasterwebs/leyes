@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2021-21096 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2021-21096"] = {
+  "idBoe": "BOE-A-2021-21096",
+  "titulo": "Real Decreto-ley 29/2021, de 21 de diciembre, por el que se adoptan medidas urgentes en el ámbito energético para el fomento de la movilidad eléctrica, el autoconsumo y el despliegue de energías renovables.",
+  "rango": "Real Decreto-ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20211221",
+  "fechaPublicacion": "20211222",
+  "fechaVigencia": "20211223",
+  "fechaActualizacionBoe": "20251220T144041Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rdl/2021/12/21/29",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 2,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Instalación de puntos de recarga en zonas de protección de las carreteras.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-21096/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO I — Fomento de la movilidad eléctrica mediante el despliegue de la infraestructura de recarga",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Puntos de recarga en concesiones en redes estatales de carreteras.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-21096/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO I — Fomento de la movilidad eléctrica mediante el despliegue de la infraestructura de recarga",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Licencias o autorizaciones previas para la instalación de puntos de recarga.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-21096/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO I — Fomento de la movilidad eléctrica mediante el despliegue de la infraestructura de recarga",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Dotaciones mínimas de recarga de vehículos eléctricos en aparcamientos adscritos a edificios de uso distintos al residencial o estacionamientos existentes no adscritos a edificios.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2021-21096/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO I — Fomento de la movilidad eléctrica mediante el despliegue de la infraestructura de recarga",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Modificación del Real Decreto 244/2019, de 5 de abril, por el que se regulan las condiciones administrativas, técnicas y económicas del autoconsumo de energía eléctrica.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2021-21096/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO II — Impulso al autoconsumo",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Modificación del Real Decreto 1183/2020, de 29 de diciembre, de acceso y conexión a las redes de transporte y distribución de energía eléctrica.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2021-21096/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO II — Impulso al autoconsumo",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

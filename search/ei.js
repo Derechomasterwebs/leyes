@@ -533,6 +533,42 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Instalación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-9-2",
+      "Artículo 9. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-6-3",
+      "Artículo 6. Puesta en servicio."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-4-4",
+      "Artículo 4. Instalación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-4-8",
+      "Artículo 4. Instalación."
     ]
   ],
   "eib": [

@@ -7133,6 +7133,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-4-7",
+      "Artículo 4. Etiquetado y Colores de identificación."
     ]
   ],
   "bulbos": [
@@ -9893,6 +9899,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-26",
       "Artículo 26. Medidas específicas que deben cumplir los "
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
     ]
   ],
   "bulgaro": [
@@ -10351,6 +10363,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title9",
       "art-101",
       "Artículo 101. Tramitación de la solicitud internacional"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones de realización de los controle"
     ]
   ],
   "bufe": [
@@ -10447,6 +10465,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-11",
       "Artículo 11. Medidas para la promoción del reciclado de"
+    ]
+  ],
+  "bungalows": [
+    [
+      "BOE-A-2021-17461",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

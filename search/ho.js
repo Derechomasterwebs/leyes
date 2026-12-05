@@ -211,6 +211,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title13",
       "art-40",
       "Artículo 40. Comisión de Adquisición e Inventario de Ve"
+    ],
+    [
+      "BOE-A-2021-21311",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios del sistema de información conta"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-20",
+      "Artículo 20. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-13-4",
+      "Artículo 13. Instalaciones para mezclas respirable de g"
     ]
   ],
   "horizonte": [
@@ -705,6 +723,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-14",
       "Artículo 14. Uso de las rentas de congestión para el pa"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-9",
+      "Artículo 9. Costes indirectos."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-38",
+      "Artículo 38. Costes indirectos imputables."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación y costes indirectos imputable"
     ]
   ],
   "homologaciones": [
@@ -935,6 +971,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-12",
       "Artículo 12. Formación en materia de protección de los "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-6-6",
+      "Artículo 6. Recarga de botellas de otros países."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-10-6",
+      "Artículo 10. Recarga de recipientes de otros países."
     ]
   ],
   "homologacion": [
@@ -2499,6 +2547,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-61",
+      "Artículo 61. Sanciones."
     ]
   ],
   "hospital": [
@@ -7171,6 +7225,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-17",
       "Artículo 17. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-17",
+      "Artículo 17. Principios generales para la valoración de"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-20",
+      "Artículo 20. Tasación alternativa."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones graves."
     ]
   ],
   "homologara": [
@@ -10745,6 +10823,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-quinto-modificacion-del-real-decreto-1620-2011-de-1",
       "Artículo quinto. Modificación del Real Decreto 1620/201"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-11-2",
+      "Artículo 11. Modificaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
     ]
   ],
   "honor": [
@@ -13169,6 +13259,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Flexibilización de la oferta formativa de t"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones de realización de los controle"
     ]
   ],
   "hospitalizacion": [
@@ -14975,6 +15071,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-7",
       "Artículo 7. Servicios Generales."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de la entidad colaboradora."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title5",
+      "art-20",
+      "Artículo 20. Controles sobre el terreno y mecanismos de"
     ]
   ],
   "homogeneizar": [
@@ -15243,6 +15357,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2021-17461",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hostales": [
@@ -15281,6 +15401,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2021-17461",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hosteleria": [
@@ -16807,6 +16933,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-10",
       "Artículo 10. Acreditación de los árbitros."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title3",
+      "art-22",
+      "Artículo 22. Participaciones significativas en el capit"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-31",
+      "Artículo 31. Designación y cese."
     ]
   ],
   "hospitalario": [
@@ -17983,6 +18121,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Prohibición de la circulación de vegetales"
+    ],
+    [
+      "BOE-A-2021-17461",
+      "title2",
+      "art-4",
+      "Artículo 4. Partes de entrada en establecimientos de ho"
     ]
   ],
   "hospitales": [
@@ -19439,6 +19583,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 49/1960, de 21 de ju"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-11",
+      "Artículo 11. Destinatarios últimos de las ayudas."
     ]
   ],
   "honorarios": [
@@ -20421,6 +20577,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-18",
       "Artículo 18. Número y placas de matrícula."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-5",
+      "Artículo 5. Cuantía de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "homologada": [
@@ -20567,6 +20735,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-9",
       "Artículo 9. Elementos de seguridad."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad subvencionable y requisitos de la"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-17",
+      "Artículo 17. Principios generales para la valoración de"
     ]
   ],
   "hotelera": [
@@ -20575,6 +20761,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-20",
       "Artículo 20. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title2",
+      "art-12",
+      "Artículo 12. Valoración de solicitudes y propuesta de r"
     ]
   ],
   "horticolas": [
@@ -20691,6 +20883,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-15",
       "Artículo 15. Aplicación de los residuos valorizables a "
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
     ]
   ],
   "homenaje": [
@@ -21389,6 +21587,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-17",
       "Artículo 17. Alimentos con defectos que no afectan a la"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-13",
+      "Artículo 13. Beneficiarios y requisitos para la obtenci"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
     ]
   ],
   "hospedaje": [
@@ -21475,6 +21697,54 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-9",
+      "Artículo 9. Costes indirectos."
+    ],
+    [
+      "BOE-A-2021-17461",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-17461",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17461",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-17461",
+      "title2",
+      "art-4",
+      "Artículo 4. Partes de entrada en establecimientos de ho"
+    ],
+    [
+      "BOE-A-2021-17461",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de registro documental."
+    ],
+    [
+      "BOE-A-2021-17461",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de comunicación."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación y costes indirectos imputable"
     ]
   ],
   "homologables": [
@@ -23461,6 +23731,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-35",
       "Artículo 35. Servicios sociales y asistencia social."
+    ],
+    [
+      "BOE-A-2021-17461",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hospederias": [
@@ -23513,6 +23789,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
     ]
   ],
   "horticultura": [
@@ -24313,6 +24595,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title2",
+      "art-7",
+      "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-10",
+      "Artículo 10. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "homopolar": [
@@ -24451,6 +24757,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos inherentes."
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title2",
+      "art-8",
+      "Artículo 8. Personal retirado."
     ]
   ],
   "horquillas": [

@@ -11795,6 +11795,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "millon": [
@@ -12103,6 +12121,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-65",
       "Artículo 65. Limitación de la exención sobre dividendos"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas p"
     ]
   ],
   "mientras": [
@@ -16973,6 +16997,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Autoliquidaciones rectificativas."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-37",
+      "Artículo 37. Financiación y distribución territorial de"
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title3",
+      "art-4",
+      "Artículo 4. Minoración de la retribución de la activida"
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title3",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación subjetivo."
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title3",
+      "art-6",
+      "Artículo 6. Ámbito de aplicación objetivo."
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title3",
+      "art-7",
+      "Artículo 7. Cálculo de la cuantía de la minoración."
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento para el cálculo, notificación"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-21",
+      "Artículo 21. Seguimiento de las actuaciones."
     ]
   ],
   "migraciones": [
@@ -24257,6 +24323,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-20",
       "Artículo 20. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuaciones subvencionables."
     ]
   ],
   "mixta": [
@@ -27161,6 +27233,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-22",
       "Artículo 22. Complementos económicos para las pensiones"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-14",
+      "Artículo 14. Concurrencia de subvenciones."
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title3",
+      "art-4",
+      "Artículo 4. Minoración de la retribución de la activida"
     ]
   ],
   "mineras": [
@@ -27499,6 +27583,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-19305",
+      "title1",
+      "articulo-septimo-modificacion-del-real-decreto-ley-25-2018-d",
+      "Artículo séptimo. Modificación del Real Decreto-ley 25/"
     ]
   ],
   "minusvalia": [
@@ -28363,6 +28453,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-85",
       "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento para el cálculo, notificación"
     ]
   ],
   "milesimas": [
@@ -28685,6 +28781,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-9",
       "Artículo 9. Opción por la inclusión de ganancias o pérd"
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de la base imponible y del im"
+    ],
+    [
+      "BOE-A-2021-10584",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de la base imponible y del im"
     ]
   ],
   "mineralogia": [
@@ -29529,6 +29637,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-16",
       "Artículo 16. Modificación del Real Decreto-ley 17/2021,"
+    ],
+    [
+      "BOE-A-2021-19305",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-ley-17-2021-de",
+      "Artículo octavo. Modificación del Real Decreto-ley 17/2"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-41",
+      "Artículo 41. Administrador especial: designación y sust"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actuaciones subvencionables."
     ]
   ],
   "minorista": [
@@ -30167,6 +30293,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-46",
       "Artículo 46. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2021-17458",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2021-17458",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title17",
+      "art-85",
+      "Artículo 85. Modificación de la Ley 7/1996, de 15 de en"
     ]
   ],
   "milesima": [
@@ -31341,6 +31485,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Determinación de la base imponible y del im"
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de la base imponible y del im"
+    ],
+    [
+      "BOE-A-2021-10584",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de la base imponible y del im"
     ]
   ],
   "migracion": [
@@ -31631,6 +31787,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-14",
       "Artículo 14. Suministradores 5G de alto riesgo y de rie"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de de"
     ]
   ],
   "minoria": [
@@ -33009,6 +33171,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-105",
       "Artículo 105. Modificación de la Disposición adicional "
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-16",
+      "Artículo 16. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-14",
+      "Artículo 14. Concurrencia de subvenciones."
     ]
   ],
   "miento": [
@@ -33531,6 +33705,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-23",
       "Artículo 23. Gestión de riesgos en el Esquema Nacional "
+    ],
+    [
+      "BOE-A-2021-19305",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-ley-17-2021-de",
+      "Artículo octavo. Modificación del Real Decreto-ley 17/2"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-12",
+      "Artículo 12. Inclusión de instrumentos financieros deri"
     ]
   ],
   "minimamente": [
@@ -34177,6 +34363,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Ámbito de aplicación de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2021-19305",
+      "title1",
+      "articulo-septimo-modificacion-del-real-decreto-ley-25-2018-d",
+      "Artículo séptimo. Modificación del Real Decreto-ley 25/"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-66",
+      "Artículo 66. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title11",
+      "art-67",
+      "Artículo 67. Minería de textos y datos."
     ]
   ],
   "minoritarios": [
@@ -35949,6 +36153,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado de estuches y embalajes de huevo"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-8-8",
+      "Artículo 8. Reparaciones."
     ]
   ],
   "mililitro": [
@@ -36885,6 +37101,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "minuto": [
@@ -37162,6 +37384,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
     ],
     [
       "BOE-A-2022-23053",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2021-12609",
       "title2",
       "art-8",
       "Artículo 8. Condiciones sobre ubicación y separación sa"
@@ -38933,6 +39161,66 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-6",
       "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de la Unión Europea, competencia y "
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico aplicable."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title2",
+      "art-7",
+      "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title2",
+      "art-8",
+      "Artículo 8. Intensidad máxima y cuantía de la subvenció"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-16",
+      "Artículo 16. Convocatoria y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-18",
+      "Artículo 18. Compatibilidad de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-29",
+      "Artículo 29. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen Jurídico aplicable."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-11",
+      "Artículo 11. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de de"
     ]
   ],
   "mibgas": [
@@ -38959,6 +39247,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de la cuantía unitaria del aj"
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title3",
+      "art-7",
+      "Artículo 7. Cálculo de la cuantía de la minoración."
     ]
   ],
   "mitigadoras": [
@@ -39425,6 +39719,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "migas": [
@@ -39863,6 +40163,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo quinto. Modificación de la Instrucción técnica"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-5-7",
+      "Artículo 5. Condiciones de utilización de los recipient"
     ]
   ],
   "miel": [
@@ -41137,6 +41443,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "minimum": [
@@ -41161,6 +41473,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-20",
       "Artículo 20. Otros requisitos generales de los aspirant"
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title4",
+      "art-14",
+      "Artículo 14. Perforaciones y similares."
     ]
   ],
   "minhap": [
@@ -41169,6 +41487,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-9",
       "Artículo 9. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-8",
+      "Artículo 8. Iniciación del procedimiento y presentación"
     ]
   ],
   "minimiza": [
@@ -41441,6 +41765,14 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-10",
       "Artículo 10. Funciones de las demás unidades de la estr"
+    ]
+  ],
+  "mitigation": [
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico aplicable."
     ]
   ]
 };

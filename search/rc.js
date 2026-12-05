@@ -69,6 +69,24 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title1",
       "art-25",
       "Artículo 25. Cumplimiento del principio de no causar da"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title6",
+      "art-27",
+      "Artículo 27. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-22",
+      "Artículo 22. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-25",
+      "Artículo 25. Cumplimiento del principio de «no causar d"
     ]
   ],
   "rco": [

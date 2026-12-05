@@ -8895,6 +8895,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-15",
       "Artículo 15. Obligaciones de los organizadores."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-9-6",
+      "Artículo 9. Condiciones previas a la recarga."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-10-7",
+      "Artículo 10. Obligaciones de las usuarias y usuarios."
     ]
   ],
   "huida": [
@@ -9401,6 +9425,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2021-17461",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "humo": [
@@ -10835,6 +10865,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones avícolas"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title3",
+      "art-14",
+      "Artículo 14. Movimiento de los animales y huevos para i"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title4",
+      "art-19",
+      "Artículo 19. Obligaciones de los titulares de las explo"
     ]
   ],
   "humanidades": [
@@ -12983,6 +13043,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-127",
       "Artículo 127. Medidas de seguridad aplicables."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "hungria": [
@@ -13543,6 +13609,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos y criterios exigibles a las ins"
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-4-6",
+      "Artículo 4. Centros de inspección periódica de botellas"
     ]
   ],
   "hurtados": [
@@ -14309,6 +14387,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-5",
       "Artículo 5. Contenido del catálogo."
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-1",
+      "Artículo 1. El Cachucho como Área Marina Protegida, Zon"
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de la ampliación del Área Marina"
     ]
   ],
   "huesna": [
@@ -14477,6 +14567,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-12",
       "Artículo 12. Inscripción en el registro de huella de ca"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-4-6",
+      "Artículo 4. Centros de inspección periódica de botellas"
     ]
   ],
   "hurtada": [
@@ -14665,6 +14761,14 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos específicos de las instalaciones"
+    ]
+  ],
+  "humidificacion": [
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
     ]
   ]
 };

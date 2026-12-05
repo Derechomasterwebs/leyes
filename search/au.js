@@ -19381,6 +19381,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title11",
       "art-59",
       "Artículo 59. Requisitos para concesión de créditos y au"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-12-2",
+      "Artículo 12. Obligaciones de las usuarias y usuarios."
     ]
   ],
   "autonomo": [
@@ -23319,6 +23325,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-11",
       "Artículo 11. Régimen aplicable en caso de incumplimient"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title2",
+      "art-7",
+      "Artículo 7. Inversiones subvencionables."
     ]
   ],
   "auditoria": [
@@ -26312,6 +26324,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
     ],
     [
       "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-15",
+      "Artículo 15. Justificación y pago de la ayuda."
+    ],
+    [
+      "BOE-A-2021-13263",
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
@@ -33811,6 +33835,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-46",
       "Artículo 46. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
     ]
   ],
   "auxiliar": [
@@ -35209,6 +35239,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-104",
       "Artículo 104. Reducciones de jornada para conciliar la "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-13-2",
+      "Artículo 13. Operadores u operadoras de calderas."
     ]
   ],
   "automatizados": [
@@ -35565,6 +35601,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de la cuantía unitaria del aj"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-18",
+      "Artículo 18. Valoración de inmuebles en garantía de pré"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title1",
+      "art-3",
+      "Artículo 3. Acciones formativas vinculadas a las exenci"
     ]
   ],
   "automaticamente": [
@@ -36601,6 +36649,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-15",
+      "Artículo 15. Justificación y pago de la ayuda."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
     ]
   ],
   "audioconferencias": [
@@ -37957,6 +38017,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Forma de acceso a la información contenida "
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-66",
+      "Artículo 66. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title13",
+      "art-73",
+      "Artículo 73. Uso de contenidos protegidos por parte de "
     ]
   ],
   "auditadas": [
@@ -39407,6 +39479,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-11",
       "Artículo 11. Itinerario de acogida."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencia y registro de tratamientos méd"
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title2",
+      "art-9",
+      "Artículo 9. Utilización de uniformes de las Fuerzas Arm"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-16",
+      "Artículo 16. Convocatoria y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-19",
+      "Artículo 19. Pago y control de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-26",
+      "Artículo 26. Convocatoria y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-30",
+      "Artículo 30. Control y pago de las ayudas."
     ]
   ],
   "autorice": [
@@ -40347,6 +40455,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-9",
       "Artículo 9. Banco Nacional de Germoplasma Forestal y de"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-55",
+      "Artículo 55. Potestad de inspección."
     ]
   ],
   "autobuses": [
@@ -46385,6 +46499,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-130",
       "Artículo 130. Forma de la solicitud."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title5",
+      "art-36",
+      "Artículo 36. Convenios de cooperación."
     ]
   ],
   "auditores": [
@@ -49699,6 +49819,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-17",
       "Artículo 17. Modificación del Real Decreto-ley 29/2021,"
+    ],
+    [
+      "BOE-A-2021-21096",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Real Decreto 244/2019, de "
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las comunidades autónomas y"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras obligaciones de las comunidades autón"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación y costes indirectos imputable"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-11",
+      "Artículo 11. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "autoconsumos": [
@@ -51079,6 +51241,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguimiento y notificación adicional del se"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificaciones."
     ]
   ],
   "autorizarla": [
@@ -52093,6 +52261,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-24",
       "Artículo 24. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title1",
+      "art-1",
+      "Artículo 1. Autorización de prórroga de los expedientes"
     ]
   ],
   "ausentado": [
@@ -53987,6 +54161,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-13",
       "Artículo 13. Deber de información."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "autorizan": [
@@ -54921,6 +55119,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-19",
+      "Artículo 19. Justificación de las subvenciones."
     ]
   ],
   "aumentando": [
@@ -55007,6 +55211,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipologías del Sello de Inclusión Social."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificaciones."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title2",
+      "art-6",
+      "Artículo 6. Subcontratación."
     ]
   ],
   "autoliquidaran": [
@@ -55283,6 +55499,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. Acuerdos, decisiones y prácticas concertad"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-8",
+      "Artículo 8. Iniciación del procedimiento y presentación"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-25",
+      "Artículo 25. Cumplimiento del principio de «no causar d"
     ]
   ],
   "autosuficiencia": [
@@ -55437,6 +55671,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title2",
+      "art-7",
+      "Artículo 7. Inversiones subvencionables."
     ]
   ],
   "autofinanciacion": [
@@ -56069,6 +56309,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Resolución."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-32",
+      "Artículo 32. Régimen de funcionamiento."
     ]
   ],
   "autocartera": [
@@ -56364,6 +56610,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
     ],
     [
       "BOE-A-2021-21660",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title6",
+      "art-27",
+      "Artículo 27. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación, gastos subvencionables, límit"
+    ],
+    [
+      "BOE-A-2021-13263",
       "title1",
       "art-14",
       "Artículo 14. Gastos subvencionables."
@@ -57323,6 +57593,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-5",
       "Artículo 5. Método de cálculo de los peajes."
+    ],
+    [
+      "BOE-A-2021-17461",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "autoliquidadas": [
@@ -57625,6 +57901,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyectos financiables."
     ]
   ],
   "ausentes": [
@@ -58639,6 +58921,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones avícolas"
     ]
   ],
   "aularios": [
@@ -59285,6 +59585,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-19",
       "Artículo 19. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2021-21311",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios del sistema de información conta"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-13",
+      "Artículo 13. Beneficiarios y requisitos para la obtenci"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
     ]
   ],
   "autocontratacion": [
@@ -60647,6 +60965,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-113",
       "Artículo 113. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-89",
+      "Artículo 89. Vehículos excluidos."
     ]
   ],
   "autismo": [
@@ -60706,6 +61030,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
     ],
     [
       "BOE-A-2022-2852",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2021-10823",
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos, cuantías y umbral de"
@@ -62913,6 +63243,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-8",
       "Artículo 8. Marcas."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "automotriz": [
@@ -62975,6 +63317,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-17",
       "Artículo 17. Inscripción de las máquinas."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad subvencionable y requisitos de la"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-5",
+      "Artículo 5. Cuantía de las subvenciones."
     ]
   ],
   "automovilistico": [
@@ -63049,6 +63403,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-18",
       "Artículo 18. Requisitos mínimos para la inscripción en "
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad subvencionable y requisitos de la"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-5",
+      "Artículo 5. Cuantía de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
     ]
   ],
   "autoadhesivo": [
@@ -63747,6 +64119,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-20",
       "Artículo 20. Otros requisitos generales de los aspirant"
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title4",
+      "art-14",
+      "Artículo 14. Perforaciones y similares."
     ]
   ],
   "autoevaluaciones": [
@@ -63761,6 +64139,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14",
       "Artículo 14. Criterio y directrices sobre la publicació"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-8",
+      "Artículo 8. Iniciación del procedimiento y presentación"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-25",
+      "Artículo 25. Cumplimiento del principio de «no causar d"
     ]
   ],
   "auspiciados": [

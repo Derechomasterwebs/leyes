@@ -1433,6 +1433,72 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-30",
       "Artículo 30. Parámetros de clasificación de los vehícul"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-10",
+      "Artículo 10. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-13-2",
+      "Artículo 13. Operadores u operadoras de calderas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-4-6",
+      "Artículo 4. Centros de inspección periódica de botellas"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-5-6",
+      "Artículo 5. Centros de inspección visual de botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-7-6",
+      "Artículo 7. Inspección periódica de las botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-9-5",
+      "Artículo 9. Inspección visual."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-3-7",
+      "Artículo 3. Tipos de acoplamientos de salida."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-5-7",
+      "Artículo 5. Condiciones de utilización de los recipient"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-9-6",
+      "Artículo 9. Condiciones previas a la recarga."
     ]
   ],
   "isla": [
@@ -2251,6 +2317,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-28",
       "Artículo 28. Modificación del Real Decreto-ley 20/2021,"
+    ],
+    [
+      "BOE-A-2021-21096",
+      "title1",
+      "art-2",
+      "Artículo 2. Puntos de recarga en concesiones en redes e"
+    ],
+    [
+      "BOE-A-2021-18275",
+      "title1",
+      "art-4",
+      "Artículo 4. No tributación en el Impuesto sobre la Rent"
     ]
   ],
   "islenos": [
@@ -2317,6 +2395,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-36",
       "Artículo 36. Codificación de instrumentos financieros."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones de información a inversores y"
     ]
   ],
   "israelitas": [

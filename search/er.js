@@ -2857,6 +2857,30 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-23",
+      "Artículo 23. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-13-3",
+      "Artículo 13. Otros controles."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-9-4",
+      "Artículo 9. Obligaciones de las usuarios y usuarios."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-10-7",
+      "Artículo 10. Obligaciones de las usuarias y usuarios."
     ]
   ],
   "erradicar": [
@@ -4435,6 +4459,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-26",
       "Artículo 26. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2021-18275",
+      "title1",
+      "art-4",
+      "Artículo 4. No tributación en el Impuesto sobre la Rent"
     ]
   ],
   "erigidos": [
@@ -4729,6 +4759,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-5",
       "Artículo 5. Definición de la situación de vulnerabilida"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title1",
+      "art-3",
+      "Artículo 3. Acciones formativas vinculadas a las exenci"
     ]
   ],
   "eras": [
@@ -4911,6 +4947,32 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-10",
       "Artículo 10. Prohibición de la circulación de vegetales"
+    ]
+  ],
+  "erp": [
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-8-3",
+      "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-7-8",
+      "Artículo 7. Disposición de las anomalías detectadas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-8-8",
+      "Artículo 8. Reparaciones."
     ]
   ]
 };

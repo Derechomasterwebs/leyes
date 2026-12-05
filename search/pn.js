@@ -63,6 +63,18 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "title1",
       "art-5",
       "Artículo 5. Identificación, seguimiento y notificación "
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "pnacc": [
@@ -207,6 +219,12 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "title1",
       "art-5",
       "Artículo 5. Identificación, seguimiento y notificación "
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ]
 };

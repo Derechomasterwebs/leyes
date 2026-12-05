@@ -25,6 +25,18 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title1",
       "art-12",
       "Artículo 12. Financiación y distribución territorial de"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title1",
+      "art-3",
+      "Artículo 3. Limitaciones presupuestarias y control."
     ]
   ],
   "411m": [
@@ -265,6 +277,30 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title1",
       "art-9",
       "Artículo 9. Distribución territorial de las subvencione"
+    ]
+  ],
+  "41cc": [
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-21",
+      "Artículo 21. Financiación y distribución territorial de"
+    ]
+  ],
+  "410c": [
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-37",
+      "Artículo 37. Financiación y distribución territorial de"
+    ]
+  ],
+  "410f": [
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación, gastos subvencionables, límit"
     ]
   ]
 };

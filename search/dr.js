@@ -723,6 +723,30 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-14",
       "Artículo 14. Información para la vigilancia."
+    ],
+    [
+      "BOE-A-2021-14167",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-14167",
+      "title1",
+      "art-2",
+      "Artículo 2. Estrategia Nacional sobre Adicciones."
+    ],
+    [
+      "BOE-A-2021-14167",
+      "title1",
+      "art-3",
+      "Artículo 3. Planes de acción de la Estrategia Nacional "
+    ],
+    [
+      "BOE-A-2021-14167",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Estrategia Nacional sobr"
     ]
   ],
   "dramaticos": [
@@ -1051,6 +1075,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
     ]
   ],
   "dragados": [
@@ -1415,6 +1445,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-20",
       "Artículo 20. Creación del Consejo Español de Drogodepen"
+    ],
+    [
+      "BOE-A-2021-14167",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-14167",
+      "title1",
+      "art-2",
+      "Artículo 2. Estrategia Nacional sobre Adicciones."
+    ],
+    [
+      "BOE-A-2021-14167",
+      "title1",
+      "art-3",
+      "Artículo 3. Planes de acción de la Estrategia Nacional "
     ]
   ],
   "drogodependientes": [

@@ -11775,6 +11775,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Elementos básicos de la imagen corporativa "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-15-2",
+      "Artículo 15. Normas UNE para la aplicación de la ITC."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-10-4",
+      "Artículo 10. Normas UNE para la aplicación de la ITC."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-17",
+      "Artículo 17. Normas UNE para la aplicación de la ITC."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-12-5",
+      "Artículo 12. Normas UNE para la aplicación de la ITC."
     ]
   ],
   "ediciones": [
@@ -11879,6 +11909,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-40",
       "Artículo 40. Devolución de gastos y concesión de ayudas"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-15-2",
+      "Artículo 15. Normas UNE para la aplicación de la ITC."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-10-4",
+      "Artículo 10. Normas UNE para la aplicación de la ITC."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-17",
+      "Artículo 17. Normas UNE para la aplicación de la ITC."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-12-5",
+      "Artículo 12. Normas UNE para la aplicación de la ITC."
     ]
   ],
   "edictal": [

@@ -139,6 +139,18 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title3",
       "art-34",
       "Artículo 34. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-15",
+      "Artículo 15. Justificación y pago de la ayuda."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
     ]
   ]
 };

@@ -369,6 +369,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "les": [
@@ -2667,6 +2673,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Autoridad competente y autoridades de inspe"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-13",
+      "Artículo 13. Beneficiarios y requisitos para la obtenci"
     ]
   ],
   "legales": [
@@ -8897,6 +8909,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones de realización de los controle"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de bienestar de las aves de cor"
     ]
   ],
   "legislativo": [
@@ -10715,6 +10739,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-13-3",
+      "Artículo 13. Otros controles."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-9-4",
+      "Artículo 9. Obligaciones de las usuarios y usuarios."
     ]
   ],
   "lentamente": [
@@ -11345,6 +11381,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-21",
       "Artículo 21. Garantías de identificación e información."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-8-6",
+      "Artículo 8. Rechazo y retirada de las botellas defectuo"
     ]
   ],
   "legitimo": [
@@ -12543,6 +12585,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Prestación extraordinaria por cese de activ"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-9",
+      "Artículo 9. Prestación extraordinaria por cese de activ"
     ]
   ],
   "lenguaje": [
@@ -13241,6 +13289,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
     ]
   ],
   "lectivos": [
@@ -13414,6 +13468,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
     ],
     [
       "BOE-A-2022-2852",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2021-10823",
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
@@ -18705,6 +18771,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-177",
       "Artículo 177. Resolución del expediente."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-38",
+      "Artículo 38. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-41",
+      "Artículo 41. Finalización del procedimiento."
     ]
   ],
   "legitima": [
@@ -19601,6 +19679,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento de autorización de uso de los"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title11",
+      "art-67",
+      "Artículo 67. Minería de textos y datos."
     ]
   ],
   "lealtad": [
@@ -20149,6 +20233,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-36",
       "Artículo 36. Relaciones con otras Fuerzas y Cuerpos de "
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-91",
+      "Artículo 91. Obligaciones de cooperación e información."
     ]
   ],
   "legislativas": [
@@ -23329,6 +23419,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-23",
       "Artículo 23. Financiación."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-3",
+      "Artículo 3. Recursos económicos."
     ]
   ],
   "lesivas": [
@@ -28399,6 +28495,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-37",
+      "Artículo 37. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-14-3",
+      "Artículo 14. Componentes de las instalaciones."
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-9",
+      "Artículo 9. Prestación extraordinaria por cese de activ"
     ]
   ],
   "legalizados": [
@@ -29433,6 +29547,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-88",
       "Artículo 88. Ejercicio de acciones y disposición de la "
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title3",
+      "art-22",
+      "Artículo 22. Participaciones significativas en el capit"
     ]
   ],
   "leyendas": [
@@ -30423,6 +30543,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos de temperatura de los productos "
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-20",
+      "Artículo 20. Inversiones elegibles."
     ]
   ],
   "legibilidad": [
@@ -35001,6 +35127,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones y objetivos."
+    ],
+    [
+      "BOE-A-2021-16479",
+      "title1",
+      "art-7",
+      "Artículo 7. Sesiones del Patronato."
     ]
   ],
   "lectivo": [
@@ -35277,6 +35409,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-21",
       "Artículo 21. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-55",
+      "Artículo 55. Potestad de inspección."
     ]
   ],
   "legalizada": [
@@ -36005,6 +36143,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title13",
       "art-38",
       "Artículo 38. Adquisición de vehículos."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
     ]
   ],
   "lectivas": [
@@ -36274,6 +36424,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
     ],
     [
       "BOE-A-2022-2852",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2021-10823",
       "title2",
       "art-3",
       "Artículo 3. Cuantías de las becas y ayudas al estudio d"
@@ -38945,6 +39101,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Aplicación de estiércoles, productos ferti"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lenosas": [
@@ -40815,6 +40977,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-31",
       "Artículo 31. Publicidad y difusión de las subvenciones "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-12-4",
+      "Artículo 12. Emplazamiento de la zona de recarga."
     ]
   ],
   "legionella": [
@@ -41071,6 +41239,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-157",
       "Artículo 157."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
     ]
   ],
   "lejia": [
@@ -41121,6 +41301,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-174",
       "Artículo 174."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
     ]
   ],
   "lealmente": [

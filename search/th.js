@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["th"] = {
       "title2",
       "art-29",
       "Artículo 29. Subvenciones a entidades y organizaciones "
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico aplicable."
     ]
   ],
   "thc": [
@@ -117,6 +123,20 @@ window.BOE_SEARCH_SHARDS["th"] = {
       "title1",
       "art-9",
       "Artículo 9. La enseñanza de idiomas a distancia."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico aplicable."
+    ]
+  ],
+  "thyssen": [
+    [
+      "BOE-A-2021-11677",
+      "title1",
+      "art-2",
+      "Artículo 2. Otorgamiento de la garantía del Estado a la"
     ]
   ]
 };

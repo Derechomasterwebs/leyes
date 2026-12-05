@@ -2339,6 +2339,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title9",
       "art-29",
       "Artículo 29. Donaciones especiales."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-20",
+      "Artículo 20. Desafectación de los bienes inmuebles."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title4",
+      "art-35",
+      "Artículo 35. Adquisición de equipamiento para la seguri"
     ]
   ],
   "onomastica": [
@@ -2627,6 +2639,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-33",
       "Artículo 33. Formación."
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyectos financiables."
     ]
   ],
   "ondas": [
@@ -3357,6 +3375,14 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-9",
       "Artículo 9. Responsabilidad del especialista o de la es"
+    ]
+  ],
+  "onerosamente": [
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ]
 };

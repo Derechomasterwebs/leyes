@@ -3595,6 +3595,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-37",
       "Artículo 37. Crédito extraordinario en el Ministerio de"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title6",
+      "art-26",
+      "Artículo 26. Obligaciones específicas de las comunidade"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-33",
+      "Artículo 33. Normas de aplicación a la gestión y contro"
     ]
   ],
   "gestionados": [
@@ -5833,6 +5845,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-16",
       "Artículo 16. Derecho de desistimiento de los participan"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-32",
+      "Artículo 32. Procedimiento para la adjudicación directa"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas p"
     ]
   ],
   "gestores": [
@@ -10049,6 +10085,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Límite de ingresos y otros requisitos."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title13",
+      "art-73",
+      "Artículo 73. Uso de contenidos protegidos por parte de "
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
     ]
   ],
   "gerentes": [
@@ -10617,6 +10671,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-13",
       "Artículo 13. Comunicación al Ministerio de Agricultura,"
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-4",
+      "Artículo 4. Aprobación de la propuesta de ampliación de"
     ]
   ],
   "generar": [
@@ -16699,6 +16759,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "gestionan": [
@@ -17121,6 +17187,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Oficinas de Transferencia de Conocimiento."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-22",
+      "Artículo 22. Órganos competentes para ordenar e instrui"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-17",
+      "Artículo 17. Órganos competentes para ordenar e instrui"
     ]
   ],
   "genitales": [
@@ -17473,6 +17551,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-11",
       "Artículo 11. Organización y funcionamiento del Banco de"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "genetica": [
@@ -18009,6 +18093,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Monitorización y desafección de las unidade"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
     ]
   ],
   "genealogico": [
@@ -18161,6 +18251,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones objeto de subvención y gastos s"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "gestor": [
@@ -19703,6 +19805,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-24",
       "Artículo 24. Puesta en servicio de la instalación."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-20",
+      "Artículo 20. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-2-3",
+      "Artículo 2. Definiciones."
     ]
   ],
   "generalista": [
@@ -20795,6 +20909,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligaciones de remisión de información."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-66",
+      "Artículo 66. Definiciones."
     ]
   ],
   "generan": [
@@ -21121,6 +21241,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. Gestión de estiércoles de la explotación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-28",
+      "Artículo 28. Adjudicación y pago."
     ]
   ],
   "geolocalizacion": [
@@ -21183,6 +21321,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Difusión."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actuaciones subvencionables."
     ]
   ],
   "generasen": [
@@ -21251,6 +21395,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-84",
       "Artículo 84. Excedencia voluntaria."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-28",
+      "Artículo 28. Adjudicación y pago."
     ]
   ],
   "gestora": [
@@ -26425,6 +26575,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-69",
       "Artículo 69. Solicitud de autorización de ensayo clínic"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "gestoras": [
@@ -28515,6 +28671,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Oficinas de Transferencia de Conocimiento."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-equipos-a-presio",
+      "Artículo único. Aprobación del Reglamento de equipos a "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-2-3",
+      "Artículo 2. Definiciones."
     ]
   ],
   "generadora": [
@@ -28667,6 +28841,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Oficinas de Transferencia de Conocimiento."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-1-3",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-2-3",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-3-3",
+      "Artículo 3. Categorías."
     ]
   ],
   "gestiones": [
@@ -29619,6 +29811,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación de la resolución."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución."
     ]
   ],
   "generalmente": [
@@ -30281,6 +30485,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-9",
+      "Artículo 9. Costes indirectos."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title4",
+      "art-27",
+      "Artículo 27. Activos de cobertura admisibles para otros"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-38",
+      "Artículo 38. Costes indirectos imputables."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación y costes indirectos imputable"
     ]
   ],
   "gestione": [
@@ -30937,6 +31165,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title14",
+      "art-77",
+      "Artículo 77. Ejercicio de los derechos de retransmisión"
     ]
   ],
   "generico": [
@@ -31395,6 +31629,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-14",
       "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación, gastos subvencionables, límit"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
     ]
   ],
   "geotecnico": [
@@ -31495,6 +31741,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-15",
       "Artículo 15. Análisis de riesgo y registro y análisis d"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Clasificación de las calderas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-1-5",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-3-5",
+      "Artículo 3. Clasificación de los depósitos criogénicos."
     ]
   ],
   "generalizar": [
@@ -34591,6 +34855,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-18",
       "Artículo 18. Sistemas de recuperación de costes."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "geograficamente": [
@@ -38319,6 +38589,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title43",
       "art-41-9",
       "Artículo 41. Vertidos directos de contaminantes en agua"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-18",
+      "Artículo 18. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "generalizadas": [
@@ -38455,6 +38737,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-13-3",
+      "Artículo 13. Otros controles."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-9-4",
+      "Artículo 9. Obligaciones de las usuarios y usuarios."
     ]
   ],
   "gestionarlos": [
@@ -38649,6 +38943,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones objeto de subvención y gastos s"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "gestionables": [
@@ -38669,6 +38975,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-74",
       "Artículo 74. Procedimiento de asignación de la titulari"
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title2",
+      "art-3",
+      "Artículo 3. Fomento de la contratación a plazo mediante"
     ]
   ],
   "gestionable": [
@@ -38683,6 +38995,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title2",
+      "art-3",
+      "Artículo 3. Fomento de la contratación a plazo mediante"
     ]
   ],
   "geotermia": [
@@ -39241,6 +39559,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
     ]
   ],
   "gerontologica": [
@@ -39813,6 +40137,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-63",
       "Artículo 63. Solicitud de calificación de medicamento e"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-6",
+      "Artículo 6. Gestión del AMP y de la ZEC de El Cachucho."
     ]
   ],
   "geoespaciales": [
@@ -40367,6 +40715,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-35",
       "Artículo 35. Carácter temático de la cartografía catast"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
     ]
   ],
   "georreferenciado": [
@@ -41385,6 +41739,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-23",
       "Artículo 23. Publicidad de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-17",
+      "Artículo 17. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title6",
+      "art-26",
+      "Artículo 26. Obligaciones específicas de las comunidade"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-28",
+      "Artículo 28. Publicidad."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras obligaciones de las comunidades autón"
     ]
   ],
   "gestalgar": [
@@ -41761,6 +42145,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-11",
       "Artículo 11. Organización y funcionamiento del Banco de"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "generacional": [
@@ -42293,6 +42689,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyectos financiables."
     ]
   ],
   "geolocalizadas": [
@@ -42317,6 +42719,44 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ]
+  ],
+  "geolocalizar": [
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "geoposicionamiento": [
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la obtención de las ayudas."
+    ]
+  ],
+  "genomicos": [
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
+    ]
+  ],
+  "generable": [
+    [
+      "BOE-A-2021-14974",
+      "title2",
+      "art-3",
+      "Artículo 3. Fomento de la contratación a plazo mediante"
     ]
   ]
 };

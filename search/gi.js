@@ -1911,6 +1911,210 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-12",
       "Artículo 12. Cesión de inmuebles públicos a Casa 47."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title1",
+      "articulo-unico-aprobacion-del-estatuto",
+      "Artículo único. Aprobación del Estatuto."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-3",
+      "Artículo 3. Recursos económicos."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen presupuestario, económico-financier"
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen de personal."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-9",
+      "Artículo 9. Potestades administrativas."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-10",
+      "Artículo 10. Fin de la vía administrativa."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-11",
+      "Artículo 11. Los órganos de gobierno y ejecutivos."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-12",
+      "Artículo 12. La Presidencia."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-13",
+      "Artículo 13. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-14",
+      "Artículo 14. Competencias del Consejo Rector."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-15",
+      "Artículo 15. La Comisión Delegada."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-16",
+      "Artículo 16. Normas de funcionamiento del Consejo Recto"
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-17",
+      "Artículo 17. La Dirección de la Gerencia."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-18",
+      "Artículo 18. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-19",
+      "Artículo 19. Competencia para enajenar."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-20",
+      "Artículo 20. Desafectación de los bienes inmuebles."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-21",
+      "Artículo 21. Trámites previos."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-23",
+      "Artículo 23. Pago aplazado."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-24",
+      "Artículo 24. Pliegos de condiciones."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-25",
+      "Artículo 25. Mesa de licitación."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad de la subasta."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos de participación."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-28",
+      "Artículo 28. Adjudicación y pago."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-29",
+      "Artículo 29. Formalización."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-30",
+      "Artículo 30. Normas particulares para la subasta al alz"
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-32",
+      "Artículo 32. Procedimiento para la adjudicación directa"
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-33",
+      "Artículo 33. Permuta de bienes y derechos."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title4",
+      "art-34",
+      "Artículo 34. Adquisición de bienes inmuebles o derechos"
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title5",
+      "art-36",
+      "Artículo 36. Convenios de cooperación."
     ]
   ],
   "gis": [

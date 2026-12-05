@@ -810,5 +810,13 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "articulo-quinto",
       "Artículo quinto."
     ]
+  ],
+  "yacija": [
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ]
   ]
 };

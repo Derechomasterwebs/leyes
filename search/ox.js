@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "oxodegradable": [
@@ -123,6 +129,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-3",
       "Artículo 3. Limitación general de emisiones para buques"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-88",
+      "Artículo 88. Definiciones."
     ]
   ],
   "oxido": [
@@ -379,6 +391,42 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-1-5",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-3-5",
+      "Artículo 3. Clasificación de los depósitos criogénicos."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-7-6",
+      "Artículo 7. Inspección periódica de las botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-9-5",
+      "Artículo 9. Inspección visual."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-13-4",
+      "Artículo 13. Instalaciones para mezclas respirable de g"
     ]
   ],
   "oxidante": [
@@ -386,6 +434,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "BOE-A-1984-2215",
       "title3",
       "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-2-5",
       "Artículo 2. Definiciones."
     ]
   ],
@@ -425,6 +479,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-7",
       "Artículo 7. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-3-5",
+      "Artículo 3. Clasificación de los depósitos criogénicos."
     ]
   ],
   "oxigenoterapia": [
@@ -483,6 +543,30 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title2",
       "art-116",
       "Artículo 116. Porcentajes de pérdidas admisibles en los"
+    ]
+  ],
+  "oxida": [
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "oxipotencial": [
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-2-5",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "oxidables": [
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ]
 };

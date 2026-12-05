@@ -25357,6 +25357,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-14",
       "Artículo 14. Reglas para el llamamiento de candidatos i"
+    ],
+    [
+      "BOE-A-2021-21311",
+      "title1",
+      "art-6",
+      "Artículo 6. Centro de Desarrollo Informático de la Inte"
+    ],
+    [
+      "BOE-A-2021-16479",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, finalidad y sede."
     ]
   ],
   "funcionario": [
@@ -26363,6 +26375,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-24",
       "Artículo 24. Fiabilidad y disponibilidad."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-13-2",
+      "Artículo 13. Operadores u operadoras de calderas."
     ]
   ],
   "fundacion": [
@@ -28193,6 +28217,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-19",
       "Artículo 19. Atención a la salud integral de las person"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title4",
+      "art-27",
+      "Artículo 27. Activos de cobertura admisibles para otros"
     ]
   ],
   "fusionados": [
@@ -30461,6 +30491,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-9",
       "Artículo 9. Factores de riesgo a analizar por los sujet"
+    ],
+    [
+      "BOE-A-2021-21311",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios del sistema de información conta"
+    ],
+    [
+      "BOE-A-2021-21311",
+      "title1",
+      "art-6",
+      "Artículo 6. Centro de Desarrollo Informático de la Inte"
     ]
   ],
   "funcionar": [
@@ -30811,6 +30853,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-24",
       "Artículo 24. Fiabilidad y disponibilidad."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-23",
+      "Artículo 23. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-7-2",
+      "Artículo 7. Sistemas de vigilancia de las calderas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-7-8",
+      "Artículo 7. Disposición de las anomalías detectadas."
     ]
   ],
   "fumando": [
@@ -32861,6 +32921,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-22",
       "Artículo 22. Medidas comunes para la gestión de segurid"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios y requisitos."
     ]
   ],
   "funciona": [
@@ -33629,6 +33695,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-101",
       "Artículo 101. Tramitación de la solicitud internacional"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-38",
+      "Artículo 38. Iniciación del procedimiento sancionador."
     ]
   ],
   "funcionaria": [
@@ -34345,6 +34417,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisión de evaluación."
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "funerario": [
@@ -37345,6 +37423,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-12",
       "Artículo 12. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fundamentara": [
@@ -40383,6 +40467,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-44",
       "Artículo 44. Proceso electoral."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title3",
+      "art-22",
+      "Artículo 22. Participaciones significativas en el capit"
     ]
   ],
   "funcionado": [
@@ -40397,6 +40487,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-31",
       "Artículo 31. Retribución por costes variables de genera"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-10-7",
+      "Artículo 10. Obligaciones de las usuarias y usuarios."
     ]
   ],
   "fundamentado": [
@@ -40813,6 +40909,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
     ]
   ],
   "funerarias": [
@@ -41091,6 +41193,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-88",
       "Artículo 88. Modalidades y reglas de concesión."
+    ],
+    [
+      "BOE-A-2021-11677",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 5/2015, d"
     ]
   ],
   "fungibles": [
@@ -41727,6 +41835,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title22",
       "art-454",
       "Art. 454."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-89",
+      "Artículo 89. Vehículos excluidos."
     ]
   ],
   "fueloleos": [
@@ -42043,6 +42157,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-20",
+      "Artículo 20. Inversiones elegibles."
     ]
   ],
   "fumado": [
@@ -42849,6 +42969,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-60",
       "Artículo 60. Plan Sanitario del Agua en las zonas de ab"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de las usuarias y usuarios."
     ]
   ],
   "fungible": [
@@ -43058,6 +43184,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
     ],
     [
       "BOE-A-2021-21660",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación, gastos subvencionables, límit"
+    ],
+    [
+      "BOE-A-2021-13263",
       "title1",
       "art-14",
       "Artículo 14. Gastos subvencionables."
@@ -43328,6 +43466,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
     ],
     [
       "BOE-A-2022-2852",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2021-10823",
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
@@ -44067,6 +44211,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
     ]
   ],
   "fueleu": [
@@ -44611,6 +44761,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-43",
       "Artículo 43. Empleo de la fuerza."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "furgones": [
@@ -45299,6 +45455,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-14",
       "Artículo 14. Programas operativos presentados por organ"
+    ]
+  ],
+  "fundido": [
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
     ]
   ]
 };

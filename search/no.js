@@ -9033,6 +9033,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisión de evaluación."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-38",
+      "Artículo 38. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-46",
+      "Artículo 46. Comité Sancionador Antidopaje."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-41",
+      "Artículo 41. Administrador especial: designación y sust"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión de Valoración."
+    ],
+    [
+      "BOE-A-2021-12611",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "notificara": [
@@ -11625,6 +11655,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos y obligaciones del operador del pu"
+    ],
+    [
+      "BOE-A-2021-21652",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2021-11677",
+      "title1",
+      "art-2",
+      "Artículo 2. Otorgamiento de la garantía del Estado a la"
     ]
   ],
   "normativas": [
@@ -12805,6 +12847,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-26",
       "Artículo 26. Actas de evaluación."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title3",
+      "art-22",
+      "Artículo 22. Participaciones significativas en el capit"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-31",
+      "Artículo 31. Designación y cese."
     ]
   ],
   "notorio": [
@@ -26797,6 +26851,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-8",
       "Artículo 8. Servicios extraordinarios."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones de realización de los controle"
     ]
   ],
   "noche": [
@@ -27719,6 +27779,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-2-4",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-2-8",
+      "Artículo 2. Definiciones."
     ]
   ],
   "notificadas": [
@@ -28429,6 +28501,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-174",
       "Artículo 174. Instrucción del expediente."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title13",
+      "art-73",
+      "Artículo 73. Uso de contenidos protegidos por parte de "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-4",
+      "Artículo 4. Instalación."
     ]
   ],
   "normalizada": [
@@ -28917,6 +29001,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-18",
       "Artículo 18. Condiciones de los equipos y materiales."
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title1",
+      "art-2",
+      "Artículo 2. Expediente de regulación temporal de empleo"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficios en materia de cotización de los "
     ]
   ],
   "notifique": [
@@ -31491,6 +31587,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones de realización de los controle"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-8",
+      "Artículo 8. Iniciación del procedimiento y presentación"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento, presentación "
     ]
   ],
   "nominativamente": [
@@ -31544,6 +31658,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
     ],
     [
       "BOE-A-2021-21660",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-13263",
       "title1",
       "art-14",
       "Artículo 14. Gastos subvencionables."
@@ -36039,6 +36159,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-78",
       "Artículo 78. Comité del Plan Nacional contra el Radón."
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title2",
+      "art-4",
+      "Artículo 4. Personal en las situaciones de servicio act"
     ]
   ],
   "nota": [
@@ -39393,6 +39519,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-45",
       "Artículo 45. Procedimiento de suspensión y revocación a"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-13",
+      "Artículo 13. Accidentes."
     ]
   ],
   "normalizados": [
@@ -40037,6 +40175,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-6",
       "Artículo 6. Solicitud de autorización de comercializaci"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-45",
+      "Artículo 45. Notificaciones."
     ]
   ],
   "normalizadas": [
@@ -43597,6 +43741,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-79",
       "Artículo 79. Servicios de telecomunicaciones, de radiod"
+    ],
+    [
+      "BOE-A-2021-10026",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
+      "Artículo primero. Modificación del Reglamento del Impue"
     ]
   ],
   "noveno": [
@@ -44145,6 +44295,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 49/1960, de 21 de ju"
+    ],
+    [
+      "BOE-A-2021-19305",
+      "title1",
+      "articulo-noveno-modificacion-del-real-decreto-104-2010-de-5-",
+      "Artículo noveno. Modificación del Real Decreto 104/2010"
     ]
   ],
   "nonies": [
@@ -45559,6 +45715,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-38",
       "Artículo 38. Motivos del cese."
+    ],
+    [
+      "BOE-A-2021-12611",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "noticias": [
@@ -46753,6 +46915,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-28",
       "Artículo 28. Llamamiento y efectos de la renuncia al mi"
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-17",
+      "Artículo 17. La Dirección de la Gerencia."
     ]
   ],
   "nombrarlos": [
@@ -47160,6 +47328,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
     ],
     [
       "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-15",
+      "Artículo 15. Justificación y pago de la ayuda."
+    ],
+    [
+      "BOE-A-2021-13263",
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
@@ -50639,6 +50819,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-26",
       "Artículo 26. Contenido del informe sobre el estado de l"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios de valoración."
     ]
   ],
   "novedosas": [
@@ -50831,6 +51017,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-1",
+      "Artículo 1. El Cachucho como Área Marina Protegida, Zon"
     ]
   ],
   "nocturna": [
@@ -51007,6 +51199,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-88",
+      "Artículo 88. Definiciones."
     ]
   ],
   "noroeste": [
@@ -51839,6 +52037,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-16",
       "Artículo 16. Plazos de identificación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "nodrizas": [
@@ -52961,6 +53165,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-11",
       "Artículo 11. Faltas muy graves."
+    ]
+  ],
+  "novo": [
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-13",
+      "Artículo 13. Beneficiarios y requisitos para la obtenci"
     ]
   ]
 };

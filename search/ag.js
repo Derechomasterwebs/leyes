@@ -2929,6 +2929,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-3",
       "Artículo 3. Impugnación de actos."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-21",
+      "Artículo 21. Trámites previos."
     ]
   ],
   "agrupar": [
@@ -9689,6 +9695,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-18",
       "Artículo 18. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title5",
+      "art-21",
+      "Artículo 21. Régimen sancionador."
     ]
   ],
   "agropecuaria": [
@@ -9781,6 +9793,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Responsabilidades en materia de formación, "
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de higiene, bi"
     ]
   ],
   "agregados": [
@@ -10538,6 +10556,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2021-21660",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y duración de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2021-13263",
       "title1",
       "art-1",
       "Artículo 1. Objeto."
@@ -13905,6 +13953,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-2",
       "Artículo 2. Colegios de Protésicos Dentales."
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title3",
+      "art-7",
+      "Artículo 7. Cálculo de la cuantía de la minoración."
     ]
   ],
   "agilidad": [
@@ -14835,6 +14889,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Exención de la obligación de cotizar a favo"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title1",
+      "art-7",
+      "Artículo 7. Prórroga de las medidas de protección por d"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-8",
+      "Artículo 8. Exención en la cotización a favor de los tr"
     ]
   ],
   "agrupaciones": [
@@ -17303,6 +17369,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-13",
       "Artículo 13. Resultados e informe de evaluación."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-37",
+      "Artículo 37. Financiación y distribución territorial de"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación por cese de actividad compatibl"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-13",
+      "Artículo 13. Resultados e informe de evaluación."
     ]
   ],
   "agota": [
@@ -17599,6 +17695,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas de control."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y resolución."
     ]
   ],
   "agrupadas": [
@@ -18815,6 +18917,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios generales del servicio de recarg"
+    ],
+    [
+      "BOE-A-2021-21311",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios del sistema de información conta"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones de información a inversores y"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-13",
+      "Artículo 13. Registro de Mejores Técnicas Disponibles ("
     ]
   ],
   "agrupando": [
@@ -19209,6 +19329,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-26",
       "Artículo 26. Información sobre el cálculo del tipo impo"
+    ],
+    [
+      "BOE-A-2021-21096",
+      "title1",
+      "art-2",
+      "Artículo 2. Puntos de recarga en concesiones en redes e"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de cobertura."
     ]
   ],
   "agravamiento": [
@@ -19837,6 +19969,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Reconocimiento de las organizaciones de pro"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructuras intragrupo de bonos garantizad"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones de información a inversores y"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-19",
+      "Artículo 19. Justificación de las subvenciones."
     ]
   ],
   "agiles": [
@@ -20057,6 +20213,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-26",
       "Artículo 26. Información sobre el cálculo del tipo impo"
+    ],
+    [
+      "BOE-A-2021-21096",
+      "title1",
+      "art-2",
+      "Artículo 2. Puntos de recarga en concesiones en redes e"
     ]
   ],
   "agilizacion": [
@@ -21862,6 +22024,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2022-2852",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2021-21311",
+      "title1",
+      "art-6",
+      "Artículo 6. Centro de Desarrollo Informático de la Inte"
+    ],
+    [
+      "BOE-A-2021-10823",
       "title4",
       "art-9",
       "Artículo 9. Cálculo de la renta familiar."
@@ -24051,6 +24225,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-9",
       "Artículo 9. Prestación extraordinaria para personas con"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de bienestar de las aves de cor"
     ]
   ],
   "agraviado": [
@@ -24451,6 +24631,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title11",
       "art-177",
       "Artículo 177. Resolución del expediente."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios de valoración."
     ]
   ],
   "agresion": [
@@ -25643,6 +25829,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-6",
       "Artículo 6. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title13",
+      "art-73",
+      "Artículo 73. Uso de contenidos protegidos por parte de "
     ]
   ],
   "agotamiento": [
@@ -26155,6 +26347,60 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-14",
       "Artículo 14. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-6",
+      "Artículo 6. Convocatoria y régimen de concesión."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios comunes de elegibilidad de los co"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-13-3",
+      "Artículo 13. Otros controles."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-9-4",
+      "Artículo 9. Obligaciones de las usuarios y usuarios."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title1",
+      "art-7",
+      "Artículo 7. Prórroga de las medidas de protección por d"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas p"
     ]
   ],
   "agrarios": [
@@ -28461,6 +28707,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-32",
       "Artículo 32. Retenciones aplicables a las cesiones de d"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad subvencionable y requisitos de la"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "agroturismo": [
@@ -29541,6 +29799,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-10",
       "Artículo 10. Gestión de estiércoles de la explotación."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad subvencionable y requisitos de la"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-11",
+      "Artículo 11. Gestión de estiércoles en la explotación."
     ]
   ],
   "agrupadoras": [
@@ -30401,6 +30671,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-27",
+      "Artículo 27. Circunstancias agravantes."
     ]
   ],
   "agonistas": [
@@ -30577,6 +30853,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas adicionales y acciones reforzadas."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-37",
+      "Artículo 37. Financiación y distribución territorial de"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de higiene, bi"
     ]
   ],
   "agotando": [
@@ -30641,6 +30935,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión directa de subvenciones a Socieda"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title2",
+      "art-10",
+      "Artículo 10. Mecanismo de flexibilidad."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-15",
+      "Artículo 15. Mecanismo de flexibilidad."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios comunes de elegibilidad de los co"
     ]
   ],
   "agotase": [
@@ -31397,6 +31709,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-70",
       "Artículo 70. Exposición de los miembros del público en "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-3-4",
+      "Artículo 3. Clasificación de recipientes."
     ]
   ],
   "agroclimatologicas": [
@@ -31677,6 +31995,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-11",
       "Artículo 11. Reducción de emisiones en la explotación."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-18",
+      "Artículo 18. Actuaciones subvencionables."
     ]
   ],
   "agresivas": [
@@ -31807,6 +32131,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-8",
       "Art. 8. Prácticas obligatorias."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
     ]
   ],
   "agarrar": [
@@ -32731,6 +33061,28 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-11",
       "Artículo 11. Acuerdos, decisiones y prácticas concertad"
+    ]
+  ],
+  "agromecanicos": [
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
+    ]
+  ],
+  "agenciatributaria": [
+    [
+      "BOE-A-2021-15312",
+      "title3",
+      "art-6",
+      "Artículo 6. Normas comunes de los procedimientos."
     ]
   ]
 };

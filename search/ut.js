@@ -6315,6 +6315,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-13",
       "Artículo 13. Actualización de las pensiones del extingu"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-10",
+      "Artículo 10. Clases de controles."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-56",
+      "Artículo 56. Decomiso."
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyectos financiables."
     ]
   ],
   "utilizaran": [
@@ -8927,6 +8945,42 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-19",
       "Artículo 19. Información sobre las tarifas."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-19",
+      "Artículo 19. Responsabilidad del deportista y de las de"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-12",
+      "Artículo 12. Otras obligaciones de las comunidades autó"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-2-3",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-2-4",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras obligaciones de las comunidades autón"
     ]
   ],
   "utilicen": [
@@ -15775,6 +15829,36 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-22",
       "Artículo 22. Papel de las partes interesadas e interfac"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-90",
+      "Artículo 90. Objetivos mínimos de contratación pública "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-2-5",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-2-6",
+      "Artículo 2. Definiciones."
     ]
   ],
   "utilizandolas": [
@@ -15917,6 +16001,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-6",
       "Artículo 6. Requisitos de las personas aspirantes."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "utilidades": [
@@ -16143,6 +16233,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "utilizaciones": [
@@ -16313,6 +16409,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-7",
       "Artículo 7. Contenido y forma de las reivindicaciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-65",
+      "Artículo 65. Objeto y ámbito de aplicación."
     ]
   ],
   "uti": [
@@ -16379,6 +16481,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-5",
       "Artículo 5. Contenido del catálogo."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Instalación."
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-1",
+      "Artículo 1. El Cachucho como Área Marina Protegida, Zon"
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de la ampliación del Área Marina"
     ]
   ],
   "utillaje": [
@@ -16456,6 +16576,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
     ],
     [
       "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title2",
+      "art-7",
+      "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2021-12609",
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
@@ -16550,6 +16688,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
     ],
     [
       "BOE-A-2022-23053",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2021-12609",
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"

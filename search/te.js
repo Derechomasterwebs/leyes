@@ -28115,6 +28115,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la actualización de las pensio"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title1",
+      "art-7",
+      "Artículo 7. Prórroga de las medidas de protección por d"
     ]
   ],
   "testigos": [
@@ -30463,6 +30469,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-37",
       "Artículo 37. Compromisos de las personas, empresas y de"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-66",
+      "Artículo 66. Definiciones."
     ]
   ],
   "ter": [
@@ -36569,6 +36581,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Exámenes."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-34",
+      "Artículo 34. Autorización para los programas de bonos g"
     ]
   ],
   "terminales": [
@@ -37357,6 +37375,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-24",
       "Artículo 24. Deber de colaboración en la aprobación y e"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-equipos-a-presio",
+      "Artículo único. Aprobación del Reglamento de equipos a "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-1-5",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-1-8",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "telematicos": [
@@ -41949,6 +41985,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-16",
       "Artículo 16. Propuesta de resolución provisional y defi"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2021-14167",
+      "title1",
+      "art-3",
+      "Artículo 3. Planes de acción de la Estrategia Nacional "
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de cobertura."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-13",
+      "Artículo 13. Propuesta de resolución provisional y defi"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-16",
+      "Artículo 16. Ordenación e instrucción del procedimiento"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-16",
+      "Artículo 16. Propuesta de resolución provisional y defi"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación y costes indirectos imputable"
     ]
   ],
   "tesis": [
@@ -42217,6 +42295,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-12",
       "Artículo 12. Segunda fase de evaluación de las solicitu"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los proyectos de inversión y "
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios de evaluación de las solicitudes"
     ]
   ],
   "tenido": [
@@ -44671,6 +44767,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos para solicitar los reconocimient"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-12",
+      "Artículo 12. Prestación extraordinaria de cese de activ"
     ]
   ],
   "tenidas": [
@@ -45402,6 +45504,54 @@ window.BOE_SEARCH_SHARDS["te"] = {
     ],
     [
       "BOE-A-2021-21660",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la resolución, incumplimie"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-18",
+      "Artículo 18. Compatibilidad de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-20",
+      "Artículo 20. Modificación de la resolución, incumplimie"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-31",
+      "Artículo 31. Modificación de la resolución, incumplimie"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-16",
+      "Artículo 16. Reintegro y graduación de incumplimientos."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-21",
+      "Artículo 21. Modificación de la resolución, incumplimie"
+    ],
+    [
+      "BOE-A-2021-13263",
       "title1",
       "art-18",
       "Artículo 18. Modificación de la resolución."
@@ -50593,6 +50743,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-44",
       "Artículo 44. Trato a las víctimas, testigos y colectivo"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-20",
+      "Artículo 20. Infracciones en materia de dopaje."
     ]
   ],
   "tenerla": [
@@ -50679,6 +50835,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los y las deportistas a lo"
     ]
   ],
   "tecnologicos": [
@@ -54487,6 +54649,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-57",
       "Artículo 57. Modificaciones de la autorización."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-66",
+      "Artículo 66. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title11",
+      "art-67",
+      "Artículo 67. Minería de textos y datos."
     ]
   ],
   "termales": [
@@ -56025,6 +56199,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10026",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
+      "Artículo primero. Modificación del Reglamento del Impue"
     ]
   ],
   "tercios": [
@@ -60373,6 +60553,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-34",
       "Artículo 34. Asesoramiento sobre incentivos y medidas d"
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title3",
+      "art-6",
+      "Artículo 6. Normas comunes de los procedimientos."
     ]
   ],
   "tendencia": [
@@ -60943,6 +61129,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-6",
+      "Artículo 6. Garantías de la emisión."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-40",
+      "Artículo 40. Efectos de la resolución o concurso de la "
     ]
   ],
   "terminados": [
@@ -64299,6 +64497,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-40",
       "Artículo 40. Obligaciones de los titulares de las autor"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-2-3",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tecnicamente": [
@@ -65195,6 +65405,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-40",
       "Artículo 40. Instalaciones interiores."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-5",
+      "Artículo 5. Cuantía de las subvenciones."
     ]
   ],
   "terremotos": [
@@ -65693,6 +65909,66 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de bonos garantizados."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-6",
+      "Artículo 6. Garantías de la emisión."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-7",
+      "Artículo 7. Naturaleza y régimen del conjunto de cobert"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro especial del conjunto de cobertura"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-39",
+      "Artículo 39. Obligaciones de cooperación."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-41",
+      "Artículo 41. Administrador especial: designación y sust"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-42",
+      "Artículo 42. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-43",
+      "Artículo 43. Segregación material y transmisión de los "
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-46",
+      "Artículo 46. Liquidación del patrimonio separado."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-47",
+      "Artículo 47. Pago a los tenedores de bonos garantizados"
     ]
   ],
   "telecomunicacion": [
@@ -67047,6 +67323,54 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos específicos de las instalaciones"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-18",
+      "Artículo 18. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-1-3",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-2-3",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
     ]
   ],
   "terapeuticas": [
@@ -68389,6 +68713,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-5",
       "Artículo 5. Solicitud de exclusión del régimen de comer"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-14",
+      "Artículo 14. Seguimiento de hitos y objetivos y control"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las comunidades autónomas y"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-11",
+      "Artículo 11. Destinatarios últimos de las ayudas."
     ]
   ],
   "termico": [
@@ -68781,6 +69129,102 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-16",
       "Artículo 16. Donación de alimentos."
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2021-17458",
+      "title1",
+      "art-2",
+      "Artículo 2. Mejora de la protección de los beneficiario"
+    ],
+    [
+      "BOE-A-2021-17458",
+      "title1",
+      "art-3",
+      "Artículo 3. Incremento de la disponibilidad presupuesta"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title2",
+      "art-7",
+      "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-20",
+      "Artículo 20. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Clasificación de las calderas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-10-2",
+      "Artículo 10. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-8-3",
+      "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-2-5",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-8-8",
+      "Artículo 8. Reparaciones."
     ]
   ],
   "tesorero": [
@@ -68947,6 +69391,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-24",
       "Artículo 24. Régimen especial de devengo del Impuesto G"
+    ],
+    [
+      "BOE-A-2021-10026",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
+      "Artículo primero. Modificación del Reglamento del Impue"
     ]
   ],
   "telefonos": [
@@ -69563,6 +70013,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los transportistas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-13-3",
+      "Artículo 13. Otros controles."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-9-4",
+      "Artículo 9. Obligaciones de las usuarios y usuarios."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de bienestar de las aves de cor"
     ]
   ],
   "temperatura": [
@@ -70165,6 +70639,120 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-18",
       "Artículo 18. Formación del personal."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Clasificación de las calderas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-11-2",
+      "Artículo 11. Modificaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-2-3",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-3-3",
+      "Artículo 3. Categorías."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-2-4",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-3-4",
+      "Artículo 3. Clasificación de recipientes."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-4-4",
+      "Artículo 4. Instalación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-2-5",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-2-8",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-4-8",
+      "Artículo 4. Instalación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-10-7",
+      "Artículo 10. Obligaciones de las usuarias y usuarios."
     ]
   ],
   "tendido": [
@@ -70679,6 +71267,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-66",
+      "Artículo 66. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-1-8",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-2-8",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-10-7",
+      "Artículo 10. Obligaciones de las usuarias y usuarios."
     ]
   ],
   "teu": [
@@ -71205,6 +71817,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-90",
       "Artículo 90. Reingreso desde situaciones que no comport"
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-33",
+      "Artículo 33. Permuta de bienes y derechos."
     ]
   ],
   "templo": [
@@ -73349,6 +73967,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-69",
       "Artículo 69. Defensor judicial en caso de desaparición."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-41",
+      "Artículo 41. Finalización del procedimiento."
     ]
   ],
   "tenerlos": [
@@ -73468,6 +74092,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
     ],
     [
       "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y obligaciones generales."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2021-13263",
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
@@ -73663,6 +74305,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Selección y nombramiento del miembro nacion"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-41",
+      "Artículo 41. Administrador especial: designación y sust"
     ]
   ],
   "teniente": [
@@ -76279,6 +76927,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-16",
       "Artículo 16. Secretaría de Estado de Cooperación Intern"
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyectos financiables."
     ]
   ],
   "tensiones": [
@@ -76467,6 +77121,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Aprobación de una línea de avales para la c"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-10-7",
+      "Artículo 10. Obligaciones de las usuarias y usuarios."
     ]
   ],
   "tenedora": [
@@ -76711,6 +77371,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-9",
       "Artículo 9. Estructura orgánica y funcionamiento."
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los proyectos de inversión y "
     ]
   ],
   "tenian": [
@@ -77875,6 +78547,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de bienestar de las aves de cor"
     ]
   ],
   "telefonico": [
@@ -78799,6 +79477,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-32",
       "Artículo 32. Autorización de comercialización."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-55",
+      "Artículo 55. Potestad de inspección."
     ]
   ],
   "terrazas": [
@@ -79233,6 +79917,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-15",
       "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-34",
+      "Artículo 34. Autorización para los programas de bonos g"
     ]
   ],
   "tensionado": [
@@ -79593,6 +80283,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "termotratamientos": [
@@ -83847,6 +84555,54 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-45",
       "Artículo 45. Procedimiento de suspensión y revocación a"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title1",
+      "art-6",
+      "Artículo 6. Agencia Estatal Comisión Española para la L"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades que comprenden los controles de"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencia y registro de tratamientos méd"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-17",
+      "Artículo 17. Autorizaciones de uso terapéutico."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-19",
+      "Artículo 19. Responsabilidad del deportista y de las de"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-20",
+      "Artículo 20. Infracciones en materia de dopaje."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-26",
+      "Artículo 26. Criterios para la imposición de sanciones "
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-47",
+      "Artículo 47. Competencias del Comité Sancionador Antido"
     ]
   ],
   "teorias": [
@@ -83953,6 +84709,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-20",
+      "Artículo 20. Infracciones en materia de dopaje."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-21",
+      "Artículo 21. Sanciones."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-29",
+      "Artículo 29. Anulación de resultados."
     ]
   ],
   "termicos": [
@@ -84075,6 +84849,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Prácticas permitidas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-8-3",
+      "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-8-8",
+      "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "tenerife": [
@@ -85489,6 +86287,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-150",
       "Artículo 150. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title4",
+      "art-19",
+      "Artículo 19. Obligaciones de los titulares de las explo"
     ]
   ],
   "teniendola": [
@@ -85553,6 +86357,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-425",
       "Artículo 425 (1)."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-12",
+      "Artículo 12. Inclusión de instrumentos financieros deri"
     ]
   ],
   "teletransmision": [
@@ -86937,6 +87747,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-127",
       "Artículo 127. Medidas de seguridad aplicables."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "tecia": [
@@ -87991,6 +88813,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
     ]
   ],
   "terrarios": [
@@ -88147,6 +88975,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-40",
       "Artículo 40. Instalaciones interiores."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-8-3",
+      "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "texturas": [
@@ -88827,6 +89667,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-26",
       "Artículo 26. Medidas específicas que deben cumplir los "
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y duración de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-12",
+      "Artículo 12. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-17",
+      "Artículo 17. Tramitación y resolución."
     ]
   ],
   "termostato": [
@@ -90215,6 +91073,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-9",
       "Artículo 9. Ejercicios prácticos."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-30",
+      "Artículo 30. Funciones."
     ]
   ],
   "tentaderos": [
@@ -90439,6 +91303,92 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-25",
       "Artículo 25. Serenidad, prudencia y firmeza."
+    ]
+  ],
+  "technical": [
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico aplicable."
+    ]
+  ],
+  "termoplastica": [
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-10",
+      "Artículo 10. Inversiones elegibles."
+    ]
+  ],
+  "termometros": [
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-2-5",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "termostatos": [
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de las usuarias y usuarios."
+    ]
+  ],
+  "teja": [
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
+    ]
+  ],
+  "termosolar": [
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-1-3",
+      "Artículo 1. Ámbito de aplicación."
+    ]
+  ],
+  "templados": [
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-2-3",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "templado": [
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-2-3",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "termografias": [
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-10-7",
+      "Artículo 10. Obligaciones de las usuarias y usuarios."
+    ]
+  ],
+  "teneros": [
+    [
+      "BOE-A-2021-12609",
+      "title4",
+      "art-16",
+      "Artículo 16. Registro de explotaciones avícolas."
     ]
   ]
 };

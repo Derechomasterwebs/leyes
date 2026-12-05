@@ -1049,6 +1049,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title5",
+      "art-10",
+      "Artículo 10. Solicitud de autorización de uso de una em"
     ]
   ],
   "ambiente": [
@@ -7321,6 +7327,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-5",
       "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-55",
+      "Artículo 55. Potestad de inspección."
     ]
   ],
   "ampararse": [
@@ -10319,6 +10331,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-17",
       "Artículo 17. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title12",
+      "art-71",
+      "Artículo 71. Uso de obras y prestaciones fuera del circ"
     ]
   ],
   "ampliar": [
@@ -11475,6 +11493,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-22",
       "Artículo 22. Competencias de la División de Supervisión"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-8-8",
+      "Artículo 8. Reparaciones."
     ]
   ],
   "ampliando": [
@@ -13379,6 +13409,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-70",
       "Artículo 70. Exenciones de peaje."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-89",
+      "Artículo 89. Vehículos excluidos."
     ]
   ],
   "amejoramiento": [
@@ -13903,6 +13939,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-9",
       "Artículo 9. Régimen de comunicaciones de información."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-20",
+      "Artículo 20. Infracciones en materia de dopaje."
     ]
   ],
   "ampliarse": [
@@ -14463,6 +14505,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-10",
       "Artículo 10. Evaluación de la documentación técnica y e"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-19",
+      "Artículo 19. Pago y control de las subvenciones."
     ]
   ],
   "amortizacion": [
@@ -15873,6 +15921,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-18",
       "Artículo 18. Funcionamiento."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-8",
+      "Artículo 8. Distribución del presupuesto."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-14",
+      "Artículo 14. Seguimiento de hitos y objetivos y control"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las comunidades autónomas y"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación y costes indirectos imputable"
     ]
   ],
   "amortizar": [
@@ -16031,6 +16103,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-31",
       "Artículo 31. Beneficiario y cesión de la indemnización."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-8",
+      "Artículo 8. Reglas comunes para los activos de cobertur"
     ]
   ],
   "ambulancia": [
@@ -17539,6 +17617,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-18",
       "Artículo 18. Sistemas de recuperación de costes."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio."
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-4",
+      "Artículo 4. Aprobación de la propuesta de ampliación de"
     ]
   ],
   "amplio": [
@@ -17841,6 +17931,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Suministro de alimentos de producción propi"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title1",
+      "art-6",
+      "Artículo 6. Agencia Estatal Comisión Española para la L"
     ]
   ],
   "amparandose": [
@@ -18541,6 +18637,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-5",
       "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-9",
+      "Artículo 9. Potestades administrativas."
+    ],
+    [
+      "BOE-A-2021-17276",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-ley-5-2010-de",
+      "Artículo tercero. Modificación del Real Decreto-ley 5/2"
     ]
   ],
   "amplie": [
@@ -18853,6 +18961,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-8",
       "Artículo 8. Efectos comunes de la integración."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Requisito de sobregarantía."
     ]
   ],
   "amueblados": [
@@ -19423,6 +19537,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividades prohibidas."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "amparara": [
@@ -19655,6 +19775,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-11",
       "Artículo 11. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title2",
+      "art-16",
+      "Artículo 16. Reintegro por incumplimiento."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de cobertura."
     ]
   ],
   "ampliatorio": [
@@ -20277,6 +20409,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-2",
       "Artículo 2. Concesión de una ampliación de crédito dest"
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title2",
+      "art-13",
+      "Artículo 13. Resolución y notificación."
     ]
   ],
   "amenazados": [
@@ -21441,6 +21579,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-14",
       "Artículo 14. Sanciones."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-21",
+      "Artículo 21. Sanciones."
     ]
   ],
   "amparada": [
@@ -23275,6 +23419,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Reducción de emisiones en la explotación."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-10",
+      "Artículo 10. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-12",
+      "Artículo 12. Reducción de emisiones en la explotación."
     ]
   ],
   "ambiciosos": [
@@ -23853,6 +24015,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-11",
       "Artículo 11. Organización y funcionamiento del Banco de"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "america": [
@@ -24281,6 +24455,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Secretaría General del Tesoro y Financiació"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-15",
+      "Artículo 15. Estructuras de vencimiento prorrogable."
     ]
   ],
   "ampliarlo": [
@@ -26061,6 +26241,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyectos financiables."
     ]
   ],
   "ambientacion": [
@@ -26401,6 +26587,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-12",
       "Artículo 12. Productos fertilizantes nitrogenados."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aminometilfosfonico": [
@@ -27303,6 +27495,40 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ]
+  ],
+  "ambientalistas": [
+    [
+      "BOE-A-2021-16479",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, finalidad y sede."
+    ]
+  ],
+  "amp": [
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de la ampliación del Área Marina"
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación del segundo Plan de gestión del "
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-6",
+      "Artículo 6. Gestión del AMP y de la ZEC de El Cachucho."
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de infracciones y sanciones."
     ]
   ]
 };

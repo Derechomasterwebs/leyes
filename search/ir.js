@@ -969,6 +969,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-60",
       "Artículo 60. Solicitudes."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title11",
+      "art-67",
+      "Artículo 67. Minería de textos y datos."
     ]
   ],
   "ira": [
@@ -2707,6 +2719,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-50",
+      "Artículo 50. Órganos competentes, procedimiento y presc"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
     ]
   ],
   "irrecurrible": [
@@ -4487,6 +4511,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrucción y ordenación."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-17",
+      "Artículo 17. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-27",
+      "Artículo 27. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-21",
+      "Artículo 21. Lucha contra el fraude."
     ]
   ],
   "irrevocable": [
@@ -4855,6 +4897,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-11",
       "Artículo 11. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-47",
+      "Artículo 47. Competencias del Comité Sancionador Antido"
     ]
   ],
   "irrelevante": [
@@ -5131,6 +5179,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-62",
       "Artículo 62. Requisitos generales para la estancia o re"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title3",
+      "art-22",
+      "Artículo 22. Participaciones significativas en el capit"
     ]
   ],
   "irrecurribles": [
@@ -5865,6 +5919,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-26",
       "Artículo 26. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación por cese de actividad compatibl"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-11",
+      "Artículo 11. Prestación extraordinaria de cese de activ"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-12",
+      "Artículo 12. Prestación extraordinaria de cese de activ"
     ]
   ],
   "irrogase": [
@@ -6687,6 +6759,34 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisión de garantía de calidad y seguridad"
+    ]
+  ],
+  "irrigadas": [
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-13",
+      "Artículo 13. Beneficiarios y requisitos para la obtenci"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
+    ]
+  ],
+  "irrigada": [
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-13",
+      "Artículo 13. Beneficiarios y requisitos para la obtenci"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
     ]
   ]
 };

@@ -539,6 +539,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-32",
       "Artículo 32. Presentación de solicitudes de arbitraje."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-44",
+      "Artículo 44. Publicación de las resoluciones sancionado"
     ]
   ],
   "vuelva": [
@@ -1595,6 +1601,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-32",
       "Artículo 32. Reducción o retirada de las condiciones de"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-13",
+      "Artículo 13. Planificación de los controles."
     ]
   ],
   "vulneraciones": [
@@ -6107,6 +6119,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-4",
       "Artículo 4. Zonas vulnerables."
+    ],
+    [
+      "BOE-A-2021-17458",
+      "title1",
+      "art-1",
+      "Artículo 1. Incremento de los descuentos del bono socia"
+    ],
+    [
+      "BOE-A-2021-17458",
+      "title1",
+      "art-2",
+      "Artículo 2. Mejora de la protección de los beneficiario"
+    ],
+    [
+      "BOE-A-2021-10584",
+      "title1",
+      "art-1",
+      "Artículo 1. Tipo impositivo aplicable del Impuesto sobr"
     ]
   ],
   "vui": [

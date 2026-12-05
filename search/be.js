@@ -5537,6 +5537,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-19",
       "Artículo 19. Beneficios en la cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title13",
+      "art-73",
+      "Artículo 73. Uso de contenidos protegidos por parte de "
     ]
   ],
   "beneficioso": [
@@ -5865,6 +5871,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8",
       "Artículo 8. El Patronato."
+    ],
+    [
+      "BOE-A-2021-16479",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, finalidad y sede."
+    ],
+    [
+      "BOE-A-2021-16479",
+      "title1",
+      "art-3",
+      "Artículo 3. El Patronato."
+    ],
+    [
+      "BOE-A-2021-16479",
+      "title1",
+      "art-5",
+      "Artículo 5. Funcionamiento del Patronato."
     ]
   ],
   "beneficas": [
@@ -7667,6 +7691,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-16",
       "Artículo 16. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-36",
+      "Artículo 36. Hitos, objetivos e indicadores."
     ]
   ],
   "bebidas": [
@@ -9587,6 +9617,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-6",
       "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y obligaciones generales."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-66",
+      "Artículo 66. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos y obligaciones comunes."
     ]
   ],
   "beneficiado": [
@@ -9919,6 +9973,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-16",
+      "Artículo 16. Convocatoria y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-19",
+      "Artículo 19. Pago y control de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-30",
+      "Artículo 30. Control y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los beneficiarios."
     ]
   ],
   "beneficencia": [
@@ -10217,6 +10295,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-15",
       "Artículo 15. Obligaciones de los organizadores."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "belico": [
@@ -10591,6 +10675,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-20",
       "Artículo 20. Medidas de apoyo a la industria gas intens"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-31",
+      "Artículo 31. Colaboración con las autoridades judiciale"
     ]
   ],
   "benefician": [
@@ -11063,6 +11153,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-25",
       "Artículo 25. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title2",
+      "art-7",
+      "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficios en materia de cotización de los "
     ]
   ],
   "benefactores": [
@@ -11567,6 +11669,48 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "becarios": [
@@ -11638,6 +11782,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
     ],
     [
       "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-13263",
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
@@ -12731,6 +12881,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-6",
       "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad subvencionable y requisitos de la"
     ]
   ],
   "besaran": [
@@ -12965,6 +13121,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos específicos para la autorización"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "beneficiarlos": [
@@ -13117,6 +13279,20 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-23",
       "Artículo 23. Respeto por la historia y tradiciones del "
+    ]
+  ],
+  "berberia": [
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de bienestar de las aves de cor"
     ]
   ]
 };

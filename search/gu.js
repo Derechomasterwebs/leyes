@@ -1419,6 +1419,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-9",
       "Artículo 9. Tipos de procedimientos."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantías en la práctica de los controles."
     ]
   ],
   "guias": [
@@ -9107,6 +9113,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-28",
       "Artículo 28. Marca de matrícula de prueba."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title17",
+      "art-82",
+      "Artículo 82. Modificación del texto refundido de la Ley"
     ]
   ],
   "guarderia": [
@@ -10915,6 +10927,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-31",
       "Artículo 31. Deberes en el desempeño de sus funciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title4",
+      "art-19",
+      "Artículo 19. Obligaciones de los titulares de las explo"
     ]
   ],
   "guiara": [
@@ -11707,6 +11725,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-43",
       "Artículo 43. Resolución de los expedientes disciplinari"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-7-6",
+      "Artículo 7. Inspección periódica de las botellas."
     ]
   ],
   "guardadas": [

@@ -12129,6 +12129,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-18",
       "Artículo 18. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
     ]
   ],
   "tiempos": [
@@ -13929,6 +13935,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-29",
       "Artículo 29. Colaboración con las universidades y otras"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-59",
+      "Artículo 59. Infracciones graves."
     ]
   ],
   "tituladas": [
@@ -15227,6 +15245,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-127",
       "Artículo 127. Medidas de seguridad aplicables."
+    ],
+    [
+      "BOE-A-2021-10026",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-por-el-que-se-r",
+      "Artículo segundo. Modificación del Reglamento por el qu"
     ]
   ],
   "tiendan": [
@@ -15803,6 +15827,48 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-8",
+      "Artículo 8. Distribución del presupuesto."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de las comunidades autónomas "
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-19",
+      "Artículo 19. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-15",
+      "Artículo 15. Intensidad máxima y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones de las comunidades autónomas."
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-14",
+      "Artículo 14. Cuantía de las ayudas."
     ]
   ],
   "tipologia": [
@@ -16805,6 +16871,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-50",
       "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-11",
+      "Artículo 11. Colchón de liquidez del conjunto de cobert"
     ]
   ],
   "tipicas": [
@@ -17267,6 +17339,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-8",
       "Artículo 8. La dirección del instituto."
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyectos financiables."
     ]
   ],
   "tipifique": [
@@ -17795,6 +17873,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-8",
       "Artículo 8. Funciones de la Comisión de Riesgos por Cue"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title4",
+      "art-27",
+      "Artículo 27. Activos de cobertura admisibles para otros"
     ]
   ],
   "timbrados": [
@@ -18651,6 +18735,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-88",
+      "Artículo 88. Definiciones."
     ]
   ],
   "tirada": [
@@ -19515,6 +19605,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-21",
       "Artículo 21. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-39",
+      "Artículo 39. Alegaciones y medios de prueba."
     ]
   ],
   "tie": [
@@ -19901,6 +19997,84 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-6",
       "Artículo 6. Empresas conservadoras de ascensores. Decla"
+    ],
+    [
+      "BOE-A-2021-20630",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-12-2013-de-2-de-agosto",
+      "Artículo único. Modificación de la Ley 12/2013, de 2 de"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-4",
+      "Artículo 4. Instalación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-11-2",
+      "Artículo 11. Modificaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-6-3",
+      "Artículo 6. Puesta en servicio."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-12-3",
+      "Artículo 12. Mantenimiento."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-3-6",
+      "Artículo 3. Centro de recarga de botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-4-6",
+      "Artículo 4. Centros de inspección periódica de botellas"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-12-4",
+      "Artículo 12. Emplazamiento de la zona de recarga."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-7-7",
+      "Artículo 7. Centros de recarga de gases."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-8-8",
+      "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-10-7",
+      "Artículo 10. Obligaciones de las usuarias y usuarios."
     ]
   ],
   "tintas": [
@@ -20257,6 +20431,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-6",
       "Artículo 6. Seguimiento del cumplimiento del Código de "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-13-2",
+      "Artículo 13. Operadores u operadoras de calderas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-2-3",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-2-4",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-5-6",
+      "Artículo 5. Centros de inspección visual de botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-2-8",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ticket": [
@@ -20419,6 +20623,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-53",
       "Artículo 53. Concepto."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tipologicas": [
@@ -20917,6 +21127,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-7",
       "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-16",
+      "Artículo 16. Convocatoria y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-26",
+      "Artículo 26. Convocatoria y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-19",
+      "Artículo 19. Publicidad de las subvenciones."
     ]
   ],
   "tireostatico": [
@@ -21563,6 +21791,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-26",
       "Artículo 26. Empleo del título de persona Académica."
+    ],
+    [
+      "BOE-A-2021-17276",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-34-2006-de-30-de-oct",
+      "Artículo primero. Modificación de la Ley 34/2006, de 30"
     ]
   ],
   "tietar": [

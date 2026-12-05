@@ -117,6 +117,24 @@ window.BOE_SEARCH_SHARDS["mv"] = {
       "title4",
       "art-19",
       "Artículo 19. Invalidación y retirada del pasaporte fito"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-12",
+      "Artículo 12. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-21",
+      "Artículo 21. Financiación y distribución territorial de"
     ]
   ]
 };

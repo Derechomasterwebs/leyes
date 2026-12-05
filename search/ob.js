@@ -12447,6 +12447,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-8",
+      "Artículo 8. Iniciación del procedimiento y presentación"
     ]
   ],
   "obtenidos": [
@@ -16621,6 +16627,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-17",
+      "Artículo 17. Actuaciones de comprobación, control e ins"
     ]
   ],
   "obstaculizacion": [
@@ -22501,6 +22519,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-12",
       "Artículo 12. Evaluación."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-10",
+      "Artículo 10. Inspección ante mortem de aves de corral."
     ]
   ],
   "obtenida": [
@@ -26519,6 +26549,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-17",
       "Artículo 17. Título de Graduado en Educación Secundaria"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title14",
+      "art-79",
+      "Artículo 79. Transmisión de programas mediante inyecció"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de evaluación de las solicitudes"
     ]
   ],
   "obran": [
@@ -29097,6 +29139,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-15",
       "Artículo 15. Disciplina."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-87",
+      "Artículo 87. Ámbito de aplicación."
     ]
   ],
   "observados": [
@@ -30205,6 +30253,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-21",
       "Artículo 21. Procedimiento para la actualización."
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación por cese de actividad compatibl"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-11",
+      "Artículo 11. Prestación extraordinaria de cese de activ"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-12",
+      "Artículo 12. Prestación extraordinaria de cese de activ"
     ]
   ],
   "observar": [
@@ -32467,6 +32533,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title11",
       "art-177",
       "Artículo 177. Resolución del expediente."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-14",
+      "Artículo 14. Financiación conjunta de las emisiones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title5",
+      "art-20",
+      "Artículo 20. Controles sobre el terreno y mecanismos de"
     ]
   ],
   "obedezca": [
@@ -38049,6 +38127,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-17",
       "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-17",
+      "Artículo 17. Resolución."
     ]
   ],
   "observando": [
@@ -38345,6 +38429,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-47",
       "Artículo 47. Comportamiento en misiones de carácter mil"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantías en la práctica de los controles."
     ]
   ],
   "obsta": [
@@ -44165,6 +44255,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-37",
       "Artículo 37. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-21",
+      "Artículo 21. Sanciones."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-27",
+      "Artículo 27. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración en la detección de la utiliza"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-37",
+      "Artículo 37. Medidas provisionales."
     ]
   ],
   "obtuviese": [
@@ -44787,6 +44901,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title3",
+      "art-7",
+      "Artículo 7. Cálculo de la cuantía de la minoración."
     ]
   ],
   "observara": [
@@ -45545,6 +45671,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-121",
       "Artículo 121. Honores, tratamiento y protocolo."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico aplicable."
     ]
   ],
   "observan": [
@@ -46731,6 +46863,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
     ]
   ],
   "obstara": [
@@ -47275,6 +47413,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title5",
+      "art-16",
+      "Artículo 16. Procedimiento para la solicitud y autoriza"
     ]
   ],
   "objetivamente": [
@@ -47925,6 +48069,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-14",
       "Artículo 14. Finalización anticipada de la participació"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title1",
+      "art-6",
+      "Artículo 6. Agencia Estatal Comisión Española para la L"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones de realización de los controle"
+    ],
+    [
+      "BOE-A-2021-18275",
+      "title1",
+      "art-2",
+      "Artículo 2. Financiación de las ampliaciones de crédito"
+    ],
+    [
+      "BOE-A-2021-18275",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación de las ampliaciones de crédito"
     ]
   ],
   "obtenerlos": [
@@ -49827,6 +49995,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title34",
       "art-560",
       "Artículo 560."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantías en la práctica de los controles."
     ]
   ],
   "obtuvo": [
@@ -50009,6 +50183,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-36",
       "Artículo 36. Habilitación de empresas instaladoras y em"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-18",
+      "Artículo 18. Valoración de inmuebles en garantía de pré"
     ]
   ],
   "obteniendo": [
@@ -50257,6 +50437,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Objetivos del procedimiento de autorización"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades colaboradoras."
     ]
   ],
   "obedecieren": [
@@ -50969,6 +51155,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
       "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-20",
+      "Artículo 20. Inversiones elegibles."
     ]
   ],
   "obesidad": [
@@ -51215,6 +51407,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-107",
       "Artículo 107. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la obtención de las ayudas."
     ]
   ],
   "obligacionistas": [
@@ -52701,6 +52899,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-10",
       "Artículo 10. Efectos."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-88",
+      "Artículo 88. Definiciones."
     ]
   ],
   "obtendria": [
@@ -53895,6 +54099,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación de la resolución."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución."
     ]
   ],
   "observandose": [
@@ -54457,6 +54679,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title12",
       "art-271",
       "Artículo 271."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-30",
+      "Artículo 30. Normas particulares para la subasta al alz"
     ]
   ],
   "obscenos": [
@@ -54851,6 +55079,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-20",
       "Artículo 20. Conservación y disposición."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad subvencionable y requisitos de la"
     ]
   ],
   "obvio": [
@@ -55781,6 +56015,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos específicos para las carnes fres"
+    ]
+  ],
+  "obstructivas": [
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-27",
+      "Artículo 27. Circunstancias agravantes."
+    ]
+  ],
+  "objectives": [
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico aplicable."
+    ]
+  ],
+  "obsoleta": [
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-2",
+      "Artículo 2. Período subvencionable."
     ]
   ]
 };

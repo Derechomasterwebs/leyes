@@ -4391,6 +4391,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-12",
+      "Artículo 12. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
     ]
   ],
   "anclado": [
@@ -10187,6 +10199,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-27",
       "Artículo 27. Condiciones de los Peritos."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-29",
+      "Artículo 29. Anulación de resultados."
     ]
   ],
   "anteproyecto": [
@@ -15901,6 +15919,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-49",
       "Artículo 49. Evaluación y actualización de los servicio"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-39",
+      "Artículo 39. Alegaciones y medios de prueba."
     ]
   ],
   "animo": [
@@ -17351,6 +17375,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento para la determinación de la s"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-16",
+      "Artículo 16. Ordenación e instrucción del procedimiento"
     ]
   ],
   "anticipar": [
@@ -19987,6 +20017,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-18",
       "Artículo 18. Mantenimiento en el mercado."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspecciones periódicas."
     ]
   ],
   "anomalias": [
@@ -20439,6 +20475,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-16",
       "Artículo 16. Control de calidad."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-6-8",
+      "Artículo 6. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-7-8",
+      "Artículo 7. Disposición de las anomalías detectadas."
     ]
   ],
   "anuncios": [
@@ -22449,6 +22497,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-26",
       "Artículo 26. Eficacia de la inscripción."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-12-2",
+      "Artículo 12. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-7-6",
+      "Artículo 7. Inspección periódica de las botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-9-5",
+      "Artículo 9. Inspección visual."
     ]
   ],
   "anotadas": [
@@ -23891,6 +23957,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-29",
+      "Artículo 29. Anulación de resultados."
     ]
   ],
   "aneca": [
@@ -24579,6 +24651,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Acuerdos, decisiones y prácticas concertad"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico aplicable."
     ]
   ],
   "anexos": [
@@ -30793,6 +30871,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la actualización de las pensio"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios comunes de elegibilidad de los co"
     ]
   ],
   "anulabilidad": [
@@ -31389,6 +31473,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title11",
       "art-146",
       "Artículo 146. Reglas generales."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de higiene, bi"
     ]
   ],
   "anualidades": [
@@ -32204,6 +32294,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
     ],
     [
       "BOE-A-2021-21660",
+      "title1",
+      "art-17",
+      "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-37",
+      "Artículo 37. Financiación y distribución territorial de"
+    ],
+    [
+      "BOE-A-2021-13263",
       "title1",
       "art-17",
       "Artículo 17. Resolución."
@@ -36497,6 +36599,60 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2021-21006",
+      "title1",
+      "articulo-unico-modificacion-del-texto-refundido-de-la-ley-so",
+      "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2021-20727",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-civil-publicado-por",
+      "Artículo primero. Modificación del Código Civil, public"
+    ],
+    [
+      "BOE-A-2021-20629",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
+      "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2021-20630",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-12-2013-de-2-de-agosto",
+      "Artículo único. Modificación de la Ley 12/2013, de 2 de"
+    ],
+    [
+      "BOE-A-2021-16029",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-16-1987-de-30-de-julio",
+      "Artículo único. Modificación de la Ley 16/1987, de 30 d"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title9",
+      "art-62",
+      "Artículo 62. Modificación de la Ley 35/2003, de 4 de no"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title17",
+      "art-82",
+      "Artículo 82. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title17",
+      "art-84",
+      "Artículo 84. Modificación de la Ley 3/1991, de 10 de en"
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación del texto refundido de la Ley"
     ]
   ],
   "andenes": [
@@ -38299,6 +38455,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-revision-y-actualizacion-del",
       "Artículo único. Aprobación de la revisión y actualizaci"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "antiguo": [
@@ -40937,6 +41099,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-12",
+      "Artículo 12. Inclusión de instrumentos financieros deri"
     ]
   ],
   "analogo": [
@@ -46719,6 +46887,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-27",
       "Artículo 27. Requisitos referentes a la infraestructura"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-7-2",
+      "Artículo 7. Sistemas de vigilancia de las calderas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-7-8",
+      "Artículo 7. Disposición de las anomalías detectadas."
     ]
   ],
   "analizadas": [
@@ -47527,6 +47713,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Aguas afectadas por la contaminación por ni"
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad de la subasta."
+    ],
+    [
+      "BOE-A-2021-16032",
+      "title1",
+      "art-2",
+      "Artículo 2. Registro de Comunicaciones de los Servicios"
     ]
   ],
   "anadido": [
@@ -48769,6 +48967,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-9",
       "Artículo 9. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-28",
+      "Artículo 28. Reincidencia y concurso de infracciones."
     ]
   ],
   "anormales": [
@@ -48969,6 +49173,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Habilitaciones de tipo y habilitación de in"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-10-7",
+      "Artículo 10. Obligaciones de las usuarias y usuarios."
     ]
   ],
   "anadirse": [
@@ -49121,6 +49331,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-18",
       "Artículo 18. Funcionamiento."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
     ]
   ],
   "anunciados": [
@@ -50815,6 +51031,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-54",
       "Artículo 54. Liquidación a los concesionarios de servic"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-19",
+      "Artículo 19. Pago y control de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-30",
+      "Artículo 30. Control y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-37",
+      "Artículo 37. Financiación y distribución territorial de"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-20",
+      "Artículo 20. Pago de las subvenciones y anticipos de pa"
     ]
   ],
   "anticipadas": [
@@ -51059,6 +51299,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido del derecho de defensa."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-11-3",
+      "Artículo 11. Condiciones de operación."
     ]
   ],
   "analizada": [
@@ -51241,6 +51487,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-16",
       "Artículo 16. Informe del análisis de las quejas."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-38",
+      "Artículo 38. Iniciación del procedimiento sancionador."
     ]
   ],
   "anadidos": [
@@ -51712,6 +51964,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
     ],
     [
       "BOE-A-2022-2852",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2021-10823",
       "title4",
       "art-8",
       "Artículo 8. Umbrales de renta familiar."
@@ -52677,6 +52941,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-26",
       "Artículo 26. Subdirección General de Gestión Económica."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-66",
+      "Artículo 66. Definiciones."
     ]
   ],
   "angulo": [
@@ -52911,6 +53181,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-53",
       "Artículo 53. Comunicación a la OEPM de procedimientos a"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-28",
+      "Artículo 28. Reincidencia y concurso de infracciones."
     ]
   ],
   "antisemitas": [
@@ -52943,6 +53219,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-27",
+      "Artículo 27. Circunstancias agravantes."
     ]
   ],
   "anotaran": [
@@ -53623,6 +53905,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-16",
       "Artículo 16. Obligaciones de otros operadores."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-12-2",
+      "Artículo 12. Obligaciones de las usuarias y usuarios."
     ]
   ],
   "anotada": [
@@ -55749,6 +56043,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Adscripción del profesorado actual."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-15-2",
+      "Artículo 15. Normas UNE para la aplicación de la ITC."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-10-4",
+      "Artículo 10. Normas UNE para la aplicación de la ITC."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-17",
+      "Artículo 17. Normas UNE para la aplicación de la ITC."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-12-5",
+      "Artículo 12. Normas UNE para la aplicación de la ITC."
     ]
   ],
   "animacion": [
@@ -56499,6 +56823,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Periodo de vigencia de los certificados mé"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-29",
+      "Artículo 29. Anulación de resultados."
     ]
   ],
   "ancianidad": [
@@ -56961,6 +57291,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "anticipen": [
@@ -57091,6 +57427,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrucción y ordenación."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-12",
+      "Artículo 12. Otras obligaciones de las comunidades autó"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-17",
+      "Artículo 17. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-27",
+      "Artículo 27. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-33",
+      "Artículo 33. Normas de aplicación a la gestión y contro"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-21",
+      "Artículo 21. Lucha contra el fraude."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras obligaciones de las comunidades autón"
     ]
   ],
   "antarticas": [
@@ -57527,6 +57899,258 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones de la Comisión de Control."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los y las deportistas a lo"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title1",
+      "art-6",
+      "Artículo 6. Agencia Estatal Comisión Española para la L"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title1",
+      "art-7",
+      "Artículo 7. Comunidades Autónomas."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de los y las deportistas sujet"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-10",
+      "Artículo 10. Clases de controles."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-11",
+      "Artículo 11. Controles de dopaje a realizar en competic"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-12",
+      "Artículo 12. Competencias para la realización de los co"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-13",
+      "Artículo 13. Planificación de los controles."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantías en la práctica de los controles."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones de realización de los controle"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-17",
+      "Artículo 17. Autorizaciones de uso terapéutico."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-18",
+      "Artículo 18. Titularidad y conservación de las muestras"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-19",
+      "Artículo 19. Responsabilidad del deportista y de las de"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-20",
+      "Artículo 20. Infracciones en materia de dopaje."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-21",
+      "Artículo 21. Sanciones."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-24",
+      "Artículo 24. Imposición de sanciones pecuniarias acceso"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-26",
+      "Artículo 26. Criterios para la imposición de sanciones "
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-27",
+      "Artículo 27. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-28",
+      "Artículo 28. Reincidencia y concurso de infracciones."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-29",
+      "Artículo 29. Anulación de resultados."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-30",
+      "Artículo 30. Efectos de las sanciones."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-31",
+      "Artículo 31. Colaboración con las autoridades judiciale"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración en la detección de la utiliza"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-35",
+      "Artículo 35. Competencia en materia de procedimientos s"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-36",
+      "Artículo 36. Información y diligencias reservadas."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-38",
+      "Artículo 38. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-39",
+      "Artículo 39. Alegaciones y medios de prueba."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-40",
+      "Artículo 40. Reglas específicas en relación con el pasa"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-41",
+      "Artículo 41. Finalización del procedimiento."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-44",
+      "Artículo 44. Publicación de las resoluciones sancionado"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-45",
+      "Artículo 45. Notificaciones."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-46",
+      "Artículo 46. Comité Sancionador Antidopaje."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-47",
+      "Artículo 47. Competencias del Comité Sancionador Antido"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-48",
+      "Artículo 48. Recurso especial ante el Comité Sancionado"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-49",
+      "Artículo 49. Recursos contra las resoluciones del Comit"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-53",
+      "Artículo 53. Obligación de declaración de los productos"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-54",
+      "Artículo 54. Información sobre la comercialización de d"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-55",
+      "Artículo 55. Potestad de inspección."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-56",
+      "Artículo 56. Decomiso."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-57",
+      "Artículo 57. Comercialización y utilización de producto"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-59",
+      "Artículo 59. Publicidad y venta a través de sistemas el"
     ]
   ],
   "anillos": [
@@ -58747,6 +59371,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-20",
       "Artículo 20. Contenido del Esquema Nacional de Segurida"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "anticipaciones": [
@@ -58925,6 +59555,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-61",
       "Artículo 61. Oposiciones."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title3",
+      "art-6",
+      "Artículo 6. Normas comunes de los procedimientos."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas p"
     ]
   ],
   "anclados": [
@@ -58969,6 +59617,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-122",
       "Artículo 122. Cajas fuertes, dispensadores de efectivo "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "anulada": [
@@ -59427,6 +60081,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Instalación."
     ]
   ],
   "antieconomicos": [
@@ -59551,6 +60211,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Ingreso del porcentaje del rendimiento de l"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
     ]
   ],
   "analiticos": [
@@ -59973,6 +60639,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Aguas afectadas por la contaminación por ni"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-39",
+      "Artículo 39. Alegaciones y medios de prueba."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "analcoholica": [
@@ -60039,6 +60717,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones relativas a las diferentes cat"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-1-5",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-3-5",
+      "Artículo 3. Clasificación de los depósitos criogénicos."
     ]
   ],
   "anhidrico": [
@@ -60381,6 +61071,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-12",
+      "Artículo 12. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "anclajes": [
@@ -60401,6 +61103,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de las usuarias y usuarios."
     ]
   ],
   "anteceden": [
@@ -61591,6 +62299,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-4",
       "Artículo 4. Prospecciones y controles sistemáticos."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "anestesia": [
@@ -61895,6 +62615,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Evaluación de la documentación técnica y e"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-21",
+      "Artículo 21. Sanciones."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-38",
+      "Artículo 38. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-39",
+      "Artículo 39. Alegaciones y medios de prueba."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-53",
+      "Artículo 53. Obligación de declaración de los productos"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-55",
+      "Artículo 55. Potestad de inspección."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-57",
+      "Artículo 57. Comercialización y utilización de producto"
     ]
   ],
   "antropologico": [
@@ -63615,6 +64371,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "antropogenicos": [
@@ -64695,6 +65457,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y alcance."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-7-6",
+      "Artículo 7. Inspección periódica de las botellas."
     ]
   ],
   "analogias": [
@@ -65357,6 +66125,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-11",
       "Artículo 11. Obligación de reducción de la intensidad d"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-10",
+      "Artículo 10. Inversiones elegibles."
     ]
   ],
   "antifranquistas": [
@@ -65419,6 +66193,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Vigilancia continua y reevaluación periódi"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-40",
+      "Artículo 40. Reglas específicas en relación con el pasa"
     ]
   ],
   "anexara": [
@@ -65789,6 +66569,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "anis": [
@@ -67413,6 +68199,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de bienestar de las aves de cor"
     ]
   ],
   "anteposicion": [
@@ -67597,6 +68389,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-38",
       "Artículo 38. Red de distribución."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-9-6",
+      "Artículo 9. Condiciones previas a la recarga."
     ]
   ],
   "anaqueles": [
@@ -67661,6 +68459,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Objetivos del procedimiento de autorización"
+    ]
+  ],
+  "any": [
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico aplicable."
+    ]
+  ],
+  "anaerobica": [
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "anser": [
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de bienestar de las aves de cor"
     ]
   ]
 };

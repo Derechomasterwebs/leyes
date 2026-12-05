@@ -14129,6 +14129,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-25",
       "Artículo 25. Anuncio de información previa."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-87",
+      "Artículo 87. Ámbito de aplicación."
     ]
   ],
   "vocacion": [
@@ -19013,6 +19019,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-121",
       "Artículo 121. Requisitos de las cámaras acorazadas y de"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-7-6",
+      "Artículo 7. Inspección periódica de las botellas."
     ]
   ],
   "vota": [
@@ -19141,6 +19153,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-28",
       "Artículo 28. Condiciones de utilización de los artes de"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios de valoración."
     ]
   ],
   "volcado": [
@@ -19185,6 +19203,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-13",
       "Artículo 13. Publicidad y forma de acceso a la informac"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-14",
+      "Artículo 14. Seguimiento de hitos y objetivos y control"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las comunidades autónomas y"
     ]
   ],
   "volantillas": [
@@ -19505,6 +19535,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-49",
       "Artículo 49. Medidas organizativas en materia notarial "
+    ],
+    [
+      "BOE-A-2021-18275",
+      "title1",
+      "art-4",
+      "Artículo 4. No tributación en el Impuesto sobre la Rent"
     ]
   ],
   "volcanico": [
@@ -19851,6 +19887,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-13",
       "Artículo 13. Tutoría y orientación."
+    ]
+  ],
+  "volteo": [
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-9-6",
+      "Artículo 9. Condiciones previas a la recarga."
     ]
   ]
 };

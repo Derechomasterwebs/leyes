@@ -16699,6 +16699,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title1",
+      "art-6",
+      "Artículo 6. Agencia Estatal Comisión Española para la L"
     ]
   ],
   "eliminar": [
@@ -19093,6 +19099,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-13",
       "Artículo 13. Plan anual de sustituciones y desempeño de"
+    ],
+    [
+      "BOE-A-2021-13266",
+      "title1",
+      "art-4",
+      "Artículo 4. Programas formativos y unidades docentes."
+    ],
+    [
+      "BOE-A-2021-12611",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-12611",
+      "title1",
+      "art-7",
+      "Artículo 7. Extinción de la Comisión."
     ]
   ],
   "elaborada": [
@@ -19755,6 +19779,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-25",
       "Artículo 25. Registro de inspecciones."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-13",
+      "Artículo 13. Planificación de los controles."
+    ],
+    [
+      "BOE-A-2021-14167",
+      "title1",
+      "art-2",
+      "Artículo 2. Estrategia Nacional sobre Adicciones."
     ]
   ],
   "electronicas": [
@@ -26065,6 +26101,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title2",
+      "art-6",
+      "Artículo 6. Subcontratación."
     ]
   ],
   "elegiran": [
@@ -32205,6 +32247,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-89",
       "Artículo 89. Reingreso desde situaciones que comportan "
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title2",
+      "art-7",
+      "Artículo 7. Personal en situaciones en las que mantenga"
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title2",
+      "art-8",
+      "Artículo 8. Personal retirado."
     ]
   ],
   "electronicamente": [
@@ -34475,6 +34529,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-30",
+      "Artículo 30. Normas particulares para la subasta al alz"
     ]
   ],
   "elegira": [
@@ -36581,6 +36641,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-37",
       "Artículo 37. Funciones de la Agencia Española de Medica"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de los y las deportistas a lo"
+    ],
+    [
+      "BOE-A-2021-16479",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones del Pleno y de la Comisión Perman"
     ]
   ],
   "eleven": [
@@ -36733,6 +36805,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9. Subdirección General de Coordinación y Apoy"
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title2",
+      "art-12",
+      "Artículo 12. Valoración de solicitudes y propuesta de r"
     ]
   ],
   "elegible": [
@@ -37083,6 +37161,66 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Financiación y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title4",
+      "art-23",
+      "Artículo 23. Activos de cobertura admisibles para las c"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios comunes de elegibilidad de los co"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-11",
+      "Artículo 11. Intensidad máxima y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-15",
+      "Artículo 15. Intensidad máxima y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-20",
+      "Artículo 20. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-21",
+      "Artículo 21. Intensidad máxima y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-29",
+      "Artículo 29. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-33",
+      "Artículo 33. Normas de aplicación a la gestión y contro"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación y cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-14",
+      "Artículo 14. Cuantía de las ayudas."
     ]
   ],
   "elevaran": [
@@ -45507,6 +45645,60 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-19",
       "Artículo 19. Pago."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro especial del conjunto de cobertura"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-30",
+      "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-32",
+      "Artículo 32. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios comunes de elegibilidad de los co"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-17",
+      "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-19",
+      "Artículo 19. Pago."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de concesión de las ayudas p"
     ]
   ],
   "elusion": [
@@ -45943,6 +46135,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-11",
       "Artículo 11. La coordinación de institutos."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-88",
+      "Artículo 88. Definiciones."
     ]
   ],
   "eliminarse": [
@@ -46371,6 +46569,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos y obligaciones del operador del pu"
+    ],
+    [
+      "BOE-A-2021-21096",
+      "title1",
+      "art-4",
+      "Artículo 4. Dotaciones mínimas de recarga de vehículos "
     ]
   ],
   "electrodependencia": [
@@ -49171,6 +49375,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-28-1990-de-26-de-dicie",
       "Artículo único. Modificación de la Ley 28/1990, de 26 d"
+    ],
+    [
+      "BOE-A-2021-18286",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-84-2015-de-13",
+      "Artículo tercero. Modificación del Real Decreto 84/2015"
     ]
   ],
   "eligio": [
@@ -49267,6 +49477,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-96",
       "Artículo 96. Sistemas de indemnización de los inversore"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title9",
+      "art-62",
+      "Artículo 62. Modificación de la Ley 35/2003, de 4 de no"
     ]
   ],
   "elevadora": [
@@ -50069,6 +50285,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-49",
       "Artículo 49. Oposición para el ingreso en el Cuerpo de "
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-22",
+      "Artículo 22. Sanciones a clubes, equipos deportivos, li"
     ]
   ],
   "electrificada": [

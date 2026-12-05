@@ -6149,6 +6149,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-29",
       "Artículo 29. Sección segunda: Registro de Reclamaciones"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-20",
+      "Artículo 20. Infracciones en materia de dopaje."
     ]
   ],
   "oficiales": [
@@ -9481,6 +9487,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterio y directrices sobre la orientació"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title14",
+      "art-76",
+      "Artículo 76. Aplicación del principio del «país de orig"
     ]
   ],
   "ofertados": [
@@ -11425,6 +11437,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-14",
       "Artículo 14. Criterio y directrices sobre la publicació"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title14",
+      "art-76",
+      "Artículo 76. Aplicación del principio del «país de orig"
     ]
   ],
   "ofertan": [
@@ -15081,6 +15099,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-5",
       "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-8",
+      "Artículo 8. Reglas comunes para los activos de cobertur"
     ]
   ],
   "oferentes": [
@@ -16169,6 +16193,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-28",
       "Artículo 28. Nombramiento y adjudicación de destino."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "ofreciera": [

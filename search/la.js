@@ -5329,6 +5329,48 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-25",
       "Artículo 25. Cumplimiento del principio de no causar da"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title6",
+      "art-27",
+      "Artículo 27. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-8-6",
+      "Artículo 8. Rechazo y retirada de las botellas defectuo"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-22",
+      "Artículo 22. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los proyectos de inversión y "
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de evaluación de las solicitudes"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-25",
+      "Artículo 25. Cumplimiento del principio de «no causar d"
     ]
   ],
   "lavado": [
@@ -7149,6 +7191,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-39",
       "Artículo 39. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-30",
+      "Artículo 30. Efectos de las sanciones."
     ]
   ],
   "lactancia": [
@@ -7961,6 +8009,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-32",
       "Artículo 32. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2021-18275",
+      "title1",
+      "art-2",
+      "Artículo 2. Financiación de las ampliaciones de crédito"
     ]
   ],
   "lactante": [
@@ -8113,6 +8167,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-23",
       "Artículo 23. Información y formación."
+    ],
+    [
+      "BOE-A-2021-18275",
+      "title1",
+      "art-2",
+      "Artículo 2. Financiación de las ampliaciones de crédito"
     ]
   ],
   "laborables": [
@@ -11327,6 +11387,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-101",
       "Artículo 101. Tipos impositivos en el Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "latas": [
@@ -11595,6 +11661,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "lanzamientos": [
@@ -11821,6 +11893,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-39",
       "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "laicos": [
@@ -12237,6 +12315,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-12",
+      "Artículo 12. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-16",
+      "Artículo 16. Inversiones elegibles."
     ]
   ],
   "laminados": [
@@ -12917,6 +13007,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-41",
       "Artículo 41. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "lapso": [
@@ -13229,6 +13325,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuaciones subvencionables. Requisitos y p"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-23",
+      "Artículo 23. Inversiones elegibles."
     ]
   ],
   "lacteos": [
@@ -13539,6 +13641,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los transportistas."
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-7",
+      "Artículo 7. Operaciones del Fondo."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-15-3",
+      "Artículo 15. Almacenamiento de botellas."
     ]
   ],
   "latentes": [
@@ -16035,6 +16149,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "lapidas": [
@@ -16221,6 +16341,20 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos de temperatura de los productos "
+    ]
+  ],
+  "latiguillos": [
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-2-6",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -2407,6 +2407,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-20",
+      "Artículo 20. Inversiones elegibles."
     ]
   ],
   "localizada": [
@@ -2583,6 +2595,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-3",
       "Artículo 3. Suministro de alimentos de producción propi"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad subvencionable y requisitos de la"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-5",
+      "Artículo 5. Cuantía de las subvenciones."
     ]
   ],
   "localizacion": [
@@ -5419,6 +5443,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-51",
       "Artículo 51. Requisitos del medicamento objeto de comer"
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title5",
+      "art-10",
+      "Artículo 10. Solicitud de autorización de uso de una em"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "longitudinalmente": [
@@ -6505,6 +6547,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-33",
       "Artículo 33. Etiquetado y prospecto."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "localizara": [
@@ -8733,6 +8799,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Entidades beneficiarias y requisitos."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-37",
+      "Artículo 37. Financiación y distribución territorial de"
     ]
   ],
   "logistico": [
@@ -9853,6 +9925,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones técnicas, administrativas, logís"
+    ],
+    [
+      "BOE-A-2021-19798",
+      "title1",
+      "art-3",
+      "Artículo 3. Especialidades del segundo tramo de la carr"
     ]
   ],
   "logren": [
@@ -11493,6 +11571,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-20",
       "Artículo 20. Iniciativa para para la aprobación de las "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-8-3",
+      "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-8-8",
+      "Artículo 8. Reparaciones."
     ]
   ],
   "logros": [
@@ -12527,6 +12623,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-27",
       "Artículo 27. Sistema de notificaciones."
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title4",
+      "art-12",
+      "Artículo 12. Signos externos de policía personal y aspe"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-8-3",
+      "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-8-8",
+      "Artículo 8. Reparaciones."
     ]
   ],
   "logrados": [
@@ -12961,6 +13087,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-15",
       "Artículo 15. Aplicación de los residuos valorizables a "
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "logran": [
@@ -13025,6 +13157,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-12",
       "Artículo 12. Programa de control de calidad de las etap"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-9",
+      "Artículo 9. Actividades que comprenden los controles de"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-10-7",
+      "Artículo 10. Obligaciones de las usuarias y usuarios."
     ]
   ],
   "lo3": [
@@ -13415,6 +13559,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-8",
       "Artículo 8. Convocatoria, instrucción, resolución y pag"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-18",
+      "Artículo 18. Resolución y notificación."
     ]
   ],
   "logos": [
@@ -13905,6 +14061,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-126-quinquies",
       "Artículo 126 quinquies. Conservación, mantenimiento e i"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-8-3",
+      "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-8-8",
+      "Artículo 8. Reparaciones."
     ]
   ],
   "locucion": [
@@ -15261,6 +15435,14 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-27",
       "Artículo 27. Sistema de notificaciones."
+    ]
+  ],
+  "lona": [
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-10",
+      "Artículo 10. Inversiones elegibles."
     ]
   ]
 };

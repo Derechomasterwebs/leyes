@@ -11305,6 +11305,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-11",
       "Artículo 11. Primera fase de evaluación."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title1",
+      "art-6",
+      "Artículo 6. Agencia Estatal Comisión Española para la L"
     ]
   ],
   "ejecutar": [
@@ -12861,6 +12867,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-41",
       "Artículo 41. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "ejecutiva": [
@@ -22057,6 +22069,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación de la resolución."
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución."
     ]
   ],
   "ejecutivos": [
@@ -25173,6 +25203,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipologías del Sello de Inclusión Social."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title2",
+      "art-7",
+      "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-1-5",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-10-7",
+      "Artículo 10. Obligaciones de las usuarias y usuarios."
     ]
   ],
   "ejemplares": [
@@ -26627,6 +26675,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-8",
       "Artículo 8. Las vocalías."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title1",
+      "art-6",
+      "Artículo 6. Agencia Estatal Comisión Española para la L"
     ]
   ],
   "ejercerse": [
@@ -27229,6 +27283,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-25",
       "Artículo 25. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title3",
+      "art-22",
+      "Artículo 22. Participaciones significativas en el capit"
+    ],
+    [
+      "BOE-A-2021-10026",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
+      "Artículo primero. Modificación del Reglamento del Impue"
     ]
   ],
   "ejecuten": [
@@ -27987,6 +28053,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-67",
       "Artículo 67. Suspensión y revocación de la calificación"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title6",
+      "art-26",
+      "Artículo 26. Obligaciones específicas de las comunidade"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios específicos de priorización en l"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-33",
+      "Artículo 33. Normas de aplicación a la gestión y contro"
     ]
   ],
   "ejecutado": [
@@ -29677,6 +29761,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-10",
       "Artículo 10. Externalización de actividades por parte d"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-12",
+      "Artículo 12. Otras obligaciones de las comunidades autó"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-24",
+      "Artículo 24. Incumplimiento de condiciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-31",
+      "Artículo 31. Modificación de la resolución, incumplimie"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-16",
+      "Artículo 16. Reintegro y graduación de incumplimientos."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras obligaciones de las comunidades autón"
     ]
   ],
   "ejecutara": [
@@ -30239,6 +30353,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-9",
       "Artículo 9. Tipos de procedimientos."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-19",
+      "Artículo 19. Pago y control de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-30",
+      "Artículo 30. Control y pago de las ayudas."
     ]
   ],
   "ejecutando": [
@@ -32047,6 +32173,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación de la resolución de otorgamie"
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-36",
+      "Artículo 36. Hitos, objetivos e indicadores."
     ]
   ],
   "ejercitadas": [
@@ -33459,6 +33597,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-7",
       "Artículo 7. Resoluciones y actos administrativos y régi"
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-20",
+      "Artículo 20. Desafectación de los bienes inmuebles."
     ]
   ],
   "ejemplaridad": [
@@ -33951,6 +34095,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de selección."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-19",
+      "Artículo 19. Justificación de las subvenciones."
     ]
   ],
   "ejercitando": [
@@ -35285,6 +35435,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-40",
       "Artículo 40. Ejecución de títulos judiciales y no judic"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title13",
+      "art-75",
+      "Artículo 75. Obligación de transparencia."
     ]
   ],
   "ejerciera": [
@@ -35341,6 +35497,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-10",
       "Artículo 10. Protocolo de pruebas."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-49",
+      "Artículo 49. Recursos contra las resoluciones del Comit"
     ]
   ],
   "ejercitados": [
@@ -35721,6 +35883,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title13",
+      "art-74",
+      "Artículo 74. Principio de remuneración adecuada y propo"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title13",
+      "art-75",
+      "Artículo 75. Obligación de transparencia."
     ]
   ],
   "ejecutorio": [
@@ -36769,6 +36943,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-30",
       "Artículo 30. Enseñanza de formación."
+    ],
+    [
+      "BOE-A-2021-19798",
+      "title1",
+      "art-3",
+      "Artículo 3. Especialidades del segundo tramo de la carr"
+    ],
+    [
+      "BOE-A-2021-19798",
+      "title1",
+      "art-4",
+      "Artículo 4. Cursos de especialización para la obtención"
     ]
   ],
   "ejercieren": [

@@ -7445,6 +7445,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-58",
       "Artículo 58. Carné radiológico."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-15",
+      "Artículo 15. Infracciones y sanciones."
     ]
   ],
   "importacion": [
@@ -10309,6 +10315,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-16",
       "Artículo 16. Solicitud de establecimiento o modificació"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-8",
+      "Artículo 8. Beneficiarios y requisitos para la obtenció"
     ]
   ],
   "imponible": [
@@ -25575,6 +25587,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-10",
       "Artículo 10. Derecho de uso de las grabaciones."
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title4",
+      "art-13",
+      "Artículo 13. Exhibición de tatuajes."
     ]
   ],
   "imputables": [
@@ -27201,6 +27219,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-16",
       "Artículo 16. Promoción."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-46",
+      "Artículo 46. Comité Sancionador Antidopaje."
     ]
   ],
   "impugnacion": [
@@ -28731,6 +28755,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-18",
       "Artículo 18. Objeto del aseguramiento interno de la cal"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-14",
+      "Artículo 14. Seguimiento de hitos y objetivos y control"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actuaciones subvencionables."
     ]
   ],
   "importes": [
@@ -29821,6 +29857,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-44",
       "Artículo 44. Casos en que no es necesario publicar conv"
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title4",
+      "art-34",
+      "Artículo 34. Adquisición de bienes inmuebles o derechos"
     ]
   ],
   "implementados": [
@@ -30831,6 +30873,60 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-17",
       "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-37",
+      "Artículo 37. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-39",
+      "Artículo 39. Alegaciones y medios de prueba."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-16",
+      "Artículo 16. Convocatoria y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title3",
+      "art-26",
+      "Artículo 26. Convocatoria y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-8",
+      "Artículo 8. Iniciación del procedimiento y presentación"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-9",
+      "Artículo 9. Prestación extraordinaria por cese de activ"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-11",
+      "Artículo 11. Prestación extraordinaria de cese de activ"
     ]
   ],
   "implantara": [
@@ -32699,6 +32795,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-14",
       "Artículo 14. Criterio y directrices sobre la publicació"
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "impartirse": [
@@ -35615,6 +35717,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "implican": [
@@ -36211,6 +36325,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-4",
       "Artículo 4. Disponibilidad de instalaciones portuarias "
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de evaluación de las solicitudes"
     ]
   ],
   "impulsado": [
@@ -36297,6 +36423,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Entidades beneficiarias y requisitos."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-2",
+      "Artículo 2. Destinatarios y requisitos."
     ]
   ],
   "impartan": [
@@ -38433,6 +38565,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-12",
       "Artículo 12. Criterio y directrices sobre los recursos "
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title11",
+      "art-68",
+      "Artículo 68. Utilización de obras y otras prestaciones "
     ]
   ],
   "implementen": [
@@ -39651,6 +39789,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos inherentes."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
     ]
   ],
   "imprevisible": [
@@ -40845,6 +40989,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-9",
       "Artículo 9. Actuaciones en relación con la Política Agr"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficios en materia de cotización de los "
     ]
   ],
   "impagados": [
@@ -41319,6 +41469,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimiento excepcional en la gestión de "
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title2",
+      "art-7",
+      "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-61-ter",
+      "Artículo 61 ter. Infracciones."
     ]
   ],
   "impugnarla": [
@@ -41967,6 +42129,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-85",
       "Artículo 85. Solicitud para la obtención de una licenci"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title1",
+      "art-2",
+      "Artículo 2. Expediente de regulación temporal de empleo"
     ]
   ],
   "impugnada": [
@@ -43251,6 +43419,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-13",
       "Artículo 13. Resolución."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-10",
+      "Artículo 10. Fin de la vía administrativa."
     ]
   ],
   "impugnar": [
@@ -45393,6 +45567,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-63",
       "Artículo 63. Concesión directa de subvención a la Comun"
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-26",
+      "Artículo 26. Publicidad de la subasta."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-28",
+      "Artículo 28. Adjudicación y pago."
     ]
   ],
   "impida": [
@@ -46687,6 +46873,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-49",
       "Artículo 49. Adecuación de documentos a la mención regi"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title11",
+      "art-70",
+      "Artículo 70. Pastiche."
     ]
   ],
   "impugnable": [
@@ -49777,6 +49969,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-28",
       "Artículo 28. Facultades para la aplicación del Esquema "
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-33",
+      "Artículo 33. Prescripción de las infracciones y las san"
     ]
   ],
   "impuesto": [
@@ -51971,6 +52169,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-66",
       "Artículo 66. Reglas relativas a la carga de la prueba."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-12",
+      "Artículo 12. Líneas de subvención e intensidad de la su"
     ]
   ],
   "imparta": [
@@ -56161,6 +56365,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-46",
       "Artículo 46. Del régimen jurídico de los actos y su imp"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title3",
+      "art-22",
+      "Artículo 22. Participaciones significativas en el capit"
     ]
   ],
   "imperativo": [
@@ -57645,6 +57855,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-11",
       "Artículo 11. Primera fase de evaluación."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-29",
+      "Artículo 29. Anulación de resultados."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisión de valoración."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-10",
+      "Artículo 10. Comisión de Valoración."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de evaluación de las solicitudes"
     ]
   ],
   "impulsando": [
@@ -58031,6 +58271,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2021-12611",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y objetivos."
     ]
   ],
   "impositivo": [
@@ -60167,6 +60413,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-24",
       "Artículo 24. Farmacéutico responsable."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-9",
+      "Artículo 9. Costes indirectos."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación y costes indirectos imputable"
     ]
   ],
   "imposible": [
@@ -61965,6 +62223,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-16",
       "Artículo 16. Tecnologías admisibles en el SET."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificaciones."
     ]
   ],
   "importante": [
@@ -62831,6 +63095,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-7",
       "Artículo 7. Justificación de las prácticas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-11-2",
+      "Artículo 11. Modificaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-8-8",
+      "Artículo 8. Reparaciones."
     ]
   ],
   "implicaciones": [
@@ -63181,6 +63469,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-41",
       "Artículo 41. Comunicación al Ministerio de Agricultura,"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificaciones."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los proyectos de inversión y "
     ]
   ],
   "imputada": [
@@ -63441,6 +63741,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-73",
       "Artículo 73. Contenido."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-38",
+      "Artículo 38. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-44",
+      "Artículo 44. Publicación de las resoluciones sancionado"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-9",
+      "Artículo 9. Costes indirectos."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-38",
+      "Artículo 38. Costes indirectos imputables."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación y costes indirectos imputable"
     ]
   ],
   "imputadas": [
@@ -65065,6 +65395,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación de la resolución."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-9",
+      "Artículo 9. Costes indirectos."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-38",
+      "Artículo 38. Costes indirectos imputables."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación y costes indirectos imputable"
     ]
   ],
   "imputados": [
@@ -65655,6 +66015,42 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-19",
       "Artículo 19. Pago."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-9",
+      "Artículo 9. Costes indirectos."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-21",
+      "Artículo 21. Financiación y distribución territorial de"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-38",
+      "Artículo 38. Costes indirectos imputables."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-19",
+      "Artículo 19. Pago."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación y costes indirectos imputable"
     ]
   ],
   "implantada": [
@@ -66357,6 +66753,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-44",
       "Artículo 44. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-42",
+      "Artículo 42. Disposiciones generales."
     ]
   ],
   "impugnaran": [
@@ -66529,6 +66931,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-76",
       "Artículo 76. Prueba."
+    ],
+    [
+      "BOE-A-2021-10026",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
+      "Artículo primero. Modificación del Reglamento del Impue"
     ]
   ],
   "impediran": [
@@ -69101,6 +69509,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-31",
       "Artículo 31. Nuevos regímenes tarifarios."
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title1",
+      "art-3",
+      "Artículo 3. Acciones formativas vinculadas a las exenci"
     ]
   ],
   "imponen": [
@@ -69379,6 +69793,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Especialidades en la práctica de la nota ma"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-6-5",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "impresa": [
@@ -72427,6 +72847,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Notificación de las importaciones."
+    ],
+    [
+      "BOE-A-2021-10026",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
+      "Artículo primero. Modificación del Reglamento del Impue"
     ]
   ],
   "imponibles": [
@@ -73693,6 +74119,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-25",
       "Artículo 25. Requisitos generales."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title4",
+      "art-9",
+      "Artículo 9. Resolución del procedimiento administrativo"
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title5",
+      "art-10",
+      "Artículo 10. Solicitud de autorización de uso de una em"
     ]
   ],
   "importadores": [
@@ -75669,6 +76113,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-36",
       "Artículo 36. Productos implantables, tarjeta de implant"
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title4",
+      "art-14",
+      "Artículo 14. Perforaciones y similares."
     ]
   ],
   "imputaran": [
@@ -76187,6 +76637,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-13",
       "Artículo 13. Recursos económicos y patrimonio."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-20",
+      "Artículo 20. Desafectación de los bienes inmuebles."
     ]
   ],
   "imposiciones": [
@@ -77007,6 +77463,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Zonas vulnerables."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-86",
+      "Artículo 86. Objeto y finalidad."
     ]
   ],
   "imserso": [
@@ -77335,6 +77797,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-9",
       "Artículo 9. Comité de Gestión de la Red Estatal de Vigi"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "implicitamente": [
@@ -77561,6 +78029,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas adicionales y acciones reforzadas."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de bienestar de las aves de cor"
     ]
   ],
   "implicitas": [
@@ -78619,6 +79093,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-96",
       "Artículo 96. Permisos por asuntos propios."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-4-8",
+      "Artículo 4. Instalación."
     ]
   ],
   "impusieron": [
@@ -84073,6 +84553,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-79",
       "Artículo 79. Supervisores y operadores."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-19",
+      "Artículo 19. Justificación de las subvenciones."
     ]
   ],
   "impagos": [
@@ -84433,6 +84919,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-8",
       "Artículo 8. Conservador/a de ascensores."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-13-2",
+      "Artículo 13. Operadores u operadoras de calderas."
     ]
   ],
   "implantados": [
@@ -84582,6 +85074,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
     ],
     [
       "BOE-A-2021-21660",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title6",
+      "art-27",
+      "Artículo 27. Cumplimiento del principio de «no causar d"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación, gastos subvencionables, límit"
+    ],
+    [
+      "BOE-A-2021-13263",
       "title1",
       "art-14",
       "Artículo 14. Gastos subvencionables."
@@ -86431,6 +86947,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title10",
       "art-136",
       "Artículo 136"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-28",
+      "Artículo 28. Reincidencia y concurso de infracciones."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-30",
+      "Artículo 30. Efectos de las sanciones."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-37",
+      "Artículo 37. Medidas provisionales."
     ]
   ],
   "imposibilitante": [
@@ -86493,6 +87027,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "articulo-ochenta-y-siete",
       "Artículo ochenta y siete."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-28",
+      "Artículo 28. Reincidencia y concurso de infracciones."
     ]
   ],
   "imprimirles": [
@@ -87789,6 +88329,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-12",
+      "Artículo 12. Inversiones subvencionables."
     ]
   ],
   "impulsion": [
@@ -88221,6 +88767,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Instrucción."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
     ]
   ],
   "imprecision": [
@@ -89007,6 +89559,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-10",
       "Artículo 10. Gestión de estiércoles de la explotación."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-11",
+      "Artículo 11. Gestión de estiércoles en la explotación."
     ]
   ],
   "impactados": [
@@ -89045,6 +89603,34 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-14",
       "Artículo 14. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación, gastos subvencionables, límit"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-14",
+      "Artículo 14. Gastos subvencionables."
+    ]
+  ],
+  "imputarle": [
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-18",
+      "Artículo 18. Titularidad y conservación de las muestras"
+    ]
+  ],
+  "impeditiva": [
+    [
+      "BOE-A-2021-15768",
+      "title1",
+      "art-2",
+      "Artículo 2. Expediente de regulación temporal de empleo"
     ]
   ]
 };

@@ -95,6 +95,24 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "title4",
       "art-16",
       "Artículo 16. Autorización de nuevas explotaciones o amp"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-12",
+      "Artículo 12. Reducción de emisiones en la explotación."
     ]
   ]
 };

@@ -2113,6 +2113,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-8",
       "Artículo 8. Objeto y superficies delimitadoras de las s"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-15",
+      "Artículo 15. Condiciones de realización de los controle"
     ]
   ],
   "fresco": [
@@ -4211,6 +4217,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-14",
       "Artículo 14. Uso de las rentas de congestión para el pa"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-53",
+      "Artículo 53. Obligación de declaración de los productos"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-55",
+      "Artículo 55. Potestad de inspección."
     ]
   ],
   "fraude": [
@@ -5493,6 +5511,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Gestión de las instalaciones portuarias rec"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-2-4",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fraccionada": [
@@ -6883,6 +6913,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Consumo."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-12",
+      "Artículo 12. Otras obligaciones de las comunidades autó"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras obligaciones de las comunidades autón"
     ]
   ],
   "frecuencia": [
@@ -7901,6 +7943,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-89",
+      "Artículo 89. Vehículos excluidos."
     ]
   ],
   "fraccionadas": [
@@ -8163,6 +8211,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title2",
+      "art-6",
+      "Artículo 6. Subcontratación."
     ]
   ],
   "frecuentes": [
@@ -9171,6 +9225,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-12",
       "Artículo 12. Responsabilidades de los operadores de máq"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-2-3",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-2-8",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-6-8",
+      "Artículo 6. Inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "fronteriza": [
@@ -11329,6 +11407,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-17",
       "Artículo 17. Alimentos con defectos que no afectan a la"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-13",
+      "Artículo 13. Beneficiarios y requisitos para la obtenci"
     ]
   ],
   "franqueados": [
@@ -12417,6 +12501,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-20",
       "Artículo 20. Puntos de Entrada de Viajeros."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de de"
     ]
   ],
   "fronterizo": [
@@ -13349,6 +13439,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-11",
       "Artículo 11. Diligencias."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-20",
+      "Artículo 20. Infracciones en materia de dopaje."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-29",
+      "Artículo 29. Anulación de resultados."
     ]
   ],
   "fraccionados": [
@@ -13843,6 +13945,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Determinación de la base imponible y del im"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-15",
+      "Artículo 15. Justificación y pago de la ayuda."
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de la base imponible y del im"
+    ],
+    [
+      "BOE-A-2021-10584",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de la base imponible y del im"
     ]
   ],
   "frustrado": [
@@ -14240,6 +14360,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
     ],
     [
       "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestación por cese de actividad compatibl"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-12",
+      "Artículo 12. Prestación extraordinaria de cese de activ"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-19",
+      "Artículo 19. Pago."
+    ],
+    [
+      "BOE-A-2021-13263",
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
@@ -16357,6 +16501,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-15",
       "Artículo 15. Aplicación de los residuos valorizables a "
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-11",
+      "Artículo 11. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios objetivos de concesión de las su"
     ]
   ],
   "fructificaciones": [
@@ -16605,6 +16761,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de Estadísticas de la Pob"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title3",
+      "art-7",
+      "Artículo 7. Entidad colaboradora."
     ]
   ],
   "fracturacion": [
@@ -17109,6 +17271,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-49",
       "Artículo 49. Recursos ajenos del Fondo de Reestructurac"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-39",
+      "Artículo 39. Obligaciones de cooperación."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-40",
+      "Artículo 40. Efectos de la resolución o concurso de la "
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-41",
+      "Artículo 41. Administrador especial: designación y sust"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-48",
+      "Artículo 48. Efectos de la apertura de la resolución."
     ]
   ],
   "frescas": [
@@ -19206,6 +19392,40 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "BOE-A-2022-7319",
       "title1",
       "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "frios": [
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-2-3",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-2-8",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-6-8",
+      "Artículo 6. Inspecciones periódicas."
+    ]
+  ],
+  "fragil": [
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-3-3",
+      "Artículo 3. Categorías."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-2-4",
       "Artículo 2. Definiciones."
     ]
   ]

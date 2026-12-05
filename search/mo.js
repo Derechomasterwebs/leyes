@@ -9455,6 +9455,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Prestación extraordinaria por cese de activ"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title2",
+      "art-9",
+      "Artículo 9. Prestación extraordinaria por cese de activ"
     ]
   ],
   "motor": [
@@ -15109,6 +15115,90 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico aplicable."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación."
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title1",
+      "art-6",
+      "Artículo 6. Proyectos financiables."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico aplicable."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title2",
+      "art-7",
+      "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-12",
+      "Artículo 12. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-21",
+      "Artículo 21. Financiación y distribución territorial de"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico aplicable."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-37",
+      "Artículo 37. Financiación y distribución territorial de"
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los beneficiarios."
     ]
   ],
   "motivacion": [
@@ -19329,6 +19419,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los proyectos subvencionables"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-5",
+      "Artículo 5. Cuantía de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title3",
+      "art-3",
+      "Artículo 3. Registro Especial de Operadores de Embarcac"
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title5",
+      "art-10",
+      "Artículo 10. Solicitud de autorización de uso de una em"
     ]
   ],
   "mortalidad": [
@@ -19553,6 +19661,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-10",
       "Artículo 10. Documentos del transporte de animales."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-4",
+      "Artículo 4. Responsabilidades en materia de higiene, bi"
     ]
   ],
   "monitorizacion": [
@@ -20029,6 +20143,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Monitorización y desafección de las unidade"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-7-8",
+      "Artículo 7. Disposición de las anomalías detectadas."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "modulos": [
@@ -31845,6 +31971,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-11",
       "Artículo 11. Procedimiento de revocación."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-38",
+      "Artículo 38. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-8-3",
+      "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-7-4",
+      "Artículo 7. Reparaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-8-8",
+      "Artículo 8. Reparaciones."
     ]
   ],
   "moderar": [
@@ -32141,6 +32291,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Presidencia."
+    ],
+    [
+      "BOE-A-2021-16479",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones de la Presidencia del Patronato."
     ]
   ],
   "motivar": [
@@ -32593,6 +32749,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-42",
       "Artículo 42. Liderazgo."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title4",
+      "art-36",
+      "Artículo 36. Información y diligencias reservadas."
     ]
   ],
   "modifican": [
@@ -33779,6 +33941,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title6",
+      "art-12",
+      "Artículo 12. Condiciones de utilización, circulación y "
     ]
   ],
   "montante": [
@@ -34207,6 +34375,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-11",
       "Artículo 11. Primera fase de evaluación."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de evaluación de las solicitudes"
     ]
   ],
   "modificarse": [
@@ -35423,6 +35597,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-6",
       "Artículo 6. Ausencias puntuales y temporales de las per"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos para obtener la condición de de"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de de"
     ]
   ],
   "motivarlo": [
@@ -35483,6 +35669,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-27",
       "Artículo 27. Criterios de valoración de las operaciones"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones subvencionables."
     ]
   ],
   "mostrase": [
@@ -37369,6 +37561,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Vocalías."
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "monumental": [
@@ -38075,6 +38273,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-70",
       "Artículo 70. Competencias exclusivas."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title2",
+      "art-9",
+      "Artículo 9. Criterios objetivos de concesión de las sub"
     ]
   ],
   "montes": [
@@ -43177,6 +43381,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-117",
       "Artículo 117. Denegación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-12",
+      "Artículo 12. Condiciones especiales."
     ]
   ],
   "motivara": [
@@ -46797,6 +47007,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-84",
       "Artículo 84. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesta en servicio."
+    ],
+    [
+      "BOE-A-2021-10026",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-por-el-que-se-r",
+      "Artículo segundo. Modificación del Reglamento por el qu"
     ]
   ],
   "montada": [
@@ -46817,6 +47039,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-29",
       "Artículo 29. Solicitud de certificados de aeronavegabil"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-89",
+      "Artículo 89. Vehículos excluidos."
     ]
   ],
   "monumentos": [
@@ -47781,6 +48009,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-18",
+      "Artículo 18. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title4",
+      "art-11",
+      "Artículo 11. Otros umbrales indicativos."
     ]
   ],
   "mortis": [
@@ -48437,6 +48683,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios objetivos de otorgamiento."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "modificarla": [
@@ -49399,6 +49651,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-14",
       "Artículo 14. Modalidades de oferta."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "mostrado": [
@@ -49945,6 +50209,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-15",
       "Artículo 15. Establecimiento del valor inicial de los d"
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title4",
+      "art-21",
+      "Artículo 21. Financiación y distribución territorial de"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-35",
+      "Artículo 35. Seguimiento de los programas de apoyo."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title4",
+      "art-37",
+      "Artículo 37. Financiación y distribución territorial de"
     ]
   ],
   "monitorios": [
@@ -50147,6 +50429,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-34",
       "Artículo 34. Uso de medicamentos al margen de la autori"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificaciones."
     ]
   ],
   "motivaciones": [
@@ -50551,6 +50839,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-23",
       "Artículo 23. Alcance general de la contribución financi"
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title3",
+      "art-7",
+      "Artículo 7. Cálculo de la cuantía de la minoración."
     ]
   ],
   "motivaba": [
@@ -52247,6 +52541,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-11",
       "Artículo 11. Horario."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos para obtener la condición de de"
+    ],
+    [
+      "BOE-A-2021-17461",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de comunicación."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de de"
     ]
   ],
   "modernizar": [
@@ -52303,6 +52615,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-19",
       "Artículo 19. Justificación de los gastos y solicitudes "
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actuaciones subvencionables."
     ]
   ],
   "moratorias": [
@@ -53174,6 +53492,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2022-2852",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2021-10823",
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
@@ -54719,6 +55043,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-16",
       "Artículo 16. Legitimación para solicitar anotaciones pr"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title5",
+      "art-29",
+      "Artículo 29. Uso de bonos garantizados como activos en "
     ]
   ],
   "molestia": [
@@ -55253,6 +55583,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones de las entidades beneficiarias"
+    ],
+    [
+      "BOE-A-2021-21311",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del sistema de información contable d"
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title1",
+      "art-3",
+      "Artículo 3. Uniformidad y uniforme de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos y obligaciones generales."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos y obligaciones comunes."
     ]
   ],
   "monodosis": [
@@ -55739,6 +56093,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "moleculas": [
@@ -56163,6 +56523,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-148",
       "Artículo 148."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-20",
+      "Artículo 20. Inversiones elegibles."
     ]
   ],
   "modulados": [
@@ -56237,6 +56603,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-22",
       "Artículo 22. Incentivos a la inversión."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actuaciones subvencionables."
     ]
   ],
   "modelizacion": [
@@ -56381,6 +56753,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-22",
       "Artículo 22. Obligaciones adicionales de los sistemas c"
+    ],
+    [
+      "BOE-A-2021-15768",
+      "title1",
+      "art-2",
+      "Artículo 2. Expediente de regulación temporal de empleo"
     ]
   ],
   "moralidad": [
@@ -57295,6 +57673,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-10",
       "Artículo 10. Documentos del transporte de animales."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-10",
+      "Artículo 10. Inspección ante mortem de aves de corral."
     ]
   ],
   "molido": [
@@ -57685,6 +58069,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-5",
+      "Artículo 5. Cuantía de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
     ]
   ],
   "moridor": [
@@ -59199,6 +59595,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mortuoria": [
@@ -59403,6 +59805,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-10",
+      "Artículo 10. Inspección ante mortem de aves de corral."
     ]
   ],
   "moderada": [
@@ -59736,6 +60144,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2022-2852",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2021-10823",
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos, cuantías y umbral de"
@@ -62153,6 +62567,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
     ]
   ],
   "mortero": [
@@ -62551,6 +62971,52 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-20",
       "Artículo 20. Prestigio."
+    ]
+  ],
+  "montones": [
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "momentaneo": [
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificaciones."
+    ]
+  ],
+  "monitorizarse": [
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-7-8",
+      "Artículo 7. Disposición de las anomalías detectadas."
+    ]
+  ],
+  "modernizador": [
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actuaciones subvencionables."
+    ]
+  ],
+  "moschata": [
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de bienestar de las aves de cor"
     ]
   ]
 };

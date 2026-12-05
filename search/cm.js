@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title4",
       "art-15",
       "Artículo 15. Límites de dosis para los miembros del púb"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "cmt": [
@@ -125,6 +131,12 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ],
   "cma": [

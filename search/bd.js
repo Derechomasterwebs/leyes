@@ -139,6 +139,18 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title1",
       "art-7",
       "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-8",
+      "Artículo 8. Iniciación del procedimiento y presentación"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento, presentación "
     ]
   ],
   "bda": [
@@ -170,6 +182,12 @@ window.BOE_SEARCH_SHARDS["bd"] = {
     ],
     [
       "BOE-A-2021-21660",
+      "title1",
+      "art-7",
+      "Artículo 7. Iniciación del procedimiento, presentación "
+    ],
+    [
+      "BOE-A-2021-13263",
       "title1",
       "art-7",
       "Artículo 7. Iniciación del procedimiento, presentación "

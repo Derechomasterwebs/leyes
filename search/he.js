@@ -547,6 +547,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas a incorporar en los programas de ac"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones subvencionables."
     ]
   ],
   "hecha": [
@@ -3465,6 +3471,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "herramientas": [
@@ -7477,6 +7489,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-10",
       "Artículo 10. Banco de Germoplasma Forestal y de Flora S"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-11",
+      "Artículo 11. Gestión de estiércoles en la explotación."
     ]
   ],
   "herencia": [
@@ -8631,6 +8649,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-15",
       "Artículo 15. Obligaciones de los organizadores."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "herbicidas": [
@@ -9186,6 +9210,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
     ],
     [
       "BOE-A-2022-2852",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2021-10823",
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
@@ -11301,6 +11331,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "heterogenea": [
@@ -11935,6 +11971,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-30",
       "Artículo 30. Ayudas de Estado por el incremento de los "
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-22",
+      "Artículo 22. Beneficiarios y requisitos para la obtenci"
     ]
   ],
   "hermosura": [
@@ -12403,6 +12445,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2021-16479",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, finalidad y sede."
+    ],
+    [
+      "BOE-A-2021-16479",
+      "title1",
+      "art-3",
+      "Artículo 3. El Patronato."
     ]
   ],
   "herrera": [
@@ -12759,6 +12813,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-24",
       "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-12",
+      "Artículo 12. Inversiones subvencionables."
     ]
   ],
   "hermeticas": [
@@ -12933,6 +12993,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-14",
       "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-1-5",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-3-5",
+      "Artículo 3. Clasificación de los depósitos criogénicos."
     ]
   ],
   "herbaceos": [
@@ -12977,6 +13049,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-15",
       "Artículo 15. Aplicación de los residuos valorizables a "
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hemicelulosa": [
@@ -13167,6 +13245,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-70",
       "Artículo 70. Excepciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-2-4",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-2-8",
+      "Artículo 2. Definiciones."
     ]
   ],
   "helices": [
@@ -14135,6 +14225,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-19",
       "Artículo 19. Puntos de entrada designados de vehículos "
+    ]
+  ],
+  "hef": [
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-2-3",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -271,6 +271,12 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title6",
       "art-26",
       "Artículo 26. Minarinas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-2-5",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ebanisteria": [
@@ -547,6 +553,20 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title6",
       "art-118",
       "Artículo 118."
+    ]
+  ],
+  "ebonitado": [
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-3-3",
+      "Artículo 3. Categorías."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-2-4",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

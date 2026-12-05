@@ -4457,6 +4457,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-11",
       "Artículo 11. Funciones y composición del Comité Científ"
+    ],
+    [
+      "BOE-A-2021-13266",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-13266",
+      "title1",
+      "art-2",
+      "Artículo 2. Perfil de los especialistas."
+    ],
+    [
+      "BOE-A-2021-13266",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2021-13266",
+      "title1",
+      "art-4",
+      "Artículo 4. Programas formativos y unidades docentes."
+    ],
+    [
+      "BOE-A-2021-13266",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos asesores."
     ]
   ],
   "psicopedagogico": [

@@ -3773,6 +3773,276 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-30",
       "Artículo 30. Endeudamiento y su autorización."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de bonos garantizados."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-4",
+      "Artículo 4. Reserva de actividad y denominación."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen jurídico de la emisión."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-6",
+      "Artículo 6. Garantías de la emisión."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-7",
+      "Artículo 7. Naturaleza y régimen del conjunto de cobert"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-9",
+      "Artículo 9. Registro especial del conjunto de cobertura"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de cobertura."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Requisito de sobregarantía."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-11",
+      "Artículo 11. Colchón de liquidez del conjunto de cobert"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-12",
+      "Artículo 12. Inclusión de instrumentos financieros deri"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-13",
+      "Artículo 13. Estructuras intragrupo de bonos garantizad"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-14",
+      "Artículo 14. Financiación conjunta de las emisiones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-15",
+      "Artículo 15. Estructuras de vencimiento prorrogable."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones de información a inversores y"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title3",
+      "art-21",
+      "Artículo 21. Sociedades de tasación."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title4",
+      "art-23",
+      "Artículo 23. Activos de cobertura admisibles para las c"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title4",
+      "art-26",
+      "Artículo 26. Activos de cobertura admisibles para los b"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title4",
+      "art-27",
+      "Artículo 27. Activos de cobertura admisibles para otros"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title5",
+      "art-28",
+      "Artículo 28. Transmisión de los bonos garantizados."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title5",
+      "art-29",
+      "Artículo 29. Uso de bonos garantizados como activos en "
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-30",
+      "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-31",
+      "Artículo 31. Designación y cese."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-33",
+      "Artículo 33. Supervisión pública de los bonos garantiza"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-34",
+      "Artículo 34. Autorización para los programas de bonos g"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-35",
+      "Artículo 35. Comunicación de información al Banco de Es"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-36",
+      "Artículo 36. Facultades de las autoridades competentes "
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-38",
+      "Artículo 38. Requisitos de divulgación."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-39",
+      "Artículo 39. Obligaciones de cooperación."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-40",
+      "Artículo 40. Efectos de la resolución o concurso de la "
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-41",
+      "Artículo 41. Administrador especial: designación y sust"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-42",
+      "Artículo 42. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-43",
+      "Artículo 43. Segregación material y transmisión de los "
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-44",
+      "Artículo 44. Valoración de los activos de cobertura."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-45",
+      "Artículo 45. Efectos de la solicitud de liquidación del"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-46",
+      "Artículo 46. Liquidación del patrimonio separado."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-47",
+      "Artículo 47. Pago a los tenedores de bonos garantizados"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title7",
+      "art-48",
+      "Artículo 48. Efectos de la apertura de la resolución."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-51",
+      "Artículo 51. Información de las sanciones a la Autorida"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-52",
+      "Artículo 52. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-56",
+      "Artículo 56. Sanciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title8",
+      "art-61-ter",
+      "Artículo 61 ter. Infracciones."
     ]
   ],
   "boletines": [
@@ -4545,6 +4815,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-7",
       "Artículo 7. Actos sujetos a inscripción de la Sección b"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-10",
+      "Artículo 10. Inversiones elegibles."
     ]
   ],
   "bolsas": [
@@ -5177,6 +5453,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-47",
       "Artículo 47. Establecimiento obligatorio del sistema de"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-10",
+      "Artículo 10. Inversiones elegibles."
     ]
   ],
   "bonificacion": [
@@ -6747,6 +7029,72 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-18",
       "Artículo 18. Tipo impositivo aplicable del Impuesto sob"
+    ],
+    [
+      "BOE-A-2021-17458",
+      "title1",
+      "art-1",
+      "Artículo 1. Incremento de los descuentos del bono socia"
+    ],
+    [
+      "BOE-A-2021-17458",
+      "title1",
+      "art-2",
+      "Artículo 2. Mejora de la protección de los beneficiario"
+    ],
+    [
+      "BOE-A-2021-17458",
+      "title1",
+      "art-3",
+      "Artículo 3. Incremento de la disponibilidad presupuesta"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title1",
+      "art-4",
+      "Artículo 4. Reserva de actividad y denominación."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de cobertura."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Requisito de sobregarantía."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-15",
+      "Artículo 15. Estructuras de vencimiento prorrogable."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title4",
+      "art-27",
+      "Artículo 27. Activos de cobertura admisibles para otros"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title6",
+      "art-38",
+      "Artículo 38. Requisitos de divulgación."
+    ],
+    [
+      "BOE-A-2021-10584",
+      "title1",
+      "art-1",
+      "Artículo 1. Tipo impositivo aplicable del Impuesto sobr"
     ]
   ],
   "botanicos": [
@@ -6835,6 +7183,96 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones relativas a las diferentes cat"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-2-6",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-4-6",
+      "Artículo 4. Centros de inspección periódica de botellas"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-5-6",
+      "Artículo 5. Centros de inspección visual de botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-6-6",
+      "Artículo 6. Recarga de botellas de otros países."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-7-6",
+      "Artículo 7. Inspección periódica de las botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-8-6",
+      "Artículo 8. Rechazo y retirada de las botellas defectuo"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-9-5",
+      "Artículo 9. Inspección visual."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-10-5",
+      "Artículo 10. Comprobaciones previas a la recarga de bot"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-12-4",
+      "Artículo 12. Emplazamiento de la zona de recarga."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-13-4",
+      "Artículo 13. Instalaciones para mezclas respirable de g"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-14-3",
+      "Artículo 14. Componentes de las instalaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-2-7",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-8-7",
+      "Artículo 8. Condiciones de emplazamiento de los Centros"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-9-6",
+      "Artículo 9. Condiciones previas a la recarga."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-10-6",
+      "Artículo 10. Recarga de recipientes de otros países."
     ]
   ],
   "bosques": [
@@ -7065,6 +7503,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-11",
       "Artículo 11. Organización y funcionamiento del Banco de"
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-6",
+      "Artículo 6. Gestión del AMP y de la ZEC de El Cachucho."
     ]
   ],
   "botanica": [
@@ -7315,6 +7759,138 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-52",
       "Artículo 52. Control, seguimiento y supervisión por las"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-equipos-a-presio",
+      "Artículo único. Aprobación del Reglamento de equipos a "
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title4",
+      "art-1-4",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-1-6",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-2-6",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-3-6",
+      "Artículo 3. Centro de recarga de botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-4-6",
+      "Artículo 4. Centros de inspección periódica de botellas"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-5-6",
+      "Artículo 5. Centros de inspección visual de botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-6-6",
+      "Artículo 6. Recarga de botellas de otros países."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-7-6",
+      "Artículo 7. Inspección periódica de las botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-8-6",
+      "Artículo 8. Rechazo y retirada de las botellas defectuo"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-9-5",
+      "Artículo 9. Inspección visual."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-10-5",
+      "Artículo 10. Comprobaciones previas a la recarga de bot"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-11-4",
+      "Artículo 11. Inspección periódica de los centros de rec"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-13-4",
+      "Artículo 13. Instalaciones para mezclas respirable de g"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-14-3",
+      "Artículo 14. Componentes de las instalaciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-15-3",
+      "Artículo 15. Almacenamiento de botellas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title6",
+      "art-16",
+      "Artículo 16. Recarga de botellas mediante compresores p"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-1-7",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-2-7",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-3-7",
+      "Artículo 3. Tipos de acoplamientos de salida."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-4-7",
+      "Artículo 4. Etiquetado y Colores de identificación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-9-6",
+      "Artículo 9. Condiciones previas a la recarga."
     ]
   ],
   "borja": [
@@ -8115,6 +8691,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-7",
       "Artículo 7. Liquidación del mecanismo de ajuste."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title3",
+      "art-7",
+      "Artículo 7. Cálculo de la cuantía de la minoración."
     ]
   ],
   "bonald": [
@@ -8251,6 +8839,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-37",
       "Artículo 37. Prescripción y uso de medicamentos en el e"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title6",
+      "art-55",
+      "Artículo 55. Potestad de inspección."
     ]
   ],
   "bocas": [
@@ -8749,6 +9343,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-9",
       "Artículo 9. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-89",
+      "Artículo 89. Vehículos excluidos."
     ]
   ],
   "borde": [
@@ -9021,6 +9621,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-6",
       "Artículo 6. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title3",
+      "art-12",
+      "Artículo 12. Inversiones subvencionables."
     ]
   ],
   "bombas": [
@@ -9167,6 +9773,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-20",
+      "Artículo 20. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title8",
+      "art-1-8",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "boquillas": [
@@ -9903,6 +10533,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-18",
       "Artículo 18. Controles oficiales y mecanismos de coordi"
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "bonn": [
@@ -10511,6 +11147,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-187",
       "Artículo 187."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Clasificación de las calderas."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
     ]
   ],
   "bonifica": [
@@ -12195,6 +12843,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-43",
       "Artículo 43. Métodos estadísticos de cálculo de la prov"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title3",
+      "art-8-3",
+      "Artículo 8. Reparaciones."
     ]
   ],
   "boat": [
@@ -12483,6 +13137,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-14",
       "Artículo 14. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-1-7",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-4-7",
+      "Artículo 4. Etiquetado y Colores de identificación."
     ]
   ],
   "bop": [
@@ -12677,6 +13343,22 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción de la condecoración."
+    ]
+  ],
+  "botellon": [
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-2-7",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "bornemisza": [
+    [
+      "BOE-A-2021-11677",
+      "title1",
+      "art-2",
+      "Artículo 2. Otorgamiento de la garantía del Estado a la"
     ]
   ]
 };

@@ -175,6 +175,12 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title3",
       "art-7",
       "Artículo 7. Objeto del aseguramiento interno de la cali"
+    ],
+    [
+      "BOE-A-2021-19798",
+      "title1",
+      "art-4",
+      "Artículo 4. Cursos de especialización para la obtención"
     ]
   ],
   "egifweb": [

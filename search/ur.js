@@ -8185,6 +8185,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-31",
       "Artículo 31. Condiciones para la realización de actuaci"
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ],
   "urbanos": [
@@ -10129,6 +10135,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-5",
       "Artículo 5. Coordinación con planes urbanísticos."
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title5",
+      "art-36",
+      "Artículo 36. Convenios de cooperación."
     ]
   ],
   "urbana": [

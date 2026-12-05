@@ -110,5 +110,13 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "art-121",
       "Artículo 121. Requisitos de las cámaras acorazadas y de"
     ]
+  ],
+  "ojiva": [
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-4-7",
+      "Artículo 4. Etiquetado y Colores de identificación."
+    ]
   ]
 };

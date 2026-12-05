@@ -42,5 +42,13 @@ window.BOE_SEARCH_SHARDS["vp"] = {
       "art-21",
       "Artículo 21. Cálculo del valor de la producción comerci"
     ]
+  ],
+  "vpr": [
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-9-6",
+      "Artículo 9. Condiciones previas a la recarga."
+    ]
   ]
 };

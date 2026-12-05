@@ -3187,6 +3187,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title3",
       "art-23",
       "Artículo 23. Condiciones específicas de acceso a la res"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad subvencionable y requisitos de la"
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "joyas": [

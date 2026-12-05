@@ -743,6 +743,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-15",
       "Artículo 15. Actuaciones ante casos o brotes de legione"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "epigrafes": [
@@ -1357,6 +1363,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-9",
       "Artículo 9. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-20257",
+      "title2",
+      "art-8",
+      "Artículo 8. Solicitantes de los préstamos."
     ]
   ],
   "epigrafe": [
@@ -2583,6 +2595,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-14",
       "Artículo 14. Actividades de sanidad marítima."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "epizootias": [
@@ -2831,6 +2849,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "episiotomia": [
@@ -3951,6 +3975,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones sobre ubicación y separación sa"
     ]
   ],
   "epidermales": [

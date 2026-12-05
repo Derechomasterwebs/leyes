@@ -2051,6 +2051,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-10",
       "Artículo 10. Notificación e investigación de supuestas "
+    ],
+    [
+      "BOE-A-2021-14974",
+      "title2",
+      "art-3",
+      "Artículo 3. Fomento de la contratación a plazo mediante"
     ]
   ],
   "omitidos": [
@@ -2355,6 +2361,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title14",
       "art-296",
       "Artículo 296."
+    ],
+    [
+      "BOE-A-2021-10026",
+      "title1",
+      "articulo-segundo-modificacion-del-reglamento-por-el-que-se-r",
+      "Artículo segundo. Modificación del Reglamento por el qu"
     ]
   ],
   "omitido": [
@@ -2755,6 +2767,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-20",
       "Artículo 20. Partes omitidas de la descripción o dibujo"
+    ],
+    [
+      "BOE-A-2021-15312",
+      "title3",
+      "art-6",
+      "Artículo 6. Normas comunes de los procedimientos."
     ]
   ],
   "omite": [
@@ -3125,6 +3143,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2021-16032",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas de control."
     ]
   ],
   "omfn": [
@@ -3197,6 +3221,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-23",
       "Artículo 23. Garantía de correcta identificación: nombr"
+    ],
+    [
+      "BOE-A-2021-17913",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "omitira": [
@@ -3529,6 +3559,14 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-6",
       "Artículo 6. Punto de coordinación con los centros de re"
+    ]
+  ],
+  "omie": [
+    [
+      "BOE-A-2021-14974",
+      "title2",
+      "art-3",
+      "Artículo 3. Fomento de la contratación a plazo mediante"
     ]
   ]
 };

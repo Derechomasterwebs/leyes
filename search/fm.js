@@ -30,5 +30,13 @@ window.BOE_SEARCH_SHARDS["fm"] = {
       "art-20",
       "Artículo 20. Nombramiento, cese y estructura orgánica d"
     ]
+  ],
+  "fmigt": [
+    [
+      "BOE-A-2021-14974",
+      "title3",
+      "art-7",
+      "Artículo 7. Cálculo de la cuantía de la minoración."
+    ]
   ]
 };

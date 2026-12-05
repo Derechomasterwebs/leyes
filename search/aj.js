@@ -5421,6 +5421,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title13",
       "art-277",
       "Artículo 277."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-10",
+      "Artículo 10. Trámites para la concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-6",
+      "Artículo 6. Trámites para la concesión de las ayudas."
     ]
   ],
   "ajustan": [
@@ -6017,6 +6029,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico aplicable."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico aplicable."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ajusta": [
@@ -6601,6 +6637,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title9",
       "art-19",
       "Artículo 19. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y régimen jurídico."
     ]
   ],
   "ajustes": [
@@ -9211,6 +9253,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-11",
       "Artículo 11. Facultades y compromisos de las personas f"
+    ],
+    [
+      "BOE-A-2021-14167",
+      "title1",
+      "art-2",
+      "Artículo 2. Estrategia Nacional sobre Adicciones."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title3",
+      "art-21",
+      "Artículo 21. Sociedades de tasación."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-7",
+      "Artículo 7. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones de la entidad colaboradora."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "ajustados": [
@@ -9651,6 +9723,42 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-12",
       "Artículo 12. Segunda fase de evaluación de las solicitu"
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title2",
+      "art-12",
+      "Artículo 12. Otras obligaciones de las comunidades autó"
+    ],
+    [
+      "BOE-A-2021-14167",
+      "title1",
+      "art-3",
+      "Artículo 3. Planes de acción de la Estrategia Nacional "
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de evaluación de las solicitudes"
+    ],
+    [
+      "BOE-A-2021-13263",
+      "title1",
+      "art-12",
+      "Artículo 12. Criterios de evaluación de las solicitudes"
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-8",
+      "Artículo 8. Otras obligaciones de las comunidades autón"
     ]
   ],
   "ajustandose": [
@@ -10160,6 +10268,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
     ],
     [
       "BOE-A-2021-21660",
+      "title1",
+      "art-20",
+      "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-16234",
+      "title1",
+      "art-15",
+      "Artículo 15. Justificación y pago de la ayuda."
+    ],
+    [
+      "BOE-A-2021-13263",
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
@@ -12497,6 +12617,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-8",
       "Artículo 8. Formalización del seguro de responsabilidad"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-10",
+      "Artículo 10. Inspección ante mortem de aves de corral."
     ]
   ],
   "ajeno": [
@@ -12997,6 +13123,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-11",
       "Artículo 11. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-12-2",
+      "Artículo 12. Obligaciones de las usuarias y usuarios."
     ]
   ],
   "ajuar": [

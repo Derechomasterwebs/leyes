@@ -755,6 +755,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-4",
       "Artículo 4. Código distintivo del marcado de los huevos"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones higiénico-sanitarias y de biose"
     ]
   ],
   "jardin": [
@@ -1711,6 +1717,20 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-19",
       "Artículo 19. Certificación de operadores de UAS de LCI "
+    ]
+  ],
+  "jaurias": [
+    [
+      "BOE-A-2021-17912",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y duración de las subvenciones."
+    ],
+    [
+      "BOE-A-2021-17912",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

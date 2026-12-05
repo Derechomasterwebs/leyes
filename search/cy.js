@@ -72,5 +72,13 @@ window.BOE_SEARCH_SHARDS["cy"] = {
       "art-2",
       "Art. 2. Horchatas de chufa."
     ]
+  ],
+  "cygnoides": [
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ]
   ]
 };

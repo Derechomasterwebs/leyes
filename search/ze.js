@@ -197,6 +197,42 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title1",
       "art-8",
       "Artículo 8. Gestión de las ZEC y ZEPA."
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-1",
+      "Artículo 1. El Cachucho como Área Marina Protegida, Zon"
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación del segundo Plan de gestión del "
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-4",
+      "Artículo 4. Aprobación de la propuesta de ampliación de"
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-5",
+      "Artículo 5. Evaluación de planes, programas y proyectos"
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-6",
+      "Artículo 6. Gestión del AMP y de la ZEC de El Cachucho."
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de infracciones y sanciones."
     ]
   ],
   "zee": [

@@ -394,5 +394,19 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "art-115",
       "Artículo 115. Modificación de la Ley 10/1990, de 15 de "
     ]
+  ],
+  "xenon": [
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-1-5",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-3-5",
+      "Artículo 3. Clasificación de los depósitos criogénicos."
+    ]
   ]
 };

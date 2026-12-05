@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["n2"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title5",
+      "art-1-5",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "n27": [

@@ -534,5 +534,13 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "art-7",
       "Artículo 7. Autoridad de protección portuaria."
     ]
+  ],
+  "zapata": [
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ]
   ]
 };

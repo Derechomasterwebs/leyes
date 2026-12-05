@@ -1701,6 +1701,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-14",
       "Artículo 14. Jerarquía."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-10",
+      "Artículo 10. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2021-17911",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-17",
+      "Artículo 17. Órgano colegiado."
     ]
   ],
   "jerarquica": [

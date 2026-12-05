@@ -4173,6 +4173,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-13",
       "Artículo 13. Criterio y directrices sobre el análisis y"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-24",
+      "Artículo 24. Imposición de sanciones pecuniarias acceso"
     ]
   ],
   "equivalencia": [
@@ -12177,6 +12183,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-14-2",
+      "Artículo 14. Calderas de recuperación de lejías negras."
     ]
   ],
   "equivalent": [
@@ -12726,6 +12738,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
     ],
     [
       "BOE-A-2022-7490",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -13443,6 +13461,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2021-18275",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de un crédito extraordinario dest"
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de cobertura."
     ]
   ],
   "equitativos": [
@@ -14321,6 +14351,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-9",
       "Artículo 9. Garantía."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title18",
+      "art-88",
+      "Artículo 88. Definiciones."
     ]
   ],
   "equipan": [
@@ -14475,6 +14511,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-43",
       "Artículo 43. Procedimiento operativo para la coordinaci"
+    ],
+    [
+      "BOE-A-2021-20731",
+      "title1",
+      "art-5",
+      "Artículo 5. Cuantía de las subvenciones."
     ]
   ],
   "equipar": [
@@ -15089,6 +15131,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-395",
       "Artículo 395."
+    ],
+    [
+      "BOE-A-2021-14977",
+      "title4",
+      "art-13",
+      "Artículo 13. Criterios objetivos de otorgamiento, ponde"
     ]
   ],
   "equilibrios": [
@@ -15527,6 +15575,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-66",
       "Artículo 66. Equipamiento en relación con los efluentes"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title7",
+      "art-9-6",
+      "Artículo 9. Condiciones previas a la recarga."
     ]
   ],
   "equiparse": [
@@ -16053,6 +16107,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos básicos."
+    ],
+    [
+      "BOE-A-2021-17910",
+      "title5",
+      "art-29",
+      "Artículo 29. Uso de bonos garantizados como activos en "
     ]
   ],
   "equilibre": [

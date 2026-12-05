@@ -6127,6 +6127,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-42",
       "Artículo 42. Cálculo de la retribución."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones sobre infraestructuras, equipam"
     ]
   ],
   "ocasione": [
@@ -6747,6 +6759,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-20",
       "Artículo 20. Ejercicio, derechos, obligaciones y respon"
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title1",
+      "art-13",
+      "Artículo 13. Accidentes."
     ]
   ],
   "ocupabilidad": [
@@ -13765,6 +13783,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-8",
       "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2021-19305",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-ley-17-2021-de",
+      "Artículo octavo. Modificación del Real Decreto-ley 17/2"
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos, cuantías y umbral de"
+    ],
+    [
+      "BOE-A-2021-10823",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
     ]
   ],
   "ocupen": [
@@ -16203,6 +16239,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-13-2",
+      "Artículo 13. Operadores u operadoras de calderas."
     ]
   ],
   "ocurridas": [
@@ -16649,6 +16691,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-13264",
+      "title1",
+      "art-1",
+      "Artículo 1. El Cachucho como Área Marina Protegida, Zon"
     ]
   ],
   "ocupando": [
@@ -16993,6 +17041,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-85",
       "Artículo 85. Efectos económicos y administrativos de la"
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title2",
+      "art-4",
+      "Artículo 4. Personal en las situaciones de servicio act"
+    ],
+    [
+      "BOE-A-2021-18282",
+      "title2",
+      "art-5",
+      "Artículo 5. Personal en otras situaciones, sujeto al ré"
     ]
   ],
   "oculten": [
@@ -18747,6 +18807,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-13",
       "Artículo 13. Precio final del mercado peninsular y de l"
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2021-17276",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-2-2007-de-15-de-marz",
+      "Artículo segundo. Modificación de la Ley 2/2007, de 15 "
     ]
   ],
   "ochocientos": [
@@ -20285,6 +20357,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-51",
       "Artículo 51. Cancelación de la inscripción de oficio."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title2",
+      "art-18",
+      "Artículo 18. Titularidad y conservación de las muestras"
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-20",
+      "Artículo 20. Infracciones en materia de dopaje."
+    ],
+    [
+      "BOE-A-2021-21650",
+      "title3",
+      "art-27",
+      "Artículo 27. Circunstancias agravantes."
     ]
   ],
   "ocasionan": [
@@ -21543,6 +21633,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Aguas afectadas por la contaminación por ni"
+    ],
+    [
+      "BOE-A-2021-21307",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 2/2021, de 29 de mar"
     ]
   ],
   "ocultando": [
@@ -23179,6 +23275,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-12609",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de bienestar de las aves de cor"
     ]
   ],
   "ochoa": [
@@ -24425,6 +24533,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-29",
       "Artículo 29. Procedimiento de recaudación de la Segurid"
+    ],
+    [
+      "BOE-A-2021-17049",
+      "title3",
+      "art-28",
+      "Artículo 28. Adjudicación y pago."
     ]
   ],
   "occidente": [
@@ -24999,6 +25113,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-40",
       "Artículo 40. De las faltas."
+    ]
+  ],
+  "ocupables": [
+    [
+      "BOE-A-2021-16407",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Prescripciones de seguridad de la instalaci"
     ]
   ]
 };

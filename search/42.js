@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["42"] = {
       "title1",
       "art-9",
       "Artículo 9. Uso de los almacenamientos subterráneos bás"
+    ],
+    [
+      "BOE-A-2021-17458",
+      "title1",
+      "art-3",
+      "Artículo 3. Incremento de la disponibilidad presupuesta"
     ]
   ],
   "422b": [
@@ -57,6 +63,20 @@ window.BOE_SEARCH_SHARDS["42"] = {
       "title4",
       "art-64",
       "Artículo 64. Concesión de créditos extraordinarios para"
+    ]
+  ],
+  "420b": [
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación y presupuesto."
+    ],
+    [
+      "BOE-A-2021-10824",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación y costes indirectos imputable"
     ]
   ]
 };

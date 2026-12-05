@@ -427,6 +427,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2021-21106",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico aplicable."
     ]
   ],
   "science": [
@@ -523,6 +529,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, adscripción, fines, régimen jurídic"
+    ],
+    [
+      "BOE-A-2021-17458",
+      "title1",
+      "art-2",
+      "Artículo 2. Mejora de la protección de los beneficiario"
     ]
   ],
   "scop": [
@@ -609,6 +621,22 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ]
+  ],
+  "sci": [
+    [
+      "BOE-A-2021-17458",
+      "title1",
+      "art-2",
+      "Artículo 2. Mejora de la protección de los beneficiario"
+    ]
+  ],
+  "scii": [
+    [
+      "BOE-A-2021-17458",
+      "title1",
+      "art-2",
+      "Artículo 2. Mejora de la protección de los beneficiario"
     ]
   ]
 };

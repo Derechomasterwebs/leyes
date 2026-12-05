@@ -205,6 +205,12 @@ window.BOE_SEARCH_SHARDS["00"] = {
       "title3",
       "art-24",
       "Artículo 24. Financiación de las medidas de apoyo al se"
+    ],
+    [
+      "BOE-A-2021-18275",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de un crédito extraordinario dest"
     ]
   ]
 };
