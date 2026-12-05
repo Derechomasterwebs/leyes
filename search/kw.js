@@ -361,6 +361,12 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 661/2007, de "
+    ],
+    [
+      "BOE-A-2010-3098",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas de promoción de la competencia."
     ]
   ]
 };

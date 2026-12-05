@@ -17029,6 +17029,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-37",
+      "Artículo 37. Uso o tenencia de sustancias prohibidas."
     ]
   ],
   "obstaculizacion": [
@@ -17657,6 +17663,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-160",
       "Artículo 160. Libre circulación."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "obligacion": [
@@ -27445,6 +27457,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-39",
       "Artículo 39. Secreto de las comunicaciones."
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
     ]
   ],
   "obstaculos": [
@@ -30159,6 +30177,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "observados": [
@@ -30557,6 +30581,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-7",
       "Artículo 7. Control."
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title3",
+      "art-9",
+      "Artículo 9. Supuestos de inadmisión."
     ]
   ],
   "obrantes": [
@@ -33853,6 +33883,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-septimo-modificacion-del-real-decreto-842-2002-de-2",
       "Artículo séptimo. Modificación del Real Decreto 842/200"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "obedezca": [
@@ -42289,6 +42325,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de los convenios colectivos."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-7",
+      "Artículo 7. Facultades del director de la demostración "
     ]
   ],
   "observado": [
@@ -46409,6 +46457,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-16",
+      "Artículo 16. Seguimiento y control."
     ]
   ],
   "obtuviese": [
@@ -46537,6 +46591,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-17",
       "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-7",
+      "Artículo 7. Simplificación de los requisitos para recup"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-8",
+      "Artículo 8. Simplificación de los requisitos para recup"
     ]
   ],
   "obtiene": [
@@ -49051,6 +49117,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-11",
       "Artículo 11. Obligaciones del gestor de la infraestruct"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "obre": [
@@ -49751,6 +49823,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "observadas": [
@@ -51397,6 +51475,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-63",
       "Artículo 63. Facultades mercantiles."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "obrase": [
@@ -52429,6 +52513,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-12",
       "Artículo 12. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-15",
+      "Artículo 15. Multas coercitivas y ejecución subsidiaria"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-7",
+      "Artículo 7. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
     ]
   ],
   "observaren": [
@@ -52819,6 +52921,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-9",
       "Artículo 9. Cálculo de la renta de la explotación."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title10",
+      "art-23",
+      "Artículo 23. Formatos de los documentos."
     ]
   ],
   "obliterados": [
@@ -53287,6 +53395,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "obstaculicen": [
@@ -53445,6 +53559,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-10",
       "Artículo 10. Métodos aplicables."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "obtuvo": [
@@ -54007,6 +54127,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title3",
+      "art-6",
+      "Artículo 6. Procedimiento de cesión al Fondo de Tituliz"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-16",
+      "Artículo 16. Modificación del Real Decreto 106/2008, de"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-25",
+      "Artículo 25. Superficies admisibles, variedades, prácti"
     ]
   ],
   "obedecieren": [
@@ -56459,6 +56597,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-84",
       "Artículo 84. Información segmentada."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "obrante": [
@@ -56921,6 +57065,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-54",
       "Artículo 54. Gobierno del Fondo de Reestructuración Ord"
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación y calificación."
     ]
   ],
   "obste": [
@@ -57357,6 +57507,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-24",
       "Artículo 24. Planes de mejora de calidad del aire."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-17",
+      "Artículo 17. Reconocimiento de empresas catalogadoras."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "obtendria": [
@@ -58167,6 +58329,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-53",
       "Artículo 53. Formación de matrona."
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "obstetrica": [

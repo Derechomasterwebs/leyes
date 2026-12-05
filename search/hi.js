@@ -7695,6 +7695,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-2",
+      "Artículo 2. Currículo mixto."
     ]
   ],
   "historicos": [
@@ -9704,6 +9710,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
     ],
     [
       "BOE-A-2010-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2009-19149",
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
@@ -13461,6 +13479,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "hidricos": [
@@ -13949,6 +13973,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-54",
+      "Artículo 54. Requisitos."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "hidraulico": [
@@ -20471,6 +20507,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos de garantía."
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-3",
+      "Artículo 3. Estimación de las emisiones de los años 200"
     ]
   ],
   "hipotecados": [
@@ -23593,6 +23635,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "historicamente": [
@@ -26113,6 +26167,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-7",
       "Artículo 7. Solicitud de vacantes."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "higienicas": [
@@ -28977,6 +29037,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido mínimo de la evaluación prelimina"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "hidroelectricas": [
@@ -29349,6 +29415,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-9",
       "Artículo 9. Devengo."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-21",
+      "Artículo 21. Cobertura financiera de eventuales desfase"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-22",
+      "Artículo 22. Mecanismo transitorio de financiación del "
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title2",
+      "art-4",
+      "Artículo 4. Titulares iniciales de los derechos de cobr"
     ]
   ],
   "hilos": [
@@ -30127,6 +30211,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales de instalaciones de lo"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-57",
+      "Artículo 57. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-96",
+      "Artículo 96. Condiciones de concesión."
     ]
   ],
   "hibridada": [
@@ -32491,6 +32593,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-20",
       "Artículo 20. Cooperación internacional."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-4",
+      "Artículo 4. Enseñanzas de las materias especificas."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-6",
+      "Artículo 6. Centros escolares."
     ]
   ],
   "hileras": [
@@ -32529,6 +32643,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-32",
       "Artículo 32. Medidas para evitar la contaminación puntu"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hierros": [
@@ -34585,6 +34705,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "hidronivel": [
@@ -35695,6 +35827,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "hidromorfologias": [
@@ -36082,6 +36220,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
   "historiografia": [
     [
       "BOE-A-2024-22933",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2010-562",
       "title1",
       "art-7",
       "Artículo 7. Composición del Patronato."

@@ -133,6 +133,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "olite": [
@@ -911,6 +917,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-46",
       "Artículo 46. Aparatos de tratamiento en instalaciones i"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "olimpica": [
@@ -1083,6 +1095,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-3",
       "Artículo 3. Características mínimas."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "olvido": [
@@ -1279,6 +1297,24 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-11",
       "Artículo 11. Cálculo del valor medio regional planifica"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-61",
+      "Artículo 61. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-103",
+      "Artículo 103. Compatibilidad de los regímenes de ayuda "
     ]
   ],
   "olografa": [
@@ -1405,6 +1441,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title2",
+      "art-6",
+      "Artículo 6. Carácter multidimensional de la interoperab"
     ]
   ],
   "olivenza": [
@@ -1771,6 +1813,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-106",
+      "Artículo 106. Resoluciones y pago."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "olivarero": [

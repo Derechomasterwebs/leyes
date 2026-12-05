@@ -697,6 +697,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-198",
       "Artículo 198. Mayoría ordinaria."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-35",
+      "Artículo 35. Objeto, requisitos y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
     ]
   ],
   "blanqueo": [
@@ -2129,6 +2141,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-1",
       "Artículo 1. Designación de proveedores civiles de servi"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "bloqueada": [

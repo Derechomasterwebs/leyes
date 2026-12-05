@@ -6105,6 +6105,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-243",
       "Artículo 243. Sistema de representación proporcional."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-27",
+      "Artículo 27. Patrullas."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-14",
+      "Artículo 14. Consideraciones sobre la justificación de "
     ]
   ],
   "fraccionada": [
@@ -6257,6 +6269,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-66",
       "Artículo 66. Porcentajes de reducción aplicables a dete"
+    ],
+    [
+      "BOE-A-2009-21160",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la regulación del convenio "
     ]
   ],
   "fraccionaria": [
@@ -6621,6 +6639,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "fraudulentos": [
@@ -7093,6 +7117,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "fronterizos": [
@@ -9493,6 +9523,48 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Estructura."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-2",
+      "Artículo 2. Currículo mixto."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-4",
+      "Artículo 4. Enseñanzas de las materias especificas."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-6",
+      "Artículo 6. Centros escolares."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación y calificación."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-8",
+      "Artículo 8. Titulación."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "francia": [
@@ -9633,6 +9705,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-20",
       "Artículo 20. Cooperación internacional."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-2",
+      "Artículo 2. Currículo mixto."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "franceses": [
@@ -9659,6 +9743,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title12",
       "art-215",
       "Artículo 215. Modificación de la Ley 38/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación y calificación."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-8",
+      "Artículo 8. Titulación."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "franquicia": [
@@ -9973,6 +10075,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-2",
+      "Artículo 2. Actividad comercial en régimen de franquici"
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-3",
+      "Artículo 3. Información precontractual al potencial fra"
     ]
   ],
   "frio": [
@@ -10437,6 +10557,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-79",
       "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-33",
+      "Artículo 33. Requisitos relativos a las instalaciones d"
     ]
   ],
   "fronteriza": [
@@ -11975,6 +12101,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "frutas": [
@@ -12853,6 +12991,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title3",
+      "art-15",
+      "Artículo 15. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-11",
+      "Artículo 11. Utilización agraria de las tierras."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-20",
+      "Artículo 20. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos de los transformadores."
     ]
   ],
   "franqueados": [
@@ -13387,6 +13549,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Normas a cumplir en el establecimiento de i"
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-3",
+      "Artículo 3. Componentes del currículo mixto."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-8",
+      "Artículo 8. Titulación."
     ]
   ],
   "fronteras": [
@@ -18909,6 +19089,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-12",
       "Artículo 12. Obligaciones de evaluación continuada de l"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-72",
+      "Artículo 72. Requisitos"
     ]
   ],
   "frenar": [
@@ -19045,6 +19231,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-14",
       "Artículo 14. Criterios objetivos de concesión de las su"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "fructificaciones": [
@@ -19079,6 +19271,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-2",
+      "Artículo 2. Actividad comercial en régimen de franquici"
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-3",
+      "Artículo 3. Información precontractual al potencial fra"
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-4",
+      "Artículo 4. Deber de confidencialidad del franquiciado."
     ]
   ],
   "frontal": [
@@ -19365,6 +19575,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-73",
+      "Artículo 73. Importe de la ayuda base por hectárea."
     ]
   ],
   "fracturacion": [
@@ -19439,6 +19655,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-84",
       "Artículo 84. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-39",
+      "Artículo 39. Prima por vaca nodriza."
     ]
   ],
   "fragmentarse": [
@@ -22851,6 +23073,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-7",
       "Artículo 7. Medios de comunicación a disposición de la "
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-2",
+      "Artículo 2. Actividad comercial en régimen de franquici"
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-3",
+      "Artículo 3. Información precontractual al potencial fra"
     ]
   ],
   "frambuesa": [
@@ -23011,6 +23245,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-2",
+      "Artículo 2. Actividad comercial en régimen de franquici"
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-3",
+      "Artículo 3. Información precontractual al potencial fra"
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-4",
+      "Artículo 4. Deber de confidencialidad del franquiciado."
     ]
   ],
   "franquiciadora": [
@@ -23025,6 +23277,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-3",
+      "Artículo 3. Información precontractual al potencial fra"
     ]
   ],
   "franquiciada": [
@@ -23039,6 +23297,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-3",
+      "Artículo 3. Información precontractual al potencial fra"
     ]
   ],
   "fruticolas": [
@@ -23053,6 +23317,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "fritos": [
@@ -23301,6 +23571,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-7",
       "Artículo 7. Banda de frecuencias de 2,6 GHz."
+    ]
+  ],
+  "francesas": [
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-3",
+      "Artículo 3. Componentes del currículo mixto."
+    ]
+  ],
+  "frontalmente": [
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-14",
+      "Artículo 14. Área de presentación y distancias de separ"
+    ]
+  ],
+  "fruticultor": [
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ]
 };

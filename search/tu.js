@@ -10199,6 +10199,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Tiempo de actividad y descanso de los contr"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-16",
+      "Artículo 16. Nombramiento del personal."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title5",
+      "art-19",
+      "Artículo 19. De las deliberaciones."
     ]
   ],
   "tuviese": [
@@ -14615,6 +14627,42 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-12",
       "Artículo 12. Derechos y deberes del tutor académico de "
+    ],
+    [
+      "BOE-A-2010-4399",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-4399",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización del uso tutelado."
+    ],
+    [
+      "BOE-A-2010-4399",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones para la realización del uso tut"
+    ],
+    [
+      "BOE-A-2010-4399",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones y obligaciones del órgano evaluad"
+    ],
+    [
+      "BOE-A-2010-4399",
+      "title1",
+      "art-5",
+      "Artículo 5. Protocolo del uso tutelado."
+    ],
+    [
+      "BOE-A-2010-4399",
+      "title1",
+      "art-6",
+      "Artículo 6. Acceso a las técnicas, tecnologías y proced"
     ]
   ],
   "tudela": [
@@ -14901,6 +14949,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-4399",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones y obligaciones del órgano evaluad"
     ]
   ],
   "turistico": [
@@ -15557,6 +15611,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-107",
       "Artículo 107. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas extraordinarias para la dinamizaci"
     ]
   ],
   "tumultuosos": [
@@ -15855,6 +15915,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-18",
       "Artículo 18. Contenido."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "turisticas": [
@@ -19823,6 +19889,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-24",
       "Artículo 24. Metodología para la fijación de la retribu"
+    ],
+    [
+      "BOE-A-2010-3098",
+      "title1",
+      "art-2",
+      "Artículo 2. Derechos y obligaciones de los suministrado"
     ]
   ],
   "tue": [
@@ -21237,6 +21309,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-6-bis",
       "Artículo 6 bis. Asistencia sanitaria derivada de usos t"
+    ],
+    [
+      "BOE-A-2010-4399",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización del uso tutelado."
+    ],
+    [
+      "BOE-A-2010-4399",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones y obligaciones del órgano evaluad"
+    ],
+    [
+      "BOE-A-2010-4399",
+      "title1",
+      "art-5",
+      "Artículo 5. Protocolo del uso tutelado."
     ]
   ],
   "tuacion": [

@@ -613,6 +613,42 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title2",
       "art-12",
       "Artículo 12. Mediciones de las concentraciones de amoni"
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-22",
+      "Artículo 22. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-69",
+      "Artículo 69. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-71",
+      "Artículo 71. Beneficiarios."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-72",
+      "Artículo 72. Requisitos"
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-2",
+      "Artículo 2. Modelo general de título."
     ]
   ],
   "xiv": [
@@ -1023,6 +1059,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-85",
+      "Artículo 85. Requisitos."
     ]
   ],
   "xiii": [
@@ -1493,6 +1541,36 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-84",
+      "Artículo 84. Objeto y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-86",
+      "Artículo 86. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-103",
+      "Artículo 103. Compatibilidad de los regímenes de ayuda "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title4",
+      "art-32",
+      "Artículo 32. Disposiciones generales."
     ]
   ],
   "xiphias": [
@@ -1635,6 +1713,30 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-79",
+      "Artículo 79. Contrato de cultivo."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-81",
+      "Artículo 81. Agrupaciones de agricultores productores d"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-82",
+      "Artículo 82. Empresas de primera transformación de taba"
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional del Romanticismo."
     ]
   ],
   "xinzo": [

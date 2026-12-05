@@ -137,6 +137,18 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-3",
+      "Artículo 3. Estimación de las emisiones de los años 200"
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-5",
+      "Artículo 5. Notificación de los datos de emisiones."
     ]
   ],
   "oxidadas": [

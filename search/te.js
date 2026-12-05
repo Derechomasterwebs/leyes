@@ -26887,6 +26887,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "terminacion": [
@@ -28667,6 +28679,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-14",
       "Artículo 14. Trámite de audiencia y resolución del proc"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-13",
+      "Artículo 13. Relación numérica profesorado-alumnado."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-26",
+      "Artículo 26. Relación numérica profesor-alumnado."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-28",
+      "Artículo 28. Relación numérica profesor-alumnado."
     ]
   ],
   "testigos": [
@@ -40689,6 +40725,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades del contrato territorial."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
     ]
   ],
   "teoricas": [
@@ -40955,6 +40997,90 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos mínimos relativos a las instalac"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-10",
+      "Artículo 10. Relación numérica profesor-alumnado en los"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-13",
+      "Artículo 13. Relación numérica profesorado-alumnado."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-28",
+      "Artículo 28. Relación numérica profesor-alumnado."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-30",
+      "Artículo 30. Relación numérica profesor-alumno."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-31",
+      "Artículo 31. Requisitos de instalaciones de los centros"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-32",
+      "Artículo 32. Relación numérica profesor-alumno."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-33",
+      "Artículo 33. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-34",
+      "Artículo 34. Relación numérica profesor-alumnado."
     ]
   ],
   "teorica": [
@@ -41707,6 +41833,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2010-4172",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo tercero. Modificación del Real Decreto 1955/20"
     ]
   ],
   "tematicamente": [
@@ -41969,6 +42101,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-16",
       "Artículo 16. Funciones de la Dirección General del Inst"
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional del Romanticismo."
     ]
   ],
   "tercio": [
@@ -46813,6 +46951,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-20",
       "Artículo 20. Control y revocación."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas extraordinarias para la dinamizaci"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-30",
+      "Artículo 30. Modificación de la Ley 22/1988, de 28 de j"
     ]
   ],
   "tenidas": [
@@ -48551,6 +48701,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-8",
       "Artículo 8. Evaluación de los proyectos de investigació"
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title3",
+      "art-4",
+      "Artículo 4. Fines generales."
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title4",
+      "art-11",
+      "Artículo 11. Estructura orgánica básica."
     ]
   ],
   "terminado": [
@@ -50789,6 +50957,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
     ]
   ],
   "temas": [
@@ -52811,6 +52985,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios de las prácticas no laborales"
+    ],
+    [
+      "BOE-A-2010-3157",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas para favorecer la empleabilidad y l"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "testigo": [
@@ -56591,6 +56777,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-16",
       "Artículo 16. El Consejo del Circo."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de los centros de enseñanzas ar"
     ]
   ],
   "telefericos": [
@@ -57829,6 +58027,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title15",
       "art-518",
       "Artículo 518. Información general previa a la junta."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title2",
+      "art-7",
+      "Artículo 7. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "termales": [
@@ -59359,6 +59575,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-13",
       "Artículo 13. Servicios Públicos de Empleo."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación del Real Decreto 1383/2002, d"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-13",
+      "Artículo 13. Modificación del Real Decreto 208/2005, de"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
     ]
   ],
   "termina": [
@@ -59559,6 +59793,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-26",
       "Artículo 26. Ejercicio social."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-56",
+      "Artículo 56. Objeto y dotación."
     ]
   ],
   "tercios": [
@@ -62537,6 +62777,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "tenerse": [
@@ -63519,6 +63765,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-24",
       "Artículo 24. Transferencia de responsabilidad."
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title4",
+      "art-15",
+      "Artículo 15. Terminación de los procedimientos."
     ]
   ],
   "telematicas": [
@@ -64569,6 +64821,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
     ]
   ],
   "tendranla": [
@@ -65811,6 +66069,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-146",
       "Artículo 146. Registro oficial de importadores."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "tendrian": [
@@ -72357,6 +72621,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "terapeuticas": [
@@ -72773,6 +73049,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-12",
       "Artículo 12. Características y organización de las prue"
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "telex": [
@@ -74185,6 +74467,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-33",
       "Artículo 33. Incineración en el mar."
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-5",
+      "Artículo 5. Notificación de los datos de emisiones."
     ]
   ],
   "termico": [
@@ -75317,6 +75605,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-2",
       "Artículo 2. Fines esenciales de la Organización Colegia"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-7",
+      "Artículo 7. Simplificación de los requisitos para recup"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-8",
+      "Artículo 8. Simplificación de los requisitos para recup"
     ]
   ],
   "terdecies": [
@@ -75767,6 +76067,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title4",
+      "art-16",
+      "Artículo 16. Aplicación del tipo superreducido del Impu"
     ]
   ],
   "teatros": [
@@ -79911,6 +80217,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-5",
       "Artículo 5. Valoración y selección del trabajo."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
     ]
   ],
   "temporero": [
@@ -80903,6 +81215,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-42",
       "Artículo 42. Programa de fundación."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-11",
+      "Artículo 11. Líneas preferenciales de crédito."
     ]
   ],
   "tenerlos": [
@@ -82075,6 +82393,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas excepcionales en materia de vivienda"
     ]
   ],
   "telegrafos": [
@@ -84969,6 +85293,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-5",
       "Artículo 5. Definición y condiciones de aplicación de l"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "tenedora": [
@@ -86665,6 +86995,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-6",
       "Artículo 6. Proyectos de investigación y actividades su"
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "telefonico": [
@@ -87257,6 +87599,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-8",
       "Artículo 8. Responsabilidad de las organizaciones autor"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "terapeutica": [
@@ -87799,6 +88147,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Profesorado de apoyo."
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title3",
+      "art-4",
+      "Artículo 4. Fines generales."
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "terrazas": [
@@ -94817,6 +95177,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas extraordinarias para la dinamizaci"
     ]
   ],
   "termia": [
@@ -95717,6 +96083,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Información sobre prestación con productos "
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "tecnologos": [
@@ -99017,6 +99395,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-28",
       "Artículo 28. Ejercicio del derecho de acceso."
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
     ]
   ],
   "teniendolos": [
@@ -99669,6 +100053,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-19",
       "Artículo 19. Régimen financiero."
+    ],
+    [
+      "BOE-A-2010-3157",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
     ]
   ],
   "terraza": [
@@ -100603,6 +100993,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-39",
+      "Artículo 39. Prima por vaca nodriza."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-41",
+      "Artículo 41. Tipos de primas, cuantía y límites."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-42",
+      "Artículo 42. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-53",
+      "Artículo 53. Objeto, importes y dotación."
     ]
   ],
   "tetraciclinas": [
@@ -100719,6 +101139,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-92",
       "Artículo 92. Tablón Edictal de Sanciones de Tráfico (TE"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "terminologicas": [
@@ -102777,6 +103203,14 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ]
+  ],
+  "tempestades": [
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ]
 };

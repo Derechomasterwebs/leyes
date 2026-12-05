@@ -781,6 +781,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-1",
+      "Artículo 1. Nueva deducción en el Impuesto sobre la Ren"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "jazz": [

@@ -695,6 +695,24 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title5",
       "art-56",
       "Artículo 56. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title3",
+      "art-12",
+      "Artículo 12. Programa del Instituto de Crédito Oficial "
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title5",
+      "art-13",
+      "Artículo 13. Desfases de tesorería."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-11",
+      "Artículo 11. Líneas preferenciales de crédito."
     ]
   ],
   "icom": [

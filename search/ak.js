@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["ak"] = {
       "title1",
       "art-3",
       "Artículo 3. Territorialidad."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "akis": [

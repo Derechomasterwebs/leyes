@@ -6429,6 +6429,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "esten": [
@@ -54785,6 +54791,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "estatutos": [
@@ -67583,6 +67595,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-8",
       "Artículo 8. Categorización."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos mínimos relativos a las instalac"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos mínimos relativos a las instalac"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de los centros de enseñanzas ar"
     ]
   ],
   "especias": [
@@ -87875,6 +87917,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas y entidades obligadas."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-19",
+      "Artículo 19. Procedimiento para el reconocimiento."
     ]
   ],
   "estimatoria": [
@@ -97847,6 +97895,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-2291-1985-de-",
       "Artículo segundo. Modificación del Real Decreto 2291/19"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-16",
+      "Artículo 16. Modificación del Real Decreto 106/2008, de"
     ]
   ],
   "estuviesen": [
@@ -100547,6 +100601,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1942-1993-de-",
       "Artículo tercero. Modificación del Real Decreto 1942/19"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-14",
+      "Artículo 14. Guardias de seguridad."
     ]
   ],
   "espera": [
@@ -106713,6 +106773,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-4",
+      "Artículo 4. Condición de representante aduanero."
     ]
   ],
   "estricto": [
@@ -109115,6 +109181,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title3",
+      "art-9",
+      "Artículo 9. Supuestos de inadmisión."
     ]
   ],
   "estimaciones": [
@@ -115159,6 +115231,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-4",
+      "Artículo 4. Verificación de los datos de emisiones."
     ]
   ],
   "estatutario": [
@@ -119557,6 +119635,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-96",
+      "Artículo 96. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "estancados": [
@@ -120109,6 +120199,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Situación legal de cese de actividad."
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-4",
+      "Artículo 4. Verificación de los datos de emisiones."
     ]
   ],
   "estimasen": [
@@ -120335,6 +120431,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
       "Artículo único. Modificación del Real Decreto 1199/1999"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 28/2005, de 26 de d"
     ]
   ],
   "estarlo": [
@@ -120637,6 +120739,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-26",
       "Artículo 26. Acceso a la red de transporte y a los luga"
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-3",
+      "Artículo 3. Estimación de las emisiones de los años 200"
     ]
   ],
   "estella": [
@@ -121083,6 +121191,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-10",
+      "Artículo 10. Soporte documental y personalización del S"
     ]
   ],
   "estrellas": [
@@ -121491,6 +121605,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Organización de la formación doctoral."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-15",
+      "Artículo 15. Equipos de Identificación. Primer Escalón."
     ]
   ],
   "escolares": [
@@ -123633,6 +123753,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. La colección."
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-5",
+      "Artículo 5. Colección."
     ]
   ],
   "estimular": [
@@ -123899,6 +124025,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title15",
       "art-529-sexies",
       "Artículo 529 sexies. Presidente del consejo de administ"
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-5",
+      "Artículo 5. Formación del profesorado."
     ]
   ],
   "escogido": [
@@ -125193,6 +125325,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-14",
+      "Artículo 14. Área de presentación y distancias de separ"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-15",
+      "Artículo 15. Delimitación de los servicios de asistenci"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-16",
+      "Artículo 16. Sobrevuelo de los espectadores."
     ]
   ],
   "especificados": [
@@ -126227,6 +126383,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title15",
       "art-529-10",
       "Artículo 529 duovicies. Aprobación de las operaciones v"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "establecieron": [
@@ -126609,6 +126771,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-12",
       "Artículo 12. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-16",
+      "Artículo 16. Formas de participación."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title5",
+      "art-21",
+      "Artículo 21. Cláusula contractual de catalogación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-79",
+      "Artículo 79. Contrato de cultivo."
     ]
   ],
   "estipulados": [
@@ -126857,6 +127043,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-37",
       "Artículo 37. Responsabilidad de la sociedad en formació"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-19",
+      "Artículo 19. Procedimiento para el reconocimiento."
     ]
   ],
   "estipulado": [
@@ -129541,6 +129739,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-62",
       "Artículo 62. Acreditación de la realidad de las aportac"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación requerida para las ayudas a "
     ]
   ],
   "escritas": [
@@ -130439,6 +130643,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-12",
       "Artículo 12. Características y organización de las prue"
+    ],
+    [
+      "BOE-A-2010-593",
+      "title4",
+      "art-15",
+      "Artículo 15. Transferencia de documentos judiciales mil"
     ]
   ],
   "estimarse": [
@@ -130807,6 +131017,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-8",
       "Artículo 8. Permiso de investigación."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "estipulada": [
@@ -130935,6 +131151,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-20",
       "Artículo 20. Responsabilidad de varios explotadores o e"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title5",
+      "art-21",
+      "Artículo 21. Cláusula contractual de catalogación."
     ]
   ],
   "estipulen": [
@@ -131323,6 +131545,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-60",
       "Artículo 60. Título de la aportación."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-16",
+      "Artículo 16. Formas de participación."
     ]
   ],
   "especificada": [
@@ -131943,6 +132177,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-132",
       "Artículo 132. Resolución de autorización de establecimi"
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
     ]
   ],
   "estructurados": [
@@ -133137,6 +133377,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-26",
       "Artículo 26. Fondo de comercio de consolidación y difer"
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-3",
+      "Artículo 3. Estimación de las emisiones de los años 200"
+    ],
+    [
+      "BOE-A-2010-3157",
+      "title4",
+      "art-10",
+      "Artículo 10. Libramientos a las comunidades autónomas."
     ]
   ],
   "escenarios": [
@@ -133709,6 +133961,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
     ]
   ],
   "estandar": [
@@ -136689,6 +136947,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title10",
       "art-178",
       "Artículo 178. Competencias."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-15",
+      "Artículo 15. Delimitación de los servicios de asistenci"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "estipulaciones": [
@@ -137427,6 +137697,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-110",
       "Artículo 110. Envases y embalajes vacíos."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-1",
+      "Artículo 1. Nueva deducción en el Impuesto sobre la Ren"
     ]
   ],
   "estableciera": [
@@ -139487,6 +139763,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación requerida para el abanderami"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "espacial": [
@@ -140415,6 +140697,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "estaban": [
@@ -140725,6 +141019,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-19",
+      "Artículo 19. Empresas de servicios energéticos."
     ]
   ],
   "eslora": [
@@ -141393,6 +141693,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-8",
       "Artículo 8. Requisitos exigidos a los tripulantes y per"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "estano": [
@@ -142907,6 +143213,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
     ]
   ],
   "estampas": [
@@ -143027,6 +143339,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "estudiara": [
@@ -143257,6 +143581,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-11",
       "Artículo 11. Listas de establecimientos."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-10",
+      "Artículo 10. El Comité Técnico Permanente."
     ]
   ],
   "esquejes": [
@@ -144449,6 +144785,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Soporte documental y personalización."
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-10",
+      "Artículo 10. Soporte documental y personalización del S"
     ]
   ],
   "estampara": [
@@ -148227,6 +148569,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "estudiar": [
@@ -148931,6 +149279,36 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-12",
       "Artículo 12. Funciones."
+    ],
+    [
+      "BOE-A-2010-4055",
+      "title1",
+      "art-8",
+      "Artículo 8. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-11",
+      "Artículo 11. Comisión Técnico-Asesora de Catalogación."
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-10",
+      "Artículo 10. El Pleno del Patronato."
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión Permanente del Patronato."
     ]
   ],
   "esposa": [
@@ -150753,6 +151131,42 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title12",
       "art-55",
       "Artículo 55. Controles y actuaciones."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-8",
+      "Artículo 8. Autoridades y órganos."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-12",
+      "Artículo 12. Organismos Gestores del Sistema de Catalog"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-13",
+      "Artículo 13. Órgano Central del Servicio de Catalogació"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-14",
+      "Artículo 14. Secciones de Catalogación. Segundo Escalón"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-15",
+      "Artículo 15. Equipos de Identificación. Primer Escalón."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title5",
+      "art-21",
+      "Artículo 21. Cláusula contractual de catalogación."
     ]
   ],
   "escalones": [
@@ -150863,6 +151277,48 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title22",
       "art-469",
       "Art. 469."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title2",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-8",
+      "Artículo 8. Autoridades y órganos."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-11",
+      "Artículo 11. Comisión Técnico-Asesora de Catalogación."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-12",
+      "Artículo 12. Organismos Gestores del Sistema de Catalog"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-13",
+      "Artículo 13. Órgano Central del Servicio de Catalogació"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-14",
+      "Artículo 14. Secciones de Catalogación. Segundo Escalón"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-16",
+      "Artículo 16. Formas de participación."
     ]
   ],
   "estructuraran": [
@@ -151079,6 +151535,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-4",
+      "Artículo 4. Enseñanzas de las materias especificas."
     ]
   ],
   "esperas": [
@@ -151491,6 +151953,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas excepcionales en materia de vivienda"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios de las ayudas y requisitos."
     ]
   ],
   "estimulen": [
@@ -153433,6 +153907,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-13",
+      "Artículo 13. Modificación del Real Decreto 208/2005, de"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title5",
+      "art-21",
+      "Artículo 21. Cláusula contractual de catalogación."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-33",
+      "Artículo 33. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-14",
+      "Artículo 14. Otros órganos."
     ]
   ],
   "esporadicos": [
@@ -153867,6 +154365,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-12",
       "Artículo 12. Formación profesional para el empleo."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title3",
+      "art-9",
+      "Artículo 9. Inventarios de información administrativa."
     ]
   ],
   "esperarian": [
@@ -154771,6 +155275,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-3",
+      "Artículo 3. Estimación de las emisiones de los años 200"
     ]
   ],
   "estudiantiles": [
@@ -155255,6 +155765,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-106",
       "Artículo 106. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-49",
+      "Artículo 49. Objeto y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-51",
+      "Artículo 51. Modulación del pago adicional por estratos"
     ]
   ],
   "espontanea": [
@@ -155425,6 +155947,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
     ]
   ],
   "estribo": [
@@ -155703,6 +156231,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "estadio": [
@@ -157057,6 +157591,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-24",
       "Artículo 24. Canon por utilización de los andenes y ter"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "estabulado": [
@@ -157231,6 +157771,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-106",
       "Artículo 106. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "espumosas": [
@@ -157773,6 +158319,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "espontaneo": [
@@ -158315,6 +158867,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title4",
+      "art-11",
+      "Artículo 11. Desistimiento."
     ]
   ],
   "estorba": [
@@ -159349,6 +159907,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title2",
+      "art-7",
+      "Artículo 7. Enfoque de soluciones multilaterales."
     ]
   ],
   "escolaricen": [
@@ -159575,6 +160139,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title9",
+      "art-20",
+      "Artículo 20. Plataformas de validación de certificados "
     ]
   ],
   "escogida": [
@@ -159667,6 +160237,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-23",
       "Artículo 23. Consentimiento para la obtención, el almac"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-67",
+      "Artículo 67. Compatibilidad del Programa Nacional para "
     ]
   ],
   "estimulantes": [
@@ -159753,6 +160329,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-22",
+      "Artículo 22. Modificación del Texto Articulado de la Le"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "estilo": [
@@ -160959,6 +161547,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Colegio profesional competente para visar l"
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-6",
+      "Artículo 6. Comité de Seguridad y Salud."
     ]
   ],
   "escolarizadas": [
@@ -161581,6 +162175,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title4",
+      "art-10",
+      "Artículo 10. Tramitación de las quejas."
     ]
   ],
   "esporadicas": [
@@ -163807,6 +164407,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. Creación de nueva plaza."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-42",
+      "Artículo 42. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "esporadica": [
@@ -164937,6 +165549,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Título de Graduado o Graduada en Arte dramá"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de los centros de enseñanzas ar"
     ]
   ],
   "estacionen": [
@@ -166039,6 +166663,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title15",
       "art-504",
       "Artículo 504. Régimen de exclusión del derecho de suscr"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-6",
+      "Artículo 6. Indemnización de daños en producciones agrí"
     ]
   ],
   "estrangulamiento": [
@@ -166471,6 +167101,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title11",
       "art-149",
       "Artículo 149."
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "estigmatizacion": [
@@ -167385,6 +168021,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-114",
       "Artículo 114. Datos que deben figurar en el artículo, e"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-20",
+      "Artículo 20. Servicios de emergencia aeronáuticos."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-25",
+      "Artículo 25. Naturaleza y efectos de la declaración de "
+    ],
+    [
+      "BOE-A-2010-835",
+      "title4",
+      "art-32",
+      "Artículo 32. Disposiciones generales."
     ]
   ],
   "espirituosa": [
@@ -167711,6 +168371,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-8",
       "Artículo 8. Acreditación de los requisitos exigidos en "
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-14",
+      "Artículo 14. Consorcio de Compensación de Seguros."
     ]
   ],
   "estimativa": [
@@ -168417,6 +169083,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-141",
       "Artículo 141."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-88",
+      "Artículo 88. Requisitos y compromisos."
     ]
   ],
   "escopeta": [
@@ -168561,6 +169233,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-158",
       "Artículo 158. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title5",
+      "art-30",
+      "Artículo 30. Cometidos."
     ]
   ],
   "estampe": [
@@ -170497,6 +171175,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "estimulara": [
@@ -173833,6 +174517,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de circulación."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "estorbe": [
@@ -174291,6 +174981,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-77",
       "Artículo 77. Asistencia sanitaria prestada por medios p"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title5",
+      "art-21",
+      "Artículo 21. Cláusula contractual de catalogación."
     ]
   ],
   "estaticas": [
@@ -175451,6 +176147,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-31",
       "Artículo 31. Censo promocional."
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
     ]
   ],
   "espe": [
@@ -178137,6 +178839,22 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "especialice": [
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos de los centros de enseñanzas ar"
+    ]
+  ],
+  "espectacularidad": [
+    [
+      "BOE-A-2010-835",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

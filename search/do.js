@@ -15071,6 +15071,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Centros de enseñanzas artísticas superiores"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos para ejercer la docencia en las"
     ]
   ],
   "dominar": [
@@ -16059,6 +16065,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-15-bis",
       "Artículo 15 bis. Mención Industrial en el título de Doc"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos para ejercer la docencia en las"
+    ],
+    [
+      "BOE-A-2009-20386",
+      "title1",
+      "art-4",
+      "Artículo 4. Enseñanzas de grado, postgrado y líneas de "
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-10",
+      "Artículo 10. Comisiones de Acreditación Nacional para e"
     ]
   ],
   "doctora": [
@@ -21729,6 +21753,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-5",
+      "Artículo 5. Poder de representación en aduanas."
     ]
   ],
   "domingos": [
@@ -23743,6 +23773,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentación exigible."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos mínimos relativos a las instalac"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title5",
+      "art-29",
+      "Artículo 29. De la policía militar, naval o aérea."
     ]
   ],
   "dota": [
@@ -24593,6 +24641,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-16",
       "Artículo 16. Órgano gestor."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-31",
+      "Artículo 31. Requisitos de instalaciones de los centros"
     ]
   ],
   "dolor": [
@@ -25901,6 +25955,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-11",
+      "Artículo 11. Comisión Técnico-Asesora de Catalogación."
     ]
   ],
   "documentales": [
@@ -26877,6 +26937,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "dotarse": [
@@ -27697,6 +27769,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional del Romanticismo."
     ]
   ],
   "domiciliado": [
@@ -31989,6 +32067,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title3",
+      "art-14",
+      "Artículo 14. Simplificación de las obligaciones de docu"
     ]
   ],
   "dotar": [
@@ -36397,6 +36481,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-23",
       "Artículo 23. Consentimiento para la obtención, el almac"
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "domestica": [
@@ -37187,6 +37277,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-141",
       "Artículo 141. Uso de los artículos pirotécnicos de las "
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "doctrinal": [
@@ -37207,6 +37303,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-76",
       "Artículo 76. Recurso a efectos doctrinales."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-11",
+      "Artículo 11. Comisión Técnico-Asesora de Catalogación."
     ]
   ],
   "dotarlos": [
@@ -43567,6 +43669,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-31",
       "Artículo 31. Sistemas de información."
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "dote": [
@@ -45931,6 +46039,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-39",
       "Artículo 39. Flexibilidad presupuestaria entre medidas."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-69",
+      "Artículo 69. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-70",
+      "Artículo 70. Pago por explotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-73",
+      "Artículo 73. Importe de la ayuda base por hectárea."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-74",
+      "Artículo 74. Complemento para DOP e IGP"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "doctorales": [
@@ -46127,6 +46265,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-11",
       "Artículo 11. Identificación de los dominios por parte d"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title9",
+      "art-20",
+      "Artículo 20. Plataformas de validación de certificados "
     ]
   ],
   "dorso": [
@@ -46935,6 +47079,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-31",
       "Artículo 31. Garantías del proceso."
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title2",
+      "art-9",
+      "Artículo 9. Extensión de los períodos de actividad de v"
     ]
   ],
   "domoticos": [
@@ -48513,6 +48663,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Inscripción de Iglesias, Confesiones y Comu"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-10",
+      "Artículo 10. Comisión de Catalogación de Defensa."
     ]
   ],
   "doseles": [

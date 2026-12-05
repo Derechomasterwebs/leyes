@@ -295,6 +295,12 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de los beneficiarios."
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación del Documento Único Electrónico"
     ]
   ],
   "ccir": [

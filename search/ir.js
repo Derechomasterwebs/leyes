@@ -4871,6 +4871,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-278",
       "Artículo 278. Restitución de dividendos."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "irrevocable": [
@@ -5203,6 +5209,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-16",
       "Artículo 16. Opción y reapertura del derecho a la prote"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title3",
+      "art-6",
+      "Artículo 6. Procedimiento de cesión al Fondo de Tituliz"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo cuarto. Modificación del Texto Refundido de la"
     ]
   ],
   "irse": [
@@ -6023,6 +6041,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-16",
       "Artículo 16. Circulación intracomunitaria."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "irrogar": [
@@ -6129,6 +6153,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-8",
+      "Artículo 8. Graduación de las sanciones."
     ]
   ],
   "irrenunciables": [
@@ -6621,6 +6651,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-6",
       "Artículo 6. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-8",
+      "Artículo 8. Reducciones fiscales especiales para las ac"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación requerida para las ayudas a "
     ]
   ],
   "irrogase": [
@@ -7661,6 +7703,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "irian": [
+    [
+      "BOE-A-2010-1275",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

@@ -1333,6 +1333,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-53",
       "Artículo 53. Formación de matrona."
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "ginecologie": [
@@ -1867,6 +1873,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "giran": [
@@ -2221,6 +2233,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2010-2739",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-1979-de-3",
+      "Artículo primero. Modificación de la Ley Orgánica 2/197"
     ]
   ],
   "giese": [

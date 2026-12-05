@@ -1733,6 +1733,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-18",
+      "Artículo 18. Modificación del Reglamento para el desarr"
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones subvencionables."
     ]
   ],
   "isla": [

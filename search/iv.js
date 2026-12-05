@@ -841,6 +841,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title1",
       "art-6",
       "Artículo 6. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2010-5030",
+      "title1",
+      "art-1",
+      "Artículo 1. Reducción del precio de los medicamentos ge"
     ]
   ],
   "ive": [

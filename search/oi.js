@@ -2657,6 +2657,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición y funcionamiento."
     ]
   ],
   "oidas": [
@@ -4447,6 +4453,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-12",
       "Artículo 12. Los Consejeros de Empleo y Seguridad Socia"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-Ley 1/1986, d"
     ]
   ],
   "oirse": [

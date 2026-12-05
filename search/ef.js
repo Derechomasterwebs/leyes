@@ -12171,6 +12171,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-128",
       "Artículo 128. Establecimientos permanentes."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-27",
+      "Artículo 27. Patrullas."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-14",
+      "Artículo 14. Área de presentación y distancias de separ"
     ]
   ],
   "efectuara": [
@@ -17759,6 +17771,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-5",
       "Artículo 5. Responsabilidad en el ingreso de las cotiza"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "efectue": [
@@ -18855,6 +18873,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-31",
       "Artículo 31. Saludos a la voz y al cañón."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "efectuadas": [
@@ -23489,6 +23513,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title3",
+      "art-7",
+      "Artículo 7. Los facultativos."
     ]
   ],
   "eficientes": [
@@ -24151,6 +24181,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-9",
       "Artículo 9. Contratación pública e incentivos."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-19",
+      "Artículo 19. Empresas de servicios energéticos."
     ]
   ],
   "efectuando": [
@@ -24715,6 +24751,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title8",
       "art-133",
       "Artículo 133. Liquidación de la suscripción y reembolso"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "efectuo": [

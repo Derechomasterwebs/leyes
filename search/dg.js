@@ -63,6 +63,12 @@ window.BOE_SEARCH_SHARDS["dg"] = {
       "title1",
       "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
       "Artículo segundo. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title4",
+      "art-10",
+      "Artículo 10. Acreditación de los centros de reconocimie"
     ]
   ],
   "dgmp": [

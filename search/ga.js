@@ -2117,6 +2117,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "ganancias": [
@@ -6231,6 +6237,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-decimotercero-modificacion-del-real-decreto-919-200",
       "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "garantizan": [
@@ -17369,6 +17381,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Indemnización de daños en producciones e in"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-6",
+      "Artículo 6. Indemnización de daños en producciones agrí"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-39",
+      "Artículo 39. Prima por vaca nodriza."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-53",
+      "Artículo 53. Objeto, importes y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-56",
+      "Artículo 56. Objeto y dotación."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-38",
+      "Artículo 38. Modificación de la Ley 8/2003, de 24 de ab"
     ]
   ],
   "garantiza": [
@@ -25659,6 +25701,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-52",
       "Artículo 52. Fianzas a constituir por el ganador del pr"
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title2",
+      "art-11",
+      "Artículo 11. Actuaciones subvencionables."
     ]
   ],
   "ganadores": [
@@ -26717,6 +26765,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "galvanicos": [
@@ -27787,6 +27841,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Ayudas excepcionales por daños materiales."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-1",
+      "Artículo 1. Nueva deducción en el Impuesto sobre la Ren"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title4",
+      "art-16",
+      "Artículo 16. Aplicación del tipo superreducido del Impu"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas excepcionales en materia de vivienda"
     ]
   ],
   "gaseosas": [
@@ -30441,6 +30519,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title16",
       "art-258",
       "Artículo 258. Reembargo."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "gasolina": [
@@ -32563,6 +32647,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-9",
       "Artículo 9. Instituto para la Diversificación y Ahorro "
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "galvanica": [
@@ -33199,6 +33289,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-6",
       "Artículo 6. Proyectos de investigación y actividades su"
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "garantizandoles": [
@@ -33535,6 +33631,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Amortización de Notarías."
+    ],
+    [
+      "BOE-A-2010-5096",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-5096",
+      "title1",
+      "art-2",
+      "Artículo 2. Separación de juzgados de primera instancia"
     ]
   ],
   "gav": [
@@ -35861,6 +35969,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Indemnización de daños en producciones e in"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-6",
+      "Artículo 6. Indemnización de daños en producciones agrí"
     ]
   ],
   "gallopavo": [

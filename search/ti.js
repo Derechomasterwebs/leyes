@@ -12267,6 +12267,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones derivadas del Reglamento (CE) "
     ]
   ],
   "tiempos": [
@@ -14385,6 +14397,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-decimotercero-modificacion-del-real-decreto-919-200",
       "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos para ejercer la docencia en las"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos para ejercer la docencia en las"
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-4",
+      "Artículo 4. Registros de las Administraciones públicas."
     ]
   ],
   "tituladas": [
@@ -15103,6 +15139,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-88",
+      "Artículo 88. Requisitos y compromisos."
     ]
   ],
   "tipicidad": [
@@ -15265,6 +15307,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación que acompañe a la solicitud."
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title7",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "timbre": [
@@ -15771,6 +15819,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-19",
       "Artículo 19. Formación inicial."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 13/1998, de 4 de ma"
     ]
   ],
   "tiendas": [
@@ -16013,6 +16067,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "tiendan": [
@@ -16751,6 +16823,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-22",
       "Artículo 22. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas excepcionales en materia de vivienda"
     ]
   ],
   "tipologia": [
@@ -18347,6 +18425,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title5",
+      "art-11",
+      "Artículo 11. Estándares aplicables."
     ]
   ],
   "tipifique": [
@@ -19145,6 +19229,102 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas y entidades obligadas."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title3",
+      "art-13",
+      "Artículo 13. Habilitación para la reinversión en activo"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-21",
+      "Artículo 21. Cobertura financiera de eventuales desfase"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-22",
+      "Artículo 22. Mecanismo transitorio de financiación del "
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del real decreto."
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title2",
+      "art-2",
+      "Artículo 2. Derechos de Cobro susceptibles de cesión al"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimiento para el cálculo del importe p"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title3",
+      "art-5",
+      "Artículo 5. Cesiones de derechos de cobro realizadas po"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title3",
+      "art-6",
+      "Artículo 6. Procedimiento de cesión al Fondo de Tituliz"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title4",
+      "art-8",
+      "Artículo 8. Activo del Fondo de Titulización."
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title4",
+      "art-10",
+      "Artículo 10. Flujos de pago generados por los derechos "
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title5",
+      "art-11",
+      "Artículo 11. Pasivo del Fondo de Titulización."
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title5",
+      "art-12",
+      "Artículo 12. Procedimiento de selección de las entidade"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title5",
+      "art-13",
+      "Artículo 13. Desfases de tesorería."
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title7",
+      "art-16",
+      "Artículo 16. Creación y adscripción de la Comisión Inte"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title7",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del Texto Refundido de la"
     ]
   ],
   "timbrados": [
@@ -19471,6 +19651,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-40",
+      "Artículo 40. Modificación del Texto Refundido de Tasas "
     ]
   ],
   "tierras": [
@@ -20115,6 +20301,54 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-64",
       "Artículo 64. Almacenes superficiales y semienterrados."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-11",
+      "Artículo 11. Utilización agraria de las tierras."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-25",
+      "Artículo 25. Superficies admisibles, variedades, prácti"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-67",
+      "Artículo 67. Compatibilidad del Programa Nacional para "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-103",
+      "Artículo 103. Compatibilidad de los regímenes de ayuda "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "tirada": [
@@ -21731,6 +21965,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Financiación del sistema de incentivos."
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-9",
+      "Artículo 9. Contenido del Suplemento Europeo al Título."
     ]
   ],
   "tintas": [
@@ -23253,6 +23493,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-8",
       "Artículo 8. Controles sobre el terreno. Selección de la"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-37",
+      "Artículo 37. Uso o tenencia de sustancias prohibidas."
     ]
   ],
   "tinos": [
@@ -25101,6 +25347,14 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-7",
       "Artículo 7. Banda de frecuencias de 2,6 GHz."
+    ]
+  ],
+  "tiborszallasi": [
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-11",
+      "Artículo 11. Utilización agraria de las tierras."
     ]
   ]
 };

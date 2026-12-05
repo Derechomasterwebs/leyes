@@ -289,6 +289,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-120",
       "Artículo 120. Transmisión de acciones."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-1",
+      "Artículo 1. Nueva deducción en el Impuesto sobre la Ren"
     ]
   ],
   "cheques": [
@@ -617,6 +623,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-66",
       "Artículo 66. Derechos adquiridos específicos de los arq"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "charcas": [

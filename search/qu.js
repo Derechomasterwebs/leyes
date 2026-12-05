@@ -6483,6 +6483,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-11",
+      "Artículo 11. Líneas preferenciales de crédito."
     ]
   ],
   "quedara": [
@@ -9651,6 +9657,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title15",
       "art-527-quinquies",
       "Artículo 527 quinquies. Cómputo del voto por lealtad."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title5",
+      "art-18",
+      "Artículo 18. Constitución de los órganos."
     ]
   ],
   "quejas": [
@@ -13297,6 +13309,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
       "Artículo único. Modificación del Real Decreto 1199/1999"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 28/2005, de 26 de d"
     ]
   ],
   "quintas": [
@@ -16383,6 +16401,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios para establecer una zona remota."
+    ],
+    [
+      "BOE-A-2010-4172",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo tercero. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-81",
+      "Artículo 81. Agrupaciones de agricultores productores d"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-85",
+      "Artículo 85. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-95",
+      "Artículo 95. Requisitos."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title3",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 54/1997, de 27 de n"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "quebrantos": [
@@ -18199,6 +18253,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-32",
       "Artículo 32. Vertido de desechos u otras materias desde"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "quimicos": [
@@ -20799,6 +20859,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-19",
       "Artículo 19. Marcado CE."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "quisiera": [
@@ -21831,6 +21909,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title8",
+      "art-28",
+      "Artículo 28. Sanciones."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "quebrantado": [
@@ -23039,6 +23129,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "quimico": [
@@ -27265,6 +27379,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Importe máximo de endeudamiento."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-10",
+      "Artículo 10. Renovación de la prórroga sobre excepcione"
     ]
   ],
   "quehaceres": [
@@ -27741,6 +27861,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title8",
+      "art-28",
+      "Artículo 28. Sanciones."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "quebrantados": [
@@ -27915,6 +28047,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-13",
+      "Artículo 13. Actuaciones de restauración forestal y med"
     ]
   ],
   "quemas": [
@@ -28551,6 +28689,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Envasado, etiquetado, presentación y public"
+    ]
+  ],
+  "quintales": [
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-23",
+      "Artículo 23. Beneficiarios."
     ]
   ]
 };

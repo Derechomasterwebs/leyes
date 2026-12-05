@@ -3897,6 +3897,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
       "Artículo único. Modificación del Real Decreto 1199/1999"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales de instalaciones de lo"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas excepcionales en materia de vivienda"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 28/2005, de 26 de d"
     ]
   ],
   "ubicaciones": [
@@ -4217,6 +4235,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-16",
       "Artículo 16. Director técnico."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "ubiquen": [
@@ -5017,6 +5041,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-100",
       "Artículo 100. Medidas de seguridad ciudadana."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-26",
+      "Artículo 26. Organizaciones interprofesionales autoriza"
     ]
   ],
   "ubica": [
@@ -5478,6 +5514,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
     ],
     [
       "BOE-A-2010-9270",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2009-19149",
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
@@ -6317,6 +6359,42 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-7",
+      "Artículo 7. Modificación del Reglamento de residuos tóx"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas excepcionales en materia de vivienda"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-91",
+      "Artículo 91. Requisitos."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 10/1998, de 21 de a"
     ]
   ],
   "ubicarla": [
@@ -6429,6 +6507,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-3",
       "Artículo 3. Inventario de terrenos de ADIF y de ADIF-Al"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-40",
+      "Artículo 40. Prima complementaria por vaca nodriza."
     ]
   ],
   "ubicado": [
@@ -7313,6 +7397,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-89",
       "Artículo 89. Frecuencia de las inspecciones."
+    ],
+    [
+      "BOE-A-2010-593",
+      "title3",
+      "art-11",
+      "Artículo 11. Ordenación, custodia y conservación de los"
+    ],
+    [
+      "BOE-A-2009-20386",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación y titularidad del Centro."
+    ],
+    [
+      "BOE-A-2009-20386",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración con otros Centros Universitari"
     ]
   ],
   "ubicaran": [
@@ -7569,6 +7671,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 28/2005, de 26 de d"
     ]
   ],
   "ubicara": [

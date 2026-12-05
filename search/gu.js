@@ -4631,6 +4631,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-35",
       "Artículo 35. Titulares."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "guardador": [
@@ -7699,6 +7705,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title4",
+      "art-11",
+      "Artículo 11. Estructura orgánica básica."
     ]
   ],
   "guie": [
@@ -9857,6 +9869,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "guarderia": [
@@ -10181,6 +10211,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2010-2739",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-1979-de-3",
+      "Artículo primero. Modificación de la Ley Orgánica 2/197"
+    ],
+    [
+      "BOE-A-2010-2739",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo segundo. Modificación de la Ley Orgánica 6/198"
     ]
   ],
   "gubernativo": [
@@ -13533,6 +13575,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-24",
+      "Artículo 24. Centinela."
     ]
   ],
   "guiarse": [
@@ -14703,6 +14751,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-35",
       "Artículo 35. Derogación parcial de las normas de calida"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-16",
+      "Artículo 16. Objeto y requisitos."
     ]
   ],
   "guarnecer": [

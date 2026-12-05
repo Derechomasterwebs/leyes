@@ -19459,6 +19459,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Recursos materiales."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicios y equipos obligatorios para la c"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 31/1995, de 8 de nov"
     ]
   ],
   "autonomo": [
@@ -21669,6 +21681,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "autonomicos": [
@@ -33631,6 +33655,72 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-21",
       "Artículo 21. Requisitos de los centros de formación ini"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos mínimos relativos a las instalac"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos mínimos relativos a las instalac"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-31",
+      "Artículo 31. Requisitos de instalaciones de los centros"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-33",
+      "Artículo 33. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "audiovisuales": [
@@ -34757,6 +34847,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-medidas-de-mejora-de-la-docencia",
       "Artículo único. Medidas de mejora de la docencia."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos mínimos relativos a las instalac"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-31",
+      "Artículo 31. Requisitos de instalaciones de los centros"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-33",
+      "Artículo 33. Requisitos relativos a las instalaciones d"
     ]
   ],
   "automaticas": [
@@ -34927,6 +35059,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "auxiliar": [
@@ -36915,6 +37053,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title7",
+      "art-24",
+      "Artículo 24. El Registro de centros de reconocimiento p"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "automaticamente": [
@@ -39451,6 +39601,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Práctica de notificaciones."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title7",
+      "art-24",
+      "Artículo 24. El Registro de centros de reconocimiento p"
     ]
   ],
   "auditadas": [
@@ -42135,6 +42291,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias de los cursos de formación pa"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-14",
+      "Artículo 14. Secciones de Catalogación. Segundo Escalón"
     ]
   ],
   "autobuses": [
@@ -42679,6 +42841,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo primero. Modificación de las letras b) y c), a"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title10",
+      "art-23",
+      "Artículo 23. Formatos de los documentos."
     ]
   ],
   "autentican": [
@@ -48507,6 +48675,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-11",
+      "Artículo 11. Líneas preferenciales de crédito."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-14",
+      "Artículo 14. Área de presentación y distancias de separ"
     ]
   ],
   "aumentos": [
@@ -50851,6 +51031,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Secretario general."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-23",
+      "Artículo 23. Transmisión de órdenes."
     ]
   ],
   "autografa": [
@@ -51467,6 +51653,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-25",
       "Artículo 25. Planes de acción a corto plazo."
+    ],
+    [
+      "BOE-A-2010-5294",
+      "title1",
+      "art-2",
+      "Artículo 2. Reequilibrio económico financiero de las co"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "autoconsumo": [
@@ -53675,6 +53873,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title4",
+      "art-16",
+      "Artículo 16. Aplicación del tipo superreducido del Impu"
     ]
   ],
   "audible": [
@@ -53787,6 +53991,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title4",
+      "art-16",
+      "Artículo 16. Aplicación del tipo superreducido del Impu"
     ]
   ],
   "auditorios": [
@@ -54247,6 +54457,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-71",
       "Artículo 71. Publicidad de los informes."
+    ],
+    [
+      "BOE-A-2010-593",
+      "title4",
+      "art-19",
+      "Artículo 19. Transferencia a archivos históricos milita"
     ]
   ],
   "autorizase": [
@@ -55019,6 +55235,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-68",
       "Artículo 68. Autorización de depósitos de productos ter"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-26",
+      "Artículo 26. Organizaciones interprofesionales autoriza"
     ]
   ],
   "autorizo": [
@@ -57101,6 +57323,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title5",
+      "art-12",
+      "Artículo 12. Horario y presencia de los facultativos."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-8",
+      "Artículo 8. Director suplente."
     ]
   ],
   "autorizare": [
@@ -59469,6 +59703,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "autofinanciacion": [
@@ -60305,6 +60545,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-230",
       "Artículo 230. Régimen de imperatividad y dispensa."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-9",
+      "Artículo 9. Director General de Armamento y Material."
     ]
   ],
   "autocartera": [
@@ -61561,6 +61807,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
     ]
   ],
   "autorizarlas": [
@@ -62307,6 +62559,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-73",
       "Artículo 73. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "autoliquidada": [
@@ -63703,6 +63961,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-54",
+      "Artículo 54. Requisitos."
     ]
   ],
   "aularios": [
@@ -64679,6 +64943,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Protección de datos."
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicación de modificaciones por las Admi"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title7",
+      "art-24",
+      "Artículo 24. El Registro de centros de reconocimiento p"
     ]
   ],
   "autocontratacion": [
@@ -65561,6 +65837,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "autolesion": [
@@ -67213,6 +67495,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "autopromocion": [
@@ -67551,6 +67839,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2010-3158",
+      "title1",
+      "articulo-unico-aprobacion-del-procedimiento-de-resolucion-de",
+      "Artículo único. Aprobación del procedimiento de resoluc"
     ]
   ],
   "auricular": [
@@ -69113,6 +69407,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios de las ayudas y requisitos."
     ]
   ],
   "automovilistico": [
@@ -69153,6 +69453,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-13",
       "Artículo 13. Normas generales de conducción."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "autentificar": [
@@ -69313,6 +69619,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-decimotercero-modificacion-del-real-decreto-919-200",
       "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title3",
+      "art-8",
+      "Artículo 8. Legitimación, forma y lugares de presentaci"
     ]
   ],
   "automovilisticos": [
@@ -71135,6 +71447,14 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
       "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ]
+  ],
+  "auditorio": [
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos de los centros de enseñanzas ar"
     ]
   ]
 };

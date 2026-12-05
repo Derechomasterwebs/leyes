@@ -5039,6 +5039,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-13",
+      "Artículo 13. Actuaciones de restauración forestal y med"
     ]
   ],
   "biologica": [
@@ -8825,6 +8831,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-7",
       "Artículo 7. Concurso de traslados de ámbito estatal."
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-4",
+      "Artículo 4. Condición de representante aduanero."
     ]
   ],
   "biblioteca": [
@@ -11911,6 +11923,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales de instalaciones de lo"
     ]
   ],
   "bibliograficos": [
@@ -16599,6 +16617,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-5",
       "Artículo 5. Distribución y venta."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title1",
+      "art-3",
+      "Artículo 3. Intercambio de información con las comunida"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-38",
+      "Artículo 38. Modificación de la Ley 8/2003, de 24 de ab"
     ]
   ],
   "biomedica": [
@@ -16999,6 +17029,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-20",
       "Artículo 20. Profesorado."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-4",
+      "Artículo 4. Enseñanzas de las materias especificas."
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-2",
+      "Artículo 2. Modelo general de título."
     ]
   ],
   "bilingues": [
@@ -17313,6 +17355,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-17",
       "Artículo 17. Cualificación del director técnico."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-10",
+      "Artículo 10. El Comité Técnico Permanente."
     ]
   ],
   "biopsicosocial": [
@@ -17539,6 +17599,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "bianualmente": [
@@ -17603,6 +17669,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2010-4399",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones y obligaciones del órgano evaluad"
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "bioliquido": [
@@ -18165,6 +18243,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Vigilancia sanitaria en el ganado porcino."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title5",
+      "art-19",
+      "Artículo 19. Modificación del Real Decreto 178/2004, de"
     ]
   ],
   "bifobico": [
@@ -18551,6 +18635,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "biosfera": [
@@ -19317,6 +19407,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2010-2739",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-1979-de-3",
+      "Artículo primero. Modificación de la Ley Orgánica 2/197"
     ]
   ],
   "biologos": [
@@ -19331,6 +19427,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Licenciados sanitarios."
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "biocida": [
@@ -19591,6 +19693,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
     ]
   ],
   "bioacumule": [
@@ -21343,6 +21451,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "biotransformacion": [
@@ -21781,6 +21895,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "bisabuela": [
@@ -21797,6 +21917,22 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "biorremediacion": [
+    [
+      "BOE-A-2010-5037",
+      "title5",
+      "art-19",
+      "Artículo 19. Modificación del Real Decreto 178/2004, de"
+    ]
+  ],
+  "bimotores": [
+    [
+      "BOE-A-2010-1275",
+      "title2",
+      "art-4",
+      "Artículo 4. Horas de presentación al servicio."
     ]
   ]
 };

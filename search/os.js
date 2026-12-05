@@ -5871,6 +5871,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición y funcionamiento."
     ]
   ],
   "ostentando": [

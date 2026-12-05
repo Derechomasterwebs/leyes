@@ -3531,6 +3531,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas de apoyo a la reducción de jornada."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2009-21160",
+      "title1",
+      "art-1",
+      "Artículo 1. Bonificación en la cotización empresarial a"
     ]
   ],
   "flexible": [
@@ -5573,6 +5591,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title10",
       "art-188",
       "Artículo 188. Competencias en transporte fluvial y emba"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Reglamento para la ejecuci"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-28",
+      "Artículo 28. Modificación de la Ley de 20 de febrero de"
     ]
   ],
   "flujo": [
@@ -8671,6 +8707,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-33",
+      "Artículo 33. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "fluido": [
@@ -9879,6 +9927,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de circulación."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-20",
+      "Artículo 20. Acuerdos de colaboración y cooperación."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-22",
+      "Artículo 22. Modificación del Texto Articulado de la Le"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "flamenco": [
@@ -10023,6 +10089,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-49",
       "Artículo 49. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objeto y requisitos."
     ]
   ],
   "fluida": [
@@ -11051,6 +11123,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "flecha": [
@@ -11253,6 +11331,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title41",
       "art-795",
       "Artículo 795."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title5",
+      "art-32",
+      "Artículo 32. Intervención ante delitos flagrantes."
     ]
   ],
   "flama": [
@@ -11757,6 +11841,64 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "floricultura": [
+    [
+      "BOE-A-2010-4398",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y líneas de ayuda."
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan de acción."
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title2",
+      "art-7",
+      "Artículo 7. Objeto."
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title2",
+      "art-10",
+      "Artículo 10. Objeto."
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title2",
+      "art-11",
+      "Artículo 11. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "floricultor": [
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ]
 };

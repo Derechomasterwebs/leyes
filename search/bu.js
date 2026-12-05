@@ -7551,6 +7551,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title12",
       "art-215",
       "Artículo 215. Modificación de la Ley 38/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "butano": [
@@ -10759,6 +10765,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-105",
       "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "burla": [

@@ -601,6 +601,144 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-13",
       "Artículo 13. Capitalización de la renta real o potencia"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-11",
+      "Artículo 11. Utilización agraria de las tierras."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-15",
+      "Artículo 15. Utilización de los derechos de ayuda."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-16",
+      "Artículo 16. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-20",
+      "Artículo 20. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-21",
+      "Artículo 21. Cuantía de las ayudas y financiación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-24",
+      "Artículo 24. Objeto e importe de las ayudas."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-26",
+      "Artículo 26. Organizaciones interprofesionales autoriza"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-28",
+      "Artículo 28. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-29",
+      "Artículo 29. Cuantía y límite de la ayuda."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-46",
+      "Artículo 46. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-50",
+      "Artículo 50. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-62",
+      "Artículo 62. Pago por explotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-63",
+      "Artículo 63. Calculo del montante base de la ayuda por "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-64",
+      "Artículo 64. Beneficiarios y cálculo del montante de ay"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-65",
+      "Artículo 65. Beneficiarios y cálculo del montante de ay"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-66",
+      "Artículo 66. Priorización de la ayuda por explotación p"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-70",
+      "Artículo 70. Pago por explotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-73",
+      "Artículo 73. Importe de la ayuda base por hectárea."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-74",
+      "Artículo 74. Complemento para DOP e IGP"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "hecha": [
@@ -3537,6 +3675,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-85",
+      "Artículo 85. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-86",
+      "Artículo 86. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-88",
+      "Artículo 88. Requisitos y compromisos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-96",
+      "Artículo 96. Condiciones de concesión."
     ]
   ],
   "herramientas": [
@@ -4975,6 +5137,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-56",
       "Artículo 56. Infracciones y personas responsables."
+    ],
+    [
+      "BOE-A-2010-4055",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición, funciones y funcionamiento del"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "helipuertos": [
@@ -7921,6 +8101,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-9",
       "Artículo 9. Herramientas regulatorias para el cálculo d"
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-3",
+      "Artículo 3. Integración de la actividad preventiva. Pla"
     ]
   ],
   "herencia": [
@@ -8869,6 +9055,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title12",
       "art-215",
       "Artículo 215. Modificación de la Ley 38/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "heridos": [
@@ -9155,6 +9347,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
     ]
   ],
   "heraldica": [
@@ -11391,6 +11589,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title11",
       "art-35",
       "Artículo 35. Liquidaciones parciales a cuenta."
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "hereditaria": [
@@ -13009,6 +13213,168 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-8",
       "Artículo 8. Permiso de investigación."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-13",
+      "Artículo 13. Actuaciones de restauración forestal y med"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación requerida para las ayudas a "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-10",
+      "Artículo 10. Hectáreas admisibles."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-11",
+      "Artículo 11. Utilización agraria de las tierras."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-12",
+      "Artículo 12. Parcelas a disposición del agricultor."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-13",
+      "Artículo 13. Justificación de derechos especiales con s"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-16",
+      "Artículo 16. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-24",
+      "Artículo 24. Objeto e importe de las ayudas."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-26",
+      "Artículo 26. Organizaciones interprofesionales autoriza"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-30",
+      "Artículo 30. Forma, contenido y fecha de celebración de"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-61",
+      "Artículo 61. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-62",
+      "Artículo 62. Pago por explotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-63",
+      "Artículo 63. Calculo del montante base de la ayuda por "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-64",
+      "Artículo 64. Beneficiarios y cálculo del montante de ay"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-65",
+      "Artículo 65. Beneficiarios y cálculo del montante de ay"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-66",
+      "Artículo 66. Priorización de la ayuda por explotación p"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-70",
+      "Artículo 70. Pago por explotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-73",
+      "Artículo 73. Importe de la ayuda base por hectárea."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-74",
+      "Artículo 74. Complemento para DOP e IGP"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-81",
+      "Artículo 81. Agrupaciones de agricultores productores d"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-91",
+      "Artículo 91. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-93",
+      "Artículo 93. Modulación de las ayudas."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-102",
+      "Artículo 102. Límites mínimos por solicitud."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "hermosura": [
@@ -13281,6 +13647,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title10",
       "art-194",
       "Artículo 194. Helicópteros."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicios y equipos obligatorios para la c"
     ]
   ],
   "hemoterapia": [
@@ -13449,6 +13821,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-25",
       "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "hectogrado": [
@@ -13877,6 +14255,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Medios de prueba."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hertzianas": [
@@ -14471,6 +14855,48 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-61",
+      "Artículo 61. Requisitos."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "hemicelulosa": [
@@ -15903,6 +16329,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-31",
       "Artículo 31. Registro de donantes de progenitores hemat"
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "hexano": [

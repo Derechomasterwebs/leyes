@@ -1897,6 +1897,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title12",
       "art-214",
       "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "italiana": [
@@ -1935,6 +1941,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title12",
       "art-215",
       "Artículo 215. Modificación de la Ley 38/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "italiano": [
@@ -3029,6 +3041,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title3",
       "art-50",
       "Artículo 50. Derechos adquiridos específicos de los odo"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "itinerancias": [
@@ -3529,6 +3547,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-8",
       "Artículo 8. Inspecciones técnicas."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "items": [

@@ -14797,6 +14797,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "fecundado": [
@@ -14825,6 +14831,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "fertilizantes": [
@@ -15361,6 +15379,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-duodecimo-modificacion-del-real-decreto-888-2006-de",
       "Artículo duodécimo. Modificación del Real Decreto 888/2"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "fermentada": [
@@ -17325,6 +17349,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title4",
+      "art-32",
+      "Artículo 32. Disposiciones generales."
     ]
   ],
   "femenino": [
@@ -20411,6 +20441,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Reconocimiento de la responsabilidad antes "
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title3",
+      "art-15",
+      "Artículo 15. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-67",
+      "Artículo 67. Compatibilidad del Programa Nacional para "
     ]
   ],
   "feaga": [
@@ -20731,6 +20773,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Reconocimiento de la responsabilidad antes "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-40",
+      "Artículo 40. Prima complementaria por vaca nodriza."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-106",
+      "Artículo 106. Resoluciones y pago."
     ]
   ],
   "fep": [
@@ -21215,6 +21269,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-10",
+      "Artículo 10. El Comité Técnico Permanente."
     ]
   ],
   "fechara": [
@@ -22429,6 +22495,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-24",
       "Artículo 24. Mención “natural” en el etiquetado de los "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-11",
+      "Artículo 11. Utilización agraria de las tierras."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-19",
+      "Artículo 19. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-107",
+      "Artículo 107. Periodos de pago y anticipos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "fehaciencia": [

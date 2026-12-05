@@ -199,6 +199,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-14",
+      "Artículo 14. Pago de las ayudas al desmantelamiento."
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-15",
+      "Artículo 15. Pago de las ayudas a contratistas de maqui"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-7",
+      "Artículo 7. Cláusula anti-elusión."
     ]
   ],
   "artificiales": [
@@ -1719,6 +1737,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "areas": [
@@ -10157,6 +10181,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-32",
       "Artículo 32. Izado y arriado de estandartes e insignias"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-13",
+      "Artículo 13. Actuaciones de restauración forestal y med"
     ]
   ],
   "arboles": [
@@ -10573,6 +10603,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-20",
+      "Artículo 20. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "arbolado": [
@@ -10725,6 +10773,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-46",
       "Artículo 46. Ámbitos distintos de la producción primari"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "area": [
@@ -16545,6 +16599,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-42",
+      "Artículo 42. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "artes": [
@@ -20719,6 +20779,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
     ]
   ],
   "arancel": [
@@ -22791,6 +22857,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "arriben": [
@@ -31637,6 +31709,102 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-167",
       "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title2",
+      "art-4",
+      "Artículo 4. La seguridad en las Fuerzas Armadas."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguridad en el interior de las unidades."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-14",
+      "Artículo 14. Guardias de seguridad."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-18",
+      "Artículo 18. Revista y relevo de la guardia de segurida"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-19",
+      "Artículo 19. Jefe de la guardia de seguridad."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title5",
+      "art-29",
+      "Artículo 29. De la policía militar, naval o aérea."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-8",
+      "Artículo 8. Autoridades y órganos."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-9",
+      "Artículo 9. Director General de Armamento y Material."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-10",
+      "Artículo 10. Comisión de Catalogación de Defensa."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-11",
+      "Artículo 11. Comisión Técnico-Asesora de Catalogación."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-12",
+      "Artículo 12. Organismos Gestores del Sistema de Catalog"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-13",
+      "Artículo 13. Órgano Central del Servicio de Catalogació"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-17",
+      "Artículo 17. Reconocimiento de empresas catalogadoras."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-19",
+      "Artículo 19. Procedimiento para el reconocimiento."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-20",
+      "Artículo 20. Acuerdos de colaboración y cooperación."
     ]
   ],
   "aritmetico": [
@@ -37109,6 +37277,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-860-2010-de-2",
       "Artículo tercero. Modificación del Real Decreto 860/201"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos para ejercer la docencia en las"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos para ejercer la docencia en las"
     ]
   ],
   "arrendamientos": [
@@ -38375,6 +38555,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-14",
       "Artículo 14. Reordenación de la actividad de Loterías y"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-21",
+      "Artículo 21. Modificación de la Ley 16/1987, de 30 de j"
     ]
   ],
   "arquitectonicas": [
@@ -38533,6 +38719,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-19",
       "Artículo 19. Derechos a la información y presentación d"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "arrendada": [
@@ -38957,6 +39155,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-19",
       "Artículo 19. Publicidad."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
     ]
   ],
   "artisticos": [
@@ -39621,6 +39825,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-31",
       "Artículo 31. Medidas para evitar la contaminación difus"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-18",
+      "Artículo 18. Superficie básica nacional y subsuperficie"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-22",
+      "Artículo 22. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-23",
+      "Artículo 23. Beneficiarios."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-101",
+      "Artículo 101. Comunicación de no siembra."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-102",
+      "Artículo 102. Límites mínimos por solicitud."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-103",
+      "Artículo 103. Compatibilidad de los regímenes de ayuda "
     ]
   ],
   "arquitectos": [
@@ -40061,6 +40307,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-18",
       "Artículo 18. Información al consumidor."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "arrendatarios": [
@@ -40615,6 +40873,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-78",
       "Artículo 78. Adaptación de la Ley del Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas excepcionales en materia de vivienda"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "armarios": [
@@ -40823,6 +41093,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title4",
+      "art-16",
+      "Artículo 16. Aplicación del tipo superreducido del Impu"
     ]
   ],
   "arquitectonicamente": [
@@ -44099,6 +44375,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-aguas-canarias",
       "Artículo único. Aguas canarias."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "armonizar": [
@@ -46167,6 +46449,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido de la autorización."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "articulen": [
@@ -46277,6 +46571,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Comité de Evaluación. Fases."
+    ],
+    [
+      "BOE-A-2010-3157",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas para favorecer la empleabilidad y l"
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title3",
+      "art-9",
+      "Artículo 9. Supuestos de inadmisión."
     ]
   ],
   "armonico": [
@@ -47217,6 +47523,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "arborea": [
@@ -47267,6 +47579,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "arbustiva": [
@@ -47305,6 +47623,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-72",
       "Artículo 72. Uso de los cauces o de los bienes situados"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "armada": [
@@ -48689,6 +49013,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-42",
       "Artículo 42. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-5",
+      "Artículo 5. Condicionalidad."
     ]
   ],
   "armonizara": [
@@ -48765,6 +49095,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones de las administraciones públicas "
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-42",
+      "Artículo 42. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "arrendataria": [
@@ -49133,6 +49469,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo cuarto. Modificación del Texto Refundido de la"
     ]
   ],
   "arena": [
@@ -49933,6 +50275,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "aromatizantes": [
@@ -50237,6 +50585,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuaciones subvencionables."
     ]
   ],
   "artificiosos": [
@@ -50745,6 +51099,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-9",
       "Artículo 9. Asistencia y apoyo administrativo a las Com"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "argumentar": [
@@ -50953,6 +51313,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Nivel de Grado."
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title4",
+      "art-10",
+      "Artículo 10. Tramitación de las quejas."
     ]
   ],
   "articulo134": [
@@ -52107,6 +52473,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "art-23",
+      "Artículo séptimo. Modificación del artículo 23 de la Le"
     ]
   ],
   "arrojaren": [
@@ -53401,6 +53773,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-4055",
+      "title1",
+      "art-4",
+      "Artículo 4. Vocalías y Secretaría."
     ]
   ],
   "armonicos": [
@@ -54677,6 +55055,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del título V de la Ley 34/1998"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "arada": [
@@ -55063,6 +55447,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title3",
+      "art-15",
+      "Artículo 15. Compatibilidad de la ayuda."
     ]
   ],
   "armino": [
@@ -55157,6 +55547,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del régimen fiscal aplicable a"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-74",
+      "Artículo 74. Complemento para DOP e IGP"
     ]
   ],
   "arrojen": [
@@ -55273,6 +55669,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-41-1999-de-12-de-nov",
       "Artículo primero. Modificación de la Ley 41/1999, de 12"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "armadoras": [
@@ -58299,6 +58701,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-21",
+      "Artículo 21. Modificación de la Ley 16/1987, de 30 de j"
     ]
   ],
   "armonice": [
@@ -58509,6 +58917,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-98",
       "Artículo 98. Almacenes auxiliares asociados a talleres."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "arbitrarias": [
@@ -58709,6 +59123,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedencia de sus fondos."
+    ],
+    [
+      "BOE-A-2010-593",
+      "title4",
+      "art-16",
+      "Artículo 16. Valoración de documentos de los Archivos J"
     ]
   ],
   "arias": [
@@ -59337,6 +59757,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-167",
       "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-24",
+      "Artículo 24. Centinela."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones del centinela."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-28",
+      "Artículo 28. Vigilantes."
     ]
   ],
   "artificieros": [
@@ -59753,6 +60191,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-18",
       "Artículo 18. Definición y competencias de la Dirección "
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title2",
+      "art-7",
+      "Artículo 7. Enfoque de soluciones multilaterales."
     ]
   ],
   "artibai": [
@@ -60259,6 +60703,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "arpsis": [
@@ -60809,6 +61265,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 21/2003, de 7 de jul"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-21",
+      "Artículo 21. Cobertura financiera de eventuales desfase"
     ]
   ],
   "archiven": [
@@ -61273,6 +61735,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "arrimado": [
@@ -61329,6 +61797,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "arpcc": [
@@ -62291,6 +62771,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
     ]
   ],
   "armads": [
@@ -62373,6 +62859,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-25",
       "Artículo 25. Medidas de recuperación del potencial prod"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-91",
+      "Artículo 91. Requisitos."
     ]
   ],
   "artistes": [
@@ -63671,6 +64163,22 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-43",
       "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ]
+  ],
+  "arrestados": [
+    [
+      "BOE-A-2010-4219",
+      "title5",
+      "art-30",
+      "Artículo 30. Cometidos."
+    ]
+  ],
+  "arroceros": [
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objeto y requisitos."
     ]
   ]
 };

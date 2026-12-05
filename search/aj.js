@@ -6551,6 +6551,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-8",
       "Artículo 8. Régimen jurídico de «Aena, S.A.»."
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-4",
+      "Artículo 4. Verificación de los datos de emisiones."
     ]
   ],
   "ajusta": [
@@ -7345,6 +7351,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-3",
       "Artículo 3. Contrato para el fomento de la contratación"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title5",
+      "art-19",
+      "Artículo 19. Modificación del Real Decreto 178/2004, de"
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title2",
+      "art-4",
+      "Artículo 4. Objeto."
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title2",
+      "art-7",
+      "Artículo 7. Objeto."
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title2",
+      "art-10",
+      "Artículo 10. Objeto."
     ]
   ],
   "ajustes": [
@@ -10647,6 +10677,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-61",
       "Artículo 61. Conversión de estados financieros en moned"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-104",
+      "Artículo 104. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-Ley 1/1986, d"
     ]
   ],
   "ajustandose": [
@@ -13805,6 +13847,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-62",
       "Artículo 62. Conversión a euros de cuentas anuales con "
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-7",
+      "Artículo 7. Servicios de Prevención."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-3",
+      "Artículo 3. Superación de superficies o del número de a"
     ]
   ],
   "ajeno": [
@@ -14539,6 +14593,42 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-7",
+      "Artículo 7. Servicios de Prevención."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 31/1995, de 8 de nov"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 10/1998, de 21 de a"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-42",
+      "Artículo 42. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 13/1998, de 4 de ma"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "ajuar": [

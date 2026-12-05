@@ -113,6 +113,12 @@ window.BOE_SEARCH_SHARDS["13"] = {
       "title1",
       "art-8",
       "Artículo 8. Financiación de las ayudas excepcionales po"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen aplicable a las ayudas a personas f"
     ]
   ],
   "134a": [

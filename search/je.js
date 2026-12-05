@@ -3495,6 +3495,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-5",
       "Artículo 5. Extensión de la responsabilidad."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-21",
+      "Artículo 21. Cobertura financiera de eventuales desfase"
     ]
   ],
   "jefatura": [
@@ -5613,6 +5619,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-3",
+      "Artículo 3. Integración de la actividad preventiva. Pla"
     ]
   ],
   "jefa": [
@@ -6193,6 +6205,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-10",
+      "Artículo 10. Comisión de Catalogación de Defensa."
     ]
   ],
   "jerez": [

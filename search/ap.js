@@ -1353,6 +1353,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo 1. Designación de proveedores civiles de servi"
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones de la Dirección General de la Fu"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title2",
+      "art-7",
+      "Artículo 7. Enfoque de soluciones multilaterales."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-14",
+      "Artículo 14. Área de presentación y distancias de separ"
     ]
   ],
   "apoyado": [
@@ -15325,6 +15343,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-97",
       "Artículo 97. Régimen de la representación."
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-2",
+      "Artículo 2. Presentación de declaraciones en nombre pro"
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-5",
+      "Artículo 5. Poder de representación en aduanas."
     ]
   ],
   "aprecie": [
@@ -30261,6 +30291,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-14",
       "Artículo 14. Agencias de colocación."
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title4",
+      "art-10",
+      "Artículo 10. Tramitación de las quejas."
     ]
   ],
   "aplicara": [
@@ -37071,6 +37107,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-14",
       "Artículo 14. Reordenación de la actividad de Loterías y"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-35-2006-de-28-de-novie",
+      "Artículo sexto. Modificación de la Ley 35/2006, de 28 d"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-40",
+      "Artículo 40. Modificación del Texto Refundido de Tasas "
     ]
   ],
   "apuesta": [
@@ -44413,6 +44461,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-12",
       "Artículo 12. Formación profesional para el empleo."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-6",
+      "Artículo 6. Centros escolares."
     ]
   ],
   "aplicando": [
@@ -46033,6 +46087,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-7",
+      "Artículo 7. Servicios de Prevención."
     ]
   ],
   "apropiadas": [
@@ -54371,6 +54431,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "aprobatorio": [
@@ -57397,6 +57463,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-6",
       "Artículo 6. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-21",
+      "Artículo 21. Cobertura financiera de eventuales desfase"
+    ],
+    [
+      "BOE-A-2010-593",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición de documento judicial militar."
     ]
   ],
   "apoderado": [
@@ -57909,6 +57987,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-97",
       "Artículo 97. Régimen de la representación."
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-1",
+      "Artículo 1. Personas capacitadas."
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-4",
+      "Artículo 4. Condición de representante aduanero."
     ]
   ],
   "aplicandolos": [
@@ -58213,6 +58303,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Unificación de Colegios y Consejos Autonómi"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title3",
+      "art-13",
+      "Artículo 13. Jefe de seguridad de la unidad."
     ]
   ],
   "apreciacion": [
@@ -63451,6 +63547,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-231",
       "Artículo 231. Personas vinculadas a los administradores"
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-4",
+      "Artículo 4. Condición de representante aduanero."
     ]
   ],
   "apoderadas": [
@@ -64177,6 +64279,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-192",
       "Artículo 192. Zona de carga y descarga."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-14",
+      "Artículo 14. Área de presentación y distancias de separ"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-16",
+      "Artículo 16. Sobrevuelo de los espectadores."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "aplicandose": [
@@ -65797,6 +65917,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-107",
       "Artículo 107. Régimen de la transmisión voluntaria por "
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-7",
+      "Artículo 7. Simplificación de los requisitos para recup"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-8",
+      "Artículo 8. Simplificación de los requisitos para recup"
     ]
   ],
   "apreciar": [
@@ -70591,6 +70723,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-17",
       "Artículo 17. Formatos, prescripción y dispensación."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-21",
+      "Artículo 21. Cobertura financiera de eventuales desfase"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
     ]
   ],
   "aprobando": [
@@ -71003,6 +71147,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-7",
       "Artículo 7. Principios para el establecimiento de fórmu"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-29",
+      "Artículo 29. Contenido de la solicitud."
     ]
   ],
   "aparecido": [
@@ -73869,6 +74019,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-59",
       "Artículo 59. Extensión y régimen de la zona de influenc"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-14",
+      "Artículo 14. Área de presentación y distancias de separ"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "aparceria": [
@@ -75419,6 +75581,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-49",
       "Artículo 49. Análisis de las muestras."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "apreciados": [
@@ -76413,6 +76581,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "aporten": [
@@ -80603,6 +80777,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-7",
       "Artículo 7. Financiación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-53",
+      "Artículo 53. Objeto, importes y dotación."
     ]
   ],
   "aportaran": [
@@ -81223,6 +81403,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-9",
       "Artículo 9. Comunicación, incorporación y actualización"
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-4",
+      "Artículo 4. Condición de representante aduanero."
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-5",
+      "Artículo 5. Notificación de los datos de emisiones."
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
     ]
   ],
   "apoyaran": [
@@ -83941,6 +84139,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title15",
       "art-524-bis",
       "Artículo 524 bis. Disposiciones comunes a la transmisió"
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1882-1978-de-",
+      "Artículo primero. Modificación del Real Decreto 1882/19"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas por daños personales, por daños mate"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title5",
+      "art-11",
+      "Artículo 11. Estándares aplicables."
     ]
   ],
   "aprender": [
@@ -84203,6 +84419,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-14",
       "Artículo 14. Certificado de tipo para productos importa"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-16",
+      "Artículo 16. Formas de participación."
     ]
   ],
   "aprecian": [
@@ -84926,6 +85148,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
     ],
     [
       "BOE-A-2010-8069",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2009-19149",
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
@@ -85969,6 +86197,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-13",
+      "Artículo 13. Modificación del Real Decreto 208/2005, de"
     ]
   ],
   "aprovechada": [
@@ -86001,6 +86235,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
     ]
   ],
   "apremiadas": [
@@ -89129,6 +89369,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones generales de puesta a disposici"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title12",
+      "art-29",
+      "Artículo 29. Actualización permanente."
     ]
   ],
   "aprehendidas": [
@@ -89373,6 +89619,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-21",
+      "Artículo 21. Cobertura financiera de eventuales desfase"
     ]
   ],
   "aplicandosele": [
@@ -90119,6 +90371,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title8",
+      "art-16",
+      "Artículo 16. Condiciones de licenciamiento aplicables."
     ]
   ],
   "aprovecharan": [
@@ -90855,6 +91113,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "apicultoras": [
@@ -92303,6 +92573,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-29",
+      "Artículo 29. Contenido de la solicitud."
     ]
   ],
   "aprendiz": [
@@ -93089,6 +93365,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-72",
       "Artículo 72. Fondo Nacional de Eficiencia Energética."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "apendice": [
@@ -94675,6 +94957,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-23",
       "Art. 23."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
     ]
   ],
   "aparado": [
@@ -96231,6 +96519,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-54",
       "Artículo 54. Reducciones de la ayuda en las intervencio"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "apoyarlos": [
@@ -96239,6 +96533,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-17",
       "Artículo 17. Red Española de Bancos de Germoplasma y ot"
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title4",
+      "art-10",
+      "Artículo 10. Tramitación de las quejas."
     ]
   ],
   "aparejadores": [
@@ -96649,6 +96949,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-33-bis",
       "Art. 33 bis. Fraccionamiento del pago de las deudas der"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "aplicandolas": [
@@ -98050,6 +98356,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
   "apunta": [
     [
       "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "apodera": [
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-2",
+      "Artículo 2. Presentación de declaraciones en nombre pro"
+    ]
+  ],
+  "aprox": [
+    [
+      "BOE-A-2010-835",
+      "title4",
+      "art-33",
+      "Artículo 33. Cobertura del seguro para la demostración "
+    ]
+  ],
+  "apuestan": [
+    [
+      "BOE-A-2009-19149",
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"

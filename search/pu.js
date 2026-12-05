@@ -21717,6 +21717,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "publicara": [
@@ -27669,6 +27675,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title15",
       "art-529-9",
       "Artículo 529 unvicies. Publicación de información sobre"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-593",
+      "title3",
+      "art-9",
+      "Artículo 9. Acceso a la documentación de los Archivos J"
     ]
   ],
   "publicitaria": [
@@ -28049,6 +28067,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-6",
       "Artículo 6. Locuciones verbales."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos para determinadas emisiones dir"
     ]
   ],
   "pura": [
@@ -35215,6 +35239,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-3",
       "Artículo 3. Disposiciones generales sobre las empresas "
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-5",
+      "Artículo 5. Delegados de Prevención."
     ]
   ],
   "publicarlas": [
@@ -35459,6 +35489,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-12",
       "Artículo 12. Fuentes de información y su carácter públi"
+    ],
+    [
+      "BOE-A-2010-4851",
+      "title1",
+      "art-2",
+      "Artículo 2. Declaración responsable ante el Registro de"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 32/2003, de 3 de no"
     ]
   ],
   "publicarlo": [
@@ -37469,6 +37517,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-7",
       "Artículo 7. Lugar de realización las inspecciones técni"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "publicitarios": [
@@ -37945,6 +37999,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-4",
       "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
     ]
   ],
   "publicitario": [
@@ -38265,6 +38331,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-4",
       "Artículo 4. Publicaciones objeto de depósito legal."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
     ]
   ],
   "puros": [
@@ -41645,6 +41717,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title11",
       "art-510",
       "Artículo 510. Aprobación de la liquidación y recurso."
+    ],
+    [
+      "BOE-A-2010-593",
+      "title3",
+      "art-7",
+      "Artículo 7. Archivos Judiciales Militares de Gestión."
     ]
   ],
   "publicitados": [
@@ -42149,6 +42227,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbitos objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos para determinadas emisiones dir"
     ]
   ],
   "puerperio": [
@@ -43441,6 +43525,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-28",
       "Artículo 28. Procedimientos incoados a funcionarios de "
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-5",
+      "Artículo 5. Director de la demostración aérea."
     ]
   ],
   "puntuaciones": [
@@ -44463,6 +44553,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "pugna": [

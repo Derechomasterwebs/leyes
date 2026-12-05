@@ -944,5 +944,31 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "art-21",
       "Artículo 21. Exenciones de notificación y entrega de de"
     ]
+  ],
+  "iop": [
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-6",
+      "Artículo 6. Responsabilidad y funciones del director de"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-7",
+      "Artículo 7. Facultades del director de la demostración "
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-8",
+      "Artículo 8. Director suplente."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-19",
+      "Artículo 19. Instrucciones operativas para participante"
+    ]
   ]
 };

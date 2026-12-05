@@ -5865,6 +5865,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-98",
       "Artículo 98. Almacenes auxiliares asociados a talleres."
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-3",
+      "Artículo 3. Estimación de las emisiones de los años 200"
     ]
   ],
   "laboratorios": [
@@ -9063,6 +9069,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-40-quater",
       "Artículo 40 quater. Registro mercantil e inscripción."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-78",
+      "Artículo 78. Importe unitario de la ayuda específica."
     ]
   ],
   "laborable": [
@@ -10593,6 +10605,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "lagunas": [
@@ -10931,6 +10949,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-3",
+      "Artículo 3. Estimación de las emisiones de los años 200"
     ]
   ],
   "laboratorio": [
@@ -12039,6 +12069,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-11",
       "Artículo 11. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "lactantes": [
@@ -12161,6 +12197,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "laser": [
@@ -12273,6 +12315,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-23",
       "Artículo 23. Alimentos para animales de compañía y otro"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-88",
+      "Artículo 88. Requisitos y compromisos."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "laminas": [
@@ -12681,6 +12735,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas extraordinarias para la dinamizaci"
     ]
   ],
   "lanzamientos": [
@@ -13533,6 +13593,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-14",
+      "Artículo 14. Área de presentación y distancias de separ"
     ]
   ],
   "laminados": [
@@ -14125,6 +14191,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-29",
+      "Artículo 29. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title4",
+      "art-33",
+      "Artículo 33. Cobertura del seguro para la demostración "
     ]
   ],
   "largas": [
@@ -14573,6 +14657,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-15",
+      "Artículo 15. Multas coercitivas y ejecución subsidiaria"
     ]
   ],
   "laboratoriales": [
@@ -14909,6 +14999,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-23",
       "Artículo 23. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
     ]
   ],
   "lacteos": [
@@ -15301,6 +15397,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-39",
+      "Artículo 39. Prima por vaca nodriza."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-57",
+      "Artículo 57. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-89",
+      "Artículo 89. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-96",
+      "Artículo 96. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "largos": [
@@ -15717,6 +15843,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-7",
       "Artículo 7. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-56",
+      "Artículo 56. Objeto y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-57",
+      "Artículo 57. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-96",
+      "Artículo 96. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "lactea": [
@@ -15863,6 +16013,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-7",
       "Artículo 7. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-57",
+      "Artículo 57. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-83",
+      "Artículo 83. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-92",
+      "Artículo 92. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-95",
+      "Artículo 95. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "lastre": [
@@ -15979,6 +16159,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "largar": [

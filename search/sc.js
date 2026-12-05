@@ -483,6 +483,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento de inclusión de productos die"
+    ],
+    [
+      "BOE-A-2010-4399",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones y obligaciones del órgano evaluad"
     ]
   ],
   "scb": [

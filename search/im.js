@@ -3289,6 +3289,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-55",
       "Artículo 55. Exportación de medicamentos no autorizados"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-44",
+      "Artículo 44. Modificación del Real Decreto Ley 6/2000, "
     ]
   ],
   "impacto": [
@@ -7727,6 +7739,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-11",
       "Artículo 11. Características y organización de los peri"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 27/1992, de 24 de n"
     ]
   ],
   "importacion": [
@@ -23541,6 +23559,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-12",
       "Artículo 12. Formación profesional para el empleo."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 7/1985, de 2 de abri"
     ]
   ],
   "implicara": [
@@ -28107,6 +28131,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-13",
       "Artículo 13. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "impugnacion": [
@@ -29787,6 +29817,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-182-bis",
       "Artículo 182 bis. Junta exclusivamente telemática."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-6",
+      "Artículo 6. El Secretario o Secretaria."
     ]
   ],
   "importes": [
@@ -33741,6 +33777,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "impartidos": [
@@ -34603,6 +34651,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Centros de enseñanzas artísticas superiores"
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-7",
+      "Artículo 7. El Pleno."
     ]
   ],
   "implementara": [
@@ -37062,6 +37116,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
     ],
     [
       "BOE-A-2010-8069",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2009-19149",
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
@@ -41581,6 +41641,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title11",
       "art-390",
       "Artículo 390. Balance final de liquidación."
+    ],
+    [
+      "BOE-A-2010-3034",
+      "title1",
+      "art-1",
+      "Artículo 1. Emisión de la comunicación."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "impresos": [
@@ -43653,6 +43725,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-33",
       "Artículo 33. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
     ]
   ],
   "impagados": [
@@ -43895,6 +43973,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-50",
       "Artículo 50. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-7",
+      "Artículo 7. Simplificación de los requisitos para recup"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-8",
+      "Artículo 8. Simplificación de los requisitos para recup"
     ]
   ],
   "implicando": [
@@ -44301,6 +44391,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-25",
       "Artículo 25. Cese en los destinos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-23",
+      "Artículo 23. Beneficiarios."
     ]
   ],
   "impugnarla": [
@@ -46513,6 +46609,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Contrato de fomento de la contratación inde"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2009-21160",
+      "title1",
+      "art-1",
+      "Artículo 1. Bonificación en la cotización empresarial a"
     ]
   ],
   "impugnarse": [
@@ -49365,6 +49479,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-3157",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Suscripción de convenio especial con la"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2009-21160",
+      "title1",
+      "art-1",
+      "Artículo 1. Bonificación en la cotización empresarial a"
     ]
   ],
   "impida": [
@@ -50881,6 +51013,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-11-ter",
       "Artículo 11 ter. Publicaciones en la página web."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title10",
+      "art-21",
+      "Artículo 21. Condiciones para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-5",
+      "Artículo 5. Registro central de títulos."
     ]
   ],
   "impugnable": [
@@ -56333,6 +56477,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-14",
       "Artículo 14. Justificación de los gastos y pago."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "imparta": [
@@ -56869,6 +57019,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Formación pedagógica y didáctica."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros docentes públicos y privados."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos mínimos relativos a las instalac"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-20",
+      "Artículo 20. Requisitos para ejercer la docencia en las"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos de los centros de enseñanzas ar"
     ]
   ],
   "impulsara": [
@@ -60421,6 +60601,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-13",
+      "Artículo 13. Modificación del Real Decreto 208/2005, de"
     ]
   ],
   "impusiere": [
@@ -68473,6 +68659,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "imputada": [
@@ -73865,6 +74057,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-18",
+      "Artículo 18. Informe con resultado de apto con condicio"
     ]
   ],
   "impracticable": [
@@ -74085,6 +74283,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-81",
       "Artículo 81. Medidas previas al procedimiento sancionad"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-25",
+      "Artículo 25. Modificación de la Ley 48/2003, de 26 de n"
     ]
   ],
   "impago": [
@@ -78079,6 +78283,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-146",
       "Artículo 146. Registro oficial de importadores."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "importado": [
@@ -78339,6 +78561,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-52",
       "Artículo 52. Importación de medicamentos autorizados."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
     ]
   ],
   "importador": [
@@ -79447,6 +79675,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación requerida para el abanderami"
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
     ]
   ],
   "imponibles": [
@@ -80533,6 +80767,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-13",
       "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de reexpedición."
     ]
   ],
   "impresionados": [
@@ -81223,6 +81463,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-15",
+      "Artículo 15. Informe de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-10",
+      "Artículo 10. Soporte documental y personalización del S"
     ]
   ],
   "importadores": [
@@ -82247,6 +82505,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-9",
       "Artículo 9. Contratación pública e incentivos."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "impositivos": [
@@ -85377,6 +85641,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
     ]
   ],
   "implantadas": [
@@ -85863,6 +86133,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-16",
       "Artículo 16. Modificación de los períodos de actividad "
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title2",
+      "art-7",
+      "Artículo 7. Reducción de los tiempos de descanso."
     ]
   ],
   "imposibilitan": [
@@ -87281,6 +87557,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-4",
+      "Artículo 4. Enseñanzas de las materias especificas."
+    ],
+    [
+      "BOE-A-2009-20386",
+      "title1",
+      "art-4",
+      "Artículo 4. Enseñanzas de grado, postgrado y líneas de "
     ]
   ],
   "implicado": [
@@ -87799,6 +88087,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-5",
+      "Artículo 5. Formación del profesorado."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "imponerla": [
@@ -88355,6 +88655,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de inspección de las entidades y lo"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 38/1999, de 5 de no"
     ]
   ],
   "impugnarlo": [
@@ -89199,6 +89505,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo cuarto. Modificación del Texto Refundido de la"
     ]
   ],
   "imperiosas": [
@@ -89399,6 +89711,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-9",
       "Artículo 9. Confidencialidad."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 30/1992, de 26 de no"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-42",
+      "Artículo 42. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "impidiendo": [
@@ -89677,6 +90001,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-21",
       "Artículo 21. El ejercicio del sufragio activo mediante "
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "impulsados": [
@@ -89849,6 +90179,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-24",
       "Artículo 24. Comunicación y notificación edictal."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación del Real Decreto 1383/2002, d"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-13",
+      "Artículo 13. Modificación del Real Decreto 208/2005, de"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-15",
+      "Artículo 15. Modificación del Real Decreto 679/2006, de"
     ]
   ],
   "implicitos": [
@@ -90457,6 +90805,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-11",
       "Artículo 11. Navegación limitada."
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title5",
+      "art-11",
+      "Artículo 11. Pasivo del Fondo de Titulización."
     ]
   ],
   "impugnando": [
@@ -90775,6 +91129,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Centros de enseñanzas artísticas superiores"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-5",
+      "Artículo 5. Denominación de los centros docentes de ens"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-8",
+      "Artículo 8. Denominación de los centros docentes de ens"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-11",
+      "Artículo 11. Denominación de los centros de enseñanzas "
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos de los centros de enseñanzas ar"
     ]
   ],
   "implementado": [
@@ -94503,6 +94881,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-3",
+      "Artículo 3. Información precontractual al potencial fra"
     ]
   ],
   "implementaran": [
@@ -94819,6 +95203,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Modalidades de desarrollo de la formación p"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos para el reconocimiento."
     ]
   ],
   "imprimiran": [
@@ -94937,6 +95327,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-8",
       "Artículo 8. De la prescripción en la receta médica elec"
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-4",
+      "Artículo 4. Registros de las Administraciones públicas."
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-5",
+      "Artículo 5. Registro central de títulos."
     ]
   ],
   "imposibles": [
@@ -95087,6 +95489,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-13",
       "Artículo 13. Imaginaria."
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title2",
+      "art-11",
+      "Artículo 11. Imaginaria."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-14",
+      "Artículo 14. Área de presentación y distancias de separ"
     ]
   ],
   "imaginarias": [
@@ -95101,6 +95521,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-13",
       "Artículo 13. Imaginaria."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-16",
+      "Artículo 16. Nombramiento del personal."
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title2",
+      "art-11",
+      "Artículo 11. Imaginaria."
     ]
   ],
   "impactan": [
@@ -95575,6 +96007,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-33",
       "Artículo 33. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "implementando": [
@@ -95815,6 +96253,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-12",
       "Artículo 12. Aplicación prevista en la Disposición adic"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "impagado": [
@@ -96435,6 +96879,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "imaaj": [
@@ -97801,6 +98251,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-20",
       "Artículo 20. Sucesos internos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
     ]
   ],
   "impermeabilizaciones": [
@@ -98151,6 +98607,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-46",
+      "Artículo 46. Objeto y requisitos."
     ]
   ],
   "implantables": [
@@ -98351,6 +98813,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-16",
+      "Artículo 16. Seguimiento y control."
     ]
   ],
   "imposibilito": [
@@ -99323,6 +99791,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-25",
       "Artículo 25. Lucha contra el fraude y conflicto de inte"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title3",
+      "art-9",
+      "Artículo 9. Plan de seguridad."
     ]
   ],
   "imames": [
@@ -100541,6 +101015,44 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
       "Artículo noveno. Modificación del Real Decreto 837/2003"
+    ]
+  ],
+  "importependiente": [
+    [
+      "BOE-A-2010-6291",
+      "title4",
+      "art-10",
+      "Artículo 10. Flujos de pago generados por los derechos "
+    ]
+  ],
+  "impartieran": [
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos mínimos relativos a las instalac"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos de los centros de enseñanzas ar"
+    ]
+  ],
+  "imaginario": [
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-14",
+      "Artículo 14. Área de presentación y distancias de separ"
+    ]
+  ],
+  "imprima": [
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

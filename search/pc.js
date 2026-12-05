@@ -710,5 +710,13 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "art-101",
       "Artículo 101. Cesión de la recaudación líquida del Impu"
     ]
+  ],
+  "pcb": [
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-9",
+      "Artículo 9. Real Decreto 1378/1999, de 27 de agosto, po"
+    ]
   ]
 };

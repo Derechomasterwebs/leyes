@@ -10019,6 +10019,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Iniciación, instrucción e impulso del proce"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title5",
+      "art-21",
+      "Artículo 21. Cláusula contractual de catalogación."
     ]
   ],
   "cuenten": [
@@ -20567,6 +20573,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-91",
       "Artículo 91. Prescripciones obligatorias."
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-14",
+      "Artículo 14. Pago de las ayudas al desmantelamiento."
     ]
   ],
   "cuadro": [
@@ -29845,6 +29857,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-3",
       "Artículo 3. Finalidades y requisitos de las organizacio"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-81",
+      "Artículo 81. Agrupaciones de agricultores productores d"
     ]
   ],
   "cumplan": [
@@ -31675,6 +31699,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "cumplimentado": [
@@ -44127,6 +44157,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-decimoquinto-modificacion-del-real-decreto-223-2008",
       "Artículo decimoquinto. Modificación del Real Decreto 22"
+    ],
+    [
+      "BOE-A-2010-4399",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones para la realización del uso tut"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 38/1999, de 5 de no"
     ]
   ],
   "cursadas": [
@@ -45007,6 +45049,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "curricular": [
@@ -45570,6 +45618,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2010-8069",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2009-19149",
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
@@ -46909,6 +46963,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-10",
       "Artículo 10. Modificación de la Ley 55/2003, de 16 de d"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "cursar": [
@@ -48101,6 +48161,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-136",
       "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "culminara": [
@@ -50891,6 +50957,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-149",
       "Artículo 149. Guía de circulación para cartuchería metá"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-19",
+      "Artículo 19. Jefe de la guardia de seguridad."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-98",
+      "Artículo 98. Contenido de la solicitud única."
     ]
   ],
   "cumplimentados": [
@@ -57319,6 +57397,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-7",
       "Artículo 7. Supresión de la prestación económica de pag"
+    ],
+    [
+      "BOE-A-2010-5294",
+      "title1",
+      "art-2",
+      "Artículo 2. Reequilibrio económico financiero de las co"
     ]
   ],
   "cubrira": [
@@ -60039,6 +60123,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-127",
       "Artículo 127. Usufructo de participaciones sociales o d"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios básicos del Esquema Nacional de "
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title2",
+      "art-5",
+      "Artículo 5. La interoperabilidad como cualidad integral"
     ]
   ],
   "culpa": [
@@ -65357,6 +65453,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title11",
       "art-386",
       "Artículo 386. Deberes de llevanza de la contabilidad y "
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title5",
+      "art-30",
+      "Artículo 30. Cometidos."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title3",
+      "art-4",
+      "Artículo 4. Fines generales."
     ]
   ],
   "cuadros": [
@@ -69083,6 +69197,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas excepcionales en materia de vivienda"
     ]
   ],
   "custodiara": [
@@ -69963,6 +70095,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Comité de Evaluación. Informes propuesta de"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-80",
+      "Artículo 80. Entregas de tabaco."
     ]
   ],
   "culmina": [
@@ -72097,6 +72235,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2010-593",
+      "title2",
+      "art-5",
+      "Artículo 5. Tecnologías de la información y las comunic"
     ]
   ],
   "cuestionar": [
@@ -72619,6 +72763,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza y contenido del DUE."
     ]
   ],
   "custodien": [
@@ -74755,6 +74905,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-43",
       "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 21/1992, de 16 de j"
     ]
   ],
   "cuantifique": [
@@ -75281,6 +75437,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-40-quater",
       "Artículo 40 quater. Registro mercantil e inscripción."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title10",
+      "art-22",
+      "Artículo 22. Seguridad."
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title4",
+      "art-16",
+      "Artículo 16. Información a los ciudadanos."
     ]
   ],
   "cumplirlos": [
@@ -77055,6 +77223,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-25",
       "Artículo 25. Encuadramiento y destinos."
+    ],
+    [
+      "BOE-A-2010-3157",
+      "title4",
+      "art-10",
+      "Artículo 10. Libramientos a las comunidades autónomas."
     ]
   ],
   "cuantitativas": [
@@ -78671,6 +78845,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-88",
       "Artículo 88. Inspecciones de los depósitos."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-41",
+      "Artículo 41. Modificación de la Ley 14/1986, de 25 de a"
     ]
   ],
   "cumpliendose": [
@@ -79463,6 +79643,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-13",
       "Artículo 13. Preferencias para el acceso a este ciclo f"
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-4",
+      "Artículo 4. Enseñanzas de las materias especificas."
     ]
   ],
   "cuidar": [
@@ -79831,6 +80023,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-primero-modificacion-real-decreto-3099-1977-de-8-de",
       "Artículo primero. Modificación Real Decreto 3099/1977, "
+    ],
+    [
+      "BOE-A-2010-4055",
+      "title1",
+      "art-8",
+      "Artículo 8. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title3",
+      "art-6",
+      "Artículo 6. El director."
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión Permanente del Patronato."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-4",
+      "Artículo 4. Presidencia."
     ]
   ],
   "cumpliera": [
@@ -81443,6 +81659,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title16",
       "art-5-6",
       "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "culposa": [
@@ -81807,6 +82029,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "cuadernos": [
@@ -82111,6 +82345,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title11",
       "art-46",
       "Artículo 46. Ámbitos distintos de la producción primari"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-61",
+      "Artículo 61. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-79",
+      "Artículo 79. Contrato de cultivo."
     ]
   ],
   "cuarter": [
@@ -83206,6 +83452,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2010-8069",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2009-19149",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -84367,6 +84619,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2009-20386",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración con otros Centros Universitari"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
     ]
   ],
   "cuidador": [
@@ -85305,6 +85569,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-9",
       "Artículo 9. Régimen jurídico del personal."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-22",
+      "Artículo 22. Relación numérica profesor-alumnado."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de los centros de enseñanzas ar"
     ]
   ],
   "cubriran": [
@@ -86023,6 +86311,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-81",
       "Artículo 81. Conceptos y definiciones del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-19",
+      "Artículo 19. Objeto y requisitos."
     ]
   ],
   "custodiaran": [
@@ -86109,6 +86403,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2010-593",
+      "title3",
+      "art-7",
+      "Artículo 7. Archivos Judiciales Militares de Gestión."
     ]
   ],
   "curacion": [
@@ -86459,6 +86759,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. Prohibiciones generales en relación con el"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
     ]
   ],
   "cultiven": [
@@ -86491,6 +86797,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-14",
       "Artículo 14. Deberes de los Académicos y Académicas."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-19",
+      "Artículo 19. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-76",
+      "Artículo 76. Beneficiarios."
     ]
   ],
   "cuartel": [
@@ -86707,6 +87025,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-39",
       "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-12",
+      "Artículo 12. Organismos Gestores del Sistema de Catalog"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-15",
+      "Artículo 15. Equipos de Identificación. Primer Escalón."
     ]
   ],
   "cuenca": [
@@ -88235,6 +88565,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-18",
       "Artículo 18. Determinación del límite del dominio públi"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "culturas": [
@@ -88605,6 +88941,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-16",
       "Artículo 16. Propaganda y actos de campaña electoral."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "cuantificado": [
@@ -89077,6 +89419,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación a la Ley 15/2012, de 27 de di"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "cubico": [
@@ -89857,6 +90205,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Producción de patata de siembra."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cunetas": [
@@ -91693,6 +92047,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Del abanderamiento y matriculación de las e"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-13",
+      "Artículo 13. Órgano Central del Servicio de Catalogació"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-14",
+      "Artículo 14. Secciones de Catalogación. Segundo Escalón"
     ]
   ],
   "curativos": [
@@ -92471,6 +92837,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-76",
+      "Artículo 76. Beneficiarios."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-79",
+      "Artículo 79. Contrato de cultivo."
     ]
   ],
   "cuestionario": [
@@ -92793,6 +93171,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-34",
       "Artículo 34. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-16",
+      "Artículo 16. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
     ]
   ],
   "cuestionarios": [
@@ -93457,6 +93847,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "culturalmente": [
@@ -93941,6 +94337,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-4055",
+      "title1",
+      "art-4",
+      "Artículo 4. Vocalías y Secretaría."
     ]
   ],
   "cuantificara": [
@@ -94619,6 +95021,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title6",
+      "art-26",
+      "Artículo 26. Reducción de plazos y otros trámites en ca"
     ]
   ],
   "cuidadores": [
@@ -94949,6 +95357,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title4",
+      "art-8",
+      "Artículo 8. Activo del Fondo de Titulización."
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title7",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
     ]
   ],
   "cumplia": [
@@ -95981,6 +96407,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title11",
       "art-46",
       "Artículo 46. Ámbitos distintos de la producción primari"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cultivadores": [
@@ -96001,6 +96433,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividad subvencionable y requisitos de la"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios de las ayudas y requisitos."
     ]
   ],
   "cuarentena": [
@@ -96649,6 +97087,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title19",
       "art-2-15",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos mínimos relativos a las instalac"
     ]
   ],
   "cubicacion": [
@@ -97071,6 +97515,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-52",
       "Artículo 52. Importación de medicamentos autorizados."
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
     ]
   ],
   "cuatrocientos": [
@@ -98625,6 +99075,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "curada": [
@@ -98911,6 +99367,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-61",
+      "Artículo 61. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-72",
+      "Artículo 72. Requisitos"
     ]
   ],
   "cultivan": [
@@ -99425,6 +99893,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-80",
       "Artículo 80. Autorización para la extracción de áridos."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "cuerde": [
@@ -100253,6 +100727,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4055",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición, funciones y funcionamiento del"
     ]
   ],
   "cupula": [
@@ -100269,6 +100749,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. Aplicación de estiércoles, productos ferti"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación requerida para las ayudas a "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "cul": [
@@ -100293,6 +100785,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-23",
       "Artículo 23. Definición y competencias de las Abogacías"
+    ],
+    [
+      "BOE-A-2009-20386",
+      "title1",
+      "art-3",
+      "Artículo 3. Adscripción."
     ]
   ],
   "cuticula": [
@@ -101025,6 +101523,14 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-5",
       "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ]
+  ],
+  "cunicula": [
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ]
 };

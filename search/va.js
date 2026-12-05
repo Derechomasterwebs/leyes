@@ -12071,6 +12071,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-32",
       "Artículo 32. Disponibilidad de la información."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "vayan": [
@@ -15855,6 +15861,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-15",
       "Artículo 15. Mención Internacional en el título de Doct"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "validez": [
@@ -23273,6 +23285,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-10",
       "Artículo 10. Destinos de concurso de méritos."
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-3",
+      "Artículo 3. Representación aduanera."
     ]
   ],
   "valoraciones": [
@@ -26335,6 +26353,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "vagones": [
@@ -28907,6 +28931,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-77",
       "Artículo 77. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-22",
+      "Artículo 22. Modificación del Texto Articulado de la Le"
     ]
   ],
   "variar": [
@@ -29517,6 +29547,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-28",
       "Artículo 28. Consolidaciones posteriores."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title3",
+      "art-14",
+      "Artículo 14. Simplificación de las obligaciones de docu"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del Texto Refundido de la"
     ]
   ],
   "valiendose": [
@@ -29717,6 +29759,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-1",
+      "Artículo 1. Personas capacitadas."
     ]
   ],
   "valer": [
@@ -30415,6 +30463,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-26",
       "Artículo 26. Condiciones aplicables con carácter genera"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 30/1992, de 26 de no"
     ]
   ],
   "varien": [
@@ -31379,6 +31433,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-7",
+      "Artículo 7. Modificación del Reglamento de residuos tóx"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Real Decreto 653/2003, de"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-16",
+      "Artículo 16. Modificación del Real Decreto 106/2008, de"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 21/1992, de 16 de j"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 10/1998, de 21 de a"
     ]
   ],
   "variantes": [
@@ -32785,6 +32869,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-17",
       "Artículo 17. Homogeneización valorativa."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del Texto Refundido de la"
     ]
   ],
   "valorizacion": [
@@ -33681,6 +33771,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación del Real Decreto 653/2003, de"
     ]
   ],
   "vaciados": [
@@ -35369,6 +35465,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Alcance y condiciones de la cesión. Atribuc"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "valenciano": [
@@ -36849,6 +36951,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-29",
+      "Artículo 29. Contenido de la solicitud."
     ]
   ],
   "valuable": [
@@ -37317,6 +37431,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios de valoración y alcance de la aut"
+    ],
+    [
+      "BOE-A-2010-3157",
+      "title2",
+      "art-5",
+      "Artículo 5. Subvención especial."
     ]
   ],
   "variara": [
@@ -37971,6 +38091,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-77",
       "Artículo 77. Normas comunes al balance, la cuenta de pé"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-81",
+      "Artículo 81. Agrupaciones de agricultores productores d"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-27",
+      "Artículo 27. Demostraciones aéreas de realización perió"
     ]
   ],
   "variedades": [
@@ -42135,6 +42267,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Asignación de las diferentes partidas de tr"
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan de acción."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-22",
+      "Artículo 22. Objeto y requisitos."
     ]
   ],
   "varietales": [
@@ -43429,6 +43573,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Baremos de indemnización."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
     ]
   ],
   "varsovia": [
@@ -43675,6 +43825,60 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-14",
+      "Artículo 14. Consideraciones sobre la justificación de "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-38",
+      "Artículo 38. Tipos de primas, cuantía y límites."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-39",
+      "Artículo 39. Prima por vaca nodriza."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-40",
+      "Artículo 40. Prima complementaria por vaca nodriza."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-53",
+      "Artículo 53. Objeto, importes y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-91",
+      "Artículo 91. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-106",
+      "Artículo 106. Resoluciones y pago."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-107",
+      "Artículo 107. Periodos de pago y anticipos."
     ]
   ],
   "varillas": [
@@ -43701,6 +43905,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-101",
       "Artículo 101. Tipos impositivos en el Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "valorador": [
@@ -45661,6 +45871,96 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-41",
+      "Artículo 41. Tipos de primas, cuantía y límites."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-42",
+      "Artículo 42. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-53",
+      "Artículo 53. Objeto, importes y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-54",
+      "Artículo 54. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-56",
+      "Artículo 56. Objeto y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-57",
+      "Artículo 57. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-83",
+      "Artículo 83. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-91",
+      "Artículo 91. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-92",
+      "Artículo 92. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-94",
+      "Artículo 94. Objeto y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-96",
+      "Artículo 96. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-99",
+      "Artículo 99. Lugar y plazo de presentación de la solici"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "valorizara": [
@@ -46823,6 +47123,60 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8",
       "Artículo 8. Concesión, instrucción y pago."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-14",
+      "Artículo 14. Consideraciones sobre la justificación de "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-39",
+      "Artículo 39. Prima por vaca nodriza."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-49",
+      "Artículo 49. Objeto y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-50",
+      "Artículo 50. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-53",
+      "Artículo 53. Objeto, importes y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-92",
+      "Artículo 92. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-95",
+      "Artículo 95. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-96",
+      "Artículo 96. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "vaciar": [

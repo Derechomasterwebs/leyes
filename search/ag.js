@@ -10111,6 +10111,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-10",
       "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-3",
+      "Artículo 3. Perfil profesional del título."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title4",
+      "art-13",
+      "Artículo 13. Acceso y vinculación a otros estudios."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title4",
+      "art-16",
+      "Artículo 16. Correspondencia de los módulos profesional"
     ]
   ],
   "agregados": [
@@ -13583,6 +13613,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title5",
+      "art-19",
+      "Artículo 19. Modificación del Real Decreto 178/2004, de"
     ]
   ],
   "agricola": [
@@ -15029,6 +15065,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-17",
       "Artículo 17. Principios inspiradores del procedimiento."
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title4",
+      "art-10",
+      "Artículo 10. Tramitación de las quejas."
     ]
   ],
   "agrupen": [
@@ -15535,6 +15577,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-243",
       "Artículo 243. Sistema de representación proporcional."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-87",
+      "Artículo 87. Objeto y dotación."
     ]
   ],
   "agoten": [
@@ -18563,6 +18611,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Programa de recualificación profesional de "
+    ],
+    [
+      "BOE-A-2009-21160",
+      "title2",
+      "art-3",
+      "Artículo 3. Reposición del derecho a la prestación por "
     ]
   ],
   "agota": [
@@ -19509,6 +19563,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-256",
       "Artículo 256. Agrupación de partidas."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-17",
+      "Artículo 17. Denominación de los centros de enseñanzas "
     ]
   ],
   "agregada": [
@@ -21715,6 +21775,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-36",
       "Artículo 36. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-88",
+      "Artículo 88. Requisitos y compromisos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "agiles": [
@@ -24129,6 +24201,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-17",
       "Artículo 17. Factor de corrección por localización."
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1882-1978-de-",
+      "Artículo primero. Modificación del Real Decreto 1882/19"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
     ]
   ],
   "agraria": [
@@ -25325,6 +25409,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-1",
       "Artículo 1. Organización Colegial. Definición. Personal"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "agricultores": [
@@ -26313,6 +26403,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-26",
+      "Artículo 26. Modificación de la Ley 24/1998, de 13 de j"
     ]
   ],
   "agraviado": [
@@ -26401,6 +26497,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones del centinela."
     ]
   ],
   "agresiones": [
@@ -27135,6 +27237,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-28",
+      "Artículo 28. Vigilantes."
     ]
   ],
   "agrupado": [
@@ -27667,6 +27775,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-28",
       "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-29",
+      "Artículo 29. Contenido de la solicitud."
     ]
   ],
   "agregar": [
@@ -29293,6 +29407,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-13",
       "Artículo 13. Cese de actividad, incapacidad temporal, m"
+    ],
+    [
+      "BOE-A-2010-3157",
+      "title2",
+      "art-5",
+      "Artículo 5. Subvención especial."
+    ],
+    [
+      "BOE-A-2009-21160",
+      "title2",
+      "art-4",
+      "Artículo 4. Eliminación del periodo de espera para ser "
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "agrarios": [
@@ -30649,6 +30781,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-6",
       "Artículo 6. Publicación de vacantes."
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan de acción."
     ]
   ],
   "agilizara": [
@@ -32025,6 +32163,120 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-7",
       "Artículo 7. Prioridades entre beneficiarios para la sus"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-6",
+      "Artículo 6. Modulación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-12",
+      "Artículo 12. Parcelas a disposición del agricultor."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-14",
+      "Artículo 14. Consideraciones sobre la justificación de "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-15",
+      "Artículo 15. Utilización de los derechos de ayuda."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-19",
+      "Artículo 19. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-21",
+      "Artículo 21. Cuantía de las ayudas y financiación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-28",
+      "Artículo 28. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-30",
+      "Artículo 30. Forma, contenido y fecha de celebración de"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-32",
+      "Artículo 32. Presentación de los contratos y justificac"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-35",
+      "Artículo 35. Objeto, requisitos y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-37",
+      "Artículo 37. Uso o tenencia de sustancias prohibidas."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-48",
+      "Artículo 48. Objeto, requisitos y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-79",
+      "Artículo 79. Contrato de cultivo."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-96",
+      "Artículo 96. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-108",
+      "Artículo 108. Devolución de los pagos indebidamente per"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "agroturismo": [
@@ -33145,6 +33397,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-25",
+      "Artículo 25. Superficies admisibles, variedades, prácti"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "agronomica": [
@@ -34061,6 +34325,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito. Domicilio."
+    ],
+    [
+      "BOE-A-2010-593",
+      "title3",
+      "art-12",
+      "Artículo 12. Archivo Judicial Militar Central."
     ]
   ],
   "age": [
@@ -34543,6 +34813,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-13",
       "Artículo 13. Capitalización de la renta real o potencia"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "agotando": [
@@ -34789,6 +35065,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-10",
       "Artículo 10. Comité Técnico Nacional para la Medida Agr"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-67",
+      "Artículo 67. Compatibilidad del Programa Nacional para "
     ]
   ],
   "agroambientales": [
@@ -34845,6 +35127,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-17",
       "Artículo 17. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-67",
+      "Artículo 67. Compatibilidad del Programa Nacional para "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-68",
+      "Artículo 68. Ruptura de compromisos agroambientales par"
     ]
   ],
   "agravan": [
@@ -35142,6 +35436,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2010-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2009-19149",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -35937,6 +36237,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-11",
       "Artículo 11. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "agresivas": [
@@ -37759,6 +38065,84 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ]
+  ],
+  "agroganaderas": [
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ]
+  ],
+  "aga166": [
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "aga682": [
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "aga704": [
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "aga703": [
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "aga167": [
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "aga683": [
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "aga002": [
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "aga165": [
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ]
 };

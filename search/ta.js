@@ -4121,6 +4121,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title2",
+      "art-2",
+      "Artículo 2. Derechos de Cobro susceptibles de cesión al"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title3",
+      "art-7",
+      "Artículo 7. Precio de cesión de los derechos de cobro."
     ]
   ],
   "tasa": [
@@ -7701,6 +7713,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-14",
+      "Artículo 14. Secciones de Catalogación. Segundo Escalón"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-15",
+      "Artículo 15. Equipos de Identificación. Primer Escalón."
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title4",
+      "art-10",
+      "Artículo 10. Tramitación de las quejas."
     ]
   ],
   "taquillas": [
@@ -8503,6 +8533,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-10",
       "Artículo 10. Período de actividad aeronáutica nocturna."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-9",
+      "Artículo 9. Director de la demostración en las demostra"
     ]
   ],
   "tacita": [
@@ -9689,6 +9725,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
       "Artículo tercero. Modificación de la Ley 42/1997, de 14"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "tablones": [
@@ -11773,6 +11815,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 28/2005, de 26 de d"
     ]
   ],
   "taxis": [
@@ -12517,6 +12565,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
       "Artículo único. Modificación del Real Decreto 1199/1999"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 13/1998, de 4 de ma"
     ]
   ],
   "tarifaria": [
@@ -14506,6 +14560,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
     ],
     [
       "BOE-A-2010-8069",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación del Documento Único Electrónico"
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicación de modificaciones por las Admi"
+    ],
+    [
+      "BOE-A-2009-19149",
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
@@ -22653,6 +22725,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-10",
+      "Artículo 10. Soporte documental y personalización del S"
     ]
   ],
   "tacticos": [
@@ -23717,6 +23795,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-38",
       "Artículo 38. Objeto, ámbito de aplicación y régimen jur"
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tardia": [
@@ -25459,6 +25549,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas de seguridad social para las person"
+    ],
+    [
+      "BOE-A-2010-3157",
+      "title2",
+      "art-5-bis",
+      "Artículo 5 bis. Suscripción de convenio especial con la"
     ]
   ],
   "tallo": [
@@ -26077,6 +26173,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-16",
       "Artículo 16. Líneas preferenciales de crédito."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-11",
+      "Artículo 11. Líneas preferenciales de crédito."
     ]
   ],
   "tasadoras": [
@@ -26171,6 +26273,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-24",
       "Artículo 24. Tasación conjunta del suelo y la edificaci"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-14",
+      "Artículo 14. Consorcio de Compensación de Seguros."
     ]
   ],
   "tantalio": [
@@ -28759,6 +28867,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "taludes": [
@@ -29073,6 +29187,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-5",
       "Artículo 5. Objeto y funciones de Enaire, E.P.E."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-18",
+      "Artículo 18. Coordinación del espacio aéreo."
     ]
   ],
   "talentos": [
@@ -30801,6 +30921,22 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-16",
       "Artículo 16. Procedimientos."
+    ]
+  ],
+  "target": [
+    [
+      "BOE-A-2010-6291",
+      "title2",
+      "art-2",
+      "Artículo 2. Derechos de Cobro susceptibles de cesión al"
+    ]
+  ],
+  "taneamente": [
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
     ]
   ]
 };

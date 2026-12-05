@@ -2971,6 +2971,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-13",
+      "Artículo 13. Actuaciones de restauración forestal y med"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
     ]
   ],
   "erradicar": [
@@ -4211,6 +4223,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "erasmus": [
@@ -5062,6 +5086,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
     ],
     [
       "BOE-A-2010-8069",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones y niveles de cualificación"
+    ],
+    [
+      "BOE-A-2009-19149",
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."

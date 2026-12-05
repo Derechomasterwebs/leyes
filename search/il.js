@@ -3499,6 +3499,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-37",
+      "Artículo 37. Uso o tenencia de sustancias prohibidas."
     ]
   ],
   "ilicitos": [
@@ -6117,6 +6123,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-136",
       "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-17",
+      "Artículo 17. Reconocimiento de empresas catalogadoras."
     ]
   ],
   "iluminadores": [
@@ -6767,6 +6779,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional del Romanticismo."
     ]
   ],
   "ilimitados": [

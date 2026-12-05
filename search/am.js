@@ -10751,6 +10751,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-68",
       "Artículo 68. Autorización de depósitos de productos ter"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-30",
+      "Artículo 30. Forma, contenido y fecha de celebración de"
     ]
   ],
   "ampliar": [
@@ -11961,6 +11967,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-27",
+      "Artículo 27. Patrullas."
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-3",
+      "Artículo 3. Integración de la actividad preventiva. Pla"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-18",
+      "Artículo 18. Coordinación del espacio aéreo."
     ]
   ],
   "ampliando": [
@@ -12705,6 +12729,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-13",
       "Artículo 13. De las ampliaciones e incorporaciones de c"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen aplicable a las ayudas a personas f"
     ]
   ],
   "ampare": [
@@ -12959,6 +12989,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-152",
       "Artículo 152. Solicitud de autorización de tránsito de "
+    ],
+    [
+      "BOE-A-2010-3157",
+      "title4",
+      "art-11",
+      "Artículo 11. Justificación y documentación a remitir po"
     ]
   ],
   "ampliaciones": [
@@ -14105,6 +14141,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Dotación de personal."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicios y equipos obligatorios para la c"
     ]
   ],
   "amejoramiento": [
@@ -15531,6 +15573,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Unidades con períodos de baja densidad de t"
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title5",
+      "art-17",
+      "Artículo 17. Convocatoria de órganos colegiados."
     ]
   ],
   "amortizacion": [
@@ -17193,6 +17241,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-duodecimo-modificacion-del-real-decreto-888-2006-de",
       "Artículo duodécimo. Modificación del Real Decreto 888/2"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2009-21160",
+      "title1",
+      "art-1",
+      "Artículo 1. Bonificación en la cotización empresarial a"
     ]
   ],
   "amortizar": [
@@ -17575,6 +17635,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicios y equipos obligatorios para la c"
     ]
   ],
   "ampliados": [
@@ -18323,6 +18389,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-62",
       "Artículo 62. Conversión a euros de cuentas anuales con "
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title4",
+      "art-10",
+      "Artículo 10. Flujos de pago generados por los derechos "
     ]
   ],
   "ampliada": [
@@ -20941,6 +21013,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title15",
       "art-496",
       "Artículo 496. Representación de las acciones de socieda"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-6",
+      "Artículo 6. Ampliación de la libertad de amortización c"
     ]
   ],
   "amueblados": [
@@ -21003,6 +21081,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "ambulatoria": [
@@ -21977,6 +22067,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title12",
       "art-424-ter",
       "Artículo 424 ter. Derecho de voto."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del Texto Refundido de la"
     ]
   ],
   "ampliatorio": [
@@ -23479,6 +23575,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-12",
       "Artículo 12. Fuentes de información y su carácter públi"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones del centinela."
     ]
   ],
   "amplian": [
@@ -24761,6 +24863,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7. Tramitación y documentación."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-6",
+      "Artículo 6. Indemnización de daños en producciones agrí"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-28",
+      "Artículo 28. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-54",
+      "Artículo 54. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-96",
+      "Artículo 96. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "amortizadas": [
@@ -25521,6 +25653,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-75",
       "Artículo 75. Regla de valoración en las reducciones de "
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-6",
+      "Artículo 6. Indemnización de daños en producciones agrí"
     ]
   ],
   "amplios": [
@@ -30401,6 +30539,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-9",
       "Artículo 9. Condiciones y requisitos de las telepromoci"
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional del Romanticismo."
     ]
   ],
   "amueblada": [
@@ -32139,6 +32283,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "aminoraciones": [
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
     ]
   ]
 };

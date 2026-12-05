@@ -11413,6 +11413,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 2/2007, de 15 de mar"
     ]
   ],
   "mundial": [
@@ -26833,6 +26839,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "multiplex": [
@@ -29877,6 +29889,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-62",
       "Artículo 62. Conversión a euros de cuentas anuales con "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-21",
+      "Artículo 21. Cuantía de las ayudas y financiación."
     ]
   ],
   "mutilacion": [
@@ -33561,6 +33579,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
       "Artículo segundo. Modificación del Real Decreto 1834/20"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "mutualista": [
@@ -35555,6 +35579,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-15",
       "Artículo 15. Extensión de la vida útil de las instalaci"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-74",
+      "Artículo 74. Complemento para DOP e IGP"
     ]
   ],
   "multiplicadores": [
@@ -36389,6 +36419,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
       "Artículo único. Modificación del Real Decreto 1199/1999"
+    ],
+    [
+      "BOE-A-2010-927",
+      "title1",
+      "articulo-unico-unidades-de-medida",
+      "Artículo único. Unidades de medida."
     ]
   ],
   "mutagenicas": [
@@ -37291,6 +37327,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-22",
+      "Artículo 22. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-23",
+      "Artículo 23. Beneficiarios."
     ]
   ],
   "multiplicados": [
@@ -38369,6 +38417,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10. Director del Museo."
+    ],
+    [
+      "BOE-A-2010-4055",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición, funciones y funcionamiento del"
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional del Romanticismo."
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-10",
+      "Artículo 10. El Pleno del Patronato."
     ]
   ],
   "museologicos": [
@@ -38457,6 +38523,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1136/2008, de"
+    ],
+    [
+      "BOE-A-2010-4055",
+      "title1",
+      "art-4",
+      "Artículo 4. Vocalías y Secretaría."
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición del Patronato."
     ]
   ],
   "museal": [
@@ -38621,6 +38705,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10. Director del Museo."
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-5",
+      "Artículo 5. Colección."
     ]
   ],
   "museistico": [
@@ -38863,6 +38953,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades geográficas y temáticas."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios básicos del Esquema Nacional de "
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title2",
+      "art-6",
+      "Artículo 6. Carácter multidimensional de la interoperab"
     ]
   ],
   "multiplicaran": [
@@ -42219,6 +42321,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-145",
       "Artículo 145. Depósito reglamentario."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-18",
+      "Artículo 18. Revista y relevo de la guardia de segurida"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-19",
+      "Artículo 19. Jefe de la guardia de seguridad."
     ]
   ],
   "multipunto": [
@@ -42603,6 +42717,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title2",
+      "art-7",
+      "Artículo 7. Enfoque de soluciones multilaterales."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title5",
+      "art-11",
+      "Artículo 11. Estándares aplicables."
     ]
   ],
   "muertes": [
@@ -43905,6 +44031,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-37-2007-de-16-de-novie",
       "Artículo único. Modificación de la Ley 37/2007, de 16 d"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title5",
+      "art-11",
+      "Artículo 11. Estándares aplicables."
     ]
   ],
   "museografica": [
@@ -44829,6 +44961,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ]
+  ],
+  "multiplicarlo": [
+    [
+      "BOE-A-2010-4172",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo tercero. Modificación del Real Decreto 1955/20"
     ]
   ]
 };

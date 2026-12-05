@@ -6177,6 +6177,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-17",
       "Artículo 17. El Sistema Cartográfico Nacional."
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title3",
+      "art-4",
+      "Artículo 4. Fines generales."
     ]
   ],
   "favorables": [
@@ -13403,6 +13409,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-16",
       "Artículo 16. Obligaciones de los propietarios y usuario"
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
     ]
   ],
   "facultado": [
@@ -14227,6 +14239,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Garantía en la prestación de servicios de t"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title6",
+      "art-26",
+      "Artículo 26. Reducción de plazos y otros trámites en ca"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2009-20386",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación."
     ]
   ],
   "faciliten": [
@@ -31183,6 +31213,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-7",
       "Artículo 7. Solicitud de vacantes."
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title3",
+      "art-9",
+      "Artículo 9. Supuestos de inadmisión."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "facultativa": [
@@ -33573,6 +33615,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-autorizacion-para-el-otorgamiento-de-avales-a",
       "Artículo único. Autorización para el otorgamiento de av"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title10",
+      "art-21",
+      "Artículo 21. Condiciones para la recuperación y conserv"
     ]
   ],
   "falsa": [
@@ -35187,6 +35235,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-196",
       "Artículo 196. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
     ]
   ],
   "favorecida": [
@@ -41089,6 +41149,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title15",
       "art-520-bis",
       "Artículo 520 bis. Transmisión de información de la soci"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-20",
+      "Artículo 20. Servicios de emergencia aeronáuticos."
     ]
   ],
   "favoreceran": [
@@ -42891,6 +42957,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Contenido."
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-5",
+      "Artículo 5. Notificación de los datos de emisiones."
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title7",
+      "art-25",
+      "Artículo 25. Datos que han de figurar en el Registro."
+    ],
+    [
+      "BOE-A-2010-3034",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de la comunicación."
+    ],
+    [
+      "BOE-A-2010-3034",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimientos iniciados de oficio."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Texto Refundido de la Ley "
     ]
   ],
   "favoritismo": [
@@ -46211,6 +46313,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación del Documento Único Electrónico"
     ]
   ],
   "facilitadas": [
@@ -46863,6 +46971,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-13",
       "Artículo 13. Prioridad de permanencia en la empresa."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title2",
+      "art-7",
+      "Artículo 7. Enfoque de soluciones multilaterales."
     ]
   ],
   "fabriquen": [
@@ -47195,6 +47309,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-114",
       "Artículo 114. Datos que deben figurar en el artículo, e"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-13",
+      "Artículo 13. Modificación del Real Decreto 208/2005, de"
     ]
   ],
   "fabricado": [
@@ -47617,6 +47737,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-18",
       "Artículo 18. Responsabilidades del director técnico."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
     ]
   ],
   "facturacion": [
@@ -49873,6 +49999,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "fachada": [
@@ -49983,6 +50121,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-81",
       "Artículo 81. Publicidad."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "facial": [
@@ -50565,6 +50715,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación requerida para las ayudas a "
     ]
   ],
   "favorablemente": [
@@ -52871,6 +53033,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-42",
+      "Artículo 42. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "falsificacion": [
@@ -58677,6 +58845,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos para determinadas emisiones dir"
     ]
   ],
   "facultara": [
@@ -61751,6 +61925,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-82",
       "Artículo 82. Exenciones."
+    ],
+    [
+      "BOE-A-2010-593",
+      "title3",
+      "art-14",
+      "Artículo 14. Acceso a la documentación de los Archivos "
     ]
   ],
   "fabricar": [
@@ -62217,6 +62397,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "fabricados": [
@@ -63271,6 +63457,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentación exigible."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
     ]
   ],
   "fallido": [
@@ -63727,6 +63919,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title3",
+      "art-14",
+      "Artículo 14. Simplificación de las obligaciones de docu"
     ]
   ],
   "fallezca": [
@@ -64301,6 +64499,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Derechos y obligaciones de las empresas ges"
+    ],
+    [
+      "BOE-A-2010-4172",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo tercero. Modificación del Real Decreto 1955/20"
     ]
   ],
   "facturados": [
@@ -66779,6 +66983,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-8",
       "Artículo 8. Deducciones sobre los medicamentos dispensa"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
     ]
   ],
   "farmacologia": [
@@ -68675,6 +68885,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-178",
       "Artículo 178. Procedimiento para la transmisión de la r"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "facilitarle": [
@@ -70191,6 +70407,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-238",
       "Artículo 238. Otras operaciones especiales en la zona f"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "faja": [
@@ -71329,6 +71551,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-15",
       "Artículo 15. Áreas de descanso y otras instalaciones."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-22",
+      "Artículo 22. Tropa y marinería de guardia."
     ]
   ],
   "familiarizado": [
@@ -71761,6 +71989,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-54",
       "Artículo 54. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-9",
+      "Artículo 9. Documentación requerida para las ayudas al "
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-16",
+      "Artículo 16. Seguimiento y control."
     ]
   ],
   "favoreciendose": [
@@ -72495,6 +72741,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-42",
+      "Artículo 42. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-43",
+      "Artículo 43. Declaración de participación de los establ"
     ]
   ],
   "favorecieren": [
@@ -73201,6 +73459,14 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title15",
       "art-540",
       "Artículo 540. Informe anual de gobierno corporativo."
+    ]
+  ],
+  "fai": [
+    [
+      "BOE-A-2010-6291",
+      "title4",
+      "art-9",
+      "Artículo 9. Procedimiento para el cálculo del importe p"
     ]
   ]
 };

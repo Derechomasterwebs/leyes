@@ -31535,6 +31535,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-9",
       "Artículo 9. Herramientas regulatorias para el cálculo d"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title8",
+      "art-16",
+      "Artículo 16. Condiciones de licenciamiento aplicables."
     ]
   ],
   "funcionar": [
@@ -33235,6 +33241,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11. Catálogo público."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title4",
+      "art-10",
+      "Artículo 10. Acreditación de los centros de reconocimie"
     ]
   ],
   "fuesen": [
@@ -37943,6 +37955,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-239",
       "Artículo 239. Legitimación de la minoría."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-17",
+      "Artículo 17. Informe con resultado de apto."
     ]
   ],
   "fundacionales": [
@@ -39907,6 +39925,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title5",
+      "art-11",
+      "Artículo 11. Estándares aplicables."
     ]
   ],
   "fundamentara": [
@@ -40533,6 +40557,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "fumigacion": [
@@ -43081,6 +43117,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
     ]
   ],
   "fundarse": [
@@ -45211,6 +45253,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-3",
+      "Artículo 3. Información precontractual al potencial fra"
     ]
   ],
   "funebres": [
@@ -46357,6 +46405,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas por daños personales, por daños mate"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen aplicable a las ayudas a personas f"
     ]
   ],
   "fugas": [
@@ -47537,6 +47603,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas extraordinarias para la dinamizaci"
     ]
   ],
   "fundador": [
@@ -48271,6 +48343,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
     ]
   ],
   "fundadora": [

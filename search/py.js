@@ -1095,6 +1095,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-2",
       "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title3",
+      "art-12",
+      "Artículo 12. Programa del Instituto de Crédito Oficial "
     ]
   ],
   "pygmaeus": [

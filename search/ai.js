@@ -3747,6 +3747,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title10",
       "art-192",
       "Artículo 192. Zona de carga y descarga."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-81",
+      "Artículo 81. Agrupaciones de agricultores productores d"
     ]
   ],
   "aisladas": [

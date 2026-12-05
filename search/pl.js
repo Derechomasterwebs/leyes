@@ -12171,6 +12171,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-30",
+      "Artículo 30. Informes preceptivos y verificación."
     ]
   ],
   "pleno": [
@@ -14787,6 +14799,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para el nacimiento del derecho a"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "plenamente": [
@@ -17567,6 +17585,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title4",
+      "art-11",
+      "Artículo 11. Desistimiento."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-4",
+      "Artículo 4. Presidencia."
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title4",
+      "art-10",
+      "Artículo 10. Consejo Asesor."
     ]
   ],
   "plurianuales": [
@@ -19119,6 +19155,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-4",
       "Artículo 4. Plantillas orgánicas."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos mínimos relativos a las instalac"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos de los centros de enseñanzas ar"
     ]
   ],
   "plantee": [
@@ -19893,6 +19941,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title4",
+      "art-10",
+      "Artículo 10. Tramitación de las quejas."
     ]
   ],
   "plantearse": [
@@ -20857,6 +20911,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-11",
       "Artículo 11. Principios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-3",
+      "Artículo 3. Estimación de las emisiones de los años 200"
+    ],
+    [
+      "BOE-A-2010-2739",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-1979-de-3",
+      "Artículo primero. Modificación de la Ley Orgánica 2/197"
     ]
   ],
   "planteada": [
@@ -23471,6 +23537,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-21",
       "Artículo 21. Abstención y recusación."
+    ],
+    [
+      "BOE-A-2010-593",
+      "title4",
+      "art-17",
+      "Artículo 17. Devolución de los documentos aportados a l"
     ]
   ],
   "plenitud": [
@@ -29743,6 +29815,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-31",
+      "Artículo 31. Requisitos de instalaciones de los centros"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-33",
+      "Artículo 33. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-46",
+      "Artículo 46. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "plasma": [
@@ -30451,6 +30559,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-22",
+      "Artículo 22. Modificación del Texto Articulado de la Le"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "plastico": [
@@ -31349,6 +31481,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "plantacion": [
@@ -31924,6 +32062,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
     ],
     [
       "BOE-A-2010-15357",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-25",
+      "Artículo 25. Superficies admisibles, variedades, prácti"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2009-19149",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -32775,6 +32943,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Indemnización de daños en producciones e in"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-6",
+      "Artículo 6. Indemnización de daños en producciones agrí"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-20",
+      "Artículo 20. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-21",
+      "Artículo 21. Cuantía de las ayudas y financiación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-28",
+      "Artículo 28. Beneficiarios y requisitos."
     ]
   ],
   "plantas": [
@@ -34829,6 +35027,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-11",
       "Artículo 11. Participación en Programas de movilidad de"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-11",
+      "Artículo 11. Denominación de los centros de enseñanzas "
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-13",
+      "Artículo 13. Relación numérica profesorado-alumnado."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos para ejercer la docencia en las"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-17",
+      "Artículo 17. Denominación de los centros de enseñanzas "
     ]
   ],
   "platicas": [
@@ -37653,6 +37881,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-4",
       "Artículo 4. Planificación energética."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-5",
+      "Artículo 5. Formación del profesorado."
     ]
   ],
   "plenario": [
@@ -38814,6 +39048,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
     ],
     [
       "BOE-A-2010-15357",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-13",
+      "Artículo 13. Actuaciones de restauración forestal y med"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2009-19149",
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
@@ -40685,6 +40937,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del título V de la Ley 34/1998"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "placenta": [
@@ -41749,6 +42007,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-16",
       "Artículo 16. Solicitudes de pago y documentación a pres"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-15",
+      "Artículo 15. Delimitación de los servicios de asistenci"
     ]
   ],
   "pleamar": [

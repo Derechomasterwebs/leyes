@@ -5761,6 +5761,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-12",
       "Artículo 12. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-7",
+      "Artículo 7. Beneficios fiscales."
     ]
   ],
   "duda": [
@@ -8363,6 +8369,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-309",
       "Artículo 309. Boletín de suscripción de acciones."
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de reexpedición."
     ]
   ],
   "duodecimo": [
@@ -9989,6 +10001,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title42",
       "art-28-5",
       "Artículo 28. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos mínimos relativos a las instalac"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de los centros de enseñanzas ar"
     ]
   ],
   "duenos": [
@@ -11925,6 +11955,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-16",
+      "Artículo 16. Objeto y requisitos."
     ]
   ],
   "duelas": [
@@ -12289,6 +12325,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-4",
       "Artículo 4. Servicios."
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la disposi"
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title1",
+      "art-2",
+      "Artículo 2. Puntos de Asesoramiento e Inicio de Tramita"
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza y contenido del DUE."
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title2",
+      "art-4",
+      "Artículo 4. Trámites que la empresa individual puede re"
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación del Documento Único Electrónico"
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicación de modificaciones por las Admi"
     ]
   ],
   "dudan": [

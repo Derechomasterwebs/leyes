@@ -3081,6 +3081,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Requisitos exigidos a los tripulantes y per"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "militar": [
@@ -12499,6 +12505,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-decimoquinto-modificacion-del-real-decreto-223-2008",
       "Artículo decimoquinto. Modificación del Real Decreto 22"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-63",
+      "Artículo 63. Calculo del montante base de la ayuda por "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-69",
+      "Artículo 69. Objeto, ámbito de aplicación y dotación."
     ]
   ],
   "mientras": [
@@ -22073,6 +22091,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones, denominaciones y característi"
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-3",
+      "Artículo 3. De los órganos del Consejo de Universidades"
     ]
   ],
   "minero": [
@@ -24637,6 +24661,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2009-21160",
+      "title4",
+      "art-8",
+      "Artículo 8. Ampliación transitoria de las subvenciones "
+    ],
+    [
+      "BOE-A-2009-21160",
+      "title4",
+      "art-9",
+      "Artículo 9. Informe sobre el grado de cumplimiento de l"
     ]
   ],
   "mineros": [
@@ -26847,6 +26883,66 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-5-2005-de-22-de-abri",
       "Artículo séptimo. Modificación de la Ley 5/2005, de 22 "
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title1",
+      "art-3",
+      "Artículo 3. Intercambio de información con las comunida"
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-2",
+      "Artículo 2. Currículo mixto."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-3",
+      "Artículo 3. Componentes del currículo mixto."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-4",
+      "Artículo 4. Enseñanzas de las materias especificas."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-5",
+      "Artículo 5. Formación del profesorado."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-6",
+      "Artículo 6. Centros escolares."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-7",
+      "Artículo 7. Evaluación y calificación."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-9",
+      "Artículo 9. Supervisión del Acuerdo de Doble Titulación"
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-10",
+      "Artículo 10. Supervisión del Currículo Mixto."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "minoraran": [
@@ -27125,6 +27221,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-67",
       "Artículo 67. Deducción por inversión en vivienda habitu"
+    ],
+    [
+      "BOE-A-2010-3157",
+      "title4",
+      "art-12",
+      "Artículo 12. Remanentes."
     ]
   ],
   "minusvalias": [
@@ -27271,6 +27373,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-70",
       "Artículo 70. Homogeneización, eliminaciones de resultad"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title4",
+      "art-16",
+      "Artículo 16. Aplicación del tipo superreducido del Impu"
     ]
   ],
   "mitigacion": [
@@ -30609,6 +30717,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "minorado": [
@@ -31025,6 +31145,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-146",
       "Artículo 146. Adquisiciones derivativas condicionadas."
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title2",
+      "art-2",
+      "Artículo 2. Derechos de Cobro susceptibles de cesión al"
     ]
   ],
   "mineralogia": [
@@ -32723,6 +32849,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-119",
       "Artículo 119. Comprobación de las condiciones de venta "
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-2",
+      "Artículo 2. Actividad comercial en régimen de franquici"
     ]
   ],
   "milesima": [
@@ -37017,6 +37155,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-18",
       "Artículo 18. Incumplimiento de objetivos."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-13",
+      "Artículo 13. Actuaciones de restauración forestal y med"
     ]
   ],
   "minimamente": [
@@ -37473,6 +37617,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de planificación en el medio mari"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title5",
+      "art-11",
+      "Artículo 11. Pasivo del Fondo de Titulización."
     ]
   ],
   "microrredes": [
@@ -40741,6 +40891,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas extraordinarias para la dinamizaci"
     ]
   ],
   "minuta": [
@@ -40999,6 +41155,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title5",
+      "art-19",
+      "Artículo 19. Modificación del Real Decreto 178/2004, de"
     ]
   ],
   "minimice": [
@@ -44707,6 +44869,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "minuciosa": [
@@ -46741,6 +46909,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2010-593",
+      "title2",
+      "art-5",
+      "Artículo 5. Tecnologías de la información y las comunic"
     ]
   ],
   "mii": [
@@ -47565,6 +47739,14 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ]
+  ],
+  "mittelberg": [
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ]
 };

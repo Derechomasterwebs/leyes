@@ -6077,6 +6077,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de las asociaciones de criador"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-39",
+      "Artículo 39. Prima por vaca nodriza."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-54",
+      "Artículo 54. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-92",
+      "Artículo 92. Condiciones de concesión."
     ]
   ],
   "raza": [
@@ -6973,6 +6997,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "raciales": [
@@ -10511,6 +10541,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "razonable": [
@@ -12889,6 +12925,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-23",
+      "Artículo 23. Habilitación legal del gestor de cargas."
     ]
   ],
   "razonada": [
@@ -14285,6 +14327,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 21/1992, de 16 de j"
     ]
   ],
   "ratificados": [
@@ -17005,6 +17053,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-13",
       "Artículo 13. Evaluación de los periodos de ejercicio pr"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title5",
+      "art-21",
+      "Artículo 21. Cláusula contractual de catalogación."
     ]
   ],
   "ratificar": [
@@ -17343,6 +17397,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones de la Asamblea General de Presid"
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-11",
+      "Artículo 11. Comisión de Reclamaciones de Acreditación "
     ]
   ],
   "rastrojeras": [
@@ -18253,6 +18313,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "radio": [
@@ -21125,6 +21197,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Ayudas excepcionales por daños materiales."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas excepcionales en materia de vivienda"
     ]
   ],
   "ratifican": [
@@ -22011,6 +22089,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-35",
       "Artículo 35. Reclamaciones y retirada de medicamentos."
+    ],
+    [
+      "BOE-A-2010-593",
+      "title2",
+      "art-5",
+      "Artículo 5. Tecnologías de la información y las comunic"
+    ],
+    [
+      "BOE-A-2010-593",
+      "title3",
+      "art-10",
+      "Artículo 10. Archivos Judiciales Militares Territoriale"
+    ],
+    [
+      "BOE-A-2010-593",
+      "title3",
+      "art-12",
+      "Artículo 12. Archivo Judicial Militar Central."
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title4",
+      "art-10",
+      "Artículo 10. Tramitación de las quejas."
     ]
   ],
   "ratificadas": [
@@ -22945,6 +23047,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-14",
       "Artículo 14. Reordenación de la actividad de Loterías y"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
     ]
   ],
   "razonadamente": [
@@ -23861,6 +23969,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos relativos a las instalaciones d"
     ]
   ],
   "ratios": [
@@ -24025,6 +24139,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-9",
       "Artículo 9. Subcontratación de actividades por parte de"
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-7",
+      "Artículo 7. Servicios de Prevención."
     ]
   ],
   "rangos": [
@@ -24743,6 +24863,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title15",
       "art-540",
       "Artículo 540. Informe anual de gobierno corporativo."
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-10",
+      "Artículo 10. Instrumentos de control."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-48",
+      "Artículo 48. Objeto, requisitos y dotación."
     ]
   ],
   "racionalizar": [
@@ -25461,6 +25593,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Artículo 7. Entidades suscriptoras."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-9",
+      "Artículo 9. Habilitación a CESCE para que pueda instrum"
     ]
   ],
   "radiologicas": [
@@ -25927,6 +26065,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-27",
       "Artículo 27. Condiciones particulares de los ámbitos y "
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "razonamiento": [
@@ -27929,6 +28085,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title15",
       "art-516",
       "Artículo 516. Publicidad de la convocatoria."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title1",
+      "art-3",
+      "Artículo 3. Intercambio de información con las comunida"
     ]
   ],
   "racionales": [
@@ -28471,6 +28633,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-39",
       "Artículo 39. Gestión de los sucesos de tráfico ilícito."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "razonar": [
@@ -29491,6 +29659,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Sujeción al Código de Buenas Prácticas."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title5",
+      "art-14",
+      "Artículo 14. Suspensión y cese de las actividades del c"
     ]
   ],
   "radicara": [
@@ -31905,6 +32079,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-99",
       "Artículo 99. Medidas de seguridad contra incendios."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicios y equipos obligatorios para la c"
     ]
   ],
   "racionalmente": [
@@ -32189,6 +32369,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-175",
       "Artículo 175. Paradas."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-28",
+      "Artículo 28. Vigilantes."
     ]
   ],
   "ratificando": [
@@ -33335,6 +33521,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Artículo 7. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "radiactivos": [
@@ -36059,6 +36251,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "radios": [
@@ -37197,6 +37395,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-25",
       "Artículo 25. Autoridad laboral competente."
+    ],
+    [
+      "BOE-A-2010-4399",
+      "title1",
+      "art-6",
+      "Artículo 6. Acceso a las técnicas, tecnologías y proced"
     ]
   ],
   "radioavisos": [
@@ -38105,6 +38309,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-32",
       "Artículo 32. Reconocimiento de las instalaciones radioe"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "rabera": [

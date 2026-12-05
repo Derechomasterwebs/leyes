@@ -9543,6 +9543,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8",
       "Artículo 8. Información sobre prestación con productos "
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-7",
+      "Artículo 7. Modificación del Reglamento de residuos tóx"
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-10",
+      "Artículo 10. Instrumentos de control."
+    ],
+    [
+      "BOE-A-2010-593",
+      "title3",
+      "art-10",
+      "Artículo 10. Archivos Judiciales Militares Territoriale"
     ]
   ],
   "genere": [
@@ -11271,6 +11289,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-260",
       "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "generar": [
@@ -16509,6 +16533,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Protección por desempleo y reducción de jor"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title9",
+      "art-20",
+      "Artículo 20. Plataformas de validación de certificados "
     ]
   ],
   "geografico": [
@@ -18571,6 +18601,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-25",
       "Artículo 25. Objetivos de la Red de Áreas Marinas Prote"
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-49",
+      "Artículo 49. Objeto y dotación."
     ]
   ],
   "genetica": [
@@ -19227,6 +19269,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-6",
       "Artículo 6. Proyectos de investigación y actividades su"
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-10",
+      "Artículo 10. El Comité Técnico Permanente."
     ]
   ],
   "genealogico": [
@@ -21489,6 +21543,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-17",
+      "Artículo 17. Denominación de los centros de enseñanzas "
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title6",
+      "art-12",
+      "Artículo 12. Uso de infraestructuras y servicios comune"
     ]
   ],
   "gestionado": [
@@ -22771,6 +22837,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-59",
       "Artículo 59. Moneda funcional."
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title2",
+      "art-2",
+      "Artículo 2. Derechos de Cobro susceptibles de cesión al"
     ]
   ],
   "geolocalizacion": [
@@ -25245,6 +25317,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-42-1997-de-14-de-nov",
       "Artículo tercero. Modificación de la Ley 42/1997, de 14"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title5",
+      "art-11",
+      "Artículo 11. Estándares aplicables."
     ]
   ],
   "generada": [
@@ -28399,6 +28477,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Confidencialidad y protección de datos pers"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title5",
+      "art-19",
+      "Artículo 19. Modificación del Real Decreto 178/2004, de"
     ]
   ],
   "gestoras": [
@@ -32067,6 +32151,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-114",
       "Artículo 114. Datos que deben figurar en el artículo, e"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-11",
+      "Artículo 11. Denominación de los centros de enseñanzas "
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "generalmente": [
@@ -34353,6 +34449,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-sexto-modificacion-del-real-decreto-1427-1997-de-15",
       "Artículo sexto. Modificación del Real Decreto 1427/1997"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "geotecnico": [
@@ -35169,6 +35271,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "gerencia": [
@@ -37323,6 +37431,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-10",
       "Artículo 10. Excepciones a la aplicación de las deducci"
+    ],
+    [
+      "BOE-A-2010-5030",
+      "title1",
+      "art-1",
+      "Artículo 1. Reducción del precio de los medicamentos ge"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
     ]
   ],
   "gestacion": [
@@ -38133,6 +38253,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-13",
       "Artículo 13. Organización territorial del Colegio."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-67",
+      "Artículo 67. Compatibilidad del Programa Nacional para "
+    ],
+    [
+      "BOE-A-2010-593",
+      "title3",
+      "art-10",
+      "Artículo 10. Archivos Judiciales Militares Territoriale"
+    ],
+    [
+      "BOE-A-2010-593",
+      "title4",
+      "art-19",
+      "Artículo 19. Transferencia a archivos históricos milita"
     ]
   ],
   "genital": [
@@ -39157,6 +39295,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-11",
       "Artículo 11. Servicios interoperables de información ge"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación del Reglamento para el desarro"
     ]
   ],
   "gestoria": [
@@ -39767,6 +39911,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-decimo-modificacion-de-las-disposicion-adicional-se",
       "Artículo décimo. Modificación de las disposición adicio"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros docentes públicos y privados."
     ]
   ],
   "geoportal": [
@@ -41829,6 +41979,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-21",
+      "Artículo 21. Cobertura financiera de eventuales desfase"
     ]
   ],
   "generarse": [
@@ -44173,6 +44329,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "gerontologica": [
@@ -47409,6 +47571,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "genica": [

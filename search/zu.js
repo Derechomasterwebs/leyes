@@ -249,6 +249,12 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title1",
       "art-4",
       "Artículo 4. Envasado, etiquetado, presentación y public"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos de los transformadores."
     ]
   ],
   "zujar": [

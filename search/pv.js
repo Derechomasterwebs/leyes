@@ -311,6 +311,12 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2010-5030",
+      "title1",
+      "art-1",
+      "Artículo 1. Reducción del precio de los medicamentos ge"
     ]
   ],
   "pvb": [

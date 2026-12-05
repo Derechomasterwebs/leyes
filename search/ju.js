@@ -30305,6 +30305,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-4",
+      "Artículo 4. Condición de representante aduanero."
     ]
   ],
   "juntas": [
@@ -34453,6 +34459,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-13",
       "Artículo 13. Solicitudes de catalogación de artículos p"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "justificados": [
@@ -38105,6 +38117,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-37",
       "Artículo 37. Fase de prueba."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-11",
+      "Artículo 11. Comisión Técnico-Asesora de Catalogación."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-7",
+      "Artículo 7. Facultades del director de la demostración "
     ]
   ],
   "juvenil": [
@@ -41029,6 +41053,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Servicios Sociales "
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "juristas": [
@@ -43109,6 +43139,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de inspección de las entidades y lo"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-33",
+      "Artículo 33. Autorización de los transformadores."
     ]
   ],
   "justificandose": [
@@ -46729,6 +46765,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-13",
       "Artículo 13. Limitaciones de acceso público a los datos"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos para el reconocimiento."
     ]
   ],
   "justificaciones": [
@@ -47373,6 +47415,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-30",
       "Artículo 30. Iniciación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-76",
+      "Artículo 76. Beneficiarios."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-25",
+      "Artículo 25. Modificación de la Ley 48/2003, de 26 de n"
     ]
   ],
   "justificase": [
@@ -50761,6 +50815,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-294",
       "Artículo 294. Deberes del porteador con respecto al equ"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "juzguen": [
@@ -50997,6 +51057,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-42",
       "Artículo 42. Programa de fundación."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-7",
+      "Artículo 7. El Pleno."
     ]
   ],
   "jurados": [
@@ -53981,6 +54047,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-8",
       "Artículo 8. Determinación de los componentes de la fact"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas extraordinarias para la dinamizaci"
     ]
   ],
   "jubile": [
@@ -54481,6 +54553,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-100",
       "Artículo 100. Honorarios Profesionales y servicio de co"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
     ]
   ],
   "juantegui": [
@@ -54579,6 +54657,14 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "jungholz": [
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ]
 };

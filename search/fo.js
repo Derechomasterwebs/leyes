@@ -445,6 +445,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-6",
       "Artículo 6. Ceremonial en buques de la Armada."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "fondeados": [
@@ -26013,6 +26019,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title15",
       "art-541",
       "Artículo 541. Informe anual sobre remuneraciones de los"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-14",
+      "Artículo 14. Guardias de seguridad."
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-5",
+      "Artículo 5. Registro central de títulos."
     ]
   ],
   "folletos": [
@@ -27555,6 +27573,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title15",
       "art-539",
       "Artículo 539. Instrumentos especiales de información."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title1",
+      "art-3",
+      "Artículo 3. Intercambio de información con las comunida"
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
     ]
   ],
   "fomentaran": [
@@ -33665,6 +33695,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-22",
+      "Artículo 22. Modificación del Texto Articulado de la Le"
     ]
   ],
   "for": [
@@ -39031,6 +39067,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title15",
       "art-535-bis",
       "Artículo 535 bis. Sociedad cotizada con propósito para "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-30",
+      "Artículo 30. Forma, contenido y fecha de celebración de"
     ]
   ],
   "formalizarse": [
@@ -43891,6 +43933,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-10",
+      "Artículo 10. El Pleno del Patronato."
     ]
   ],
   "formadas": [
@@ -45649,6 +45697,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title15",
       "art-535-bis",
       "Artículo 535 bis. Sociedad cotizada con propósito para "
+    ],
+    [
+      "BOE-A-2010-4172",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-2019-1997-de-",
+      "Artículo segundo. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title5",
+      "art-11",
+      "Artículo 11. Estándares aplicables."
     ]
   ],
   "formularan": [
@@ -46479,6 +46539,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title11",
       "art-383",
       "Artículo 383. Deber inicial de los liquidadores."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "formulan": [
@@ -47307,6 +47373,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-20",
+      "Artículo 20. Acuerdos de colaboración y cooperación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-28",
+      "Artículo 28. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-35",
+      "Artículo 35. Objeto, requisitos y cuantía de la ayuda."
     ]
   ],
   "foral": [
@@ -50261,6 +50351,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-12",
+      "Artículo 12. Funcionamiento."
     ]
   ],
   "forense": [
@@ -50773,6 +50869,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "foros": [
@@ -55021,6 +55123,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-7",
       "Artículo 7. Régimen fiscal."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-13",
+      "Artículo 13. Órgano Central del Servicio de Catalogació"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-14",
+      "Artículo 14. Secciones de Catalogación. Segundo Escalón"
     ]
   ],
   "formalizaran": [
@@ -57063,6 +57177,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title16",
       "art-396",
       "Artículo 396."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "folios": [
@@ -57429,6 +57555,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "formularios": [
@@ -60601,6 +60739,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "forzado": [
@@ -61025,6 +61169,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-15",
+      "Artículo 15. Informe de aptitud psicofísica."
     ]
   ],
   "formulase": [
@@ -62215,6 +62365,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones derivadas del Reglamento (CE) "
     ]
   ],
   "formasen": [
@@ -63831,6 +63987,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title4",
+      "art-10",
+      "Artículo 10. Acreditación de los centros de reconocimie"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación en el régimen de funcionamien"
     ]
   ],
   "fortalecimiento": [
@@ -66443,6 +66611,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-49",
       "Artículo 49. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "forraje": [
@@ -68477,6 +68651,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Administraciones competentes y órgano coleg"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title5",
+      "art-19",
+      "Artículo 19. Modificación del Real Decreto 178/2004, de"
     ]
   ],
   "focales": [
@@ -69863,6 +70043,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-31",
       "Artículo 31. Documentación."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-27",
+      "Artículo 27. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos relativos a las instalaciones d"
     ]
   ],
   "forros": [
@@ -70963,6 +71155,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "fosfato": [
@@ -71419,6 +71617,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales de instalaciones de lo"
     ]
   ],
   "formalizaciones": [
@@ -71485,6 +71689,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "fotometria": [
@@ -72131,6 +72341,38 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ]
+  ],
+  "forrajera": [
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-50",
+      "Artículo 50. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-91",
+      "Artículo 91. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-93",
+      "Artículo 93. Modulación de las ayudas."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ]
 };

@@ -237,6 +237,24 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-7",
       "Artículo 7. Indicaciones facultativas para la categoría"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-35",
+      "Artículo 35. Objeto, requisitos y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-48",
+      "Artículo 48. Objeto, requisitos y dotación."
     ]
   ],
   "azar": [
@@ -725,6 +743,18 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasas."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "azucares": [
@@ -1445,6 +1475,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title4",
       "art-193",
       "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "azucarado": [
@@ -2003,6 +2039,24 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title5",
       "art-55",
       "Artículo 55. Tasa por la realización del ensayo de valo"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-35",
+      "Artículo 35. Objeto, requisitos y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-48",
+      "Artículo 48. Objeto, requisitos y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-107",
+      "Artículo 107. Periodos de pago y anticipos."
     ]
   ],
   "azarbe": [
@@ -2165,6 +2219,26 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-3",
       "Art. 3. Clases de horchata de chufa."
+    ]
+  ],
+  "azucareras": [
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-35",
+      "Artículo 35. Objeto, requisitos y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-48",
+      "Artículo 48. Objeto, requisitos y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ]
 };

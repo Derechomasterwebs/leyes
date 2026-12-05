@@ -3821,6 +3821,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-21",
       "Artículo 21. Honores a autoridades extranjeras."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "goce": [
@@ -4339,6 +4345,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "gozara": [
@@ -5037,6 +5055,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title6",
+      "art-26",
+      "Artículo 26. Reducción de plazos y otros trámites en ca"
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-3",
+      "Artículo 3. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2009-20386",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación."
     ]
   ],
   "gozan": [
@@ -6525,6 +6561,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-94",
       "Artículo 94. Controles de entrada y salida."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "gob": [

@@ -4829,6 +4829,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-4",
       "Artículo 4. Perfil profesional del título de Graduado o"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-10",
+      "Artículo 10. Comisión de Catalogación de Defensa."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-13",
+      "Artículo 13. Órgano Central del Servicio de Catalogació"
     ]
   ],
   "ayudara": [
@@ -5015,6 +5027,14 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "ayudase": [
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-91",
+      "Artículo 91. Requisitos."
     ]
   ]
 };

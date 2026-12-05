@@ -169,6 +169,24 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title8",
       "art-49",
       "Artículo 49. Garantías financieras a través de sistemas"
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-76",
+      "Artículo 76. Beneficiarios."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-82",
+      "Artículo 82. Empresas de primera transformación de taba"
     ]
   ],
   "xvi": [
@@ -363,6 +381,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-101",
+      "Artículo 101. Comunicación de no siembra."
     ]
   ],
   "xviii": [
@@ -479,6 +503,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ]
 };

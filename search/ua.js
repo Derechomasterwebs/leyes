@@ -331,6 +331,36 @@ window.BOE_SEARCH_SHARDS["ua"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de los participantes."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-14",
+      "Artículo 14. Área de presentación y distancias de separ"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-18",
+      "Artículo 18. Coordinación del espacio aéreo."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicios y equipos obligatorios para la c"
     ]
   ],
   "uab": [

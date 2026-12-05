@@ -18629,6 +18629,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2010-4399",
+      "title1",
+      "art-3",
+      "Artículo 3. Condiciones para la realización del uso tut"
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-10",
+      "Artículo 10. El Comité Técnico Permanente."
     ]
   ],
   "anticipar": [
@@ -22101,6 +22113,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title11",
       "art-198",
       "Artículo 198. Sanciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-37",
+      "Artículo 37. Uso o tenencia de sustancias prohibidas."
     ]
   ],
   "anuncios": [
@@ -26371,6 +26389,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Definición de referentes temáticos para los"
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-11",
+      "Artículo 11. Comisión de Reclamaciones de Acreditación "
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-12",
+      "Artículo 12. La Comisión de Verificación y Acreditación"
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-13",
+      "Artículo 13. La Comisión de Reclamaciones de Verificaci"
     ]
   ],
   "and": [
@@ -48561,6 +48597,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Inaplicación del régimen económico."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-21",
+      "Artículo 21. Contraste y discrepancia de informes de ap"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "anejas": [
@@ -50381,6 +50429,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-33",
       "Artículo 33. Control de calidad."
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title4",
+      "art-10",
+      "Artículo 10. Tramitación de las quejas."
     ]
   ],
   "antieconomica": [
@@ -52429,6 +52483,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title4",
+      "art-8",
+      "Artículo 8. Activo del Fondo de Titulización."
     ]
   ],
   "anormales": [
@@ -53393,6 +53453,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title15",
       "art-539",
       "Artículo 539. Instrumentos especiales de información."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "antecedente": [
@@ -53659,6 +53725,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 42/1997, de 14 de no"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "anonimato": [
@@ -53931,6 +54009,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-19",
       "Artículo 19. Comisión de evaluación."
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "anualizado": [
@@ -55093,6 +55177,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-25",
       "Artículo 25. Seguimiento de lugares de almacenamiento d"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-5",
+      "Artículo 5. Continuidad en la aplicación del régimen de"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
     ]
   ],
   "anticipadas": [
@@ -55851,6 +55947,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipos de yogur y denominaciones."
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-5",
+      "Artículo 5. Delegados de Prevención."
     ]
   ],
   "anticonceptivos": [
@@ -59031,6 +59133,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-46",
       "Artículo 46. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2010-4851",
+      "title1",
+      "art-3",
+      "Artículo 3. Registro de empresas instaladoras de teleco"
     ]
   ],
   "antiguos": [
@@ -63051,6 +63159,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Comité de Evaluación. Funciones."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "anticipen": [
@@ -64953,6 +65073,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "anatomica": [
@@ -68437,6 +68563,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas de fiscalización."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 28/2005, de 26 de d"
     ]
   ],
   "antivertido": [
@@ -69017,6 +69149,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-18",
       "Artículo 18. Composición de la corriente de dióxido de "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos de los transformadores."
     ]
   ],
   "analiticas": [
@@ -69307,6 +69445,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-49",
       "Artículo 49. Análisis de las muestras."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title5",
+      "art-19",
+      "Artículo 19. Modificación del Real Decreto 178/2004, de"
     ]
   ],
   "anestesia": [
@@ -71619,6 +71763,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-23",
+      "Artículo 23. Libro Registro de informes."
     ]
   ],
   "anzuelos": [
@@ -73733,6 +73883,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicios y equipos obligatorios para la c"
     ]
   ],
   "anteponiendo": [
@@ -74401,6 +74557,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-7",
+      "Artículo 7. Cláusula anti-elusión."
     ]
   ],
   "andorranos": [
@@ -75457,6 +75619,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Excepciones."
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
     ]
   ],
   "anulatoria": [
@@ -76159,6 +76327,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-14",
       "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "anales": [
@@ -77433,6 +77607,22 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-40-quinquies",
       "Artículo 40 quinquies. Excepciones."
+    ]
+  ],
+  "antipedrisco": [
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-6",
+      "Artículo 6. Indemnización de daños en producciones agrí"
+    ]
+  ],
+  "andrologia": [
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ]
 };

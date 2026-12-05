@@ -3123,6 +3123,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7",
       "Artículo 7. Funciones del Secretariado Permanente del O"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "legales": [
@@ -11361,6 +11367,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-61",
+      "Artículo 61. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-65",
+      "Artículo 65. Beneficiarios y cálculo del montante de ay"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-69",
+      "Artículo 69. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-72",
+      "Artículo 72. Requisitos"
     ]
   ],
   "legible": [
@@ -13437,6 +13473,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-203",
       "Artículo 203. Acta notarial."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "lenguaje": [
@@ -15521,6 +15563,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title15",
       "art-520-bis",
       "Artículo 520 bis. Transmisión de información de la soci"
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-5",
+      "Artículo 5. Poder de representación en aduanas."
     ]
   ],
   "lesiona": [
@@ -20391,6 +20439,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title15",
       "art-524",
       "Artículo 524. Delegación de la representación y ejercic"
+    ],
+    [
+      "BOE-A-2010-2739",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-1979-de-3",
+      "Artículo primero. Modificación de la Ley Orgánica 2/197"
     ]
   ],
   "legitima": [
@@ -23297,6 +23351,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Tratamiento de la información e inteligenci"
+    ],
+    [
+      "BOE-A-2010-2739",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo segundo. Modificación de la Ley Orgánica 6/198"
     ]
   ],
   "legislador": [
@@ -28833,6 +28893,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 23/1992, de 30 de j"
     ]
   ],
   "leve": [
@@ -32113,6 +32185,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-65",
+      "Artículo 65. Beneficiarios y cálculo del montante de ay"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-69",
+      "Artículo 69. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-71",
+      "Artículo 71. Beneficiarios."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-103",
+      "Artículo 103. Compatibilidad de los regímenes de ayuda "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "leche": [
@@ -34623,6 +34725,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-3034",
+      "title1",
+      "art-2",
+      "Artículo 2. Adelanto de la solicitud."
     ]
   ],
   "lesa": [
@@ -38081,6 +38189,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Asimilación a trabajadores por cuenta ajena"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-2",
+      "Artículo 2. Currículo mixto."
     ]
   ],
   "lesionan": [
@@ -41591,6 +41711,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title5",
+      "art-12",
+      "Artículo 12. Recursos económicos."
     ]
   ],
   "legitiman": [
@@ -42761,6 +42887,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "lenosas": [
@@ -42817,6 +42949,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Indemnización de daños en producciones e in"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-6",
+      "Artículo 6. Indemnización de daños en producciones agrí"
     ]
   ],
   "legibles": [
@@ -43647,6 +43785,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-80",
       "Artículo 80. Patente de Navegación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-15",
+      "Artículo 15. Utilización de los derechos de ayuda."
     ]
   ],
   "lejano": [
@@ -44337,6 +44481,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-32",
       "Artículo 32. Legajos."
+    ],
+    [
+      "BOE-A-2010-593",
+      "title3",
+      "art-8",
+      "Artículo 8. Ordenación, custodia y conservación de los "
     ]
   ],
   "lechera": [
@@ -45583,6 +45733,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-29",
       "Artículo 29. Indemnización de la iniciativa y promoción"
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-4",
+      "Artículo 4. Presidencia."
     ]
   ],
   "legitimando": [
@@ -46605,6 +46761,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y presupuesto."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-39",
+      "Artículo 39. Prima por vaca nodriza."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-56",
+      "Artículo 56. Objeto y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-57",
+      "Artículo 57. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-91",
+      "Artículo 91. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-96",
+      "Artículo 96. Condiciones de concesión."
     ]
   ],
   "lecheras": [
@@ -46631,6 +46817,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-96",
       "Artículo 96. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-39",
+      "Artículo 39. Prima por vaca nodriza."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-90",
+      "Artículo 90. Objeto y dotación."
     ]
   ],
   "leucosis": [
@@ -47071,6 +47269,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-49",
       "Artículo 49. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-16",
+      "Artículo 16. Objeto y requisitos."
     ]
   ],
   "lentillas": [
@@ -47683,6 +47887,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-72",
+      "Artículo 72. Requisitos"
     ]
   ],
   "lentas": [

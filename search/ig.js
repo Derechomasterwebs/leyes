@@ -5889,6 +5889,36 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-19",
       "Artículo 19. Resolución."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-69",
+      "Artículo 69. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-70",
+      "Artículo 70. Pago por explotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-73",
+      "Artículo 73. Importe de la ayuda base por hectárea."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-74",
+      "Artículo 74. Complemento para DOP e IGP"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "igualase": [
@@ -6485,6 +6515,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-8",
       "Artículo 8. Compensación por supresión del IGTE de Cana"
+    ]
+  ],
+  "igualarse": [
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-66",
+      "Artículo 66. Priorización de la ayuda por explotación p"
+    ]
+  ],
+  "igualarian": [
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-73",
+      "Artículo 73. Importe de la ayuda base por hectárea."
+    ]
+  ],
+  "igualandose": [
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-74",
+      "Artículo 74. Complemento para DOP e IGP"
     ]
   ]
 };

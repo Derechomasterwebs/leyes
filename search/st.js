@@ -849,6 +849,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title7",
       "art-98",
       "Artículo 98. Infracciones."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "streaming": [
@@ -1035,6 +1041,18 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title4",
       "art-6",
       "Artículo 6. Comunicación de modificaciones por las Admi"
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación del Documento Único Electrónico"
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunicación de modificaciones por las Admi"
     ]
   ],
   "stanag": [
@@ -1043,6 +1061,18 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title9",
       "art-36",
       "Artículo 36. Refrendo del certificado de conformidad."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title2",
+      "art-2",
+      "Artículo 2. Sistema de catalogación adoptado."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title5",
+      "art-21",
+      "Artículo 21. Cláusula contractual de catalogación."
     ]
   ],
   "streptococcus": [
@@ -1090,6 +1120,14 @@ window.BOE_SEARCH_SHARDS["st"] = {
   "stimulated": [
     [
       "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "streaper": [
+    [
+      "BOE-A-2010-2742",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

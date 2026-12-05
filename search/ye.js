@@ -230,5 +230,13 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
+  ],
+  "yemas": [
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
+    ]
   ]
 };

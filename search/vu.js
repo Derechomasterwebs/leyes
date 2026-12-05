@@ -907,6 +907,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitación de exposición."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title5",
+      "art-14",
+      "Artículo 14. Suspensión y cese de las actividades del c"
     ]
   ],
   "vulnera": [
@@ -3515,6 +3527,108 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-5-bis",
       "Artículo 5 bis. Excepciones a la provisión obligatoria "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo cuarto. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title2",
+      "art-4",
+      "Artículo 4. Horas de presentación al servicio."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-5",
+      "Artículo 5. Director de la demostración aérea."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-6",
+      "Artículo 6. Responsabilidad y funciones del director de"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-7",
+      "Artículo 7. Facultades del director de la demostración "
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-12",
+      "Artículo 12. Sustituciones de los participantes y de la"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-14",
+      "Artículo 14. Área de presentación y distancias de separ"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-18",
+      "Artículo 18. Coordinación del espacio aéreo."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-20",
+      "Artículo 20. Servicios de emergencia aeronáuticos."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicios y equipos obligatorios para la c"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-22",
+      "Artículo 22. Actividades prohibidas."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-25",
+      "Artículo 25. Naturaleza y efectos de la declaración de "
+    ],
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-29",
+      "Artículo 29. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-31",
+      "Artículo 31. Resolución."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title4",
+      "art-34",
+      "Artículo 34. Características del seguro para la demostr"
     ]
   ],
   "vuelo": [
@@ -4967,6 +5081,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-119",
       "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "vulnerabilidad": [

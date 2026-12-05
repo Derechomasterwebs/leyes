@@ -243,6 +243,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "avales": [
@@ -5341,6 +5347,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Ordenación Profesiona"
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title3",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 54/1997, de 27 de n"
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "avalista": [
@@ -7275,6 +7299,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title2",
+      "art-4",
+      "Artículo 4. Horas de presentación al servicio."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title4",
+      "art-33",
+      "Artículo 33. Cobertura del seguro para la demostración "
     ]
   ],
   "avion": [
@@ -7499,6 +7553,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-193",
       "Artículo 193. Vehículos."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "aviacion": [
@@ -9637,6 +9703,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "avenidas": [
@@ -11079,6 +11151,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-23",
       "Artículo 23. Reuniones y manifestaciones."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-20",
+      "Artículo 20. Servicios de emergencia aeronáuticos."
     ]
   ],
   "avenencia": [
@@ -11709,6 +11787,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-26",
+      "Artículo 26. Modificación de la Ley 24/1998, de 13 de j"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "avalistas": [
@@ -12517,6 +12607,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title9",
       "art-136",
       "Artículo 136. Acción de responsabilidad."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-6",
+      "Artículo 6. Responsabilidad y funciones del director de"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "avisado": [
@@ -13361,6 +13463,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-175",
       "Artículo 175. Paradas."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "avanzaran": [
@@ -14301,6 +14409,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-6",
       "Artículo 6. Formación y orientación del personal a carg"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "avocarlas": [
@@ -15603,6 +15717,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Lista positiva de materias básicas."
+    ],
+    [
+      "BOE-A-2010-4399",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "avd": [
@@ -15699,6 +15819,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-20",
+      "Artículo 20. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-21",
+      "Artículo 21. Cuantía de las ayudas y financiación."
     ]
   ],
   "avicolas": [
@@ -16267,6 +16399,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-13",
       "Artículo 13. Registro de Mejores Técnicas Disponibles ("
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "avecindado": [
@@ -16491,6 +16629,22 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-5",
       "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ]
+  ],
+  "avalaron": [
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-17",
+      "Artículo 17. Reconocimiento de empresas catalogadoras."
+    ]
+  ],
+  "avicultor": [
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ]
 };

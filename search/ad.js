@@ -3271,6 +3271,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentación exigible."
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-4",
+      "Artículo 4. Condición de representante aduanero."
     ]
   ],
   "administrativo": [
@@ -37407,6 +37413,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-decimotercero-modificacion-del-real-decreto-919-200",
       "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2010-5096",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "adoptaran": [
@@ -41467,6 +41479,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-8",
+      "Artículo 8. Expedición del Suplemento Europeo al Título"
     ]
   ],
   "adultos": [
@@ -41685,6 +41709,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-3",
       "Artículo 3. Formatos y datos comunes de las recetas méd"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-41",
+      "Artículo 41. Tipos de primas, cuantía y límites."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-42",
+      "Artículo 42. Condiciones de concesión."
     ]
   ],
   "admisible": [
@@ -43389,6 +43425,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-decimotercero-modificacion-del-real-decreto-919-200",
       "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales de instalaciones de lo"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-80",
+      "Artículo 80. Entregas de tabaco."
     ]
   ],
   "advertidos": [
@@ -50941,6 +50989,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-3",
       "Artículo 3. Disposiciones generales sobre las empresas "
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title4",
+      "art-10",
+      "Artículo 10. Acreditación de los centros de reconocimie"
     ]
   ],
   "adecua": [
@@ -57111,6 +57171,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-17",
       "Artículo 17. Manual de la dependencia AFIS."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title2",
+      "art-2",
+      "Artículo 2. Sistema de catalogación adoptado."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title10",
+      "art-21",
+      "Artículo 21. Condiciones para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "adverso": [
@@ -60053,6 +60131,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-238",
       "Artículo 238. Retención o depósito en el fletamento por"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas extraordinarias para la dinamizaci"
+    ],
+    [
+      "BOE-A-2010-5294",
+      "title1",
+      "art-3",
+      "Artículo 3. Subvención extraordinaria para el fomento d"
     ]
   ],
   "advertencias": [
@@ -60787,6 +60877,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-5",
       "Artículo 5. Características de la receta médica oficial"
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title5",
+      "art-19",
+      "Artículo 19. De las deliberaciones."
     ]
   ],
   "adversos": [
@@ -62749,6 +62851,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-29",
       "Artículo 29. Declaración UE de conformidad."
+    ],
+    [
+      "BOE-A-2010-3098",
+      "title1",
+      "art-1",
+      "Artículo 1. Régimen jurídico de los consumidores con de"
     ]
   ],
   "adjudicara": [
@@ -63147,6 +63255,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-17",
       "Artículo 17. Derecho preferente a localidad o ámbito te"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Reglamento para la ejecuci"
     ]
   ],
   "adjudicacion": [
@@ -64561,6 +64675,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-15",
       "Artículo 15. Coordinación con otros planes."
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-4",
+      "Artículo 4. Participación y representación."
     ]
   ],
   "adaptando": [
@@ -67061,6 +67181,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-3",
       "Artículo 3. Disposiciones generales sobre las empresas "
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title4",
+      "art-16",
+      "Artículo 16. Aplicación del tipo superreducido del Impu"
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-12",
+      "Artículo 12. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y funciones."
     ]
   ],
   "admitidas": [
@@ -70975,6 +71119,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación del Comité Estatal de Coordinación"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title7",
+      "art-16",
+      "Artículo 16. Creación y adscripción de la Comisión Inte"
     ]
   ],
   "adscribira": [
@@ -71097,6 +71247,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-1",
       "Artículo 1. Consejo de Personal de las Fuerzas Armadas."
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title2",
+      "art-6",
+      "Artículo 6. Unidad operativa."
     ]
   ],
   "aduaneras": [
@@ -71543,6 +71699,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-150",
       "Artículo 150. Autorización de exportación."
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-1",
+      "Artículo 1. Personas capacitadas."
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-2",
+      "Artículo 2. Presentación de declaraciones en nombre pro"
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-3",
+      "Artículo 3. Representación aduanera."
+    ],
+    [
+      "BOE-A-2010-5944",
+      "title1",
+      "art-4",
+      "Artículo 4. Condición de representante aduanero."
     ]
   ],
   "adicionados": [
@@ -76181,6 +76361,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos previos y solicitud."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-23",
+      "Artículo 23. Habilitación legal del gestor de cargas."
     ]
   ],
   "adapten": [
@@ -76597,6 +76783,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas para agilizar y simplificar la cons"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-25",
+      "Artículo 25. Superficies admisibles, variedades, prácti"
     ]
   ],
   "adopta": [
@@ -79557,6 +79749,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-92",
       "Artículo 92. Impago de cuotas."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "adjudicatarios": [
@@ -80737,6 +80935,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-7",
       "Artículo 7. Solicitud y nacimiento del derecho a la pro"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Texto Refundido de la Ley "
     ]
   ],
   "adaptara": [
@@ -81441,6 +81645,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2010-593",
+      "title4",
+      "art-15",
+      "Artículo 15. Transferencia de documentos judiciales mil"
     ]
   ],
   "adhieran": [
@@ -84175,6 +84391,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Ayudas excepcionales por daños materiales."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas excepcionales en materia de vivienda"
     ]
   ],
   "adheridas": [
@@ -86101,6 +86323,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentación exigible."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title3",
+      "art-14",
+      "Artículo 14. Solicitudes de ayudas."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-23",
+      "Artículo 23. Beneficiarios."
     ]
   ],
   "advertencia": [
@@ -87955,6 +88195,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title12",
       "art-419",
       "Artículo 419. Constitución del sindicato."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "adversas": [
@@ -88877,6 +89123,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-98",
+      "Artículo 98. Contenido de la solicitud única."
+    ],
+    [
+      "BOE-A-2009-20386",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación y titularidad del Centro."
     ]
   ],
   "adaptan": [
@@ -91859,6 +92117,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios éticos profesionales."
+    ],
+    [
+      "BOE-A-2010-3098",
+      "title1",
+      "art-2",
+      "Artículo 2. Derechos y obligaciones de los suministrado"
     ]
   ],
   "adjudique": [
@@ -94155,6 +94419,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title11",
       "art-398",
       "Artículo 398. Activo sobrevenido."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title4",
+      "art-16",
+      "Artículo 16. Aplicación del tipo superreducido del Impu"
     ]
   ],
   "adopto": [
@@ -96971,6 +97241,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimientos de autorización o de modific"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-10",
+      "Artículo 10. Hectáreas admisibles."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-99",
+      "Artículo 99. Lugar y plazo de presentación de la solici"
     ]
   ],
   "adjudicarlos": [
@@ -97581,6 +97863,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-83",
       "Artículo 83. Efectos de la mora."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-7",
+      "Artículo 7. Simplificación de los requisitos para recup"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-8",
+      "Artículo 8. Simplificación de los requisitos para recup"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del Texto Refundido de la"
     ]
   ],
   "adhesiones": [
@@ -99053,6 +99353,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-325",
       "Artículo 325. Contrato de practicaje."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-91",
+      "Artículo 91. Requisitos."
     ]
   ],
   "adaptadores": [
@@ -99567,6 +99873,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-18",
+      "Artículo 18. Informe con resultado de apto con condicio"
     ]
   ],
   "adorno": [
@@ -100535,6 +100847,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Declaración responsable de las entidades y "
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos mínimos relativos a las instalac"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos de los centros de enseñanzas ar"
     ]
   ],
   "adaptada": [
@@ -103309,6 +103633,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Autorización de conjuntos funcionales."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-18",
+      "Artículo 18. Modificación del Reglamento para el desarr"
+    ],
+    [
+      "BOE-A-2010-4172",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo tercero. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-82",
+      "Artículo 82. Empresas de primera transformación de taba"
     ]
   ],
   "adjuntado": [
@@ -104427,6 +104769,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-15",
       "Artículo 15. Reuniones de la Junta Interterritorial del"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-14",
+      "Artículo 14. Consideraciones sobre la justificación de "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-100",
+      "Artículo 100. Modificación de las solicitudes."
     ]
   ],
   "advertidas": [
@@ -105015,6 +105369,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "adiciones": [
@@ -107459,6 +107819,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-19",
       "Artículo 19. Resolución."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "adoptasen": [
@@ -107607,6 +107973,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-23",
       "Artículo 23. Delimitación de las obligaciones de servic"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title5",
+      "art-11",
+      "Artículo 11. Estándares aplicables."
     ]
   ],
   "adiestramiento": [
@@ -108059,6 +108431,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title2",
+      "art-8",
+      "Artículo 8. Formación."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title3",
+      "art-13",
+      "Artículo 13. Jefe de seguridad de la unidad."
     ]
   ],
   "aduciendo": [
@@ -108747,6 +109131,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "admitan": [
@@ -109243,6 +109633,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title15",
       "art-529-bis",
       "Artículo 529 bis. Carácter necesario del consejo de adm"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
     ]
   ],
   "adhiera": [
@@ -110227,6 +110623,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-31",
       "Artículo 31. Modificación de la Ley 44/2002, de 22 de n"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-21",
+      "Artículo 21. Cobertura financiera de eventuales desfase"
     ]
   ],
   "aditivos": [
@@ -112065,6 +112467,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-9",
+      "Artículo 9. Contenido del Suplemento Europeo al Título."
     ]
   ],
   "aducirse": [
@@ -112447,6 +112855,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-25",
       "Artículo 25. Determinación de las zonas de escalafón."
+    ],
+    [
+      "BOE-A-2010-3034",
+      "title1",
+      "art-2",
+      "Artículo 2. Adelanto de la solicitud."
+    ],
+    [
+      "BOE-A-2010-3034",
+      "title1",
+      "art-5",
+      "Artículo 5. Disposiciones complementarias."
     ]
   ],
   "adjudicare": [
@@ -112709,6 +113129,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Declaración responsable de las entidades y "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-79",
+      "Artículo 79. Contrato de cultivo."
     ]
   ],
   "aditivo": [
@@ -116903,6 +117329,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-47",
       "Artículo 47. Cooperación con las autoridades sanitarias"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title6",
+      "art-26",
+      "Artículo 26. Reducción de plazos y otros trámites en ca"
     ]
   ],
   "adeudara": [
@@ -118071,6 +118503,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 13/1985, de 25 de ma"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen jurídico de los sistemas instituci"
     ]
   ],
   "adrian": [
@@ -120391,6 +120829,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-11",
       "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "advertirlo": [
@@ -120581,6 +121025,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-53",
       "Artículo 53. Ejecución de la resolución de puesta en li"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "adelantarlo": [
@@ -121781,6 +122231,20 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-124",
       "Artículo 124. Transmisiones mortis causa."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-19",
+      "Artículo 19. Informe de no apto."
+    ]
+  ],
+  "adelantara": [
+    [
+      "BOE-A-2010-3034",
+      "title1",
+      "art-2",
+      "Artículo 2. Adelanto de la solicitud."
     ]
   ]
 };

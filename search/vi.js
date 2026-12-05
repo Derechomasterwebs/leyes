@@ -7969,6 +7969,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-9",
       "Artículo 9. Mapas de riesgo de inundación."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-5",
+      "Artículo 5. Subvenciones por daños en infraestructuras "
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-12",
+      "Artículo 12. Cooperación con las Administraciones Local"
     ]
   ],
   "vigilar": [
@@ -14883,6 +14895,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-14",
       "Artículo 14. Condiciones de acceso a los servicios de i"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title10",
+      "art-21",
+      "Artículo 21. Condiciones para la recuperación y conserv"
     ]
   ],
   "violencia": [
@@ -24335,6 +24353,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-12",
       "Artículo 12. Condiciones y requisitos del patrocinio pa"
+    ],
+    [
+      "BOE-A-2010-4172",
+      "title1",
+      "articulo-cuarto-modificacion-real-decreto-661-2007-de-25-de-",
+      "Artículo cuarto. Modificación Real Decreto 661/2007, de"
     ]
   ],
   "virtuales": [
@@ -27189,6 +27213,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-188",
       "Artículo 188. Competencias en transporte fluvial y emba"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title2",
+      "art-11",
+      "Artículo 11. Imaginaria."
     ]
   ],
   "vinculos": [
@@ -33399,6 +33435,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title6",
+      "art-26",
+      "Artículo 26. Reducción de plazos y otros trámites en ca"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-42",
+      "Artículo 42. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "violacion": [
@@ -34277,6 +34325,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 11/1986, de 20 de m"
     ]
   ],
   "viii": [
@@ -37311,6 +37365,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Libre prestación de servicios de profesiona"
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones del Presidente del Patronato."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-4",
+      "Artículo 4. Presidencia."
     ]
   ],
   "vinculo": [
@@ -39765,6 +39837,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones de las Vicepresidencias del Obser"
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-3",
+      "Artículo 3. De los órganos del Consejo de Universidades"
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-5",
+      "Artículo 5. Vicepresidencias."
     ]
   ],
   "vigilara": [
@@ -42623,6 +42707,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
     ]
   ],
   "vial": [
@@ -44537,6 +44627,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-16",
       "Artículo 16. Honores a autoridades del Estado."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-4",
+      "Artículo 4. Presidencia."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-5",
+      "Artículo 5. Vicepresidencias."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-9",
+      "Artículo 9. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title5",
+      "art-20",
+      "Artículo 20. De las votaciones y adopción de acuerdos."
     ]
   ],
   "vinculan": [
@@ -45881,6 +45995,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-2",
       "Artículo 2. Definición y clasificación de reservistas."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-27",
+      "Artículo 27. Modificación de la Ley 32/2003, de 3 de no"
     ]
   ],
   "vicepresidencia": [
@@ -48925,6 +49045,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo cuarto. Modificación del Texto Refundido de la"
     ]
   ],
   "vital": [
@@ -51469,6 +51595,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Visado de trabajos con proyectos parciales."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
     ]
   ],
   "viniese": [
@@ -55007,6 +55139,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-14",
       "Artículo 14. Características generales de las emisiones"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title4",
+      "art-8",
+      "Artículo 8. Activo del Fondo de Titulización."
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y líneas de ayuda."
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title1",
+      "art-3",
+      "Artículo 3. Plan de acción."
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title2",
+      "art-7",
+      "Artículo 7. Objeto."
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title2",
+      "art-10",
+      "Artículo 10. Objeto."
+    ],
+    [
+      "BOE-A-2010-4398",
+      "title2",
+      "art-11",
+      "Artículo 11. Actuaciones subvencionables."
     ]
   ],
   "viaductos": [
@@ -56351,6 +56531,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "viajero": [
@@ -58989,6 +59175,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Título de Graduado o Graduada Artes Plástic"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-33",
+      "Artículo 33. Requisitos relativos a las instalaciones d"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-34",
+      "Artículo 34. Relación numérica profesor-alumnado."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "videomagneticos": [
@@ -59311,6 +59527,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-182-bis",
       "Artículo 182 bis. Junta exclusivamente telemática."
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
     ]
   ],
   "videocasetes": [
@@ -62175,6 +62397,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2010-2739",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-1979-de-3",
+      "Artículo primero. Modificación de la Ley Orgánica 2/197"
+    ],
+    [
+      "BOE-A-2010-2739",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo segundo. Modificación de la Ley Orgánica 6/198"
     ]
   ],
   "violentando": [
@@ -62935,6 +63169,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-31",
       "Artículo 31. Saludos a la voz y al cañón."
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title4",
+      "art-8",
+      "Artículo 8. Activo del Fondo de Titulización."
     ]
   ],
   "vinieren": [
@@ -65615,6 +65855,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-19",
       "Artículo 19. Marcado CE."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "viario": [
@@ -69207,6 +69453,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-165",
       "Artículo 165. Transferencias sin autorización."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title5",
+      "art-22",
+      "Artículo 22. De las actas."
     ]
   ],
   "viernes": [
@@ -69323,6 +69575,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-24",
       "Artículo 24. Condiciones de distribución y entrega de l"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas extraordinarias para la dinamizaci"
     ]
   ],
   "viere": [
@@ -70973,6 +71231,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Materias primas."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-54",
+      "Artículo 54. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-96",
+      "Artículo 96. Condiciones de concesión."
     ]
   ],
   "vitalizantes": [
@@ -71777,6 +72047,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title5",
+      "art-19",
+      "Artículo 19. Modificación del Real Decreto 178/2004, de"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 30/2006, de 26 de j"
     ]
   ],
   "vid": [
@@ -71929,6 +72211,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-17",
       "Artículo 17. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "visitados": [
@@ -72259,6 +72547,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-11",
+      "Artículo 11. Utilización agraria de las tierras."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "visitan": [
@@ -72925,6 +73225,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-12",
       "Artículo 12. La visita médica."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-54",
+      "Artículo 54. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-96",
+      "Artículo 96. Condiciones de concesión."
     ]
   ],
   "vinculando": [
@@ -73333,6 +73645,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Declaración de cosecha."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-5",
+      "Artículo 5. Condicionalidad."
     ]
   ],
   "vitivinicola": [
@@ -73665,6 +73983,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-15",
+      "Artículo 15. Utilización de los derechos de ayuda."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-105",
+      "Artículo 105. Superficies y animales con derecho a pago"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-108",
+      "Artículo 108. Devolución de los pagos indebidamente per"
     ]
   ],
   "vinedos": [
@@ -75917,6 +76253,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos mínimos relativos a las instalac"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-17",
+      "Artículo 17. Mínimos meteorológicos."
     ]
   ],
   "viticultoras": [
@@ -77435,6 +77783,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-27",
       "Artículo 27. Actas de la sesiones."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
     ]
   ],
   "visitado": [
@@ -79813,6 +80167,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-168",
       "Artículo 168. Inspección."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-22",
+      "Artículo 22. Tropa y marinería de guardia."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-28",
+      "Artículo 28. Vigilantes."
     ]
   ],
   "virtudes": [
@@ -79869,6 +80235,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-12",
       "Artículo 12. Condiciones y requisitos del patrocinio pa"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
     ]
   ],
   "vistiendo": [
@@ -80523,6 +80895,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-14",
       "Artículo 14. Comisión para la Recuperación, Transformac"
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-4",
+      "Artículo 4. Presidencia."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-5",
+      "Artículo 5. Vicepresidencias."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-9",
+      "Artículo 9. La Comisión Permanente."
     ]
   ],
   "virtualidad": [
@@ -80779,6 +81169,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-95",
       "Artículo 95. Polvorines auxiliares de distribución."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-28",
+      "Artículo 28. Vigilantes."
     ]
   ],
   "visiten": [
@@ -80919,6 +81315,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "articulo-setenta-y-tres",
       "Artículo setenta y tres."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title3",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "vicedecanos": [
@@ -82275,6 +82677,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-33",
+      "Artículo 33. Requisitos relativos a las instalaciones d"
     ]
   ],
   "vicealmirantes": [
@@ -82291,6 +82699,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-24",
       "Artículo 24. Honores a los jefes de representación dipl"
+    ]
+  ],
+  "visiofono": [
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
+    ]
+  ],
+  "visualizables": [
+    [
+      "BOE-A-2010-1331",
+      "title5",
+      "art-11",
+      "Artículo 11. Estándares aplicables."
+    ]
+  ],
+  "vicerrectora": [
+    [
+      "BOE-A-2009-19439",
+      "title3",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ]
 };

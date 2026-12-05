@@ -4751,6 +4751,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-9",
       "Artículo 9. Cálculo de la renta de la explotación."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title3",
+      "art-13",
+      "Artículo 13. Habilitación para la reinversión en activo"
     ]
   ],
   "ciudadano": [
@@ -22283,6 +22289,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-260",
       "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-19",
+      "Artículo 19. Empresas de servicios energéticos."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-27",
+      "Artículo 27. Patrullas."
     ]
   ],
   "citara": [
@@ -23583,6 +23601,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-2",
+      "Artículo 2. Actividad comercial en régimen de franquici"
     ]
   ],
   "circunscrita": [
@@ -27661,6 +27685,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
     ]
   ],
   "cigarritos": [
@@ -32527,6 +32557,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "citacion": [
@@ -34093,6 +34135,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-13",
       "Artículo 13. Evaluación de los periodos de ejercicio pr"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-4",
+      "Artículo 4. Participación y representación."
     ]
   ],
   "cinematograficas": [
@@ -34871,6 +34949,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-14",
       "Artículo 14. Reordenación de la actividad de Loterías y"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-35-2006-de-28-de-novie",
+      "Artículo sexto. Modificación de la Ley 35/2006, de 28 d"
     ]
   ],
   "circuitos": [
@@ -38093,6 +38177,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-5",
       "Artículo 5. Autopromociones de productos."
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-2",
+      "Artículo 2. Actividad comercial en régimen de franquici"
     ]
   ],
   "circos": [
@@ -38601,6 +38691,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-11",
+      "Artículo 11. Líneas preferenciales de crédito."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-22",
+      "Artículo 22. Modificación del Texto Articulado de la Le"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "cinegeticas": [
@@ -39207,6 +39315,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-39",
       "Artículo 39. Procedimiento de autorización y requisitos"
+    ],
+    [
+      "BOE-A-2010-4172",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1955-2000-de-",
+      "Artículo tercero. Modificación del Real Decreto 1955/20"
     ]
   ],
   "cios": [
@@ -40445,6 +40559,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-31",
       "Artículo 31. Línea extraordinaria de cobertura asegurad"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-9",
+      "Artículo 9. Habilitación a CESCE para que pueda instrum"
     ]
   ],
   "citarlos": [
@@ -42495,6 +42615,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones del servicio de dirección en la "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-22",
+      "Artículo 22. Modificación del Texto Articulado de la Le"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "circenses": [
@@ -43803,6 +43941,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-19",
       "Artículo 19. Normas de circulación."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "cigarrillo": [
@@ -44229,6 +44373,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-15",
       "Artículo 15. Acreditación del reconocimiento y efectos."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-45",
+      "Artículo 45. Modificación de la Ley 44/2003, de 21 de n"
     ]
   ],
   "cite": [
@@ -47347,6 +47497,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Carácter singular de las ayudas."
+    ],
+    [
+      "BOE-A-2010-5294",
+      "title1",
+      "art-1",
+      "Artículo 1. Cómputo de pérdidas en los supuestos de red"
     ]
   ],
   "ciem": [
@@ -47605,6 +47761,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "circunstanciales": [
@@ -48399,6 +48561,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-5",
       "Artículo 5. Integración de ventanillas únicas presencia"
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación del Documento Único Electrónico"
     ]
   ],
   "circulaciones": [
@@ -49549,6 +49717,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "ciclologistica": [
@@ -50111,6 +50285,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-4",
       "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "cianogeno": [
@@ -50445,6 +50625,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones relativas a los productos y a "
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "ciruelas": [
@@ -50701,6 +50887,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "cinemometros": [
@@ -51387,6 +51579,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
       "Artículo decimotercero. Tasa por la prestación de Servi"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "ciales": [
@@ -52293,6 +52491,22 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-46",
       "Artículo 46. Interlocución durante el periodo de consul"
+    ]
+  ],
+  "circadiano": [
+    [
+      "BOE-A-2010-1275",
+      "title2",
+      "art-5",
+      "Artículo 5. Extensión de los períodos de actividad de v"
+    ]
+  ],
+  "cicloturistas": [
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ]
 };

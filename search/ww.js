@@ -751,6 +751,12 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos previos y solicitud."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title4",
+      "art-10",
+      "Artículo 10. Acreditación de los centros de reconocimie"
     ]
   ],
   "wwwx": [

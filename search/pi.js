@@ -1527,6 +1527,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title5",
+      "art-21",
+      "Artículo 21. Cláusula contractual de catalogación."
     ]
   ],
   "piensos": [
@@ -2605,6 +2611,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado de piensos destinados a animales"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-54",
+      "Artículo 54. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-96",
+      "Artículo 96. Condiciones de concesión."
     ]
   ],
   "pierda": [
@@ -4297,6 +4315,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-39",
       "Artículo 39. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "pinacotecas": [
@@ -4403,6 +4433,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Título de Graduado o Graduada en Conservaci"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "pinturas": [
@@ -4931,6 +4973,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-29",
       "Artículo 29. Programa de instrucción."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-5",
+      "Artículo 5. Director de la demostración aérea."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de los participantes."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-12",
+      "Artículo 12. Sustituciones de los participantes y de la"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-16",
+      "Artículo 16. Sobrevuelo de los espectadores."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-30",
+      "Artículo 30. Informes preceptivos y verificación."
     ]
   ],
   "piedras": [
@@ -5101,6 +5173,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "pinos": [
@@ -6025,6 +6103,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "piedra": [
@@ -6099,6 +6183,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "piezometros": [
@@ -6471,6 +6561,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-1",
+      "Artículo 1. Nueva deducción en el Impuesto sobre la Ren"
     ]
   ],
   "pivat": [
@@ -7675,6 +7771,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-31",
+      "Artículo 31. Requisitos de instalaciones de los centros"
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title5",
+      "art-35",
+      "Artículo 35. Responsabilidad de los participantes de la"
     ]
   ],
   "pie": [
@@ -8495,6 +8609,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-44",
       "Artículo 44. Financiación en materia de RAEE profesiona"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-16",
+      "Artículo 16. Modificación del Real Decreto 106/2008, de"
     ]
   ],
   "pidan": [
@@ -9737,6 +9857,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-13",
+      "Artículo 13. Zonas y límites para la demostración."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-14",
+      "Artículo 14. Área de presentación y distancias de separ"
     ]
   ],
   "pipa": [
@@ -10657,6 +10789,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-23",
       "Artículo 23. Alimentos para animales de compañía y otro"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "pintado": [
@@ -13589,6 +13727,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
       "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title2",
+      "art-9",
+      "Artículo 9. Extensión de los períodos de actividad de v"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-29",
+      "Artículo 29. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title4",
+      "art-33",
+      "Artículo 33. Cobertura del seguro para la demostración "
     ]
   ],
   "piezometrica": [
@@ -15097,6 +15253,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos mínimos relativos a las instalac"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos de los centros de enseñanzas ar"
     ]
   ],
   "pigmeo": [
@@ -15609,6 +15777,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-20",
+      "Artículo 20. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-21",
+      "Artículo 21. Cuantía de las ayudas y financiación."
     ]
   ],
   "pimenton": [
@@ -16395,6 +16575,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-31",
       "Artículo 31. Saludos a la voz y al cañón."
+    ]
+  ],
+  "pilotarla": [
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-12",
+      "Artículo 12. Sustituciones de los participantes y de la"
     ]
   ]
 };

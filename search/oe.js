@@ -111,6 +111,12 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title2",
+      "art-6",
+      "Artículo 6. Descanso adicional por efecto de las difere"
     ]
   ],
   "oepm": [

@@ -36,5 +36,13 @@ window.BOE_SEARCH_SHARDS["ax"] = {
       "art-10",
       "Artículo 10. Comisión Permanente."
     ]
+  ],
+  "axilares": [
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
+    ]
   ]
 };

@@ -1425,6 +1425,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title2",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-10",
+      "Artículo 10. Comisión de Catalogación de Defensa."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-14",
+      "Artículo 14. Secciones de Catalogación. Segundo Escalón"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title5",
+      "art-21",
+      "Artículo 21. Cláusula contractual de catalogación."
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title3",
+      "art-5",
+      "Artículo 5. Funciones."
     ]
   ],
   "lograr": [
@@ -2623,6 +2659,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-1",
       "Artículo 1. Gabinete de la Presidencia del Gobierno."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-15",
+      "Artículo 15. Equipos de Identificación. Primer Escalón."
     ]
   ],
   "localizada": [
@@ -7207,6 +7249,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-12",
       "Artículo 12. Condiciones y requisitos del patrocinio pa"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-94",
+      "Artículo 94. Objeto y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-96",
+      "Artículo 96. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "localizara": [
@@ -7379,6 +7439,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-11",
       "Artículo 11. Servicios interoperables de información ge"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title10",
+      "art-22",
+      "Artículo 22. Seguridad."
     ]
   ],
   "logicos": [
@@ -10037,6 +10103,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-10",
+      "Artículo 10. Comisión de Catalogación de Defensa."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-15",
+      "Artículo 15. Equipos de Identificación. Primer Escalón."
     ]
   ],
   "localizarse": [
@@ -10747,6 +10825,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-82",
+      "Artículo 82. Empresas de primera transformación de taba"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-91",
+      "Artículo 91. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-92",
+      "Artículo 92. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-93",
+      "Artículo 93. Modulación de las ayudas."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-96",
+      "Artículo 96. Condiciones de concesión."
     ]
   ],
   "logra": [
@@ -11167,6 +11275,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-38",
       "Artículo 38. Cometidos, funciones y atribuciones."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "logren": [
@@ -11555,6 +11669,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-14",
       "Artículo 14. Reordenación de la actividad de Loterías y"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-sexto-modificacion-de-la-ley-35-2006-de-28-de-novie",
+      "Artículo sexto. Modificación de la Ley 35/2006, de 28 d"
     ]
   ],
   "logopedas": [
@@ -12511,6 +12631,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-4",
       "Artículo 4. Movilidad por razón de violencia de género."
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-13",
+      "Artículo 13. Sede."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "localicen": [
@@ -16189,6 +16321,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title9",
+      "art-18",
+      "Artículo 18. Interoperabilidad en la política de firma "
     ]
   ],
   "localmente": [
@@ -18117,6 +18255,14 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-17",
       "Artículo 17. Disposiciones comunes."
+    ]
+  ],
+  "longeva": [
+    [
+      "BOE-A-2010-1331",
+      "title10",
+      "art-22",
+      "Artículo 22. Seguridad."
     ]
   ]
 };

@@ -5979,6 +5979,42 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-7",
       "Artículo 7. El Patronato."
+    ],
+    [
+      "BOE-A-2010-4055",
+      "title1",
+      "art-1",
+      "Artículo 1. El Patronato del Museo Nacional y Centro de"
+    ],
+    [
+      "BOE-A-2010-4055",
+      "title1",
+      "art-4",
+      "Artículo 4. Vocalías y Secretaría."
+    ],
+    [
+      "BOE-A-2010-4055",
+      "title1",
+      "art-8",
+      "Artículo 8. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-10",
+      "Artículo 10. El Pleno del Patronato."
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión Permanente del Patronato."
     ]
   ],
   "beneficas": [
@@ -10351,6 +10387,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "beneficencia": [
@@ -13067,6 +13121,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-71",
       "Artículo 71. Derechos de los colegiados y de las socied"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-49",
+      "Artículo 49. Objeto y dotación."
     ]
   ],
   "belleza": [
@@ -13639,6 +13699,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "beneficiase": [
@@ -14777,6 +14849,14 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ]
+  ],
+  "betagonistas": [
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-37",
+      "Artículo 37. Uso o tenencia de sustancias prohibidas."
     ]
   ]
 };

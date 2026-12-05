@@ -3285,6 +3285,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Baremos de indemnización."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-36",
+      "Artículo 36. Identificación y registro del ganado."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-83",
+      "Artículo 83. Disposiciones comunes."
     ]
   ],
   "bonos": [
@@ -7743,6 +7755,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-22",
+      "Artículo 22. Mecanismo transitorio de financiación del "
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto del real decreto."
     ]
   ],
   "botanicos": [
@@ -8295,6 +8319,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "botanica": [
@@ -9353,6 +9383,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-69",
       "Artículo 69. Solicitudes."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "bonificara": [
@@ -12423,6 +12459,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-37",
+      "Artículo 37. Uso o tenencia de sustancias prohibidas."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "bonn": [
@@ -13931,6 +13985,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-19",
       "Artículo 19. Controles."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-41",
+      "Artículo 41. Tipos de primas, cuantía y límites."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-42",
+      "Artículo 42. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-43",
+      "Artículo 43. Declaración de participación de los establ"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "boleto": [
@@ -14845,6 +14929,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-20",
       "Artículo 20. Condiciones para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title10",
+      "art-21",
+      "Artículo 21. Condiciones para la recuperación y conserv"
     ]
   ],
   "bovinas": [
@@ -15003,6 +15093,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones de los titulares de las explo"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-39",
+      "Artículo 39. Prima por vaca nodriza."
     ]
   ],
   "bote": [
@@ -15974,6 +16070,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
   "bordee": [
     [
       "BOE-A-2013-408",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "borra": [
+    [
+      "BOE-A-2010-2742",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

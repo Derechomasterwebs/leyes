@@ -4421,6 +4421,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-83",
       "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "medio": [
@@ -7579,6 +7591,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 27/1992, de 24 de n"
     ]
   ],
   "medidas": [
@@ -21549,6 +21567,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title6",
+      "art-26",
+      "Artículo 26. Reducción de plazos y otros trámites en ca"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-48",
+      "Artículo 48. Objeto, requisitos y dotación."
     ]
   ],
   "mecanismos": [
@@ -40503,6 +40533,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicios y equipos obligatorios para la c"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-41",
+      "Artículo 41. Modificación de la Ley 14/1986, de 25 de a"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
     ]
   ],
   "meces": [
@@ -42445,6 +42493,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-9",
       "Artículo 9. Faltas leves."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones derivadas del Reglamento (CE) "
     ]
   ],
   "mediacion": [
@@ -43889,6 +43949,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title11",
       "art-368",
       "Artículo 368. Disolución por mero acuerdo de la junta g"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "mensuales": [
@@ -51515,6 +51587,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Garantía en la prestación de servicios de t"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-17",
+      "Artículo 17. Mínimos meteorológicos."
     ]
   ],
   "mesas": [
@@ -53923,6 +54001,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-123",
       "Artículo 123. Restricciones a la libre transmisibilidad"
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
     ]
   ],
   "merindades": [
@@ -54537,6 +54621,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones de las Administraciones pública"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "medicos": [
@@ -57153,6 +57255,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2009-21160",
+      "title4",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 43/2006, de 29 de di"
+    ],
+    [
+      "BOE-A-2009-21160",
+      "title4",
+      "art-8",
+      "Artículo 8. Ampliación transitoria de las subvenciones "
     ]
   ],
   "metropolitanas": [
@@ -58973,6 +59087,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-23",
       "Artículo 23. Sanciones."
+    ],
+    [
+      "BOE-A-2010-4172",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1110-2007-de-",
+      "Artículo primero. Modificación del Real Decreto 1110/20"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "meteorologica": [
@@ -59077,6 +59203,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-22",
       "Artículo 22. Funciones del personal AFIS."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "meteorologicas": [
@@ -59547,6 +59679,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8",
       "Artículo 8. Requisitos exigidos a los tripulantes y per"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-7",
+      "Artículo 7. Facultades del director de la demostración "
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-17",
+      "Artículo 17. Mínimos meteorológicos."
     ]
   ],
   "meteorologia": [
@@ -65659,6 +65803,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title1",
+      "art-2",
+      "Artículo 2. Puntos de Asesoramiento e Inicio de Tramita"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title3",
+      "art-13",
+      "Artículo 13. Habilitación para la reinversión en activo"
     ]
   ],
   "mediadores": [
@@ -68781,6 +68937,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-148",
       "Artículo 148. Régimen de las acciones propias y de las "
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 11/1986, de 20 de m"
     ]
   ],
   "mensurables": [
@@ -70525,6 +70687,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "metalico": [
@@ -76067,6 +76241,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-9",
       "Artículo 9. Resolución y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
     ]
   ],
   "mencione": [
@@ -78007,6 +78187,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-16",
       "Artículo 16. Líneas preferenciales de crédito."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-11",
+      "Artículo 11. Líneas preferenciales de crédito."
     ]
   ],
   "menorca": [
@@ -78581,6 +78767,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Garantía en la prestación de servicios de t"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Texto Refundido de la Ley "
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title2",
+      "art-5",
+      "Artículo 5. Del Presidente del Consejo para la Defensa "
     ]
   ],
   "merman": [
@@ -79453,6 +79651,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 43/2003, de 21 de n"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-35",
+      "Artículo 35. Modificación de la Ley 5/2007, de 3 de abr"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-36",
+      "Artículo 36. Modificación de la Ley 42/2007, de 13 de d"
     ]
   ],
   "medibles": [
@@ -81139,6 +81355,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5. Bases del Plan de Acción Nacional."
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-3",
+      "Artículo 3. Integración de la actividad preventiva. Pla"
     ]
   ],
   "mediatica": [
@@ -81937,6 +82159,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Solicitud y nacimiento del derecho a la pro"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 27/1992, de 24 de n"
     ]
   ],
   "mecanizacion": [
@@ -82047,6 +82275,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-141",
       "Artículo 141. Uso de los artículos pirotécnicos de las "
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "mentoria": [
@@ -87675,6 +87909,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-49",
+      "Artículo 49. Objeto y dotación."
     ]
   ],
   "mezclaran": [
@@ -88563,6 +88803,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-20",
       "Artículo 20. Difusión de la información geográfica."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title10",
+      "art-21",
+      "Artículo 21. Condiciones para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title10",
+      "art-22",
+      "Artículo 22. Seguridad."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title10",
+      "art-23",
+      "Artículo 23. Formatos de los documentos."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title10",
+      "art-24",
+      "Artículo 24. Digitalización de documentos en soporte pa"
     ]
   ],
   "mecu": [
@@ -89445,6 +89709,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado de los disolventes de extracción"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title7",
+      "art-15",
+      "Artículo 15. Hora oficial."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-44",
+      "Artículo 44. Modificación del Real Decreto Ley 6/2000, "
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "metrologica": [
@@ -89697,6 +89979,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title8",
+      "art-16",
+      "Artículo 16. Condiciones de licenciamiento aplicables."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "mercantilizada": [
@@ -89731,6 +90025,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-39",
       "Artículo 39. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-44",
+      "Artículo 44. Modificación del Real Decreto Ley 6/2000, "
     ]
   ],
   "mermas": [
@@ -90471,6 +90771,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-19",
+      "Artículo 19. Empresas de servicios energéticos."
     ]
   ],
   "mermar": [
@@ -94415,6 +94721,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones de los gestores aeroportuario"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicios y equipos obligatorios para la c"
     ]
   ],
   "menoscabos": [
@@ -96823,6 +97135,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "mediados": [
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ]
 };

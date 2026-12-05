@@ -1635,6 +1635,24 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 13/1985, de 25 de ma"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-19",
+      "Artículo 19. Empresas de servicios energéticos."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title6",
+      "art-26",
+      "Artículo 26. Reducción de plazos y otros trámites en ca"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title4",
+      "art-32",
+      "Artículo 32. Disposiciones generales."
     ]
   ],
   "ahorradores": [

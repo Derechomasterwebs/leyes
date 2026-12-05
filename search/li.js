@@ -14843,6 +14843,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-10",
+      "Artículo 10. Documentación requerida para las ayudas a "
     ]
   ],
   "licencia": [
@@ -17177,6 +17183,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-55",
       "Artículo 55. Funcionamiento."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-88",
+      "Artículo 88. Requisitos y compromisos."
     ]
   ],
   "libertades": [
@@ -18375,6 +18393,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-25",
       "Artículo 25. Justificación y documentación a remitir po"
+    ],
+    [
+      "BOE-A-2010-3157",
+      "title4",
+      "art-11",
+      "Artículo 11. Justificación y documentación a remitir po"
     ]
   ],
   "listado": [
@@ -20131,6 +20155,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
     ]
   ],
   "lineales": [
@@ -28673,6 +28703,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title15",
       "art-522",
       "Artículo 522. La representación del accionista en la ju"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-26",
+      "Artículo 26. Excepciones a la declaración de conformida"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 30/1992, de 26 de no"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
     ]
   ],
   "liquidador": [
@@ -29603,6 +29651,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title11",
       "art-375",
       "Artículo 375. Los liquidadores."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-21",
+      "Artículo 21. Cobertura financiera de eventuales desfase"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-22",
+      "Artículo 22. Mecanismo transitorio de financiación del "
     ]
   ],
   "limitativo": [
@@ -30337,6 +30397,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-9",
+      "Artículo 9. Habilitación a CESCE para que pueda instrum"
     ]
   ],
   "limitara": [
@@ -34089,6 +34155,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-3",
+      "Artículo 3. Componentes del currículo mixto."
     ]
   ],
   "linguisticos": [
@@ -34277,6 +34349,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito territorial y sede."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "libres": [
@@ -36807,6 +36885,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title3",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "liquidarlos": [
@@ -39499,6 +39583,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-33",
+      "Artículo 33. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "licitacion": [
@@ -40991,6 +41087,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-73",
+      "Artículo 73. Importe de la ayuda base por hectárea."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "liquidativo": [
@@ -42303,6 +42411,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2010-2739",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-1979-de-3",
+      "Artículo primero. Modificación de la Ley Orgánica 2/197"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 11/2007, de 22 de ju"
     ]
   ],
   "ligada": [
@@ -43159,6 +43285,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-9",
       "Artículo 9. Limitación temporal a las operaciones de tr"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-9",
+      "Artículo 9. Habilitación a CESCE para que pueda instrum"
     ]
   ],
   "licitadores": [
@@ -45539,6 +45671,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title12",
       "art-215",
       "Artículo 215. Modificación de la Ley 38/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "liquidadora": [
@@ -45751,6 +45889,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-96",
       "Artículo 96. Destino de los bienes en caso de disolució"
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title2",
+      "art-5",
+      "Artículo 5. Tramitación del Documento Único Electrónico"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "liberales": [
@@ -47177,6 +47333,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title4",
+      "art-15",
+      "Artículo 15. Modificación del Real Decreto 679/2006, de"
     ]
   ],
   "ligadas": [
@@ -47743,6 +47905,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-100",
       "Artículo 100. Medidas de seguridad ciudadana."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "lingotes": [
@@ -47781,6 +47949,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-101",
       "Artículo 101. Tipos impositivos en el Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "liquido": [
@@ -49353,6 +49533,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title12",
       "art-401",
       "Artículo 401. Sociedad emisora."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-26",
+      "Artículo 26. Puesto de centinela."
     ]
   ],
   "lienzos": [
@@ -50465,6 +50651,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Administraciones con lengua cooficial."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-3",
+      "Artículo 3. Componentes del currículo mixto."
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición del Patronato."
     ]
   ],
   "licitos": [
@@ -55379,6 +55577,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-26",
       "Artículo 26. Remanentes."
+    ],
+    [
+      "BOE-A-2010-3157",
+      "title4",
+      "art-10",
+      "Artículo 10. Libramientos a las comunidades autónomas."
+    ],
+    [
+      "BOE-A-2010-3157",
+      "title4",
+      "art-11",
+      "Artículo 11. Justificación y documentación a remitir po"
+    ],
+    [
+      "BOE-A-2010-3157",
+      "title4",
+      "art-12",
+      "Artículo 12. Remanentes."
     ]
   ],
   "librados": [
@@ -55561,6 +55777,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-25",
       "Artículo 25. Justificación y documentación a remitir po"
+    ],
+    [
+      "BOE-A-2010-3157",
+      "title4",
+      "art-11",
+      "Artículo 11. Justificación y documentación a remitir po"
     ]
   ],
   "limita": [
@@ -58327,6 +58549,42 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-63",
       "Artículo 63. Tipos de gravamen del ahorro."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-21",
+      "Artículo 21. Cobertura financiera de eventuales desfase"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title2",
+      "art-2",
+      "Artículo 2. Derechos de Cobro susceptibles de cesión al"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title2",
+      "art-4",
+      "Artículo 4. Titulares iniciales de los derechos de cobr"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title3",
+      "art-6",
+      "Artículo 6. Procedimiento de cesión al Fondo de Tituliz"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title4",
+      "art-10",
+      "Artículo 10. Flujos de pago generados por los derechos "
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-8",
+      "Artículo 8. Reducciones fiscales especiales para las ac"
     ]
   ],
   "liquidaran": [
@@ -63699,6 +63957,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-23",
+      "Artículo 23. Habilitación legal del gestor de cargas."
     ]
   ],
   "licitarse": [
@@ -64141,6 +64405,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-59",
       "Artículo 59. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-26",
+      "Artículo 26. Modificación de la Ley 24/1998, de 13 de j"
     ]
   ],
   "liberaliza": [
@@ -64181,6 +64451,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-57",
       "Artículo 57. De la puesta en libertad definitiva."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title4",
+      "art-10",
+      "Artículo 10. Activos semánticos."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title8",
+      "art-16",
+      "Artículo 16. Condiciones de licenciamiento aplicables."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title8",
+      "art-17",
+      "Artículo 17. Directorios de aplicaciones reutilizables."
     ]
   ],
   "ligero": [
@@ -66177,6 +66465,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-150",
       "Artículo 150."
+    ],
+    [
+      "BOE-A-2010-3098",
+      "title1",
+      "art-1",
+      "Artículo 1. Régimen jurídico de los consumidores con de"
     ]
   ],
   "litorales": [
@@ -67019,6 +67313,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-14",
+      "Artículo 14. Pago de las ayudas al desmantelamiento."
     ]
   ],
   "librado": [
@@ -68487,6 +68787,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "limpiara": [
@@ -71025,6 +71331,14 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-190",
       "Artículo 190. Conflicto de intereses."
+    ]
+  ],
+  "limpiadores": [
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

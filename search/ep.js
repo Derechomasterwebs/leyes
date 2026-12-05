@@ -513,6 +513,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines del Museo Nacional del Romanticismo."
     ]
   ],
   "epidemiologica": [
@@ -1705,6 +1711,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-78",
       "Artículo 78. Balance consolidado."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-16",
+      "Artículo 16. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
     ]
   ],
   "epigrafe": [
@@ -2735,6 +2759,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Perfil profesional del título de Graduado o"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-31",
+      "Artículo 31. Modificación de la Ley 3/1995, de 23 de ma"
     ]
   ],
   "epidemiologicas": [

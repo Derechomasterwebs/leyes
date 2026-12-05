@@ -1659,6 +1659,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title6",
       "art-109",
       "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title4",
+      "art-10",
+      "Artículo 10. Flujos de pago generados por los derechos "
     ]
   ],
   "cnmc": [

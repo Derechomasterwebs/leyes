@@ -1641,6 +1641,24 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-5",
       "Artículo 5. Modificación de la retribución de la activi"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-21",
+      "Artículo 21. Cobertura financiera de eventuales desfase"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-22",
+      "Artículo 22. Mecanismo transitorio de financiación del "
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title2",
+      "art-4",
+      "Artículo 4. Titulares iniciales de los derechos de cobr"
     ]
   ],
   "ibte": [
@@ -1737,6 +1755,14 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-4",
       "Artículo 4. Designación de los vocales representantes d"
+    ]
+  ],
+  "ibs": [
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-61",
+      "Artículo 61. Requisitos."
     ]
   ]
 };

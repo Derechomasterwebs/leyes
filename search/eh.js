@@ -193,6 +193,12 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title1",
       "art-13",
       "Artículo 13. Reducciones fiscales especiales para las a"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-8",
+      "Artículo 8. Reducciones fiscales especiales para las ac"
     ]
   ]
 };

@@ -13375,6 +13375,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "salvaguardar": [
@@ -19671,6 +19677,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-201",
       "Artículo 201. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "salazones": [
@@ -20065,6 +20083,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-42",
+      "Artículo 42. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-44",
+      "Artículo 44. Prueba de sacrificio en el caso de animale"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-54",
+      "Artículo 54. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-99",
+      "Artículo 99. Lugar y plazo de presentación de la solici"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "sacrificio": [
@@ -29363,6 +29411,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-10",
       "Artículo 10. Excepciones a la aplicación de las deducci"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 13/1998, de 4 de ma"
     ]
   ],
   "salario": [
@@ -31379,6 +31439,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title5",
+      "art-11",
+      "Artículo 11. Estándares aplicables."
     ]
   ],
   "satisfechas": [
@@ -33123,6 +33189,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-393",
       "Artículo 393. Contenido del derecho a la cuota de liqui"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-7",
+      "Artículo 7. Simplificación de los requisitos para recup"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-8",
+      "Artículo 8. Simplificación de los requisitos para recup"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title5",
+      "art-11",
+      "Artículo 11. Estándares aplicables."
     ]
   ],
   "satisfechos": [
@@ -34117,6 +34201,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-13",
       "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas extraordinarias para la dinamizaci"
     ]
   ],
   "sancionadores": [
@@ -35495,6 +35585,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "sancionarse": [
@@ -35665,6 +35761,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-12",
+      "Artículo 12. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "satisfactoria": [
@@ -36863,6 +36971,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-2291-1985-de-",
       "Artículo segundo. Modificación del Real Decreto 2291/19"
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-7",
+      "Artículo 7. Clasificación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title5",
+      "art-19",
+      "Artículo 19. Modificación del Real Decreto 178/2004, de"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-43",
+      "Artículo 43. Modificación de la Ley 13/1998, de 4 de ma"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "sancionada": [
@@ -37699,6 +37831,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-198",
       "Artículo 198. Sanciones."
+    ],
+    [
+      "BOE-A-2010-4851",
+      "title1",
+      "art-2",
+      "Artículo 2. Declaración responsable ante el Registro de"
     ]
   ],
   "sanguesa": [
@@ -40373,6 +40511,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Características mínimas."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-25",
+      "Artículo 25. Superficies admisibles, variedades, prácti"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-46",
+      "Artículo 46. Objeto y requisitos."
     ]
   ],
   "saldos": [
@@ -41847,6 +41997,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "satisfacerlas": [
@@ -42199,6 +42355,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-28",
       "Artículo 28. Personal destinado a la formación y evalua"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title7",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-19",
+      "Artículo 19. Procedimiento para el reconocimiento."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Texto Refundido de la Ley "
     ]
   ],
   "satisface": [
@@ -43909,6 +44083,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-427",
       "Artículo 427. Deber de evitar o aminorar el daño."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "salgan": [
@@ -44271,6 +44457,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-33",
       "Artículo 33. Control y contabilidad de los materiales n"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-30",
+      "Artículo 30. Forma, contenido y fecha de celebración de"
     ]
   ],
   "sake": [
@@ -45137,6 +45335,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "satisfara": [
@@ -45355,6 +45565,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-40",
       "Artículo 40. Derecho del socio a instar la disolución."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas extraordinarias para la dinamizaci"
+    ],
+    [
+      "BOE-A-2010-5294",
+      "title1",
+      "art-3",
+      "Artículo 3. Subvención extraordinaria para el fomento d"
     ]
   ],
   "sano": [
@@ -46671,6 +46893,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. El Patronato."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "sancionar": [
@@ -47423,6 +47651,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-204",
       "Artículo 204. Artículos pirotécnicos incautados."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "sabados": [
@@ -49121,6 +49355,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos generales de instalaciones de lo"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "salvaguardarse": [
@@ -50957,6 +51203,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-23",
+      "Artículo 23. Entrenamientos."
     ]
   ],
   "satisfactorios": [
@@ -51891,6 +52143,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la regla especial de valora"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title6",
+      "art-26",
+      "Artículo 26. Reducción de plazos y otros trámites en ca"
     ]
   ],
   "salvamentos": [
@@ -52035,6 +52293,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "salen": [
@@ -53143,6 +53407,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-109",
       "Artículo 109. Sanciones."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-7",
+      "Artículo 7. Clasificación de las sanciones."
     ]
   ],
   "sancionan": [
@@ -54041,6 +54311,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de inspección de las entidades y lo"
+    ],
+    [
+      "BOE-A-2010-4399",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones y obligaciones del órgano evaluad"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title7",
+      "art-15",
+      "Artículo 15. Hora oficial."
     ]
   ],
   "salvadas": [
@@ -57011,6 +57293,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-348",
       "Artículo 348. Sacrificios admisibles en avería gruesa."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-43",
+      "Artículo 43. Declaración de participación de los establ"
     ]
   ],
   "salieran": [
@@ -57987,6 +58275,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-14-2",
       "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
     ]
   ],
   "santona": [
@@ -58047,6 +58341,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Servicios comunes en el área de las Tecnolo"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title7",
+      "art-13",
+      "Artículo 13. Red de comunicaciones de las Administracio"
     ]
   ],
   "salina": [
@@ -59041,6 +59341,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "sacrifican": [
@@ -59123,6 +59429,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-19",
       "Artículo 19. Controles."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-42",
+      "Artículo 42. Condiciones de concesión."
     ]
   ],
   "salmonela": [
@@ -59643,6 +59955,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title5",
+      "art-20",
+      "Artículo 20. De las votaciones y adopción de acuerdos."
     ]
   ],
   "sazonadores": [
@@ -60149,6 +60467,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-24",
       "Artículo 24. Comercialización de carne de reses lidiada"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-54",
+      "Artículo 54. Requisitos."
     ]
   ],
   "sacrificarlos": [
@@ -61387,6 +61711,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-33",
       "Artículo 33. Devolución del saludo a la voz y al cañón."
+    ]
+  ],
+  "santillana": [
+    [
+      "BOE-A-2010-4055",
+      "title1",
+      "art-4",
+      "Artículo 4. Vocalías y Secretaría."
     ]
   ]
 };

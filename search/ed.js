@@ -8455,6 +8455,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-121",
       "Artículo 121. Edades mínimas para la venta y puesta a d"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-43",
+      "Artículo 43. Declaración de participación de los establ"
     ]
   ],
   "edificio": [
@@ -12835,6 +12841,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "edificabilidad": [
@@ -13489,6 +13501,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-79",
       "Artículo 79. Alteraciones en el entorno."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-44",
+      "Artículo 44. Modificación del Real Decreto Ley 6/2000, "
     ]
   ],
   "editando": [
@@ -14369,6 +14387,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-97",
       "Artículo 97. Organización, edición y distribución."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title3",
+      "art-6",
+      "Artículo 6. El director."
     ]
   ],
   "editarse": [
@@ -15007,6 +15031,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-13",
       "Artículo 13. Parte II: Medidas previstas para la rehabi"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "educacionfpydeportes": [
@@ -15487,6 +15517,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-74",
       "Artículo 74. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-25",
+      "Artículo 25. Superficies admisibles, variedades, prácti"
     ]
   ],
   "editare": [
@@ -15693,6 +15729,20 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-9",
       "Artículo 9. Condición de agente edificador de SEPES en "
+    ]
+  ],
+  "edafologicos": [
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ]
 };

@@ -20463,6 +20463,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-183",
       "Artículo 183. Custodia."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title7",
+      "art-15",
+      "Artículo 15. Hora oficial."
     ]
   ],
   "patrones": [
@@ -27799,6 +27805,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-30",
       "Artículo 30. Constitución."
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-6",
+      "Artículo 6. Comité de Seguridad y Salud."
     ]
   ],
   "partidas": [
@@ -31219,6 +31231,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-91",
+      "Artículo 91. Requisitos."
     ]
   ],
   "padre": [
@@ -32759,6 +32777,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-15",
+      "Artículo 15. Utilización de los derechos de ayuda."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-20",
+      "Artículo 20. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-103",
+      "Artículo 103. Compatibilidad de los regímenes de ayuda "
     ]
   ],
   "paletas": [
@@ -40519,6 +40561,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "pasara": [
@@ -41555,6 +41609,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "participan": [
@@ -45537,6 +45597,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de las empresas inscritas en e"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-17",
+      "Artículo 17. Reconocimiento de empresas catalogadoras."
     ]
   ],
   "parientes": [
@@ -47235,6 +47301,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido y vigencia de los convenios colec"
+    ],
+    [
+      "BOE-A-2009-21160",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 43/2006, de 29 de di"
     ]
   ],
   "padres": [
@@ -49021,6 +49093,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-182-bis",
       "Artículo 182 bis. Junta exclusivamente telemática."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title5",
+      "art-19",
+      "Artículo 19. De las deliberaciones."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title5",
+      "art-20",
+      "Artículo 20. De las votaciones y adopción de acuerdos."
     ]
   ],
   "pactado": [
@@ -54921,6 +55005,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-23",
+      "Artículo 23. Habilitación legal del gestor de cargas."
     ]
   ],
   "pagas": [
@@ -58017,6 +58107,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-14",
       "Artículo 14. Cuantía y pago de la compensación."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title5",
+      "art-23",
+      "Artículo 23. Habilitación legal del gestor de cargas."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-77",
+      "Artículo 77. Requisitos."
     ]
   ],
   "paliativos": [
@@ -61895,6 +61997,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-27",
       "Artículo 27. Papeletas."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title5",
+      "art-20",
+      "Artículo 20. De las votaciones y adopción de acuerdos."
     ]
   ],
   "paralizada": [
@@ -62933,6 +63041,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-15",
       "Artículo 15. Prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-11",
+      "Artículo 11. Prescripción de las infracciones y sancion"
     ]
   ],
   "padrones": [
@@ -63825,6 +63939,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-4055",
+      "title1",
+      "art-3",
+      "Artículo 3. Presidencia y Vicepresidencia."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-15",
+      "Artículo 15. Equipos de Identificación. Primer Escalón."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "patrocinios": [
@@ -70529,6 +70661,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10. Tránsito por el territorio nacional."
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "pasajero": [
@@ -70981,6 +71119,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2010-5294",
+      "title1",
+      "art-3",
+      "Artículo 3. Subvención extraordinaria para el fomento d"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "paredes": [
@@ -74317,6 +74473,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
       "Artículo único. Modificación del Real Decreto 1199/1999"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-46",
+      "Artículo 46. Modificación de la Ley 28/2005, de 26 de d"
     ]
   ],
   "paralelo": [
@@ -74583,6 +74745,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-12",
       "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title12",
+      "art-29",
+      "Artículo 29. Actualización permanente."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-14",
+      "Artículo 14. Área de presentación y distancias de separ"
     ]
   ],
   "participa": [
@@ -78373,6 +78547,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "parlamentarias": [
@@ -81587,6 +81773,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-46",
       "Artículo 46. Adquisición de la condición de reservista "
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-3",
+      "Artículo 3. Estimación de las emisiones de los años 200"
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-5",
+      "Artículo 5. Notificación de los datos de emisiones."
     ]
   ],
   "participativas": [
@@ -81661,6 +81859,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias específicas del título de Grad"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title6",
+      "art-26",
+      "Artículo 26. Reducción de plazos y otros trámites en ca"
     ]
   ],
   "pasan": [
@@ -82143,6 +82347,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-28",
+      "Artículo 28. Vigilantes."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title3",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 54/1997, de 27 de n"
     ]
   ],
   "paradores": [
@@ -83583,6 +83799,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-11",
       "Artículo 11. Servicios interoperables de información ge"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title3",
+      "art-9",
+      "Artículo 9. Supuestos de inadmisión."
     ]
   ],
   "pasado": [
@@ -85397,6 +85625,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-2739",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-2-1979-de-3",
+      "Artículo primero. Modificación de la Ley Orgánica 2/197"
     ]
   ],
   "paralice": [
@@ -85707,6 +85941,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title3",
+      "art-14",
+      "Artículo 14. Simplificación de las obligaciones de docu"
     ]
   ],
   "pagares": [
@@ -87967,6 +88207,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title15",
       "art-529-duodecies",
       "Artículo 529 duodecies. Categorías de consejeros."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen jurídico de los sistemas instituci"
     ]
   ],
   "pagaderas": [
@@ -89365,6 +89611,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-138",
       "Artículo 138. Seguridad del producto."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-14",
+      "Artículo 14. Área de presentación y distancias de separ"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "padecidos": [
@@ -90601,6 +90859,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-6-11",
       "Artículo 6. Zonas de almacenamiento."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "pandemia": [
@@ -91379,6 +91649,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-11",
+      "Artículo 11. Utilización agraria de las tierras."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-19",
+      "Artículo 19. Objeto y requisitos."
     ]
   ],
   "pagadas": [
@@ -91867,6 +92149,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-22",
       "Artículo 22. Reclamaciones por daños a las personas, a "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-62",
+      "Artículo 62. Pago por explotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-63",
+      "Artículo 63. Calculo del montante base de la ayuda por "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-66",
+      "Artículo 66. Priorización de la ayuda por explotación p"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "participaba": [
@@ -92745,6 +93051,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-85",
       "Artículo 85. Responsabilidad en la transmisión de accio"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-19",
+      "Artículo 19. Objeto y requisitos."
     ]
   ],
   "particiones": [
@@ -93041,6 +93353,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General del Instituto de Turismo "
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede del Museo Nacional del Romanticismo."
     ]
   ],
   "paliar": [
@@ -93937,6 +94255,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-14",
       "Artículo 14. Efectos."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-2",
+      "Artículo 2. Ayudas por daños personales, por daños mate"
     ]
   ],
   "parlamentariamente": [
@@ -94605,6 +94929,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "pasaportes": [
@@ -95667,6 +95997,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-5",
       "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "patria": [
@@ -96655,6 +96991,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-38",
       "Artículo 38. Resolución de la solicitud de ingreso."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-17",
+      "Artículo 17. Informe con resultado de apto."
     ]
   ],
   "pair": [
@@ -97273,6 +97615,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-18",
+      "Artículo 18. Informe con resultado de apto con condicio"
     ]
   ],
   "paterno": [
@@ -98715,6 +99063,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-consideracion-como-genero-prohibido-de-determ",
       "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "pasivas": [
@@ -101237,6 +101591,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "padron": [
@@ -102915,6 +103275,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-18",
+      "Artículo 18. Informe con resultado de apto con condicio"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-22",
+      "Artículo 22. Otras enfermedades o deficiencias."
     ]
   ],
   "particularidad": [
@@ -104699,6 +105071,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title2",
+      "art-11",
+      "Artículo 11. Imaginaria."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Texto Refundido de la Ley "
     ]
   ],
   "pacifico": [
@@ -107961,6 +108345,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-260",
       "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "pagan": [
@@ -108161,6 +108551,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-275",
       "Artículo 275."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-21",
+      "Artículo 21. Servicios y equipos obligatorios para la c"
     ]
   ],
   "palau": [
@@ -108433,6 +108829,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición del umbral de exclusión."
+    ],
+    [
+      "BOE-A-2009-21160",
+      "title4",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 43/2006, de 29 de di"
+    ],
+    [
+      "BOE-A-2009-21160",
+      "title4",
+      "art-8",
+      "Artículo 8. Ampliación transitoria de las subvenciones "
     ]
   ],
   "padecidas": [
@@ -109969,6 +110377,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-110",
       "Artículo 110. Régimen de la transmisión mortis causa."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-107",
+      "Artículo 107. Periodos de pago y anticipos."
     ]
   ],
   "padecida": [
@@ -111635,6 +112049,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-61",
       "Artículo 61. Gravamen complementario a la cuota íntegra"
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-14",
+      "Artículo 14. Pago de las ayudas al desmantelamiento."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-25",
+      "Artículo 25. Superficies admisibles, variedades, prácti"
     ]
   ],
   "pagaran": [
@@ -112601,6 +113027,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-45",
       "Artículo 45. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title5",
+      "art-18",
+      "Artículo 18. Constitución de los órganos."
     ]
   ],
   "partirse": [
@@ -115921,6 +116353,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Articulo 4. Criterios para la acreditación de los verif"
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-3",
+      "Artículo 3. Estimación de las emisiones de los años 200"
     ]
   ],
   "paisajistica": [
@@ -119775,6 +120213,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-59",
+      "Artículo 59. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-88",
+      "Artículo 88. Requisitos y compromisos."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "pasten": [
@@ -120619,6 +121081,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-40",
       "Artículo 40. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "patinetes": [
@@ -122347,6 +122815,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Comercialización."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-19",
+      "Artículo 19. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-107",
+      "Artículo 107. Periodos de pago y anticipos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-109",
+      "Artículo 109. Comunicaciones de las comunidades autónom"
     ]
   ],
   "palanca": [
@@ -122559,6 +123045,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-27",
       "Artículo 27. Condiciones particulares de los ámbitos y "
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-9",
+      "Artículo 9. Documentación requerida para las ayudas al "
     ]
   ],
   "participare": [
@@ -125923,6 +126415,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-12",
       "Artículo 12. Condiciones y requisitos del patrocinio pa"
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "patrocinado": [
@@ -126215,6 +126713,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-141",
       "Artículo 141. Señales con el brazo y otras."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-22",
+      "Artículo 22. Tropa y marinería de guardia."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-27",
+      "Artículo 27. Patrullas."
     ]
   ],
   "paisajismo": [
@@ -127407,6 +127917,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-84",
       "Artículo 84. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "patogenicos": [
@@ -127461,6 +127977,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-101",
       "Artículo 101. Objeto, ámbito de aplicación y asignación"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-49",
+      "Artículo 49. Objeto y dotación."
     ]
   ],
   "pastorean": [
@@ -127961,6 +128483,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title4",
+      "art-33",
+      "Artículo 33. Cobertura del seguro para la demostración "
     ]
   ],
   "paracaidistas": [
@@ -127969,6 +128497,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Lanzamiento de objetos o rociado, remolque,"
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-10",
+      "Artículo 10. Requisitos de los participantes."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-16",
+      "Artículo 16. Sobrevuelo de los espectadores."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title4",
+      "art-33",
+      "Artículo 33. Cobertura del seguro para la demostración "
     ]
   ],
   "pagaria": [
@@ -128321,6 +128873,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-34",
       "Artículo 34. Contenido de la cartografía catastral."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-30",
+      "Artículo 30. Informes preceptivos y verificación."
     ]
   ],
   "pay": [
@@ -128379,6 +128937,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title4",
+      "art-33",
+      "Artículo 33. Cobertura del seguro para la demostración "
     ]
   ],
   "patrim": [
@@ -129221,6 +129785,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-18",
       "Artículo 18. Dotación inicial y evolución dinámica del "
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title9",
+      "art-18",
+      "Artículo 18. Interoperabilidad en la política de firma "
     ]
   ],
   "parrillas": [
@@ -129679,6 +130249,50 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ]
+  ],
+  "pait": [
+    [
+      "BOE-A-2010-6044",
+      "title1",
+      "art-2",
+      "Artículo 2. Puntos de Asesoramiento e Inicio de Tramita"
+    ],
+    [
+      "BOE-A-2010-6044",
+      "title2",
+      "art-7",
+      "Artículo 7. Protección de datos personales."
+    ]
+  ],
+  "parapente": [
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-16",
+      "Artículo 16. Sobrevuelo de los espectadores."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-26",
+      "Artículo 26. Excepciones a la declaración de conformida"
+    ]
+  ],
+  "paracaidismo": [
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-26",
+      "Artículo 26. Excepciones a la declaración de conformida"
+    ]
+  ],
+  "paracaidista": [
+    [
+      "BOE-A-2010-835",
+      "title5",
+      "art-35",
+      "Artículo 35. Responsabilidad de los participantes de la"
     ]
   ]
 };

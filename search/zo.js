@@ -2805,6 +2805,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-10",
       "Artículo 10. Plazos de validez, renovación, modificació"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-38",
+      "Artículo 38. Modificación de la Ley 8/2003, de 24 de ab"
     ]
   ],
   "zootecnicos": [
@@ -2897,6 +2903,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "zootecnicas": [
@@ -3455,6 +3467,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-38",
+      "Artículo 38. Modificación de la Ley 8/2003, de 24 de ab"
     ]
   ],
   "zoosanitario": [
@@ -3589,6 +3607,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos y obligaciones de sanidad animal"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title5",
+      "art-38",
+      "Artículo 38. Modificación de la Ley 8/2003, de 24 de ab"
     ]
   ],
   "zoologico": [

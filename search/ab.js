@@ -6465,6 +6465,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-17",
       "Artículo 17. Sesión inicial."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones del centinela."
     ]
   ],
   "abandonado": [
@@ -6905,6 +6911,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "abandono": [
@@ -8363,6 +8375,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-13",
       "Artículo 13. Modificación de la Ley 30/2007, de 30 octu"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "abono": [
@@ -12315,6 +12333,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-15",
       "Artículo 15. Causas de reintegro de las ayudas."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "absorcion": [
@@ -15009,6 +15033,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-131",
       "Artículo 131. Pago de compensaciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-107",
+      "Artículo 107. Periodos de pago y anticipos."
     ]
   ],
   "abonara": [
@@ -18907,6 +18937,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 13/1985, de 25 de ma"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen jurídico de los sistemas instituci"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-28",
+      "Artículo 28. Vigilantes."
     ]
   ],
   "abuso": [
@@ -20203,6 +20245,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-46",
       "Artículo 46. Inspecciones a fabricantes y distribuidore"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas extraordinarias para la dinamizaci"
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-18",
+      "Artículo 18. Coordinación del espacio aéreo."
     ]
   ],
   "abstenerse": [
@@ -23135,6 +23189,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-21",
+      "Artículo 21. Cuantía de las ayudas y financiación."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "abogacia": [
@@ -26857,6 +26923,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-5",
       "Artículo 5. Establecimiento de circunscripciones económ"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
     ]
   ],
   "abonado": [
@@ -30717,6 +30789,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-12",
       "Artículo 12. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-3",
+      "Artículo 3. Información precontractual al potencial fra"
     ]
   ],
   "abran": [
@@ -32373,6 +32451,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title15",
       "art-525",
       "Artículo 525. Resultado de las votaciones."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title5",
+      "art-22",
+      "Artículo 22. De las actas."
     ]
   ],
   "abandonados": [
@@ -33113,6 +33197,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-6",
       "Artículo 6. Exigencias básicas de seguridad en caso de "
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title5",
+      "art-20",
+      "Artículo 20. De las votaciones y adopción de acuerdos."
     ]
   ],
   "abreviado": [
@@ -33529,6 +33619,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-261",
       "Artículo 261. Memoria abreviada."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "abusivo": [
@@ -33795,6 +33891,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
       "Artículo primero. Modificación de la Ley 3/2004, de 29 "
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 2/1974, de 13 de feb"
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title3",
+      "art-9",
+      "Artículo 9. Supuestos de inadmisión."
     ]
   ],
   "absolucion": [
@@ -34913,6 +35021,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Solicitudes de información e inteligencia."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-12",
+      "Artículo 12. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title4",
+      "art-10",
+      "Artículo 10. Tramitación de las quejas."
     ]
   ],
   "absolutoria": [
@@ -35227,6 +35347,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title11",
       "art-201",
       "Artículo 201. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "abstenga": [
@@ -36461,6 +36587,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-309",
       "Artículo 309. Boletín de suscripción de acciones."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "abonandose": [
@@ -37119,6 +37251,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-8",
       "Artículo 8. Dispensa de la obligación de consolidar por"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
     ]
   ],
   "abreviados": [
@@ -39061,6 +39199,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-11",
       "Artículo 11. Principios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2009-21160",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la regulación del convenio "
     ]
   ],
   "abogadas": [
@@ -40637,6 +40781,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-cuarto-informacion-y-documentacion",
       "Artículo cuarto. Información y documentación."
+    ],
+    [
+      "BOE-A-2009-19439",
+      "title4",
+      "art-3",
+      "Artículo 3. De los órganos del Consejo de Universidades"
     ]
   ],
   "absolvire": [
@@ -43355,6 +43505,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Zona periférica de protección."
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-18",
+      "Artículo 18. Comunicaciones."
     ]
   ],
   "abastezcan": [
@@ -43461,6 +43617,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento."
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-18",
+      "Artículo 18. Comunicaciones."
     ]
   ],
   "abanderen": [
@@ -44577,6 +44739,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "abolida": [

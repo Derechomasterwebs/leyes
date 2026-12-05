@@ -307,6 +307,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos del Sistema de Catalogación de la"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "clasificacion": [
@@ -12237,6 +12249,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguridad en el interior de las unidades."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-16",
+      "Artículo 16. Clases de informes de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2010-593",
+      "title3",
+      "art-7",
+      "Artículo 7. Archivos Judiciales Militares de Gestión."
     ]
   ],
   "clases": [
@@ -14023,6 +14059,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title11",
       "art-205",
       "Artículo 205. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-7",
+      "Artículo 7. Clasificación de las sanciones."
     ]
   ],
   "clandestinamente": [
@@ -17769,6 +17811,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias que debe adquirir la doctorand"
+    ],
+    [
+      "BOE-A-2009-20651",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de reexpedición."
     ]
   ],
   "clave": [
@@ -20325,6 +20373,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title3",
+      "art-9",
+      "Artículo 9. Plan de seguridad."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title3",
+      "art-9",
+      "Artículo 9. Inventarios de información administrativa."
     ]
   ],
   "clasificado": [
@@ -22025,6 +22091,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-7",
       "Artículo 7. Asignación de señales identificativas."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-41",
+      "Artículo 41. Modificación de la Ley 14/1986, de 25 de a"
     ]
   ],
   "claro": [
@@ -23879,6 +23951,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Indemnización de daños en producciones e in"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "clinicas": [
@@ -27527,6 +27611,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios para establecer una zona remota."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "climaticamente": [
@@ -28801,6 +28891,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-9",
       "Artículo 9. Definición del buen estado ambiental."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "cloro": [
@@ -30789,6 +30891,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento de inclusión de productos die"
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title10",
+      "art-21",
+      "Artículo 21. Condiciones para la recuperación y conserv"
     ]
   ],
   "cliuc": [
@@ -31331,6 +31439,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-8",
       "Artículo 8. Sistema de Indicadores."
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones y niveles de cualificación"
     ]
   ],
   "cl2008m": [

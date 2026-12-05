@@ -6393,6 +6393,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-28",
       "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "nif": [
@@ -7229,6 +7241,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-39",
       "Artículo 39. Procedimiento de autorización y requisitos"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-53",
+      "Artículo 53. Objeto, importes y dotación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-71",
+      "Artículo 71. Beneficiarios."
     ]
   ],
   "nie": [
@@ -10647,6 +10671,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-59",
       "Artículo 59. Polvorines subterráneos."
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
     ]
   ],
   "nimf": [
@@ -10805,6 +10835,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-79",
       "Artículo 79. Obras que alteren sensiblemente el relieve"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "nival": [

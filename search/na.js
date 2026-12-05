@@ -3767,6 +3767,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación requerida para el abanderami"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "navegaciones": [
@@ -7489,6 +7495,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Consejo Asesor de TURESPAÑA."
+    ],
+    [
+      "BOE-A-2010-4055",
+      "title1",
+      "art-3",
+      "Artículo 3. Presidencia y Vicepresidencia."
     ]
   ],
   "naviero": [
@@ -10013,6 +10025,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-34",
       "Artículo 34. Saludos entre buques de la Armada y plazas"
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "navieros": [
@@ -10903,6 +10921,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-11",
       "Artículo 11. Servicios interoperables de información ge"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "navegabilidad": [
@@ -11121,6 +11145,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-15",
       "Artículo 15. Pago de las tasas."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "nacimiento": [
@@ -13449,6 +13479,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-26",
       "Artículo 26. Tipos de áreas incluidas en la Red."
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-13",
+      "Artículo 13. Actuaciones de restauración forestal y med"
     ]
   ],
   "nacera": [
@@ -13841,6 +13877,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-10",
       "Artículo 10. Suspensión del derecho a la protección."
+    ],
+    [
+      "BOE-A-2009-21160",
+      "title2",
+      "art-4",
+      "Artículo 4. Eliminación del periodo de espera para ser "
     ]
   ],
   "navidad": [
@@ -15911,6 +15953,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-7",
       "Artículo 7. El Patronato."
+    ],
+    [
+      "BOE-A-2010-562",
+      "title1",
+      "art-7",
+      "Artículo 7. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición y funcionamiento."
     ]
   ],
   "nauticos": [
@@ -18903,6 +18957,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-206",
       "Artículo 206. Legitimación para impugnar."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "nace": [
@@ -19775,6 +19835,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-17-2012-de-27-de-dici",
       "Artículo cuarto. Modificación de la Ley 17/2012, de 27 "
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-31",
+      "Artículo 31. Requisitos de instalaciones de los centros"
     ]
   ],
   "nacidos": [
@@ -20119,6 +20185,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-53",
+      "Artículo 53. Objeto, importes y dotación."
     ]
   ],
   "nacionalizado": [
@@ -20189,6 +20267,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-6",
       "Artículo 6. Garantía de acceso a bordo a la copia del A"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "nacimientos": [
@@ -20847,6 +20931,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-255",
       "Artículo 255. Obligación de pago del flete."
+    ],
+    [
+      "BOE-A-2010-4219",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones del centinela."
     ]
   ],
   "narraran": [
@@ -21639,6 +21729,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-13",
       "Artículo 13. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2010-4055",
+      "title1",
+      "art-4",
+      "Artículo 4. Vocalías y Secretaría."
     ]
   ],
   "nasas": [
@@ -22423,6 +22519,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-24",
       "Artículo 24. Accesibilidad y lenguaje claro, inclusivo "
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "narcoticas": [
@@ -22817,6 +22919,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-12",
       "Artículo 12. Seguimiento y control de los animales proc"
+    ],
+    [
+      "BOE-A-2010-4130",
+      "title1",
+      "art-5",
+      "Artículo 5. Formación del profesorado."
     ]
   ],
   "navegando": [

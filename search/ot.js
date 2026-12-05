@@ -12743,6 +12743,60 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-11",
       "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title2",
+      "art-2",
+      "Artículo 2. Sistema de catalogación adoptado."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación del Sistema de Catalog"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title2",
+      "art-6",
+      "Artículo 6. Artículos objeto de catalogación e inclusió"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-8",
+      "Artículo 8. Autoridades y órganos."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-9",
+      "Artículo 9. Director General de Armamento y Material."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title3",
+      "art-13",
+      "Artículo 13. Órgano Central del Servicio de Catalogació"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title5",
+      "art-21",
+      "Artículo 21. Cláusula contractual de catalogación."
     ]
   ],
   "otpce": [
@@ -13135,6 +13189,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-10",
       "Artículo 10. Prórrogas de los permisos."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title4",
+      "art-11",
+      "Artículo 11. Inscripción de los centros de reconocimien"
     ]
   ],
   "otorgaren": [
@@ -13811,6 +13871,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-56",
       "Artículo 56. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-35",
+      "Artículo 35. Objeto, requisitos y cuantía de la ayuda."
     ]
   ],
   "otorrinolaringologia": [
@@ -13849,6 +13915,14 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-43",
       "Artículo 43. Permisos ordinarios y extraordinarios."
+    ]
+  ],
+  "otono": [
+    [
+      "BOE-A-2010-1396",
+      "title3",
+      "art-22",
+      "Artículo 22. Objeto y requisitos."
     ]
   ]
 };

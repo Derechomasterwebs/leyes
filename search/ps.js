@@ -517,6 +517,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 29/2006, de 26 de j"
     ]
   ],
   "psicologicos": [
@@ -705,6 +711,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-49",
       "Artículo 49. Plazo de presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-21",
+      "Artículo 21. Contraste y discrepancia de informes de ap"
     ]
   ],
   "psicologica": [
@@ -1175,6 +1187,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title3",
+      "art-6",
+      "Artículo 6. El director."
     ]
   ],
   "psiquiatricos": [
@@ -1817,6 +1835,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-15",
+      "Artículo 15. Informe de aptitud psicofísica."
     ]
   ],
   "psicologico": [
@@ -3679,6 +3703,60 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title2",
+      "art-3",
+      "Artículo 3. Actividad de los centros de reconocimiento "
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title3",
+      "art-6",
+      "Artículo 6. El director."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title3",
+      "art-9",
+      "Artículo 9. Elementos materiales."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title4",
+      "art-11",
+      "Artículo 11. Inscripción de los centros de reconocimien"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title5",
+      "art-14",
+      "Artículo 14. Suspensión y cese de las actividades del c"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-15",
+      "Artículo 15. Informe de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-16",
+      "Artículo 16. Clases de informes de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-21",
+      "Artículo 21. Contraste y discrepancia de informes de ap"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-23",
+      "Artículo 23. Libro Registro de informes."
     ]
   ],
   "psicofisicas": [
@@ -4479,6 +4557,108 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-48",
       "Artículo 48. Activación e incorporación de reservistas "
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-centros-de-recon",
+      "Artículo único. Aprobación del Reglamento de centros de"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title2",
+      "art-3",
+      "Artículo 3. Actividad de los centros de reconocimiento "
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title3",
+      "art-4",
+      "Artículo 4. Elementos personales."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title3",
+      "art-5",
+      "Artículo 5. El titular."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title3",
+      "art-7",
+      "Artículo 7. Los facultativos."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title3",
+      "art-9",
+      "Artículo 9. Elementos materiales."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title4",
+      "art-10",
+      "Artículo 10. Acreditación de los centros de reconocimie"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title5",
+      "art-12",
+      "Artículo 12. Horario y presencia de los facultativos."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación en el régimen de funcionamien"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title5",
+      "art-14",
+      "Artículo 14. Suspensión y cese de las actividades del c"
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-19",
+      "Artículo 19. Informe de no apto."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title7",
+      "art-25",
+      "Artículo 25. Datos que han de figurar en el Registro."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title8",
+      "art-26",
+      "Artículo 26. Inspecciones."
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-22",
+      "Artículo 22. Modificación del Texto Articulado de la Le"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "psiquiatrico": [
@@ -5089,6 +5269,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "art-18",
       "Artículo 18. Conservación y custodia de la receta médic"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title4",
+      "art-22",
+      "Artículo 22. Modificación del Texto Articulado de la Le"
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "psicologicas": [
@@ -5993,6 +6185,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-34",
       "Artículo 34. Clasificación de las funciones."
+    ],
+    [
+      "BOE-A-2010-2161",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones y niveles de cualificación"
     ]
   ],
   "psicotropos": [
@@ -6193,6 +6391,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-21",
       "Artículo 21. Datos que han de figurar en los Registros."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title3",
+      "art-4",
+      "Artículo 4. Elementos personales."
     ]
   ],
   "psicometricas": [

@@ -6635,6 +6635,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title2",
+      "art-11",
+      "Artículo 11. Medidas extraordinarias para la dinamizaci"
     ]
   ],
   "eurorregion": [
@@ -6739,6 +6745,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title7",
       "art-42",
       "Artículo 42. Tipo de interés definitivo a aplicar a efe"
+    ],
+    [
+      "BOE-A-2010-6291",
+      "title2",
+      "art-2",
+      "Artículo 2. Derechos de Cobro susceptibles de cesión al"
     ]
   ],
   "euromediterraneo": [

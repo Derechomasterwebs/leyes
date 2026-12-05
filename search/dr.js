@@ -1903,6 +1903,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-11",
       "Artículo 11. Participación en programas de movilidad de"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-17",
+      "Artículo 17. Denominación de los centros de enseñanzas "
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-26",
+      "Artículo 26. Relación numérica profesor-alumnado."
     ]
   ],
   "drenajes": [
@@ -2025,6 +2043,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title42",
       "art-29-4",
       "Artículo 29. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "drogodependencias": [

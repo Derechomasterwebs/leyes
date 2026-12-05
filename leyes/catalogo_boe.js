@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-05T17:04:26.889968+00:00",
-  "totalNormas": 2330,
+  "actualizado": "2026-12-05T17:35:24.825555+00:00",
+  "totalNormas": 2380,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -294109,6 +294109,5433 @@ window.BOE_CATALOGO = {
       "relevancia": 3,
       "alias": [
         "9/2010"
+      ]
+    },
+    "BOE-A-2010-6044": {
+      "idBoe": "BOE-A-2010-6044",
+      "titulo": "Real Decreto 368/2010, de 26 de marzo, por el que se regulan las especificaciones y condiciones para el empleo del Documento Único Electrónico (DUE) para la puesta en marcha de las empresas individuales mediante el sistema de tramitación telemática.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100326",
+      "fechaPublicacion": "20100416",
+      "fechaActualizacionBoe": "20251219T123702Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100516",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/03/26/368",
+      "indiceScript": "leyes/BOE-A-2010-6044/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 2,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación de la disposición.",
+          "nota": "Ref. BOE-A-2010-6044 (vigencia 2010-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Puntos de Asesoramiento e Inicio de Tramitación.",
+          "nota": "Ref. BOE-A-2010-6044 (vigencia 2010-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Naturaleza y contenido del DUE.",
+          "nota": "Ref. BOE-A-2010-6044 (vigencia 2010-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Trámites que la empresa individual puede realizar con el Documento Único Electrónico (DUE).",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Tramitación del Documento Único Electrónico (DUE).",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comunicación de modificaciones por las Administraciones públicas.",
+          "nota": "Ref. BOE-A-2010-6044 (vigencia 2010-05-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Protección de datos personales.",
+          "nota": "Ref. BOE-A-2010-6044 (vigencia 2010-05-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "368/2010",
+        "due"
+      ]
+    },
+    "BOE-A-2010-5879": {
+      "idBoe": "BOE-A-2010-5879",
+      "titulo": "Real Decreto-ley 6/2010, de 9 de abril, de medidas para el impulso de la recuperación económica y el empleo.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100409",
+      "fechaPublicacion": "20100413",
+      "fechaActualizacionBoe": "20251219T123701Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100414",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2010/04/09/6",
+      "indiceScript": "leyes/BOE-A-2010-5879/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 6,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Nueva deducción en el Impuesto sobre la Renta de las Personas Físicas por obras de mejora en la vivienda habitual.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ampliación del concepto de rehabilitación estructural en el Impuesto sobre el Valor Añadido y reducción del tipo de gravamen aplicable a la renovación y reparación de viviendas particulares.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ampliación del concepto de rehabilitación estructural en el Impuesto General Indirecto Canario.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Continuidad de los contratos públicos en determinadas situaciones concursales.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Continuidad en la aplicación del régimen de subvenciones en determinadas situaciones concursales.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ampliación de la libertad de amortización con mantenimiento de empleo a los años 2011 y 2012.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Simplificación de los requisitos para recuperar el Impuesto sobre el Valor Añadido en el caso de créditos incobrables.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Simplificación de los requisitos para recuperar el Impuesto General Indirecto Canario en el caso de créditos incobrables.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 95, de 20 de abril de 2010. Ref. BOE-A-2010-6225",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Habilitación a CESCE para que pueda instrumentar coberturas a la exportación en forma de garantías.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Renovación de la prórroga sobre excepciones a la aplicación de los nuevos criterios de valoración de suelo.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Medidas extraordinarias para la dinamización del sector turístico.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Programa del Instituto de Crédito Oficial de financiación directa a PYMES y autónomos.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Habilitación para la reinversión en activo circulante de la liquidez captada mediante el Fondo de Titulización de la Pequeña y Mediana Empresa.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Simplificación de las obligaciones de documentación de las operaciones vinculadas a cumplir por las entidades de reducida dimensión.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Inembargabilidad de ingresos mínimos familiares.",
+          "nota": "Se deroga por la disposición dorogatoria del Real Decreto-Ley 8/2011, de 1 de julio. Ref. BOE-A-2011-11641.",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Aplicación del tipo superreducido del Impuesto sobre el Valor Añadido a los servicios de dependencia que se presten mediante plazas concertadas o mediante precios derivados de concursos administrativos.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Exención en el Impuesto sobre la Renta de las Personas Físicas de las cantidades satisfechas por las empresas para el transporte colectivo de sus trabajadores.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Requisitos para determinadas emisiones dirigidas al público en general.",
+          "nota": "Redactado el párrafo segundo del apartado 2 conforme a la corrección de errores publicada en BOE núm. 93, de 17 de abril de 2010. Ref. BOE-A-2010-6102",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Empresas de servicios energéticos.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Especialidades en la contratación de empresas de servicios energéticos en el sector público.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Cobertura financiera de eventuales desfases temporales por desajustes en las liquidaciones de las actividades reguladas en el sector eléctrico.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Mecanismo transitorio de financiación del déficit en las actividades reguladas en el sector eléctrico hasta la titulización",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Habilitación legal del gestor de cargas.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Servicios de recarga energética.",
+          "nota": "Se deroga por la disposición derogatoria única.1.b) de la Ley 24/2013, de 26 de diciembre. Ref. BOE-A-2013-13645.",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen jurídico de los sistemas institucionales de protección a efectos de su consideración como grupos consolidables de entidades de crédito.",
+          "nota": "Ref. BOE-A-2010-5879 (vigencia 2010-04-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2010"
+      ]
+    },
+    "BOE-A-2010-5944": {
+      "idBoe": "BOE-A-2010-5944",
+      "titulo": "Real Decreto 335/2010, de 19 de marzo, por el que se regula el derecho a efectuar declaraciones en aduana y la figura del representante aduanero.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100319",
+      "fechaPublicacion": "20100414",
+      "fechaActualizacionBoe": "20251219T123701Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100415",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/03/19/335",
+      "indiceScript": "leyes/BOE-A-2010-5944/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Personas capacitadas.",
+          "nota": "Ref. BOE-A-2010-5944 (vigencia 2010-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Presentación de declaraciones en nombre propio y por cuenta propia.",
+          "nota": "Ref. BOE-A-2010-5944 (vigencia 2010-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Representación aduanera.",
+          "nota": "Ref. BOE-A-2010-5944 (vigencia 2010-04-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condición de representante aduanero.",
+          "nota": "Se modifica por el art. 1.1 del Real Decreto 285/2014, de 25 de abril. Ref. BOE-A-2014-5109.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Poder de representación en aduanas.",
+          "nota": "Ref. BOE-A-2010-5944 (vigencia 2010-04-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "335/2010"
+      ]
+    },
+    "BOE-A-2010-6291": {
+      "idBoe": "BOE-A-2010-6291",
+      "titulo": "Real Decreto 437/2010, de 9 de abril, por el que se desarrolla la regulación del proceso de titulización del déficit del sistema eléctrico.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100409",
+      "fechaPublicacion": "20100421",
+      "fechaActualizacionBoe": "20251219T123701Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100422",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/04/09/437",
+      "indiceScript": "leyes/BOE-A-2010-6291/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 7,
+      "articulosConHistorial": 15,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto del real decreto.",
+          "nota": "Ref. BOE-A-2010-6291 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Derechos de Cobro susceptibles de cesión al Fondo de Titulización.",
+          "nota": "Se modifica el apartado 2.a) por el art. 41 del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Procedimiento para el cálculo del importe pendiente de cobro de los derechos que pueden ser cedidos al Fondo de Titulización.",
+          "nota": "Se sustituyen las referencias a la \"Comisión Nacional de Energía\" del apartado 1 por el art. único.1 del Real Decreto 417/2014, de 6 de junio. Ref. BOE-A-2014-6433.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Titulares iniciales de los derechos de cobro.",
+          "nota": "Ref. BOE-A-2010-6291 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cesiones de derechos de cobro realizadas por los titulares iniciales.",
+          "nota": "Ref. BOE-A-2010-6291 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Procedimiento de cesión al Fondo de Titulización del Déficit del Sistema Eléctrico.",
+          "nota": "Se sustituyen las referencias a la \"Comisión Nacional de Energía\" y se modifica el apartado 6 por el art. único.1 y 2 del Real Decreto 417/2014, de 6 de junio. Ref. BOE-A-2014-6433.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Precio de cesión de los derechos de cobro.",
+          "nota": "Se modifica el apartado 3 por el art. único.2 del Real Decreto 1307/2011, de 26 de septiembre. Ref. BOE-A-2011-15941.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Activo del Fondo de Titulización.",
+          "nota": "Ref. BOE-A-2010-6291 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Procedimiento para el cálculo del importe pendiente de cobro de los derechos de cobro cedidos al Fondo.",
+          "nota": "Se sustituyen las referencias a la \"Comisión Nacional de Energía\" del apartado 1 por el art. único.1 del Real Decreto 417/2014, de 6 de junio. Ref. BOE-A-2014-6433.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Flujos de pago generados por los derechos de cobro cedidos al Fondo de Titulización.",
+          "nota": "Se sustituyen las referencias a la \"Comisión Nacional de Energía\" por el art. único.1 del Real Decreto 417/2014, de 6 de junio. Ref. BOE-A-2014-6433.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Pasivo del Fondo de Titulización.",
+          "nota": "Se modifica el apartado 2 por el art. único.3 del Real Decreto 1307/2011, de 26 de septiembre. Ref. BOE-A-2011-15941.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Procedimiento de selección de las entidades colocadoras y suscriptoras.",
+          "nota": "Se modifica el apartado 1 por el art. único.3 del Real Decreto 417/2014, de 6 de junio. Ref. BOE-A-2014-6433.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Desfases de tesorería.",
+          "nota": "Ref. BOE-A-2010-6291 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Relación de titulares.",
+          "nota": "Se sustituyen las referencias a la \"Comisión Nacional de Energía\" por el art. único.1 del Real Decreto 417/2014, de 6 de junio. Ref. BOE-A-2014-6433.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Derechos de información de los titulares.",
+          "nota": "Se sustituyen las referencias a la \"Comisión Nacional de Energía\" por el art. único.1 del Real Decreto 417/2014, de 6 de junio. Ref. BOE-A-2014-6433.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Creación y adscripción de la Comisión Interministerial.",
+          "nota": "Se modifica el apartado 2 por el art. único.4 del Real Decreto 417/2014, de 6 de junio. Ref. BOE-A-2014-6433.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Composición.",
+          "nota": "Se modifica por el art. único.5 del Real Decreto 417/2014, de 6 de junio. Ref. BOE-A-2014-6433.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Funciones.",
+          "nota": "Se modifica el último párrafo por el art. único.6 del Real Decreto 417/2014, de 6 de junio. Ref. BOE-A-2014-6433.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Funcionamiento.",
+          "nota": "Se modifica el apartado 2 por el art. único.7 del Real Decreto 417/2014, de 6 de junio. Ref. BOE-A-2014-6433.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Asesoramiento técnico.",
+          "nota": "Se sustituyen las referencias a la \"Comisión Nacional de Energía\" por el art. único.1 del Real Decreto 417/2014, de 6 de junio. Ref. BOE-A-2014-6433.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Coste económico.",
+          "nota": "Ref. BOE-A-2010-6291 (vigencia 2010-04-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "437/2010"
+      ]
+    },
+    "BOE-A-2010-5662": {
+      "idBoe": "BOE-A-2010-5662",
+      "titulo": "Real Decreto 303/2010, de 15 de marzo, por el que se establecen los requisitos mínimos de los centros que impartan enseñanzas artísticas reguladas en la ley Orgánica 2/2006, de 3 de mayo, de Educación.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100315",
+      "fechaPublicacion": "20100409",
+      "fechaActualizacionBoe": "20251219T123700Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100410",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/03/15/303",
+      "indiceScript": "leyes/BOE-A-2010-5662/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 34,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 34,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Centros docentes públicos y privados.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos generales de instalaciones de los centros docentes de enseñanzas artísticas.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Número de puestos escolares.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Denominación de los centros docentes de enseñanzas artísticas profesionales de música.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos mínimos relativos a las instalaciones de los centros de enseñanzas artísticas profesionales de música.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Relaciones numéricas profesor-alumnado en los centros de enseñanzas artísticas profesionales de música.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Denominación de los centros docentes de enseñanzas artísticas profesionales de danza.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos mínimos relativos a las instalaciones de los centros de enseñanzas artísticas profesionales de danza.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Relación numérica profesor-alumnado en los centros de enseñanzas artísticas profesionales de danza.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Denominación de los centros de enseñanzas artísticas profesionales de Artes Plásticas y Diseño.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Requisitos relativos a las instalaciones de los centros de enseñanzas artísticas profesionales de Artes Plásticas y Diseño.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Relación numérica profesorado-alumnado.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Enseñanzas en los Centros docentes integrados.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Requisitos para ejercer la docencia en las enseñanzas artísticas profesionales.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Formación pedagógica y didáctica del profesorado de enseñanzas artísticas profesionales.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Denominación de los centros de enseñanzas artísticas superiores.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Centros privados superiores de enseñanzas artísticas.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Requisitos relativos a las instalaciones de los centros superiores de enseñanzas artísticas.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Requisitos para ejercer la docencia en las enseñanzas artísticas superiores.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Requisitos de los centros de enseñanzas artísticas superiores de música.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Relación numérica profesor-alumnado.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Requisitos de los centros de enseñanzas artísticas superiores de danza.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Relación numérica profesor-alumnado.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Requisitos de los centros de enseñanzas artísticas superiores de arte dramático.",
+          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "303/2010",
+        "2/2006"
+      ]
+    },
+    "BOE-A-2010-5293": {
+      "idBoe": "BOE-A-2010-5293",
+      "titulo": "Ley 8/2010, de 31 de marzo, por la que se establece el régimen sancionador previsto en los Reglamentos (CE) relativos al registro, a la evaluación, a la autorización y a la restricción de las sustancias y mezclas químicas (REACH) y sobre la clasificación, el etiquetado y el envasado de sustancias y mezclas (CLP), que lo modifica.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100331",
+      "fechaPublicacion": "20100401",
+      "fechaActualizacionBoe": "20251219T123656Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100402",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2010/03/31/8",
+      "indiceScript": "leyes/BOE-A-2010-5293/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Competencias administrativas.",
+          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Intercambio de información con las comunidades autónomas.",
+          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Sujetos responsables de las infracciones.",
+          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Infracciones derivadas del Reglamento (CE) n.º 1907/2006.",
+          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Infracciones derivadas del Reglamento (CE) n.º 1272/2008.",
+          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Clasificación de las sanciones.",
+          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Graduación de las sanciones.",
+          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencias sancionadoras.",
+          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Procedimiento.",
+          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Prescripción de las infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Concurrencia de sanciones.",
+          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Medidas de carácter provisional.",
+          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Reparación del daño e indemnización.",
+          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Multas coercitivas y ejecución subsidiaria.",
+          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "8/2010",
+        "ce",
+        "reach",
+        "clp"
+      ]
+    },
+    "BOE-A-2010-5294": {
+      "idBoe": "BOE-A-2010-5294",
+      "titulo": "Real Decreto-ley 5/2010, de 31 de marzo, por el que se amplía la vigencia de determinadas medidas económicas de carácter temporal.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100331",
+      "fechaPublicacion": "20100401",
+      "fechaActualizacionBoe": "20251219T123656Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100401",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2010/03/31/5",
+      "indiceScript": "leyes/BOE-A-2010-5294/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Cómputo de pérdidas en los supuestos de reducción obligatoria de capital social en la sociedad anónima y de disolución en las sociedades anónimas y de responsabilidad limitada.",
+          "nota": "Ref. BOE-A-2010-5294 (vigencia 2010-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Reequilibrio económico financiero de las concesiones de autopistas de peaje.",
+          "nota": "Ref. BOE-A-2010-5294 (vigencia 2010-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Subvención extraordinaria para el fomento del transporte aéreo de pasajeros.",
+          "nota": "Ref. BOE-A-2010-5294 (vigencia 2010-04-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prórroga de la acreditación de inversiones y finalización de obras del Fondo Estatal de Inversión Local 2009.",
+          "nota": "Ref. BOE-A-2010-5294 (vigencia 2010-04-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2010"
+      ]
+    },
+    "BOE-A-2010-5096": {
+      "idBoe": "BOE-A-2010-5096",
+      "titulo": "Real Decreto 302/2010, de 15 de marzo, por el que se establece la separación de juzgados de primera instancia y juzgados de instrucción en los partidos judiciales de Orihuela (Alicante), Gandía y Torrent (Valencia).",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100315",
+      "fechaPublicacion": "20100329",
+      "fechaActualizacionBoe": "20251219T123654Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100330",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/03/15/302",
+      "indiceScript": "leyes/BOE-A-2010-5096/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-5096 (vigencia 2010-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Separación de juzgados de primera instancia e instrucción en juzgados de primera instancia y de instrucción.",
+          "nota": "Ref. BOE-A-2010-5096 (vigencia 2010-03-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Relaciones de puestos de trabajo del personal al servicio de la Administración de Justicia.",
+          "nota": "Ref. BOE-A-2010-5096 (vigencia 2010-03-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "302/2010"
+      ]
+    },
+    "BOE-A-2010-5030": {
+      "idBoe": "BOE-A-2010-5030",
+      "titulo": "Real Decreto-ley 4/2010, de 26 de marzo, de racionalización del gasto farmacéutico con cargo al Sistema Nacional de Salud.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100326",
+      "fechaPublicacion": "20100327",
+      "fechaActualizacionBoe": "20251219T123653Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100328",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2010/03/26/4",
+      "indiceScript": "leyes/BOE-A-2010-5030/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Reducción del precio de los medicamentos genéricos.",
+          "nota": "Ref. BOE-A-2010-5030 (vigencia 2010-04-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Excepciones a la reducción de precios.",
+          "nota": "Ref. BOE-A-2010-5030 (vigencia 2010-04-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2010"
+      ]
+    },
+    "BOE-A-2010-5037": {
+      "idBoe": "BOE-A-2010-5037",
+      "titulo": "Real Decreto 367/2010, de 26 de marzo, de modificación de diversos reglamentos del área de medio ambiente para su adaptación a la Ley 17/2009, de 23 de noviembre, sobre el libre acceso a las actividades de servicios y su ejercicio, y a la Ley 25/2009, de 22 de diciembre, de modificación de diversas leyes para su adaptación a la Ley de libre acceso a actividades de servicios y su ejercicio.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100326",
+      "fechaPublicacion": "20100327",
+      "fechaActualizacionBoe": "20251219T123653Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100328",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/03/26/367",
+      "indiceScript": "leyes/BOE-A-2010-5037/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación del Reglamento para la ejecución de la Ley de Pesca Fluvial de 20 de febrero de 1942, aprobado por el Decreto de 6 de abril de 1943.",
+          "nota": "Ref. BOE-A-2010-5037 (vigencia 2010-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación del Reglamento de Montes, aprobado por el Decreto 485/1962, de 22 de febrero.",
+          "nota": "Ref. BOE-A-2010-5037 (vigencia 2010-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación del Reglamento de ejecución de la Ley de caza de 4 de abril de 1970, aprobado por el Decreto 506/1971, de 25 de marzo.",
+          "nota": "Ref. BOE-A-2010-5037 (vigencia 2010-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del Reglamento de incendios forestales, aprobado por el Decreto 3769/1972, de 23 de diciembre.",
+          "nota": "Ref. BOE-A-2010-5037 (vigencia 2010-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación del Reglamento del Dominio Público Hidráulico aprobado por el Real Decreto 849/1986, de 11 de abril.",
+          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 283, de 23 de noviembre de 2010. Ref. BOE-A-2010-17977.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación del Reglamento General para Desarrollo y Ejecución de la Ley 22/1988, de 28 de julio, de Costas, aprobado por el Real Decreto 1471/1989, de 1 de diciembre.",
+          "nota": "Ref. BOE-A-2010-5037 (vigencia 2010-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación del Reglamento de residuos tóxicos y peligrosos aprobado por el Real Decreto 833/1988, de 20 de julio.",
+          "nota": "Ref. BOE-A-2010-5037 (vigencia 2010-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación del Reglamento para el desarrollo y ejecución de la Ley 11/1997, de 24 de abril, de Envases y Residuos de Envases, aprobado por el Real Decreto 782/1998, de 30 de abril.",
+          "nota": "Ref. BOE-A-2010-5037 (vigencia 2010-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Real Decreto 1378/1999, de 27 de agosto, por el que se establecen las medidas para la eliminación y gestión de los policlorobifenilos, policloroterfenilos y aparatos que los contengan.",
+          "nota": "Ref. BOE-A-2010-5037 (vigencia 2010-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modificación del Real Decreto 1481/2001, de 27 de diciembre, por el que se regula la eliminación de residuos mediante su depósito en vertedero.",
+          "nota": "Ref. BOE-A-2010-5037 (vigencia 2010-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación del Real Decreto 1383/2002, de 20 de diciembre, sobre gestión de vehículos al final de su vida útil.",
+          "nota": "Ref. BOE-A-2010-5037 (vigencia 2010-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificación del Real Decreto 653/2003, de 30 de mayo, de incineración de residuos.",
+          "nota": "Ref. BOE-A-2010-5037 (vigencia 2010-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación del Real Decreto 208/2005, de 25 de febrero, de residuos de aparatos eléctricos y electrónicos.",
+          "nota": "Ref. BOE-A-2010-5037 (vigencia 2010-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modificación del Real Decreto 1619/2005, de 30 de diciembre, sobre la gestión de neumáticos fuera de uso.",
+          "nota": "Ref. BOE-A-2010-5037 (vigencia 2010-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación del Real Decreto 679/2006, de 2 de junio, por el que se regula la gestión de los aceites industriales usados.",
+          "nota": "Ref. BOE-A-2010-5037 (vigencia 2010-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificación del Real Decreto 106/2008, de 1 de febrero, sobre pilas y acumuladores y la gestión ambiental de sus residuos.",
+          "nota": "Ref. BOE-A-2010-5037 (vigencia 2010-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modificación del Real Decreto 117/2003, de 31 de enero, de limitación de emisiones de compuestos orgánicos volátiles debidas al uso de disolventes en determinadas actividades.",
+          "nota": "Ref. BOE-A-2010-5037 (vigencia 2010-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación del Reglamento para el desarrollo y ejecución de la Ley 16/2002, de 1 de julio, de prevención y control integrados de la contaminación, aprobado por el Real Decreto 509/2007, de 20 de abril.",
+          "nota": "Ref. BOE-A-2010-5037 (vigencia 2010-03-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Modificación del Real Decreto 178/2004, de 30 de enero, por el que se aprueba el reglamento general para el desarrollo y ejecución de la ley 9/2003, de 25 de abril, por la que se establece el régimen jurídico de la utilización confinada, liberación voluntaria y comercialización de organismos modificados genéticamente.",
+          "nota": "Redactado el apartado 5 c) conforme a la corrección de errores publicada en BOE núm. 283, de 23 de noviembre de 2010. Ref. BOE-A-2010-17977.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "367/2010",
+        "17/2009",
+        "25/2009"
+      ]
+    },
+    "BOE-A-2010-4767": {
+      "idBoe": "BOE-A-2010-4767",
+      "titulo": "Real Decreto 341/2010, de 19 de marzo, por el que se desarrollan determinadas obligaciones de información para actividades que se incorporan al régimen de comercio de derechos de emisión de gases de efecto invernadero.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100319",
+      "fechaPublicacion": "20100323",
+      "fechaActualizacionBoe": "20251219T123652Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100324",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/03/19/341",
+      "indiceScript": "leyes/BOE-A-2010-4767/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-4767 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-4767 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Estimación de las emisiones de los años 2007 y 2008.",
+          "nota": "Ref. BOE-A-2010-4767 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Verificación de los datos de emisiones.",
+          "nota": "Ref. BOE-A-2010-4767 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Notificación de los datos de emisiones.",
+          "nota": "Ref. BOE-A-2010-4767 (vigencia 2010-03-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "341/2010"
+      ]
+    },
+    "BOE-A-2010-4851": {
+      "idBoe": "BOE-A-2010-4851",
+      "titulo": "Real Decreto 244/2010, de 5 de marzo, por el que se aprueba el Reglamento regulador de la actividad de instalación y mantenimiento de equipos y sistemas de telecomunicación.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100305",
+      "fechaPublicacion": "20100324",
+      "fechaActualizacionBoe": "20251219T123652Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100325",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/03/05/244",
+      "indiceScript": "leyes/BOE-A-2010-4851/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-regulador-de-la-act",
+          "titulo": "Artículo único. Aprobación del Reglamento regulador de la actividad de instalación y mantenimiento de equipos y sistemas de telecomunicación.",
+          "nota": "Ref. BOE-A-2010-4851 (vigencia 2010-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Concepto de empresa instaladora.",
+          "nota": "Ref. BOE-A-2010-4851 (vigencia 2010-03-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Declaración responsable ante el Registro de empresas instaladoras de telecomunicación.",
+          "nota": "Se modifica el apartado 1.a) por la disposición final 1 del Real Decreto 330/2016, de 9 de septiembre. Ref. BOE-A-2016-8429#df.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Registro de empresas instaladoras de telecomunicación.",
+          "nota": "Ref. BOE-A-2010-4851 (vigencia 2010-03-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "244/2010"
+      ]
+    },
+    "BOE-A-2010-4219": {
+      "idBoe": "BOE-A-2010-4219",
+      "titulo": "Real Decreto 194/2010, de 26 de febrero, por el que se aprueban las Normas sobre seguridad en las Fuerzas Armadas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100226",
+      "fechaPublicacion": "20100315",
+      "fechaActualizacionBoe": "20251219T123646Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100501",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/02/26/194",
+      "indiceScript": "leyes/BOE-A-2010-4219/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 33,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 33,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion",
+          "titulo": "Artículo único. Aprobación.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. La seguridad en las Fuerzas Armadas.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Zonas de seguridad exterior de las unidades.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Seguridad en el interior de las unidades.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Responsable de la seguridad.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Formación.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Plan de seguridad.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contenido.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Colaboración de la seguridad privada.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 77, de 30 de marzo de 2010. Ref. BOE-A-2010-5209",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Difusión del plan de seguridad.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Jefe de seguridad de la unidad.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Guardias de seguridad.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Carácter de los componentes de la guardia de seguridad.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Nombramiento del personal.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Duración de la guardia de seguridad.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Revista y relevo de la guardia de seguridad.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Jefe de la guardia de seguridad.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Auxiliares del jefe de la guardia de seguridad.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Cabo de guardia.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Tropa y marinería de guardia.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Transmisión de órdenes.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Centinela.",
+          "nota": "Ref. BOE-A-2010-4219 (vigencia 2010-05-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "194/2010"
+      ]
+    },
+    "BOE-A-2010-4398": {
+      "idBoe": "BOE-A-2010-4398",
+      "titulo": "Real Decreto 202/2010, de 1 de marzo, por el que se establecen las bases reguladoras para la concesión de ayudas a las agrupaciones de productores de plantas vivas y productos de la floricultura para mejorar la producción, la comercialización y la formación del sector.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100301",
+      "fechaPublicacion": "20100316",
+      "fechaActualizacionBoe": "20251219T123645Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100317",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/03/01/202",
+      "indiceScript": "leyes/BOE-A-2010-4398/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 3,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y líneas de ayuda.",
+          "nota": "Se modifica el apartado 2.c) por el art. único.1 del Real Decreto 863/2010, de 2 de julio. Ref. BOE-A-2010-10543",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Beneficiarios y requisitos.",
+          "nota": "Ref. BOE-A-2010-4398 (vigencia 2010-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Plan de acción.",
+          "nota": "Ref. BOE-A-2010-4398 (vigencia 2010-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objeto.",
+          "nota": "Ref. BOE-A-2010-4398 (vigencia 2010-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Actuaciones subvencionables.",
+          "nota": "Ref. BOE-A-2010-4398 (vigencia 2010-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Límite y cuantía de la ayuda.",
+          "nota": "Ref. BOE-A-2010-4398 (vigencia 2010-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Objeto.",
+          "nota": "Ref. BOE-A-2010-4398 (vigencia 2010-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Actuaciones subvencionables.",
+          "nota": "Ref. BOE-A-2010-4398 (vigencia 2010-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Límite y cuantía de la ayuda.",
+          "nota": "Ref. BOE-A-2010-4398 (vigencia 2010-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Objeto.",
+          "nota": "Se modifica el apartado 1 por el art. único.3 del Real Decreto 863/2010, de 2 de julio. Ref. BOE-A-2010-10543",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Actuaciones subvencionables.",
+          "nota": "Se modifica el apartado 1 por el art. único.4 del Real Decreto 863/2010, de 2 de julio. Ref. BOE-A-2010-10543",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Límite y cuantía de la ayuda.",
+          "nota": "Se modifica el apartado 1 por el art. único.5 del Real Decreto 863/2010, de 2 de julio. Ref. BOE-A-2010-10543",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Límite conjunto de la ayuda.",
+          "nota": "Se modifica por el art. único.6 del Real Decreto 863/2010, de 2 de julio. Ref. BOE-A-2010-10543",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Solicitudes de ayudas.",
+          "nota": "Ref. BOE-A-2010-4398 (vigencia 2010-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Compatibilidad de la ayuda.",
+          "nota": "Se modifica el apartado 2.c) y .d) por el art. único.7 del Real Decreto 863/2010, de 2 de julio. Ref. BOE-A-2010-10543",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Distribución de fondos y criterios de prioridad.",
+          "nota": "Ref. BOE-A-2010-4398 (vigencia 2010-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Gestión de las subvenciones.",
+          "nota": "Ref. BOE-A-2010-4398 (vigencia 2010-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Reintegro de las ayudas.",
+          "nota": "Ref. BOE-A-2010-4398 (vigencia 2010-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Informes anuales.",
+          "nota": "Ref. BOE-A-2010-4398 (vigencia 2010-03-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "202/2010"
+      ]
+    },
+    "BOE-A-2010-4399": {
+      "idBoe": "BOE-A-2010-4399",
+      "titulo": "Real Decreto 207/2010, de 26 de febrero, por el que se establecen las condiciones del uso tutelado de técnicas, tecnologías y procedimientos sanitarios y se modifica el Real Decreto 1207/2006, de 20 de octubre, por el que se regula la gestión del Fondo de cohesión sanitaria.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100226",
+      "fechaPublicacion": "20100316",
+      "fechaActualizacionBoe": "20251219T123645Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100317",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/02/26/207",
+      "indiceScript": "leyes/BOE-A-2010-4399/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-4399 (vigencia 2010-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Autorización del uso tutelado.",
+          "nota": "Ref. BOE-A-2010-4399 (vigencia 2010-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Condiciones para la realización del uso tutelado.",
+          "nota": "Ref. BOE-A-2010-4399 (vigencia 2010-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones y obligaciones del órgano evaluador tutelador.",
+          "nota": "Ref. BOE-A-2010-4399 (vigencia 2010-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Protocolo del uso tutelado.",
+          "nota": "Ref. BOE-A-2010-4399 (vigencia 2010-03-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Acceso a las técnicas, tecnologías y procedimientos sometidos a uso tutelado.",
+          "nota": "Ref. BOE-A-2010-4399 (vigencia 2010-03-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "207/2010",
+        "1207/2006"
+      ]
+    },
+    "BOE-A-2010-4172": {
+      "idBoe": "BOE-A-2010-4172",
+      "titulo": "Real Decreto 198/2010, de 26 de febrero, por el que se adaptan determinadas disposiciones relativas al sector eléctrico a lo dispuesto en la Ley 25/2009, de modificación de diversas leyes para su adaptación a la ley sobre el libre acceso a las actividades de servicios y su ejercicio.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100226",
+      "fechaPublicacion": "20100313",
+      "fechaActualizacionBoe": "20251219T123644Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100314",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/02/26/198",
+      "indiceScript": "leyes/BOE-A-2010-4172/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-del-real-decreto-1110-2007-de-",
+          "titulo": "Artículo primero. Modificación del Real Decreto 1110/2007, de 24 de agosto, por el que se aprueba el Reglamento unificado de puntos de medida del sistema eléctrico.",
+          "nota": "Ref. BOE-A-2010-4172 (vigencia 2010-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-del-real-decreto-2019-1997-de-",
+          "titulo": "Artículo segundo. Modificación del Real Decreto 2019/1997, de 26 de diciembre, por el que se organiza y regula el mercado de producción de energía eléctrica.",
+          "nota": "Ref. BOE-A-2010-4172 (vigencia 2010-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-del-real-decreto-1955-2000-de-",
+          "titulo": "Artículo tercero. Modificación del Real Decreto 1955/2000, de 1 de diciembre, por el que se regulan las actividades de transporte, distribución, comercialización, suministro y procedimientos de autorización de instalaciones de energía eléctrica.",
+          "nota": "Redactados los apartados 1, 2, 8, 12 y 13 conforme a la corrección de errores publicada en el BOE núm. 122, de 19 de mayo de 2010. Ref. BOE-A-2010-8031",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-modificacion-real-decreto-661-2007-de-25-de-",
+          "titulo": "Artículo cuarto. Modificación Real Decreto 661/2007, de 25 de mayo, por el que se regula la actividad de producción de energía eléctrica en régimen especial.",
+          "nota": "Ref. BOE-A-2010-4172 (vigencia 2010-03-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "198/2010",
+        "25/2009"
+      ]
+    },
+    "BOE-A-2010-4174": {
+      "idBoe": "BOE-A-2010-4174",
+      "titulo": "Real Decreto 200/2010, de 26 de febrero, por el que se modifica el Real Decreto 1882/1978, de 26 de julio, sobre canales de comercialización de productos agropecuarios y pesqueros para la alimentación y el Real Decreto 225/2006, de 24 de febrero, por el que se regulan determinados aspectos de las ventas a distancia y la inscripción en el Registro de empresas de ventas a distancia, para su adaptación a la Directiva 2006/123/CE del Parlamento europeo y del Consejo, de 12 de diciembre de 2006, relativa a los servicios en el mercado interior.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100226",
+      "fechaPublicacion": "20100313",
+      "fechaActualizacionBoe": "20251219T123644Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100314",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/02/26/200",
+      "indiceScript": "leyes/BOE-A-2010-4174/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-del-real-decreto-1882-1978-de-",
+          "titulo": "Artículo primero. Modificación del Real Decreto 1882/1978, de 26 de julio, sobre canales de comercialización de productos agropecuarios y pesqueros para la alimentación.",
+          "nota": "Ref. BOE-A-2010-4174 (vigencia 2010-09-13)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+          "titulo": "Artículo segundo. Modificación del Real Decreto 225/2006, de 24 de febrero, por el que se regulan determinados aspectos de las ventas a distancia y la inscripción en el Registro de empresas de ventas a distancia.",
+          "nota": "Ref. BOE-A-2010-4174 (vigencia 2010-03-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "200/2010",
+        "1882/1978",
+        "225/2006"
+      ]
+    },
+    "BOE-A-2010-4175": {
+      "idBoe": "BOE-A-2010-4175",
+      "titulo": "Real Decreto 201/2010, de 26 de febrero, por el que se regula el ejercicio de la actividad comercial en régimen de franquicia y la comunicación de datos al registro de franquiciadores.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100226",
+      "fechaPublicacion": "20100313",
+      "fechaActualizacionBoe": "20251219T123644Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100314",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/02/26/201",
+      "indiceScript": "leyes/BOE-A-2010-4175/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 3,
+      "articulosConHistorial": 10,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica por la disposición final 1.1 del Real Decreto 553/2019, de 27 de septiembre. Ref. BOE-A-2019-15229#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Actividad comercial en régimen de franquicia.",
+          "nota": "Ref. BOE-A-2010-4175 (vigencia 2010-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Información precontractual al potencial franquiciado.",
+          "nota": "Se modifica por la disposición final 1.2 del Real Decreto 553/2019, de 27 de septiembre. Ref. BOE-A-2019-15229#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Deber de confidencialidad del franquiciado.",
+          "nota": "Ref. BOE-A-2010-4175 (vigencia 2010-03-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se derogan por la disposición derogatoria única.1.c) del Real Decreto-ley 20/2018, de 7 de diciembre. Ref. BOE-A-2018-16791#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se derogan por la disposición derogatoria única.1.c) del Real Decreto-ley 20/2018, de 7 de diciembre. Ref. BOE-A-2018-16791#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se derogan por la disposición derogatoria única.1.c) del Real Decreto-ley 20/2018, de 7 de diciembre. Ref. BOE-A-2018-16791#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se derogan por la disposición derogatoria única.1.c) del Real Decreto-ley 20/2018, de 7 de diciembre. Ref. BOE-A-2018-16791#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se derogan por la disposición derogatoria única.1.c) del Real Decreto-ley 20/2018, de 7 de diciembre. Ref. BOE-A-2018-16791#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se derogan por la disposición derogatoria única.1.c) del Real Decreto-ley 20/2018, de 7 de diciembre. Ref. BOE-A-2018-16791#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Se derogan por la disposición derogatoria única.1.c) del Real Decreto-ley 20/2018, de 7 de diciembre. Ref. BOE-A-2018-16791#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Se derogan por la disposición derogatoria única.1.c) del Real Decreto-ley 20/2018, de 7 de diciembre. Ref. BOE-A-2018-16791#dd",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "201/2010"
+      ]
+    },
+    "BOE-A-2010-4047": {
+      "idBoe": "BOE-A-2010-4047",
+      "titulo": "Ley 3/2010, de 10 de marzo, por la que se aprueban medidas urgentes para paliar los daños producidos por los incendios forestales y otras catástrofes naturales ocurridos en varias Comunidades Autónomas.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100310",
+      "fechaPublicacion": "20100311",
+      "fechaActualizacionBoe": "20251219T123643Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100311",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2010/03/10/3",
+      "indiceScript": "leyes/BOE-A-2010-4047/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Véase la Orden INT/865/2010, de 7 de abril de 2010, sobre la ampliación del ámbito de aplicación. Ref. BOE-A-2010-5660",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ayudas por daños personales, por daños materiales en enseres y las destinadas a establecimientos industriales, mercantiles, agrarios, turísticos y de otros servicios.",
+          "nota": "Ref. BOE-A-2010-4047 (vigencia 2010-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen aplicable a las ayudas a personas físicas o jurídicas que hayan realizado prestaciones personales y de bienes; y régimen de ayudas a Corporaciones Locales.",
+          "nota": "Ref. BOE-A-2010-4047 (vigencia 2010-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ayudas excepcionales en materia de vivienda: para alquiler de viviendas si se hubiera producido la destrucción total, así como para la reparación, rehabilitación y reconstrucción de las mismas.",
+          "nota": "Ref. BOE-A-2010-4047 (vigencia 2010-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Subvenciones por daños en infraestructuras municipales y red viaria de las Diputaciones Provinciales y Cabildos insulares.",
+          "nota": "Ref. BOE-A-2010-4047 (vigencia 2010-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Indemnización de daños en producciones agrícolas y ganaderas.",
+          "nota": "Ref. BOE-A-2010-4047 (vigencia 2010-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-bis",
+          "titulo": "Artículo 6 bis.",
+          "nota": "Ref. BOE-A-2010-4047 (vigencia 2010-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Beneficios fiscales.",
+          "nota": "Ref. BOE-A-2010-4047 (vigencia 2010-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Reducciones fiscales especiales para las actividades agrarias.",
+          "nota": "Ref. BOE-A-2010-4047 (vigencia 2010-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Medidas laborales y de Seguridad Social.",
+          "nota": "Ref. BOE-A-2010-4047 (vigencia 2010-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de contratación.",
+          "nota": "Ref. BOE-A-2010-4047 (vigencia 2010-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Líneas preferenciales de crédito.",
+          "nota": "Ref. BOE-A-2010-4047 (vigencia 2010-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cooperación con las Administraciones Locales.",
+          "nota": "Ref. BOE-A-2010-4047 (vigencia 2010-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Actuaciones de restauración forestal y medioambiental en las Comunidades Autónomas afectadas.",
+          "nota": "Ref. BOE-A-2010-4047 (vigencia 2010-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Consorcio de Compensación de Seguros.",
+          "nota": "Ref. BOE-A-2010-4047 (vigencia 2010-03-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "3/2010"
+      ]
+    },
+    "BOE-A-2010-4055": {
+      "idBoe": "BOE-A-2010-4055",
+      "titulo": "Real Decreto 172/2010, de 19 de febrero, por el que se regula el Patronato del Museo Nacional y Centro de Investigación de Altamira.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100219",
+      "fechaPublicacion": "20100311",
+      "fechaActualizacionBoe": "20251219T123643Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100312",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/02/19/172",
+      "indiceScript": "leyes/BOE-A-2010-4055/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. El Patronato del Museo Nacional y Centro de Investigación de Altamira.",
+          "nota": "Se modifica por el art. 2.1 del Real Decreto 403/2025, de 27 de mayo. Ref. BOE-A-2025-10489",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Composición del Patronato.",
+          "nota": "Ref. BOE-A-2010-4055 (vigencia 2010-03-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Presidencia y Vicepresidencia.",
+          "nota": "Ref. BOE-A-2010-4055 (vigencia 2010-03-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Vocalías y Secretaría.",
+          "nota": "Se modifican los apartados 1 y 3 por el art. 2.1 del Real Decreto 403/2025, de 27 de mayo. Ref. BOE-A-2025-10489",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Duración del mandato.",
+          "nota": "Ref. BOE-A-2010-4055 (vigencia 2010-03-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2010-4055 (vigencia 2010-03-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición, funciones y funcionamiento del Pleno.",
+          "nota": "Ref. BOE-A-2010-4055 (vigencia 2010-03-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. La Comisión Permanente.",
+          "nota": "Se modifica el apartado 1 por el art. 2.3 del Real Decreto 403/2025, de 27 de mayo. Ref. BOE-A-2025-10489",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Normativa de funcionamiento del Patronato.",
+          "nota": "Se modifica por el art. 2.4 del Real Decreto 403/2025, de 27 de mayo. Ref. BOE-A-2025-10489",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "172/2010"
+      ]
+    },
+    "BOE-A-2010-4130": {
+      "idBoe": "BOE-A-2010-4130",
+      "titulo": "Real Decreto 102/2010, de 5 de febrero, por el que se regula la ordenación de las enseñanzas acogidas al acuerdo entre el Gobierno de España y el Gobierno de Francia relativo a la doble titulación de Bachiller y de Baccalauréat en centros docentes españoles.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100205",
+      "fechaPublicacion": "20100312",
+      "fechaActualizacionBoe": "20251219T123643Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100313",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/02/05/102",
+      "indiceScript": "leyes/BOE-A-2010-4130/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-4130 (vigencia 2010-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Currículo mixto.",
+          "nota": "Ref. BOE-A-2010-4130 (vigencia 2010-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Componentes del currículo mixto.",
+          "nota": "Ref. BOE-A-2010-4130 (vigencia 2010-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Enseñanzas de las materias especificas.",
+          "nota": "Ref. BOE-A-2010-4130 (vigencia 2010-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Formación del profesorado.",
+          "nota": "Ref. BOE-A-2010-4130 (vigencia 2010-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Centros escolares.",
+          "nota": "Ref. BOE-A-2010-4130 (vigencia 2010-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Evaluación y calificación.",
+          "nota": "Se modifica el apartado 2 por el art. único del Real Decreto 95/2014, de 14 de febrero. Ref. BOE-A-2014-2358.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Titulación.",
+          "nota": "Ref. BOE-A-2010-4130 (vigencia 2010-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Supervisión del Acuerdo de Doble Titulación.",
+          "nota": "Ref. BOE-A-2010-4130 (vigencia 2010-03-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Supervisión del Currículo Mixto.",
+          "nota": "Ref. BOE-A-2010-4130 (vigencia 2010-03-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "102/2010"
+      ]
+    },
+    "BOE-A-2010-3748": {
+      "idBoe": "BOE-A-2010-3748",
+      "titulo": "Real Decreto 166/2010, de 19 de febrero, por el que se aprueba el Reglamento de catalogación de material de la defensa.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100219",
+      "fechaPublicacion": "20100308",
+      "fechaActualizacionBoe": "20251219T123642Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100309",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/02/19/166",
+      "indiceScript": "leyes/BOE-A-2010-3748/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-catalogacion-de-",
+          "titulo": "Artículo único. Aprobación del Reglamento de catalogación de material de la defensa.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sistema de catalogación adoptado.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación del Sistema de Catalogación de la Defensa.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Objetivos del Sistema de Catalogación de la Defensa.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definiciones.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Artículos objeto de catalogación e inclusión en el Sistema de Catalogación de la Defensa.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Normativa aplicable.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Autoridades y órganos.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Director General de Armamento y Material.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Comisión de Catalogación de Defensa.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Comisión Técnico-Asesora de Catalogación.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Organismos Gestores del Sistema de Catalogación de la Defensa.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Órgano Central del Servicio de Catalogación de Defensa. Tercer Escalón.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Secciones de Catalogación. Segundo Escalón.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Equipos de Identificación. Primer Escalón.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Formas de participación.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Reconocimiento de empresas catalogadoras.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Requisitos para el reconocimiento.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Procedimiento para el reconocimiento.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Acuerdos de colaboración y cooperación.",
+          "nota": "Ref. BOE-A-2010-3748 (vigencia 2010-03-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Cláusula contractual de catalogación.",
+          "nota": "Redactado el párrafo primero conforme a la corrección de errores publicada en BOE núm. 69, de 20 de marzo de 2010. Ref. BOE-A-2010-4649",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "166/2010"
+      ]
+    },
+    "BOE-A-2010-3157": {
+      "idBoe": "BOE-A-2010-3157",
+      "titulo": "Real Decreto 196/2010, de 26 de febrero, por el que se establecen medidas para facilitar la reinserción laboral así como el establecimiento de ayudas especiales a los trabajadores afectados por los expedientes de regulación de empleo 76/2000, de 8 de marzo de 2001 y 25/2001, de 31 de julio de 2001.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100226",
+      "fechaPublicacion": "20100227",
+      "fechaActualizacionBoe": "20251219T123639Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100228",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/02/26/196",
+      "indiceScript": "leyes/BOE-A-2010-3157/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 4,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-3157 (vigencia 2010-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y régimen jurídico aplicable.",
+          "nota": "Ref. BOE-A-2010-3157 (vigencia 2010-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Financiación.",
+          "nota": "Ref. BOE-A-2010-3157 (vigencia 2010-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Medidas para favorecer la empleabilidad y la recolocación en el mercado de trabajo.",
+          "nota": "Ref. BOE-A-2010-3157 (vigencia 2010-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Subvención especial.",
+          "nota": "Se modifican los apartados 2 y 3 por el art. único.1 del Real Decreto 1783/2011, de 16 de diciembre. Ref. BOE-A-2011-19654.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5-bis",
+          "titulo": "Artículo 5 bis. Suscripción de convenio especial con la Tesorería General de la Seguridad Social.",
+          "nota": "Se añade por el art. único.2 del Real Decreto 1783/2011, de 16 de diciembre. Ref. BOE-A-2011-19654.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Procedimiento de concesión de las subvenciones.",
+          "nota": "Ref. BOE-A-2010-3157 (vigencia 2010-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Órganos gestores.",
+          "nota": "Ref. BOE-A-2010-3157 (vigencia 2010-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencia.",
+          "nota": "Ref. BOE-A-2010-3157 (vigencia 2010-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Justificación y reintegro de las subvenciones.",
+          "nota": "Ref. BOE-A-2010-3157 (vigencia 2010-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Libramientos a las comunidades autónomas.",
+          "nota": "Se modifica el apartado 1 por el art. único.3 del Real Decreto 1783/2011, de 16 de diciembre. Ref. BOE-A-2011-19654.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Justificación y documentación a remitir por las comunidades autónomas a la Dirección General del Servicio Público de Empleo Estatal.",
+          "nota": "Ref. BOE-A-2010-3157 (vigencia 2010-02-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Remanentes.",
+          "nota": "Ref. BOE-A-2010-3157 (vigencia 2010-02-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "196/2010",
+        "76/2000",
+        "25/2001"
+      ]
+    },
+    "BOE-A-2010-3366": {
+      "idBoe": "BOE-A-2010-3366",
+      "titulo": "Ley 2/2010, de 1 de marzo, por la que se trasponen determinadas Directivas en el ámbito de la imposición indirecta y se modifica la Ley del Impuesto sobre la Renta de no Residentes para adaptarla a la normativa comunitaria.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100301",
+      "fechaPublicacion": "20100302",
+      "fechaActualizacionBoe": "20251219T123639Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100303",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2010/03/01/2",
+      "indiceScript": "leyes/BOE-A-2010-3366/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 7,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+          "titulo": "Artículo primero. Modificación de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido.",
+          "nota": "Ref. BOE-A-2010-3366 (vigencia 2010-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+          "titulo": "Artículo segundo. Modificación de la Ley 20/1991, de 7 de junio, de modificación de los aspectos fiscales del Régimen Económico Fiscal de Canarias.",
+          "nota": "Ref. BOE-A-2010-3366 (vigencia 2010-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+          "titulo": "Artículo tercero. Modificación de la Ley 38/1992, de 28 de diciembre, de Impuestos Especiales.",
+          "nota": "Redactados los puntos 11, 15 y 25 conforme a la corrección de errores publicada en BOE núm. 128, de 26 de mayo de 2010. Ref. BOE-A-2010-8384",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
+          "titulo": "Artículo cuarto. Modificación del Texto Refundido de la Ley del Impuesto sobre la Renta de no Residentes, aprobado por Real Decreto Legislativo 5/2004, de 5 de marzo.",
+          "nota": "Redactados el título y primer párrafo conforme a la corrección de errores publicada en BOE núm. 128, de 26 de mayo de 2010. Ref. BOE-A-2010-8384",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+          "titulo": "Artículo quinto. Modificación del Texto Refundido de la Ley del Impuesto sobre Sociedades, aprobado por el Real Decreto Legislativo 4/2004, de 5 de marzo.",
+          "nota": "Ref. BOE-A-2010-3366 (vigencia 2010-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-sexto-modificacion-de-la-ley-35-2006-de-28-de-novie",
+          "titulo": "Artículo sexto. Modificación de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.",
+          "nota": "Ref. BOE-A-2010-3366 (vigencia 2010-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo séptimo. Modificación del artículo 23 de la Ley 8/1991, de 25 de marzo, por la que se aprueba el Arbitrio sobre la producción y la importación en las ciudades de Ceuta y Melilla.",
+          "nota": "Ref. BOE-A-2010-3366 (vigencia 2010-03-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "2/2010"
+      ]
+    },
+    "BOE-A-2010-3471": {
+      "idBoe": "BOE-A-2010-3471",
+      "titulo": "Real Decreto 170/2010, de 19 de febrero, por el que se aprueba el Reglamento de centros de reconocimiento destinados a verificar las aptitudes psicofísicas de los conductores.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100219",
+      "fechaPublicacion": "20100303",
+      "fechaActualizacionBoe": "20251219T123639Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100503",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/02/19/170",
+      "indiceScript": "leyes/BOE-A-2010-3471/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 29,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 29,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-centros-de-recon",
+          "titulo": "Artículo único. Aprobación del Reglamento de centros de reconocimiento destinados a verificar las aptitudes psicofísicas de los conductores",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actividad de los centros de reconocimiento destinados a verificar las aptitudes psicofísicas de los conductores.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Elementos personales.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. El titular.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El director.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Los facultativos.",
+          "nota": "Redactada la letra a) conforme a la corrección de errores publicada en BOE núm. 169, de 13 de julio de 2010. Ref. BOE-A-2010-11094",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Elementos materiales.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Acreditación de los centros de reconocimiento destinados a verificar las aptitudes psicofísicas de los conductores.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Inscripción de los centros de reconocimiento de conductores.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Horario y presencia de los facultativos.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación en el régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Suspensión y cese de las actividades del centro.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Informe de aptitud psicofísica.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Clases de informes de aptitud psicofísica.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Informe con resultado de apto.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Informe con resultado de apto con condiciones restrictivas.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Informe de no apto.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Informes interrumpidos por inactividad del interesado.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Contraste y discrepancia de informes de aptitud psicofísica.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Otras enfermedades o deficiencias.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Libro Registro de informes.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. El Registro de centros de reconocimiento para conductores de vehículos a motor.",
+          "nota": "Ref. BOE-A-2010-3471 (vigencia 2010-05-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "170/2010"
+      ]
+    },
+    "BOE-A-2010-3098": {
+      "idBoe": "BOE-A-2010-3098",
+      "titulo": "Real Decreto 104/2010, de 5 de febrero, por el que se regula la puesta en marcha del suministro de último recurso en el sector del gas natural.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100205",
+      "fechaPublicacion": "20100226",
+      "fechaActualizacionBoe": "20251219T123638Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100227",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/02/05/104",
+      "indiceScript": "leyes/BOE-A-2010-3098/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Régimen jurídico de los consumidores con derecho a acogerse a la tarifa de último recurso.",
+          "nota": "Ref. BOE-A-2010-3098 (vigencia 2010-02-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Derechos y obligaciones de los suministradores de último recurso.",
+          "nota": "Se modifica el apartado 3 por la disposición final 13 del Real Decreto-ley 6/2022, de 29 de marzo. Ref. BOE-A-2022-4972#df-13",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Medidas de promoción de la competencia.",
+          "nota": "Ref. BOE-A-2010-3098 (vigencia 2010-02-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "104/2010"
+      ]
+    },
+    "BOE-A-2010-3158": {
+      "idBoe": "BOE-A-2010-3158",
+      "titulo": "Real Decreto 134/2010, de 12 de febrero, por el que se establece el procedimiento de resolución de restricciones por garantía de suministro y se modifica el Real Decreto 2019/1997, de 26 de diciembre, por el que se organiza y regula el mercado de producción de energía eléctrica.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100212",
+      "fechaPublicacion": "20100227",
+      "fechaActualizacionBoe": "20251219T123638Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100228",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/02/12/134",
+      "indiceScript": "leyes/BOE-A-2010-3158/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-procedimiento-de-resolucion-de",
+          "titulo": "Artículo único. Aprobación del procedimiento de resolución de restricciones por garantía de suministro.",
+          "nota": "Se modifica por el art. 1.1 del Real Decreto 1221/2010, de 1 de octubre. Ref. BOE-A-2010-15121",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "134/2010",
+        "2019/1997"
+      ]
+    },
+    "BOE-A-2010-3034": {
+      "idBoe": "BOE-A-2010-3034",
+      "titulo": "Real Decreto 137/2010, de 12 de febrero, por el que se establecen criterios para la emisión de la comunicación a los interesados prevista en el artículo 42.4 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100212",
+      "fechaPublicacion": "20100225",
+      "fechaActualizacionBoe": "20251219T123636Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100226",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/02/12/137",
+      "indiceScript": "leyes/BOE-A-2010-3034/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Emisión de la comunicación.",
+          "nota": "Ref. BOE-A-2010-3034 (vigencia 2010-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Adelanto de la solicitud.",
+          "nota": "Ref. BOE-A-2010-3034 (vigencia 2010-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Contenido de la comunicación.",
+          "nota": "Ref. BOE-A-2010-3034 (vigencia 2010-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Procedimientos iniciados de oficio.",
+          "nota": "Ref. BOE-A-2010-3034 (vigencia 2010-02-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Disposiciones complementarias.",
+          "nota": "Ref. BOE-A-2010-3034 (vigencia 2010-02-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "137/2010",
+        "30/1992"
+      ]
+    },
+    "BOE-A-2010-2739": {
+      "idBoe": "BOE-A-2010-2739",
+      "titulo": "Ley Orgánica 1/2010, de 19 de febrero, de modificación de las leyes orgánicas del Tribunal Constitucional y del Poder Judicial.",
+      "rango": "Ley Orgánica",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100219",
+      "fechaPublicacion": "20100220",
+      "fechaActualizacionBoe": "20251219T123633Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100312",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/lo/2010/02/19/1",
+      "indiceScript": "leyes/BOE-A-2010-2739/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-primero-modificacion-de-la-ley-organica-2-1979-de-3",
+          "titulo": "Artículo primero. Modificación de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional.",
+          "nota": "Ref. BOE-A-2010-2739 (vigencia 2010-03-12)",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-segundo-modificacion-de-la-ley-organica-6-1985-de-1",
+          "titulo": "Artículo segundo. Modificación de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.",
+          "nota": "Se modifica por la disposición final 1 de la Ley Orgánica 4/2011, de 11 de marzo. Ref. BOE-A-2011-4551.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "1/2010"
+      ]
+    },
+    "BOE-A-2010-2742": {
+      "idBoe": "BOE-A-2010-2742",
+      "titulo": "Real Decreto 169/2010, de 19 de febrero, por el que se establecen las bases reguladoras de las ayudas en el marco del Programa nacional de reestructuración para el sector del algodón.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100219",
+      "fechaPublicacion": "20100220",
+      "fechaActualizacionBoe": "20251219T123633Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100221",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/02/19/169",
+      "indiceScript": "leyes/BOE-A-2010-2742/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 20,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 20,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Líneas de ayuda.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Beneficiarios de las ayudas y requisitos.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligaciones de los beneficiarios.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Cuantía de las ayudas.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Solicitudes de ayuda.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Plazo límite de las convocatorias.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Documentación requerida para las ayudas al desmantelamiento.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Documentación requerida para las ayudas a los contratistas.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tramitación coordinada de las solicitudes de ayuda.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Resolución de las solicitudes de ayudas.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Anticipos de la ayuda al desmantelamiento.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Pago de las ayudas al desmantelamiento.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Pago de las ayudas a contratistas de maquinaria.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Seguimiento y control.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Resultados de los controles.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comunicaciones.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Publicidad.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Recuperación de pagos indebidos y sanciones.",
+          "nota": "Ref. BOE-A-2010-2742 (vigencia 2010-02-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "169/2010"
+      ]
+    },
+    "BOE-A-2010-2161": {
+      "idBoe": "BOE-A-2010-2161",
+      "titulo": "Real Decreto 67/2010, de 29 de enero, de adaptación de la legislación de Prevención de Riesgos Laborales a la Administración General del Estado.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100129",
+      "fechaPublicacion": "20100210",
+      "fechaActualizacionBoe": "20251219T123629Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100310",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/01/29/67",
+      "indiceScript": "leyes/BOE-A-2010-2161/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-2161 (vigencia 2010-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-2161 (vigencia 2010-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Integración de la actividad preventiva. Plan de Prevención de Riesgos Laborales.",
+          "nota": "Ref. BOE-A-2010-2161 (vigencia 2010-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Participación y representación.",
+          "nota": "Se modifica el apartado 3 por el art. único.1 del Real Decreto 1084/2014, de 19 de diciembre. Ref. BOE-A-2014-13414.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Delegados de Prevención.",
+          "nota": "Se modifica por el art. único.2 a 7 del Real Decreto 1084/2014, de 19 de diciembre. Ref. BOE-A-2014-13414.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comité de Seguridad y Salud.",
+          "nota": "Se modifican los apartados 2 a 4 por el art. único.8 a 10 del Real Decreto 1084/2014, de 19 de diciembre. Ref. BOE-A-2014-13414.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Servicios de Prevención.",
+          "nota": "Se modifican los apartados 3.a), 4, 7 y se añade el apartado 8 por el art. único.11 a 14 del Real Decreto 1084/2014, de 19 de diciembre. Ref. BOE-A-2014-13414.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones y niveles de cualificación",
+          "nota": "Ref. BOE-A-2010-2161 (vigencia 2010-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Presencia de recursos preventivos y coordinación de actividades empresariales.",
+          "nota": "Ref. BOE-A-2010-2161 (vigencia 2010-03-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Instrumentos de control.",
+          "nota": "Se modifica por el art. único.15 del Real Decreto 1084/2014, de 19 de diciembre. Ref. BOE-A-2014-13414.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones de la Dirección General de la Función Pública en materia de prevención de riesgos laborales.",
+          "nota": "Se modifica el apartado c) por el art. único.16 del Real Decreto 1084/2014, de 19 de diciembre. Ref. BOE-A-2014-13414.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "67/2010"
+      ]
+    },
+    "BOE-A-2010-1705": {
+      "idBoe": "BOE-A-2010-1705",
+      "titulo": "Real Decreto 42/2010, de 15 de enero, por el que se regula la Comisión Nacional de Reproducción Humana Asistida.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100115",
+      "fechaPublicacion": "20100204",
+      "fechaActualizacionBoe": "20251219T123627Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100205",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/01/15/42",
+      "indiceScript": "leyes/BOE-A-2010-1705/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y fines.",
+          "nota": "Ref. BOE-A-2010-1705 (vigencia 2010-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Composición.",
+          "nota": "Ref. BOE-A-2010-1705 (vigencia 2010-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2010-1705 (vigencia 2010-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Informes de la Comisión.",
+          "nota": "Ref. BOE-A-2010-1705 (vigencia 2010-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos.",
+          "nota": "Ref. BOE-A-2010-1705 (vigencia 2010-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Pleno.",
+          "nota": "Ref. BOE-A-2010-1705 (vigencia 2010-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. La Presidencia.",
+          "nota": "Ref. BOE-A-2010-1705 (vigencia 2010-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. La Vicepresidencia.",
+          "nota": "Se modifica por la disposición final 2 del Real Decreto 200/2012, de 23 de enero. Ref. BOE-A-2012-1034.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La Secretaría.",
+          "nota": "Ref. BOE-A-2010-1705 (vigencia 2010-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. El Comité Técnico Permanente.",
+          "nota": "Ref. BOE-A-2010-1705 (vigencia 2010-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Asesores externos.",
+          "nota": "Ref. BOE-A-2010-1705 (vigencia 2010-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funcionamiento.",
+          "nota": "Ref. BOE-A-2010-1705 (vigencia 2010-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Sede.",
+          "nota": "Ref. BOE-A-2010-1705 (vigencia 2010-02-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Comisiones homólogas autonómicas.",
+          "nota": "Ref. BOE-A-2010-1705 (vigencia 2010-02-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "42/2010"
+      ]
+    },
+    "BOE-A-2010-1331": {
+      "idBoe": "BOE-A-2010-1331",
+      "titulo": "Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100108",
+      "fechaPublicacion": "20100129",
+      "fechaActualizacionBoe": "20251219T123624Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100130",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/01/08/4",
+      "indiceScript": "leyes/BOE-A-2010-1331/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 29,
+      "totalBloques": 12,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 29,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-1331 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 61, de 11 de marzo de 2010. Ref. BOE-A-2010-4053",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-1331 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios básicos del Esquema Nacional de Interoperabilidad.",
+          "nota": "Ref. BOE-A-2010-1331 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. La interoperabilidad como cualidad integral.",
+          "nota": "Ref. BOE-A-2010-1331 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Carácter multidimensional de la interoperabilidad.",
+          "nota": "Ref. BOE-A-2010-1331 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Enfoque de soluciones multilaterales.",
+          "nota": "Ref. BOE-A-2010-1331 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Servicios de las Administraciones públicas disponibles por medios electrónicos.",
+          "nota": "Ref. BOE-A-2010-1331 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Inventarios de información administrativa.",
+          "nota": "Se modifica por la disposición final 2.1 del Real Decreto 203/2021, de 30 de marzo. Ref. BOE-A-2021-5032#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Activos semánticos.",
+          "nota": "Ref. BOE-A-2010-1331 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Estándares aplicables.",
+          "nota": "Se modifica la letra a) del apartado 3 por la disposición final 2.2 del Real Decreto 203/2021, de 30 de marzo. Ref. BOE-A-2021-5032#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Uso de infraestructuras y servicios comunes y herramientas genéricas.",
+          "nota": "Ref. BOE-A-2010-1331 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Red de comunicaciones de las Administraciones públicas españolas.",
+          "nota": "Ref. BOE-A-2010-1331 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Plan de direccionamiento de la Administración.",
+          "nota": "Se modifica por la disposición final 2.3 del Real Decreto 203/2021, de 30 de marzo. Ref. BOE-A-2021-5032#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Hora oficial.",
+          "nota": "Ref. BOE-A-2010-1331 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Condiciones de licenciamiento aplicables.",
+          "nota": "Se modifica por la disposición final 2.4 del Real Decreto 203/2021, de 30 de marzo. Ref. BOE-A-2021-5032#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Directorios de aplicaciones reutilizables.",
+          "nota": "Se modifica por la disposición final 2.5 del Real Decreto 203/2021, de 30 de marzo. Ref. BOE-A-2021-5032#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Interoperabilidad en la política de firma electrónica y de certificados.",
+          "nota": "Se modifica por la disposición final 2.6 del Real Decreto 203/2021, de 30 de marzo. Ref. BOE-A-2021-5032#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Aspectos de interoperabilidad relativos a los prestadores de servicios de certificación.",
+          "nota": "Se suprime por la disposición final 2.7 del Real Decreto 203/2021, de 30 de marzo. Ref. BOE-A-2021-5032#df-2",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Plataformas de validación de certificados electrónicos y de firma electrónica.",
+          "nota": "Ref. BOE-A-2010-1331 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Condiciones para la recuperación y conservación de documentos.",
+          "nota": "Ref. BOE-A-2010-1331 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Seguridad.",
+          "nota": "Ref. BOE-A-2010-1331 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Formatos de los documentos.",
+          "nota": "Ref. BOE-A-2010-1331 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Digitalización de documentos en soporte papel.",
+          "nota": "Ref. BOE-A-2010-1331 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Sedes y registros electrónicos.",
+          "nota": "Ref. BOE-A-2010-1331 (vigencia 2010-01-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2010"
+      ]
+    },
+    "BOE-A-2010-1275": {
+      "idBoe": "BOE-A-2010-1275",
+      "titulo": "Real Decreto 1952/2009, de 18 de diciembre, por el que se adoptan requisitos relativos a las limitaciones del tiempo de vuelo y actividad y requisitos de descanso de las tripulaciones de servicio en aviones que realicen transporte aéreo comercial.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091218",
+      "fechaPublicacion": "20100128",
+      "fechaActualizacionBoe": "20251219T123623Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100728",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/12/18/1952",
+      "indiceScript": "leyes/BOE-A-2010-1275/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 2,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica el apartado 1 por la disposición final 3.2 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica por la disposición final 3.3 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Se añade el último párrafo por la disposición final 3.4 del Real Decreto 728/2022, de 6 de septiembre de 2022. Ref. BOE-A-2022-15286#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Horas de presentación al servicio.",
+          "nota": "Ref. BOE-A-2010-1275 (vigencia 2010-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Extensión de los períodos de actividad de vuelo por descansos parciales en tierra.",
+          "nota": "Ref. BOE-A-2010-1275 (vigencia 2010-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Descanso adicional por efecto de las diferencias horarias.",
+          "nota": "Ref. BOE-A-2010-1275 (vigencia 2010-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reducción de los tiempos de descanso.",
+          "nota": "Ref. BOE-A-2010-1275 (vigencia 2010-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Segunda noche local.",
+          "nota": "Ref. BOE-A-2010-1275 (vigencia 2010-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Extensión de los períodos de actividad de vuelo por descansos en vuelo para tripulaciones de vuelo.",
+          "nota": "Ref. BOE-A-2010-1275 (vigencia 2010-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Extensión de los períodos de actividad de vuelo por descansos en vuelo para tripulaciones de cabina de pasajeros.",
+          "nota": "Ref. BOE-A-2010-1275 (vigencia 2010-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Imaginaria.",
+          "nota": "Ref. BOE-A-2010-1275 (vigencia 2010-07-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1952/2009"
+      ]
+    },
+    "BOE-A-2010-927": {
+      "idBoe": "BOE-A-2010-927",
+      "titulo": "Real Decreto 2032/2009, de 30 de diciembre, por el que se establecen las unidades legales de medida.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091230",
+      "fechaPublicacion": "20100121",
+      "fechaActualizacionBoe": "20251219T123620Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100122",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/12/30/2032",
+      "indiceScript": "leyes/BOE-A-2010-927/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-unidades-de-medida",
+          "titulo": "Artículo único. Unidades de medida.",
+          "nota": "Ref. BOE-A-2010-927 (vigencia 2010-03-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2032/2009"
+      ]
+    },
+    "BOE-A-2010-1396": {
+      "idBoe": "BOE-A-2010-1396",
+      "titulo": "Real Decreto 66/2010, de 29 de enero, sobre la aplicación en el año 2010 y 2011 de los pagos directos a la agricultura y a la ganadería.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20100129",
+      "fechaPublicacion": "20100130",
+      "fechaActualizacionBoe": "20251219T123619Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100130",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2010/01/29/66",
+      "indiceScript": "leyes/BOE-A-2010-1396/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 109,
+      "totalBloques": 7,
+      "articulosConHistorial": 14,
+      "modificadosUltimaPasada": 109,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Superación de superficies o del número de animales.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Superación de los límites presupuestarios.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Condicionalidad.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modulación.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Cláusula anti-elusión.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Beneficiarios.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Hectáreas admisibles.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Utilización agraria de las tierras.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Parcelas a disposición del agricultor.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Justificación de derechos especiales con superficie. Cambio de tipología.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Consideraciones sobre la justificación de los derechos de ayuda especiales.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Utilización de los derechos de ayuda.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Objeto y requisitos.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Objeto y requisitos.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Superficie básica nacional y subsuperficies básicas.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Objeto y requisitos.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Beneficiarios y requisitos.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Cuantía de las ayudas y financiación.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Objeto y requisitos.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Beneficiarios.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Objeto e importe de las ayudas.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Superficies admisibles, variedades, prácticas agronómicas y rendimientos mínimos.",
+          "nota": "Ref. BOE-A-2010-1396 (vigencia 2010-01-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "66/2010"
+      ]
+    },
+    "BOE-A-2010-835": {
+      "idBoe": "BOE-A-2010-835",
+      "titulo": "Real Decreto 1919/2009, de 11 de diciembre, por el que se regula la seguridad aeronáutica en las demostraciones aéreas civiles.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091211",
+      "fechaPublicacion": "20100119",
+      "fechaActualizacionBoe": "20251219T123619Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100319",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/12/11/1919",
+      "indiceScript": "leyes/BOE-A-2010-835/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 35,
+      "totalBloques": 5,
+      "articulosConHistorial": 15,
+      "modificadosUltimaPasada": 35,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2010-835 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se añade la letra e) al apartado 2 por la disposición final 2.1 del Real Decreto 517/2024, de 4 de junio. Ref. BOE-A-2024-11377#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Se modifica por la disposición final 2.2 del Real Decreto 517/2024, de 4 de junio. Ref. BOE-A-2024-11377#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Organizador de la demostración aérea.",
+          "nota": "Se añade el apartado 3 por la disposición final 2.3 del Real Decreto 517/2024, de 4 de junio. Ref. BOE-A-2024-11377#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Director de la demostración aérea.",
+          "nota": "Ref. BOE-A-2010-835 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Responsabilidad y funciones del director de la demostración aérea.",
+          "nota": "Se modifica el apartado 1 por la disposición final 2.4 del Real Decreto 517/2024, de 4 de junio. Ref. BOE-A-2024-11377#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Facultades del director de la demostración aérea.",
+          "nota": "Se modifican los apartados 1 y 2 por la disposición final 2.5 del Real Decreto 517/2024, de 4 de junio. Ref. BOE-A-2024-11377#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Director suplente.",
+          "nota": "Ref. BOE-A-2010-835 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Director de la demostración en las demostraciones aéreas de realización periódica.",
+          "nota": "Ref. BOE-A-2010-835 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Requisitos de los participantes.",
+          "nota": "Se modifica por la disposición final 2.6 del Real Decreto 517/2024, de 4 de junio. Ref. BOE-A-2024-11377#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Requisitos de las aeronaves.",
+          "nota": "Se modifica por la disposición final 2.7 del Real Decreto 517/2024, de 4 de junio. Ref. BOE-A-2024-11377#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Sustituciones de los participantes y de las aeronaves.",
+          "nota": "Ref. BOE-A-2010-835 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Zonas y límites para la demostración.",
+          "nota": "Ref. BOE-A-2010-835 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Área de presentación y distancias de separación de los espectadores.",
+          "nota": "Se modifica el apartado 2 por la disposición final 2.8 del Real Decreto 517/2024, de 4 de junio. Ref. BOE-A-2024-11377#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Delimitación de los servicios de asistencia en tierra y desplazamiento de las aeronaves.",
+          "nota": "Ref. BOE-A-2010-835 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Sobrevuelo de los espectadores.",
+          "nota": "Ref. BOE-A-2010-835 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Mínimos meteorológicos.",
+          "nota": "Ref. BOE-A-2010-835 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Coordinación del espacio aéreo.",
+          "nota": "Se modifica por la disposición final 2.9 del Real Decreto 517/2024, de 4 de junio. Ref. BOE-A-2024-11377#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Instrucciones operativas para participantes (IOP).",
+          "nota": "Ref. BOE-A-2010-835 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Servicios de emergencia aeronáuticos.",
+          "nota": "Se modifica el apartado 3 por la disposición final 2.10 del Real Decreto 517/2024, de 4 de junio. Ref. BOE-A-2024-11377#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Servicios y equipos obligatorios para la celebración de la demostración.",
+          "nota": "Se modifica el apartado 2 y se añade el 3 por la disposición final 2.11 del Real Decreto 517/2024, de 4 de junio. Ref. BOE-A-2024-11377#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Actividades prohibidas.",
+          "nota": "Ref. BOE-A-2010-835 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Entrenamientos.",
+          "nota": "Ref. BOE-A-2010-835 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Seguimiento de la demostración.",
+          "nota": "Ref. BOE-A-2010-835 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Naturaleza y efectos de la declaración de conformidad aeronáutica.",
+          "nota": "Ref. BOE-A-2010-835 (vigencia 2010-03-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1919/2009"
+      ]
+    },
+    "BOE-A-2010-593": {
+      "idBoe": "BOE-A-2010-593",
+      "titulo": "Real Decreto 1816/2009, de 27 de noviembre, por el que se aprueba el Reglamento de los Archivos Judiciales Militares.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091127",
+      "fechaPublicacion": "20100115",
+      "fechaActualizacionBoe": "20251219T123617Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100116",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/11/27/1816",
+      "indiceScript": "leyes/BOE-A-2010-593/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 20,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 20,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-de-archivos-judicia",
+          "titulo": "Artículo único. Aprobación del Reglamento de Archivos Judiciales Militares.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición de documento judicial militar.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definición de archivos judiciales militares.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Tecnologías de la información y las comunicaciones.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Clases de archivos.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Archivos Judiciales Militares de Gestión.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ordenación, custodia y conservación de los Archivos Judiciales Militares de Gestión.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Acceso a la documentación de los Archivos Judiciales Militares de Gestión.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Archivos Judiciales Militares Territoriales.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ordenación, custodia y conservación de los Archivos Judiciales Militares Territoriales.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Archivo Judicial Militar Central.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ordenación, custodia y conservación del Archivo Judicial Militar Central.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Acceso a la documentación de los Archivos Judiciales Militares Territoriales o Central.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Transferencia de documentos judiciales militares.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Valoración de documentos de los Archivos Judiciales Militares Territoriales y Central.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Devolución de los documentos aportados a los procedimientos.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Propuestas de eliminación o transferencia a un archivo histórico militar.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Transferencia a archivos históricos militares.",
+          "nota": "Ref. BOE-A-2010-593 (vigencia 2010-01-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1816/2009"
+      ]
+    },
+    "BOE-A-2010-562": {
+      "idBoe": "BOE-A-2010-562",
+      "titulo": "Real Decreto 1827/2009, de 27 de noviembre, por el que se otorga el carácter de museo nacional al Museo Romántico, se modifica su denominación por la de Museo Nacional del Romanticismo y se regulan sus fines y organización.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091127",
+      "fechaPublicacion": "20100114",
+      "fechaActualizacionBoe": "20251219T123616Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100115",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/11/27/1827",
+      "indiceScript": "leyes/BOE-A-2010-562/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Nueva denominación y categoría del Museo.",
+          "nota": "Ref. BOE-A-2010-562 (vigencia 2010-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sede del Museo Nacional del Romanticismo.",
+          "nota": "Ref. BOE-A-2010-562 (vigencia 2010-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines del Museo Nacional del Romanticismo.",
+          "nota": "Ref. BOE-A-2010-562 (vigencia 2010-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Ref. BOE-A-2010-562 (vigencia 2010-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Colección.",
+          "nota": "Ref. BOE-A-2010-562 (vigencia 2010-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos rectores.",
+          "nota": "Ref. BOE-A-2010-562 (vigencia 2010-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición del Patronato.",
+          "nota": "Ref. BOE-A-2010-562 (vigencia 2010-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones del Presidente del Patronato.",
+          "nota": "Ref. BOE-A-2010-562 (vigencia 2010-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen de Funcionamiento del Patronato.",
+          "nota": "Ref. BOE-A-2010-562 (vigencia 2010-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. El Pleno del Patronato.",
+          "nota": "Ref. BOE-A-2010-562 (vigencia 2010-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. La Comisión Permanente del Patronato.",
+          "nota": "Ref. BOE-A-2010-562 (vigencia 2010-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funciones de la Dirección del Museo.",
+          "nota": "Ref. BOE-A-2010-562 (vigencia 2010-01-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1827/2009"
+      ]
+    },
+    "BOE-A-2009-21160": {
+      "idBoe": "BOE-A-2009-21160",
+      "titulo": "Ley 27/2009, de 30 de diciembre, de medidas urgentes para el mantenimiento y el fomento del empleo y la protección de las personas desempleadas.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091230",
+      "fechaPublicacion": "20091231",
+      "fechaActualizacionBoe": "20251219T120513Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2009/12/30/27",
+      "indiceScript": "leyes/BOE-A-2009-21160/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 4,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Bonificación en la cotización empresarial a la Seguridad Social en los supuestos de regulaciones temporales de empleo.",
+          "nota": "Se añade el apartado 2.bis y se modifica el apartado 5, por el art. 9.1 y 2 de la Ley 35/2010, de 17 de septiembre. Ref. BOE-A-2010-14301",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la regulación del convenio especial de la Seguridad Social a suscribir en determinados expedientes de regulación de empleo, para fomentar la actividad de los trabajadores en ellos incluidos.",
+          "nota": "Ref. BOE-A-2009-21160 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Reposición del derecho a la prestación por desempleo.",
+          "nota": "Se modifica el apartado 1, por el art. 9.3 de la Ley 35/2010, de 17 de septiembre. Ref. BOE-A-2010-14301",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Eliminación del periodo de espera para ser beneficiario del subsidio por desempleo.",
+          "nota": "Ref. BOE-A-2009-21160 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Bonificaciones por la contratación indefinida de trabajadores beneficiarios de las prestaciones por desempleo.",
+          "nota": "Se deroga por la disposición derogatoria única 1.b) de la Ley 35/2010, de 17 de septiembre. Ref. BOE-A-2010-14301",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de la Ley 43/2006, de 29 de diciembre, para la mejora del crecimiento y del empleo, para el impulso de los contratos a tiempo parcial.",
+          "nota": "Ref. BOE-A-2009-21160 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación de la Ley 43/2006, de 29 de diciembre, para la mejora del crecimiento y del empleo, en relación con los contratos indefinidos de las personas con discapacidad.",
+          "nota": "Ref. BOE-A-2009-21160 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ampliación transitoria de las subvenciones por mantenimiento del empleo en los centros especiales de empleo.",
+          "nota": "Ref. BOE-A-2009-21160 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Informe sobre el grado de cumplimiento de la cuota de reserva y las medidas alternativas.",
+          "nota": "Ref. BOE-A-2009-21160 (vigencia 2010-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "27/2009"
+      ]
+    },
+    "BOE-A-2009-20725": {
+      "idBoe": "BOE-A-2009-20725",
+      "titulo": "Ley 25/2009, de 22 de diciembre, de modificación de diversas leyes para su adaptación a la Ley sobre el libre acceso a las actividades de servicios y su ejercicio.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091222",
+      "fechaPublicacion": "20091223",
+      "fechaActualizacionBoe": "20251219T120510Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091227",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2009/12/22/25",
+      "indiceScript": "leyes/BOE-A-2009-20725/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 48,
+      "totalBloques": 6,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 48,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de la Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los Servicios Públicos.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del Texto Refundido de la Ley General para la Defensa de los Consumidores y Usuarios y otras leyes complementarias, aprobado por Real Decreto Legislativo 1/2007, de 16 de noviembre.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación de la Ley 2/1974, de 13 de febrero, sobre Colegios Profesionales.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de la Ley 2/2007, de 15 de marzo, de sociedades profesionales.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación del Real Decreto-Ley 1/1986, de 14 de marzo, de medidas urgentes administrativas, financieras, fiscales y laborales.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificación de la Ley 42/1997, de 14 de noviembre, Ordenadora de la Inspección de Trabajo y Seguridad Social.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modificación de la Ley 50/1998, de 30 de diciembre, de Medidas Fiscales, Administrativas y del Orden Social.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación de la Ley 3/1985, de 18 de marzo, de Metrología.",
+          "nota": "Se deroga por la disposición derogatoria única de la Ley 32/2014, de 22 de diciembre. Ref. BOE-A-2014-13359#ddunica",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificación de la Ley 11/1986, de 20 de marzo, de Patentes.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación de la Ley 21/1992, de 16 de julio, de Industria.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modificación de la Ley 23/1992, de 30 de julio, de Seguridad Privada.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación de la Ley 38/1999, de 5 de noviembre, de Ordenación de la Edificación.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificación de la Ley 32/2006, de 18 de octubre, reguladora de la subcontratación en el Sector de la Construcción.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modificación de la Ley 22/1973, de 21 de julio, de Minas.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación de la Ley 54/1997, de 27 de noviembre, del Sector Eléctrico.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Modificación de la Ley 34/1998, de 7 de octubre, del Sector de Hidrocarburos.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Modificación de la Ley 48/1960, de 21 de julio, sobre Navegación Aérea.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Modificación de la Ley 16/1987, de 30 de julio, de Ordenación de los Transportes Terrestres.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Modificación del Texto Articulado de la Ley sobre Tráfico, Circulación de Vehículos a Motor y Seguridad Vial, aprobado por Real Decreto Legislativo 339/1990, de 2 de marzo.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Modificación de la Ley 27/1992, de 24 de noviembre, de Puertos del Estado y de la Marina Mercante.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Modificación de la Ley 39/2003, de 17 de noviembre, del Sector Ferroviario.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Modificación de la Ley 48/2003, de 26 de noviembre, de régimen económico y de prestación de servicios de los puertos de interés general.",
+          "nota": "Ref. BOE-A-2009-20725 (vigencia 2009-12-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "25/2009"
+      ]
+    },
+    "BOE-A-2009-20651": {
+      "idBoe": "BOE-A-2009-20651",
+      "titulo": "Real Decreto 1850/2009, de 4 de diciembre, sobre expedición de títulos académicos y profesionales correspondientes a las enseñanzas establecidas por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091204",
+      "fechaPublicacion": "20091222",
+      "fechaActualizacionBoe": "20251219T120508Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091223",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/12/04/1850",
+      "indiceScript": "leyes/BOE-A-2009-20651/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica el apartado 1 y se añaden los apartados 5 y 6 por la disposición final 3.2 del Real Decreto 659/2023, de 18 de julio. Ref. BOE-A-2023-16889#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modelo general de título.",
+          "nota": "Se modifica el apartado 1 por la disposición final 3.3 del Real Decreto 659/2023, de 18 de julio. Ref. BOE-A-2023-16889#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Iniciación del procedimiento.",
+          "nota": "Se modifica el apartado 3 por la disposición final 3.4 del Real Decreto 659/2023, de 18 de julio. Ref. BOE-A-2023-16889#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Registros de las Administraciones públicas.",
+          "nota": "Se modifica el apartado 3 por la disposición final 3.5 del Real Decreto 659/2023, de 18 de julio. Ref. BOE-A-2023-16889#df-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Registro central de títulos.",
+          "nota": "Ref. BOE-A-2009-20651 (vigencia 2009-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Tasas.",
+          "nota": "Ref. BOE-A-2009-20651 (vigencia 2009-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento de reexpedición.",
+          "nota": "Ref. BOE-A-2009-20651 (vigencia 2009-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Expedición del Suplemento Europeo al Título de las enseñanzas artísticas superiores.",
+          "nota": "Téngase en cuenta que esta última actualización, establecida por el art. único.2 del Real Decreto 700/2019, de 29 de noviembre. Ref. BOE-A-2020-342, entra en vigor el 10 de marzo de 2020, según determina su disposición final única, en la redacción dada por la disposición final 1 del Real Decreto 402/2020, de 25 de febrero. Ref. BOE-A-2020-2738",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Contenido del Suplemento Europeo al Título.",
+          "nota": "Téngase en cuenta que este artículo, añadido por el art. único.3 del Real Decreto 700/2019, de 29 de noviembre Ref. BOE-A-2020-342, entra en vigor el 10 de marzo de 2020, según determina su disposición final única, en la redacción dada por la disposición final 1 del Real Decreto 402/2020, de 25 de febrero. Ref. BOE-A-2020-2738",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Soporte documental y personalización del Suplemento Europeo al Título.",
+          "nota": "Téngase en cuenta que este artículo, añadido por el art. único.4 del Real Decreto 700/2019, de 29 de noviembre Ref. BOE-A-2020-342, entra en vigor el 10 de marzo de 2020, según determina su disposición final única, en la redacción dada por la disposición final 1 del Real Decreto 402/2020, de 25 de febrero. Ref. BOE-A-2020-2738",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Formato electrónico del Suplemento Europeo al Título.",
+          "nota": "Téngase en cuenta que este artículo, añadido por el art. único.5 del Real Decreto 700/2019, de 29 de noviembre Ref. BOE-A-2020-342, entra en vigor el 10 de marzo de 2020, según determina su disposición final única, en la redacción dada por la disposición final 1 del Real Decreto 402/2020, de 25 de febrero. Ref. BOE-A-2020-2738",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1850/2009",
+        "2/2006"
+      ]
+    },
+    "BOE-A-2009-20386": {
+      "idBoe": "BOE-A-2009-20386",
+      "titulo": "Real Decreto 1959/2009, de 18 de diciembre, por el que se crea el Centro Universitario de la Guardia Civil.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091218",
+      "fechaPublicacion": "20091219",
+      "fechaActualizacionBoe": "20251219T120505Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091220",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/12/18/1959",
+      "indiceScript": "leyes/BOE-A-2009-20386/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad.",
+          "nota": "Ref. BOE-A-2009-20386 (vigencia 2009-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Creación y titularidad del Centro.",
+          "nota": "Ref. BOE-A-2009-20386 (vigencia 2009-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Adscripción.",
+          "nota": "Ref. BOE-A-2009-20386 (vigencia 2009-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Enseñanzas de grado, postgrado y líneas de investigación.",
+          "nota": "Ref. BOE-A-2009-20386 (vigencia 2009-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Colaboración con otros Centros Universitarios.",
+          "nota": "Ref. BOE-A-2009-20386 (vigencia 2009-12-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Financiación.",
+          "nota": "Ref. BOE-A-2009-20386 (vigencia 2009-12-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1959/2009"
+      ]
+    },
+    "BOE-A-2009-19438": {
+      "idBoe": "BOE-A-2009-19438",
+      "titulo": "Real Decreto 1676/2009, de 13 de noviembre, por el que se regula el Consejo para la Defensa del Contribuyente.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091113",
+      "fechaPublicacion": "20091204",
+      "fechaActualizacionBoe": "20251219T120501Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091205",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/11/13/1676",
+      "indiceScript": "leyes/BOE-A-2009-19438/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 4,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-19438 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2009-19438 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2009-19438 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición y funcionamiento.",
+          "nota": "Se modifican los apartados 1, 2, 4 y 5 por el art. 2.1 del Real Decreto 1070/2017, de 29 de diciembre. Ref. BOE-A-2017-15838",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Del Presidente del Consejo para la Defensa del Contribuyente.",
+          "nota": "Se modifican los apartados 2, 3 y 4 por el art. 2.2 del Real Decreto 1070/2017, de 29 de diciembre. Ref. BOE-A-2017-15838",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Unidad operativa.",
+          "nota": "Ref. BOE-A-2009-19438 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ámbito de las quejas y sugerencias.",
+          "nota": "Ref. BOE-A-2009-19438 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Legitimación, forma y lugares de presentación de las quejas o sugerencias.",
+          "nota": "Ref. BOE-A-2009-19438 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Supuestos de inadmisión.",
+          "nota": "Se modifica la letra d) y se añaden las letras e) y f) en el apartado 1 por el art. 2.3 del Real Decreto 1070/2017, de 29 de diciembre. Ref. BOE-A-2017-15838",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Tramitación de las quejas.",
+          "nota": "Ref. BOE-A-2009-19438 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Desistimiento.",
+          "nota": "Ref. BOE-A-2009-19438 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Tramitación de las sugerencias.",
+          "nota": "Ref. BOE-A-2009-19438 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tramitación de las propuestas.",
+          "nota": "Ref. BOE-A-2009-19438 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen especial de tramitación.",
+          "nota": "Ref. BOE-A-2009-19438 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Terminación de los procedimientos.",
+          "nota": "Ref. BOE-A-2009-19438 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Información a los ciudadanos.",
+          "nota": "Ref. BOE-A-2009-19438 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Carácter reservado.",
+          "nota": "Ref. BOE-A-2009-19438 (vigencia 2009-12-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1676/2009"
+      ]
+    },
+    "BOE-A-2009-19439": {
+      "idBoe": "BOE-A-2009-19439",
+      "titulo": "Real Decreto 1677/2009, de 13 de noviembre, por el que se aprueba el Reglamento del Consejo de Universidades.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091113",
+      "fechaPublicacion": "20091204",
+      "fechaActualizacionBoe": "20251219T120501Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091205",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/11/13/1677",
+      "indiceScript": "leyes/BOE-A-2009-19439/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 24,
+      "totalBloques": 5,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 24,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-reglamento-del-consejo-de-univ",
+          "titulo": "Artículo único. Aprobación del Reglamento del Consejo de Universidades.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y funciones.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Composición.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. De los órganos del Consejo de Universidades.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Presidencia.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Vicepresidencias.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Secretario o Secretaria.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Pleno.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Las comisiones.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La Comisión Permanente.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Comisiones de Acreditación Nacional para el acceso a los cuerpos docentes universitarios.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Comisión de Reclamaciones de Acreditación Nacional para el acceso a los cuerpos docentes universitarios.",
+          "nota": "Se modifica el apartado 5 y se suprime el apartado 6 por la disposición final 2 del Real Decreto 1112/2015, de 11 de diciembre. Ref. BOE-A-2015-13780#dfsegunda.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La Comisión de Verificación y Acreditación de Planes de Estudios.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. La Comisión de Reclamaciones de Verificación y Acreditación de Planes de Estudios.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Otros órganos.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. De los derechos y obligaciones de los miembros del Consejo de Universidades.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Sesiones de órganos colegiados.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Convocatoria de órganos colegiados.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Constitución de los órganos.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. De las deliberaciones.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. De las votaciones y adopción de acuerdos.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Informes del Consejo de Universidades.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. De las actas.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Régimen Jurídico.",
+          "nota": "Ref. BOE-A-2009-19439 (vigencia 2009-12-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1677/2009"
+      ]
+    },
+    "BOE-A-2009-19561": {
+      "idBoe": "BOE-A-2009-19561",
+      "titulo": "Ley 20/2009, de 4 de diciembre, de creación del Consejo General de Colegios Oficiales de Ingeniería en Informática.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091204",
+      "fechaPublicacion": "20091205",
+      "fechaActualizacionBoe": "20251219T120501Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091206",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2009/12/04/20",
+      "indiceScript": "leyes/BOE-A-2009-19561/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación del Consejo General.",
+          "nota": "Ref. BOE-A-2009-19561 (vigencia 2009-12-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Relaciones con la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2009-19561 (vigencia 2009-12-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "20/2009"
+      ]
+    },
+    "BOE-A-2009-19562": {
+      "idBoe": "BOE-A-2009-19562",
+      "titulo": "Ley 21/2009, de 4 de diciembre, de creación del Consejo General de Colegios Oficiales de Ingeniería Técnica en Informática.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091204",
+      "fechaPublicacion": "20091205",
+      "fechaActualizacionBoe": "20251219T120501Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091206",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2009/12/04/21",
+      "indiceScript": "leyes/BOE-A-2009-19562/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación del Consejo General.",
+          "nota": "Ref. BOE-A-2009-19562 (vigencia 2009-12-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Relaciones con la Administración General del Estado.",
+          "nota": "Ref. BOE-A-2009-19562 (vigencia 2009-12-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 3,
+      "alias": [
+        "21/2009"
+      ]
+    },
+    "BOE-A-2009-19149": {
+      "idBoe": "BOE-A-2009-19149",
+      "titulo": "Real Decreto 1634/2009, de 30 de octubre, por el que se establece el título de Técnico en Producción Agropecuaria y se fijan sus enseñanzas mínimas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091030",
+      "fechaPublicacion": "20091201",
+      "fechaActualizacionBoe": "20251219T120500Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091202",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/10/30/1634",
+      "indiceScript": "leyes/BOE-A-2009-19149/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 4,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2009-19149 (vigencia 2009-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Identificación.",
+          "nota": "Se añade un párrafo por el art. 2 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Perfil profesional del título.",
+          "nota": "Ref. BOE-A-2009-19149 (vigencia 2009-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia general.",
+          "nota": "Ref. BOE-A-2009-19149 (vigencia 2009-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias profesionales, personales y sociales.",
+          "nota": "Ref. BOE-A-2009-19149 (vigencia 2009-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.",
+          "nota": "Se modifica art. 3.7 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Entorno profesional.",
+          "nota": "Ref. BOE-A-2009-19149 (vigencia 2009-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prospectiva del título en el sector o sectores.",
+          "nota": "Ref. BOE-A-2009-19149 (vigencia 2009-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objetivos generales.",
+          "nota": "Ref. BOE-A-2009-19149 (vigencia 2009-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Módulos profesionales.",
+          "nota": "Se modifica por el art. 4.1 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Espacios y equipamientos.",
+          "nota": "Ref. BOE-A-2009-19149 (vigencia 2009-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Profesorado.",
+          "nota": "Se modifica por el art. 5 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Acceso y vinculación a otros estudios.",
+          "nota": "Ref. BOE-A-2009-19149 (vigencia 2009-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Convalidaciones y exenciones.",
+          "nota": "Ref. BOE-A-2009-19149 (vigencia 2009-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención.",
+          "nota": "Se modifica por el art. 6 del Real Decreto 499/2024, de 21 de mayo. Ref. BOE-A-2024-10684",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención.",
+          "nota": "Ref. BOE-A-2009-19149 (vigencia 2009-12-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1634/2009"
+      ]
+    },
+    "BOE-A-2009-18977": {
+      "idBoe": "BOE-A-2009-18977",
+      "titulo": "Real Decreto 1825/2009, de 27 de noviembre, por el que se aprueba el Estatuto de la Organización Nacional de Trasplantes.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091127",
+      "fechaPublicacion": "20091128",
+      "fechaActualizacionBoe": "20251219T120458Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091129",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2009/11/27/1825",
+      "indiceScript": "leyes/BOE-A-2009-18977/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 5,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-aprobacion-del-estatuto-de-la-organizacion-na",
+          "titulo": "Artículo único. Aprobación del Estatuto de la Organización Nacional de Trasplantes.",
+          "nota": "Ref. BOE-A-2009-18977 (vigencia 2009-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza jurídica y adscripción orgánica.",
+          "nota": "Se modifica el apartado 1 por la disposición final 1.1 del Real Decreto 485/2017, de 12 de mayo. Ref. BOE-A-2017-5271#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2009-18977 (vigencia 2009-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Criterios de actuación.",
+          "nota": "Ref. BOE-A-2009-18977 (vigencia 2009-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fines generales.",
+          "nota": "Ref. BOE-A-2009-18977 (vigencia 2009-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones.",
+          "nota": "Se añade el apartado 2 y se numera el contenido existente como apartado 1 por la disposición final 2 del Real Decreto 263/2011, de 28 de febrero. Ref. BOE-A-2011-3893.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos de dirección de la Organización Nacional de Trasplantes.",
+          "nota": "Ref. BOE-A-2009-18977 (vigencia 2009-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Órgano consultivo de la Organización Nacional de Trasplantes.",
+          "nota": "Ref. BOE-A-2009-18977 (vigencia 2009-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Presidente.",
+          "nota": "Ref. BOE-A-2009-18977 (vigencia 2009-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Director.",
+          "nota": "Se modifica el apartado 1 por la disposición final 1.2 del Real Decreto 485/2017, de 12 de mayo. Ref. BOE-A-2017-5271#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Consejo Asesor.",
+          "nota": "Ref. BOE-A-2009-18977 (vigencia 2009-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Estructura orgánica básica.",
+          "nota": "Ref. BOE-A-2009-18977 (vigencia 2009-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Recursos económicos.",
+          "nota": "Ref. BOE-A-2009-18977 (vigencia 2009-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Presupuestos.",
+          "nota": "Ref. BOE-A-2009-18977 (vigencia 2009-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Patrimonio.",
+          "nota": "Ref. BOE-A-2009-18977 (vigencia 2009-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Régimen de contratación.",
+          "nota": "Ref. BOE-A-2009-18977 (vigencia 2009-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Régimen de personal.",
+          "nota": "Ref. BOE-A-2009-18977 (vigencia 2009-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Confidencialidad de la información.",
+          "nota": "Ref. BOE-A-2009-18977 (vigencia 2009-11-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1825/2009"
+      ]
+    },
+    "BOE-A-2009-18732": {
+      "idBoe": "BOE-A-2009-18732",
+      "titulo": "Ley 18/2009, de 23 de noviembre, por la que se modifica el texto articulado de la Ley sobre Tráfico, Circulación de Vehículos a Motor y Seguridad Vial, aprobado por el Real Decreto Legislativo 339/1990, de 2 de marzo, en materia sancionadora.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20091123",
+      "fechaPublicacion": "20091124",
+      "fechaActualizacionBoe": "20251219T120456Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100524",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2009/11/23/18",
+      "indiceScript": "leyes/BOE-A-2009-18732/indice.js",
+      "actualizadoLocal": "2026-12-05",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+          "titulo": "Artículo único. Modificación del texto articulado de la Ley sobre Tráfico, Circulación de Vehículos a Motor y Seguridad Vial, aprobado por el Real Decreto Legislativo 339/1990, de 2 de marzo.",
+          "nota": "Ref. BOE-A-2009-18732 (vigencia 2010-05-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "18/2009",
+        "339/1990"
       ]
     }
   }

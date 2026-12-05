@@ -5607,6 +5607,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-9",
       "Artículo 9. Seguimiento de los proyectos de investigaci"
+    ],
+    [
+      "BOE-A-2009-18977",
+      "title2",
+      "art-3",
+      "Artículo 3. Criterios de actuación."
     ]
   ],
   "etnologico": [
@@ -6349,6 +6355,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios éticos profesionales."
+    ],
+    [
+      "BOE-A-2010-1705",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "etiquetas": [
@@ -10667,6 +10679,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "articulo-quinto-tasa-por-prestacion-de-servicios-y-realizaci",
       "Artículo quinto. Tasa por prestación de servicios y rea"
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title2",
+      "art-4",
+      "Artículo 4. Horas de presentación al servicio."
     ]
   ],
   "etysg": [

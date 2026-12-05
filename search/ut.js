@@ -5593,6 +5593,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-8",
       "Artículo 8. Tratamiento de la información e inteligenci"
+    ],
+    [
+      "BOE-A-2010-4175",
+      "title2",
+      "art-2",
+      "Artículo 2. Actividad comercial en régimen de franquici"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "utiles": [
@@ -12279,6 +12291,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-4",
       "Artículo 4. Fines y funciones."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "utilizadas": [
@@ -15555,6 +15573,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-32",
       "Artículo 32. Disponibilidad de la información."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "utilizarlos": [
@@ -16657,6 +16687,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-20-bis",
       "Artículo 20 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2010-2742",
+      "title1",
+      "art-16",
+      "Artículo 16. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-43",
+      "Artículo 43. Declaración de participación de los establ"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 7/1985, de 2 de abri"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 38/1999, de 5 de no"
     ]
   ],
   "utilizandolas": [
@@ -17375,6 +17429,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title7",
+      "art-103",
+      "Artículo 103. Compatibilidad de los regímenes de ayuda "
     ]
   ],
   "uti": [

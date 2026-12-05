@@ -117,6 +117,24 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito territorial de la zona remota y lími"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title2",
+      "art-14",
+      "Artículo 14. Consideraciones sobre la justificación de "
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-50",
+      "Artículo 50. Requisitos."
     ]
   ],
   "ugms": [

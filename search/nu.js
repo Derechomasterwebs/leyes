@@ -6955,6 +6955,108 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-84",
       "Artículo 84. Señalización."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos mínimos relativos a las instalac"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-7",
+      "Artículo 7. Relaciones numéricas profesor-alumnado en l"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos mínimos relativos a las instalac"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-10",
+      "Artículo 10. Relación numérica profesor-alumnado en los"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-13",
+      "Artículo 13. Relación numérica profesorado-alumnado."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-22",
+      "Artículo 22. Relación numérica profesor-alumnado."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-23",
+      "Artículo 23. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-24",
+      "Artículo 24. Relación numérica profesor-alumnado."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-25",
+      "Artículo 25. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-26",
+      "Artículo 26. Relación numérica profesor-alumnado."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-28",
+      "Artículo 28. Relación numérica profesor-alumnado."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-30",
+      "Artículo 30. Relación numérica profesor-alumno."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-32",
+      "Artículo 32. Relación numérica profesor-alumno."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-34",
+      "Artículo 34. Relación numérica profesor-alumnado."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-37-1992-de-28-de-dic",
+      "Artículo primero. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
+      "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
     ]
   ],
   "nulo": [
@@ -13845,6 +13947,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-36",
       "Artículo 36. Pliego de cargos."
+    ],
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-23",
+      "Artículo 23. Libro Registro de informes."
+    ],
+    [
+      "BOE-A-2010-593",
+      "title3",
+      "art-8",
+      "Artículo 8. Ordenación, custodia y conservación de los "
     ]
   ],
   "numismatico": [
@@ -15381,6 +15495,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title2",
+      "art-7",
+      "Artículo 7. Relaciones numéricas profesor-alumnado en l"
+    ],
+    [
+      "BOE-A-2010-5662",
+      "title3",
+      "art-26",
+      "Artículo 26. Relación numérica profesor-alumnado."
     ]
   ],
   "nupcias": [
@@ -17423,6 +17549,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title2",
+      "art-17",
+      "Artículo 17. Mínimos meteorológicos."
     ]
   ],
   "nutricional": [
@@ -18759,6 +18891,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-835",
+      "title3",
+      "art-29",
+      "Artículo 29. Contenido de la solicitud."
     ]
   ],
   "numericamente": [
@@ -18937,6 +19075,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-49",
+      "Artículo 49. Objeto y dotación."
     ]
   ],
   "nube": [
@@ -19085,6 +19229,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title5",
+      "art-54",
+      "Artículo 54. Requisitos."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-96",
+      "Artículo 96. Condiciones de concesión."
     ]
   ],
   "nutrientes": [
@@ -19477,6 +19633,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos del Sistema de Catalogación de la"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title2",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "nutrirse": [
@@ -21149,6 +21317,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-5",
       "Artículo 5. Alimentación y agua potable."
+    ],
+    [
+      "BOE-A-2009-19149",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "nucleicos": [

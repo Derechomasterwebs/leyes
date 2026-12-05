@@ -1435,6 +1435,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-20",
       "Artículo 20. Cooperación internacional."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "riesgo": [
@@ -4305,6 +4311,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-14",
       "Artículo 14. Capitalización de la renta real o potencia"
+    ],
+    [
+      "BOE-A-2010-1275",
+      "title2",
+      "art-5",
+      "Artículo 5. Extensión de los períodos de actividad de v"
     ]
   ],
   "rigen": [
@@ -9163,6 +9175,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-62",
       "Artículo 62. Conversión a euros de cuentas anuales con "
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2010-4174",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-225-2006-de-2",
+      "Artículo segundo. Modificación del Real Decreto 225/200"
     ]
   ],
   "riadas": [
@@ -9435,6 +9459,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-32",
       "Artículo 32. Modificación de la Ley 26/2007, de 23 de o"
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "rio": [
@@ -10163,6 +10193,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5037",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del Reglamento del Dominio Púb"
     ]
   ],
   "riberenos": [
@@ -11215,6 +11251,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-93",
       "Artículo 93. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title4",
+      "art-44",
+      "Artículo 44. Prueba de sacrificio en el caso de animale"
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-92",
+      "Artículo 92. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2010-1396",
+      "title6",
+      "art-96",
+      "Artículo 96. Condiciones de concesión."
     ]
   ],
   "rifas": [
@@ -11421,6 +11475,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-11",
       "Artículo 11. Umbrales indicativos de patrimonio familia"
+    ],
+    [
+      "BOE-A-2009-20725",
+      "title6",
+      "art-40",
+      "Artículo 40. Modificación del Texto Refundido de Tasas "
     ]
   ],
   "rinda": [

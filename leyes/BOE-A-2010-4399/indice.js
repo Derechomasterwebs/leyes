@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2010-4399 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2010-4399"] = {
+  "idBoe": "BOE-A-2010-4399",
+  "titulo": "Real Decreto 207/2010, de 26 de febrero, por el que se establecen las condiciones del uso tutelado de técnicas, tecnologías y procedimientos sanitarios y se modifica el Real Decreto 1207/2006, de 20 de octubre, por el que se regula la gestión del Fondo de cohesión sanitaria.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20100226",
+  "fechaPublicacion": "20100316",
+  "fechaVigencia": "20100317",
+  "fechaActualizacionBoe": "20251219T123645Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2010/02/26/207",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-4399/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Autorización del uso tutelado.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-4399/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Condiciones para la realización del uso tutelado.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-4399/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Funciones y obligaciones del órgano evaluador tutelador.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-4399/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Protocolo del uso tutelado.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-4399/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Acceso a las técnicas, tecnologías y procedimientos sometidos a uso tutelado.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-4399/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

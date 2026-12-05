@@ -2963,6 +2963,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title3",
+      "art-14",
+      "Artículo 14. Simplificación de las obligaciones de docu"
     ]
   ],
   "omitida": [
@@ -3167,6 +3173,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title7",
       "art-41",
       "Artículo 41. Sanciones."
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos para determinadas emisiones dir"
     ]
   ],
   "omita": [
@@ -3339,6 +3351,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-23",
       "Artículo 23. Impedimentos."
+    ],
+    [
+      "BOE-A-2009-19438",
+      "title3",
+      "art-9",
+      "Artículo 9. Supuestos de inadmisión."
     ]
   ],
   "omitirse": [
@@ -3613,6 +3631,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title21",
       "art-506",
       "Artículo 506."
+    ],
+    [
+      "BOE-A-2010-593",
+      "title4",
+      "art-17",
+      "Artículo 17. Devolución de los documentos aportados a l"
     ]
   ],
   "omitiran": [

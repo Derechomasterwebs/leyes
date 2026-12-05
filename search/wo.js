@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["wo"] = {
       "art-4",
       "Artículo 4. Producción de patata de siembra."
     ]
+  ],
+  "wocl": [
+    [
+      "BOE-A-2010-1275",
+      "title2",
+      "art-5",
+      "Artículo 5. Extensión de los períodos de actividad de v"
+    ]
   ]
 };

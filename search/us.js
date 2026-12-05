@@ -7263,6 +7263,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-3",
+      "Artículo 3. Estimación de las emisiones de los años 200"
     ]
   ],
   "usufructo": [
@@ -8363,6 +8369,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-43",
       "Artículo 43. Derechos y deberes de carácter militar."
+    ],
+    [
+      "BOE-A-2010-1331",
+      "title5",
+      "art-11",
+      "Artículo 11. Estándares aplicables."
     ]
   ],
   "usuaria": [
@@ -9079,6 +9091,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title5",
+      "art-21",
+      "Artículo 21. Cláusula contractual de catalogación."
     ]
   ],
   "usen": [
@@ -9303,6 +9321,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-16",
       "Artículo 16. Modificaciones que requieren un nuevo cert"
+    ],
+    [
+      "BOE-A-2010-3748",
+      "title2",
+      "art-6",
+      "Artículo 6. Artículos objeto de catalogación e inclusió"
     ]
   ],
   "usufructuario": [
@@ -9863,6 +9887,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title15",
       "art-502",
       "Artículo 502. Cálculo del valor de nuevas acciones some"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas excepcionales en materia de vivienda"
     ]
   ],
   "usufructos": [
@@ -10289,6 +10319,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-13",
       "Artículo 13. Entrega del AEE usado para la reutilizació"
+    ],
+    [
+      "BOE-A-2010-5293",
+      "title2",
+      "art-5",
+      "Artículo 5. Infracciones derivadas del Reglamento (CE) "
     ]
   ],
   "usual": [
@@ -10453,6 +10489,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-239",
       "Artículo 239. Cómputo del plazo de plancha."
+    ],
+    [
+      "BOE-A-2009-18732",
+      "title1",
+      "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
+      "Artículo único. Modificación del texto articulado de la"
     ]
   ],
   "usura": [
@@ -11329,6 +11371,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title9",
       "art-305",
       "Artículo 305. Plazo para el ejercicio del derecho de pr"
+    ],
+    [
+      "BOE-A-2010-4047",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayudas excepcionales en materia de vivienda"
     ]
   ],
   "usufructuarias": [

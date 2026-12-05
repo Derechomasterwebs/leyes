@@ -97,6 +97,12 @@ window.BOE_SEARCH_SHARDS["tc"] = {
       "title1",
       "art-4",
       "Artículo 4. Sistema de seguimiento, verificación y noti"
+    ],
+    [
+      "BOE-A-2010-4767",
+      "title1",
+      "art-5",
+      "Artículo 5. Notificación de los datos de emisiones."
     ]
   ],
   "tcp150": [

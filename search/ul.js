@@ -5513,6 +5513,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-6",
       "Artículo 6. Supresión de la deducción por nacimiento o "
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-2",
+      "Artículo 2. Ampliación del concepto de rehabilitación e"
+    ],
+    [
+      "BOE-A-2010-5879",
+      "title1",
+      "art-3",
+      "Artículo 3. Ampliación del concepto de rehabilitación e"
     ]
   ],
   "ultimaran": [
@@ -5903,6 +5915,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "ultimen": [
@@ -6403,6 +6421,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-75",
       "Artículo 75. Caducidad de las autorizaciones."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "ultraperiferica": [
@@ -6915,6 +6939,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-5",
       "Artículo 5. Informes."
+    ],
+    [
+      "BOE-A-2010-3366",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
+      "Artículo tercero. Modificación de la Ley 38/1992, de 28"
     ]
   ],
   "ultimara": [
@@ -7795,6 +7825,14 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ]
+  ],
+  "ultimarlo": [
+    [
+      "BOE-A-2010-3471",
+      "title6",
+      "art-20",
+      "Artículo 20. Informes interrumpidos por inactividad del"
     ]
   ]
 };
