@@ -45,6 +45,18 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title7",
       "art-118",
       "Artículo 118. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title9",
+      "art-64",
+      "Artículo 64. Presupuesto general del Colegio."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-105",
+      "Artículo 105. Fondos de Compensación Interterritorial."
     ]
   ],
   "lnstituciones": [

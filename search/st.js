@@ -341,6 +341,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title3",
       "art-13",
       "Artículo 13. Registro de transacciones de biocidas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "steam": [

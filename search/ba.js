@@ -1767,6 +1767,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-68",
+      "Artículo 68. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
     ]
   ],
   "bases": [
@@ -5161,6 +5179,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title2",
+      "art-8",
+      "Artículo 8. Servicios asociados a las cuentas de pago b"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-15",
+      "Artículo 15. Justificación de la realización del proyec"
     ]
   ],
   "baja": [
@@ -7909,6 +7939,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-16",
+      "Artículo 16. Publicidad sobre la distribución europea d"
     ]
   ],
   "basico": [
@@ -9473,6 +9509,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-16",
       "Artículo 16. Aplicación del principio de defensa en pro"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-5-3",
+      "Artículo 5. Situación del almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title21",
+      "art-22-3",
+      "Artículo 22. Recipientes semi-móviles."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title25",
+      "art-6-5",
+      "Artículo 6. Emplazamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title35",
+      "art-5-9",
+      "Artículo 5. Emplazamientos."
     ]
   ],
   "basara": [
@@ -15297,6 +15363,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-22",
       "Artículo 22. Clasificación de seguridad."
+    ],
+    [
+      "BOE-A-2017-13643",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio-aprobad",
+      "Artículo primero. Modificación del Código de Comercio, "
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title2",
+      "art-4",
+      "Artículo 4. Denegación del acceso a una cuenta de pago "
     ]
   ],
   "baremar": [
@@ -17285,6 +17363,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Aguas afectadas por la contaminación por ni"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-24",
+      "Artículo 24. Fiscalización previa de las órdenes de pag"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-25",
+      "Artículo 25. Fiscalización previa de las órdenes de pag"
     ]
   ],
   "bajas": [
@@ -18573,6 +18663,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8",
       "Artículo 8. Préstamos de mediación del ICO."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-11",
+      "Artículo 11. De servicio."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento para el pago."
     ]
   ],
   "bay": [
@@ -19739,6 +19847,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-13",
       "Artículo 13. Actividades de hostelería y restauración."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-16",
+      "Artículo 16. Recipientes en áreas inundables."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-7-8",
+      "Artículo 7. Diseño y construcción de recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-10-10",
+      "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title41",
+      "art-23-6",
+      "Artículo 23. Grado de equipamiento del almacenamiento."
     ]
   ],
   "bancaria": [
@@ -22069,6 +22213,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Compatibilidad de las medidas de apoyo."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-68",
+      "Artículo 68. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-72",
+      "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "barcos": [
@@ -22359,6 +22521,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title30",
+      "art-17-5",
+      "Artículo 17. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title33",
+      "art-20-6",
+      "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "basa": [
@@ -22859,6 +23039,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento arbitral."
+    ],
+    [
+      "BOE-A-2017-13065",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura y contenido de la memoria del an"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-25",
+      "Artículo 25. Fiscalización previa de las órdenes de pag"
     ]
   ],
   "bastaran": [
@@ -25131,6 +25329,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-3",
       "Artículo 3. Cómputo de plazos."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-41",
+      "Artículo 41. Del Tesorero."
     ]
   ],
   "basaran": [
@@ -25577,6 +25781,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-9",
       "Artículo 9. Controles sobre el terreno."
+    ],
+    [
+      "BOE-A-2018-750",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-9",
+      "Artículo 9. Evaluaciones extraordinarias para determina"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso por el sistem"
     ]
   ],
   "bastantes": [
@@ -26755,6 +26977,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-33",
       "Artículo 33. Modificación de las condiciones del contra"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-15",
+      "Artículo 15. Discrepancias."
     ]
   ],
   "bandas": [
@@ -27315,6 +27543,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-49",
+      "Artículo 49. Condición de prisionero o desaparecido."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "banda": [
@@ -27971,6 +28211,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-18",
       "Artículo 18. Infracciones de las normas de convivencia."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "baremo": [
@@ -28711,6 +28957,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-35",
       "Artículo 35. Concurso ordinario. Bases de la convocator"
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración."
     ]
   ],
   "barnices": [
@@ -28781,6 +29033,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-75",
       "Artículo 75. Impuesto sobre el Valor Añadido."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-60",
+      "Artículo 60. Tipos impositivos reducidos."
     ]
   ],
   "bachiller": [
@@ -29326,6 +29584,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
     ],
     [
       "BOE-A-2018-4748",
+      "title4",
+      "art-13",
+      "Artículo 13. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2017-7982",
       "title4",
       "art-13",
       "Artículo 13. Acceso a otros estudios."
@@ -31823,6 +32087,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-54",
       "Artículo 54. Vigilancia del centro y control de accesos"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-6-11",
+      "Artículo 6. Zonas de almacenamiento."
     ]
   ],
   "basicamente": [
@@ -32183,6 +32453,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-23",
+      "Artículo 23. Límites exteriores de las instalaciones: v"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "bateas": [
@@ -32655,6 +32937,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-61",
       "Artículo 61. Procedimiento electoral para la provisión "
+    ],
+    [
+      "BOE-A-2018-556",
+      "title3",
+      "art-7",
+      "Artículo 7. Ejercicio de la profesión."
     ]
   ],
   "baterias": [
@@ -32819,6 +33107,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las ayudas."
     ]
   ],
   "bajada": [
@@ -32937,6 +33243,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-72",
+      "Artículo 72. Canon por utilización de las instalaciones"
     ]
   ],
   "bandeja": [
@@ -32975,6 +33287,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title39",
+      "art-16-8",
+      "Artículo 16. Almacenamientos reducidos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title39",
+      "art-17-7",
+      "Artículo 17. Almacenamientos para pequeñas cantidades."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-72",
+      "Artículo 72. Canon por utilización de las instalaciones"
     ]
   ],
   "bateria": [
@@ -33115,6 +33445,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Área de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-8",
+      "Artículo 4. Área de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-18",
+      "Artículo 18. Distancia entre recipientes."
     ]
   ],
   "basura": [
@@ -33451,6 +33811,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación obligatoria de canales y exce"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-3",
+      "Artículo 3. Propiedades y riesgos del óxido de etileno."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
     ]
   ],
   "basando": [
@@ -33703,6 +34075,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-16",
       "Artículo 16. Aplicación del principio de defensa en pro"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
     ]
   ],
   "basar": [
@@ -34013,6 +34391,84 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-3-8",
       "Artículo 3. Clasificación de equipos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Clasificación de productos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-4",
+      "Artículo 3. Definiciones usadas en la Instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-15",
+      "Artículo 15. Pruebas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-16",
+      "Artículo 16. Recipientes en áreas inundables."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-8-3",
+      "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title23",
+      "art-31-2",
+      "Artículo 31. Revisiones antes de la puesta en servicio."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title27",
+      "art-11-5",
+      "Artículo 11. Diseño."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title39",
+      "art-17-7",
+      "Artículo 17. Almacenamientos para pequeñas cantidades."
     ]
   ],
   "ballenera": [
@@ -34321,6 +34777,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
       "Artículo primero. Modificación del Real Decreto 949/200"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title30",
+      "art-17-5",
+      "Artículo 17. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title33",
+      "art-20-6",
+      "Artículo 20. Cargaderos."
     ]
   ],
   "baremada": [
@@ -34407,6 +34881,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Emisión del informe de compatibilidad."
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bahias": [
@@ -34567,6 +35047,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-83",
       "Artículo 83. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-68",
+      "Artículo 68. Coeficientes correctores de aplicación a l"
     ]
   ],
   "bajamar": [
@@ -35867,6 +36353,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-10",
       "Artículo 10. Contabilización de existencias mínimas de "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Área de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-8",
+      "Artículo 4. Área de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title30",
+      "art-17-5",
+      "Artículo 17. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title33",
+      "art-20-6",
+      "Artículo 20. Cargaderos."
     ]
   ],
   "barcaza": [
@@ -36101,6 +36617,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-72",
+      "Artículo 72. Canon por utilización de las instalaciones"
     ]
   ],
   "baylio": [
@@ -36257,6 +36779,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Presentación de poderes ante la Caja."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones susceptibles de ayuda y caracte"
     ]
   ],
   "balonmano": [
@@ -36581,6 +37109,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-24",
       "Artículo 24. Infracciones."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Salud Pública, Calida"
     ]
   ],
   "barandillas": [
@@ -36885,6 +37419,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Área de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title32",
+      "art-13-6",
+      "Artículo 13. Distancias entre instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-12-9",
+      "Artículo 12. Balsa de recogida."
     ]
   ],
   "banistas": [
@@ -37229,6 +37793,72 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Área de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-22",
+      "Artículo 22. Zonas de carga y descarga."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-14-2",
+      "Artículo 14. Riesgo de incendio."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-16-2",
+      "Artículo 16. Riesgo de polimerización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-12-9",
+      "Artículo 12. Balsa de recogida."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title39",
+      "art-16-8",
+      "Artículo 16. Almacenamientos reducidos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title39",
+      "art-17-7",
+      "Artículo 17. Almacenamientos para pequeñas cantidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title39",
+      "art-18-7",
+      "Artículo 18. Almacenamientos intermedios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title39",
+      "art-19-7",
+      "Artículo 19. Grandes almacenamientos."
     ]
   ],
   "barrancos": [
@@ -37751,6 +38381,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-97",
       "Artículo 97. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-71",
+      "Artículo 71. Canon por utilización de las líneas ferrov"
     ]
   ],
   "bastidor": [
@@ -37843,6 +38479,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-6",
+      "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación a presentar."
     ]
   ],
   "bajadas": [
@@ -38919,6 +39567,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ]
+  ],
+  "barometrica": [
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ]
+  ],
+  "barridos": [
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ]
+  ],
+  "ballestas": [
+    [
+      "BOE-A-2017-8755",
+      "title21",
+      "art-22-3",
+      "Artículo 22. Recipientes semi-móviles."
     ]
   ]
 };

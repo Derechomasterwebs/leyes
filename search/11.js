@@ -49,6 +49,12 @@ window.BOE_SEARCH_SHARDS["11"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "11d": [
@@ -93,6 +99,14 @@ window.BOE_SEARCH_SHARDS["11"] = {
       "title1",
       "art-9",
       "Artículo 9. Créditos vinculantes."
+    ]
+  ],
+  "113b": [
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-11-9",
+      "Artículo 11. Protección activa contra incendios."
     ]
   ]
 };

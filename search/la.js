@@ -5781,6 +5781,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-5",
       "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-72",
+      "Artículo 72. Canon por utilización de las instalaciones"
     ]
   ],
   "laboratorios": [
@@ -7045,6 +7051,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-7",
       "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title3",
+      "art-14",
+      "Artículo 14. La función arbitral del Consejo Superior d"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento arbitral."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title3",
+      "art-17",
+      "Artículo 17. Laudo arbitral."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-11",
+      "Artículo 11. De servicio."
     ]
   ],
   "laudos": [
@@ -7293,6 +7329,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-27",
       "Artículo 27. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del texto refundido de l"
     ]
   ],
   "lactancia": [
@@ -8165,6 +8207,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2017-12207",
+      "title3",
+      "art-6",
+      "Artículo 6. Bonificaciones de cuotas de Seguridad Socia"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-18",
+      "Artículo 18. Condiciones para el ascenso."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-30",
+      "Artículo 30. Renuncia a la evaluación."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-36",
+      "Artículo 36. Renuncias a la evaluación para los cursos "
     ]
   ],
   "lactante": [
@@ -8523,6 +8595,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-28",
       "Artículo 28. Duración de la inspección."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title3",
+      "art-37",
+      "Artículo 37. Actualización de información."
     ]
   ],
   "laborable": [
@@ -9987,6 +10065,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-unico-consideracion-como-genero-prohibido-de-determ",
       "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
     ]
   ],
   "lagunas": [
@@ -11907,6 +11991,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
     ]
   ],
   "lanzamientos": [
@@ -12151,6 +12241,42 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-7",
       "Artículo 7. Descripción del pasador de la medalla de ca"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Formas de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-5-7",
+      "Artículo 5. Tipos de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-6-8",
+      "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-5-3",
+      "Artículo 5. Situación del almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-9-3",
+      "Artículo 9. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-20-8",
+      "Artículo 20. Generalidades."
     ]
   ],
   "laicos": [
@@ -12591,6 +12717,42 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-16",
       "Artículo 16. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-5-7",
+      "Artículo 5. Tipos de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-14-2",
+      "Artículo 14. Riesgo de incendio."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-9-10",
+      "Artículo 9. Dispositivos de descompresión de emergencia"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "laminados": [
@@ -13307,6 +13469,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-9-3",
+      "Artículo 9. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-14-2",
+      "Artículo 14. Riesgo de incendio."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-2-7",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
     ]
   ],
   "lapso": [
@@ -13957,6 +14143,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-27",
       "Artículo 27. Requisitos adicionales para la comercializ"
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-18",
+      "Artículo 18. Delimitación de la ayuda."
     ]
   ],
   "largos": [
@@ -15395,6 +15599,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-13",
       "Artículo 13. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-30",
+      "Artículo 30. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "lactacion": [
@@ -15571,6 +15781,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos."
     ]
   ],
   "lavense": [
@@ -15703,6 +15919,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
     ]
   ],
   "lacrimogena": [
@@ -15763,6 +15985,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-7-9",
+      "Artículo 7. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-8-9",
+      "Artículo 8. Condiciones de almacenamiento."
     ]
   ],
   "lavarse": [
@@ -15813,6 +16047,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-18",
       "Artículo 18. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
     ]
   ],
   "labios": [
@@ -16105,6 +16345,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-196",
       "Artículo 196. Falta de información sobre entidades vinc"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-10-6",
+      "Artículo 10. Comportamiento ante un incendio en un loca"
     ]
   ],
   "lavabos": [
@@ -16227,6 +16473,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-16",
       "Artículo 16. Marcado de animales positivos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
     ]
   ],
   "lavaparabrisas": [
@@ -16855,6 +17107,162 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación obligatoria de canales y exce"
+    ]
+  ],
+  "lavada": [
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-13",
+      "Artículo 13. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-12-7",
+      "Artículo 12. Instalación de recipientes enterrados."
+    ]
+  ],
+  "lavaojos": [
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-13-9",
+      "Artículo 13. Medidas higiénicas y de primeros auxilios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-15-9",
+      "Artículo 15. Plan de mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-31",
+      "Artículo 31. Equipos auxiliares."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-49",
+      "Artículo 49. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-3",
+      "Artículo 25. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-29-2",
+      "Artículo 29. Plan de mantenimiento de las instalaciones"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-21-4",
+      "Artículo 21. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-4",
+      "Artículo 25. Plan de mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-24-5",
+      "Artículo 24. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-16-4",
+      "Artículo 16. Plan de mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title31",
+      "art-28-4",
+      "Artículo 28. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-9-9",
+      "Artículo 9. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-13-7",
+      "Artículo 13. Plan de mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title42",
+      "art-28-5",
+      "Artículo 28. Medidas de seguridad."
+    ]
+  ],
+  "lavando": [
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-50",
+      "Artículo 50. Operación y mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-24-2",
+      "Artículo 24. Reparaciones."
+    ]
+  ],
+  "lavarlo": [
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-50",
+      "Artículo 50. Operación y mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-24-2",
+      "Artículo 24. Reparaciones."
+    ]
+  ],
+  "lavadores": [
+    [
+      "BOE-A-2017-8755",
+      "title32",
+      "art-13-6",
+      "Artículo 13. Distancias entre instalaciones."
+    ]
+  ],
+  "lavador": [
+    [
+      "BOE-A-2017-8755",
+      "title32",
+      "art-13-6",
+      "Artículo 13. Distancias entre instalaciones."
     ]
   ]
 };

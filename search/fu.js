@@ -2483,6 +2483,60 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-13-9",
+      "Artículo 13. Medidas higiénicas y de primeros auxilios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-49",
+      "Artículo 49. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-3",
+      "Artículo 25. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-21-4",
+      "Artículo 21. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-24-5",
+      "Artículo 24. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-9-9",
+      "Artículo 9. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title42",
+      "art-28-5",
+      "Artículo 28. Medidas de seguridad."
     ]
   ],
   "fuera": [
@@ -6453,6 +6507,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-4",
       "Artículo 4. Constitución y ámbito territorial."
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-13",
+      "Artículo 13. Obligaciones de los destinatarios de las a"
     ]
   ],
   "futuro": [
@@ -7513,6 +7573,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Normal funcionamiento de los servicios de i"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "funcionarios": [
@@ -24677,6 +24743,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title2",
+      "art-5",
+      "Artículo 5. Notificación de la denegación del acceso a "
+    ],
+    [
+      "BOE-A-2017-13065",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura y contenido de la memoria del an"
     ]
   ],
   "funcionalmente": [
@@ -26597,6 +26675,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-13-2",
       "Artículo 13. Operadores u operadoras de calderas."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fundacion": [
@@ -28481,6 +28565,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. La Asamblea General de los Colegiados."
+    ],
+    [
+      "BOE-A-2017-3415",
+      "title1",
+      "art-3",
+      "Artículo 3. Evaluación normativa."
     ]
   ],
   "fusionados": [
@@ -31183,6 +31273,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title12",
+      "art-79",
+      "Artículo 79. De la segregación de las Demarcaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
     ]
   ],
   "fumando": [
@@ -31549,6 +31651,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-15",
       "Artículo 15. Prohibición de fumar en los vehículos ofic"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-22-2",
+      "Artículo 22. Trasvase a/o desde equipos de transporte."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-8-9",
+      "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-9-9",
+      "Artículo 9. Instalaciones de seguridad."
     ]
   ],
   "funiculares": [
@@ -33340,6 +33478,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
     ],
     [
       "BOE-A-2022-4361",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15368",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -35261,6 +35405,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de la resolución de concesión"
     ]
   ],
   "funde": [
@@ -37397,6 +37559,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ayudas sociales por costes laborales para t"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-12",
+      "Artículo 12. Reparos."
     ]
   ],
   "funcionalidad": [
@@ -38005,6 +38173,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-12",
       "Artículo 12. Criterios de selección de asistentes a los"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "fundamentara": [
@@ -38133,6 +38313,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-9077",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento para las cancelaciones."
     ]
   ],
   "funerales": [
@@ -38481,6 +38667,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de instrumentación por instalaci"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-11-2",
+      "Artículo 11. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-8-3",
+      "Artículo 8. Construcción de recipientes, equipos y tube"
     ]
   ],
   "fumigacion": [
@@ -40813,6 +41011,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Puestos reservados."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title3",
+      "art-14",
+      "Artículo 14. Formas de ejercicio profesional. Sociedade"
     ]
   ],
   "fundarse": [
@@ -41635,6 +41845,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-6",
+      "Artículo 6. Valores límite de emisión de las instalacio"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "funerarias": [
@@ -41943,6 +42165,72 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2018-431",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-2",
+      "Artículo 2. Contribuciones de los clubes y entidades af"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-3",
+      "Artículo 3. Fondo de compensación."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-4",
+      "Artículo 4. Alcance de la obligación."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-5",
+      "Artículo 5. Criterios de reparto entre las federaciones"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-6",
+      "Artículo 6. Destino de los ingresos."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance de la obligación."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-8",
+      "Artículo 8. Ayudas a deportistas de alto nivel."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-11",
+      "Artículo 11. Alcance de la obligación."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-12",
+      "Artículo 12. Subvenciones para el fútbol femenino y par"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-13",
+      "Artículo 13. Subvenciones a la promoción del movimiento"
     ]
   ],
   "fungibles": [
@@ -42863,6 +43151,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-100",
       "Artículo 100. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "fueloleo": [
@@ -42925,6 +43231,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-20",
       "Artículo 20. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fumado": [
@@ -43263,6 +43575,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-119",
       "Artículo 119. Tramitación."
+    ],
+    [
+      "BOE-A-2017-3022",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de cancelación."
     ]
   ],
   "funerarios": [
@@ -43471,6 +43789,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-8-5",
+      "Artículo 8. Cimentaciones."
     ]
   ],
   "fugas": [
@@ -43767,6 +44091,192 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-5",
+      "Artículo 5. Control de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-13",
+      "Artículo 13. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-15",
+      "Artículo 15. Pruebas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-12-7",
+      "Artículo 12. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-11-10",
+      "Artículo 11. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-14-5",
+      "Artículo 14. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-49",
+      "Artículo 49. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-13-2",
+      "Artículo 13. Recipientes y tuberías enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-19-2",
+      "Artículo 19. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title18",
+      "art-14-3",
+      "Artículo 14. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title19",
+      "art-17-3",
+      "Artículo 17. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title20",
+      "art-19-3",
+      "Artículo 19. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-3",
+      "Artículo 25. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-28-3",
+      "Artículo 28. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-23-4",
+      "Artículo 23. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-4",
+      "Artículo 25. Plan de mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-26-5",
+      "Artículo 26. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title23",
+      "art-31-2",
+      "Artículo 31. Revisiones antes de la puesta en servicio."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-16-6",
+      "Artículo 16. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-15-4",
+      "Artículo 15. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title31",
+      "art-27-4",
+      "Artículo 27. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title31",
+      "art-28-4",
+      "Artículo 28. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title31",
+      "art-29-3",
+      "Artículo 29. Recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-11-8",
+      "Artículo 11. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title42",
+      "art-28-5",
+      "Artículo 28. Medidas de seguridad."
     ]
   ],
   "fungible": [
@@ -44079,6 +44589,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Distribución del presupuesto total de las a"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de concesión y Financiación."
     ]
   ],
   "fuerteventura": [
@@ -44306,6 +44828,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
     ],
     [
       "BOE-A-2018-10941",
+      "title2",
+      "art-6",
+      "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2017-8618",
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
@@ -44669,6 +45197,78 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-14-5",
+      "Artículo 14. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-8-3",
+      "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-14-2",
+      "Artículo 14. Riesgo de incendio."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-22-2",
+      "Artículo 22. Trasvase a/o desde equipos de transporte."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-2-7",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-6-6",
+      "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-3",
+      "Artículo 25. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-16-6",
+      "Artículo 16. Cubetos de retención."
     ]
   ],
   "fuerte": [
@@ -44779,6 +45379,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
     ]
   ],
   "fundadora": [
@@ -44961,6 +45579,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fusiona": [
@@ -45637,6 +46261,216 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Definiciones usadas en esta Instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-11",
+      "Artículo 3. Definiciones usadas en esta Instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-9-2",
+      "Artículo 9. Diseño y construcción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-11-2",
+      "Artículo 11. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-14",
+      "Artículo 14. Instalación de recipientes dentro de edifi"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-8",
+      "Artículo 10. Instalaciones de recipientes en el interio"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-24",
+      "Artículo 24. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-32",
+      "Artículo 32. Ignifugado."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-9-3",
+      "Artículo 9. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-6-6",
+      "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-10-6",
+      "Artículo 10. Comportamiento ante un incendio en un loca"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-9-4",
+      "Artículo 9. Distancias y protecciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title18",
+      "art-15-3",
+      "Artículo 15. Distancias y protecciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title19",
+      "art-18-3",
+      "Artículo 18. Distancias y protecciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title32",
+      "art-13-6",
+      "Artículo 13. Distancias entre instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-9-9",
+      "Artículo 9. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-8-10",
+      "Artículo 8. Ventilación y circulación de gases."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-10-10",
+      "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-11-9",
+      "Artículo 11. Protección activa contra incendios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title39",
+      "art-16-8",
+      "Artículo 16. Almacenamientos reducidos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title39",
+      "art-18-7",
+      "Artículo 18. Almacenamientos intermedios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title39",
+      "art-19-7",
+      "Artículo 19. Grandes almacenamientos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-20-7",
+      "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title41",
+      "art-23-6",
+      "Artículo 23. Grado de equipamiento del almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title41",
+      "art-24-6",
+      "Artículo 24. Cálculo de las distancias de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-20-8",
+      "Artículo 20. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-21-7",
+      "Artículo 21. Productos inflamables."
     ]
   ],
   "furgones": [
@@ -45693,6 +46527,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Distribución del presupuesto total de las a"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de concesión y Financiación."
     ]
   ],
   "fumat": [
@@ -45853,6 +46699,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-20-7",
+      "Artículo 20. Recipientes de almacenamiento."
     ]
   ],
   "fundan": [
@@ -46261,6 +47125,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-85",
       "Artículo 85. Composición."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-2",
+      "Artículo 2. Contribuciones de los clubes y entidades af"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-13",
+      "Artículo 13. Subvenciones a la promoción del movimiento"
     ]
   ],
   "fundidos": [

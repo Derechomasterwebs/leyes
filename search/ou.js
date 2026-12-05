@@ -95,6 +95,12 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
     ]
   ]
 };

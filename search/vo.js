@@ -11593,6 +11593,42 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-61",
       "Artículo 61. Procedimiento electoral para la provisión "
+    ],
+    [
+      "BOE-A-2018-556",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos de los colegiados. Derechos de la"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-30",
+      "Artículo 30. Miembros elegibles."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-37",
+      "Artículo 37. Funciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-48",
+      "Artículo 48. Composición y competencias."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-40",
+      "Artículo 40. Presidente."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-42",
+      "Artículo 42. Junta de Decanos."
     ]
   ],
   "voten": [
@@ -11691,6 +11727,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-37",
       "Artículo 37. De la moción de censura."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title6",
+      "art-50",
+      "Artículo 50. La Junta General de la Demarcación territo"
     ]
   ],
   "volviendo": [
@@ -13333,6 +13375,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
       "Artículo cuarto. Modificación del Reglamento de la Ley "
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Servicios Sociales "
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-4",
+      "Artículo 4. La Dirección General de Servicios para la F"
     ]
   ],
   "vocalias": [
@@ -14837,6 +14891,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-5",
       "Artículo 5. Voluntariedad del trabajo a distancia y acu"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-9",
+      "Artículo 9. Voluntariedad."
     ]
   ],
   "volado": [
@@ -15239,6 +15299,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos para el otorgamiento o la transm"
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-8",
+      "Artículo 8. Objeto de las inspecciones técnicas en carr"
     ]
   ],
   "voluntarios": [
@@ -16245,6 +16311,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
     ]
   ],
   "votar": [
@@ -16487,6 +16559,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-16",
       "Artículo 16. Votación."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-28",
+      "Artículo 28. Funcionamiento de la Junta General."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-44",
+      "Artículo 44. Consejo de Decanos."
     ]
   ],
   "votarse": [
@@ -16809,6 +16893,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-37",
       "Artículo 37. De la moción de censura."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-35",
+      "Artículo 35. Evaluaciones para el curso de capacitación"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-36",
+      "Artículo 36. Renuncias a la evaluación para los cursos "
     ]
   ],
   "votantes": [
@@ -19201,6 +19297,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-6",
       "Artículo 6. Elaboración y aprobación del Programa nacio"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-48",
+      "Artículo 48. Vaporizadores."
     ]
   ],
   "voltio": [
@@ -19691,6 +19793,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-71",
+      "Artículo 71. Canon por utilización de las líneas ferrov"
     ]
   ],
   "volverla": [
@@ -19733,6 +19841,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-100",
       "Artículo 100. Elección de sus miembros."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-16",
+      "Artículo 16. El Presidente. Designación. Duración del m"
     ]
   ],
   "votasen": [
@@ -20225,6 +20339,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-52",
       "Artículo 52. Segregación."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title12",
+      "art-79",
+      "Artículo 79. De la segregación de las Demarcaciones."
     ]
   ],
   "volando": [

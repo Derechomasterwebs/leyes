@@ -2393,6 +2393,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title3",
+      "art-7",
+      "Artículo 7. Acciones del Programa Nacional."
     ]
   ],
   "duplicidad": [
@@ -2647,6 +2653,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-2",
+      "Artículo 2. Características, compatibilidad y concurren"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
     ]
   ],
   "duplicidades": [
@@ -2877,6 +2895,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-16",
       "Artículo 16. Obligaciones de seguridad de los operadore"
+    ],
+    [
+      "BOE-A-2018-50",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title3",
+      "art-7",
+      "Artículo 7. Acciones del Programa Nacional."
     ]
   ],
   "duplo": [
@@ -4865,6 +4895,66 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-69",
       "Artículo 69. Resolución de reclamaciones por los provee"
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title4",
+      "art-16",
+      "Artículo 16. Documento informativo de comisiones."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-6",
+      "Artículo 6. Estatuto o reglamento de funcionamiento de "
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-20",
+      "Artículo 20. Duración de los procedimientos."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-21",
+      "Artículo 21. Requisitos relativos a la resolución y su "
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-32",
+      "Artículo 32. Incorporación al listado nacional y notifi"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title3",
+      "art-35",
+      "Artículo 35. Obligaciones de información y transparenci"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title3",
+      "art-38",
+      "Artículo 38. Información anual de actividad."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title4",
+      "art-40",
+      "Artículo 40. Obligación de información de los empresari"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title4",
+      "art-42",
+      "Artículo 42. Información general sobre las entidades ac"
     ]
   ],
   "duplicados": [
@@ -5119,6 +5209,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title3",
+      "art-7",
+      "Artículo 7. Acciones del Programa Nacional."
     ]
   ],
   "duda": [
@@ -5661,6 +5769,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-22",
       "Artículo 22. Actuaciones inspectoras de comprobación de"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-12",
+      "Artículo 12. Prueba de inspección."
     ]
   ],
   "duren": [
@@ -7559,6 +7673,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-37",
       "Artículo 37. Acta de la inspección."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-13",
+      "Artículo 13. Red de Colecciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-14",
+      "Artículo 14. Obligaciones de las colecciones del Progra"
     ]
   ],
   "duodecimo": [
@@ -8621,6 +8747,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dudar": [
@@ -8861,6 +8993,90 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-13-9",
+      "Artículo 13. Medidas higiénicas y de primeros auxilios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-15-9",
+      "Artículo 15. Plan de mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-49",
+      "Artículo 49. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-3",
+      "Artículo 25. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-29-2",
+      "Artículo 29. Plan de mantenimiento de las instalaciones"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-21-4",
+      "Artículo 21. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-4",
+      "Artículo 25. Plan de mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-24-5",
+      "Artículo 24. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-16-4",
+      "Artículo 16. Plan de mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title31",
+      "art-28-4",
+      "Artículo 28. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-9-9",
+      "Artículo 9. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-13-7",
+      "Artículo 13. Plan de mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title42",
+      "art-28-5",
+      "Artículo 28. Medidas de seguridad."
     ]
   ],
   "duenos": [
@@ -9613,6 +9829,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title12",
       "art-266",
       "Artículo 266."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-8-5",
+      "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
     ]
   ],
   "dudoso": [
@@ -10047,6 +10287,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-15",
       "Artículo 15. Medios de remisión de las solicitudes de i"
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title3",
+      "art-5",
+      "Artículo 5. Acreditación del cumplimiento de los requis"
     ]
   ],
   "duraderos": [
@@ -10669,6 +10915,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-29",
       "Artículo 29. Competencias de la Dirección General de la"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-21-7",
+      "Artículo 21. Productos inflamables."
     ]
   ],
   "duque": [
@@ -10845,6 +11097,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title16",
       "art-18-3",
       "Artículo 18. Zonas de protección especial de determinad"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
     ]
   ],
   "ducha": [
@@ -10889,6 +11147,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-31",
+      "Artículo 31. Equipos auxiliares."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
     ]
   ],
   "dudara": [
@@ -11035,6 +11305,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-50",
       "Artículo 50. Financiación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-10-10",
+      "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-20-8",
+      "Artículo 20. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-21-7",
+      "Artículo 21. Productos inflamables."
     ]
   ],
   "durina": [
@@ -11169,6 +11457,20 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-67",
       "Artículo 67. Trámites especiales para el ejercicio de l"
+    ]
+  ],
+  "ductilidad": [
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-11-2",
+      "Artículo 11. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
     ]
   ]
 };

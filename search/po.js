@@ -15785,6 +15785,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-6",
+      "Artículo 6. Ayudas de I+D+i."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "porten": [
@@ -15829,6 +15847,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-985",
+      "title1",
+      "art-5",
+      "Artículo 5. Métodos de marcado."
     ]
   ],
   "posterior": [
@@ -26435,6 +26459,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "portal": [
@@ -30151,6 +30181,42 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-8",
       "Artículo 8. Evaluación ex post."
+    ],
+    [
+      "BOE-A-2018-50",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2017-13065",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura y contenido de la memoria del an"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones esenciales de los beneficiario"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-15",
+      "Artículo 15. Justificación de la realización del proyec"
+    ],
+    [
+      "BOE-A-2017-3415",
+      "title1",
+      "art-2",
+      "Artículo 2. Plan Anual Normativo de la Administración G"
+    ],
+    [
+      "BOE-A-2017-3415",
+      "title1",
+      "art-3",
+      "Artículo 3. Evaluación normativa."
     ]
   ],
   "porciones": [
@@ -30303,6 +30369,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "porcion": [
@@ -34133,6 +34205,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-14",
       "Artículo 14. Derechos y obligaciones de los alumnos."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title6",
+      "art-53",
+      "Artículo 53. Atribuciones de la Junta Directiva de la D"
     ]
   ],
   "potestativamente": [
@@ -34633,6 +34711,42 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-3",
       "Artículo 3. Órganos de dirección y de gobierno y de par"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones susceptibles de ayuda y caracte"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Modificación de la resolución de conces"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-37",
+      "Artículo 37. Recursos corporativos."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title5",
+      "art-39",
+      "Artículo 39. Recursos."
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-12",
+      "Artículo 12. Ordenación, instrucción y resolución."
     ]
   ],
   "pondran": [
@@ -43299,6 +43413,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-21",
       "Artículo 21. Personal de la Agencia Estatal Boletín Ofi"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-19",
+      "Artículo 19. Igualdad y contradicción entre las partes "
     ]
   ],
   "polizas": [
@@ -44117,6 +44237,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-9",
       "Artículo 9. Fondo Extraordinario de lucha contra la seq"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos de las estaciones ITV."
     ]
   ],
   "ponderar": [
@@ -44287,6 +44413,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-5",
       "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "portados": [
@@ -44783,6 +44915,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-unico-consideracion-como-genero-prohibido-de-determ",
       "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-37",
+      "Artículo 37. Situación de suspensión de empleo."
     ]
   ],
   "portador": [
@@ -45375,6 +45513,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title3",
+      "art-7",
+      "Artículo 7. Acciones del Programa Nacional."
     ]
   ],
   "politico": [
@@ -46259,6 +46403,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-13",
       "Artículo 13. Acceso a otros estudios."
+    ],
+    [
+      "BOE-A-2018-50",
+      "title1",
+      "art-4",
+      "Artículo 4. Organización interna de la Oficina."
     ]
   ],
   "politicos": [
@@ -48893,6 +49043,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-5",
       "Artículo 5. Mecanismos de flexibilidad."
+    ],
+    [
+      "BOE-A-2017-9990",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-4",
+      "Artículo 4. La Dirección General de Servicios para la F"
     ]
   ],
   "populares": [
@@ -50991,6 +51153,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-103",
+      "Artículo 103. Liquidación definitiva de los recursos de"
     ]
   ],
   "policiales": [
@@ -52457,6 +52631,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-13",
       "Artículo 13. Planificación de los controles."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
     ]
   ],
   "ponerse": [
@@ -53329,6 +53515,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2017-13065",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura y contenido de la memoria del an"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "poseer": [
@@ -55885,6 +56089,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-57",
+      "Artículo 57. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "ponderarse": [
@@ -56483,6 +56693,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
+      "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
     ]
   ],
   "ponderado": [
@@ -56881,6 +57097,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-7",
       "Artículo 7. La Asamblea ejecutiva."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-44",
+      "Artículo 44. Consejo de Decanos."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-6",
+      "Artículo 6. Valores límite de emisión de las instalacio"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
     ]
   ],
   "poliza": [
@@ -58409,6 +58643,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title3",
+      "art-5",
+      "Artículo 5. Acreditación del cumplimiento de los requis"
     ]
   ],
   "potable": [
@@ -59663,6 +59903,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de seguridad y medio ambiente pa"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-21-2",
+      "Artículo 21. Sistema de bombeo de óxido de etileno líqu"
+    ],
+    [
+      "BOE-A-2017-3415",
+      "title1",
+      "art-3",
+      "Artículo 3. Evaluación normativa."
     ]
   ],
   "postal": [
@@ -61077,6 +61335,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Mantenimiento del poder adquisitivo de las "
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-67",
+      "Artículo 67. Bonificaciones aplicables en los puertos d"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-107",
+      "Artículo 107. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "podria": [
@@ -61967,6 +62243,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-6",
       "Artículo 6. Identificación de servicios esenciales y de"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantías específicas de información en lo"
     ]
   ],
   "ponderaciones": [
@@ -62501,6 +62783,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Compartimentos de la Línea y asignación ent"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title3",
+      "art-35",
+      "Artículo 35. De los informes del control financiero."
     ]
   ],
   "pormenorizado": [
@@ -62659,6 +62959,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-20",
       "Artículo 20. Instrucciones de justificación."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-11",
+      "Artículo 11. Justificación."
+    ],
+    [
+      "BOE-A-2017-13065",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura y contenido de la memoria del an"
     ]
   ],
   "ponderados": [
@@ -62691,6 +63003,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-6",
+      "Artículo 6. Valores límite de emisión de las instalacio"
     ]
   ],
   "potestativas": [
@@ -62839,6 +63157,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-19",
       "Artículo 19. La Fuerza."
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title4",
+      "art-18",
+      "Artículo 18. Sitio web de comparación del Banco de Espa"
     ]
   ],
   "porcentuales": [
@@ -63321,6 +63645,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Cotización en el Sistema Especial para Trab"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "positivamente": [
@@ -63473,6 +63803,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-31",
       "Artículo 31. Reparto de la ayuda."
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title3",
+      "art-5",
+      "Artículo 5. Acreditación del cumplimiento de los requis"
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title3",
+      "art-6",
+      "Artículo 6. Modelos únicos."
     ]
   ],
   "postor": [
@@ -64029,6 +64371,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-57",
       "Artículo 57. Registro de sociedades profesionales."
+    ],
+    [
+      "BOE-A-2017-13066",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios comunes en el área de las Tecnolo"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-7",
+      "Artículo 7. Subsecretaría de Sanidad, Servicios Sociale"
     ]
   ],
   "ponerla": [
@@ -64507,6 +64861,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Coeficientes de actualización de valores ca"
+    ],
+    [
+      "BOE-A-2017-15836",
+      "title1",
+      "art-1",
+      "Artículo 1. Coeficientes de actualización de valores ca"
     ]
   ],
   "posponer": [
@@ -65119,6 +65479,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title3",
+      "art-7",
+      "Artículo 7. Informe sobre riesgos de accidentes graves."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title4",
+      "art-10",
+      "Artículo 10. Funciones de la Autoridad Competente para "
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title6",
+      "art-18",
+      "Artículo 18. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
     ]
   ],
   "potencia": [
@@ -66427,6 +66811,42 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-13066",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios comunes en el área de las Tecnolo"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-13-9",
+      "Artículo 13. Medidas higiénicas y de primeros auxilios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-29",
+      "Artículo 29. Extintores."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-30",
+      "Artículo 30. Alarmas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-8-9",
+      "Artículo 8. Condiciones de almacenamiento."
     ]
   ],
   "portes": [
@@ -66779,6 +67199,48 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-15",
       "Artículo 15. Extintores portátiles."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-24",
+      "Artículo 24. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-28",
+      "Artículo 28. Protecciones especiales."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-29",
+      "Artículo 29. Extintores."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-7-9",
+      "Artículo 7. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-8-9",
+      "Artículo 8. Condiciones de almacenamiento."
     ]
   ],
   "porrata": [
@@ -67515,6 +67977,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-22",
       "Artículo 22. Pagos con cargo al fondo de maniobra."
+    ],
+    [
+      "BOE-A-2017-13066",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios comunes en el área de Oficialía M"
     ]
   ],
   "potencias": [
@@ -67895,6 +68363,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-26",
       "Artículo 26. Procedimiento de inscripción en el Registr"
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-4",
+      "Artículo 4. Normas de adición."
     ]
   ],
   "portugues": [
@@ -69693,6 +70167,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Coeficientes de actualización de valores ca"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-45",
+      "Artículo 45. Competencias del Consejo de Decanos."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title6",
+      "art-52",
+      "Artículo 52. Competencias de la Junta Directiva de la D"
+    ],
+    [
+      "BOE-A-2017-15836",
+      "title1",
+      "art-1",
+      "Artículo 1. Coeficientes de actualización de valores ca"
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración."
     ]
   ],
   "potenciarse": [
@@ -69835,6 +70339,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-83",
       "Artículo 83. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-68",
+      "Artículo 68. Coeficientes correctores de aplicación a l"
     ]
   ],
   "potenciaran": [
@@ -70823,6 +71333,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-26",
       "Artículo 26. Información al público."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title5",
+      "art-13",
+      "Artículo 13. Plan externo de emergencia."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title5",
+      "art-14",
+      "Artículo 14. Preparación ante situaciones de emergencia"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
     ]
   ],
   "podre": [
@@ -72721,6 +73261,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-12",
       "Artículo 12. Duración del procedimiento."
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-12",
+      "Artículo 12. Ordenación, instrucción y resolución."
     ]
   ],
   "poseedor": [
@@ -73611,6 +74157,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-19",
       "Artículo 19. Recursos financieros para la gestión de fu"
+    ],
+    [
+      "BOE-A-2018-985",
+      "title1",
+      "art-3",
+      "Artículo 3. Medios de prueba."
+    ],
+    [
+      "BOE-A-2017-4258",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "posgrado": [
@@ -74037,6 +74595,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "potenciando": [
@@ -74969,6 +75533,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-15",
       "Artículo 15. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title9",
+      "art-61",
+      "Artículo 61. Recursos económicos del Colegio."
     ]
   ],
   "potenciados": [
@@ -75135,6 +75705,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-15",
       "Artículo 15. Dominio público hidráulico de los acuífero"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-6-7",
+      "Artículo 6. Diseño y construcción de recipientes y tube"
     ]
   ],
   "pocas": [
@@ -75325,6 +75901,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos generales y contenido de los pro"
     ]
   ],
   "poco": [
@@ -75675,6 +76257,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-31",
       "Artículo 31. Obligaciones de información en materia de "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-16-2",
+      "Artículo 16. Riesgo de polimerización."
     ]
   ],
   "portamerica": [
@@ -76273,6 +76861,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-19",
       "Artículo 19. Capital y fondos propios."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title3",
+      "art-31",
+      "Artículo 31. Planificación del control financiero."
     ]
   ],
   "porosas": [
@@ -76647,6 +77259,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-54",
       "Artículo 54. La Asamblea General. Competencias."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title10",
+      "art-67",
+      "Artículo 67. Derechos de los colegiados expedientados."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-10",
+      "Artículo 10. Informe de inspección."
     ]
   ],
   "ponerlos": [
@@ -76993,6 +77617,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "posesoria": [
@@ -77201,6 +77831,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-16",
+      "Artículo 16. Condición de guardia civil en suspenso."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-39",
+      "Artículo 39. Efectos del pase a la situación de suspens"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-43",
+      "Artículo 43. Efectos del pase a la situación de suspens"
     ]
   ],
   "poseedores": [
@@ -78559,6 +79207,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-243-quinquies",
       "Artículo 243 quinquies. Zonificación de los perímetros "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-9-5",
+      "Artículo 9. Cubetos."
     ]
   ],
   "portadores": [
@@ -78765,6 +79419,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-8",
       "Artículo 8. Información a suministrar."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-24-2",
+      "Artículo 24. Reparaciones."
     ]
   ],
   "polimericos": [
@@ -78799,6 +79459,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-8-3",
+      "Artículo 8. Construcción de recipientes, equipos y tube"
     ]
   ],
   "polietileno": [
@@ -79373,6 +80039,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-6",
       "Artículo 6. Puntos estratégicos de gestión y áreas de a"
+    ],
+    [
+      "BOE-A-2017-3950",
+      "title2",
+      "art-7",
+      "Artículo 7. Elaboración de los Planes de ordenación del"
     ]
   ],
   "postcombustion": [
@@ -79389,6 +80061,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios generales referentes a la autoriz"
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "portuguesas": [
@@ -79515,6 +80193,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-25",
       "Artículo 25. La igualdad en el ámbito de la educación s"
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "posibilitaran": [
@@ -80107,6 +80791,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de instrumentación por instalaci"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-11-9",
+      "Artículo 11. Protección activa contra incendios."
     ]
   ],
   "postautorizacion": [
@@ -80641,6 +81331,48 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-11",
       "Artículo 11. Comunicación de operaciones en pozos."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de seguridad y medio ambiente pa"
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title3",
+      "art-6",
+      "Artículo 6. Requisitos de remisión de información."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan interno de emergencia."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title3",
+      "art-9",
+      "Artículo 9. Verificación independiente."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title6",
+      "art-18",
+      "Artículo 18. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-9-5",
+      "Artículo 9. Cubetos."
     ]
   ],
   "poniendolas": [
@@ -81219,6 +81951,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para la instalación y funcionami"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
     ]
   ],
   "poquer": [
@@ -83343,6 +84081,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-12",
       "Artículo 12. Gestión de seguridad por los operadores 5G"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "ponerles": [
@@ -84021,6 +84765,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-8-9",
+      "Artículo 8. Condiciones de almacenamiento."
     ]
   ],
   "pondera": [
@@ -84077,6 +84827,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "polarizacion": [
@@ -84139,6 +84895,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "pozuelo": [
@@ -84337,6 +85099,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos sobre técnicas culinarias aplica"
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos."
     ]
   ],
   "postres": [
@@ -84561,6 +85329,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto de Medalla al Mérito en el Trabajo"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-13",
+      "Artículo 13. Clases de colegiados."
     ]
   ],
   "ponderables": [
@@ -84829,6 +85603,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-8-3",
+      "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-16-2",
+      "Artículo 16. Riesgo de polimerización."
     ]
   ],
   "point": [
@@ -85177,6 +85969,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-31",
       "Artículo 31. De la intervención material del pago, obje"
+    ],
+    [
+      "BOE-A-2017-13066",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios comunes en el área de las Tecnolo"
     ]
   ],
   "porcelanas": [
@@ -85521,6 +86319,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones generales de aplicación de las "
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
     ]
   ],
   "posparto": [
@@ -86087,6 +86891,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-255",
       "Artículo 255."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "potrerizas": [
@@ -86207,6 +87041,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-22-2",
+      "Artículo 22. Trasvase a/o desde equipos de transporte."
     ]
   ],
   "posponiendo": [
@@ -87123,6 +87963,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-10",
       "Artículo 10. Cofinanciación con fondos de la Unión Euro"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, régimen jurídico y ámbito de aplica"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-7",
+      "Artículo 7. Inversiones y gastos elegibles."
     ]
   ],
   "portalayudas": [
@@ -87197,6 +88055,122 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-47",
       "Artículo 47. Calificación de las infracciones."
+    ]
+  ],
+  "poderlo": [
+    [
+      "BOE-A-2018-556",
+      "title4",
+      "art-18",
+      "Artículo 18. Organización territorial del Colegio."
+    ]
+  ],
+  "polimerizarse": [
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-51",
+      "Artículo 51. Revisiones periódicas."
+    ]
+  ],
+  "polimerizandolo": [
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-3",
+      "Artículo 3. Propiedades y riesgos del óxido de etileno."
+    ]
+  ],
+  "policlorados": [
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-12-2",
+      "Artículo 12. Almacenamiento conjunto."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title43",
+      "art-19-8",
+      "Artículo 19. Proceso de evaluación del almacenamiento c"
+    ]
+  ],
+  "poros": [
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-15",
+      "Artículo 15. Pruebas."
+    ]
+  ],
+  "polimerizar": [
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
+    ]
+  ],
+  "polimerizando": [
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-8-3",
+      "Artículo 8. Construcción de recipientes, equipos y tube"
+    ]
+  ],
+  "portaelectrodos": [
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
+    ]
+  ],
+  "pocs": [
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-2",
+      "Artículo 2. Características y compatibilidad de las sub"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-7",
+      "Artículo 7. Inversiones y gastos elegibles."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-12",
+      "Artículo 12. Formulación de solicitudes y documentación"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de la resolución."
+    ]
+  ],
+  "portacargas": [
+    [
+      "BOE-A-2017-6512",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

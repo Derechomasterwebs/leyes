@@ -20,5 +20,13 @@ window.BOE_SEARCH_SHARDS["28"] = {
       "art-8",
       "Artículo 8. Créditos vinculantes."
     ]
+  ],
+  "288b": [
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-6-6",
+      "Artículo 6. Exigencias para cada categoría."
+    ]
   ]
 };

@@ -187,6 +187,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2018-985",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "artificiales": [
@@ -765,6 +771,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos."
     ]
   ],
   "artefacto": [
@@ -839,6 +857,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "arsenales": [
@@ -1317,6 +1341,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema de notificación de sucesos de la av"
+    ],
+    [
+      "BOE-A-2017-7813",
+      "title1",
+      "art-9",
+      "Artículo 9. Comités especializados."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "areas": [
@@ -5457,6 +5493,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-6",
+      "Artículo 6. Ayudas de I+D+i."
     ]
   ],
   "arqueo": [
@@ -5843,6 +5885,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones de tesorería y recaudación."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-11",
+      "Artículo 11. Justificación."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitud de las ayudas."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-11",
+      "Artículo 11. Comprobación de la actuación susceptible d"
     ]
   ],
   "armador": [
@@ -6349,6 +6415,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligación de consignación para los buques "
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones susceptibles de ayuda y caracte"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitud de las ayudas."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-11",
+      "Artículo 11. Comprobación de la actuación susceptible d"
     ]
   ],
   "armadores": [
@@ -6663,6 +6747,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-29",
       "Artículo 29. Reclamación de deudas contraídas con el In"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones susceptibles de ayuda y caracte"
     ]
   ],
   "armas": [
@@ -8061,6 +8163,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Los Consejos Autonómicos de Colegios."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Servicios Sociales "
     ]
   ],
   "articulara": [
@@ -9019,6 +9133,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-26",
       "Artículo 26. Tipos de instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-9-10",
+      "Artículo 9. Dispositivos de descompresión de emergencia"
     ]
   ],
   "arbolado": [
@@ -11315,6 +11435,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-9",
       "Artículo 9. Controles sobre el terreno."
+    ],
+    [
+      "BOE-A-2018-50",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de emisión del informe."
     ]
   ],
   "arbitral": [
@@ -13883,6 +14009,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-10",
       "Artículo 10. Responsabilidad del suministro de la infor"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento arbitral."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del texto refundido de l"
     ]
   ],
   "archivados": [
@@ -14751,6 +14889,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "artes": [
@@ -17731,6 +17875,60 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-2",
+      "Artículo 2. Contribuciones de los clubes y entidades af"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-6",
+      "Artículo 6. Destino de los ingresos."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-12",
+      "Artículo 12. Subvenciones para el fútbol femenino y par"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-13",
+      "Artículo 13. Subvenciones a la promoción del movimiento"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title3",
+      "art-14",
+      "Artículo 14. La función arbitral del Consejo Superior d"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title3",
+      "art-15",
+      "Artículo 15. Procedimiento de designación de los árbitr"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento arbitral."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title3",
+      "art-17",
+      "Artículo 17. Laudo arbitral."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
     ]
   ],
   "arbitro": [
@@ -17987,6 +18185,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "aras": [
@@ -18583,6 +18787,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Módulo económico de distribución de fondos "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "arancel": [
@@ -21099,6 +21309,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-22",
+      "Artículo 22. Supervisión y control de las estaciones IT"
     ]
   ],
   "armonizacion": [
@@ -23981,6 +24197,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades beneficiaras y requisitos."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración."
     ]
   ],
   "archiveros": [
@@ -24088,6 +24316,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
     ],
     [
       "BOE-A-2020-17339",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2017-7387",
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
@@ -25037,6 +25271,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-104",
       "Artículo 104. Régimen de valoración económica de las se"
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "aranceles": [
@@ -25303,6 +25543,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-45",
+      "Artículo 45. Funciones del Consejo General."
     ]
   ],
   "arbitrarse": [
@@ -26203,6 +26455,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-10-10",
+      "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-20-8",
+      "Artículo 20. Generalidades."
     ]
   ],
   "arbitrar": [
@@ -26331,6 +26595,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-51",
       "Artículo 51. Enumeración."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title6",
+      "art-52",
+      "Artículo 52. Competencias de la Junta Directiva de la D"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-45",
+      "Artículo 45. Funciones del Consejo General."
     ]
   ],
   "armonizada": [
@@ -27059,6 +27335,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-22",
       "Artículo 22. Prevención de la contaminación por las agu"
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title3",
+      "art-5",
+      "Artículo 5. Acreditación del cumplimiento de los requis"
     ]
   ],
   "armadas": [
@@ -28263,6 +28545,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-14",
       "Artículo 14. Actos inscribibles."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-13",
+      "Artículo 13. Tramitación, evaluación, selección, resolu"
     ]
   ],
   "armamento": [
@@ -28607,6 +28895,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-16",
+      "Artículo 16. Condición de guardia civil en suspenso."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-39",
+      "Artículo 39. Efectos del pase a la situación de suspens"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-43",
+      "Artículo 43. Efectos del pase a la situación de suspens"
     ]
   ],
   "aritmetico": [
@@ -33803,6 +34109,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-71",
       "Artículo 71. Ventanilla única. Funciones."
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "arrendamientos": [
@@ -37051,6 +37363,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Tramitación preferente de determinados proc"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de inspecciones técnicas."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos de las estaciones ITV."
     ]
   ],
   "armarios": [
@@ -37143,6 +37467,60 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Modelo de contenedores y armarios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-10",
+      "Artículo 3. Definiciones usadas en esta instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-10-10",
+      "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title39",
+      "art-16-8",
+      "Artículo 16. Almacenamientos reducidos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title39",
+      "art-17-7",
+      "Artículo 17. Almacenamientos para pequeñas cantidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title43",
+      "art-18-8",
+      "Artículo 18. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title43",
+      "art-19-8",
+      "Artículo 19. Proceso de evaluación del almacenamiento c"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-21-7",
+      "Artículo 21. Productos inflamables."
     ]
   ],
   "arrienden": [
@@ -37485,6 +37863,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "arancelarios": [
@@ -38169,6 +38553,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Fines y funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones de los colegiados. Deberes de"
     ]
   ],
   "arco": [
@@ -38213,6 +38609,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
     ]
   ],
   "arbitren": [
@@ -38817,6 +39219,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-13",
+      "Artículo 13. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-16",
+      "Artículo 16. Recipientes en áreas inundables."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-12-7",
+      "Artículo 12. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-8-5",
+      "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
     ]
   ],
   "archivado": [
@@ -41003,6 +41435,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
     ]
   ],
   "aragoneses": [
@@ -41691,6 +42135,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto de la inspección y métodos aplicados"
     ]
   ],
   "articulen": [
@@ -41777,6 +42227,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Procesos de estabilización de empleo tempor"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "armonico": [
@@ -42513,6 +42969,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2017-3950",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de los planes de ordenación del "
     ]
   ],
   "arborea": [
@@ -43901,6 +44363,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-18",
       "Artículo 18. Sistemas de ventilación."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-11",
+      "Artículo 11. Inspección de la sujeción de la carga."
     ]
   ],
   "armonizara": [
@@ -44467,6 +44941,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-13",
+      "Artículo 13. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-12-7",
+      "Artículo 12. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-8-3",
+      "Artículo 8. Construcción de recipientes, equipos y tube"
     ]
   ],
   "arrastre": [
@@ -44691,6 +45183,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Arrastre de cuota de emisiones en el period"
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades beneficiaras y requisitos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
     ]
   ],
   "arboladas": [
@@ -45711,6 +46221,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-25",
       "Artículo 25. Resolución."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-30",
+      "Artículo 30. Desarrollo del procedimiento de acreditaci"
     ]
   ],
   "argumentar": [
@@ -47029,6 +47545,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-7",
       "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title9",
+      "art-61",
+      "Artículo 61. Recursos económicos del Colegio."
     ]
   ],
   "aridas": [
@@ -47045,6 +47567,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos."
     ]
   ],
   "aroma": [
@@ -48121,6 +48649,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-152",
       "Artículo 152."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
     ]
   ],
   "arqueologica": [
@@ -48439,6 +48973,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-25",
       "Artículo 25. Potestad legislativa."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title30",
+      "art-17-5",
+      "Artículo 17. Cargaderos."
     ]
   ],
   "articulandose": [
@@ -48905,6 +49451,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Itinerario de acogida."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Clasificación de productos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-18",
+      "Artículo 18. Distancia entre recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-10-3",
+      "Artículo 10. Redes de drenaje."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-11",
+      "Artículo 11. Inspección de la sujeción de la carga."
     ]
   ],
   "arrendar": [
@@ -49103,6 +49679,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
       "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-9-10",
+      "Artículo 9. Dispositivos de descompresión de emergencia"
     ]
   ],
   "arada": [
@@ -49657,6 +50239,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-9",
       "Artículo 9. Programas de muestreo y seguimiento de la c"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-41-1999-de-12-de-nov",
+      "Artículo primero. Modificación de la Ley 41/1999, de 12"
     ]
   ],
   "armadoras": [
@@ -50733,6 +51321,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-10",
+      "Artículo 10. Solicitudes."
     ]
   ],
   "armazon": [
@@ -51401,6 +52001,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title20",
       "art-573",
       "Artículo 573."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
     ]
   ],
   "arreglado": [
@@ -52175,6 +52781,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-40",
       "Artículo 40. Instalaciones interiores."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-9-8",
+      "Artículo 9. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
     ]
   ],
   "artificio": [
@@ -52923,6 +53547,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-3",
       "Art. 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-10",
+      "Artículo 4. Clasificación de los peróxidos orgánicos y "
     ]
   ],
   "arden": [
@@ -53001,6 +53631,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-16-9",
+      "Artículo 16. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title31",
+      "art-30-3",
+      "Artículo 30. Cubetos y sistemas de drenaje."
     ]
   ],
   "aromaticos": [
@@ -53967,6 +54615,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2017-9077",
+      "title1",
+      "art-3",
+      "Artículo 3. Anotación."
     ]
   ],
   "arrestado": [
@@ -54137,6 +54791,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-3-6",
       "Artículo 3. Centro de recarga de botellas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-11",
+      "Artículo 3. Definiciones usadas en esta Instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-10-10",
+      "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-21-7",
+      "Artículo 21. Productos inflamables."
     ]
   ],
   "arr": [
@@ -55337,6 +56009,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-7",
       "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title13",
+      "art-83",
+      "Artículo 83. Servicio de atención a los colegiados y a "
     ]
   ],
   "armads": [
@@ -56087,6 +56765,34 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-9",
       "Artículo 9. Seguimiento de los efectos de la contaminac"
+    ]
+  ],
+  "arbitrarios": [
+    [
+      "BOE-A-2018-556",
+      "title3",
+      "art-14",
+      "Artículo 14. Formas de ejercicio profesional. Sociedade"
+    ]
+  ],
+  "articulaciones": [
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title30",
+      "art-17-5",
+      "Artículo 17. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title33",
+      "art-20-6",
+      "Artículo 20. Cargaderos."
     ]
   ]
 };

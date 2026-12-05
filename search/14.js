@@ -55,6 +55,12 @@ window.BOE_SEARCH_SHARDS["14"] = {
       "title5",
       "art-53",
       "Artículo 53. Fondo para la Promoción del Desarrollo (FO"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-54",
+      "Artículo 54. Fondo de Cooperación para la Promoción del"
     ]
   ],
   "142a": [
@@ -71,6 +77,14 @@ window.BOE_SEARCH_SHARDS["14"] = {
       "title4",
       "art-70",
       "Artículo 70. Generación de crédito del Ministerio de Ju"
+    ]
+  ],
+  "144b": [
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-6-6",
+      "Artículo 6. Exigencias para cada categoría."
     ]
   ]
 };

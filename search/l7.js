@@ -7,6 +7,30 @@ window.BOE_SEARCH_SHARDS["l7"] = {
       "title1",
       "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
       "Artículo segundo. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de concesión y Financiación."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación a presentar."
     ]
   ]
 };

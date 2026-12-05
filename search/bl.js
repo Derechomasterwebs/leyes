@@ -565,6 +565,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title4",
+      "art-16",
+      "Artículo 16. Documento informativo de comisiones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación a presentar."
     ]
   ],
   "blanqueo": [
@@ -1805,6 +1823,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "bloqueada": [
@@ -2453,6 +2483,72 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-40",
       "Artículo 40. Limitaciones a la utilización del instrume"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-11-2",
+      "Artículo 11. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-48",
+      "Artículo 48. Vaporizadores."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-11-3",
+      "Artículo 11. Instrumentación y dispositivos de segurida"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-16-2",
+      "Artículo 16. Riesgo de polimerización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-23-2",
+      "Artículo 23. Toma de muestras."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-24-2",
+      "Artículo 24. Reparaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-21-4",
+      "Artículo 21. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-24-5",
+      "Artículo 24. Instalaciones de seguridad."
     ]
   ],
   "bloque": [
@@ -3539,6 +3635,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-14",
       "Artículo 14. Sistemas diseñados para su empleo en fondo"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
     ]
   ],
   "blandos": [
@@ -3565,6 +3667,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-9",
       "Artículo 9. Defectos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
     ]
   ],
   "blancas": [
@@ -3721,6 +3841,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-47",
       "Artículo 47. Operaciones de pago en las cuales el impor"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
     ]
   ],
   "blockchain": [
@@ -3987,6 +4113,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-16",
       "Artículo 16. Prestación diferenciada de la actividad de"
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title3",
+      "art-13",
+      "Artículo 13. Procedimiento para el traslado de cuentas "
     ]
   ],
   "bla": [
@@ -4101,6 +4233,34 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-61",
       "Artículo 61. Procedimiento electoral para la provisión "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-15-9",
+      "Artículo 15. Plan de mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-8-3",
+      "Artículo 8. Construcción de recipientes, equipos y tube"
+    ]
+  ],
+  "bloqueables": [
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-8-4",
+      "Artículo 8. Lugar de implantación y cubetos."
+    ]
+  ],
+  "blinde": [
+    [
+      "BOE-A-2017-8755",
+      "title41",
+      "art-24-6",
+      "Artículo 24. Cálculo de las distancias de seguridad."
     ]
   ]
 };

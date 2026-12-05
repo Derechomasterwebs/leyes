@@ -2905,6 +2905,36 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title27",
+      "art-11-5",
+      "Artículo 11. Diseño."
     ]
   ],
   "erradicar": [
@@ -3123,6 +3153,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-3",
+      "Artículo 3. La Delegación del Gobierno para la Violenci"
     ]
   ],
   "eran": [
@@ -4693,6 +4729,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
     ]
   ],
   "erratica": [
@@ -4773,6 +4815,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "eresma": [
@@ -5147,6 +5195,14 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Compartimentos de la Línea y asignación ent"
+    ]
+  ],
+  "erev": [
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las ayudas."
     ]
   ]
 };

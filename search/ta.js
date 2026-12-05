@@ -4031,6 +4031,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-31",
       "Artículo 31. Nuevos regímenes tarifarios."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-15",
+      "Artículo 15. Registro de estaciones ITV."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de inspección."
     ]
   ],
   "tasa": [
@@ -6137,6 +6149,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-16",
       "Artículo 16. Gestión de las ofertas de empleo."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "tareas": [
@@ -7485,6 +7503,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-7",
       "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "taquillas": [
@@ -8095,6 +8119,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-24",
       "Artículo 24. Régimen de funcionamiento de la Junta gene"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title3",
+      "art-13",
+      "Artículo 13. Bajas y reincorporaciones."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitud de las ayudas."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Modificación de la resolución de conces"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-28",
+      "Artículo 28. Informe de las autoridades competentes sob"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2017-4258",
+      "title1",
+      "art-14",
+      "Artículo 14. Informe sobre la aplicación de la Ley que "
     ]
   ],
   "tacita": [
@@ -9131,6 +9191,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-3",
       "Artículo 3. Función pública de secretaría."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title10",
+      "art-67",
+      "Artículo 67. Derechos de los colegiados expedientados."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-12",
+      "Artículo 12. Ordenación, instrucción y resolución."
     ]
   ],
   "tablones": [
@@ -11185,6 +11263,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-15",
       "Artículo 15. Prohibición de fumar en los vehículos ofic"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Salud Pública, Calida"
     ]
   ],
   "taxis": [
@@ -11289,6 +11373,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-6",
+      "Artículo 6. Fecha y frecuencia de las inspecciones técn"
     ]
   ],
   "tabaquica": [
@@ -13681,6 +13771,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "taxonomia": [
@@ -13983,6 +14079,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-20",
       "Artículo 20. Honorarios profesionales."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
     ]
   ],
   "tarifa": [
@@ -15625,6 +15727,186 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
       "Artículo primero. Modificación del Real Decreto 949/200"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-8",
+      "Artículo 4. Área de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-8-2",
+      "Artículo 8. Tipos de recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-13",
+      "Artículo 13. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-16",
+      "Artículo 16. Recipientes en áreas inundables."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-5-7",
+      "Artículo 5. Tipos de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-6-7",
+      "Artículo 6. Diseño y construcción de recipientes y tube"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-6-8",
+      "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-12-7",
+      "Artículo 12. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-18",
+      "Artículo 18. Distancia entre recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-26",
+      "Artículo 26. Protección con espuma para productos de la"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-27",
+      "Artículo 27. Atmósferas inertes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-49",
+      "Artículo 49. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-51",
+      "Artículo 51. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-13-2",
+      "Artículo 13. Recipientes y tuberías enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-21-4",
+      "Artículo 21. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-4",
+      "Artículo 25. Plan de mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title25",
+      "art-7-5",
+      "Artículo 7. Distancias."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-8-5",
+      "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-9-5",
+      "Artículo 9. Cubetos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title27",
+      "art-10-5",
+      "Artículo 10. General."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title27",
+      "art-11-5",
+      "Artículo 11. Diseño."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title27",
+      "art-12-5",
+      "Artículo 12. Inspecciones y pruebas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title31",
+      "art-28-4",
+      "Artículo 28. Generalidades."
     ]
   ],
   "tarjetas": [
@@ -16281,6 +16563,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-37",
       "Artículo 37. Confirmación de la disponibilidad de fondo"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de inspecciones técnicas."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos de las estaciones ITV."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-18",
+      "Artículo 18. Cumplimentación de las tarjetas ITV."
     ]
   ],
   "talones": [
@@ -16965,6 +17265,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-7",
+      "Artículo 7. Lugar de realización las inspecciones técni"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos de las estaciones ITV."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-7-3",
+      "Artículo 7. Distancia entre instalaciones fijas de supe"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title41",
+      "art-22-6",
+      "Artículo 22. Tipo de instalaciones expuestas."
     ]
   ],
   "tabletas": [
@@ -17561,6 +17891,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-4",
       "Artículo 4. Acceso extraordinario a la prestación por d"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-60",
+      "Artículo 60. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "tarjeta": [
@@ -18791,6 +19133,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Impartición de enseñanzas."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-11",
+      "Artículo 11. Seguimiento de los defectos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-50",
+      "Artículo 50. Operación y mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-24-2",
+      "Artículo 24. Reparaciones."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-12",
+      "Artículo 12. Seguimiento de las deficiencias graves o p"
     ]
   ],
   "tableros": [
@@ -20899,6 +21265,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-68",
+      "Artículo 68. Coeficientes correctores de aplicación a l"
     ]
   ],
   "taximetro": [
@@ -21145,6 +21517,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-12",
+      "Artículo 12. Plazo de justificación."
     ]
   ],
   "tacha": [
@@ -21361,6 +21739,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-6",
       "Artículo 6. Concepto y organización de la estructura op"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "tachas": [
@@ -22165,6 +22549,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-31",
       "Artículo 31. Nuevos regímenes tarifarios."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-72",
+      "Artículo 72. Canon por utilización de las instalaciones"
     ]
   ],
   "taurina": [
@@ -22345,6 +22735,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligación de etiquetar."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-9-2",
+      "Artículo 9. Diseño y construcción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-13",
+      "Artículo 13. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-6-7",
+      "Artículo 6. Diseño y construcción de recipientes y tube"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-12-7",
+      "Artículo 12. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
     ]
   ],
   "tapadas": [
@@ -22359,6 +22779,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Etiquetado. Indicación del origen de la lec"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
     ]
   ],
   "taperes": [
@@ -22483,6 +22909,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-9",
+      "Artículo 9. Objeto y cuantía de las ayudas."
     ]
   ],
   "tallo": [
@@ -23731,6 +24163,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-14-3",
       "Artículo 14. Componentes de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-12-4",
+      "Artículo 12. Elementos de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title27",
+      "art-12-5",
+      "Artículo 12. Inspecciones y pruebas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title32",
+      "art-13-6",
+      "Artículo 13. Distancias entre instalaciones."
     ]
   ],
   "tardio": [
@@ -24139,6 +24595,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-7",
       "Artículo 7. Registro y Catálogo nacionales de unidades "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title20",
+      "art-19-3",
+      "Artículo 19. Generalidades."
     ]
   ],
   "tarifican": [
@@ -24565,6 +25027,150 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
       "Artículo primero. Modificación del Real Decreto 949/200"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Definiciones usadas en esta Instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-16",
+      "Artículo 16. Recipientes en áreas inundables."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-7-7",
+      "Artículo 7. Sistemas de venteo y alivio de presión."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-18",
+      "Artículo 18. Distancia entre recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-14-5",
+      "Artículo 14. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-24",
+      "Artículo 24. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-26",
+      "Artículo 26. Protección con espuma para productos de la"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title25",
+      "art-7-5",
+      "Artículo 7. Distancias."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-8-5",
+      "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-9-5",
+      "Artículo 9. Cubetos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title27",
+      "art-11-5",
+      "Artículo 11. Diseño."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title27",
+      "art-12-5",
+      "Artículo 12. Inspecciones y pruebas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title30",
+      "art-17-5",
+      "Artículo 17. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title33",
+      "art-20-6",
+      "Artículo 20. Cargaderos."
     ]
   ],
   "tachadura": [
@@ -24671,6 +25277,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "tabulado": [
@@ -24727,6 +25339,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "tabulados": [
@@ -24789,6 +25407,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "tabulacion": [
@@ -24845,6 +25469,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "talavera": [
@@ -25679,6 +26309,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
     ]
   ],
   "taponamiento": [
@@ -25767,6 +26403,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-8",
       "Artículo 8. Información contenida en los registros del "
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tamega": [
@@ -26417,6 +27059,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos de las estaciones ITV."
     ]
   ],
   "taponara": [
@@ -26877,6 +27525,38 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ]
+  ],
+  "taximetros": [
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos de las estaciones ITV."
+    ]
+  ],
+  "taradas": [
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-48",
+      "Artículo 48. Vaporizadores."
+    ]
+  ],
+  "tarada": [
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-12-4",
+      "Artículo 12. Elementos de seguridad."
+    ]
+  ],
+  "tararan": [
+    [
+      "BOE-A-2017-8755",
+      "title27",
+      "art-12-5",
+      "Artículo 12. Inspecciones y pruebas."
     ]
   ]
 };

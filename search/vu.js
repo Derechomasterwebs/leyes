@@ -805,6 +805,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas a adoptar ante incumplimientos dete"
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones de los titulares de las instal"
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-8",
+      "Artículo 8. Cumplimiento y acreditación de los valores "
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
+      "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
     ]
   ],
   "vulnera": [
@@ -1685,6 +1703,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-29",
       "Artículo 29. Cooperación en lo relativo a los incidente"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
+      "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
     ]
   ],
   "vulneraciones": [
@@ -4535,6 +4565,36 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-61",
       "Artículo 61. Procedimiento electoral para la provisión "
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-11",
+      "Artículo 11. Seguimiento de los defectos."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-40",
+      "Artículo 40. Presidente."
+    ],
+    [
+      "BOE-A-2017-7813",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y finalidad."
+    ],
+    [
+      "BOE-A-2017-7813",
+      "title1",
+      "art-10",
+      "Artículo 10. Sede."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "vulnerabilidad": [
@@ -5833,6 +5893,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 20/2007, de 11 de ju"
+    ],
+    [
+      "BOE-A-2017-12207",
+      "title3",
+      "art-7",
+      "Artículo 7. Bonificaciones a las trabajadoras autónomas"
     ]
   ],
   "vuelen": [
@@ -6863,6 +6929,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-61",
       "Artículo 61. Procedimiento electoral para la provisión "
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-40",
+      "Artículo 40. Presidente."
     ]
   ],
   "vuestra": [

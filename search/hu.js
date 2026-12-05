@@ -4005,6 +4005,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Salud Pública, Calida"
+    ],
+    [
+      "BOE-A-2017-3950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title3",
+      "art-6",
+      "Artículo 6. Financiación de los Planes de Actuación."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title3",
+      "art-7",
+      "Artículo 7. Acciones del Programa Nacional."
     ]
   ],
   "hundimiento": [
@@ -9069,6 +9093,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-10-7",
       "Artículo 10. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-7-7",
+      "Artículo 7. Sistemas de venteo y alivio de presión."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-7-8",
+      "Artículo 7. Diseño y construcción de recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-8-3",
+      "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-11-4",
+      "Artículo 11. Aislamiento térmico."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title23",
+      "art-31-2",
+      "Artículo 31. Revisiones antes de la puesta en servicio."
     ]
   ],
   "huida": [
@@ -9697,6 +9751,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-14",
       "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-11-9",
+      "Artículo 11. Protección activa contra incendios."
     ]
   ],
   "humos": [
@@ -9777,6 +9837,42 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Área de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-11",
+      "Artículo 3. Definiciones usadas en esta Instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-6-11",
+      "Artículo 6. Zonas de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-2-7",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-10-10",
+      "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-20-8",
+      "Artículo 20. Generalidades."
     ]
   ],
   "humanitaria": [
@@ -12351,6 +12447,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-1",
       "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-42",
+      "Artículo 42. Reconocimiento de complementos por mínimos"
     ]
   ],
   "humanizacion": [
@@ -12743,6 +12851,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-282",
       "Artículo 282."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title27",
+      "art-12-5",
+      "Artículo 12. Inspecciones y pruebas."
     ]
   ],
   "huerfano": [
@@ -12949,6 +13063,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de los complementos por mín"
     ]
   ],
   "huerfanas": [
@@ -13361,6 +13487,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-6-11",
+      "Artículo 6. Zonas de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-3-6",
+      "Artículo 3. Categorías de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-6-6",
+      "Artículo 6. Exigencias para cada categoría."
     ]
   ],
   "hungria": [
@@ -13667,6 +13817,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-83",
       "Artículo 83. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-68",
+      "Artículo 68. Coeficientes correctores de aplicación a l"
     ]
   ],
   "huella": [
@@ -14603,6 +14759,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-40",
       "Artículo 40. Requisitos y modo de utilización de la cam"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-48",
+      "Artículo 48. Vaporizadores."
     ]
   ],
   "humedal": [

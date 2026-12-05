@@ -199,6 +199,24 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
       "Artículo segundo. Modificación del Real Decreto 1434/20"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-2",
+      "Artículo 2. Características, compatibilidad y concurren"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de concesión y Financiación."
     ]
   ],
   "gnc": [
@@ -261,6 +279,30 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-2",
+      "Artículo 2. Características, compatibilidad y concurren"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de concesión y Financiación."
     ]
   ],
   "gnss": [

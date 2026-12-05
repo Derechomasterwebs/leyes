@@ -4867,6 +4867,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-40",
       "Artículo 40. Recursos económicos."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-4",
+      "Artículo 4. La Dirección General de Servicios para la F"
     ]
   ],
   "helipuertos": [
@@ -5127,6 +5133,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-7",
+      "Artículo 7. Lugar de realización las inspecciones técni"
     ]
   ],
   "hemerotecas": [
@@ -7537,6 +7549,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-15",
       "Artículo 15. Herramientas macroprudenciales."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto de la inspección y métodos aplicados"
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title3",
+      "art-7",
+      "Artículo 7. Acciones del Programa Nacional."
     ]
   ],
   "herencia": [
@@ -9303,6 +9327,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "hepatitis": [
@@ -9323,6 +9353,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Salud Pública, Calidad"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Salud Pública, Calida"
     ]
   ],
   "hemofilia": [
@@ -9337,6 +9373,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Salud Pública, Calidad"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Salud Pública, Calida"
     ]
   ],
   "heredad": [
@@ -9578,6 +9620,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
     ],
     [
       "BOE-A-2018-10941",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2017-8618",
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
@@ -11245,6 +11293,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-22",
       "Artículo 22. Prevención de la contaminación por las agu"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-16-2",
+      "Artículo 16. Riesgo de polimerización."
     ]
   ],
   "hexafluoruro": [
@@ -12425,6 +12479,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Salud Pública, Calidad"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Salud Pública, Calida"
     ]
   ],
   "heridas": [
@@ -12561,6 +12621,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-33",
       "Artículo 33. Pago de la ayuda a los beneficiarios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
     ]
   ],
   "hectogrado": [
@@ -12803,6 +12869,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-13",
       "Artículo 13. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2017-9077",
+      "title1",
+      "art-8",
+      "Artículo 8. Efectos de la cancelación."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-30",
+      "Artículo 30. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "henares": [
@@ -12929,6 +13007,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-99",
       "Artículo 99. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2018-985",
+      "title1",
+      "art-3",
+      "Artículo 3. Medios de prueba."
     ]
   ],
   "hertzianas": [
@@ -13145,6 +13229,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Salud Pública, Calidad"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Salud Pública, Calida"
     ]
   ],
   "he1": [
@@ -13221,6 +13311,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-12",
       "Artículo 12. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
     ]
   ],
   "hermeticas": [
@@ -13241,6 +13337,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-13",
       "Artículo 13. Puntos de entrada nacionales."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title30",
+      "art-17-5",
+      "Artículo 17. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title33",
+      "art-20-6",
+      "Artículo 20. Cargaderos."
     ]
   ],
   "hervido": [
@@ -13407,6 +13515,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-3-5",
       "Artículo 3. Clasificación de los depósitos criogénicos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title23",
+      "art-31-2",
+      "Artículo 31. Revisiones antes de la puesta en servicio."
     ]
   ],
   "herbaceos": [
@@ -13665,6 +13779,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title8",
       "art-2-8",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "helices": [
@@ -13813,6 +13933,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "hebra": [
@@ -14417,6 +14567,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-72",
       "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-22-2",
+      "Artículo 22. Trasvase a/o desde equipos de transporte."
     ]
   ],
   "herrumbre": [
@@ -14511,6 +14667,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2625",
+      "title1",
+      "art-2",
+      "Artículo 2. Atención sanitaria en escenarios operativos"
     ]
   ],
   "helianthus": [
@@ -14685,6 +14847,54 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ]
+  ],
+  "herrumbres": [
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-8-3",
+      "Artículo 8. Construcción de recipientes, equipos y tube"
+    ]
+  ],
+  "hembradas": [
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-10-4",
+      "Artículo 10. Tuberías y accesorios."
+    ]
+  ],
+  "hemisferio": [
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
+    ]
+  ],
+  "henos": [
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-8-9",
+      "Artículo 8. Condiciones de almacenamiento."
+    ]
+  ],
+  "herrador": [
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ]
+  ],
+  "heredables": [
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

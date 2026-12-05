@@ -775,6 +775,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de acceso al ejercicio de la act"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "flotante": [
@@ -897,6 +909,54 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Definiciones usadas en esta Instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-9-2",
+      "Artículo 9. Diseño y construcción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-14",
+      "Artículo 14. Instalación de recipientes dentro de edifi"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-18",
+      "Artículo 18. Distancia entre recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-26",
+      "Artículo 26. Protección con espuma para productos de la"
     ]
   ],
   "fletes": [
@@ -1291,6 +1351,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del proyecto de la instalación."
     ]
   ],
   "flote": [
@@ -1377,6 +1443,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "flujos": [
@@ -2207,6 +2285,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-16-2",
+      "Artículo 16. Riesgo de polimerización."
     ]
   ],
   "flexibilizar": [
@@ -2997,6 +3081,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-11",
       "Artículo 11. Inventarios y proyecciones nacionales de e"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title21",
+      "art-22-3",
+      "Artículo 22. Recipientes semi-móviles."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title21",
+      "art-23-3",
+      "Artículo 23. Recipientes móviles."
     ]
   ],
   "flexible": [
@@ -3509,6 +3605,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
     ]
   ],
   "flora": [
@@ -4045,6 +4147,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-985",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "flagrante": [
@@ -5413,6 +5521,60 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Definiciones usadas en esta Instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-7-7",
+      "Artículo 7. Sistemas de venteo y alivio de presión."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-8-8",
+      "Artículo 8. Sistemas de venteo y alivio de presión."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-11",
+      "Artículo 10. Prevención de derrames."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-24",
+      "Artículo 24. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-16-2",
+      "Artículo 16. Riesgo de polimerización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title21",
+      "art-24-3",
+      "Artículo 24. Otras condiciones."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "fluviales": [
@@ -5691,6 +5853,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title30",
+      "art-17-5",
+      "Artículo 17. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title33",
+      "art-20-6",
+      "Artículo 20. Cargaderos."
     ]
   ],
   "fletamento": [
@@ -6055,6 +6229,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitación del ámbito de aplicación del r"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-12-4",
+      "Artículo 12. Elementos de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title21",
+      "art-24-3",
+      "Artículo 24. Otras condiciones."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos generales y contenido de los pro"
     ]
   ],
   "fletamiento": [
@@ -6867,6 +7065,48 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-14",
       "Artículo 14. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-14-5",
+      "Artículo 14. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-22-2",
+      "Artículo 22. Trasvase a/o desde equipos de transporte."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title21",
+      "art-22-3",
+      "Artículo 22. Recipientes semi-móviles."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-16-6",
+      "Artículo 16. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title30",
+      "art-17-5",
+      "Artículo 17. Cargaderos."
     ]
   ],
   "fluye": [
@@ -6979,6 +7219,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-16",
+      "Artículo 16. Recipientes en áreas inundables."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-8-5",
+      "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
     ]
   ],
   "fluido": [
@@ -7251,6 +7521,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-10",
       "Artículo 10. Procedimientos de notificación de incident"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-3",
+      "Artículo 3. Propiedades y riesgos del óxido de etileno."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-11-2",
+      "Artículo 11. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title30",
+      "art-17-5",
+      "Artículo 17. Cargaderos."
     ]
   ],
   "flexibilizarse": [
@@ -7543,6 +7837,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-4-7",
       "Artículo 4. Etiquetado y Colores de identificación."
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title4",
+      "art-10",
+      "Artículo 10. Requisitos de las empresas instaladoras."
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title4",
+      "art-15",
+      "Artículo 15. Requisitos de las empresas mantenedoras."
     ]
   ],
   "fluorado": [
@@ -8375,6 +8681,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-9",
       "Artículo 9. Dirección General de Pesca Sostenible."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "flojamente": [
@@ -8427,6 +8739,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-unico-consideracion-como-genero-prohibido-de-determ",
       "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Definiciones usadas en esta Instrucción."
     ]
   ],
   "flotabilidad": [
@@ -8605,6 +8923,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-147",
       "Artículo 147. Marcas viales. Objeto y clases."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-9-11",
+      "Artículo 9. Organización y seguridad del almacenamiento"
     ]
   ],
   "flag": [
@@ -8727,6 +9051,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Zonas vulnerables."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-22",
+      "Artículo 22. Zonas de carga y descarga."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
     ]
   ],
   "fluyan": [
@@ -9265,6 +9601,22 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ]
+  ],
+  "flotar": [
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-16",
+      "Artículo 16. Recipientes en áreas inundables."
+    ]
+  ],
+  "flotador": [
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
     ]
   ]
 };

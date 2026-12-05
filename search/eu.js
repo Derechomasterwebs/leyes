@@ -5411,6 +5411,36 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
       "Artículo primero. Modificación del Real Decreto 949/200"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones susceptibles de ayuda y caracte"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-5-4",
+      "Artículo 5. Formas de extracción del cloro de los recip"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-64",
+      "Artículo 64. Tasas."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
     ]
   ],
   "europa": [
@@ -6151,6 +6181,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-6",
       "Artículo 6. Elaboración y aprobación del Programa nacio"
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title2",
+      "art-4",
+      "Artículo 4. Denegación del acceso a una cuenta de pago "
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-17",
+      "Artículo 17. Publicidad."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Servicios Sociales "
     ]
   ],
   "euromediterranea": [
@@ -6545,6 +6593,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, régimen jurídico y ámbito de aplica"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-9",
+      "Artículo 9. Cuantía de la subvención."
     ]
   ],
   "eurogrupo": [
@@ -7397,6 +7463,28 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-23",
       "Artículo 23. Cooperación en materia de seguridad en el "
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title4",
+      "art-10",
+      "Artículo 10. Funciones de la Autoridad Competente para "
+    ]
+  ],
+  "eutc": [
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ]
+  ],
+  "eurocode": [
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ]
 };

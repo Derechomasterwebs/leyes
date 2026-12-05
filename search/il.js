@@ -295,6 +295,66 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-6",
       "Artículo 6. Alojamiento a bordo de los buques pesqueros"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-6-11",
+      "Artículo 6. Zonas de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-15-9",
+      "Artículo 15. Plan de mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title8",
+      "art-37",
+      "Artículo 37. Alumbrado."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-3",
+      "Artículo 25. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-21-4",
+      "Artículo 21. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-24-5",
+      "Artículo 24. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-8-9",
+      "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-72",
+      "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos generales y contenido de los pro"
     ]
   ],
   "ilicitas": [
@@ -1385,6 +1445,36 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-9",
       "Artículo 9. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-13",
+      "Artículo 13. Pago de las ayudas."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-15",
+      "Artículo 15. Causas de reintegro de las ayudas."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "ilegibilidad": [
@@ -1911,6 +2001,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-3",
+      "Artículo 3. La Delegación del Gobierno para la Violenci"
     ]
   ],
   "ilicito": [
@@ -2501,6 +2597,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-33",
+      "Artículo 33. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-6",
+      "Artículo 6. La Delegación del Gobierno para el Plan Nac"
     ]
   ],
   "ilegalidad": [
@@ -2775,6 +2883,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-3",
       "Artículo 3. Zonas de navegación y categorías de diseño."
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title2",
+      "art-8",
+      "Artículo 8. Servicios asociados a las cuentas de pago b"
     ]
   ],
   "ilegalidades": [
@@ -2935,6 +3049,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-10",
       "Artículo 10. Verificación de la calidad de los datos pe"
+    ],
+    [
+      "BOE-A-2017-4258",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ilicitos": [
@@ -3249,6 +3369,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-24",
       "Artículo 24. Objeto de la inspección."
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title2",
+      "art-6",
+      "Artículo 6. Resolución de los contratos de cuentas de p"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-33",
+      "Artículo 33. Procedimiento disciplinario."
     ]
   ],
   "ilustrisima": [
@@ -4827,6 +4959,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-40",
       "Artículo 40. Registro Estatal de Entidades Deportivas."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title3",
+      "art-14",
+      "Artículo 14. Formas de ejercicio profesional. Sociedade"
     ]
   ],
   "ilustrado": [
@@ -5389,6 +5527,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-145",
       "Artículo 145. Señales de reglamentación. Objeto, clases"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
     ]
   ],
   "ilegalizacion": [
@@ -5579,6 +5723,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-127",
       "Artículo 127. Normas especiales."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title18",
+      "art-14-3",
+      "Artículo 14. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title19",
+      "art-17-3",
+      "Artículo 17. Generalidades."
     ]
   ],
   "iluminadas": [
@@ -5699,6 +5855,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-40",
       "Artículo 40. Condición de prisionero o desaparecido."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-49",
+      "Artículo 49. Condición de prisionero o desaparecido."
     ]
   ],
   "illas": [
@@ -5803,6 +5965,42 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-25",
       "Artículo 25. Casilleros domiciliarios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-6-11",
+      "Artículo 6. Zonas de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title21",
+      "art-22-3",
+      "Artículo 22. Recipientes semi-móviles."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-3",
+      "Artículo 25. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-21-4",
+      "Artículo 21. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-24-5",
+      "Artículo 24. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
     ]
   ],
   "iluminarlos": [

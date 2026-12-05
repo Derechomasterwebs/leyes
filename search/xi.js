@@ -499,6 +499,30 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-67",
+      "Artículo 67. Bonificaciones aplicables en los puertos d"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones esenciales de los beneficiario"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "xiv": [
@@ -1139,6 +1163,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-10",
       "Artículo 10. Transmisión de información a la base de da"
+    ],
+    [
+      "BOE-A-2018-985",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "xiphias": [

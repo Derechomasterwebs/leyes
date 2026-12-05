@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["gh"] = {
       "title4",
       "art-30",
       "Artículo 30. Parámetros de clasificación de los vehícul"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ]
 };

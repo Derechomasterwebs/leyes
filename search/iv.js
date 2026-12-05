@@ -709,6 +709,42 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title4",
       "art-16",
       "Artículo 16. Registro de precios de mercado de canales "
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-11",
+      "Artículo 11. Justificación."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-6",
+      "Artículo 6. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-7",
+      "Artículo 7. Inversiones y gastos elegibles."
     ]
   ],
   "ive": [

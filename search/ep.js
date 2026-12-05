@@ -459,6 +459,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
     ]
   ],
   "epidemiologica": [
@@ -797,6 +809,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Salud Pública, Calida"
     ]
   ],
   "epigrafes": [
@@ -1447,6 +1465,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-15",
+      "Artículo 15. Registro de estaciones ITV."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title1",
+      "art-5",
+      "Artículo 5. De los deberes del órgano de control."
     ]
   ],
   "epigrafe": [
@@ -3189,6 +3225,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-27",
       "Artículo 27. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-6",
+      "Artículo 6. La Delegación del Gobierno para el Plan Nac"
     ]
   ],
   "epresa": [

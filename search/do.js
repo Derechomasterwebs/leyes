@@ -5945,6 +5945,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones sobre ubicación y separación sa"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del proyecto de la instalación."
     ]
   ],
   "documentos": [
@@ -9609,6 +9615,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-55",
       "Artículo 55. Recursos económicos de los Colegios y del "
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2017-4258",
+      "title1",
+      "art-11",
+      "Artículo 11. Contenido de la sentencia."
     ]
   ],
   "dolo": [
@@ -12057,6 +12075,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2017-13643",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio-aprobad",
+      "Artículo primero. Modificación del Código de Comercio, "
+    ],
+    [
+      "BOE-A-2017-13643",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
     ]
   ],
   "domicilio": [
@@ -13489,6 +13519,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Módulo económico de distribución de fondos "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "dotaran": [
@@ -13785,6 +13821,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-9-8",
+      "Artículo 9. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-104",
+      "Artículo 104. Transferencias a Comunidades Autónomas co"
     ]
   ],
   "doctorado": [
@@ -14689,6 +14737,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "doctor": [
@@ -15231,6 +15291,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-6",
       "Artículo 6. Académicos de Número."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "doctora": [
@@ -20233,6 +20299,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones esenciales de los beneficiario"
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title3",
+      "art-5",
+      "Artículo 5. Acreditación del cumplimiento de los requis"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-18",
+      "Artículo 18. Intervención de la liquidación del gasto."
     ]
   ],
   "documentara": [
@@ -20607,6 +20691,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-10",
       "Artículo 10. Registro de jornada."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title3",
+      "art-35",
+      "Artículo 35. De los informes del control financiero."
     ]
   ],
   "domingos": [
@@ -21905,6 +21995,72 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Entidades integrantes del Consejo de la Juv"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-18",
+      "Artículo 18. Distancia entre recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-26",
+      "Artículo 26. Protección con espuma para productos de la"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-23-2",
+      "Artículo 23. Toma de muestras."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-6-6",
+      "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-7-10",
+      "Artículo 7. Control de temperaturas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-21-6",
+      "Artículo 21. Recipientes de dosificación."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-103",
+      "Artículo 103. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "dotadas": [
@@ -22291,6 +22447,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-6",
       "Artículo 6. Financiación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-5",
+      "Artículo 5. Control de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-11-3",
+      "Artículo 11. Instrumentación y dispositivos de segurida"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-21-2",
+      "Artículo 21. Sistema de bombeo de óxido de etileno líqu"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
     ]
   ],
   "dota": [
@@ -22479,6 +22671,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-108",
       "Artículo 108. Compensación a los Ayuntamientos de los b"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-96",
+      "Artículo 96. Compensación a los Ayuntamientos de los be"
     ]
   ],
   "dotada": [
@@ -22919,6 +23117,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-29",
       "Artículo 29. Inspecciones Provinciales de Trabajo y Seg"
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-8-7",
+      "Artículo 8. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-7-8",
+      "Artículo 7. Diseño y construcción de recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-6-6",
+      "Artículo 6. Exigencias para cada categoría."
     ]
   ],
   "dolor": [
@@ -26705,6 +26939,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-26",
+      "Artículo 26. Reuniones extraordinarias de la Junta Gene"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title12",
+      "art-79",
+      "Artículo 79. De la segregación de las Demarcaciones."
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title2",
+      "art-8",
+      "Artículo 8. Servicios asociados a las cuentas de pago b"
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicio de traslado de cuentas de pago."
     ]
   ],
   "dolencia": [
@@ -26877,6 +27135,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Normal funcionamiento de los servicios de i"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-6",
+      "Artículo 6. La Delegación del Gobierno para el Plan Nac"
     ]
   ],
   "domiciliada": [
@@ -28377,6 +28641,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-14",
+      "Artículo 14. Cambios de situación administrativa."
     ]
   ],
   "dominadas": [
@@ -29571,6 +29841,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Responsables del estudio."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento para el pago."
     ]
   ],
   "dotar": [
@@ -30353,6 +30629,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-10-10",
+      "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-20-8",
+      "Artículo 20. Generalidades."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-15",
+      "Artículo 15. Finalidad del régimen de ascensos."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title3",
+      "art-6",
+      "Artículo 6. Financiación de los Planes de Actuación."
     ]
   ],
   "documentado": [
@@ -31125,6 +31437,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-12",
       "Artículo 12. Evaluación de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dolosa": [
@@ -31891,6 +32209,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-67",
       "Artículo 67. Recursos económicos."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title9",
+      "art-61",
+      "Artículo 61. Recursos económicos del Colegio."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-50",
+      "Artículo 50. Recursos económicos."
     ]
   ],
   "documenten": [
@@ -33361,6 +33691,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "domestica": [
@@ -33995,6 +34331,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "doctrinal": [
@@ -34721,6 +35063,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-66",
       "Artículo 66. Régimen en materia disciplinaria."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-49",
+      "Artículo 49. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-22-2",
+      "Artículo 22. Trasvase a/o desde equipos de transporte."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-6-6",
+      "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title20",
+      "art-19-3",
+      "Artículo 19. Generalidades."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-72",
+      "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-105",
+      "Artículo 105. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
     ]
   ],
   "dora": [
@@ -35855,6 +36245,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "doctoras": [
@@ -36027,6 +36423,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-47",
       "Artículo 47. Faltas disciplinarias muy graves."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title10",
+      "art-72",
+      "Artículo 72. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "domesticos": [
@@ -37337,6 +37745,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-107",
+      "Artículo 107. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "domiciliacion": [
@@ -37507,6 +37921,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-24",
       "Artículo 24. Registro General."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-19",
+      "Artículo 19. Registro central de colegiados."
     ]
   ],
   "dolencias": [
@@ -39045,6 +39465,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-11",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-10",
+      "Artículo 3. Definiciones usadas en esta instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-21-6",
+      "Artículo 21. Recipientes de dosificación."
     ]
   ],
   "domesticas": [
@@ -39343,6 +39781,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "dote": [
@@ -39675,6 +40119,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-26",
       "Artículo 26. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-81",
+      "Artículo 81. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-89",
+      "Artículo 89. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-91",
+      "Artículo 91. Liquidación definitiva."
     ]
   ],
   "dor": [
@@ -40209,6 +40677,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-67",
       "Artículo 67. Recursos económicos."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "dotandolas": [
@@ -40527,6 +41001,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Real Decreto 870/2007, de "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-80",
+      "Artículo 80. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-83",
+      "Artículo 83. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-88",
+      "Artículo 88. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-90",
+      "Artículo 90. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-97",
+      "Artículo 97. Otras compensaciones y subvenciones a las "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-99",
+      "Artículo 99. Normas de gestión presupuestaria de determ"
     ]
   ],
   "donadas": [
@@ -41707,6 +42217,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-12",
       "Artículo 12. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal estatutario y d"
     ]
   ],
   "dotan": [
@@ -41769,6 +42285,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-11",
       "Artículo 11. Criterio y directrices sobre el personal d"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-105",
+      "Artículo 105. Fondos de Compensación Interterritorial."
     ]
   ],
   "donasen": [
@@ -42319,6 +42841,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "doma": [
@@ -42471,6 +42999,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "dotandolos": [
@@ -43811,6 +44375,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-40",
       "Artículo 40. Requisitos y modo de utilización de la cam"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
     ]
   ],
   "dogs": [
@@ -43901,6 +44471,14 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "domar": [
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ]
 };

@@ -45,6 +45,12 @@ window.BOE_SEARCH_SHARDS["45"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "456d": [
@@ -62,6 +68,12 @@ window.BOE_SEARCH_SHARDS["45"] = {
     ],
     [
       "BOE-A-2020-17339",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2017-7387",
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
@@ -100,6 +112,12 @@ window.BOE_SEARCH_SHARDS["45"] = {
     ],
     [
       "BOE-A-2020-17339",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2017-7387",
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."

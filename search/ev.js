@@ -475,6 +475,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-16",
       "Artículo 16. Expediente previo."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title20",
+      "art-21-3",
+      "Artículo 21. Almacenamiento al aire libre."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-32",
+      "Artículo 32. Requisitos para la determinación o modific"
     ]
   ],
   "evaluacion": [
@@ -5917,6 +5929,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-23",
       "Artículo 23. Bajas."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title3",
+      "art-13",
+      "Artículo 13. Bajas y reincorporaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-9",
+      "Artículo 4. Documentación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-23",
+      "Artículo 23. Límites exteriores de las instalaciones: v"
     ]
   ],
   "eventos": [
@@ -7097,6 +7127,120 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-29",
       "Artículo 29. Procedimiento de inspección."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-23",
+      "Artículo 23. Límites exteriores de las instalaciones: v"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-16-2",
+      "Artículo 16. Riesgo de polimerización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-17-2",
+      "Artículo 17. Riesgo de descomposición."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-21-2",
+      "Artículo 21. Sistema de bombeo de óxido de etileno líqu"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-23-2",
+      "Artículo 23. Toma de muestras."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title21",
+      "art-22-3",
+      "Artículo 22. Recipientes semi-móviles."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title21",
+      "art-24-3",
+      "Artículo 24. Otras condiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-3",
+      "Artículo 25. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-21-4",
+      "Artículo 21. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-24-5",
+      "Artículo 24. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-8-5",
+      "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-7-9",
+      "Artículo 7. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-8-9",
+      "Artículo 8. Condiciones de almacenamiento."
     ]
   ],
   "evaluara": [
@@ -10287,6 +10431,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-3",
       "Artículo 3. Subsidio por desempleo excepcional para per"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "evaluado": [
@@ -10871,6 +11021,108 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-16",
       "Artículo 16. Incumplimientos y efectos."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-31",
+      "Artículo 31. Excedencia voluntaria por interés particul"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-32",
+      "Artículo 32. Excedencia voluntaria por agrupación famil"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-35",
+      "Artículo 35. Excedencia por acceso directo como alumno "
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-43",
+      "Artículo 43. Efectos del pase a la situación de suspens"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-5",
+      "Artículo 5. Normas generales para las evaluaciones."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-8",
+      "Artículo 8. Evaluaciones extraordinarias para determina"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-9",
+      "Artículo 9. Evaluaciones extraordinarias para determina"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-18",
+      "Artículo 18. Condiciones para el ascenso."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-23",
+      "Artículo 23. Normas generales de las evaluaciones para "
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-25",
+      "Artículo 25. Determinación de las zonas de escalafón."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-26",
+      "Artículo 26. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-28",
+      "Artículo 28. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-33",
+      "Artículo 33. Normas generales de las evaluaciones para "
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-34",
+      "Artículo 34. Evaluaciones para la selección de asistent"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-35",
+      "Artículo 35. Evaluaciones para el curso de capacitación"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-38",
+      "Artículo 38. Aplazamientos y bajas de los cursos de cap"
     ]
   ],
   "evaluativo": [
@@ -12565,6 +12817,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Justificación de las exposiciones médicas."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title3",
+      "art-32",
+      "Artículo 32. Ejecución de las actuaciones de control pe"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title3",
+      "art-33",
+      "Artículo 33. Ejecución de las actuaciones de auditoría "
     ]
   ],
   "evaluaran": [
@@ -13053,6 +13317,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2017-3415",
+      "title1",
+      "art-3",
+      "Artículo 3. Evaluación normativa."
     ]
   ],
   "evaluaciones": [
@@ -14389,6 +14659,84 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-30",
       "Artículo 30. Requisitos para los establecimientos de co"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-7-7",
+      "Artículo 7. Sistemas de venteo y alivio de presión."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-7-8",
+      "Artículo 7. Diseño y construcción de recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-8-8",
+      "Artículo 8. Sistemas de venteo y alivio de presión."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-6-11",
+      "Artículo 6. Zonas de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-8-9",
+      "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-7-10",
+      "Artículo 7. Control de temperaturas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-20-8",
+      "Artículo 20. Generalidades."
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title4",
+      "art-9",
+      "Artículo 9. Ámbito de actuación de las empresas instala"
     ]
   ],
   "evaluada": [
@@ -14979,6 +15327,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-6",
       "Artículo 6. Administración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2017-3415",
+      "title1",
+      "art-3",
+      "Artículo 3. Evaluación normativa."
     ]
   ],
   "evaluarse": [
@@ -15415,6 +15769,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-14-3",
       "Artículo 14. Componentes de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-48",
+      "Artículo 48. Vaporizadores."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-11-3",
+      "Artículo 11. Instrumentación y dispositivos de segurida"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title30",
+      "art-17-5",
+      "Artículo 17. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title33",
+      "art-20-6",
+      "Artículo 20. Cargaderos."
     ]
   ],
   "evaluadas": [
@@ -15723,6 +16107,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-15",
       "Artículo 15. Revisión de la evaluación."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-25",
+      "Artículo 25. Determinación de las zonas de escalafón."
+    ],
+    [
+      "BOE-A-2017-3415",
+      "title1",
+      "art-4",
+      "Artículo 4. Informe Anual de Evaluación Normativa."
     ]
   ],
   "evaluables": [
@@ -16093,6 +16495,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-75",
       "Artículo 75. Disposición de la acción procesal."
+    ],
+    [
+      "BOE-A-2017-13065",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura y contenido de la memoria del an"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evacuara": [
@@ -16535,6 +16949,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-34",
       "Artículo 34. Ámbito de aplicación y excepciones."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-8",
+      "Artículo 8. Objeto de las inspecciones técnicas en carr"
     ]
   ],
   "evaporada": [
@@ -17277,6 +17697,108 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-15",
       "Artículo 15. Revisión de la evaluación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-5",
+      "Artículo 5. Control de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-39",
+      "Artículo 39. Efectos del pase a la situación de suspens"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-4",
+      "Artículo 4. Finalidad de las evaluaciones."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-5",
+      "Artículo 5. Normas generales para las evaluaciones."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-6",
+      "Artículo 6. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-7",
+      "Artículo 7. Evaluaciones para la selección de asistente"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-23",
+      "Artículo 23. Normas generales de las evaluaciones para "
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-26",
+      "Artículo 26. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-28",
+      "Artículo 28. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-30",
+      "Artículo 30. Renuncia a la evaluación."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-31",
+      "Artículo 31. Exclusión de la evaluación."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-32",
+      "Artículo 32. Declaración de no aptitud para el ascenso."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-33",
+      "Artículo 33. Normas generales de las evaluaciones para "
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-36",
+      "Artículo 36. Renuncias a la evaluación para los cursos "
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title3",
+      "art-31",
+      "Artículo 31. Planificación del control financiero."
     ]
   ],
   "evitarla": [
@@ -17341,6 +17863,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-22",
       "Artículo 22. Plazo de emisión de los informes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
     ]
   ],
   "evasion": [
@@ -17873,6 +18401,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos adicionales en comarcas o unidad"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-9-2",
+      "Artículo 9. Diseño y construcción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title15",
+      "art-25-2",
+      "Artículo 25. Operación, mantenimiento y revisiones peri"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title23",
+      "art-32-2",
+      "Artículo 32. Revisiones e inspecciones periódicas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title31",
+      "art-29-3",
+      "Artículo 29. Recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title32",
+      "art-13-6",
+      "Artículo 13. Distancias entre instalaciones."
     ]
   ],
   "evitarse": [
@@ -18037,6 +18601,54 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title3",
+      "art-14",
+      "Artículo 14. Perjuicio financiero del cliente."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-7-7",
+      "Artículo 7. Sistemas de venteo y alivio de presión."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-8-8",
+      "Artículo 8. Sistemas de venteo y alivio de presión."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title33",
+      "art-20-6",
+      "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-9-10",
+      "Artículo 9. Dispositivos de descompresión de emergencia"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-12-9",
+      "Artículo 12. Balsa de recogida."
     ]
   ],
   "evaluarle": [
@@ -18227,6 +18839,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-2",
+      "Artículo 2. Características y compatibilidad de las sub"
     ]
   ],
   "evangelicas": [
@@ -19547,6 +20165,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-4",
       "Artículo 4. Garantía de responsabilidad medioambiental."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title6",
+      "art-18",
+      "Artículo 18. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title6",
+      "art-19",
+      "Artículo 19. Infracciones graves."
     ]
   ],
   "evacuen": [
@@ -20569,6 +21199,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Identificación de servicios esenciales y de"
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title6",
+      "art-22",
+      "Artículo 22. Inspecciones periódicas."
     ]
   ],
   "evacue": [
@@ -20911,6 +21547,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "articulo-septimo-modificacion-de-la-ley-11-2015-de-18-de-jun",
       "Artículo séptimo. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-25",
+      "Artículo 25. Determinación de las zonas de escalafón."
+    ],
+    [
+      "BOE-A-2017-5864",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "evaluadoras": [
@@ -21309,6 +21957,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title12",
       "art-63",
       "Artículo 63. Relaciones con otros colegiados y colegiad"
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title4",
+      "art-11",
+      "Artículo 11. Funcionamiento de ACSOM."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-7-8",
+      "Artículo 7. Diseño y construcción de recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-9-8",
+      "Artículo 9. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-21-2",
+      "Artículo 21. Sistema de bombeo de óxido de etileno líqu"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-10-4",
+      "Artículo 10. Tuberías y accesorios."
     ]
   ],
   "eventualidad": [
@@ -21365,6 +22049,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-14",
       "Artículo 14. Obligaciones de las entidades beneficiaria"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-6",
+      "Artículo 6. Destino de los ingresos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-10-4",
+      "Artículo 10. Tuberías y accesorios."
     ]
   ],
   "evacuarse": [
@@ -21409,6 +22105,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-16",
       "Artículo 16. Constitución de sociedades de responsabili"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
     ]
   ],
   "evaluativa": [
@@ -21597,6 +22299,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-17",
       "Artículo 17. Reconocimiento del sistema de aseguramient"
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento para el pago."
     ]
   ],
   "evidenciase": [
@@ -21977,6 +22685,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-3415",
+      "title1",
+      "art-4",
+      "Artículo 4. Informe Anual de Evaluación Normativa."
     ]
   ],
   "evisceracion": [
@@ -22059,6 +22773,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "evaporacion": [
@@ -22109,6 +22829,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-11",
       "Artículo 11. Justificación del destino del alcohol obte"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title21",
+      "art-23-3",
+      "Artículo 23. Recipientes móviles."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-3",
+      "Artículo 25. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-16-6",
+      "Artículo 16. Cubetos de retención."
     ]
   ],
   "evocacion": [
@@ -23123,6 +23861,40 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-6",
       "Artículo 6. Elaboración y aprobación del Programa nacio"
+    ]
+  ],
+  "evapore": [
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-11-2",
+      "Artículo 11. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ]
+  ],
+  "evaporara": [
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-9-5",
+      "Artículo 9. Cubetos."
     ]
   ]
 };

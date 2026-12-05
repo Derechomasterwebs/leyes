@@ -2583,6 +2583,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 676/2014, de "
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-12",
+      "Artículo 12. Acceso a los procedimientos."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-10",
+      "Artículo 10. Informe de inspección."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-18",
+      "Artículo 18. Cumplimentación de las tarjetas ITV."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title3",
+      "art-7",
+      "Artículo 7. Acciones del Programa Nacional."
     ]
   ],
   "aviso": [
@@ -3639,6 +3675,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-23",
       "Artículo 23. Decreto de incoación."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-37",
+      "Artículo 37. Funciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title6",
+      "art-52",
+      "Artículo 52. Competencias de la Junta Directiva de la D"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title6",
+      "art-53",
+      "Artículo 53. Atribuciones de la Junta Directiva de la D"
     ]
   ],
   "avocado": [
@@ -3951,6 +4005,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-11",
       "Artículo 11. Junta General."
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "avalados": [
@@ -4103,6 +4163,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-10",
       "Artículo 10. Justificación y pago."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-5",
+      "Artículo 5. Ayuda de la Unión para el suministro y la d"
     ]
   ],
   "avanza": [
@@ -4451,6 +4517,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-unico-condiciones-especiales-de-aplicacion-del-regi",
       "Artículo único. Condiciones especiales de aplicación de"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-51",
+      "Artículo 51. Avales para garantizar valores de renta fi"
     ]
   ],
   "avanzadas": [
@@ -4693,6 +4765,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipo de proyectos."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-9",
+      "Artículo 9. Secretaría General de Sanidad y Consumo."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Ordenación Profesiona"
     ]
   ],
   "avalista": [
@@ -5579,6 +5663,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-8",
       "Artículo 8. Actualización del Programa nacional de cont"
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-15",
+      "Artículo 15. Causas de reintegro de las ayudas."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-9",
+      "Artículo 9. Secretaría General de Sanidad y Consumo."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "averias": [
@@ -6085,6 +6193,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-877-2011-de-2",
       "Artículo primero. Modificación del Real Decreto 877/201"
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de las empresas mantenedoras."
     ]
   ],
   "aviones": [
@@ -7689,6 +7803,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2017-2625",
+      "title1",
+      "art-8",
+      "Artículo 8. Niveles de Capacitación (NC)."
     ]
   ],
   "avanzar": [
@@ -9293,6 +9413,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-4",
       "Artículo 4. Función de control y fiscalización interna "
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-11",
+      "Artículo 11. Justificación."
+    ],
+    [
+      "BOE-A-2017-2625",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias."
     ]
   ],
   "avanzados": [
@@ -9645,6 +9777,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-7",
       "Artículo 7. Constancia documental de la inscripción en "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-10-6",
+      "Artículo 10. Comportamiento ante un incendio en un loca"
     ]
   ],
   "avenencia": [
@@ -11441,6 +11579,60 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-4",
       "Artículo 4. Planificación energética."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones de los titulares de las instal"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-6-11",
+      "Artículo 6. Zonas de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title8",
+      "art-40",
+      "Artículo 40. Puesta a tierra."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-49",
+      "Artículo 49. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-3",
+      "Artículo 25. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-21-4",
+      "Artículo 21. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-24-5",
+      "Artículo 24. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-8-5",
+      "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
     ]
   ],
   "avanzaran": [
@@ -12213,6 +12405,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-25",
       "Artículo 25. Requisitos de información alimentaria y de"
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos técnicos de los proyectos a fina"
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios objetivos de otorgamiento y pond"
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-12",
+      "Artículo 12. Ordenación, instrucción y resolución."
     ]
   ],
   "avocarlas": [
@@ -12413,6 +12629,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Características."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
     ]
   ],
   "avise": [
@@ -12973,6 +13195,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-15",
       "Artículo 15. Venta de los billetes de entrada."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
     ]
   ],
   "averiada": [
@@ -13229,6 +13463,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-83",
       "Artículo 83. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-68",
+      "Artículo 68. Coeficientes correctores de aplicación a l"
     ]
   ],
   "avod": [
@@ -13735,6 +13975,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "avalan": [
@@ -13789,6 +14035,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-70",
       "Artículo 70. Vehículos no prioritarios en servicio de u"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-22-2",
+      "Artículo 22. Trasvase a/o desde equipos de transporte."
     ]
   ],
   "avisa": [
@@ -13875,6 +14127,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
       "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "aviar": [

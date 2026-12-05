@@ -1559,6 +1559,42 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos de las estaciones ITV."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-22",
+      "Artículo 22. Supervisión y control de las estaciones IT"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-27",
+      "Artículo 27. Atmósferas inertes."
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title3",
+      "art-5",
+      "Artículo 5. Acreditación del cumplimiento de los requis"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "isla": [
@@ -2419,6 +2455,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-11",
       "Artículo 11. Compensaciones al transporte aéreo y marít"
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-6",
+      "Artículo 6. Valores límite de emisión de las instalacio"
     ]
   ],
   "islenos": [
@@ -3163,6 +3205,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title8",
       "art-120",
       "Artículo 120. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-107",
+      "Artículo 107. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "isciii": [
@@ -4097,6 +4145,30 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-12",
       "Artículo 12. El Centro de Inteligencia de las Fuerzas A"
+    ]
+  ],
+  "isotermicos": [
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-23-2",
+      "Artículo 23. Toma de muestras."
+    ]
+  ],
+  "isamm": [
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-17",
+      "Artículo 17. Deber de colaboración y comunicación."
+    ]
+  ],
+  "isbt128": [
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ]
 };

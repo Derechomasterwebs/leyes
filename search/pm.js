@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title4",
       "art-22",
       "Artículo 22. Estimación del precio de mercado y ajuste "
+    ],
+    [
+      "BOE-A-2017-3950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "pms": [
@@ -193,6 +199,12 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title7",
       "art-117",
       "Artículo 117. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "pmt": [
@@ -217,6 +229,14 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimiento excepcional en la gestión de "
+    ]
+  ],
+  "pmus": [
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos generales y contenido de los pro"
     ]
   ]
 };

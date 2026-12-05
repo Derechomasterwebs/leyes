@@ -25,6 +25,18 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title4",
       "art-30",
       "Artículo 30. Enseñanza de formación."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-10",
+      "Artículo 10. De representación y defensa de la profesió"
     ]
   ],
   "egbcj": [

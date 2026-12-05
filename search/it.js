@@ -2869,6 +2869,108 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-1",
       "Artículo 1. Ayudas sociales por costes laborales para t"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de la puesta en servicio de la"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-5",
+      "Artículo 5. Control de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-11",
+      "Artículo 11. Plan de Autoprotección."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-1-2",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-3",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Definiciones usadas en esta Instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Área de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Formas de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-7-2",
+      "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-4",
+      "Artículo 2. Aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-3",
+      "Artículo 3. Propiedades y riesgos del óxido de etileno."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-3",
+      "Artículo 4. Documentación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-5",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-4",
+      "Artículo 3. Definiciones usadas en la Instrucción."
     ]
   ],
   "italianos": [
@@ -3031,6 +3133,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-4",
       "Artículo 4. Ubicación de las Oficinas de Atención al Ci"
+    ],
+    [
+      "BOE-A-2018-985",
+      "title1",
+      "art-3",
+      "Artículo 3. Medios de prueba."
     ]
   ],
   "ites": [
@@ -3187,6 +3295,180 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de inspecciones técnicas."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-6",
+      "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-7",
+      "Artículo 7. Lugar de realización las inspecciones técni"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-8",
+      "Artículo 8. Objeto de la inspección y métodos aplicados"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-9",
+      "Artículo 9. Calificación de los defectos y resultado de"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-10",
+      "Artículo 10. Informe de inspección."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-11",
+      "Artículo 11. Seguimiento de los defectos."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-12",
+      "Artículo 12. Prueba de inspección."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-13",
+      "Artículo 13. Instalaciones y equipos de inspección."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos de las estaciones ITV."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-15",
+      "Artículo 15. Registro de estaciones ITV."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-16",
+      "Artículo 16. Señalización de las estaciones ITV."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-17",
+      "Artículo 17. Elección de estación ITV para la inspecció"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-18",
+      "Artículo 18. Cumplimentación de las tarjetas ITV."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-19",
+      "Artículo 19. Tarifas de inspección."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-20",
+      "Artículo 20. Inspectores y directores técnicos."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-21",
+      "Artículo 21. Habilitación de estaciones ITV."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-22",
+      "Artículo 22. Supervisión y control de las estaciones IT"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-23",
+      "Artículo 23. Suspensión temporal y retirada de la habil"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-9",
+      "Artículo 9. Instalaciones de inspección."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-12",
+      "Artículo 12. Seguimiento de las deficiencias graves o p"
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-13",
+      "Artículo 13. Gastos de inspección."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-15",
+      "Artículo 15. Comunicaciones."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title4",
+      "art-18",
+      "Artículo 18. Inspectores."
     ]
   ],
   "items": [
@@ -3373,6 +3655,42 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-almacenamiento-d",
+      "Artículo único. Aprobación del Reglamento de Almacenami"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-5",
+      "Artículo 5. Control de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-10",
+      "Artículo 10. Almacenamiento conjunto."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-11",
+      "Artículo 11. Plan de Autoprotección."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas de referencia."
     ]
   ],
   "itaca": [
@@ -3429,6 +3747,20 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ]
+  ],
+  "itinere": [
+    [
+      "BOE-A-2017-12207",
+      "title8",
+      "art-14",
+      "Artículo 14. Equiparación a efectos de las contingencia"
+    ],
+    [
+      "BOE-A-2017-3125",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
     ]
   ]
 };

@@ -12051,6 +12051,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
       "Artículo tercero. Modificación de la Ley 14/2013, de 27"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-20",
+      "Artículo 20. Inspectores y directores técnicos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-33",
+      "Artículo 33. Clasificación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title30",
+      "art-16-5",
+      "Artículo 16. Clasificación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title33",
+      "art-18-6",
+      "Artículo 18. Clasificación."
     ]
   ],
   "efectuara": [
@@ -18687,6 +18711,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2017-12207",
+      "title1",
+      "art-2",
+      "Artículo 2. Cotización en supuestos de pluriactividad d"
     ]
   ],
   "efectuadas": [
@@ -22785,6 +22815,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-9",
       "Artículo 9. Resolución."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-20",
+      "Artículo 20. Concesión de los ascensos."
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-12",
+      "Artículo 12. Ordenación, instrucción y resolución."
     ]
   ],
   "eficazmente": [
@@ -23144,6 +23186,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
     ],
     [
       "BOE-A-2018-4748",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title41",
+      "art-24-6",
+      "Artículo 24. Cálculo de las distancias de seguridad."
+    ],
+    [
+      "BOE-A-2017-7982",
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
@@ -23719,6 +23773,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-5",
       "Artículo 5. Mecanismos de flexibilidad."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "efectuando": [
@@ -23985,6 +24045,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-10",
       "Artículo 10. Composición y competencias de la Comisión "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del proyecto de la instalación."
     ]
   ],
   "efectuarlas": [
@@ -24423,6 +24489,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-42",
       "Artículo 42. Formalizaciones de cese y toma de posesión"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-101",
+      "Artículo 101. Retenciones a practicar a las Entidades l"
     ]
   ],
   "efluente": [
@@ -24691,6 +24763,84 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-7",
       "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-17-8",
+      "Artículo 17. Tratamiento de efluentes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-14-5",
+      "Artículo 14. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title9",
+      "art-42",
+      "Artículo 42. Depuración de efluentes líquidos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-26-2",
+      "Artículo 26. Depuración de efluentes líquidos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-18-4",
+      "Artículo 18. Depuración de efluentes líquidos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-18-5",
+      "Artículo 18. Depuración de efluentes líquidos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-25-6",
+      "Artículo 25. Depuración de efluentes líquidos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title24",
+      "art-33-2",
+      "Artículo 33. Depuración de efluentes líquidos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-16-6",
+      "Artículo 16. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title34",
+      "art-21-5",
+      "Artículo 21. Depuración de efluentes líquidos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title37",
+      "art-14-7",
+      "Artículo 14. Depuración de efluentes líquidos."
     ]
   ],
   "efectuarle": [
@@ -25009,6 +25159,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-95",
       "Artículo 95. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
     ]
   ],
   "efp": [

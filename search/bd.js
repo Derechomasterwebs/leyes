@@ -241,6 +241,24 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title1",
       "art-11",
       "Artículo 11. Ordenación, instrucción y resolución del p"
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-9",
+      "Artículo 9. Procedimiento de concesión."
     ]
   ],
   "bda": [

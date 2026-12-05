@@ -6111,6 +6111,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-14",
       "Artículo 14. Clasificación de combustibles."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-17-8",
+      "Artículo 17. Tratamiento de efluentes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-16-2",
+      "Artículo 16. Riesgo de polimerización."
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title4",
+      "art-10",
+      "Artículo 10. Requisitos de las empresas instaladoras."
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title4",
+      "art-15",
+      "Artículo 15. Requisitos de las empresas mantenedoras."
     ]
   ],
   "garantizan": [
@@ -10761,6 +10797,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Ayudas sociales por costes laborales para t"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-23",
+      "Artículo 23. Principios de independencia e imparcialida"
     ]
   ],
   "garantizando": [
@@ -18711,6 +18753,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-8-3",
+      "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-11-9",
+      "Artículo 11. Protección activa contra incendios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-20-7",
+      "Artículo 20. Recipientes de almacenamiento."
     ]
   ],
   "garantizado": [
@@ -19831,6 +19891,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-segundo-aprobacion-de-las-instrucciones-tecnicas-co",
       "Artículo segundo. Aprobación de las Instrucciones técni"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-60",
+      "Artículo 60. Tipos impositivos reducidos."
     ]
   ],
   "ganaderia": [
@@ -24169,6 +24235,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-51",
+      "Artículo 51. Avales para garantizar valores de renta fi"
     ]
   ],
   "garante": [
@@ -25171,6 +25249,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-100",
       "Artículo 100. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "gasoleos": [
@@ -25485,6 +25575,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-100",
       "Artículo 100. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "garajes": [
@@ -27379,6 +27481,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Calificación del Centro de Referencia Nacio"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-105",
+      "Artículo 105. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
     ]
   ],
   "gallego": [
@@ -27787,6 +27901,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-13",
       "Artículo 13. Secretaría de Estado de Comunicación."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-20",
+      "Artículo 20. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-23",
+      "Artículo 23. Prestación de servicios en Presidencia del"
     ]
   ],
   "garantista": [
@@ -29291,6 +29417,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las ayudas."
     ]
   ],
   "gasoleo": [
@@ -29851,6 +29989,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Fijación y aplicación del factor de eficien"
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-63",
+      "Artículo 63. Devolución parcial por el gasóleo empleado"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
     ]
   ],
   "gaseoso": [
@@ -29882,6 +30044,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "BOE-A-2022-860",
       "title1",
       "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-6",
+      "Artículo 6. Valores límite de emisión de las instalacio"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
       "Artículo 2. Definiciones."
     ]
   ],
@@ -30903,6 +31089,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-5-4",
+      "Artículo 5. Formas de extracción del cloro de los recip"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-10-4",
+      "Artículo 10. Tuberías y accesorios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title21",
+      "art-23-3",
+      "Artículo 23. Recipientes móviles."
     ]
   ],
   "gasoducto": [
@@ -31013,6 +31229,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1434-2002-de-",
       "Artículo segundo. Modificación del Real Decreto 1434/20"
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y definiciones."
     ]
   ],
   "gane": [
@@ -32913,6 +33135,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-14",
       "Artículo 14. Características y descripción de salvocond"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-61",
+      "Artículo 61. Tipos impositivos. Equipos médicos, aparat"
     ]
   ],
   "galisancho": [
@@ -32987,6 +33215,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-138",
       "Artículo 138."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Definiciones usadas en esta Instrucción."
     ]
   ],
   "gambia": [
@@ -33111,6 +33345,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
     ]
   ],
   "galardonadas": [
@@ -33545,6 +33785,22 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-47",
       "Artículo 47. Cese en puestos de libre designación."
+    ]
+  ],
+  "gasolinera": [
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-7",
+      "Artículo 7. Lugar de realización las inspecciones técni"
+    ]
+  ],
+  "gasificar": [
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-48",
+      "Artículo 48. Vaporizadores."
     ]
   ]
 };

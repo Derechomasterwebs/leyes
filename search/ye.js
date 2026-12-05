@@ -203,6 +203,12 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "title6",
       "art-252",
       "Artículo 252."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "yeguas": [

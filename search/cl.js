@@ -2185,6 +2185,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones avícolas"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-9",
+      "Artículo 9. Calificación de los defectos y resultado de"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-10",
+      "Artículo 10. Evaluación de las deficiencias."
     ]
   ],
   "clausulas": [
@@ -11943,6 +11961,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-8",
       "Artículo 8. Clasificación de las Secretarías."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title10",
+      "art-69",
+      "Artículo 69. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-3-6",
+      "Artículo 3. Categorías de los almacenes."
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-10",
+      "Artículo 10. Evaluación de las deficiencias."
     ]
   ],
   "clases": [
@@ -14381,6 +14429,48 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-10",
       "Artículo 10. Composición y competencias de la Comisión "
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-2",
+      "Artículo 2. Contribuciones de los clubes y entidades af"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-3",
+      "Artículo 3. Fondo de compensación."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-4",
+      "Artículo 4. Alcance de la obligación."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-6",
+      "Artículo 6. Destino de los ingresos."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance de la obligación."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-8",
+      "Artículo 8. Ayudas a deportistas de alto nivel."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-11",
+      "Artículo 11. Alcance de la obligación."
     ]
   ],
   "clara": [
@@ -15633,6 +15723,42 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Regulación del proceso de liberación de la "
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-2",
+      "Artículo 2. Contribuciones de los clubes y entidades af"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-3",
+      "Artículo 3. Fondo de compensación."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-4",
+      "Artículo 4. Alcance de la obligación."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance de la obligación."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-11",
+      "Artículo 11. Alcance de la obligación."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento arbitral."
     ]
   ],
   "climatica": [
@@ -18237,6 +18363,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title4",
+      "art-16",
+      "Artículo 16. Documento informativo de comisiones."
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title4",
+      "art-17",
+      "Artículo 17. Estado de comisiones."
     ]
   ],
   "clasificaciones": [
@@ -18671,6 +18809,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-20",
       "Artículo 20. Medidas a adoptar en caso de irregularidad"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-6",
+      "Artículo 6. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title5",
+      "art-39",
+      "Artículo 39. Recursos."
+    ],
+    [
+      "BOE-A-2017-3022",
+      "title1",
+      "art-6",
+      "Artículo 6. Efectos de la cancelación."
     ]
   ],
   "clemencia": [
@@ -18697,6 +18865,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "clasificada": [
@@ -19347,6 +19527,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-26",
       "Artículo 26. Desempeño del puesto de Tesorería."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-2-7",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-6-6",
+      "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-15",
+      "Artículo 15. Plazo y forma de justificación."
     ]
   ],
   "clasificado": [
@@ -20111,6 +20315,72 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-46",
       "Artículo 46. Trámites especiales del procedimiento."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-9",
+      "Artículo 9. Calificación de los defectos y resultado de"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-6-10",
+      "Artículo 6. Medidas de prevención y control de daños."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-20-8",
+      "Artículo 20. Generalidades."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-18",
+      "Artículo 18. Condiciones para el ascenso."
+    ],
+    [
+      "BOE-A-2017-4258",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-4258",
+      "title1",
+      "art-10",
+      "Artículo 10. Admisión de la demanda."
     ]
   ],
   "clasificadoras": [
@@ -20319,6 +20589,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-12",
       "Artículo 12. Agrupaciones de Intervención."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-10",
+      "Artículo 10. Evaluación de las deficiencias."
     ]
   ],
   "claros": [
@@ -20723,6 +21005,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title4",
+      "art-19",
+      "Artículo 19. Otros sitios web de comparación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
     ]
   ],
   "claro": [
@@ -21259,6 +21553,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación a presentar."
     ]
   ],
   "clinicos": [
@@ -25643,6 +25949,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-7",
       "Artículo 7. Incidencia macroeconómica y presupuestaria "
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-6",
+      "Artículo 6. Valores límite de emisión de las instalacio"
     ]
   ],
   "climaticamente": [
@@ -26275,6 +26587,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Beneficios en materia de cotización de los "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-3",
+      "Artículo 3. Propiedades y riesgos del óxido de etileno."
     ]
   ],
   "clasifiquen": [
@@ -26841,6 +27159,156 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-36",
       "Artículo 36. Tratamiento de potabilización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-almacenamiento-d",
+      "Artículo único. Aprobación del Reglamento de Almacenami"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-1-5",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-5",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-4",
+      "Artículo 3. Definiciones usadas en la Instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-4",
+      "Artículo 4. Formas de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-5-4",
+      "Artículo 5. Formas de extracción del cloro de los recip"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-1-7",
+      "Artículo 1. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-7-4",
+      "Artículo 7. Diseño, construcción y número de recipiente"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-8-4",
+      "Artículo 8. Lugar de implantación y cubetos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-9-4",
+      "Artículo 9. Distancias y protecciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-10-4",
+      "Artículo 10. Tuberías y accesorios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-11-4",
+      "Artículo 11. Aislamiento térmico."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-12-4",
+      "Artículo 12. Elementos de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title18",
+      "art-14-3",
+      "Artículo 14. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title18",
+      "art-15-3",
+      "Artículo 15. Distancias y protecciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title19",
+      "art-17-3",
+      "Artículo 17. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title20",
+      "art-19-3",
+      "Artículo 19. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title20",
+      "art-20-3",
+      "Artículo 20. Almacenamiento en edificios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title20",
+      "art-21-3",
+      "Artículo 21. Almacenamiento al aire libre."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title21",
+      "art-22-3",
+      "Artículo 22. Recipientes semi-móviles."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title21",
+      "art-23-3",
+      "Artículo 23. Recipientes móviles."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title21",
+      "art-24-3",
+      "Artículo 24. Otras condiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-3",
+      "Artículo 25. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-29-2",
+      "Artículo 29. Plan de mantenimiento de las instalaciones"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title23",
+      "art-31-2",
+      "Artículo 31. Revisiones antes de la puesta en servicio."
     ]
   ],
   "clones": [
@@ -27061,6 +27529,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Plan de abonado."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
     ]
   ],
   "clarificar": [
@@ -27635,6 +28109,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "cl2020m": [
@@ -27769,6 +28249,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
     ]
   ],
   "clausurada": [
@@ -28087,6 +28579,60 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-7",
+      "Artículo 3. Clasificación de productos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-8",
+      "Artículo 3. Clasificación de productos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-11",
+      "Artículo 4. Documentación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-3-6",
+      "Artículo 3. Categorías de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title43",
+      "art-19-8",
+      "Artículo 19. Proceso de evaluación del almacenamiento c"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-25-7",
+      "Artículo 25. Productos tóxicos."
     ]
   ],
   "clinicamente": [
@@ -28721,6 +29267,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-25",
       "Artículo 25. Comunicaciones."
+    ]
+  ],
+  "cloratos": [
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-8-9",
+      "Artículo 8. Condiciones de almacenamiento."
+    ]
+  ],
+  "cl2014m": [
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "cl2014p": [
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de rendimientos recaudatorios del I"
     ]
   ]
 };

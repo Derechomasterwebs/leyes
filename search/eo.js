@@ -201,6 +201,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title3",
       "art-30",
       "Artículo 30. Instalaciones renovables marinas innovador"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos generales y contenido de los pro"
     ]
   ],
   "eod": [

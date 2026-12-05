@@ -16605,6 +16605,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-9",
       "Artículo 9. Fondo Extraordinario de lucha contra la seq"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title3",
+      "art-6",
+      "Artículo 6. Colegiación."
     ]
   ],
   "halla": [
@@ -17159,6 +17165,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
     ]
   ],
   "haciendo": [
@@ -18783,6 +18795,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-15",
+      "Artículo 15. Causas de reintegro de las ayudas."
     ]
   ],
   "habilitante": [
@@ -23079,6 +23097,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligación de uso de la información más rec"
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-6",
+      "Artículo 6. Fecha y frecuencia de las inspecciones técn"
     ]
   ],
   "habilitadas": [
@@ -25425,6 +25455,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-9",
       "Artículo 9. Seguimiento de los efectos de la contaminac"
+    ],
+    [
+      "BOE-A-2017-3950",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de los planes de ordenación del "
     ]
   ],
   "habitadas": [
@@ -25481,6 +25517,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-92",
       "Artículo 92. Requisitos de las viviendas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-18",
+      "Artículo 18. Distancia entre recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-23",
+      "Artículo 23. Límites exteriores de las instalaciones: v"
     ]
   ],
   "habilitantes": [
@@ -26853,6 +26907,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-27",
       "Artículo 27. Direcciones Territoriales."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-10",
+      "Artículo 10. Informe de inspección."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-12",
+      "Artículo 12. Formulación de solicitudes y documentación"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-25",
+      "Artículo 25. Determinación de las zonas de escalafón."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios del ejercicio del control intern"
     ]
   ],
   "hardware": [
@@ -26975,6 +27053,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "articulo-decimosexto-modificacion-del-texto-refundido-de-la-",
       "Artículo decimosexto. Modificación del texto refundido "
+    ],
+    [
+      "BOE-A-2017-13066",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios comunes en el área de las Tecnolo"
     ]
   ],
   "habilitados": [
@@ -28275,6 +28359,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
       "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-17",
+      "Artículo 17. Adquisición de la condición de colegiado y"
     ]
   ],
   "habilidades": [
@@ -32039,6 +32129,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-71",
       "Artículo 71. Ventanilla única. Funciones."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-15",
+      "Artículo 15. Registro de estaciones ITV."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-17",
+      "Artículo 17. Adquisición de la condición de colegiado y"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Ordenación Profesiona"
     ]
   ],
   "hacersele": [
@@ -33137,6 +33245,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento para el pago."
     ]
   ],
   "habiendo": [
@@ -40687,6 +40807,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-26",
       "Artículo 26. Lista de reserva general."
+    ],
+    [
+      "BOE-A-2017-3415",
+      "title1",
+      "art-3",
+      "Artículo 3. Evaluación normativa."
     ]
   ],
   "hallarse": [
@@ -42763,6 +42889,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-18",
       "Artículo 18. Declaración responsable de actividades de "
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title4",
+      "art-13",
+      "Artículo 13. Cese de la actividad, prohibición temporal"
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title4",
+      "art-18",
+      "Artículo 18. Cese de la actividad, prohibición temporal"
+    ],
+    [
+      "BOE-A-2017-2625",
+      "title1",
+      "art-7",
+      "Artículo 7. Ejecución de los cometidos."
     ]
   ],
   "habido": [
@@ -44109,6 +44253,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-6",
       "Artículo 6. Ingreso de las cuotas de la Seguridad Socia"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-23",
+      "Artículo 23. Suspensión temporal y retirada de la habil"
+    ],
+    [
+      "BOE-A-2017-9077",
+      "title1",
+      "art-8",
+      "Artículo 8. Efectos de la cancelación."
     ]
   ],
   "haberlos": [
@@ -45189,6 +45345,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "hallan": [
@@ -46813,6 +46981,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-61",
       "Artículo 61. Responsabilidad del proveedor de servicios"
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title2",
+      "art-6",
+      "Artículo 6. Resolución de los contratos de cuentas de p"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "habitante": [
@@ -47067,6 +47247,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Actualización de los criterios de distribuc"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
     ]
   ],
   "hallada": [
@@ -47681,6 +47867,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-12",
+      "Artículo 12. Situaciones administrativas."
     ]
   ],
   "habitan": [
@@ -48599,6 +48791,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-6",
+      "Artículo 6. Ayuda de la Unión para medidas educativas d"
     ]
   ],
   "habeas": [
@@ -49681,6 +49885,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Mantenimiento del poder adquisitivo de las "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-107",
+      "Artículo 107. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "hallar": [
@@ -50609,6 +50825,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-24",
       "Artículo 24. Plazo y vacantes."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-23",
+      "Artículo 23. Suspensión temporal y retirada de la habil"
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title3",
+      "art-7",
+      "Artículo 7. Procedimiento de reclamación ante la denega"
     ]
   ],
   "haberles": [
@@ -50913,6 +51141,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-61",
       "Artículo 61. Responsabilidad del proveedor de servicios"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-38",
+      "Artículo 38. Aplazamientos y bajas de los cursos de cap"
     ]
   ],
   "habitacional": [
@@ -51273,6 +51507,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title50",
       "art-835",
       "Artículo 835."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-51",
+      "Artículo 51. Situaciones administrativas en la condició"
     ]
   ],
   "hallarsele": [
@@ -51771,6 +52011,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title16",
       "articulo-ciento-treinta-y-ocho",
       "Artículo ciento treinta y ocho."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-51",
+      "Artículo 51. Situaciones administrativas en la condició"
+    ],
+    [
+      "BOE-A-2017-4258",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridad central."
     ]
   ],
   "hablen": [
@@ -51909,6 +52161,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-16",
       "Artículo 16. Recarga de botellas mediante compresores p"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-3-6",
+      "Artículo 3. Categorías de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-6-6",
+      "Artículo 6. Exigencias para cada categoría."
     ]
   ],
   "hallaba": [
@@ -52563,6 +52827,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title3",
+      "art-7",
+      "Artículo 7. Acciones del Programa Nacional."
     ]
   ],
   "habitarlas": [
@@ -52779,6 +53049,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-6-6",
+      "Artículo 6. Exigencias para cada categoría."
     ]
   ],
   "halar": [
@@ -52981,6 +53257,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Protección radiológica de las personas cuid"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "hayase": [
@@ -53431,6 +53713,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-117",
       "Artículo 117. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "halladas": [

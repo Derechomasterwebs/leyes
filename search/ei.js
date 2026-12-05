@@ -656,5 +656,13 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "art-27",
       "Artículo 27. Requisitos referentes a la infraestructura"
     ]
+  ],
+  "eie": [
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-2",
+      "Artículo 2. Características y compatibilidad de las sub"
+    ]
   ]
 };

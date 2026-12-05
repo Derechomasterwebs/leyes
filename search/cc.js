@@ -217,6 +217,18 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title2",
       "art-30",
       "Artículo 30. Ayudas de Estado por el incremento de los "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-103",
+      "Artículo 103. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
     ]
   ],
   "cceguci": [
@@ -263,6 +275,12 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title5",
       "art-9",
       "Artículo 9. Concepto de modificación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-30",
+      "Artículo 30. Alarmas."
     ]
   ]
 };

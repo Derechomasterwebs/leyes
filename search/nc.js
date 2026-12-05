@@ -160,5 +160,29 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "art-27",
       "Artículo 27. Nota media."
     ]
+  ],
+  "nc1": [
+    [
+      "BOE-A-2017-2625",
+      "title1",
+      "art-8",
+      "Artículo 8. Niveles de Capacitación (NC)."
+    ]
+  ],
+  "nc3": [
+    [
+      "BOE-A-2017-2625",
+      "title1",
+      "art-8",
+      "Artículo 8. Niveles de Capacitación (NC)."
+    ]
+  ],
+  "nc2": [
+    [
+      "BOE-A-2017-2625",
+      "title1",
+      "art-8",
+      "Artículo 8. Niveles de Capacitación (NC)."
+    ]
   ]
 };

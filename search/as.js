@@ -6205,6 +6205,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones susceptibles de ayuda y caracte"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-48",
+      "Artículo 48. Información de la evolución de la Deuda de"
     ]
   ],
   "asignarse": [
@@ -6591,6 +6603,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-6",
       "Artículo 6. Retribuciones de los funcionarios del Estad"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-10",
+      "Artículo 4. Clasificación de los peróxidos orgánicos y "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "asistencia": [
@@ -8293,6 +8317,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-10",
       "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-2",
+      "Artículo 2. Contribuciones de los clubes y entidades af"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-42",
+      "Artículo 42. Junta de Decanos."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-43",
+      "Artículo 43. Comisión Permanente."
     ]
   ],
   "asigna": [
@@ -8907,6 +8949,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-7",
       "Artículo 7. Las organizaciones operativas y sus comanda"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-15",
+      "Artículo 15. Registro de estaciones ITV."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-90",
+      "Artículo 90. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de Ordenación Profesiona"
     ]
   ],
   "asignados": [
@@ -13033,6 +13105,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-18",
       "Artículo 18. Controles sobre el registro del precio com"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-14-5",
+      "Artículo 14. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-16-2",
+      "Artículo 16. Riesgo de polimerización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-16-6",
+      "Artículo 16. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-20-7",
+      "Artículo 20. Recipientes de almacenamiento."
     ]
   ],
   "aseguradas": [
@@ -27009,6 +27111,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-9",
       "Artículo 9. Financiación, cuantía de las ayudas, criter"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-13",
+      "Artículo 13. Subvenciones a la promoción del movimiento"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-51",
+      "Artículo 51. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-34",
+      "Artículo 34. Evaluaciones para la selección de asistent"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios objetivos de otorgamiento y pond"
     ]
   ],
   "aspecto": [
@@ -38769,6 +38901,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de los miembros y los socios de "
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-16",
+      "Artículo 16. El Presidente. Designación. Duración del m"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación a presentar."
     ]
   ],
   "ascendientes": [
@@ -42067,6 +42217,150 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-17",
       "Artículo 17. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-11",
+      "Artículo 11. Rehabilitación."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-16",
+      "Artículo 16. Condición de guardia civil en suspenso."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-37",
+      "Artículo 37. Situación de suspensión de empleo."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-41",
+      "Artículo 41. Situación de suspensión de funciones."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-46",
+      "Artículo 46. Efectos del pase a la situación de reserva"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-47",
+      "Artículo 47. Procedimiento para continuar en servicio a"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-52",
+      "Artículo 52. Ascensos en la condición de prisionero o d"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del Reglamento."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-11",
+      "Artículo 11. Composición y funciones de los órganos de "
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-15",
+      "Artículo 15. Finalidad del régimen de ascensos."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-17",
+      "Artículo 17. Sistemas de ascenso."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-18",
+      "Artículo 18. Condiciones para el ascenso."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-20",
+      "Artículo 20. Concesión de los ascensos."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-21",
+      "Artículo 21. Fecha de antigüedad en el empleo."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-22",
+      "Artículo 22. Efectos administrativos de los ascensos."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-23",
+      "Artículo 23. Normas generales de las evaluaciones para "
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-24",
+      "Artículo 24. Previsión de vacantes."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-25",
+      "Artículo 25. Determinación de las zonas de escalafón."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-26",
+      "Artículo 26. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-32",
+      "Artículo 32. Declaración de no aptitud para el ascenso."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title5",
+      "art-39",
+      "Artículo 39. Recursos."
     ]
   ],
   "asumira": [
@@ -45333,6 +45627,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-17",
       "Artículo 17. Encargos profesionales."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-10",
+      "Artículo 10. Constitución y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2017-10780",
+      "title1",
+      "art-7",
+      "Artículo 7. Sesiones del Patronato."
     ]
   ],
   "asamblea": [
@@ -46663,6 +46975,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-3",
       "Artículo 3. Función pública de secretaría."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-39",
+      "Artículo 39. Del Secretario General."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title6",
+      "art-55",
+      "Artículo 55. Del Decano territorial."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-10",
+      "Artículo 10. Constitución y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-38",
+      "Artículo 38. Aplazamientos y bajas de los cursos de cap"
     ]
   ],
   "asunto": [
@@ -50699,6 +51035,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2017-5864",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asistentes": [
@@ -55451,6 +55799,54 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-53",
       "Artículo 53. La Asamblea. Composición."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-35",
+      "Artículo 35. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-10",
+      "Artículo 4. Clasificación de los peróxidos orgánicos y "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-20",
+      "Artículo 20. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-91",
+      "Artículo 91. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-9",
+      "Artículo 9. Cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title3",
+      "art-31",
+      "Artículo 31. Planificación del control financiero."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "asesorar": [
@@ -56661,6 +57057,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Secretaría del Consejo."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-9",
+      "Artículo 9. Secretaría General de Sanidad y Consumo."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "asimila": [
@@ -57067,6 +57475,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-14",
       "Artículo 14. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-31",
+      "Artículo 31. Otras normas comunes."
     ]
   ],
   "ascensores": [
@@ -57477,6 +57891,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-13",
       "Artículo 13. Accidentes e incidentes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
     ]
   ],
   "asesorara": [
@@ -58315,6 +58735,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-7",
       "Artículo 7. Composición del Pleno del Consejo."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-39",
+      "Artículo 39. Del Secretario General."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-47",
+      "Artículo 47. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title3",
+      "art-30",
+      "Artículo 30. Obtención de información, documentación y "
     ]
   ],
   "aspira": [
@@ -58479,6 +58917,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-6",
       "Artículo 6. Retribuciones de los funcionarios del Estad"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "asignen": [
@@ -61265,6 +61709,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Entidades beneficiarias y sus requisitos."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades beneficiaras y requisitos."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
     ]
   ],
   "asociativa": [
@@ -64069,6 +64525,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Criterios de selección de asistentes a los"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-88",
+      "Artículo 88. Determinación de las entregas a cuenta."
     ]
   ],
   "asignan": [
@@ -68837,6 +69323,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-16",
       "Artículo 16. Evaluación de las solicitudes."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración."
     ]
   ],
   "aseguradores": [
@@ -70043,6 +70535,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-26",
       "Artículo 26. Derechos."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-20",
+      "Artículo 20. Intervención de la comprobación material d"
     ]
   ],
   "asignable": [
@@ -70987,6 +71491,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-45",
       "Artículo 45. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración."
     ]
   ],
   "asientan": [
@@ -71293,6 +71803,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-9",
       "Artículo 9. Fondo Extraordinario de lucha contra la seq"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
     ]
   ],
   "asimilaran": [
@@ -71469,6 +71985,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-10-10",
+      "Artículo 10. Construcción y soluciones constructivas."
     ]
   ],
   "asimiladas": [
@@ -72071,6 +72593,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Límites relacionados con reparto de dividen"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-89",
+      "Artículo 89. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-94",
+      "Artículo 94. Participación de las Ciudades de Ceuta y d"
     ]
   ],
   "asilados": [
@@ -72611,6 +73145,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-54",
+      "Artículo 54. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-28",
+      "Artículo 28. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-38",
+      "Artículo 38. Aplazamientos y bajas de los cursos de cap"
     ]
   ],
   "astillado": [
@@ -73047,6 +73617,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-18",
       "Artículo 18. Régimen retributivo de los miembros de las"
+    ],
+    [
+      "BOE-A-2017-13066",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios comunes en el área de las Tecnolo"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-21",
+      "Artículo 21. Retribuciones de los miembros del Consejo "
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-7",
+      "Artículo 7. Subsecretaría de Sanidad, Servicios Sociale"
     ]
   ],
   "asentadas": [
@@ -73241,6 +73829,54 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-202",
       "Artículo 202."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-11-2",
+      "Artículo 11. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-8-5",
+      "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title27",
+      "art-12-5",
+      "Artículo 12. Inspecciones y pruebas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-20-7",
+      "Artículo 20. Recipientes de almacenamiento."
     ]
   ],
   "asilo": [
@@ -73747,6 +74383,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-14-2013-de-27-de-sep",
       "Artículo tercero. Modificación de la Ley 14/2013, de 27"
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho de acceso a una cuenta de pago bási"
     ]
   ],
   "ascendiente": [
@@ -74963,6 +75605,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-12",
       "Artículo 12. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-72",
+      "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-105",
+      "Artículo 105. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
     ]
   ],
   "asistiran": [
@@ -75409,6 +76069,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-5",
       "Artículo 5. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-33",
+      "Artículo 33. Normas generales de las evaluaciones para "
     ]
   ],
   "asistieren": [
@@ -75497,6 +76163,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-49",
       "Artículo 49"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-26",
+      "Artículo 26. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso por el sistem"
     ]
   ],
   "asesoramientos": [
@@ -75745,6 +76423,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-67",
       "Artículo 67. Recursos económicos."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title9",
+      "art-61",
+      "Artículo 61. Recursos económicos del Colegio."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-50",
+      "Artículo 50. Recursos económicos."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title1",
+      "art-6",
+      "Artículo 6. De las facultades del órgano de control."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-28",
+      "Artículo 28. De la omisión de la función interventora."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title3",
+      "art-33",
+      "Artículo 33. Ejecución de las actuaciones de auditoría "
     ]
   ],
   "ascienda": [
@@ -76067,6 +76775,84 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-22",
+      "Artículo 22. Efectos del pase a la situación de servici"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-30",
+      "Artículo 30. Excedencia por prestación de servicios en "
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-31",
+      "Artículo 31. Excedencia voluntaria por interés particul"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-32",
+      "Artículo 32. Excedencia voluntaria por agrupación famil"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-33",
+      "Artículo 33. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-34",
+      "Artículo 34. Excedencia por razón de violencia de géner"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-35",
+      "Artículo 35. Excedencia por acceso directo como alumno "
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-36",
+      "Artículo 36. Excedencia basada en la consideración de v"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-18",
+      "Artículo 18. Condiciones para el ascenso."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-20",
+      "Artículo 20. Concesión de los ascensos."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-28",
+      "Artículo 28. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-32",
+      "Artículo 32. Declaración de no aptitud para el ascenso."
     ]
   ],
   "asciendan": [
@@ -76137,6 +76923,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-31",
       "Artículo 31. Fecha de antigüedad en el empleo."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-21",
+      "Artículo 21. Fecha de antigüedad en el empleo."
     ]
   ],
   "aspire": [
@@ -77219,6 +78011,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6. Fines y funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "asumiendolas": [
@@ -78133,6 +78931,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-49",
       "Artículo 49. Estatutos."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-13",
+      "Artículo 13. Subvenciones a la promoción del movimiento"
     ]
   ],
   "aseguramientos": [
@@ -78401,6 +79205,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-17",
       "Artículo 17. Seguimiento y evaluación."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-28",
+      "Artículo 28. Funcionamiento de la Junta General."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title6",
+      "art-50",
+      "Artículo 50. La Junta General de la Demarcación territo"
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-19",
+      "Artículo 19. Secretario."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-35",
+      "Artículo 35. Evaluaciones para el curso de capacitación"
     ]
   ],
   "asemejaran": [
@@ -78779,6 +79607,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-50",
+      "Artículo 50. Operación y mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-24-2",
+      "Artículo 24. Reparaciones."
     ]
   ],
   "aseis": [
@@ -78857,6 +79697,48 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-7",
       "Artículo 7. Bienes inmuebles urbanos y rústicos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-9-2",
+      "Artículo 9. Diseño y construcción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-8-5",
+      "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title31",
+      "art-29-3",
+      "Artículo 29. Recipientes."
     ]
   ],
   "asalariado": [
@@ -79181,6 +80063,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-21",
       "Artículo 21. Intensidad máxima y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-10",
+      "Artículo 10. Defensa y asesoramiento de las partes."
     ]
   ],
   "asignandoseles": [
@@ -79377,6 +80265,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-26",
       "Artículo 26. Forma de adoptar acuerdos."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-19",
+      "Artículo 19. Secretario."
     ]
   ],
   "aseos": [
@@ -79831,6 +80725,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "asistent": [
@@ -80291,6 +81191,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "ascendente": [
@@ -80461,6 +81367,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "asemejarse": [
@@ -80849,6 +81761,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-47",
+      "Artículo 47. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "asignandole": [
@@ -81301,6 +82219,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-7",
       "Artículo 7. Rectificación de deficiencias, prohibición "
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-15",
+      "Artículo 15. Causas de reintegro de las ayudas."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitud de las ayudas."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-11",
+      "Artículo 11. Comprobación de la actuación susceptible d"
     ]
   ],
   "astrakanes": [
@@ -81695,6 +82631,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-24",
       "Artículo 24. Pago de prestaciones de la Seguridad Socia"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title1",
+      "art-4",
+      "Artículo 4. De la financiación de los créditos aprobado"
     ]
   ],
   "asunciones": [
@@ -81827,6 +82769,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Créditos extraordinarios."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-16",
+      "Artículo 16. Normas generales para el ascenso."
     ]
   ],
   "astilleros": [
@@ -81889,6 +82837,54 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-6",
+      "Artículo 6. Ayudas de I+D+i."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-7",
+      "Artículo 7. Subcontratación."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones susceptibles de ayuda y caracte"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitud de las ayudas."
     ]
   ],
   "asimetricas": [
@@ -81909,6 +82905,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
     ]
   ],
   "asimetrica": [
@@ -82147,6 +83149,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "asentada": [
@@ -82339,6 +83347,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-48",
       "Artículo 48. Asimilación de las personas solicitantes d"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asimile": [
@@ -82395,6 +83409,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-6",
       "Artículo 6. Retribuciones de los funcionarios del Estad"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "asnal": [
@@ -82575,6 +83595,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-57",
+      "Artículo 57. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
     ]
   ],
   "asimilar": [
@@ -82643,6 +83675,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-22",
       "Artículo 22. Condiciones generales para el acceso a la "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "ascendiendo": [
@@ -82753,6 +83791,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title12",
       "art-264",
       "Artículo 264."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-105",
+      "Artículo 105. Fondos de Compensación Interterritorial."
     ]
   ],
   "asociativos": [
@@ -82847,6 +83891,60 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-12-4",
       "Artículo 12. Emplazamiento de la zona de recarga."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-3",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-4",
+      "Artículo 2. Aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-5",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-6",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-8",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-9",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-12",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-21-2",
+      "Artículo 21. Sistema de bombeo de óxido de etileno líqu"
     ]
   ],
   "astorga": [
@@ -84611,6 +85709,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-21",
       "Artículo 21. Lucha contra el fraude."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-6",
+      "Artículo 6. Ayuda de la Unión para medidas educativas d"
     ]
   ],
   "aspiran": [
@@ -84747,6 +85857,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title34",
       "art-575",
       "Artículo 575."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asegurarlas": [
@@ -85201,6 +86317,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-61",
       "Artículo 61. Procedimiento electoral para la provisión "
+    ]
+  ],
+  "asistirla": [
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-42",
+      "Artículo 42. Junta de Decanos."
+    ]
+  ],
+  "asfaltico": [
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-13",
+      "Artículo 13. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-12-7",
+      "Artículo 12. Instalación de recipientes enterrados."
+    ]
+  ],
+  "asiran": [
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
     ]
   ]
 };

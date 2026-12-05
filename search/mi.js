@@ -11855,6 +11855,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-11",
       "Artículo 11. Defensa en profundidad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-9-2",
+      "Artículo 9. Diseño y construcción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
     ]
   ],
   "millon": [
@@ -17129,6 +17141,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-12",
       "Artículo 12. Movimientos financieros y operaciones de t"
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de la resolución y reintegro."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-38",
+      "Artículo 38. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-2",
+      "Artículo 2. Características y compatibilidad de las sub"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-21",
+      "Artículo 21. De la intervención formal del pago, objeto"
     ]
   ],
   "migraciones": [
@@ -18783,6 +18825,54 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Pesaje, clasificación y marcado."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-18",
+      "Artículo 18. Distancia entre recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-26",
+      "Artículo 26. Protección con espuma para productos de la"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-10-6",
+      "Artículo 10. Comportamiento ante un incendio en un loca"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-10-10",
+      "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title41",
+      "art-24-6",
+      "Artículo 24. Cálculo de las distancias de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-21-7",
+      "Artículo 21. Productos inflamables."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-72",
+      "Artículo 72. Canon por utilización de las instalaciones"
     ]
   ],
   "ministerial": [
@@ -21811,6 +21901,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-47",
+      "Artículo 47. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "minerales": [
@@ -22593,6 +22689,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-7",
       "Artículo 7. Contenido mínimo del Programa nacional de c"
+    ],
+    [
+      "BOE-A-2017-3950",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de los planes de ordenación del "
     ]
   ],
   "minas": [
@@ -24605,6 +24707,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-6",
+      "Artículo 6. Fecha y frecuencia de las inspecciones técn"
     ]
   ],
   "mixta": [
@@ -26895,6 +27003,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de seguridad y medio ambiente pa"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "minorara": [
@@ -27671,6 +27791,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-16",
       "Artículo 16. Graduación de incumplimientos y obligación"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-38",
+      "Artículo 38. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del importe de la revalorizació"
     ]
   ],
   "mineras": [
@@ -28069,6 +28201,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto 675/2014, de "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "minusvalia": [
@@ -28945,6 +29083,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-8",
       "Artículo 8. Procedimiento para el cálculo, notificación"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-21",
+      "Artículo 21. De la intervención formal del pago, objeto"
     ]
   ],
   "milesimas": [
@@ -32659,6 +32803,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "miras": [
@@ -32769,6 +32919,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los miembros y los socios d"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "ministras": [
@@ -33535,6 +33691,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-29",
+      "Artículo 29. Ascenso al empleo de cabo por el sistema d"
     ]
   ],
   "microempresas": [
@@ -33903,6 +34077,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2017-7230",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-11-2015-de-18-de-jun",
+      "Artículo tercero. Modificación de la Ley 11/2015, de 18"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "miento": [
@@ -35311,6 +35497,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto 675/2014, de "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "minoritarios": [
@@ -37143,6 +37335,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-7",
       "Artículo 7. Descripción del pasador de la medalla de ca"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-7-7",
+      "Artículo 7. Sistemas de venteo y alivio de presión."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-8-3",
+      "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-11-3",
+      "Artículo 11. Instrumentación y dispositivos de segurida"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title27",
+      "art-11-5",
+      "Artículo 11. Diseño."
     ]
   ],
   "mililitro": [
@@ -37739,6 +37967,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Módulo económico de distribución de fondos "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "miercoles": [
@@ -37913,6 +38147,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-42",
       "Artículo 42. Ejercicio colectivo en forma no societaria"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "miedo": [
@@ -38267,6 +38507,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-27",
       "Artículo 27. Requisitos adicionales para la comercializ"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-10",
+      "Artículo 3. Definiciones usadas en esta instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-14",
+      "Artículo 14. Instalación de recipientes dentro de edifi"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-26",
+      "Artículo 26. Protección con espuma para productos de la"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
     ]
   ],
   "minimicen": [
@@ -38779,6 +39043,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-43",
       "Artículo 43. Soluciones técnicas y administrativas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-8-3",
+      "Artículo 8. Construcción de recipientes, equipos y tube"
     ]
   ],
   "minimizando": [
@@ -38877,6 +39147,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mimeticas": [
@@ -39039,6 +39315,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-81",
       "Artículo 81. Instalación de fábricas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title27",
+      "art-11-5",
+      "Artículo 11. Diseño."
     ]
   ],
   "migrantes": [
@@ -39901,6 +40183,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-23",
       "Artículo 23. Restablecimiento de las retribuciones mino"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-107",
+      "Artículo 107. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "midad": [
@@ -40421,6 +40709,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-9",
       "Artículo 9. Fondo Extraordinario de lucha contra la seq"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-2",
+      "Artículo 2. Características, compatibilidad y concurren"
     ]
   ],
   "mibgas": [
@@ -41043,6 +41337,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title50",
       "art-844",
       "Artículo 844."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title42",
+      "art-28-5",
+      "Artículo 28. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-8",
+      "Artículo 8. Objeto de las inspecciones técnicas en carr"
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-9",
+      "Artículo 9. Instalaciones de inspección."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-12",
+      "Artículo 12. Seguimiento de las deficiencias graves o p"
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-13",
+      "Artículo 13. Gastos de inspección."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-14",
+      "Artículo 14. Informes de las inspecciones y base de dat"
     ]
   ],
   "minucioso": [
@@ -41127,6 +41457,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-10",
+      "Artículo 4. Clasificación de los peróxidos orgánicos y "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-26",
+      "Artículo 26. Protección con espuma para productos de la"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-14-2",
+      "Artículo 14. Riesgo de incendio."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-11-9",
+      "Artículo 11. Protección activa contra incendios."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-72",
+      "Artículo 72. Canon por utilización de las instalaciones"
     ]
   ],
   "minuciosidad": [
@@ -41399,6 +41765,144 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-5-7",
       "Artículo 5. Condiciones de utilización de los recipient"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-almacenamiento-d",
+      "Artículo único. Aprobación del Reglamento de Almacenami"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-11",
+      "Artículo 11. Plan de Autoprotección."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Definiciones usadas en esta Instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Área de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-4",
+      "Artículo 2. Aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-3",
+      "Artículo 3. Propiedades y riesgos del óxido de etileno."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-5",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-8",
+      "Artículo 4. Área de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-1-11",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-12",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-12-2",
+      "Artículo 12. Almacenamiento conjunto."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-12-7",
+      "Artículo 12. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-7-3",
+      "Artículo 7. Distancia entre instalaciones fijas de supe"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-13-2",
+      "Artículo 13. Recipientes y tuberías enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title15",
+      "art-25-2",
+      "Artículo 25. Operación, mantenimiento y revisiones peri"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-1-7",
+      "Artículo 1. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-9-4",
+      "Artículo 9. Distancias y protecciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title18",
+      "art-15-3",
+      "Artículo 15. Distancias y protecciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-21-4",
+      "Artículo 21. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title25",
+      "art-7-5",
+      "Artículo 7. Distancias."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title29",
+      "art-12-6",
+      "Artículo 12. Distancias entre recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-20-7",
+      "Artículo 20. Recipientes de almacenamiento."
     ]
   ],
   "miel": [
@@ -41485,6 +41989,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-20",
       "Artículo 20. Suministro directo de productos primarios."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-6",
+      "Artículo 6. Ayuda de la Unión para medidas educativas d"
     ]
   ],
   "microbios": [
@@ -41561,6 +42071,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de programación de los menús par"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-8-3",
+      "Artículo 8. Construcción de recipientes, equipos y tube"
     ]
   ],
   "mitocondrial": [
@@ -42759,6 +43275,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Iniciación del procedimiento y presentación"
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-9",
+      "Artículo 9. Procedimiento de concesión."
     ]
   ],
   "minimiza": [
@@ -43103,6 +43625,66 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ]
+  ],
+  "microrred": [
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-6",
+      "Artículo 6. Valores límite de emisión de las instalacio"
+    ]
+  ],
+  "mineco": [
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación a presentar."
+    ]
+  ],
+  "minuciosas": [
+    [
+      "BOE-A-2017-6512",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de inspección técnica en carretera."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-8",
+      "Artículo 8. Objeto de las inspecciones técnicas en carr"
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-9",
+      "Artículo 9. Instalaciones de inspección."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-13",
+      "Artículo 13. Gastos de inspección."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title4",
+      "art-18",
+      "Artículo 18. Inspectores."
     ]
   ]
 };

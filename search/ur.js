@@ -11227,6 +11227,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-63",
       "Artículo 63. Transparencia y acceso a la información."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "urbanizaciones": [
@@ -13423,6 +13429,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "urgell": [
@@ -13573,6 +13585,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-12",
       "Artículo 12. Productos fertilizantes nitrogenados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-8-9",
+      "Artículo 8. Condiciones de almacenamiento."
     ]
   ],
   "urbes": [

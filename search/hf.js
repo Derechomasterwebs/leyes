@@ -305,6 +305,12 @@ window.BOE_SEARCH_SHARDS["hf"] = {
       "title1",
       "art-4",
       "Artículo 4. Reducciones fiscales especiales para las ac"
+    ],
+    [
+      "BOE-A-2017-15836",
+      "title1",
+      "art-1",
+      "Artículo 1. Coeficientes de actualización de valores ca"
     ]
   ]
 };

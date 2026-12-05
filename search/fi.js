@@ -22407,6 +22407,54 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Fondo Extraordinario de lucha contra la seq"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-10",
+      "Artículo 10. Ayudas a deportistas que participen en com"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title3",
+      "art-6",
+      "Artículo 6. Financiación de los Planes de Actuación."
+    ],
+    [
+      "BOE-A-2017-3125",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación del sistema de incentivos."
     ]
   ],
   "financieros": [
@@ -36285,6 +36333,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Evaluación y calificación de pruebas de cer"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-16",
+      "Artículo 16. Recipientes en áreas inundables."
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title3",
+      "art-5",
+      "Artículo 5. Acreditación del cumplimiento de los requis"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Salud Pública, Calida"
     ]
   ],
   "fijan": [
@@ -40153,6 +40219,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Cotización en el Sistema Especial para Trab"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-14",
+      "Artículo 14. Garantías específicas de información en lo"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-26",
+      "Artículo 26. Autoridades competentes para la acreditaci"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-23",
+      "Artículo 23. Normas generales de las evaluaciones para "
     ]
   ],
   "firmeza": [
@@ -45561,6 +45651,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-8",
       "Artículo 8. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2017-13643",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio-aprobad",
+      "Artículo primero. Modificación del Código de Comercio, "
+    ],
+    [
+      "BOE-A-2017-13643",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-12",
+      "Artículo 12. Formulación de solicitudes y documentación"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title3",
+      "art-29",
+      "Artículo 29. Formas de ejercicio."
     ]
   ],
   "finalizado": [
@@ -47769,6 +47889,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-9",
       "Artículo 9. Bonificación del transporte aéreo y marítim"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones susceptibles de ayuda y caracte"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas de referencia."
     ]
   ],
   "firmado": [
@@ -50891,6 +51023,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Planes de Sostenibilidad Turística en Dest"
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-12",
+      "Artículo 12. Reuniones de la Comisión."
     ]
   ],
   "fijo": [
@@ -53787,6 +53925,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-31",
+      "Artículo 31. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-23",
+      "Artículo 23. Suspensión temporal y retirada de la habil"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-31",
+      "Artículo 31. Excedencia voluntaria por interés particul"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-32",
+      "Artículo 32. Excedencia voluntaria por agrupación famil"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-39",
+      "Artículo 39. Efectos del pase a la situación de suspens"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de concesión y Financiación."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-7",
+      "Artículo 7. Vigencia del programa y plazos para la pres"
     ]
   ],
   "finalice": [
@@ -54841,6 +55021,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de fiscalización e intervención li"
     ]
   ],
   "finalizadas": [
@@ -55335,6 +55521,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de la puesta en servicio de la"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
     ]
   ],
   "finiquito": [
@@ -55561,6 +55759,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Planes de Sostenibilidad Turística en Dest"
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title3",
+      "art-30",
+      "Artículo 30. Recursos económicos del Consejo General."
     ]
   ],
   "finalizo": [
@@ -56339,6 +56543,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenidos y requisitos de las actividades "
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title3",
+      "art-33",
+      "Artículo 33. Ejecución de las actuaciones de auditoría "
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title3",
+      "art-34",
+      "Artículo 34. Colaboración en las actuaciones de auditor"
     ]
   ],
   "finaliza": [
@@ -56623,6 +56839,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-15",
+      "Artículo 15. Causas de reintegro de las ayudas."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fijando": [
@@ -57701,6 +57929,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Módulo económico de distribución de fondos "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "ficheros": [
@@ -60351,6 +60585,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitud de las ayudas."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación a presentar."
     ]
   ],
   "fiscalizacion": [
@@ -61689,6 +61935,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación y actuaciones financia"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-105",
+      "Artículo 105. Fondos de Compensación Interterritorial."
     ]
   ],
   "financie": [
@@ -61853,6 +62105,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-23",
       "Artículo 23. Activos de cobertura admisibles para las c"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de fiscalización e intervención li"
     ]
   ],
   "firmara": [
@@ -62299,6 +62557,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-31",
       "Artículo 31. El Tesorero."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-11",
+      "Artículo 11. Justificación."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-23",
+      "Artículo 23. De la intervención material del pago, obje"
     ]
   ],
   "fiscalizador": [
@@ -62421,6 +62691,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-47",
       "Artículo 47. Obligaciones esenciales de los solicitante"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-15",
+      "Artículo 15. Justificación de la realización del proyec"
     ]
   ],
   "fiscalizadora": [
@@ -62525,6 +62801,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-15",
+      "Artículo 15. Discrepancias."
     ]
   ],
   "filosoficas": [
@@ -64845,6 +65127,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Financiación de los establecimientos financ"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-41",
+      "Artículo 41. Del Tesorero."
     ]
   ],
   "firman": [
@@ -65867,6 +66155,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Presentación de solicitudes y documentación"
+    ],
+    [
+      "BOE-A-2017-13065",
+      "title1",
+      "art-2",
+      "Artículo 2. Estructura y contenido de la memoria del an"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-22-7",
+      "Artículo 22. Productos pirofóricos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-23-7",
+      "Artículo 23. Productos que experimentan calentamiento e"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-12",
+      "Artículo 12. Tramitación de las ayudas por los puntos d"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
+      "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
     ]
   ],
   "fichas": [
@@ -66211,6 +66535,120 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de la puesta en servicio de la"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-11",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-9-11",
+      "Artículo 9. Organización y seguridad del almacenamiento"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-12-10",
+      "Artículo 12. Equipos de protección individual."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-16-9",
+      "Artículo 16. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-49",
+      "Artículo 49. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-18-2",
+      "Artículo 18. Equipos de protección individual."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-26-3",
+      "Artículo 26. Equipo de protección individual."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-22-4",
+      "Artículo 22. Equipo de protección individual."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-5",
+      "Artículo 25. Equipo de protección individual."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-14-4",
+      "Artículo 14. Equipos de protección individual."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-10-9",
+      "Artículo 10. Equipos de protección individual."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title42",
+      "art-28-5",
+      "Artículo 28. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title43",
+      "art-19-8",
+      "Artículo 19. Proceso de evaluación del almacenamiento c"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-20-8",
+      "Artículo 20. Generalidades."
     ]
   ],
   "finalizados": [
@@ -66555,6 +66993,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-29",
       "Artículo 29. Reclamación de deudas contraídas con el In"
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Cooperación para Agua y Saneamien"
     ]
   ],
   "fiabilidad": [
@@ -68877,6 +69327,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-11",
+      "Artículo 10. Prevención de derrames."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
     ]
   ],
   "financiado": [
@@ -69449,6 +69911,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-13",
       "Artículo 13. Deberes específicos en materia de investig"
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-9",
+      "Artículo 9. Justificación de los gastos y pago."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-15",
+      "Artículo 15. Plazo y forma de justificación."
     ]
   ],
   "figurando": [
@@ -69643,6 +70123,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalización de la formación militar."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación a presentar."
     ]
   ],
   "fidelizacion": [
@@ -71915,6 +72401,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-12",
       "Artículo 12. Derechos específicos en materia de investi"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-40",
+      "Artículo 40. Pensiones no revalorizables."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-47",
+      "Artículo 47. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-13",
+      "Artículo 13. Obligaciones de los destinatarios de las a"
     ]
   ],
   "figurase": [
@@ -74615,6 +75131,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-34",
       "Artículo 34. Criterios de graduación de los posibles in"
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-15",
+      "Artículo 15. Causas de reintegro de las ayudas."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-7",
+      "Artículo 7. Ayuda nacional."
+    ],
+    [
+      "BOE-A-2017-4258",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "finca": [
@@ -77337,6 +77871,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-20",
       "Artículo 20. Presentación y efectos de la declaración r"
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title5",
+      "art-21",
+      "Artículo 21. Mantenimiento y conservación."
     ]
   ],
   "filatelico": [
@@ -79779,6 +80319,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-11",
       "Artículo 11. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los miembros de las Carre"
     ]
   ],
   "finalizare": [
@@ -80005,6 +80551,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-27",
       "Artículo 27. Deberes."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-22",
+      "Artículo 22. Deberes de los colegiados."
     ]
   ],
   "ficticios": [
@@ -80283,6 +80835,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-72",
       "Artículo 72. Intervención de la liquidación."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-15",
+      "Artículo 15. Discrepancias."
     ]
   ],
   "fiscalizara": [
@@ -80339,6 +80897,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-13",
       "Artículo 13. Momento y plazo para el ejercicio de la fu"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-10",
+      "Artículo 10. Momento y plazo para el ejercicio de la fu"
     ]
   ],
   "fiador": [
@@ -81285,6 +81849,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-34",
       "Artículo 34. Criterios de graduación de los posibles in"
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-6",
+      "Artículo 6. Ayuda de la Unión para medidas educativas d"
     ]
   ],
   "figueres": [
@@ -81957,6 +82527,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Prestación extraordinaria de cese de activi"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-23",
+      "Artículo 23. Normas generales de las evaluaciones para "
     ]
   ],
   "figuracion": [
@@ -82045,6 +82621,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para poder solicitar la renuncia"
     ]
   ],
   "figuraron": [
@@ -82219,6 +82801,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-23",
       "Artículo 23. Bienes y servicios de carácter cultural e "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
     ]
   ],
   "fiscalizados": [
@@ -82275,6 +82863,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-27",
       "Artículo 27. Contenido de las comprobaciones."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-54",
+      "Artículo 54. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-19",
+      "Artículo 19. Contenido de las comprobaciones."
     ]
   ],
   "fiscalizaciones": [
@@ -82309,6 +82909,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-15",
       "Artículo 15. Notificación de operaciones sospechosas."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-8",
+      "Artículo 8. Del contenido de la función interventora."
     ]
   ],
   "filtro": [
@@ -82341,6 +82947,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-31",
+      "Artículo 31. Equipos auxiliares."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
     ]
   ],
   "fibras": [
@@ -83109,6 +83733,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-10-7",
       "Artículo 10. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-51",
+      "Artículo 51. Revisiones periódicas."
     ]
   ],
   "figurativos": [
@@ -83765,6 +84395,78 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-24",
       "Artículo 24. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-del-programa-nacion",
+      "Artículo único. Aprobación del Reglamento del Programa "
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos del Programa Nacional."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title3",
+      "art-6",
+      "Artículo 6. Financiación de los Planes de Actuación."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title3",
+      "art-7",
+      "Artículo 7. Acciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-9",
+      "Artículo 9. Comisión del Programa Nacional."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-10",
+      "Artículo 10. Composición de la Comisión del Programa Na"
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-13",
+      "Artículo 13. Red de Colecciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-14",
+      "Artículo 14. Obligaciones de las colecciones del Progra"
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-15",
+      "Artículo 15. El Centro Nacional de Recursos Fitogenétic"
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-16",
+      "Artículo 16. El Inventario Nacional de recursos fitogen"
     ]
   ],
   "fitopatologia": [
@@ -83949,6 +84651,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Aprobación de una línea de avales para la c"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
     ]
   ],
   "fisionables": [
@@ -84205,6 +84913,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-17",
+      "Artículo 17. Exención de fiscalización previa."
     ]
   ],
   "fideicomisos": [
@@ -86131,6 +86845,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del artículo 56 de la Ley 31/2"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-12",
+      "Artículo 12. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la Internacionalización de la E"
     ]
   ],
   "fiex": [
@@ -87033,6 +87759,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fiduciaria": [
@@ -87259,6 +87991,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-27",
       "Artículo 27. Funciones del Presidente o la Presidenta."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-12",
+      "Artículo 12. Normas de funcionamiento de los órganos de"
     ]
   ],
   "figuradas": [
@@ -88075,6 +88813,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-125",
       "Artículo 125. Determinación de la cuantía indemnizatori"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title43",
+      "art-19-8",
+      "Artículo 19. Proceso de evaluación del almacenamiento c"
     ]
   ],
   "fiiapp": [
@@ -88349,6 +89099,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
     ]
   ],
   "financiable": [
@@ -89017,6 +89773,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-40",
       "Artículo 40. Fichas del alumno."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-11-3",
+      "Artículo 11. Instrumentación y dispositivos de segurida"
     ]
   ],
   "filipinas": [
@@ -89857,6 +90619,28 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "fig": [
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-3-6",
+      "Artículo 3. Categorías de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-6-6",
+      "Artículo 6. Exigencias para cada categoría."
+    ]
+  ],
+  "filogenetica": [
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

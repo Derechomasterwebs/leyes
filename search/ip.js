@@ -597,6 +597,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title3",
       "articulo-cuarto-modificacion-del-reglamento-de-la-ley-organi",
       "Artículo cuarto. Modificación del Reglamento de la Ley "
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-6",
+      "Artículo 6. Destino de los ingresos."
     ]
   ],
   "ipeem": [
@@ -733,6 +739,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-92",
       "Artículo 92. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipp": [
@@ -783,6 +795,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-100",
       "Artículo 100. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipsi": [
@@ -815,6 +833,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-109",
       "Artículo 109. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-97",
+      "Artículo 97. Otras compensaciones y subvenciones a las "
     ]
   ],
   "ipcmedio": [

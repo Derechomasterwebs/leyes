@@ -453,6 +453,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Declaración del Corredor de migración de ce"
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2017-3950",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-3950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "les": [
@@ -2817,6 +2835,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Del Secretario General del Consejo."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-19",
+      "Artículo 19. Secretario."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-44",
+      "Artículo 44. Secretario del Consejo General."
+    ],
+    [
+      "BOE-A-2017-3415",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría de la Junta de Planificación y E"
     ]
   ],
   "legales": [
@@ -10981,6 +11017,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-32",
       "Artículo 32. Marcha atrás."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-10",
+      "Artículo 4. Clasificación de los peróxidos orgánicos y "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
     ]
   ],
   "leguminosas": [
@@ -11621,6 +11681,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Identificación y marcado de las canales."
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title4",
+      "art-16",
+      "Artículo 16. Documento informativo de comisiones."
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title4",
+      "art-17",
+      "Artículo 17. Estado de comisiones."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-10",
+      "Artículo 10. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-5-11",
+      "Artículo 5. Principios para el almacenamiento de produc"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-24-5",
+      "Artículo 24. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-17",
+      "Artículo 17. Publicidad."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "legitimo": [
@@ -13649,6 +13751,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-73",
       "Artículo 73. Principio de no discriminación por razón d"
+    ],
+    [
+      "BOE-A-2018-50",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title4",
+      "art-19",
+      "Artículo 19. Otros sitios web de comparación."
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
     ]
   ],
   "lectivos": [
@@ -13903,6 +14023,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
     ]
   ],
   "lectiva": [
@@ -14139,6 +14271,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-medidas-de-mejora-de-la-docencia",
       "Artículo único. Medidas de mejora de la docencia."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para poder solicitar la renuncia"
     ]
   ],
   "legitimada": [
@@ -14657,6 +14795,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-3",
+      "Artículo 3. La Delegación del Gobierno para la Violenci"
     ]
   ],
   "lesiona": [
@@ -14883,6 +15027,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos corporativos de los colegiados."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos de los colegiados. Derechos de la"
     ]
   ],
   "legitimados": [
@@ -17813,6 +17963,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-20",
       "Artículo 20. Requisitos para la incorporación."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-17",
+      "Artículo 17. Adquisición de la condición de colegiado y"
     ]
   ],
   "legitimacion": [
@@ -22037,6 +22193,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo de la BDNS."
+    ],
+    [
+      "BOE-A-2017-13065",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "legislador": [
@@ -27357,6 +27519,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación material."
     ]
   ],
   "leve": [
@@ -29343,6 +29511,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-9",
       "Artículo 9. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitudes y documentación."
     ]
   ],
   "lege": [
@@ -31263,6 +31437,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-28",
       "Artículo 28. Criterios relativos al calostro."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-3",
+      "Artículo 3. Estrategia."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-6",
+      "Artículo 6. Ayuda de la Unión para medidas educativas d"
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-16",
+      "Artículo 16. Publicidad sobre la distribución europea d"
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-17",
+      "Artículo 17. Deber de colaboración y comunicación."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-18",
+      "Artículo 18. Delimitación de la ayuda."
     ]
   ],
   "legibilidad": [
@@ -35223,6 +35439,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "lesionen": [
@@ -37001,6 +37223,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-51",
+      "Artículo 51. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación a presentar."
     ]
   ],
   "lectivas": [
@@ -37345,6 +37597,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-3",
       "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "lechos": [
@@ -37819,6 +38083,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-12",
       "Artículo 12. Ejercicio de la actividad."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General Técnica."
     ]
   ],
   "leon": [
@@ -39711,6 +39981,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Importaciones de metales."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
     ]
   ],
   "leyenda": [
@@ -39881,6 +40163,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
     ]
   ],
   "ler": [
@@ -41569,6 +41857,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-94",
       "Art. 94. Marcas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-5-11",
+      "Artículo 5. Principios para el almacenamiento de produc"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-25",
+      "Artículo 25. Protección con agua."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-24-5",
+      "Artículo 24. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-21-7",
+      "Artículo 21. Productos inflamables."
     ]
   ],
   "lea": [
@@ -42013,6 +42325,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-21",
       "Artículo 21. Publicidad."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-17",
+      "Artículo 17. Publicidad."
     ]
   ],
   "letreros": [
@@ -42069,6 +42387,66 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-12-4",
       "Artículo 12. Emplazamiento de la zona de recarga."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-11-10",
+      "Artículo 11. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-49",
+      "Artículo 49. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-19-2",
+      "Artículo 19. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-28-3",
+      "Artículo 28. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-23-4",
+      "Artículo 23. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-26-5",
+      "Artículo 26. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-15-4",
+      "Artículo 15. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-11-8",
+      "Artículo 11. Información y formación de los trabajadore"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title42",
+      "art-28-5",
+      "Artículo 28. Medidas de seguridad."
     ]
   ],
   "legionella": [
@@ -44117,6 +44495,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title20",
       "art-408",
       "Artículo 408."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
     ]
   ],
   "lesionadas": [
@@ -44349,6 +44733,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-24",
       "Artículo 24. Distribución y venta."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-61",
+      "Artículo 61. Tipos impositivos. Equipos médicos, aparat"
     ]
   ],
   "leonor": [

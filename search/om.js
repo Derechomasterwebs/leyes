@@ -2403,6 +2403,30 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-23",
       "Artículo 23. Flexibilidad en la observancia de los plaz"
+    ],
+    [
+      "BOE-A-2017-13643",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio-aprobad",
+      "Artículo primero. Modificación del Código de Comercio, "
+    ],
+    [
+      "BOE-A-2017-13643",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
     ]
   ],
   "omitido": [
@@ -2729,6 +2753,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-71",
       "Artículo 71. Examen y resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-12",
+      "Artículo 12. Reparos."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-28",
+      "Artículo 28. De la omisión de la función interventora."
     ]
   ],
   "omitida": [

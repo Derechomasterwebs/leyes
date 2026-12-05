@@ -4071,6 +4071,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-7",
       "Artículo 7. Descripción del pasador de la medalla de ca"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-16",
+      "Artículo 16. Señalización de las estaciones ITV."
     ]
   ],
   "ostentada": [
@@ -5637,6 +5643,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-11",
+      "Artículo 11. Composición y funciones."
     ]
   ],
   "ostentando": [
@@ -5945,6 +5957,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-35",
       "Artículo 35. Cargos electivos y derecho de sufragio act"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title12",
+      "art-79",
+      "Artículo 79. De la segregación de las Demarcaciones."
     ]
   ],
   "ostentaria": [
@@ -6165,6 +6183,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-47",
+      "Artículo 47. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-42",
+      "Artículo 42. Junta de Decanos."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-43",
+      "Artículo 43. Comisión Permanente."
     ]
   ],
   "oscilara": [
@@ -6209,6 +6245,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-69",
       "Artículo 69. Perjuicio particular por discapacidad físi"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "ostensiblemente": [
@@ -7033,6 +7075,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-8",
       "Artículo 8. Personas Académicas Numerarias."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
     ]
   ],
   "osp": [
@@ -7057,6 +7111,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-9",
       "Artículo 9. Gran Canciller."
+    ]
+  ],
+  "oser": [
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-37",
+      "Artículo 37. Recursos corporativos."
     ]
   ]
 };

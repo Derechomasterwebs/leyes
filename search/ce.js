@@ -10279,6 +10279,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-3",
+      "Artículo 3. La Delegación del Gobierno para la Violenci"
     ]
   ],
   "certificado": [
@@ -12709,6 +12715,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-27",
       "Artículo 27. Colaboración en la gestión financiera."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "cerdas": [
@@ -15343,6 +15361,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones de manejo para los animales que"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
     ]
   ],
   "cee": [
@@ -17655,6 +17679,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-10",
       "Artículo 10. Justificación y pago."
+    ],
+    [
+      "BOE-A-2017-9077",
+      "title1",
+      "art-8",
+      "Artículo 8. Efectos de la cancelación."
+    ],
+    [
+      "BOE-A-2017-2625",
+      "title1",
+      "art-6",
+      "Artículo 6. Certificación de la capacitación."
     ]
   ],
   "certificar": [
@@ -18365,6 +18401,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-3",
       "Artículo 3. Función pública de secretaría."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-10-10",
+      "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-20-8",
+      "Artículo 20. Generalidades."
+    ],
+    [
+      "BOE-A-2017-9077",
+      "title1",
+      "art-8",
+      "Artículo 8. Efectos de la cancelación."
+    ],
+    [
+      "BOE-A-2017-7813",
+      "title1",
+      "art-7",
+      "Artículo 7. La Comisión Técnica. Composición y funcione"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2017-5864",
+      "title1",
+      "art-3",
+      "Artículo 3. Funcionamiento."
     ]
   ],
   "celebradas": [
@@ -23533,6 +23605,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-57",
       "Artículo 57. El Pleno de Consejeros. Funcionamiento."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-25",
+      "Artículo 25. Reuniones ordinarias de la Junta General."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-16",
+      "Artículo 16. El Presidente. Designación. Duración del m"
     ]
   ],
   "cedida": [
@@ -25607,6 +25691,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación, finalidad y sede."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-20",
+      "Artículo 20. Confidencialidad y protección de datos de "
     ]
   ],
   "cesionario": [
@@ -28183,6 +28273,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-25",
       "Artículo 25. Registro de empresas fabricantes e importa"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "cerradas": [
@@ -28449,6 +28545,60 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-61",
       "Artículo 61. Procedimiento electoral para la provisión "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-14",
+      "Artículo 14. Instalación de recipientes dentro de edifi"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-9-7",
+      "Artículo 9. Instalaciones de recipientes dentro de edif"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-8",
+      "Artículo 10. Instalaciones de recipientes en el interio"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-10-3",
+      "Artículo 10. Redes de drenaje."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-16-6",
+      "Artículo 16. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-10-10",
+      "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-20-7",
+      "Artículo 20. Recipientes de almacenamiento."
     ]
   ],
   "cerrado": [
@@ -30537,6 +30687,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-58",
       "Artículo 58. Particularidades de las situaciones admini"
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición."
+    ],
+    [
+      "BOE-A-2017-11091",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-17-2006-de-5-de-junio-",
+      "Artículo único. Modificación de la Ley 17/2006, de 5 de"
     ]
   ],
   "cesado": [
@@ -32273,6 +32435,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Redes de distribución de energía eléctrica "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-2-7",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-6-6",
+      "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "celebra": [
@@ -32431,6 +32635,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
+      "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
     ]
   ],
   "celebrarlo": [
@@ -33103,6 +33313,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-62",
       "Artículo 62. La moción de censura."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title6",
+      "art-50",
+      "Artículo 50. La Junta General de la Demarcación territo"
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-9",
+      "Artículo 9. Reuniones."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-41",
+      "Artículo 41. Junta General de Representantes."
     ]
   ],
   "cesara": [
@@ -33945,6 +34179,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title6",
+      "art-50",
+      "Artículo 50. La Junta General de la Demarcación territo"
     ]
   ],
   "cesante": [
@@ -34403,6 +34643,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-32",
       "Artículo 32. Sustitución de arquitectos."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "cesa": [
@@ -34741,6 +34987,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento para la autorización de la re"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-8",
+      "Artículo 8. Retiro."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "cedido": [
@@ -35499,6 +35757,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-17",
       "Artículo 17. Expedición de las propuestas de pago."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-51",
+      "Artículo 51. Avales para garantizar valores de renta fi"
     ]
   ],
   "cede": [
@@ -35891,6 +36155,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-51",
+      "Artículo 51. Avales para garantizar valores de renta fi"
     ]
   ],
   "certificaran": [
@@ -37789,6 +38059,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Comprobación de la identidad y otras circun"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-11",
+      "Artículo 11. Comprobación de la actuación susceptible d"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-5",
+      "Artículo 5. Control de las instalaciones."
     ]
   ],
   "celebrando": [
@@ -38027,6 +38309,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las comunidades autónomas y"
+    ],
+    [
+      "BOE-A-2017-9077",
+      "title1",
+      "art-4",
+      "Artículo 4. Cancelación."
+    ],
+    [
+      "BOE-A-2017-9077",
+      "title1",
+      "art-8",
+      "Artículo 8. Efectos de la cancelación."
+    ],
+    [
+      "BOE-A-2017-3022",
+      "title1",
+      "art-4",
+      "Artículo 4. Cancelación."
+    ],
+    [
+      "BOE-A-2017-3022",
+      "title1",
+      "art-6",
+      "Artículo 6. Efectos de la cancelación."
     ]
   ],
   "centralizados": [
@@ -38143,6 +38449,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2017-13066",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios comunes en el área de Oficialía M"
     ]
   ],
   "cederan": [
@@ -40349,6 +40661,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-12",
       "Artículo 12. Movimientos financieros y operaciones de t"
+    ],
+    [
+      "BOE-A-2018-750",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2017-13066",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios comunes en el área de Oficialía M"
     ]
   ],
   "celebro": [
@@ -40405,6 +40729,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-148",
       "Artículo 148. Acción de nulidad."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "ceda": [
@@ -40671,6 +41001,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos y obligaciones del operador del pu"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-51",
+      "Artículo 51. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito territorial."
     ]
   ],
   "cedulas": [
@@ -42161,6 +42503,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-6-6",
+      "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title31",
+      "art-30-3",
+      "Artículo 30. Cubetos y sistemas de drenaje."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-10-10",
+      "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
     ]
   ],
   "cerveza": [
@@ -42637,6 +43009,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Ingresos tributarios previos a la cesión."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ceremonias": [
@@ -42759,6 +43143,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Derechos inherentes a las distinciones de f"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-10",
+      "Artículo 10. Vinculación honorífica."
     ]
   ],
   "cementerios": [
@@ -44853,6 +45243,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento para la autorización de la re"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title2",
+      "art-16",
+      "Artículo 16. Aplicación de remanentes de Tesorería en e"
     ]
   ],
   "certifique": [
@@ -45215,6 +45611,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Deber de notificación."
+    ],
+    [
+      "BOE-A-2018-985",
+      "title1",
+      "art-3",
+      "Artículo 3. Medios de prueba."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2017-4258",
+      "title1",
+      "art-10",
+      "Artículo 10. Admisión de la demanda."
     ]
   ],
   "centesima": [
@@ -45849,6 +46263,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. La Asamblea General de los Colegiados."
+    ],
+    [
+      "BOE-A-2017-10780",
+      "title1",
+      "art-7",
+      "Artículo 7. Sesiones del Patronato."
+    ],
+    [
+      "BOE-A-2017-9990",
+      "title1",
+      "art-6",
+      "Artículo 6. Funcionamiento."
     ]
   ],
   "censal": [
@@ -47031,6 +47457,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-45",
       "Artículo 45. La Junta Ejecutiva."
+    ],
+    [
+      "BOE-A-2017-13643",
+      "title1",
+      "articulo-primero-modificacion-del-codigo-de-comercio-aprobad",
+      "Artículo primero. Modificación del Código de Comercio, "
+    ],
+    [
+      "BOE-A-2017-13643",
+      "title1",
+      "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-37",
+      "Artículo 37. Situación de suspensión de empleo."
     ]
   ],
   "cervantes": [
@@ -47535,6 +47979,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title6",
+      "art-54",
+      "Artículo 54. Miembros de la Junta Directiva de la Demar"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-26",
+      "Artículo 26. Consideración de candidato."
     ]
   ],
   "cesaron": [
@@ -48551,6 +49013,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-49",
       "Artículo 49. Duración del mandato y cese."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-46",
+      "Artículo 46. Duración del mandato de los miembros no el"
     ]
   ],
   "centralizara": [
@@ -48645,6 +49113,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "cesce": [
@@ -48769,6 +49243,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-40",
       "Artículo 40. Requisitos y modo de utilización de la cam"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
     ]
   ],
   "cedex": [
@@ -48795,6 +49275,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Vocalías de carácter nato."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-47",
+      "Artículo 47. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "cercanias": [
@@ -48959,6 +49445,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-72",
+      "Artículo 72. Canon por utilización de las instalaciones"
     ]
   ],
   "cef": [
@@ -49565,6 +50057,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-decimoctavo-beneficios-fiscales-aplicables-al-iv-ce",
       "Artículo decimoctavo. Beneficios fiscales aplica­bles a"
+    ],
+    [
+      "BOE-A-2017-7813",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y finalidad."
+    ],
+    [
+      "BOE-A-2017-7813",
+      "title1",
+      "art-5",
+      "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2017-7813",
+      "title1",
+      "art-10",
+      "Artículo 10. Sede."
     ]
   ],
   "cerebral": [
@@ -49669,6 +50179,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2013-de-14-de-mayo",
       "Artículo segundo. Modificación de la Ley 1/2013, de 14 "
+    ],
+    [
+      "BOE-A-2017-12207",
+      "title3",
+      "art-5",
+      "Artículo 5. Bonificación a los trabajadores por cuenta "
     ]
   ],
   "ceso": [
@@ -49857,6 +50373,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Sustitución de profesionales de la Procura "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "cercas": [
@@ -50191,6 +50713,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Pesaje, clasificación y marcado."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-14-5",
+      "Artículo 14. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-9-3",
+      "Artículo 9. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-16-6",
+      "Artículo 16. Cubetos de retención."
     ]
   ],
   "cervezas": [
@@ -50661,6 +51225,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Categorización de espacios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-16",
+      "Artículo 16. Recipientes en áreas inundables."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-6-6",
+      "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title21",
+      "art-22-3",
+      "Artículo 22. Recipientes semi-móviles."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-20-7",
+      "Artículo 20. Recipientes de almacenamiento."
     ]
   ],
   "cercarlo": [
@@ -50943,6 +51537,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2017-13066",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios comunes en el área de las Tecnolo"
+    ],
+    [
+      "BOE-A-2017-13066",
+      "title1",
+      "art-4",
+      "Artículo 4. Servicios comunes en el área de Oficialía M"
     ]
   ],
   "celestes": [
@@ -51335,6 +51941,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos adicionales en comarcas o unidad"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-7",
+      "Artículo 7. Lugar de realización las inspecciones técni"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos generales y contenido de los pro"
     ]
   ],
   "cerramiento": [
@@ -51505,6 +52123,72 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-11",
+      "Artículo 3. Definiciones usadas en esta Instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-16-9",
+      "Artículo 16. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-23",
+      "Artículo 23. Límites exteriores de las instalaciones: v"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-51",
+      "Artículo 51. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-9-3",
+      "Artículo 9. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-2-7",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title18",
+      "art-14-3",
+      "Artículo 14. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title19",
+      "art-17-3",
+      "Artículo 17. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title31",
+      "art-27-4",
+      "Artículo 27. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title42",
+      "art-29-4",
+      "Artículo 29. Revisiones periódicas."
     ]
   ],
   "certificadoras": [
@@ -51849,6 +52533,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-53",
       "Artículo 53. La Asamblea. Composición."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title25",
+      "art-7-5",
+      "Artículo 7. Distancias."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title3",
+      "art-12",
+      "Artículo 12. Seguimiento de las deficiencias graves o p"
     ]
   ],
   "certificable": [
@@ -52227,6 +52923,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-54",
       "Artículo 54. La Asamblea General. Competencias."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-16-2",
+      "Artículo 16. Riesgo de polimerización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
     ]
   ],
   "cesadas": [
@@ -52517,6 +53225,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-7",
+      "Artículo 7. Lugar de realización las inspecciones técni"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-10-4",
+      "Artículo 10. Tuberías y accesorios."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cederlas": [
@@ -52745,6 +53471,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-64",
+      "Artículo 64. Tasas."
     ]
   ],
   "centralizando": [
@@ -52791,6 +53523,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Residuos que podrán admitirse en las distin"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-21-6",
+      "Artículo 21. Recipientes de dosificación."
     ]
   ],
   "cerciorara": [
@@ -52841,6 +53579,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-42",
       "Artículo 42. Obligaciones del proveedor de servicios de"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-22-2",
+      "Artículo 22. Trasvase a/o desde equipos de transporte."
     ]
   ],
   "cepas": [
@@ -53341,6 +54085,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Habilitaciones de tipo y habilitación de in"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "centradas": [
@@ -53701,6 +54451,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ceguera": [
@@ -53759,6 +54533,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-8-3",
+      "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-14-2",
+      "Artículo 14. Riesgo de incendio."
     ]
   ],
   "certifican": [
@@ -54187,6 +54979,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-10-6",
+      "Artículo 10. Comportamiento ante un incendio en un loca"
     ]
   ],
   "cepilleria": [
@@ -54763,6 +55561,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Salud Pública, Calidad"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Salud Pública, Calida"
     ]
   ],
   "celda": [
@@ -54810,6 +55614,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2018-4748",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2017-7982",
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
@@ -54863,6 +55673,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-87",
       "Artículo 87. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "cerradura": [
@@ -55397,6 +56213,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-24",
       "Artículo 24. Comercialización de carne de reses lidiada"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
     ]
   ],
   "cetic": [
@@ -55595,6 +56417,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-8-3",
+      "Artículo 8. Construcción de recipientes, equipos y tube"
     ]
   ],
   "cebra": [
@@ -58423,6 +59251,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-3",
       "Artículo 3. Función pública de secretaría."
+    ]
+  ],
+  "cercara": [
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-15-5",
+      "Artículo 15. Límites exteriores de las instalaciones: v"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-17-6",
+      "Artículo 17. Límites exteriores de las instalaciones: v"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
+    ]
+  ],
+  "celosias": [
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-34",
+      "Artículo 34. Edificios."
+    ]
+  ],
+  "cercada": [
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
     ]
   ]
 };

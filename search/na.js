@@ -3057,6 +3057,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nauticas": [
@@ -5297,6 +5303,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-unico-consideracion-como-genero-prohibido-de-determ",
       "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
     ]
   ],
   "naviera": [
@@ -5751,6 +5763,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-38",
       "Artículo 38. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-6",
+      "Artículo 6. Ayudas de I+D+i."
     ]
   ],
   "naturaleza": [
@@ -8663,6 +8681,66 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-4",
+      "Artículo 4. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-5",
+      "Artículo 5. Financiación."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-6",
+      "Artículo 6. Ayudas de I+D+i."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-107",
+      "Artículo 107. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "navieros": [
@@ -8995,6 +9073,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-42",
       "Artículo 42. Situaciones administrativas en la condició"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-51",
+      "Artículo 51. Situaciones administrativas en la condició"
     ]
   ],
   "naufragio": [
@@ -9381,6 +9465,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-unico-consideracion-como-genero-prohibido-de-determ",
       "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-11",
+      "Artículo 11. Comprobación de la actuación susceptible d"
     ]
   ],
   "nacimiento": [
@@ -12107,6 +12197,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de fiscalización e intervención li"
     ]
   ],
   "nacido": [
@@ -13805,6 +13901,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-56",
       "Artículo 56. El Pleno de Consejeros. Competencias y com"
+    ],
+    [
+      "BOE-A-2017-10780",
+      "title1",
+      "art-3",
+      "Artículo 3. El Patronato."
     ]
   ],
   "nauticos": [
@@ -14829,6 +14931,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-3950",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-3950",
+      "title2",
+      "art-11",
+      "Artículo 11. Aplicación de medidas restrictivas de la n"
     ]
   ],
   "navarra": [
@@ -16647,6 +16761,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-28",
+      "Artículo 28. Funcionamiento de la Junta General."
     ]
   ],
   "nace": [
@@ -17157,6 +17277,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Subsidio por desempleo de mayores de 52 año"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-101",
+      "Artículo 101. Retenciones a practicar a las Entidades l"
     ]
   ],
   "nave": [
@@ -17423,6 +17549,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8",
       "Artículo 8. Derecho a recurrir."
+    ],
+    [
+      "BOE-A-2017-12207",
+      "title8",
+      "art-14",
+      "Artículo 14. Equiparación a efectos de las contingencia"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-6-10",
+      "Artículo 6. Medidas de prevención y control de daños."
     ]
   ],
   "nacidos": [
@@ -17749,6 +17893,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2018-985",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nacionalizado": [
@@ -18687,6 +18837,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-19",
       "Artículo 19. Funciones y régimen jurídico de la Comisió"
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-13",
+      "Artículo 13. Red de Colecciones del Programa Nacional."
     ]
   ],
   "nacen": [
@@ -20849,6 +21005,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ]
+  ],
+  "navetas": [
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
     ]
   ]
 };

@@ -8093,6 +8093,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-14",
+      "Artículo 14. Instalación de recipientes dentro de edifi"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-8-9",
+      "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-9-10",
+      "Artículo 9. Dispositivos de descompresión de emergencia"
     ]
   ],
   "obstante": [
@@ -12531,6 +12555,42 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2018-985",
+      "title1",
+      "art-4",
+      "Artículo 4. Marcado."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligatoriedad de Colegiación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-26",
+      "Artículo 26. Protección con espuma para productos de la"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-10",
+      "Artículo 10. Solicitudes."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-12",
+      "Artículo 12. Reuniones de la Comisión."
     ]
   ],
   "obtenidos": [
@@ -16741,6 +16801,42 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-33",
       "Artículo 33. Incumplimientos, reintegros y sanciones."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title6",
+      "art-19",
+      "Artículo 19. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-23",
+      "Artículo 23. Suspensión temporal y retirada de la habil"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title3",
+      "art-30",
+      "Artículo 30. Obtención de información, documentación y "
+    ],
+    [
+      "BOE-A-2017-2625",
+      "title1",
+      "art-2",
+      "Artículo 2. Atención sanitaria en escenarios operativos"
     ]
   ],
   "obstaculizacion": [
@@ -17231,6 +17327,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-23",
+      "Artículo 23. Límites exteriores de las instalaciones: v"
     ]
   ],
   "obligacion": [
@@ -22699,6 +22801,42 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-3-2013-de-4-de-junio",
       "Artículo tercero. Modificación de la Ley 3/2013, de 4 d"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-21-4",
+      "Artículo 21. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-24-5",
+      "Artículo 24. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-3125",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2017-3125",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantía del incentivo."
+    ],
+    [
+      "BOE-A-2017-3125",
+      "title1",
+      "art-5",
+      "Artículo 5. Periodo de observación."
+    ],
+    [
+      "BOE-A-2017-3125",
+      "title1",
+      "art-8",
+      "Artículo 8. Determinación de la mutua responsable del a"
     ]
   ],
   "obtenida": [
@@ -26747,6 +26885,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-3",
       "Artículo 3. Composición y funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2017-3125",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
     ]
   ],
   "obran": [
@@ -29355,6 +29505,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title6",
+      "art-50",
+      "Artículo 50. La Junta General de la Demarcación territo"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
     ]
   ],
   "observados": [
@@ -29657,6 +29819,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-16",
       "Artículo 16. Sistema Español de Cosmetovigilancia."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-11",
+      "Artículo 11. Seguimiento de los defectos."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-12",
+      "Artículo 12. Reparos."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-27",
+      "Artículo 27. Intervención de las cuentas justificativas"
     ]
   ],
   "obrantes": [
@@ -33051,6 +33231,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de concesión de las ayudas p"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de la resolución."
     ]
   ],
   "objetividad": [
@@ -38893,6 +39079,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-19",
       "Artículo 19. Obligación de notificar."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación a presentar."
     ]
   ],
   "objetiva": [
@@ -40939,6 +41131,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-31",
       "Artículo 31. Notificaciones voluntarias."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-23",
+      "Artículo 23. La Junta General."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "observado": [
@@ -43325,6 +43529,36 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-55",
       "Artículo 55. La Asamblea General. Funcionamiento."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-19",
+      "Artículo 19. Secretario."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title3",
+      "art-7",
+      "Artículo 7. Informe sobre riesgos de accidentes graves."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title6",
+      "art-18",
+      "Artículo 18. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones en caso de conflicto de intere"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-12",
+      "Artículo 12. Reparos."
     ]
   ],
   "observaciones": [
@@ -44439,6 +44673,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición."
     ]
   ],
   "obtenerla": [
@@ -45399,6 +45639,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-18",
       "Artículo 18. Plazo de presentación y recepción de solic"
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-6",
+      "Artículo 6. Valores límite de emisión de las instalacio"
     ]
   ],
   "observara": [
@@ -46205,6 +46451,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-8",
       "Artículo 8. Evaluación ex post."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-28",
+      "Artículo 28. De la omisión de la función interventora."
     ]
   ],
   "observan": [
@@ -46243,6 +46495,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-22",
       "Artículo 22. Entrega de piezas de caza por los cazadore"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
     ]
   ],
   "obli": [
@@ -46673,6 +46937,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Medida considerada equivalente a la partici"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones susceptibles de ayuda y caracte"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
     ]
   ],
   "observen": [
@@ -46981,6 +47257,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-12",
       "Artículo 12. Consejerías de Justicia."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2017-3125",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
     ]
   ],
   "obre": [
@@ -48061,6 +48349,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-8",
       "Artículo 8. Autorización de métodos de clasificación au"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-10",
+      "Artículo 10. Informe de inspección."
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-23",
+      "Artículo 23. Suspensión temporal y retirada de la habil"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-12",
+      "Artículo 12. Reparos."
     ]
   ],
   "objetivamente": [
@@ -48997,6 +49303,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-23",
+      "Artículo 23. Límites exteriores de las instalaciones: v"
     ]
   ],
   "obrase": [
@@ -49159,6 +49471,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-27",
       "Artículo 27. Incentivos fiscales para inversiones en em"
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "obligara": [
@@ -49437,6 +49755,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-16",
       "Artículo 16. Control en edificios prioritarios."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title3",
+      "art-14",
+      "Artículo 14. La función arbitral del Consejo Superior d"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-10",
+      "Artículo 10. Informe de inspección."
     ]
   ],
   "obstaculizada": [
@@ -50611,6 +50941,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2018-556",
+      "title10",
+      "art-71",
+      "Artículo 71. Faltas graves."
     ]
   ],
   "obstaculicen": [
@@ -50727,6 +51063,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-12",
       "Artículo 12. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
     ]
   ],
   "obtuvo": [
@@ -51199,6 +51541,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-11",
       "Artículo 11. Revalorización de las pensiones del sistem"
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración."
     ]
   ],
   "obedecieren": [
@@ -51823,6 +52171,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas adicionales y acciones reforzadas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-51",
+      "Artículo 51. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title31",
+      "art-27-4",
+      "Artículo 27. Revisiones periódicas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title42",
+      "art-29-4",
+      "Artículo 29. Revisiones periódicas."
     ]
   ],
   "obstaculizado": [
@@ -52639,6 +53005,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "obligaran": [
@@ -53099,6 +53471,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "obrante": [
@@ -53787,6 +54171,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-10",
       "Artículo 10. Medidas a adoptar cuando se detecten irreg"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-10",
+      "Artículo 10. Informe de inspección."
     ]
   ],
   "obtendria": [
@@ -53975,6 +54365,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title3",
+      "art-5",
+      "Artículo 5. Acreditación del cumplimiento de los requis"
     ]
   ],
   "obedeciere": [
@@ -54333,6 +54735,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-15-2007-de-3-de-juli",
       "Artículo primero. Modificación de la Ley 15/2007, de 3 "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
     ]
   ],
   "observadora": [
@@ -54897,6 +55305,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-94",
       "Artículo 94. Fijación de precios."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de seguridad y medio ambiente pa"
     ]
   ],
   "observacionales": [
@@ -55095,6 +55509,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-16",
       "Artículo 16. Incumplimientos y efectos."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Modificación de la resolución de conces"
     ]
   ],
   "observandose": [
@@ -55735,6 +56155,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-15",
       "Artículo 15. Medidas correctoras."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-12",
+      "Artículo 12. Formulación de solicitudes y documentación"
     ]
   ],
   "obsequie": [
@@ -56261,6 +56687,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-15",
       "Artículo 15. Disciplina."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Modificación de la resolución de conces"
     ]
   ],
   "obstruyan": [
@@ -56535,6 +56967,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-8",
       "Artículo 8. Equipo investigador."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-28",
+      "Artículo 28. Informe de las autoridades competentes sob"
     ]
   ],
   "obstaculizasen": [
@@ -56757,6 +57195,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "obstaculizadas": [
@@ -57117,6 +57561,68 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ]
+  ],
+  "obstruidas": [
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-15-9",
+      "Artículo 15. Plan de mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-34",
+      "Artículo 34. Edificios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-8-3",
+      "Artículo 8. Construcción de recipientes, equipos y tube"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-11-9",
+      "Artículo 11. Protección activa contra incendios."
+    ]
+  ],
+  "obstruidos": [
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-51",
+      "Artículo 51. Revisiones periódicas."
+    ]
+  ],
+  "obstruirse": [
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-21-2",
+      "Artículo 21. Sistema de bombeo de óxido de etileno líqu"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-8-10",
+      "Artículo 8. Ventilación y circulación de gases."
+    ]
+  ],
+  "obstruira": [
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-8-9",
+      "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-20-8",
+      "Artículo 20. Generalidades."
     ]
   ]
 };

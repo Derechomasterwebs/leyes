@@ -3219,6 +3219,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title13",
       "art-34",
       "Artículo 34. Objeto."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-1-2",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-12-2",
+      "Artículo 12. Almacenamiento conjunto."
     ]
   ],
   "agente": [
@@ -10799,6 +10811,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Presentación de solicitudes y documentación"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-34",
+      "Artículo 34. Régimen de premios y distinciones."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-15",
+      "Artículo 15. El Centro Nacional de Recursos Fitogenétic"
     ]
   ],
   "agrario": [
@@ -14989,6 +15013,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-11",
       "Artículo 11. Intervención."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-16",
+      "Artículo 16. El Presidente. Designación. Duración del m"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-5",
+      "Artículo 5. Entidades beneficiarias"
     ]
   ],
   "agoten": [
@@ -15189,6 +15225,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-42",
       "Artículo 42. Vigencia del programa y plazos para la pre"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-54",
+      "Artículo 54. Recursos."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-7",
+      "Artículo 7. Vigencia del programa y plazos para la pres"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title5",
+      "art-39",
+      "Artículo 39. Recursos."
     ]
   ],
   "agrupaciones": [
@@ -16279,6 +16333,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title11",
+      "art-76",
+      "Artículo 76. Recursos contra los actos colegiales."
     ]
   ],
   "agrupacion": [
@@ -17729,6 +17789,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-41",
       "Artículo 41. Régimen de concesión, financiación y cuant"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-51",
+      "Artículo 51. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de concesión y Financiación."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2017-3125",
+      "title1",
+      "art-6",
+      "Artículo 6. Presentación y tramitación de las solicitud"
     ]
   ],
   "agota": [
@@ -18543,6 +18627,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-9",
       "Artículo 9. Agrupaciones de Secretaría."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos de información y presentación d"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "agregada": [
@@ -19409,6 +19505,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-69",
       "Artículo 69. Memoria anual."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title13",
+      "art-84",
+      "Artículo 84. Memoria Anual."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title3",
+      "art-28",
+      "Artículo 28. Memoria anual."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-45",
+      "Artículo 45. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "agrupando": [
@@ -19465,6 +19591,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-31",
       "Artículo 31. Realización de la inspección de exportació"
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-11",
+      "Artículo 11. Justificación."
     ]
   ],
   "agregado": [
@@ -19925,6 +20057,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan interno de emergencia."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title5",
+      "art-15",
+      "Artículo 15. Respuesta ante emergencias."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title6",
+      "art-18",
+      "Artículo 18. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title6",
+      "art-19",
+      "Artículo 19. Infracciones graves."
     ]
   ],
   "agrupados": [
@@ -20509,6 +20665,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Tesorería."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-9-11",
+      "Artículo 9. Organización y seguridad del almacenamiento"
     ]
   ],
   "agiles": [
@@ -20937,6 +21099,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "agenda": [
@@ -22609,6 +22783,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-9",
       "Artículo 9. Cálculo de la renta familiar."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title4",
+      "art-9",
+      "Artículo 9. Cálculo de la renta familiar."
     ]
   ],
   "agropecuarios": [
@@ -23751,6 +23937,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-2-7",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title25",
+      "art-7-5",
+      "Artículo 7. Distancias."
     ]
   ],
   "agrupan": [
@@ -23867,6 +24065,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-19",
       "Artículo 19. La Fuerza."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-5",
+      "Artículo 5. La Dirección General de Políticas de Apoyo "
     ]
   ],
   "agricultores": [
@@ -25291,6 +25501,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-17",
       "Artículo 17. Presentación y formalización de solicitude"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-11",
+      "Artículo 11. Plazos de presentación y vigencia de la co"
     ]
   ],
   "agresion": [
@@ -25503,6 +25719,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Delitos de terrorismo y delitos graves."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
     ]
   ],
   "agrupado": [
@@ -25565,6 +25787,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "agotados": [
@@ -25621,6 +25849,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-66",
       "Artículo 66. Impugnación de los actos y resoluciones de"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-37",
+      "Artículo 37. Recursos corporativos."
     ]
   ],
   "agregarla": [
@@ -26293,6 +26527,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title11",
       "art-101",
       "Artículo 101. Competencias del Pleno."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-11",
+      "Artículo 11. Composición y funciones de los órganos de "
     ]
   ],
   "agregaciones": [
@@ -26597,6 +26837,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicio de traslado de cuentas de pago."
     ]
   ],
   "agotamiento": [
@@ -27229,6 +27475,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-9",
+      "Artículo 9. Cuantía de la subvención."
     ]
   ],
   "agrarios": [
@@ -28919,6 +29171,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-6",
       "Artículo 6. Actuaciones en relación con la financiación"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-37",
+      "Artículo 37. Recursos corporativos."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-2",
+      "Artículo 2. Características y compatibilidad de las sub"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-9",
+      "Artículo 9. Cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-11",
+      "Artículo 11. Plazos de presentación y vigencia de la co"
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-16",
+      "Artículo 16. Publicidad sobre la distribución europea d"
     ]
   ],
   "agricultora": [
@@ -29761,6 +30049,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-11",
       "Artículo 11. Destinatarios últimos de las ayudas."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito territorial."
     ]
   ],
   "agraviada": [
@@ -30557,6 +30851,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Residuos valorizables: valor agronómico y "
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title3",
+      "art-7",
+      "Artículo 7. Acciones del Programa Nacional."
     ]
   ],
   "agronomicas": [
@@ -31235,6 +31535,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-20",
       "Artículo 20. Puntos de Entrada de Viajeros."
+    ],
+    [
+      "BOE-A-2017-7813",
+      "title1",
+      "art-8",
+      "Artículo 8. Certificaciones."
     ]
   ],
   "agotasen": [
@@ -31483,6 +31789,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-11",
       "Artículo 11. Reducción del precio de los títulos multiv"
+    ],
+    [
+      "BOE-A-2018-750",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2018-750",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "agresoras": [
@@ -31901,6 +32219,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-39",
       "Artículo 39. Características, compatibilidad y concurre"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-2",
+      "Artículo 2. Características, compatibilidad y concurren"
     ]
   ],
   "agotase": [
@@ -32367,6 +32691,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Residuos valorizables: valor agronómico y "
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aguantarse": [
@@ -32443,6 +32773,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-80",
       "Artículo 80. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-13",
+      "Artículo 13. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-12-7",
+      "Artículo 12. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-72",
+      "Artículo 72. Canon por utilización de las instalaciones"
     ]
   ],
   "agrupandolas": [
@@ -32505,6 +32853,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-119",
       "Artículo 119. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "aglutina": [
@@ -32675,6 +33029,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-3-4",
       "Artículo 3. Clasificación de recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-8",
+      "Artículo 3. Clasificación de productos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-25-7",
+      "Artículo 25. Productos tóxicos."
     ]
   ],
   "agroclimatologicas": [
@@ -32877,6 +33255,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-9",
       "Artículo 9. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "aguera": [
@@ -33885,6 +34269,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title6",
+      "art-18",
+      "Artículo 18. Infracciones muy graves."
     ]
   ],
   "agredieren": [
@@ -34041,6 +34431,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-22",
       "Artículo 22. Facultades de actuación de los inspectores"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza de los Colegios."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines esenciales."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-10",
+      "Artículo 10. De representación y defensa de la profesió"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligatoriedad de Colegiación."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-17",
+      "Artículo 17. Adquisición de la condición de colegiado y"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-38",
+      "Artículo 38. Procedimiento de disolución y régimen de l"
     ]
   ],
   "agronomos": [
@@ -34049,6 +34475,174 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición del Órgano de coordinación del "
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos-generales-de-los-",
+      "Artículo único. Aprobación de los Estatutos Generales d"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-1",
+      "Artículo 1. Definición y objeto."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza de los Colegios."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines esenciales."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito territorial y organización de los Co"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo General."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-6",
+      "Artículo 6. Sistema normativo."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-7",
+      "Artículo 7. Relación con la Administración."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones del Colegio."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-11",
+      "Artículo 11. De servicio."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligatoriedad de Colegiación."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-15",
+      "Artículo 15. Ejercicio profesional bajo forma societari"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-16",
+      "Artículo 16. Sociedades profesionales."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-17",
+      "Artículo 17. Adquisición de la condición de colegiado y"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-19",
+      "Artículo 19. Registro central de colegiados."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-20",
+      "Artículo 20. Principios generales."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-21",
+      "Artículo 21. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-22",
+      "Artículo 22. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-23",
+      "Artículo 23. Régimen general."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-27",
+      "Artículo 27. Competencia."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-31",
+      "Artículo 31. Eficacia y ejecución de las sanciones. Com"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-34",
+      "Artículo 34. Régimen de premios y distinciones."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-38",
+      "Artículo 38. Procedimiento de disolución y régimen de l"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-39",
+      "Artículo 39. Órganos del Consejo General."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-41",
+      "Artículo 41. Junta General de Representantes."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-45",
+      "Artículo 45. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-46",
+      "Artículo 46. Sistema normativo."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-49",
+      "Artículo 49. Régimen disciplinario."
     ]
   ],
   "agricultural": [
@@ -34117,6 +34711,66 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos y temáticas de las actividades fo"
+    ]
+  ],
+  "agarrotamiento": [
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title30",
+      "art-17-5",
+      "Artículo 17. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title33",
+      "art-20-6",
+      "Artículo 20. Cargaderos."
+    ]
+  ],
+  "agarrotadas": [
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
+    ]
+  ],
+  "agrietamientos": [
+    [
+      "BOE-A-2017-8755",
+      "title27",
+      "art-12-5",
+      "Artículo 12. Inspecciones y pruebas."
+    ]
+  ],
+  "aga344": [
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "aga768": [
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "agroecologicas": [
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

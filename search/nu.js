@@ -8021,6 +8021,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nulas": [
@@ -9177,6 +9183,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-49",
       "Artículo 49. Nulidad y anulabilidad de los actos de las"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title11",
+      "art-77",
+      "Artículo 77. Nulidad de los actos colegiales."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-32",
+      "Artículo 32. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-34",
+      "Artículo 34. Competencia del Ministerio de Hacienda y F"
     ]
   ],
   "numerosa": [
@@ -9560,6 +9584,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
     ],
     [
       "BOE-A-2018-10941",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2017-8618",
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
@@ -11849,6 +11879,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title4",
+      "art-10",
+      "Artículo 10. Deducciones de la renta familiar."
     ]
   ],
   "nucleo": [
@@ -12529,6 +12571,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-7",
       "Artículo 7. Justificación de las operaciones de limpiez"
+    ],
+    [
+      "BOE-A-2017-10780",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, finalidad y sede."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-72",
+      "Artículo 72. Canon por utilización de las instalaciones"
     ]
   ],
   "numerados": [
@@ -12873,6 +12927,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2018-985",
+      "title1",
+      "art-5",
+      "Artículo 5. Métodos de marcado."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "numismatico": [
@@ -12923,6 +12989,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title10",
       "art-53",
       "Artículo 53. Normas sobre retención, transmisión y obli"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-59",
+      "Artículo 59. Exención en operaciones interiores."
     ]
   ],
   "nueces": [
@@ -13809,6 +13881,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-8",
       "Artículo 8. Comunicación y transmisión de información e"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-26",
+      "Artículo 26. Autoridades competentes para la acreditaci"
     ]
   ],
   "numerador": [
@@ -14797,6 +14893,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "nucleares": [
@@ -16075,6 +16177,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
+      "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
     ]
   ],
   "nutren": [
@@ -17595,6 +17703,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-16",
       "Artículo 16. Obligaciones de seguridad de los operadore"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-16-2",
+      "Artículo 16. Riesgo de polimerización."
     ]
   ],
   "nutritiva": [
@@ -18181,6 +18295,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "articulo-decimo-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo décimo. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "numerarios": [
@@ -18329,6 +18449,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "numere": [
@@ -18963,6 +19089,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-3",
       "Art. 3. Clases de horchata de chufa."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nutritivas": [

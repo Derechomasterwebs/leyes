@@ -3279,6 +3279,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-21",
       "Artículo 21. Plazo máximo para resolver una solicitud y"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-22",
+      "Artículo 22. Órganos Rectores."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-8",
+      "Artículo 8. Evaluaciones extraordinarias para determina"
     ]
   ],
   "jefatura": [

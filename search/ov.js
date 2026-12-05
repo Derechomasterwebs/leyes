@@ -1084,5 +1084,13 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "art-66",
       "Artículo 66."
     ]
+  ],
+  "over": [
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-24",
+      "Artículo 24. Generalidades."
+    ]
   ]
 };

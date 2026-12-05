@@ -5255,6 +5255,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-10",
       "Artículo 10. Análisis del proceso evaluativo y aseguram"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación a presentar."
     ]
   ],
   "ultimaran": [
@@ -5821,6 +5827,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Integración y Coordin"
+    ],
+    [
+      "BOE-A-2017-3950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ultimados": [
@@ -6321,6 +6333,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-7",
       "Artículo 7. Controles oficiales."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-105",
+      "Artículo 105. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-5",
+      "Artículo 5. Ayuda de la Unión para el suministro y la d"
     ]
   ],
   "ultrarrapida": [

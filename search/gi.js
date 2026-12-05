@@ -399,6 +399,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-16",
       "Artículo 16. Medios de pago y cuentas pagadoras."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-23",
+      "Artículo 23. Límites exteriores de las instalaciones: v"
     ]
   ],
   "girar": [
@@ -705,6 +711,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-16",
       "Artículo 16. Principios rectores de las políticas públi"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-4",
+      "Artículo 4. La Dirección General de Servicios para la F"
     ]
   ],
   "gire": [
@@ -1429,6 +1441,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-4",
       "Artículo 4. Exclusiones a la aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ginecologicas": [
@@ -1837,6 +1855,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-83",
       "Artículo 83. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-68",
+      "Artículo 68. Coeficientes correctores de aplicación a l"
     ]
   ],
   "gibraltar": [

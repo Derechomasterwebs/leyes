@@ -9807,6 +9807,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2018-50",
+      "title1",
+      "art-3",
+      "Artículo 3. Director."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General de Salud Pública, Calida"
     ]
   ],
   "planeamiento": [
@@ -14403,6 +14415,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-7",
       "Artículo 7. De la colegiación."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-9",
+      "Artículo 9. Reuniones."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-38",
+      "Artículo 38. Procedimiento de disolución y régimen de l"
     ]
   ],
   "plenamente": [
@@ -17015,6 +17039,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-69",
       "Artículo 69. Resolución de reclamaciones por los provee"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title10",
+      "art-68",
+      "Artículo 68. Expedientes disciplinarios."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-33",
+      "Artículo 33. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-12",
+      "Artículo 12. Formulación de solicitudes y documentación"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-15",
+      "Artículo 15. Discrepancias."
     ]
   ],
   "plurianuales": [
@@ -17857,6 +17905,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-14-bis",
       "Artículo 14 bis. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-13",
+      "Artículo 13. Disposiciones financieras."
+    ],
+    [
+      "BOE-A-2017-3415",
+      "title1",
+      "art-4",
+      "Artículo 4. Informe Anual de Evaluación Normativa."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title3",
+      "art-8",
+      "Artículo 8. Unidades gestoras de los planes de actuació"
     ]
   ],
   "plantillas": [
@@ -18453,6 +18519,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Ayudas sociales por costes laborales para t"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-16",
+      "Artículo 16. Condición de guardia civil en suspenso."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-19",
+      "Artículo 19. Vacantes para el ascenso."
     ]
   ],
   "plantee": [
@@ -18889,6 +18973,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-15",
+      "Artículo 15. Discrepancias."
     ]
   ],
   "planteados": [
@@ -19101,6 +19191,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-20",
       "Artículo 20. Comisión de convivencia."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "plantearse": [
@@ -19457,6 +19553,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-62",
       "Artículo 62. La moción de censura."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de seguridad y medio ambiente pa"
     ]
   ],
   "planteamiento": [
@@ -19945,6 +20047,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-14",
+      "Artículo 14. Reparos y observaciones complementarias en"
     ]
   ],
   "planteada": [
@@ -21943,6 +22051,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-52",
       "Artículo 52. Otras reclamaciones."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones en caso de conflicto de intere"
     ]
   ],
   "pluriprovinciales": [
@@ -22175,6 +22289,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title11",
       "art-172",
       "Artículo 172. Abstención y recusación."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-15",
+      "Artículo 15. Discrepancias."
     ]
   ],
   "plenitud": [
@@ -22453,6 +22573,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-38",
+      "Artículo 38. Del Vicedecano."
     ]
   ],
   "plenaria": [
@@ -22905,6 +23031,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-13",
       "Artículo 13. De las Juntas Centrales de Educación Físic"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-15",
+      "Artículo 15. Discrepancias."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title3",
+      "art-36",
+      "Artículo 36. Destinatarios de los informes."
     ]
   ],
   "plenas": [
@@ -25973,6 +26111,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-8",
       "Artículo 8. El Director del Organismo Estatal."
+    ],
+    [
+      "BOE-A-2017-9990",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-15",
+      "Artículo 15. Discrepancias."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones de la Comisión."
     ]
   ],
   "plurales": [
@@ -26361,6 +26523,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Función pública de secretaría."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title3",
+      "art-17",
+      "Artículo 17. Laudo arbitral."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-18",
+      "Artículo 18. Inadmisión a trámite de una reclamación."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-12",
+      "Artículo 12. Formulación de solicitudes y documentación"
     ]
   ],
   "planos": [
@@ -27379,6 +27559,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-59",
+      "Artículo 59. Exención en operaciones interiores."
     ]
   ],
   "platino": [
@@ -27453,6 +27639,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-101",
       "Artículo 101. Tipos impositivos en el Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-59",
+      "Artículo 59. Exención en operaciones interiores."
     ]
   ],
   "plomo": [
@@ -31729,6 +31921,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación de un Fondo de apoyo a la solvenci"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-42",
+      "Artículo 42. Reconocimiento de complementos por mínimos"
     ]
   ],
   "planchas": [
@@ -32707,6 +32905,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-30",
       "Artículo 30. Atribuciones del Decano o Decana."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones."
     ]
   ],
   "placa": [
@@ -33273,6 +33477,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-4",
       "Artículo 4. Derechos inherentes a las distinciones de f"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-7-8",
+      "Artículo 7. Diseño y construcción de recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-48",
+      "Artículo 48. Vaporizadores."
     ]
   ],
   "pleito": [
@@ -34669,6 +34897,48 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitud de las ayudas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del proyecto de la instalación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-11",
+      "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-10",
+      "Artículo 10. Solicitudes."
     ]
   ],
   "planificara": [
@@ -35823,6 +36093,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-11",
       "Artículo 11. Actuaciones de restauración forestal y med"
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos del Programa Nacional."
     ]
   ],
   "plasmara": [
@@ -36109,6 +36385,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title5",
+      "art-13",
+      "Artículo 13. Plan externo de emergencia."
     ]
   ],
   "pluviales": [
@@ -36309,6 +36591,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-16",
       "Artículo 16. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-23",
+      "Artículo 23. Límites exteriores de las instalaciones: v"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title31",
+      "art-30-3",
+      "Artículo 30. Cubetos y sistemas de drenaje."
     ]
   ],
   "planificaciones": [
@@ -36561,6 +36855,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Actualización de las bases mínimas y otros "
+    ],
+    [
+      "BOE-A-2017-12207",
+      "title1",
+      "art-2",
+      "Artículo 2. Cotización en supuestos de pluriactividad d"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "platano": [
@@ -36581,6 +36887,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos."
     ]
   ],
   "pluriempleo": [
@@ -37033,6 +37351,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Zonas de navegación y categorías de diseño."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-72",
+      "Artículo 72. Canon por utilización de las instalaciones"
     ]
   ],
   "plastica": [
@@ -37477,6 +37801,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-4-7",
       "Artículo 4. Etiquetado y Colores de identificación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
     ]
   ],
   "pluridisciplinar": [
@@ -37813,6 +38143,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5-ter",
       "Artículo 5 ter. Métodos de producción tradicionales."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-3",
+      "Artículo 3. Estrategia."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-17",
+      "Artículo 17. Deber de colaboración y comunicación."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-18",
+      "Artículo 18. Delimitación de la ayuda."
     ]
   ],
   "plurilateral": [
@@ -38745,6 +39099,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Presentación de solicitudes y documentación"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, régimen jurídico y ámbito de aplica"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-7",
+      "Artículo 7. Inversiones y gastos elegibles."
     ]
   ],
   "planteare": [
@@ -39289,6 +39661,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-9",
       "Artículo 9. Obras audiovisuales europeas objeto de la o"
+    ],
+    [
+      "BOE-A-2017-3950",
+      "title2",
+      "art-4",
+      "Artículo 4. Determinación y aplicación de la ordenación"
     ]
   ],
   "pluma": [
@@ -39731,6 +40109,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-22",
       "Artículo 22. Cámara hiperbárica."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de fiscalización e intervención li"
     ]
   ],
   "plasticidad": [

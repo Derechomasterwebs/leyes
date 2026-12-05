@@ -1377,6 +1377,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-17",
       "Artículo 17. Cargos directivos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-25",
+      "Artículo 25. Programas específicos de interés para la s"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-8",
+      "Artículo 8. Evaluaciones extraordinarias para determina"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
+      "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
     ]
   ],
   "oceanografia": [
@@ -1529,6 +1553,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-47",
+      "Artículo 47. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "ocasionados": [
@@ -3039,6 +3069,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "octubre": [
@@ -4387,6 +4423,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-62",
       "Artículo 62. Indemnización adicional."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-6",
+      "Artículo 6. Gastos subvencionables."
     ]
   ],
   "ocasion": [
@@ -6229,6 +6271,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre infraestructuras, equipam"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-69",
+      "Artículo 69. Tasa por la utilización o aprovechamiento "
     ]
   ],
   "ocasione": [
@@ -6879,6 +6927,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 20/2007, de 11 de ju"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento arbitral."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "ocupabilidad": [
@@ -8025,6 +8085,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "ocupadas": [
@@ -8555,6 +8621,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-12",
       "Artículo 12. Consejerías de Justicia."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "octies": [
@@ -9513,6 +9585,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-49",
       "Artículo 49. Nombramientos provisionales."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-6-6",
+      "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-10",
+      "Artículo 10. Solicitudes."
     ]
   ],
   "ocasional": [
@@ -10795,6 +10885,48 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-7",
       "Artículo 7. Evisceración parcial de canales en los mata"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-41",
+      "Artículo 41. Del Tesorero."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-31",
+      "Artículo 31. Excedencia voluntaria por interés particul"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-32",
+      "Artículo 32. Excedencia voluntaria por agrupación famil"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-35",
+      "Artículo 35. Excedencia por acceso directo como alumno "
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-45",
+      "Artículo 45. Declaración del pase a la situación de res"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-26",
+      "Artículo 26. Evaluaciones para el ascenso por el sistem"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-27",
+      "Artículo 27. Evaluaciones para el ascenso por el sistem"
     ]
   ],
   "ocupe": [
@@ -13209,6 +13341,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-6",
       "Artículo 6. Retribuciones de los funcionarios del Estad"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "ocurra": [
@@ -13379,6 +13517,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Sustitución de profesionales de la Procura "
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title4",
+      "art-10",
+      "Artículo 10. Funciones de la Autoridad Competente para "
     ]
   ],
   "octavo": [
@@ -14125,6 +14269,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. Dotación al Plan de Seguros Agrarios Combin"
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title4",
+      "art-8",
+      "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-61",
+      "Artículo 61. Tipos impositivos. Equipos médicos, aparat"
     ]
   ],
   "ocupen": [
@@ -16605,6 +16767,48 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-32",
+      "Artículo 32. Ignifugado."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title30",
+      "art-17-5",
+      "Artículo 17. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title33",
+      "art-20-6",
+      "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-10",
+      "Artículo 10. Solicitudes."
     ]
   ],
   "ocurridas": [
@@ -16753,6 +16957,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-26",
       "Artículo 26. Inscripción de fincas rústicas."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-21",
+      "Artículo 21. Fecha de antigüedad en el empleo."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "ocasionaron": [
@@ -16779,6 +16995,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Registros del Banco de España."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title3",
+      "art-38",
+      "Artículo 38. Información anual de actividad."
     ]
   ],
   "ocupa": [
@@ -17093,6 +17315,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Declaración del Corredor de migración de ce"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-11",
+      "Artículo 3. Definiciones usadas en esta Instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-2-7",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
+      "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
     ]
   ],
   "ocupando": [
@@ -18469,6 +18709,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "octava": [
@@ -19365,6 +19611,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-25",
       "Artículo 25. Actuaciones en Comunidades Autónomas con t"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
+      "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
     ]
   ],
   "ochocientos": [
@@ -20085,6 +20337,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-8",
       "Artículo 8. Contribuyentes."
+    ],
+    [
+      "BOE-A-2018-50",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones susceptibles de ayuda y caracte"
     ]
   ],
   "ocurrencia": [
@@ -20273,6 +20537,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-16",
       "Artículo 16. Sistema Español de Cosmetovigilancia."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title6",
+      "art-18",
+      "Artículo 18. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title6",
+      "art-19",
+      "Artículo 19. Infracciones graves."
     ]
   ],
   "ocultas": [
@@ -20427,6 +20703,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-61",
       "Artículo 61. Efectos de la venta en subasta."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-11-2",
+      "Artículo 11. Sistemas de tuberías."
     ]
   ],
   "ocasionalmente": [
@@ -21035,6 +21317,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-24",
       "Artículo 24. Presidencia de los actos corporativos públ"
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-30",
+      "Artículo 30. Renuncia a la evaluación."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-31",
+      "Artículo 31. Exclusión de la evaluación."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-36",
+      "Artículo 36. Renuncias a la evaluación para los cursos "
     ]
   ],
   "ocasionan": [
@@ -21445,6 +21757,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Los Servicios Públicos de Empleo como miemb"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-39",
+      "Artículo 39. Efectos del pase a la situación de suspens"
     ]
   ],
   "ocuparen": [
@@ -21935,6 +22253,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Zonas de navegación y categorías de diseño."
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ocasionadas": [
@@ -22541,6 +22865,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-17",
+      "Artículo 17. Criterios de graduación de los posibles in"
     ]
   ],
   "ocultado": [
@@ -22677,6 +23007,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title11",
       "art-241",
       "Artículo 241."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "ocurridos": [
@@ -23105,6 +23441,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-16",
       "Artículo 16. Sistema Español de Cosmetovigilancia."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del texto refundido de l"
     ]
   ],
   "ocean": [
@@ -23641,6 +23983,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-9",
       "Artículo 9. Pensiones familiares."
+    ],
+    [
+      "BOE-A-2017-12207",
+      "title8",
+      "art-14",
+      "Artículo 14. Equiparación a efectos de las contingencia"
     ]
   ],
   "octanaje": [
@@ -23885,6 +24233,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title6",
+      "art-18",
+      "Artículo 18. Infracciones muy graves."
     ]
   ],
   "ocasionara": [
@@ -24105,6 +24459,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "ocurriese": [
@@ -24361,6 +24721,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title34",
       "art-557",
       "Artículo 557."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "ocurriera": [
@@ -24411,6 +24777,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-42",
       "Artículo 42. Vigencia del programa y plazos para la pre"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-2",
+      "Artículo 2. Características, compatibilidad y concurren"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-7",
+      "Artículo 7. Vigencia del programa y plazos para la pres"
     ]
   ],
   "oceania": [
@@ -24505,6 +24883,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title32",
       "art-727",
       "Artículo 727."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "oceano": [
@@ -26073,6 +26457,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-40",
       "Artículo 40. De las faltas."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "ocupables": [
@@ -26081,6 +26471,28 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ]
+  ],
+  "oculares": [
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-7",
+      "Artículo 3. Clasificación de productos."
+    ]
+  ],
+  "ocpp": [
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
     ]
   ]
 };

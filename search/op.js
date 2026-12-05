@@ -3737,6 +3737,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-9",
       "Artículo 9. Límites y optimización de dosis."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-7-4",
+      "Artículo 7. Diseño, construcción y número de recipiente"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "operen": [
@@ -9751,6 +9763,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-48",
       "Artículo 48. Las sanciones y su clasificación."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-71",
+      "Artículo 71. Canon por utilización de las líneas ferrov"
     ]
   ],
   "operador": [
@@ -10877,6 +10895,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-7",
       "Artículo 7. Acuerdos de colaboración con otros deposita"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-31",
+      "Artículo 31. Equipos auxiliares."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-16-6",
+      "Artículo 16. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-72",
+      "Artículo 72. Canon por utilización de las instalaciones"
     ]
   ],
   "operadores": [
@@ -16631,6 +16673,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-3",
       "Artículo 3. Aeronaves obligadas a matricularse en el Re"
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title2",
+      "art-4",
+      "Artículo 4. Obligaciones de los titulares de permisos d"
     ]
   ],
   "operara": [
@@ -16951,6 +16999,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-7",
       "Artículo 7. Publicidad de las subvenciones y ayudas púb"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
     ]
   ],
   "optara": [
@@ -19761,6 +19815,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-21",
       "Artículo 21. Promoción interna a otras subescalas."
+    ],
+    [
+      "BOE-A-2017-12207",
+      "title2",
+      "art-3",
+      "Artículo 3. Extensión de la cuota reducida para los aut"
+    ],
+    [
+      "BOE-A-2017-12207",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficios en la cotización para personas c"
+    ],
+    [
+      "BOE-A-2017-12207",
+      "title3",
+      "art-7",
+      "Artículo 7. Bonificaciones a las trabajadoras autónomas"
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones del extinguido Seguro Obligatori"
     ]
   ],
   "opta": [
@@ -20183,6 +20273,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "opte": [
@@ -21001,6 +21097,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-11",
       "Artículo 11. Inventarios y proyecciones nacionales de e"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "opiniones": [
@@ -21675,6 +21777,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-3",
       "Artículo 3. Función pública de secretaría."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-44",
+      "Artículo 44. Consejo de Decanos."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-19",
+      "Artículo 19. Secretario."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-15",
+      "Artículo 15. Discrepancias."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-20",
+      "Artículo 20. Intervención de la comprobación material d"
     ]
   ],
   "oportunidad": [
@@ -25695,6 +25821,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-22",
       "Artículo 22. Notificación inicial, notificaciones inter"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-7-3",
+      "Artículo 7. Distancia entre instalaciones fijas de supe"
     ]
   ],
   "operar": [
@@ -29905,6 +30043,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-47",
       "Artículo 47. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2017-13065",
+      "title1",
+      "art-3",
+      "Artículo 3. Memoria abreviada."
     ]
   ],
   "optase": [
@@ -30907,6 +31051,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-19",
       "Artículo 19. Anticipos de pago."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-18",
+      "Artículo 18. Bases y coordinación de la planificación g"
     ]
   ],
   "oponga": [
@@ -31413,6 +31569,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-69",
       "Artículo 69. Resolución de reclamaciones por los provee"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-4",
+      "Artículo 2. Aplicación."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "oponen": [
@@ -31760,6 +31928,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
     ],
     [
       "BOE-A-2018-4748",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2017-7982",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -32447,6 +32621,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-20",
       "Artículo 20. Comisión de convivencia."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-57",
+      "Artículo 57. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos del Programa Nacional."
     ]
   ],
   "operatividad": [
@@ -32791,6 +32977,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-71",
       "Artículo 71. Ventanilla única. Funciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title31",
+      "art-30-3",
+      "Artículo 30. Cubetos y sistemas de drenaje."
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de las empresas mantenedoras."
     ]
   ],
   "optimicen": [
@@ -34035,6 +34233,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-61",
       "Artículo 61. Responsabilidades."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "opusieron": [
@@ -34123,6 +34327,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 20/2007, de 11 de ju"
+    ],
+    [
+      "BOE-A-2017-12207",
+      "title2",
+      "art-3",
+      "Artículo 3. Extensión de la cuota reducida para los aut"
+    ],
+    [
+      "BOE-A-2017-12207",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficios en la cotización para personas c"
+    ],
+    [
+      "BOE-A-2017-12207",
+      "title3",
+      "art-7",
+      "Artículo 7. Bonificaciones a las trabajadoras autónomas"
     ]
   ],
   "oponibles": [
@@ -34185,6 +34407,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo sexto. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-41-1999-de-12-de-nov",
+      "Artículo primero. Modificación de la Ley 41/1999, de 12"
     ]
   ],
   "opusiera": [
@@ -34295,6 +34523,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-18",
       "Artículo 18. Admisión de proposiciones."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones en caso de conflicto de intere"
     ]
   ],
   "opuesto": [
@@ -34531,6 +34765,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-37",
       "Artículo 37. De la moción de censura."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-9-3",
+      "Artículo 9. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-16-2",
+      "Artículo 16. Riesgo de polimerización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title41",
+      "art-24-6",
+      "Artículo 24. Cálculo de las distancias de seguridad."
     ]
   ],
   "opuestas": [
@@ -34551,6 +34803,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-29",
       "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-8-4",
+      "Artículo 8. Lugar de implantación y cubetos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title18",
+      "art-14-3",
+      "Artículo 14. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title19",
+      "art-17-3",
+      "Artículo 17. Generalidades."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "opone": [
@@ -35003,6 +35279,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-7",
       "Artículo 7. Ordenación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title27",
+      "art-11-5",
+      "Artículo 11. Diseño."
     ]
   ],
   "opcionales": [
@@ -35083,6 +35365,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-11",
       "Artículo 11. Recursos de la organización de producción."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-72",
+      "Artículo 72. Canon por utilización de las instalaciones"
     ]
   ],
   "opstetri": [
@@ -35200,6 +35488,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
     ],
     [
       "BOE-A-2018-4748",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2017-7982",
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
@@ -35781,6 +36075,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-4-7",
       "Artículo 4. Etiquetado y Colores de identificación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title25",
+      "art-6-5",
+      "Artículo 6. Emplazamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title35",
+      "art-5-9",
+      "Artículo 5. Emplazamientos."
     ]
   ],
   "opi": [
@@ -36013,6 +36331,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-31",
+      "Artículo 31. Equipos auxiliares."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-21-4",
+      "Artículo 21. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-24-5",
+      "Artículo 24. Instalaciones de seguridad."
     ]
   ],
   "opinar": [
@@ -36059,6 +36395,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
     ]
   ],
   "optaron": [
@@ -36881,6 +37223,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-33",
       "Artículo 33. Incumplimientos, reintegros y sanciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-15-9",
+      "Artículo 15. Plan de mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-49",
+      "Artículo 49. Medidas de seguridad."
     ]
   ],
   "operatorias": [
@@ -36959,6 +37313,14 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-53",
       "Artículo 53. La Asamblea. Composición."
+    ]
+  ],
+  "op2": [
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-10",
+      "Artículo 4. Clasificación de los peróxidos orgánicos y "
     ]
   ]
 };

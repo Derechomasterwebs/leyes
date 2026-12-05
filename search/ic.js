@@ -563,6 +563,24 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-8",
       "Artículo 8. Préstamos de mediación del ICO."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-54",
+      "Artículo 54. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-57",
+      "Artículo 57. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "icom": [
@@ -805,6 +823,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title9",
       "art-61",
       "Artículo 61. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-11",
+      "Artículo 11. Justificación."
     ]
   ],
   "ice": [
@@ -1015,6 +1039,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title7",
       "art-99",
       "Artículo 99. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "icei": [

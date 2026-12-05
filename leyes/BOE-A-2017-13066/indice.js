@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2017-13066 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2017-13066"] = {
+  "idBoe": "BOE-A-2017-13066",
+  "titulo": "Real Decreto 932/2017, de 27 de octubre, por el que se articula la organización y gestión compartida de servicios generales y comunes entre el Ministerio de Economía, Industria y Competitividad y la Agencia Estatal de Investigación.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20171027",
+  "fechaPublicacion": "20171114",
+  "fechaVigencia": "20171115",
+  "fechaActualizacionBoe": "20251219T194432Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2017/10/27/932",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Consideraciones generales de la organización y gestión compartida de los servicios comunes y generales.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2017-13066/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Alcance de la organización y gestión compartida de los servicios comunes y generales.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2017-13066/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Servicios comunes en el área de las Tecnologías de la Información y las Comunicaciones (TIC).",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2017-13066/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Servicios comunes en el área de Oficialía Mayor.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2017-13066/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Servicios comunes en el área de Recursos Humanos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2017-13066/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Servicios comunes en el área de Información al Ciudadano.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2017-13066/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

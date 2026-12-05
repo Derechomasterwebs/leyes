@@ -3213,6 +3213,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-14",
       "Artículo 14. Evaluación inicial del emplazamiento."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title7",
+      "art-56",
+      "Artículo 56. Instituciones del Colegio."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
+      "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
     ]
   ],
   "ayuntamiento": [
@@ -4387,6 +4399,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-5",
       "Artículo 5. Cotización en el Sistema Especial para Trab"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los miembros de las Carre"
     ]
   ],
   "ayudarse": [
@@ -4697,6 +4715,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-18",
       "Artículo 18. Prospección y captación de ofertas de empl"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
     ]
   ],
   "ayamonte": [
@@ -4795,6 +4819,14 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-14",
       "Artículo 14."
+    ]
+  ],
+  "ayudado": [
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-41",
+      "Artículo 41. Del Tesorero."
     ]
   ]
 };

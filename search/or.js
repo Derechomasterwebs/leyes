@@ -15015,6 +15015,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento arbitral."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
     ]
   ],
   "organizativos": [
@@ -15800,6 +15812,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
     ],
     [
       "BOE-A-2018-4748",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2017-7982",
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
@@ -22061,6 +22079,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones del Organismo."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
+      "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
     ]
   ],
   "ordenadas": [
@@ -22929,6 +22953,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-16",
       "Artículo 16. Programa de sensibilización general."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de ejercicio."
     ]
   ],
   "organolepticas": [
@@ -23455,6 +23485,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "ordenados": [
@@ -23841,6 +23877,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-60",
       "Artículo 60. El Tesorero del Consejo Superior."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-41",
+      "Artículo 41. Del Tesorero."
     ]
   ],
   "orientadores": [
@@ -27829,6 +27871,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-30",
       "Artículo 30. Jefes de la Inspección Provincial de Traba"
+    ],
+    [
+      "BOE-A-2017-3950",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ordenando": [
@@ -32227,6 +32275,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-36",
       "Artículo 36. Información y diligencias reservadas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
     ]
   ],
   "originado": [
@@ -32727,6 +32781,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-28",
       "Artículo 28. Justificación y reembolso de gastos."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title3",
+      "art-38",
+      "Artículo 38. Información anual de actividad."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title1",
+      "art-5",
+      "Artículo 5. De los deberes del órgano de control."
     ]
   ],
   "organizados": [
@@ -34189,6 +34255,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-21",
       "Artículo 21. La Escuela de la Inspección de Trabajo y S"
+    ],
+    [
+      "BOE-A-2017-13066",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios comunes en el área de las Tecnolo"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "ordinariamente": [
@@ -34765,6 +34843,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-12",
+      "Artículo 12. Prueba de inspección."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "origino": [
@@ -35061,6 +35151,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-14",
       "Artículo 14. Financiación conjunta de las emisiones."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-44",
+      "Artículo 44. Situación de reserva."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-21",
+      "Artículo 21. Fecha de antigüedad en el empleo."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-25",
+      "Artículo 25. Determinación de las zonas de escalafón."
     ]
   ],
   "organiza": [
@@ -35405,6 +35513,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-7",
       "Artículo 7. Creación del Registro de Productores de Pro"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title4",
+      "art-18",
+      "Artículo 18. Organización territorial del Colegio."
+    ],
+    [
+      "BOE-A-2018-50",
+      "title1",
+      "art-4",
+      "Artículo 4. Organización interna de la Oficina."
     ]
   ],
   "organicas": [
@@ -36103,6 +36223,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-9",
       "Artículo 9. Plazos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-5-4",
+      "Artículo 5. Formas de extracción del cloro de los recip"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
     ]
   ],
   "organicamente": [
@@ -36783,6 +36915,42 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-29",
       "Artículo 29. Inspecciones Provinciales de Trabajo y Seg"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title7",
+      "art-58",
+      "Artículo 58. Secretaría General territorial."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Servicios Sociales "
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-3",
+      "Artículo 3. La Delegación del Gobierno para la Violenci"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-5",
+      "Artículo 5. La Dirección General de Políticas de Apoyo "
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-9",
+      "Artículo 9. Secretaría General de Sanidad y Consumo."
     ]
   ],
   "ordenan": [
@@ -36875,6 +37043,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Cursos de especialización para la obtención"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-21",
+      "Artículo 21. De la intervención formal del pago, objeto"
+    ],
+    [
+      "BOE-A-2017-2625",
+      "title1",
+      "art-5",
+      "Artículo 5. Formación del personal militar no facultati"
     ]
   ],
   "organizaran": [
@@ -37429,6 +37609,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title5",
+      "art-14",
+      "Artículo 14. Preparación ante situaciones de emergencia"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "originaria": [
@@ -37959,6 +38157,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title4",
+      "art-13",
+      "Artículo 13. Cese de la actividad, prohibición temporal"
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title4",
+      "art-18",
+      "Artículo 18. Cese de la actividad, prohibición temporal"
     ]
   ],
   "organizativa": [
@@ -39981,6 +40191,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-7",
       "Artículo 7. Evaluación y calificación de pruebas de cer"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-3",
+      "Artículo 25. Instalaciones de seguridad."
     ]
   ],
   "originarios": [
@@ -40217,6 +40433,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-11",
       "Artículo 11. Compensaciones al transporte aéreo y marít"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "oro": [
@@ -40555,6 +40777,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-59",
+      "Artículo 59. Exención en operaciones interiores."
     ]
   ],
   "originen": [
@@ -43723,6 +43951,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Puestos reservados."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title3",
+      "art-29",
+      "Artículo 29. Formas de ejercicio."
     ]
   ],
   "ordenadores": [
@@ -44195,6 +44429,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-17-2001-de-7-de-dici",
       "Artículo primero. Modificación de la Ley 17/2001, de 7 "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-34",
+      "Artículo 34. Edificios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title21",
+      "art-23-3",
+      "Artículo 23. Recipientes móviles."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-2",
+      "Artículo 2. Características y compatibilidad de las sub"
     ]
   ],
   "organizado": [
@@ -44869,6 +45133,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-984-2015-de-3",
       "Artículo tercero. Modificación del Real Decreto 984/201"
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración."
     ]
   ],
   "orfandad": [
@@ -45555,6 +45825,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones de la Ley 35/2006, de 28 de "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-42",
+      "Artículo 42. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de los complementos por mín"
     ]
   ],
   "ordene": [
@@ -46427,6 +46709,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Del Vicepresidente del Consejo."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2017-4258",
+      "title1",
+      "art-13",
+      "Artículo 13. Indemnización equitativa y gastos."
     ]
   ],
   "ordenador": [
@@ -47681,6 +47975,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-12",
       "Artículo 12. Criterios de selección de asistentes a los"
+    ],
+    [
+      "BOE-A-2017-9077",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento para las cancelaciones."
     ]
   ],
   "ornamentacion": [
@@ -48309,6 +48609,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-34",
       "Artículo 34. Méritos específicos."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-50",
+      "Artículo 50. Recursos económicos."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "originan": [
@@ -49437,6 +49749,174 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-6",
       "Artículo 6. Elaboración y aprobación del Programa nacio"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-almacenamiento-d",
+      "Artículo único. Aprobación del Reglamento de Almacenami"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-9",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-1-11",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-11",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-10",
+      "Artículo 3. Definiciones usadas en esta instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-10",
+      "Artículo 4. Clasificación de los peróxidos orgánicos y "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-12-2",
+      "Artículo 12. Almacenamiento conjunto."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-8-9",
+      "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-6-10",
+      "Artículo 6. Medidas de prevención y control de daños."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-7-10",
+      "Artículo 7. Control de temperaturas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-8-10",
+      "Artículo 8. Ventilación y circulación de gases."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-9-10",
+      "Artículo 9. Dispositivos de descompresión de emergencia"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-10-10",
+      "Artículo 10. Construcción y soluciones constructivas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-12-9",
+      "Artículo 12. Balsa de recogida."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-14-8",
+      "Artículo 14. Señalización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title39",
+      "art-15-8",
+      "Artículo 15. Tipos de almacenamientos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-20-7",
+      "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-21-6",
+      "Artículo 21. Recipientes de dosificación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title42",
+      "art-28-5",
+      "Artículo 28. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-18",
+      "Artículo 18. Situación de servicio activo."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-19",
+      "Artículo 19. Puestos orgánicos relacionados con el dese"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-20",
+      "Artículo 20. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-23",
+      "Artículo 23. Prestación de servicios en Presidencia del"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-8",
+      "Artículo 8. Evaluaciones extraordinarias para determina"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-9",
+      "Artículo 9. Evaluaciones extraordinarias para determina"
     ]
   ],
   "organizadores": [
@@ -50191,6 +50671,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-9",
       "Artículo 9. Contenido del Inventario."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
     ]
   ],
   "originarian": [
@@ -50211,6 +50697,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-19",
+      "Artículo 19. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
     ]
   ],
   "originada": [
@@ -50929,6 +51433,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-38",
+      "Artículo 38. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-40",
+      "Artículo 40. Pensiones no revalorizables."
     ]
   ],
   "orfebreria": [
@@ -53283,6 +53811,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-53",
       "Artículo 53. La Asamblea. Composición."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los miembros de las Carre"
     ]
   ],
   "orense": [
@@ -54375,6 +54909,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-8",
       "Artículo 8. Retribuciones del personal de las Fuerzas A"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-34",
+      "Artículo 34. Edificios."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "ordenen": [
@@ -55433,6 +55985,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-45",
       "Artículo 45. La Junta Ejecutiva."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "orientativo": [
@@ -55714,6 +56272,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
     ],
     [
       "BOE-A-2018-4748",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2017-7982",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -56979,6 +57543,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-7",
       "Artículo 7. Enumeración."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-35",
+      "Artículo 35. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-11",
+      "Artículo 11. De servicio."
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-12",
+      "Artículo 12. Ordenación, instrucción y resolución."
     ]
   ],
   "origenes": [
@@ -57859,6 +58447,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-11",
       "Artículo 11. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Cartera Básica de Ser"
     ]
   ],
   "originarse": [
@@ -58031,6 +58625,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
     ]
   ],
   "orilla": [
@@ -59209,6 +59809,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "ordenarlo": [
@@ -59529,6 +60135,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-11",
+      "Artículo 11. De servicio."
     ]
   ],
   "orgulloso": [
@@ -60315,6 +60927,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ]
+  ],
+  "ordinalmente": [
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-29",
+      "Artículo 29. La Junta de Gobierno."
+    ]
+  ],
+  "organosconsultivos": [
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-10",
+      "Artículo 10. De representación y defensa de la profesió"
+    ]
+  ],
+  "organoinstructor": [
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-33",
+      "Artículo 33. Procedimiento disciplinario."
     ]
   ]
 };

@@ -13,6 +13,18 @@ window.BOE_SEARCH_SHARDS["kp"] = {
       "title4",
       "art-20",
       "Artículo 20. Medios de achique."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-7-10",
+      "Artículo 7. Control de temperaturas."
     ]
   ],
   "kpv": [

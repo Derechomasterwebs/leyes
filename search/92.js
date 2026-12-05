@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title1",
       "art-1",
       "Artículo 1. Aprobación de una Línea para la cobertura p"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title1",
+      "art-10",
+      "Artículo 10. De las limitaciones presupuestarias."
     ]
   ],
   "923m": [
@@ -215,6 +221,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title5",
       "art-57",
       "Artículo 57. Adquisición de acciones y participaciones "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-58",
+      "Artículo 58. Adquisición de acciones y participaciones "
     ]
   ],
   "921p": [

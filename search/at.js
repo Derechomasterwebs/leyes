@@ -2149,6 +2149,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
       "Artículo primero. Modificación del Real Decreto 949/200"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Área de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-8",
+      "Artículo 4. Área de las instalaciones."
     ]
   ],
   "atribuido": [
@@ -6907,6 +6919,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title10",
+      "art-72",
+      "Artículo 72. Faltas muy graves."
     ]
   ],
   "ateniendose": [
@@ -7107,6 +7125,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-47",
       "Artículo 47. Independencia y libertad del profesional d"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de la puesta en servicio de la"
     ]
   ],
   "atribuciones": [
@@ -8077,6 +8101,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-26",
       "Artículo 26. Criterios para la imposición de sanciones "
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "atender": [
@@ -10507,6 +10537,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-22",
       "Artículo 22. Pagos con cargo al fondo de maniobra."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-10",
+      "Artículo 10. Composición de la Comisión del Programa Na"
     ]
   ],
   "atienden": [
@@ -10740,6 +10776,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2018-10941",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-29",
+      "Artículo 29. Inicio del procedimiento de acreditación."
+    ],
+    [
+      "BOE-A-2017-8618",
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos."
@@ -13411,6 +13459,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-15",
       "Artículo 15. Funciones del Ordenador General de Pagos."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-50",
+      "Artículo 50. Recursos económicos."
     ]
   ],
   "atribuyendose": [
@@ -18823,6 +18877,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-14-3",
       "Artículo 14. Componentes de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-7-7",
+      "Artículo 7. Sistemas de venteo y alivio de presión."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-20-5",
+      "Artículo 20. Emisión de contaminantes a la atmósfera."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title34",
+      "art-23-5",
+      "Artículo 23. Emisión de contaminantes a la atmósfera."
     ]
   ],
   "atestigua": [
@@ -19513,6 +19591,204 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-12",
       "Artículo 12. Acceso a la información."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-2",
+      "Artículo 3. Definiciones usadas en esta Instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-7-7",
+      "Artículo 7. Sistemas de venteo y alivio de presión."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-8-8",
+      "Artículo 8. Sistemas de venteo y alivio de presión."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-6-11",
+      "Artículo 6. Zonas de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-18",
+      "Artículo 18. Distancia entre recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-31",
+      "Artículo 31. Equipos auxiliares."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title9",
+      "art-44",
+      "Artículo 44. Emisión de contaminantes a la atmósfera."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-49",
+      "Artículo 49. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title11",
+      "art-50",
+      "Artículo 50. Operación y mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-22-2",
+      "Artículo 22. Trasvase a/o desde equipos de transporte."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-24-2",
+      "Artículo 24. Reparaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-28-2",
+      "Artículo 28. Emisión de contaminantes a la atmósfera."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-20-4",
+      "Artículo 20. Emisión de contaminantes a la atmósfera."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-2-7",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-20-5",
+      "Artículo 20. Emisión de contaminantes a la atmósfera."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-27-6",
+      "Artículo 27. Emisión de contaminantes a la atmósfera."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title20",
+      "art-19-3",
+      "Artículo 19. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-25-3",
+      "Artículo 25. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-21-4",
+      "Artículo 21. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-24-5",
+      "Artículo 24. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title23",
+      "art-31-2",
+      "Artículo 31. Revisiones antes de la puesta en servicio."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title24",
+      "art-35-2",
+      "Artículo 35. Emisión de contaminantes a la atmósfera."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title33",
+      "art-20-6",
+      "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title34",
+      "art-23-5",
+      "Artículo 23. Emisión de contaminantes a la atmósfera."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title37",
+      "art-16-7",
+      "Artículo 16. Emisión de contaminantes a la atmósfera."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-20-7",
+      "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-21-6",
+      "Artículo 21. Recipientes de dosificación."
     ]
   ],
   "atendido": [
@@ -20397,6 +20673,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-8",
       "Artículo 8. Funcionamiento del Pleno del Consejo."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-2",
+      "Artículo 2. Contribuciones de los clubes y entidades af"
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-101",
+      "Artículo 101. Retenciones a practicar a las Entidades l"
     ]
   ],
   "atengan": [
@@ -20659,6 +20953,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de la resolución y reintegro."
     ]
   ],
   "atribuibles": [
@@ -20913,6 +21213,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-49",
+      "Artículo 49. Condición de prisionero o desaparecido."
     ]
   ],
   "atenuantes": [
@@ -21529,6 +21835,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-63",
       "Artículo 63. Derecho de resarcimiento."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
     ]
   ],
   "atribuyera": [
@@ -22215,6 +22527,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-15",
       "Artículo 15. Funciones del Ordenador General de Pagos."
+    ],
+    [
+      "BOE-A-2017-9990",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "atribuyendola": [
@@ -22705,6 +23023,78 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-9",
       "Artículo 9. Seguimiento de los efectos de la contaminac"
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos de información y presentación d"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-5",
+      "Artículo 5. Control de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-5-4",
+      "Artículo 5. Formas de extracción del cloro de los recip"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-5",
+      "Artículo 4. Tipos de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-19-5",
+      "Artículo 19. Lodos y residuos sólidos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-20-5",
+      "Artículo 20. Emisión de contaminantes a la atmósfera."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-11-4",
+      "Artículo 11. Aislamiento térmico."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title34",
+      "art-22-5",
+      "Artículo 22. Lodos y residuos sólidos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title34",
+      "art-23-5",
+      "Artículo 23. Emisión de contaminantes a la atmósfera."
     ]
   ],
   "athos": [
@@ -23099,6 +23489,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento para la solicitud de las medi"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
     ]
   ],
   "ateniendo": [
@@ -23451,6 +23847,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2017-10780",
+      "title1",
+      "art-8",
+      "Artículo 8. Normativa de funcionamiento del Patronato."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title3",
+      "art-32",
+      "Artículo 32. Requisitos para la determinación o modific"
     ]
   ],
   "atribuyese": [
@@ -23497,6 +23917,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-3",
       "Artículo 3. Posibilidad de celebrar reuniones."
+    ],
+    [
+      "BOE-A-2017-3950",
+      "title2",
+      "art-11",
+      "Artículo 11. Aplicación de medidas restrictivas de la n"
     ]
   ],
   "atravesar": [
@@ -23571,6 +23997,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-126",
       "Artículo 126."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-14-5",
+      "Artículo 14. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-16-6",
+      "Artículo 16. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-20-7",
+      "Artículo 20. Recipientes de almacenamiento."
     ]
   ],
   "atenderan": [
@@ -24245,6 +24695,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-69",
       "Artículo 69. Servicio de atención a los colegiados y a "
+    ],
+    [
+      "BOE-A-2018-556",
+      "title7",
+      "art-57",
+      "Artículo 57. Servicios generales del Colegio."
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title3",
+      "art-7",
+      "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-27",
+      "Artículo 27. Competencia."
     ]
   ],
   "atribuyendoles": [
@@ -24679,6 +25147,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title5",
+      "art-19",
+      "Artículo 19. Instalación."
     ]
   ],
   "atenuando": [
@@ -25147,6 +25633,42 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-8",
       "Artículo 8. Prácticas permitidas en las diferentes cate"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-27",
+      "Artículo 27. Atmósferas inertes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-34",
+      "Artículo 34. Edificios."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-10-3",
+      "Artículo 10. Redes de drenaje."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-8-10",
+      "Artículo 8. Ventilación y circulación de gases."
     ]
   ],
   "atenerse": [
@@ -26293,6 +26815,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "atraviesen": [
@@ -27349,6 +27877,48 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-11",
       "Artículo 11. Inventarios y proyecciones nacionales de e"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-8-2",
+      "Artículo 8. Tipos de recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-2",
+      "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-5-7",
+      "Artículo 5. Tipos de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-6-8",
+      "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-16-6",
+      "Artículo 16. Cubetos de retención."
     ]
   ],
   "atenderlo": [
@@ -28313,6 +28883,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-52",
       "Artículo 52. Tipos de medidas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title2",
+      "art-2",
+      "Artículo 2. Objetivos del Programa Nacional."
     ]
   ],
   "aterrizaje": [
@@ -28933,6 +29515,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-5-2",
+      "Artículo 5. Área de las instalaciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-8",
+      "Artículo 4. Área de las instalaciones."
     ]
   ],
   "atracada": [
@@ -29113,6 +29707,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-18",
       "Artículo 18. Tratamiento y conservación de las imágenes"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-6",
+      "Artículo 6. Fecha y frecuencia de las inspecciones técn"
     ]
   ],
   "atraso": [
@@ -29923,6 +30523,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-397",
       "Artículo 397."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
     ]
   ],
   "ategorrieta": [
@@ -29999,6 +30605,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-154",
       "Artículo 154."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "atentara": [
@@ -30146,6 +30758,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2020-17339",
+      "title3",
+      "art-29",
+      "Artículo 29. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2017-7387",
       "title3",
       "art-29",
       "Artículo 29. Prohibición de ingresos atípicos."
@@ -30367,6 +30985,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Normas sobre determinación y revalorización"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-38",
+      "Artículo 38. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-40",
+      "Artículo 40. Pensiones no revalorizables."
     ]
   ],
   "atractivos": [
@@ -31409,6 +32039,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-6",
+      "Artículo 6. Valores límite de emisión de las instalacio"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-11-3",
+      "Artículo 11. Instrumentación y dispositivos de segurida"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-10-10",
+      "Artículo 10. Construcción y soluciones constructivas."
     ]
   ],
   "atomos": [
@@ -31423,6 +32077,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-8",
       "Artículo 8. Información a suministrar."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-10",
+      "Artículo 3. Definiciones usadas en esta instrucción."
     ]
   ],
   "atacarlos": [
@@ -32105,6 +32765,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-11-2",
+      "Artículo 11. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
     ]
   ],
   "at2": [
@@ -32359,6 +33037,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-17",
       "Artículo 17. Medidas de control en el caso de acceso a "
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-13",
+      "Artículo 13. Red de Colecciones del Programa Nacional."
     ]
   ],
   "atana": [
@@ -32539,6 +33223,26 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-48",
       "Artículo 48. Las sanciones y su clasificación."
+    ]
+  ],
+  "atrapado": [
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-11-2",
+      "Artículo 11. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
     ]
   ]
 };

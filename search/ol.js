@@ -269,6 +269,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-49",
       "Artículo 49. Recursos contra las resoluciones del Comit"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance de la obligación."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-8",
+      "Artículo 8. Ayudas a deportistas de alto nivel."
     ]
   ],
   "oleaginosos": [
@@ -639,6 +651,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-72",
       "Artículo 72.Tipo impositivo aplicable temporalmente del"
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-6",
+      "Artículo 6. Ayuda de la Unión para medidas educativas d"
     ]
   ],
   "olimpicas": [
@@ -1047,6 +1065,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y definiciones."
     ]
   ],
   "olfato": [

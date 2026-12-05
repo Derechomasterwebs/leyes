@@ -4261,6 +4261,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-10",
       "Artículo 10. Juramento o promesa de acatamiento a la Co"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-73",
+      "Artículo 73. Comprobación de datos relativos a la activ"
     ]
   ],
   "guardadoras": [
@@ -5027,6 +5033,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-34",
       "Artículo 34. Obtención, manipulación y análisis de mues"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-23",
+      "Artículo 23. Principios de independencia e imparcialida"
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title4",
+      "art-18",
+      "Artículo 18. Inspectores."
     ]
   ],
   "guardar": [
@@ -6753,6 +6771,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-60",
       "Artículo 60. Sanciones."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-5",
+      "Artículo 5. Normas generales para las evaluaciones."
     ]
   ],
   "gubernativas": [
@@ -7381,6 +7405,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-14",
       "Artículo 14. Exposiciones accidentales y no intencionad"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-5",
+      "Artículo 5. Normas generales para las evaluaciones."
     ]
   ],
   "guie": [
@@ -8135,6 +8171,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-5",
       "Artículo 5. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Servicios Sociales "
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-4",
+      "Artículo 4. La Dirección General de Servicios para la F"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-6",
+      "Artículo 6. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-10",
+      "Artículo 10. Composición de la Comisión del Programa Na"
     ]
   ],
   "guerra": [
@@ -9323,6 +9383,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2017-15836",
+      "title1",
+      "art-3",
+      "Artículo 3. Límites para la aplicación del régimen simp"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-61",
+      "Artículo 61. Tipos impositivos. Equipos médicos, aparat"
     ]
   ],
   "guarderia": [
@@ -11479,6 +11551,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "guardas": [
@@ -11841,6 +11925,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "guarismos": [
@@ -11995,6 +12085,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-21-7",
+      "Artículo 21. Productos inflamables."
     ]
   ],
   "guardadas": [
@@ -12675,6 +12771,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-3-6",
+      "Artículo 3. Categorías de los almacenes."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-23",
+      "Artículo 23. Prestación de servicios en Presidencia del"
     ]
   ],
   "guiarse": [
@@ -12683,6 +12791,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-26",
       "Artículo 26. La gestión sanitaria en el Área de Salud."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
+      "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
     ]
   ],
   "guepardo": [
@@ -12949,6 +13063,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-11",
       "Artículo 11. Concesión directa de subvenciones para tit"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
     ]
   ],
   "guecho": [
@@ -13231,6 +13357,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "guardase": [
@@ -14107,6 +14239,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "guardabarros": [

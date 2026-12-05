@@ -103,6 +103,18 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-98",
       "Artículo 98. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "rpiiee": [
@@ -297,6 +309,30 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-100",
       "Artículo 100. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "rpm": [
@@ -377,6 +413,12 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-95",
       "Artículo 95. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
     ]
   ],
   "rpcpge": [

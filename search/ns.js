@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["ns"] = {
       "art-28",
       "Artículo 28. Licencia General para Transferencias Intra"
     ]
+  ],
+  "nsph": [
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-21-2",
+      "Artículo 21. Sistema de bombeo de óxido de etileno líqu"
+    ]
   ]
 };

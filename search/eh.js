@@ -163,6 +163,12 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title2",
       "art-32",
       "Artículo 32. Justificación, seguimiento y control de la"
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-9",
+      "Artículo 9. Justificación de los gastos y pago."
     ]
   ]
 };

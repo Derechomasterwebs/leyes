@@ -11787,6 +11787,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Otras condiciones de trabajo."
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "limitacion": [
@@ -18069,6 +18075,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-23",
       "Artículo 23. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
     ]
   ],
   "listado": [
@@ -19681,6 +19693,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2017-9077",
+      "title1",
+      "art-3",
+      "Artículo 3. Anotación."
+    ],
+    [
+      "BOE-A-2017-3022",
+      "title1",
+      "art-3",
+      "Artículo 3. Anotación."
     ]
   ],
   "lineales": [
@@ -20533,6 +20557,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-9",
       "Artículo 9. Costes del vertido de residuos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-12-4",
+      "Artículo 12. Elementos de seguridad."
     ]
   ],
   "licito": [
@@ -25109,6 +25139,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-22",
       "Artículo 22. Primer destino."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-7-10",
+      "Artículo 7. Control de temperaturas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-12-9",
+      "Artículo 12. Balsa de recogida."
     ]
   ],
   "librar": [
@@ -26261,6 +26303,174 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-71",
       "Artículo 71. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title2",
+      "art-10",
+      "Artículo 10. Información general sobre cuentas de pago "
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-5",
+      "Artículo 5. Lugar de establecimiento de las entidades d"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-6",
+      "Artículo 6. Estatuto o reglamento de funcionamiento de "
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-7",
+      "Artículo 7. Ámbito territorial de los litigios en que i"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-9",
+      "Artículo 9. Voluntariedad."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-15",
+      "Artículo 15. Eficacia de los pactos previos entre consu"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-18",
+      "Artículo 18. Inadmisión a trámite de una reclamación."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-22",
+      "Artículo 22. Condiciones y cualificación de las persona"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-23",
+      "Artículo 23. Principios de independencia e imparcialida"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-26",
+      "Artículo 26. Autoridades competentes para la acreditaci"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-28",
+      "Artículo 28. Informe de las autoridades competentes sob"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-29",
+      "Artículo 29. Inicio del procedimiento de acreditación."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-32",
+      "Artículo 32. Incorporación al listado nacional y notifi"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title3",
+      "art-35",
+      "Artículo 35. Obligaciones de información y transparenci"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title3",
+      "art-36",
+      "Artículo 36. Garantías de confidencialidad y de protecc"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title3",
+      "art-38",
+      "Artículo 38. Información anual de actividad."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title3",
+      "art-39",
+      "Artículo 39. Formación y autorregulación."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title4",
+      "art-40",
+      "Artículo 40. Obligación de información de los empresari"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title4",
+      "art-42",
+      "Artículo 42. Información general sobre las entidades ac"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title4",
+      "art-43",
+      "Artículo 43. Asistencia a los consumidores en los litig"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title4",
+      "art-45",
+      "Artículo 45. Cooperación entre las entidades acreditada"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-9",
+      "Artículo 9. De ordenación del ejercicio profesional."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-10",
+      "Artículo 10. De representación y defensa de la profesió"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
+      "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
     ]
   ],
   "litigiosa": [
@@ -28717,6 +28927,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-47",
       "Artículo 47. Régimen de la actividad de los entes coleg"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
     ]
   ],
   "limitara": [
@@ -34743,6 +34971,72 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-5",
       "Artículo 5. Precios de la energía eléctrica, de los gas"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-1-3",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-3",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-2",
+      "Artículo 4. Clasificación de productos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-9",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-11",
+      "Artículo 4. Documentación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-10-8",
+      "Artículo 10. Instalaciones de recipientes en el interio"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-1-7",
+      "Artículo 1. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-16-6",
+      "Artículo 16. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-2",
+      "Artículo 2. Características, compatibilidad y concurren"
     ]
   ],
   "liquidarlos": [
@@ -35341,6 +35635,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Actualización extraordinaria de las entrega"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-9",
+      "Artículo 9. Justificación, seguimiento y control de las"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "liquidadores": [
@@ -36135,6 +36447,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-38",
+      "Artículo 38. Procedimiento de disolución y régimen de l"
     ]
   ],
   "liquidez": [
@@ -39513,6 +39831,114 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-34",
       "Artículo 34. Obtención, manipulación y análisis de mues"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-6",
+      "Artículo 6. Estatuto o reglamento de funcionamiento de "
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-13",
+      "Artículo 13. Eficacia de los pactos previos entre consu"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-15",
+      "Artículo 15. Eficacia de los pactos previos entre consu"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-16",
+      "Artículo 16. Aplicación de normas imperativas en proced"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-18",
+      "Artículo 18. Inadmisión a trámite de una reclamación."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-20",
+      "Artículo 20. Duración de los procedimientos."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-23",
+      "Artículo 23. Principios de independencia e imparcialida"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones en caso de conflicto de intere"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-25",
+      "Artículo 25. Garantías adicionales de imparcialidad exi"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title3",
+      "art-35",
+      "Artículo 35. Obligaciones de información y transparenci"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title3",
+      "art-36",
+      "Artículo 36. Garantías de confidencialidad y de protecc"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title3",
+      "art-38",
+      "Artículo 38. Información anual de actividad."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title3",
+      "art-39",
+      "Artículo 39. Formación y autorregulación."
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title4",
+      "art-42",
+      "Artículo 42. Información general sobre las entidades ac"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title4",
+      "art-43",
+      "Artículo 43. Asistencia a los consumidores en los litig"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title4",
+      "art-44",
+      "Artículo 44. Garantía complementaria de acceso a una en"
     ]
   ],
   "ligada": [
@@ -39947,6 +40373,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title2",
+      "art-3",
+      "Artículo 3. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title2",
+      "art-4",
+      "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title18",
+      "art-14-3",
+      "Artículo 14. Generalidades."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title19",
+      "art-17-3",
+      "Artículo 17. Generalidades."
     ]
   ],
   "licitaciones": [
@@ -40165,6 +40615,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Cumplimiento de hitos y objetivos y otras o"
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-tercero-modificacion-de-la-ley-15-2007-de-3-de-juli",
+      "Artículo tercero. Modificación de la Ley 15/2007, de 3 "
     ]
   ],
   "licitadores": [
@@ -41377,6 +41833,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-47",
       "Artículo 47. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
+      "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
     ]
   ],
   "licitadoras": [
@@ -41943,6 +42405,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-13",
       "Artículo 13. Obligaciones de las entidades beneficiaria"
+    ],
+    [
+      "BOE-A-2017-12659",
+      "title2",
+      "art-32",
+      "Artículo 32. Incorporación al listado nacional y notifi"
+    ],
+    [
+      "BOE-A-2017-3950",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de los planes de ordenación del "
     ]
   ],
   "licitante": [
@@ -42303,6 +42777,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title12",
       "articulo-noventa",
       "Artículo noventa."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-13",
+      "Artículo 13. Pago de las ayudas."
     ]
   ],
   "livigno": [
@@ -42511,6 +42991,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title12",
+      "art-80",
+      "Artículo 80. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-38",
+      "Artículo 38. Procedimiento de disolución y régimen de l"
     ]
   ],
   "liberales": [
@@ -42981,6 +43473,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Reparto de la ayuda."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title27",
+      "art-11-5",
+      "Artículo 11. Diseño."
     ]
   ],
   "litros": [
@@ -43715,6 +44213,102 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Reparto de la ayuda."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-6-2",
+      "Artículo 6. Formas de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-7-2",
+      "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-10",
+      "Artículo 4. Clasificación de los peróxidos orgánicos y "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-4-11",
+      "Artículo 4. Documentación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-5-7",
+      "Artículo 5. Tipos de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-8-7",
+      "Artículo 8. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-6-8",
+      "Artículo 6. Clasificación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title6",
+      "art-26",
+      "Artículo 26. Protección con espuma para productos de la"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title13",
+      "art-14-2",
+      "Artículo 14. Riesgo de incendio."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-2-7",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-21-7",
+      "Artículo 21. Productos inflamables."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-63",
+      "Artículo 63. Devolución parcial por el gasóleo empleado"
     ]
   ],
   "ligadas": [
@@ -44167,6 +44761,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-5",
       "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2017-13066",
+      "title1",
+      "art-2",
+      "Artículo 2. Alcance de la organización y gestión compar"
+    ],
+    [
+      "BOE-A-2017-8618",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía variable."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
     ]
   ],
   "lingotes": [
@@ -44987,6 +45599,126 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-24",
       "Artículo 24. Pago de prestaciones de la Seguridad Socia"
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-3",
+      "Artículo 3. Propiedades y riesgos del óxido de etileno."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-1-5",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-2-5",
+      "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-5-4",
+      "Artículo 5. Formas de extracción del cloro de los recip"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-1-8",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-10",
+      "Artículo 3. Definiciones usadas en esta instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-9-2",
+      "Artículo 9. Diseño y construcción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-11-2",
+      "Artículo 11. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-13",
+      "Artículo 13. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-14",
+      "Artículo 14. Instalación de recipientes dentro de edifi"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-15",
+      "Artículo 15. Pruebas."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-16",
+      "Artículo 16. Recipientes en áreas inundables."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-6-7",
+      "Artículo 6. Diseño y construcción de recipientes y tube"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-8-7",
+      "Artículo 8. Sistemas de tuberías."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-9-7",
+      "Artículo 9. Instalaciones de recipientes dentro de edif"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-7-8",
+      "Artículo 7. Diseño y construcción de recipientes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-9-8",
+      "Artículo 9. Sistemas de tuberías."
     ]
   ],
   "litografias": [
@@ -45507,6 +46239,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-3",
       "Artículo 3. Sustancias y actividades sujetas a control."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title43",
+      "art-18-8",
+      "Artículo 18. Generalidades."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "lienzos": [
@@ -47535,6 +48291,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Acciones formativas vinculadas a las exenci"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title4",
+      "art-38",
+      "Artículo 38. Limitación del señalamiento inicial de las"
     ]
   ],
   "liquidatorios": [
@@ -48973,6 +49735,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-10",
+      "Artículo 3. Definiciones usadas en esta instrucción."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-51",
+      "Artículo 51. Situaciones administrativas en la condició"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
     ]
   ],
   "liberar": [
@@ -49173,6 +49959,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-13",
       "Artículo 13. Liberación de garantías."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-20-7",
+      "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-3",
+      "Artículo 3. Financiación."
     ]
   ],
   "librara": [
@@ -49427,6 +50225,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-25",
       "Artículo 25. Abonos a las mutuas colaboradoras con la S"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-90",
+      "Artículo 90. Determinación de las entregas a cuenta."
     ]
   ],
   "liquidas": [
@@ -49819,6 +50623,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-concesion-por-las-delegaciones-de-economia-y-",
       "Artículo único. Concesión por las Delegaciones de Econo"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-2",
+      "Artículo 2. Contribuciones de los clubes y entidades af"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-10",
+      "Artículo 3. Definiciones usadas en esta instrucción."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "liberado": [
@@ -50085,6 +50913,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Autorización y registro de los establecimie"
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-8",
+      "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-51",
+      "Artículo 51. Situaciones administrativas en la condició"
     ]
   ],
   "libramientos": [
@@ -50477,6 +51317,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-31",
       "Artículo 31. El Tesorero."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-19",
+      "Artículo 19. Secretario."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-21",
+      "Artículo 21. Tesorero."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-24",
+      "Artículo 24. Fiscalización previa de las órdenes de pag"
     ]
   ],
   "librados": [
@@ -51071,6 +51929,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Transición energética."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-15-9",
+      "Artículo 15. Plan de mantenimiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-20",
+      "Artículo 20. Cubetos de retención."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-8-9",
+      "Artículo 8. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos generales y contenido de los pro"
     ]
   ],
   "limpio": [
@@ -51499,6 +52387,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-34",
       "Artículo 34. Obtención, manipulación y análisis de mues"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos generales y contenido de los pro"
     ]
   ],
   "ligas": [
@@ -52127,6 +53021,60 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-condiciones-especiales-de-aplicacion-del-regi",
       "Artículo único. Condiciones especiales de aplicación de"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-2",
+      "Artículo 2. Contribuciones de los clubes y entidades af"
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-3",
+      "Artículo 3. Fondo de compensación."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-4",
+      "Artículo 4. Alcance de la obligación."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-6",
+      "Artículo 6. Destino de los ingresos."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-7",
+      "Artículo 7. Alcance de la obligación."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-8",
+      "Artículo 8. Ayudas a deportistas de alto nivel."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-11",
+      "Artículo 11. Alcance de la obligación."
+    ],
+    [
+      "BOE-A-2018-431",
+      "title2",
+      "art-12",
+      "Artículo 12. Subvenciones para el fútbol femenino y par"
     ]
   ],
   "licenciatura": [
@@ -53805,6 +54753,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-12",
       "Artículo 12. Responsabilidad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title23",
+      "art-31-2",
+      "Artículo 31. Revisiones antes de la puesta en servicio."
     ]
   ],
   "lisboa": [
@@ -54751,6 +55705,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-29",
       "Artículo 29. De la intervención formal del pago, objeto"
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-24",
+      "Artículo 24. Fiscalización previa de las órdenes de pag"
     ]
   ],
   "limitante": [
@@ -54941,6 +55901,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-54",
       "Artículo 54. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-21-6",
+      "Artículo 21. Recipientes de dosificación."
     ]
   ],
   "limito": [
@@ -56341,6 +57307,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Distribución del presupuesto total de las a"
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-15",
+      "Artículo 15. Registro de estaciones ITV."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-6-6",
+      "Artículo 6. Exigencias para cada categoría."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de concesión y Financiación."
+    ],
+    [
+      "BOE-A-2017-6512",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "licuado": [
@@ -56685,6 +57681,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
       "Artículo primero. Modificación del Real Decreto 949/200"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-3",
+      "Artículo 3. Propiedades y riesgos del óxido de etileno."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-5",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-3-6",
+      "Artículo 3. Categorías de los almacenes."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de concesión y Financiación."
     ]
   ],
   "linealmente": [
@@ -56779,6 +57817,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-4-2",
       "Artículo 4. Formalización y presentación de solicitudes"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de concesión y Financiación."
     ]
   ],
   "litisconsorcio": [
@@ -58249,6 +59293,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-9-10",
+      "Artículo 9. Dispositivos de descompresión de emergencia"
     ]
   ],
   "limitarlo": [
@@ -59199,6 +60249,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-33",
       "Artículo 33. Ejercicio profesional bajo forma societari"
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-15",
+      "Artículo 15. Ejercicio profesional bajo forma societari"
     ]
   ],
   "libranza": [
@@ -59435,6 +60491,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-13",
+      "Artículo 13. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-12-7",
+      "Artículo 12. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "licitadas": [
@@ -60221,6 +61295,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-22",
       "Artículo 22. Pagos con cargo al fondo de maniobra."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-98",
+      "Artículo 98. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "libretas": [
@@ -61017,6 +62097,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-6-5",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-7-9",
+      "Artículo 7. Normas sobre el diseño y construcción de lo"
     ]
   ],
   "liberalidad": [
@@ -61481,6 +62567,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Funcionamiento de los centros de limpieza y"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-9-6",
+      "Artículo 9. Utilización."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-8-9",
+      "Artículo 8. Condiciones de almacenamiento."
     ]
   ],
   "limpien": [
@@ -61709,6 +62807,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-2-7",
+      "Artículo 2. Definiciones."
     ]
   ],
   "limpiarse": [
@@ -61729,6 +62833,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Funcionamiento de los centros de limpieza y"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-21",
+      "Artículo 21. Redes de drenaje."
     ]
   ],
   "limitador": [
@@ -62067,6 +63177,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-74",
       "Art. 74. Clasificación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ligeramente": [
@@ -62683,6 +63799,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento."
     ]
   ],
   "link": [
@@ -62813,6 +63935,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title38",
+      "art-8-10",
+      "Artículo 8. Ventilación y circulación de gases."
     ]
   ],
   "liferos": [
@@ -63907,6 +65035,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Vehículos subvencionables."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
     ]
   ],
   "licuar": [

@@ -429,6 +429,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-13",
       "Artículo 13. Formación en protección radiológica."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-6",
+      "Artículo 6. La Delegación del Gobierno para el Plan Nac"
     ]
   ],
   "scb": [

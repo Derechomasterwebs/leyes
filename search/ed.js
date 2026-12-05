@@ -2201,6 +2201,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title10",
+      "art-67",
+      "Artículo 67. Derechos de los colegiados expedientados."
     ]
   ],
   "edicto": [
@@ -11061,6 +11067,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General Técnica."
     ]
   ],
   "editor": [
@@ -11233,6 +11245,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-69",
       "Artículo 69. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-4",
+      "Artículo 4. Productos."
     ]
   ],
   "edicion": [
@@ -11901,6 +11919,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-11",
       "Artículo 11. Instrucción y resolución de solicitudes."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas de referencia."
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General Técnica."
     ]
   ],
   "ediciones": [
@@ -13039,6 +13069,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-16",
+      "Artículo 16. Publicidad sobre la distribución europea d"
     ]
   ],
   "educador": [
@@ -13391,6 +13427,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-238",
       "Artículo 238. Editorial."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas de referencia."
     ]
   ],
   "editarse": [
@@ -13569,6 +13611,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-167",
       "Artículo 167."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-46",
+      "Artículo 46. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-47",
+      "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title12",
+      "art-7-3",
+      "Artículo 7. Distancia entre instalaciones fijas de supe"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title32",
+      "art-13-6",
+      "Artículo 13. Distancias entre instalaciones."
     ]
   ],
   "edificarlos": [
@@ -13809,6 +13881,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title15",
       "art-363",
       "Artículo 363."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title32",
+      "art-13-6",
+      "Artículo 13. Distancias entre instalaciones."
     ]
   ],
   "educar": [

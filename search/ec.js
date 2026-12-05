@@ -7877,6 +7877,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos mínimos de las organizaciones de"
+    ],
+    [
+      "BOE-A-2017-3950",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "eco": [
@@ -9221,6 +9227,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2017-4258",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-4258",
+      "title1",
+      "art-9",
+      "Artículo 9. Plazos de la acción de restitución."
     ]
   ],
   "eclesiastica": [
@@ -9933,6 +9951,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos de seguridad y medio ambiente pa"
     ]
   ],
   "economizando": [
@@ -10323,6 +10347,84 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-88",
       "Artículo 88. Comité de Auditoría de Cuentas, Consejo de"
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos-del-consejo-gener",
+      "Artículo único. Aprobación de los Estatutos del Consejo"
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-5",
+      "Artículo 5. Enumeración."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-7",
+      "Artículo 7. Estatuto de los miembros."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-11",
+      "Artículo 11. Composición y funciones."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title4",
+      "art-33",
+      "Artículo 33. Recurso ordinario contra acuerdos de los C"
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title4",
+      "art-36",
+      "Artículo 36. Recurso contra acuerdos de los órganos de "
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title5",
+      "art-38",
+      "Artículo 38. Competencia."
     ]
   ],
   "ecosistemicos": [
@@ -10421,6 +10523,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-7",
       "Artículo 7. Acceso a los recursos pesqueros."
+    ],
+    [
+      "BOE-A-2017-3950",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos de la ordenación del espacio marí"
     ]
   ],
   "ecu": [
@@ -11795,6 +11903,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-89",
       "Artículo 89. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivam": [
@@ -11845,6 +11959,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-90",
       "Artículo 90. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "eciiee": [
@@ -12045,6 +12165,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-100",
       "Artículo 100. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ecirpfp": [
@@ -12095,6 +12239,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-97",
       "Artículo 97. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivap": [
@@ -12145,6 +12295,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-98",
       "Artículo 98. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "ecd": [
@@ -12451,6 +12607,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "ecuestres": [
@@ -12531,6 +12699,66 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación del título."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-3",
+      "Artículo 3. Perfil profesional del título."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2017-7982",
+      "title4",
+      "art-13",
+      "Artículo 13. Acceso a otros estudios."
     ]
   ],
   "echarle": [
@@ -12829,6 +13057,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-9",
       "Artículo 9. Seguimiento de los efectos de la contaminac"
+    ]
+  ],
+  "ecuador": [
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-8-5",
+      "Artículo 8. Cimentaciones."
+    ]
+  ],
+  "ecogeograficos": [
+    [
+      "BOE-A-2017-2990",
+      "title3",
+      "art-7",
+      "Artículo 7. Acciones del Programa Nacional."
+    ]
+  ],
+  "ecpgr": [
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-15",
+      "Artículo 15. El Centro Nacional de Recursos Fitogenétic"
     ]
   ]
 };

@@ -437,6 +437,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title3",
       "art-38",
       "Artículo 38. Personal mínimo."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
     ]
   ],
   "izada": [
@@ -513,6 +519,26 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title3",
       "art-16",
       "Artículo 16. Uso de bandera y escudo nacionales."
+    ]
+  ],
+  "izadas": [
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title30",
+      "art-17-5",
+      "Artículo 17. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title33",
+      "art-20-6",
+      "Artículo 20. Cargaderos."
     ]
   ]
 };

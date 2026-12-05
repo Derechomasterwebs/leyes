@@ -271,6 +271,42 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title3",
       "art-9",
       "Artículo 9. Suplementos de crédito para la actualizació"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-81",
+      "Artículo 81. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-82",
+      "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-88",
+      "Artículo 88. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-89",
+      "Artículo 89. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-90",
+      "Artículo 90. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-91",
+      "Artículo 91. Liquidación definitiva."
     ]
   ],
   "942n": [
@@ -387,6 +423,24 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title7",
       "art-109",
       "Artículo 109. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-96",
+      "Artículo 96. Compensación a los Ayuntamientos de los be"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-97",
+      "Artículo 97. Otras compensaciones y subvenciones a las "
     ]
   ],
   "941m": [
@@ -533,6 +587,18 @@ window.BOE_SEARCH_SHARDS["94"] = {
       "title3",
       "art-8",
       "Artículo 8. Suplementos de crédito para la actualizació"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-102",
+      "Artículo 102. Entregas a cuenta del Fondo de Suficienci"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-103",
+      "Artículo 103. Liquidación definitiva de los recursos de"
     ]
   ],
   "941o": [

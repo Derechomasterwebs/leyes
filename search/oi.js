@@ -2537,6 +2537,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title7",
       "art-58",
       "Artículo 58. Protección de la libertad e independencia "
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "oidas": [
@@ -3325,6 +3337,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "oicvm": [
@@ -3961,6 +3979,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title7",
       "art-61",
       "Artículo 61. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title5",
+      "art-41",
+      "Artículo 41. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-20",
+      "Artículo 20. Concesión de los ascensos."
     ]
   ],
   "oiran": [
@@ -4165,6 +4195,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-14-2",
       "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title36",
+      "art-8-9",
+      "Artículo 8. Condiciones de almacenamiento."
     ]
   ],
   "oirles": [

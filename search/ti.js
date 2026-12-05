@@ -12153,6 +12153,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-61",
       "Artículo 61. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title5",
+      "art-41",
+      "Artículo 41. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "tiempos": [
@@ -13351,6 +13363,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title6",
+      "art-20",
+      "Artículo 20. Infracciones leves."
     ]
   ],
   "titulados": [
@@ -14037,6 +14055,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
     ]
   ],
   "tituladas": [
@@ -14599,6 +14623,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2005-de-9-de-marzo-p",
       "Artículo único. Modificación de la Ley 1/2005, de 9 de "
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title4",
+      "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo séptimo. Modificación del texto refundido de l"
     ]
   ],
   "tipicidad": [
@@ -15171,6 +15201,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-15",
       "Artículo 15. Ajuste por los Impuestos Especiales de Fab"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "tiendas": [
@@ -15601,6 +15637,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-26",
       "Artículo 26. Formalización y presentación de solicitude"
+    ],
+    [
+      "BOE-A-2018-556",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines y funciones del Colegio."
     ]
   ],
   "ticu": [
@@ -16049,6 +16091,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-11",
       "Artículo 11. Compensaciones al transporte aéreo y marít"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-7",
+      "Artículo 7. Inversiones y gastos elegibles."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-12",
+      "Artículo 12. Formulación de solicitudes y documentación"
     ]
   ],
   "tipologia": [
@@ -16995,6 +17049,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title26",
+      "art-15-6",
+      "Artículo 15. Cimentaciones."
     ]
   ],
   "titulizaciones": [
@@ -17185,6 +17245,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-8",
       "Artículo 8. Agentes de los establecimientos financieros"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title5",
+      "art-13-5",
+      "Artículo 13. Cimentaciones."
     ]
   ],
   "tipicos": [
@@ -17555,6 +17621,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los programas y actividades f"
+    ],
+    [
+      "BOE-A-2017-13066",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios comunes en el área de las Tecnolo"
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos generales y contenido de los pro"
     ]
   ],
   "tipifique": [
@@ -18107,6 +18185,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-30",
       "Artículo 30. Colchón de liquidez y estructura de fuente"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-51",
+      "Artículo 51. Avales para garantizar valores de renta fi"
     ]
   ],
   "timbrados": [
@@ -18975,6 +19065,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title18",
       "art-88",
       "Artículo 88. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido del proyecto de la instalación."
     ]
   ],
   "tirada": [
@@ -19899,6 +19995,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-62",
       "Artículo 62. Órganos competentes para la imposición de "
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-47",
+      "Artículo 47. Eficacia de los actos."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-50",
+      "Artículo 50. Recursos económicos."
     ]
   ],
   "tie": [
@@ -20375,6 +20483,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-10-7",
       "Artículo 10. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2017-3125",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación del sistema de incentivos."
     ]
   ],
   "tintas": [
@@ -20761,6 +20875,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-2-8",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-3",
+      "Artículo 3. Comunicación de la puesta en servicio de la"
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title3",
+      "art-6",
+      "Artículo 6. Modelos únicos."
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title5",
+      "art-19",
+      "Artículo 19. Instalación."
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title5",
+      "art-20",
+      "Artículo 20. Puesta en servicio."
+    ],
+    [
+      "BOE-A-2017-6606",
+      "title6",
+      "art-22",
+      "Artículo 22. Inspecciones periódicas."
     ]
   ],
   "ticket": [
@@ -20947,6 +21091,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-3",
+      "Artículo 3. Propiedades y riesgos del óxido de etileno."
     ]
   ],
   "tipologicas": [
@@ -21065,6 +21215,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-30",
       "Artículo 30. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2017-13276",
+      "title6",
+      "art-17",
+      "Artículo 17. Infracciones."
     ]
   ],
   "titularidades": [
@@ -22015,6 +22171,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-75",
       "Artículo 75. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "tirajana": [
@@ -22079,6 +22241,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-57",
       "Artículo 57. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-51",
+      "Artículo 51. Avales para garantizar valores de renta fi"
     ]
   ],
   "tintes": [
@@ -22287,6 +22455,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-6",
       "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title3",
+      "articulo-quinto-modificacion-del-real-decreto-ley-9-2014-de-",
+      "Artículo quinto. Modificación del Real Decreto-ley 9/20"
     ]
   ],
   "tio": [
@@ -22913,6 +23087,22 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5",
       "Artículo 5. Titulación."
+    ]
+  ],
+  "tipifica": [
+    [
+      "BOE-A-2018-556",
+      "title10",
+      "art-68",
+      "Artículo 68. Expedientes disciplinarios."
+    ]
+  ],
+  "tirfaa": [
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-13",
+      "Artículo 13. Red de Colecciones del Programa Nacional."
     ]
   ]
 };

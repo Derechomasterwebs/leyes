@@ -505,6 +505,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title3",
       "art-6",
       "Artículo 6. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2017-9990",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "lgtbifobia": [

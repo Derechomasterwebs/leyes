@@ -652,5 +652,13 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "art-14",
       "Artículo 14. Titulaciones y requisitos profesionales de"
     ]
+  ],
+  "csr": [
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos generales y contenido de los pro"
+    ]
   ]
 };

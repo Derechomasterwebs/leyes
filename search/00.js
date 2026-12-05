@@ -211,6 +211,12 @@ window.BOE_SEARCH_SHARDS["00"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de un crédito extraordinario dest"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ]
 };

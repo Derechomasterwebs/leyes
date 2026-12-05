@@ -6021,6 +6021,54 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-6",
       "Artículo 6. Del Secretario General del Consejo."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title3",
+      "art-8",
+      "Artículo 8. Solicitud de colegiación."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title4",
+      "art-18",
+      "Artículo 18. Organización territorial del Colegio."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-31",
+      "Artículo 31. Reuniones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-45",
+      "Artículo 45. Competencias del Consejo de Decanos."
+    ],
+    [
+      "BOE-A-2017-12982",
+      "title2",
+      "art-19",
+      "Artículo 19. Secretario."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title4",
+      "art-40",
+      "Artículo 40. Presidente."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-12",
+      "Artículo 12. Normas de funcionamiento de los órganos de"
+    ],
+    [
+      "BOE-A-2017-2990",
+      "title4",
+      "art-12",
+      "Artículo 12. Reuniones de la Comisión."
     ]
   ],
   "bulto": [
@@ -7199,6 +7247,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-14",
       "Artículo 14. Clasificación de combustibles."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
     ]
   ],
   "bulbos": [
@@ -8183,6 +8237,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title19",
       "art-321",
       "Artículo 321."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-17",
+      "Artículo 17. Distancia entre instalaciones en general."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title4",
+      "art-18",
+      "Artículo 18. Distancia entre recipientes."
     ]
   ],
   "butlleti": [
@@ -8313,6 +8379,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-13644",
+      "title4",
+      "art-19",
+      "Artículo 19. Otros sitios web de comparación."
+    ],
+    [
+      "BOE-A-2017-5855",
+      "title2",
+      "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
+      "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
     ]
   ],
   "bursatiles": [
@@ -8855,6 +8933,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-17",
       "Artículo 17. Alumnado con necesidades educativas especi"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title17",
+      "art-7-4",
+      "Artículo 7. Diseño, construcción y número de recipiente"
     ]
   ],
   "buscaran": [
@@ -10027,6 +10111,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-117",
       "Artículo 117. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-95",
+      "Artículo 95. Subvenciones a las Entidades locales por s"
     ]
   ],
   "burla": [
@@ -10543,6 +10633,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-11",
       "Artículo 11. Medidas para la promoción del reciclado de"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-21-2",
+      "Artículo 21. Sistema de bombeo de óxido de etileno líqu"
     ]
   ],
   "bungalows": [
@@ -10575,6 +10671,46 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-12",
       "Artículo 12. Uso de leche cruda procedente de rebaños q"
+    ]
+  ],
+  "buzo": [
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-12-7",
+      "Artículo 12. Instalación de recipientes enterrados."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title7",
+      "art-35",
+      "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title14",
+      "art-21-2",
+      "Artículo 21. Sistema de bombeo de óxido de etileno líqu"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-21-4",
+      "Artículo 21. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title22",
+      "art-24-5",
+      "Artículo 24. Instalaciones de seguridad."
+    ]
+  ],
+  "buhardillas": [
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-6-11",
+      "Artículo 6. Zonas de almacenamiento."
     ]
   ]
 };

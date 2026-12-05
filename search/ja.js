@@ -761,6 +761,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
     ]
   ],
   "jardin": [
@@ -1697,6 +1703,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title5",
       "art-53",
       "Artículo 53. Estilo de mando."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-10-6",
+      "Artículo 10. Comportamiento ante un incendio en un loca"
     ]
   ],
   "jarcias": [
@@ -1853,6 +1865,14 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación obligatoria de canales y exce"
+    ]
+  ],
+  "jabonosa": [
+    [
+      "BOE-A-2017-8755",
+      "title23",
+      "art-31-2",
+      "Artículo 31. Revisiones antes de la puesta en servicio."
     ]
   ]
 };

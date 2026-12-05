@@ -52,5 +52,13 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "art-104",
       "Artículo 104. Tasas."
     ]
+  ],
+  "ptn": [
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
   ]
 };

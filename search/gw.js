@@ -49,6 +49,12 @@ window.BOE_SEARCH_SHARDS["gw"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos para poder optar a la categoría "
+    ],
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

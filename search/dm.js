@@ -8,5 +8,21 @@ window.BOE_SEARCH_SHARDS["dm"] = {
       "art-244-bis",
       "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
     ]
+  ],
+  "dmg": [
+    [
+      "BOE-A-2017-12841",
+      "title2",
+      "art-9",
+      "Artículo 9. Calificación de los defectos y resultado de"
+    ]
+  ],
+  "dm3": [
+    [
+      "BOE-A-2017-8755",
+      "title10",
+      "art-48",
+      "Artículo 48. Vaporizadores."
+    ]
   ]
 };

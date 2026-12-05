@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-17",
       "Artículo 17. Entrega de los desechos de buques."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dara": [
@@ -4391,6 +4397,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
     ]
   ],
   "datos": [
@@ -6451,6 +6463,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-9",
       "Artículo 9. Fondo Extraordinario de lucha contra la seq"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title28",
+      "art-13-4",
+      "Artículo 13. Instalaciones de seguridad."
     ]
   ],
   "dato": [
@@ -13051,6 +13069,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title5",
+      "art-30",
+      "Artículo 30. Miembros elegibles."
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
     ]
   ],
   "darles": [
@@ -13277,6 +13307,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-10",
       "Artículo 10. Enajenación de la masa activa."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-15",
+      "Artículo 15. Discrepancias."
+    ],
+    [
+      "BOE-A-2017-5192",
+      "title2",
+      "art-27",
+      "Artículo 27. Intervención de las cuentas justificativas"
     ]
   ],
   "danosa": [
@@ -13457,6 +13499,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-31",
       "Artículo 31. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-8-bis",
+      "Artículo 8 bis. Modificación de la resolución de conces"
     ]
   ],
   "danar": [
@@ -13615,6 +13663,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-30",
       "Artículo 30. Colchón de liquidez y estructura de fuente"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
     ]
   ],
   "danando": [
@@ -14711,6 +14765,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-90",
       "Artículo 90. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de la resolución de concesión"
     ]
   ],
   "danada": [
@@ -16101,6 +16161,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-10",
       "Artículo 10. Almacenamiento."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title3",
+      "art-9-7",
+      "Artículo 9. Instalaciones de recipientes dentro de edif"
     ]
   ],
   "darian": [

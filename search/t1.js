@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["t1"] = {
       "art-39-6",
       "Artículo 39. Criterios generales de diseño para obras d"
     ]
+  ],
+  "t1b": [
+    [
+      "BOE-A-2017-6512",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
   ]
 };

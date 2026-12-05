@@ -9719,6 +9719,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de las lonjas de referencia y "
+    ],
+    [
+      "BOE-A-2017-12841",
+      "title3",
+      "art-21",
+      "Artículo 21. Habilitación de estaciones ITV."
     ]
   ],
   "otorgaron": [
@@ -11301,6 +11307,42 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-39",
       "Artículo 39. Características, compatibilidad y concurre"
+    ],
+    [
+      "BOE-A-2017-12725",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2017-10833",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-2",
+      "Artículo 2. Características, compatibilidad y concurren"
+    ],
+    [
+      "BOE-A-2017-7165",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-2",
+      "Artículo 2. Características y compatibilidad de las sub"
     ]
   ],
   "otorgarlos": [
@@ -12163,6 +12205,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-18",
       "Artículo 18. Visado."
+    ],
+    [
+      "BOE-A-2018-556",
+      "title3",
+      "art-5",
+      "Artículo 5. Miembros."
     ]
   ],
   "otorgable": [
@@ -12207,6 +12255,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-11",
       "Artículo 11. Ordenación, instrucción y resolución del p"
+    ],
+    [
+      "BOE-A-2017-4241",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuantía de las ayudas y gastos subvencionab"
     ]
   ],
   "otan": [
@@ -12317,6 +12371,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-48",
       "Artículo 48. Solicitudes que reivindiquen la prioridad "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
     ]
   ],
   "otpce": [
@@ -12637,6 +12697,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-6897",
+      "title1",
+      "art-9",
+      "Artículo 9. Cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title4",
+      "art-38",
+      "Artículo 38. Aplazamientos y bajas de los cursos de cap"
     ]
   ],
   "otorgaren": [
@@ -12755,6 +12827,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-76",
       "Artículo 76. Conciliaciones judiciales y administrativa"
+    ],
+    [
+      "BOE-A-2017-5776",
+      "title1",
+      "art-7",
+      "Artículo 7. Ayuda nacional."
     ]
   ],
   "otorgandose": [
@@ -13227,6 +13305,14 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico aplicable."
+    ]
+  ],
+  "otto": [
+    [
+      "BOE-A-2017-15368",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

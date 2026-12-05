@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["25"] = {
       "art-9",
       "Artículo 9. Concesión de un crédito extraordinario dest"
     ]
+  ],
+  "250l": [
+    [
+      "BOE-A-2017-8755",
+      "title44",
+      "art-21-7",
+      "Artículo 21. Productos inflamables."
+    ]
   ]
 };

@@ -1485,6 +1485,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-8",
       "Artículo 8. Indemnizaciones por lesiones permanentes."
+    ],
+    [
+      "BOE-A-2017-10221",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "psicologos": [
@@ -2319,6 +2325,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "psiquicos": [
@@ -2531,6 +2543,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-17",
       "Artículo 17. Indemnizaciones por muerte o daños físicos"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-36",
+      "Artículo 36. Excedencia basada en la consideración de v"
     ]
   ],
   "psicotecnicas": [
@@ -2959,6 +2977,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-47",
+      "Artículo 47. Procedimiento para continuar en servicio a"
     ]
   ],
   "psicofisicas": [
@@ -3615,6 +3639,54 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Efectos de la autorización de residencia te"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-11",
+      "Artículo 11. Rehabilitación."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-14",
+      "Artículo 14. Cambios de situación administrativa."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-4",
+      "Artículo 4. Finalidad de las evaluaciones."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-5",
+      "Artículo 5. Normas generales para las evaluaciones."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-9",
+      "Artículo 9. Evaluaciones extraordinarias para determina"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-10",
+      "Artículo 10. Órganos de evaluación."
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-11",
+      "Artículo 11. Composición y funciones de los órganos de "
     ]
   ],
   "psiquiatrico": [
@@ -3749,6 +3821,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-103",
       "Artículo 103. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-90",
+      "Artículo 90. Determinación de las entregas a cuenta."
     ]
   ],
   "psicosocial": [
@@ -4019,6 +4097,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-8",
       "Artículo 8. Disminución de la aptitud física y uso de s"
+    ],
+    [
+      "BOE-A-2017-5271",
+      "title1",
+      "art-6",
+      "Artículo 6. La Delegación del Gobierno para el Plan Nac"
     ]
   ],
   "psicotropicos": [
@@ -4209,6 +4293,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo quinto. Modificación de la Instrucción técnica"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-11",
+      "Artículo 11. Rehabilitación."
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-47",
+      "Artículo 47. Procedimiento para continuar en servicio a"
+    ],
+    [
+      "BOE-A-2017-5862",
+      "title3",
+      "art-9",
+      "Artículo 9. Evaluaciones extraordinarias para determina"
     ]
   ],
   "psicopedagogia": [
@@ -4437,6 +4539,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-29",
       "Artículo 29. Colaboración con las universidades y otras"
+    ],
+    [
+      "BOE-A-2017-9078",
+      "title2",
+      "art-11",
+      "Artículo 11. Rehabilitación."
     ]
   ],
   "psicofarmacos": [

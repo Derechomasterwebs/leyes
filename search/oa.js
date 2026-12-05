@@ -99,6 +99,12 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "title3",
       "art-22",
       "Artículo 22. Mantenimiento continuo y revisión periódic"
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "oamr": [

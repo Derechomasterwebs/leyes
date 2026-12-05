@@ -349,6 +349,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title1",
       "art-1",
       "Artículo 1. Módulo económico de distribución de fondos "
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "fcas": [
@@ -399,6 +405,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title5",
       "art-54",
       "Artículo 54. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Cooperación para Agua y Saneamien"
     ]
   ],
   "fcv": [

@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["a1"] = {
       "art-294",
       "Artículo 294. Infracciones relativas a los sistemas de "
     ]
+  ],
+  "a1fl": [
+    [
+      "BOE-A-2017-8755",
+      "title16",
+      "art-5-6",
+      "Artículo 5. Características generales de los almacenes."
+    ]
   ]
 };

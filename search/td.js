@@ -64,5 +64,19 @@ window.BOE_SEARCH_SHARDS["td"] = {
       "art-28",
       "Artículo 28. Personal directivo."
     ]
+  ],
+  "tdaa": [
+    [
+      "BOE-A-2017-8755",
+      "title2",
+      "art-3-10",
+      "Artículo 3. Definiciones usadas en esta instrucción."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title40",
+      "art-20-7",
+      "Artículo 20. Recipientes de almacenamiento."
+    ]
   ]
 };

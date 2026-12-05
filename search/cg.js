@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["cg"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cgu": [
@@ -237,6 +243,22 @@ window.BOE_SEARCH_SHARDS["cg"] = {
       "title5",
       "art-29",
       "Artículo 29. Recursos económicos."
+    ]
+  ],
+  "cgt": [
+    [
+      "BOE-A-2017-12724",
+      "title1",
+      "art-11",
+      "Artículo 11. Justificación."
+    ]
+  ],
+  "cgcoia": [
+    [
+      "BOE-A-2017-10221",
+      "title2",
+      "art-11",
+      "Artículo 11. De servicio."
     ]
   ]
 };

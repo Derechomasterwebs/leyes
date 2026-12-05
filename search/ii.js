@@ -1666,5 +1666,19 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "art-10",
       "Artículo 10. Mecanismos de información a la Comisión Eu"
     ]
+  ],
+  "iitt": [
+    [
+      "BOE-A-2017-8755",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-8755",
+      "title43",
+      "art-18-8",
+      "Artículo 18. Generalidades."
+    ]
   ]
 };

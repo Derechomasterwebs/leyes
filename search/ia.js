@@ -256,5 +256,19 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "art-11",
       "Artículo 11. Criterios de evaluación de las solicitudes"
     ]
+  ],
+  "ia2017": [
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2017-7387",
+      "title7",
+      "art-84",
+      "Artículo 84. Cesión de rendimientos recaudatorios del I"
+    ]
   ]
 };
