@@ -2569,6 +2569,66 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title31",
       "art-59-2",
       "Artículo 59. Medidas relativas al control de la expansi"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-6",
+      "Artículo 6. Títulos y licencia habilitantes."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones básicas de las titulaciones de"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-9",
+      "Artículo 9. Atribuciones complementarias de las titulac"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title3",
+      "art-15",
+      "Artículo 15. Reglas generales sobre la realización de l"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de comunicación previa a la r"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones de comunicación tras la reali"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title4",
+      "art-21",
+      "Artículo 21. Reconocimientos psicofísicos."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title4",
+      "art-22",
+      "Artículo 22. Realización de los reconocimientos psicofí"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title5",
+      "art-23",
+      "Artículo 23. Otorgamiento de los títulos y expedición d"
     ]
   ],
   "emplazadas": [
@@ -2607,6 +2667,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "articulo-sesenta-y-uno",
       "Artículo sesenta y uno."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-6",
+      "Artículo 6. Sujeción a autorización previa."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-19",
+      "Artículo 19. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-23",
+      "Artículo 23. Comunicaciones comerciales en servicios de"
     ]
   ],
   "empresario": [
@@ -7353,6 +7431,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-29",
       "Artículo 29. De la omisión de intervención."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para la aplicación del método B"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-2-2",
+      "Artículo 2. Tramitación de las solicitudes de autorizac"
     ]
   ],
   "emitir": [
@@ -10127,6 +10217,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title11",
       "art-110",
       "Artículo 110. Registro de Transportistas de Materiales "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-11",
+      "Artículo 11. Prestaciones de salud pública."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title9",
+      "art-65",
+      "Artículo 65. Actuaciones coordinadas en salud pública y"
     ]
   ],
   "empresarial": [
@@ -12751,6 +12859,66 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-36",
       "Art. 36."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title1",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-11",
+      "Artículo 11. Solución pública de facturación electrónic"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-18203",
+      "title1",
+      "articulo-unico-declaracion-de-recursos-a-emplear-en-la-situa",
+      "Artículo único. Declaración de Recursos a emplear en la"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de información."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-18",
+      "Artículo 18. Otras obligaciones del conductor."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-92",
+      "Artículo 92. Colocación del vehículo."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-130",
+      "Artículo 130. Inmovilización del vehículo y caída de la"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-13",
+      "Artículo 13. Normas generales de conducción."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-44",
+      "Artículo 44. Normas generales."
     ]
   ],
   "emanados": [
@@ -12879,6 +13047,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title15",
       "art-21-11",
       "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-25",
+      "Artículo 25. Autorización y registro."
     ]
   ],
   "emanadas": [
@@ -13073,6 +13247,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-17",
       "Artículo 17. De las normas aplicables al funcionamiento"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-19-2",
+      "Artículo 19. Control de las marchas ciclistas."
     ]
   ],
   "embargo": [
@@ -14097,6 +14277,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Operadores y usuarios de sustancias catalog"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-noventa-y-nueve",
+      "Artículo noventa y nueve."
     ]
   ],
   "empleados": [
@@ -15103,6 +15289,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-27",
       "Artículo 27. Potestad disciplinaria a bordo de los buqu"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title3",
+      "art-15",
+      "Artículo 15. Reglas generales sobre la realización de l"
     ]
   ],
   "embarque": [
@@ -15555,6 +15747,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-111",
       "Art. 111. Arrumaje del contenedor dentro del puerto."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title4",
+      "art-22",
+      "Artículo 22. Realización de los reconocimientos psicofí"
     ]
   ],
   "empleo": [
@@ -19431,6 +19629,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-87",
       "Artículo 87. Otras medidas de organización interna."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
     ]
   ],
   "embutida": [
@@ -19531,6 +19735,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-80",
       "Art. 80. Definiciones."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-12",
+      "Artículo 12. Obras y actividades prohibidas."
     ]
   ],
   "empleen": [
@@ -19827,6 +20037,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominaciones y definiciones de los produc"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-38",
+      "Artículo 38. Orientación, colocación y registro de trab"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-42",
+      "Artículo 42. Cuota de reserva de puestos de trabajo par"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-21",
+      "Artículo 21. Sujetos habilitados a la obtención de cert"
     ]
   ],
   "empleadas": [
@@ -20141,6 +20369,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-3",
       "Artículo 3. Cooperación con otras autoridades superviso"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-45",
+      "Artículo 45. Creación de empresas para la inclusión lab"
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "emas": [
@@ -20805,6 +21045,72 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-61",
       "Artículo 61. Fijación de los porcentajes de los colchon"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-91",
+      "Artículo 91. Principio de igualdad territorial y coordi"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-27",
+      "Artículo 27. Reglas específicas sobre comunicaciones co"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-4",
+      "Artículo 4. Excepciones a la obligación de factura elec"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-7",
+      "Artículo 7. Interoperabilidad de formatos de factura el"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-10",
+      "Artículo 10. Obligación de información de los destinata"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-11",
+      "Artículo 11. Solución pública de facturación electrónic"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-12",
+      "Artículo 12. Obligación de información del pago de la f"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title5",
+      "art-20",
+      "Artículo 20. Renovación de autorizaciones de ensayos co"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos del fabricante."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title2",
+      "art-2",
+      "Artículo 2. Registro Nacional de Vehículos."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title7",
+      "art-41",
+      "Artículo 41. Sistema de garantías de origen para gases "
     ]
   ],
   "emplearse": [
@@ -21083,6 +21389,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-63",
       "Artículo 63. Características de las licencias."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-65",
+      "Artículo 65. Beneficiarios."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-cuarenta-y-dos",
+      "Artículo cuarenta y dos."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title4",
+      "art-18-bis",
+      "Artículo 18 bis. Microorganismos que pueden formar part"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-110",
+      "Artículo 110. Advertencias acústicas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-147",
+      "Artículo 147. Marcas viales. Objeto y clases."
     ]
   ],
   "emplean": [
@@ -21157,6 +21493,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-80",
       "Art. 80. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades y periodicidad."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "empleado": [
@@ -22175,6 +22529,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-97",
       "Artículo 97. Negociación algorítmica."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-16",
+      "Artículo 16. Plazos de identificación."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-28",
+      "Artículo 28. Características de sostenibilidad y de red"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-36",
+      "Artículo 36. Acreditación de la verificación de las car"
     ]
   ],
   "empleara": [
@@ -22351,6 +22723,42 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominaciones y definiciones de los produc"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-107",
+      "Artículo 107. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrucción, resolución, justificación, co"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-28",
+      "Artículo 28. Características de sostenibilidad y de red"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-33",
+      "Artículo 33. Sistema de balance de masa y transformació"
     ]
   ],
   "emitidos": [
@@ -23531,6 +23939,54 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-14",
       "Artículo 14. Contenido de la revisión y evaluación supe"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8283",
+      "title2",
+      "art-3",
+      "Artículo 3. Línea de ayudas directas a empresas ferrovi"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-28",
+      "Artículo 28. Línea de ayudas directas a empresas ferrov"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-11",
+      "Artículo 11. Solución pública de facturación electrónic"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-28",
+      "Artículo 28. Características de sostenibilidad y de red"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-33",
+      "Artículo 33. Sistema de balance de masa y transformació"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title7",
+      "art-41",
+      "Artículo 41. Sistema de garantías de origen para gases "
     ]
   ],
   "empleando": [
@@ -23787,6 +24243,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-73",
       "Artículo 73. Expedición de los certificados tributarios"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title3",
+      "art-18",
+      "Artículo 18. Documento de identificación de los bovinos"
     ]
   ],
   "emitirse": [
@@ -24155,6 +24617,42 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-8",
       "Artículo 8. Informes del Consejo de Seguridad Nuclear."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-41",
+      "Artículo 41. Notificaciones operacionales limitadas de "
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-18",
+      "Artículo 18. Comunicaciones comerciales en servicios de"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-19",
+      "Artículo 19. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-20",
+      "Artículo 20. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-21",
+      "Artículo 21. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-22",
+      "Artículo 22. Reglas de difusión de comunicaciones comer"
     ]
   ],
   "empleador": [
@@ -24643,6 +25141,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-88",
       "Artículo 88. Derecho a la desconexión digital en el ámb"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-18",
+      "Artículo 18. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "embarazo": [
@@ -25401,6 +25911,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "empleadoras": [
@@ -27639,6 +28155,48 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-2",
       "Artículo 2. Registros oficiales."
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-11",
+      "Artículo 11. Solución pública de facturación electrónic"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-12",
+      "Artículo 12. Obligación de información del pago de la f"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-11",
+      "Artículo 11. Generalidades. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-7",
+      "Artículo 7. Emisión de perturbaciones y contaminantes."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-67",
+      "Artículo 67. Vehículos prioritarios."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-115",
+      "Artículo 115. Apagado de motor."
     ]
   ],
   "embajadores": [
@@ -27775,6 +28333,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-22",
       "Artículo 22. Enrolamientos múltiples y simultáneos."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title6",
+      "art-29",
+      "Artículo 29. Requisitos de las escuelas y federaciones "
     ]
   ],
   "emita": [
@@ -28359,6 +28923,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-41",
       "Artículo 41. Supuestos de adopción por la Agencia Españ"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-11",
+      "Artículo 11. Generalidades. Condiciones técnicas."
     ]
   ],
   "emigrantes": [
@@ -28867,6 +29443,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-80",
       "Artículo 80. Aplicación del requerimiento mínimo de fon"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-80",
+      "Artículo 80. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title3",
+      "art-8",
+      "Artículo 8. Certificación de machos reproductores inscr"
     ]
   ],
   "emanan": [
@@ -29423,6 +30011,48 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-16",
       "Artículo 16. Apertura de sucursales y libre prestación "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-41",
+      "Artículo 41. Notificaciones operacionales limitadas de "
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-cincuenta-y-cuatro",
+      "Artículo cincuenta y cuatro."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title2",
+      "art-6",
+      "Artículo 6. Inscripción en el registro general e identi"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title5",
+      "art-27",
+      "Artículo 27. Convalidación de los títulos."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title7",
+      "art-36",
+      "Artículo 36. Tramitación de las habilitaciones."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-100-bis",
+      "Artículo 100 bis. Cesión de datos a las entidades respo"
     ]
   ],
   "emancipacion": [
@@ -29473,6 +30103,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-7",
       "Artículo 7. Distribución de la financiación entre las l"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "emprendedor": [
@@ -29675,6 +30311,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-79",
       "Artículo 79. Concesión y justificación de subvenciones "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-57",
+      "Artículo 57. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-72",
+      "Artículo 72. Régimen transitorio de la reducción de ing"
     ]
   ],
   "embalaje": [
@@ -30025,6 +30673,60 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-56",
       "Artículo 56. Identificación y marcado."
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-6",
+      "Artículo 6. Plazos de aplicación de los nuevos precios "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-30",
+      "Artículo 30. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías de información."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-50",
+      "Artículo 50. Medicamentos homeopáticos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-79",
+      "Artículo 79. La receta médica y la prescripción hospita"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-80",
+      "Artículo 80. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas a adoptar en el programa nacional "
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-19",
+      "Artículo 19. Animales y productos sin transformación co"
     ]
   ],
   "emprenda": [
@@ -30311,6 +31013,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Clases de operadores registrados."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-7",
+      "Artículo 7. Controles oficiales y otras actividades ofi"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-19",
+      "Artículo 19. Animales y productos sin transformación co"
     ]
   ],
   "emplazamientos": [
@@ -30589,6 +31309,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de los establecimientos de fabri"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-132",
+      "Artículo 132. Obediencia de las señales."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-35",
+      "Artículo 35. Sistema Nacional de Verificación de la Sos"
     ]
   ],
   "empieza": [
@@ -30719,6 +31457,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-46",
       "Artículo 46. Conversión y amortización de los instrumen"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-10",
+      "Artículo 10. Obligación de información de los destinata"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-7",
+      "Artículo 7. Emisión de perturbaciones y contaminantes."
     ]
   ],
   "embargables": [
@@ -31131,6 +31881,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-18-bis",
       "Artículo 18 bis. La Dirección de Tecnologías Disruptiva"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-25",
+      "Artículo 25. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-26",
+      "Artículo 26. Reglas específicas sobre comunicaciones co"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-39",
+      "Artículo 39. Enfermedades emergentes."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title6",
+      "art-44",
+      "Artículo 44. Plan de contingencia para enfermedades eme"
     ]
   ],
   "emisoras": [
@@ -31373,6 +32147,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-2",
       "Artículo 2. Registros oficiales."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
     ]
   ],
   "emisor": [
@@ -32931,6 +33711,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-121",
       "Artículo 121. Incentivos respecto al asesoramiento inde"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
     ]
   ],
   "emplazamiento": [
@@ -33695,6 +34481,66 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title11",
       "art-111",
       "Artículo 111. Declaración de utilización de uranio o to"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-12",
+      "Artículo 12. Actividades de patrocinio."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-10",
+      "Artículo 10. Emplazamiento y acondicionamiento de las p"
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo tercero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-18",
+      "Artículo 18. Base imponible."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title4",
+      "art-26",
+      "Artículo 26. Emisión de créditos de electricidad renova"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-33",
+      "Artículo 33. Sistema de balance de masa y transformació"
     ]
   ],
   "emplazar": [
@@ -34373,6 +35219,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-66-bis",
       "Artículo 66 bis. Estadísticas."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-trece",
+      "Artículo trece."
     ]
   ],
   "emitirlo": [
@@ -34937,6 +35795,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-35",
       "Artículo 35. Plazos para la notificación de participaci"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho."
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-9",
+      "Artículo 9. Procedimiento de interconexión entre plataf"
     ]
   ],
   "emitiendose": [
@@ -35091,6 +35961,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-51",
+      "Artículo 51. Clases de servicios sociales."
     ]
   ],
   "emana": [
@@ -35105,6 +35981,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-117",
       "Artículo 117"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title5",
+      "art-27",
+      "Artículo 27. Convalidación de los títulos."
     ]
   ],
   "embajadas": [
@@ -35739,6 +36621,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-3",
       "Artículo 3. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-21",
+      "Artículo 21. Acreditación de los requisitos."
     ]
   ],
   "empadronada": [
@@ -35767,6 +36655,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-22",
       "Artículo 22. Habilitación de un tramo de avales para la"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title2",
+      "art-8",
+      "Artículo 8. Consideración del domicilio en supuestos es"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title7",
+      "art-37",
+      "Artículo 37. Obligación del Ayuntamiento de comunicar l"
     ]
   ],
   "emanar": [
@@ -35801,6 +36701,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-114",
       "Artículo 114. Relaciones financieras con las Entidades "
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title9",
+      "art-65",
+      "Artículo 65. Actuaciones coordinadas en salud pública y"
     ]
   ],
   "emitiera": [
@@ -35889,6 +36795,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Declaración oficial de las enfermedades de "
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-39",
+      "Artículo 39. Enfermedades emergentes."
     ]
   ],
   "emblematicos": [
@@ -35941,6 +36853,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Principios generales para la publicidad"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-9",
+      "Artículo 9. Principio de responsabilidad social."
     ]
   ],
   "emblemas": [
@@ -37825,6 +38743,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title2",
+      "art-5",
+      "Artículo 5. Titulares del ingreso mínimo vital."
     ]
   ],
   "emplazando": [
@@ -38023,6 +38947,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido preceptivo de la solicitud."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title2",
+      "art-6",
+      "Artículo 6. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-21",
+      "Artículo 21. Acreditación de los requisitos."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title4",
+      "art-28",
+      "Artículo 28. Tramitación."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title7",
+      "art-37",
+      "Artículo 37. Obligación del Ayuntamiento de comunicar l"
     ]
   ],
   "emprendidas": [
@@ -38379,6 +39327,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title43",
       "art-45-7",
       "Artículo 45. Medidas de protección del estado de las ma"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-52",
+      "Artículo 52. Centros ocupacionales."
     ]
   ],
   "embajador": [
@@ -38819,6 +39773,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-145",
+      "Artículo 145. Señales de reglamentación. Objeto, clases"
     ]
   ],
   "embarques": [
@@ -38859,6 +39819,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-26",
       "Artículo 26. Personas ajenas a la tripulación y al pasa"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title3",
+      "art-15",
+      "Artículo 15. Reglas generales sobre la realización de l"
     ]
   ],
   "embarco": [
@@ -39257,6 +40223,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-33-5",
       "Artículo 33. Vertidos de aguas residuales."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-11",
+      "Artículo 11. Principio de protección de menores de edad"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title4",
+      "art-37",
+      "Artículo 37. Responsabilidad."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de los establecimientos de fabri"
     ]
   ],
   "embalados": [
@@ -39703,6 +40687,68 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-65",
       "Artículo 65. Reconocimiento y ejecución de los procedim"
+    ]
+  ],
+  "embriotoxicidad": [
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-12",
+      "Artículo 12. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-28",
+      "Artículo 28. Garantías de seguridad."
+    ]
+  ],
+  "emancipada": [
+    [
+      "BOE-A-2021-21007",
+      "title2",
+      "art-5",
+      "Artículo 5. Titulares del ingreso mínimo vital."
+    ]
+  ],
+  "emprenderse": [
+    [
+      "BOE-A-2022-21135",
+      "title6",
+      "art-27",
+      "Artículo 27. Programa de controles oficiales."
+    ]
+  ],
+  "embalen": [
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-19",
+      "Artículo 19. Animales y productos sin transformación co"
+    ]
+  ],
+  "empotramiento": [
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-11",
+      "Artículo 11. Generalidades. Condiciones técnicas."
+    ]
+  ],
+  "embutidas": [
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-49",
+      "Artículo 49. Caracteres, dimensiones y otros requisitos"
+    ]
+  ],
+  "empujen": [
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-122",
+      "Artículo 122. Circulación por la calzada o el arcén."
     ]
   ]
 };

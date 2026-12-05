@@ -229,6 +229,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title5",
       "art-30",
       "Artículo 30. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "fcfinvigencia": [
@@ -283,11 +289,23 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title2",
       "art-16",
       "Artículo 16. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "fcas": [
     [
       "BOE-A-2022-22128",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2018-9268",
       "title5",
       "art-55",
       "Artículo 55. Fondo de Cooperación para Agua y Saneamien"

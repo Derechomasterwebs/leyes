@@ -655,6 +655,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-74",
       "Artículo 74. Especialidades de las sociedades gestoras "
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title2",
+      "art-5",
+      "Artículo 5. Titulares del ingreso mínimo vital."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-21",
+      "Artículo 21. Sujetos habilitados a la obtención de cert"
     ]
   ],
   "ostenten": [
@@ -2855,6 +2867,30 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-93",
       "Artículo 93. Organismo rector."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-86-bis",
+      "Artículo 86 bis. Régimen de cobranza."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title11",
+      "art-70",
+      "Artículo 70. Composición."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title11",
+      "art-74",
+      "Artículo 74. Comisiones y grupos de trabajo."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-trece",
+      "Artículo trece."
     ]
   ],
   "oscilaciones": [
@@ -2887,6 +2923,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-19",
       "Artículo 19. Prestaciones por razones de necesidad."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-veintinueve",
+      "Artículo veintinueve."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-23",
+      "Artículo 23. Vehículos de tracción animal."
     ]
   ],
   "ostentaran": [
@@ -3045,6 +3093,42 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-61",
       "Artículo 61. Intervención en caso de tratamientos trans"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro."
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibición de reventa por consumidores y u"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-39",
+      "Artículo 39. Vehículos en régimen de matrícula diplomát"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-21",
+      "Artículo 21. Sujetos habilitados a la obtención de cert"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-22",
+      "Artículo 22. Sujetos obligados al reporte de informació"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title4",
+      "art-25",
+      "Artículo 25. Sujetos del mecanismo de créditos de elect"
     ]
   ],
   "ostentada": [
@@ -3637,6 +3721,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-48",
       "Artículo 48. La Presidencia de la Agencia Española de P"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-35",
+      "Artículo 35. Utilización de los carriles en función de "
     ]
   ],
   "ostentan": [
@@ -3885,6 +3975,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-6",
       "Artículo 6. Comité de Autorizaciones de Uso Terapéutico"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-54",
+      "Artículo 54. De la Comisión Permanente de la Sequía de "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-114",
+      "Artículo 114. Sanciones."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ostentando": [
@@ -4025,6 +4133,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-7",
       "Artículo 7. Reversibilidad de la representación de los "
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-67",
+      "Artículo 67. Otra documentación."
     ]
   ],
   "ostentaria": [
@@ -4143,6 +4257,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-34",
       "Artículo 34. Contenido de la notificación de las partic"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-21",
+      "Artículo 21. Acreditación de los requisitos."
     ]
   ],
   "oscilara": [
@@ -4217,6 +4337,30 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-100",
+      "Artículo 100. Alumbrado de largo alcance o carretera."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-144",
+      "Artículo 144. Señales de advertencia de peligro. Objeto"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-145",
+      "Artículo 145. Señales de reglamentación. Objeto, clases"
     ]
   ],
   "ostentarse": [
@@ -4485,6 +4629,22 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-14",
       "Art. 14."
+    ]
+  ],
+  "ostomia": [
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-27",
+      "Artículo 27. Condiciones básicas de accesibilidad y no "
+    ]
+  ],
+  "osteichthyes": [
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

@@ -6979,6 +6979,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-154",
       "Artículo 154. Requisitos relativos al órgano de adminis"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-95",
+      "Artículo 95. Infracciones."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title3",
+      "art-7",
+      "Artículo 7. Vigilancia de la resistencia a los antimicr"
     ]
   ],
   "ampararse": [
@@ -7259,6 +7271,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-103",
       "Artículo 103. Declaración y estudios adicionales."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-18",
+      "Artículo 18. Exclusividad de datos."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-17",
+      "Artículo 17. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-24",
+      "Artículo 24. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-27",
+      "Artículo 27. Suplemento de crédito en el Ministerio de "
     ]
   ],
   "ambientales": [
@@ -9335,6 +9371,60 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-25",
       "Artículo 25. Tratamiento de datos en el ámbito de la fu"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-77",
+      "Artículo 77. Exenciones en las operaciones asimiladas a"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title4",
+      "art-20",
+      "Artículo 20. Documento de movimiento."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de mantenimiento de registros "
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-14",
+      "Artículo 14. Masas y dimensiones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-45",
+      "Artículo 45. Boletines de circulación."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-46",
+      "Artículo 46. Condiciones para circular con estos permis"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-48",
+      "Artículo 48. Supuestos y requisitos para su concesión."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-48-bis",
+      "Artículo 48 bis. Supuestos y requisitos para su concesi"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-28-2",
+      "Artículo 28. Obligaciones de los participantes."
     ]
   ],
   "ampliar": [
@@ -9931,6 +10021,54 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-146",
       "Artículo 146. Requisito de autorización."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-34",
+      "Artículo 34. Exclusividad de datos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-113",
+      "Artículo 113. Infracciones en materia de productos cosm"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-21",
+      "Artículo 21. Actualización de la cartera de servicios d"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-16",
+      "Artículo 16. Plazos de identificación."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-9",
+      "Artículo 9. Traslado de animales entre explotaciones de"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-25",
+      "Artículo 25. Sacrificio."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-35",
+      "Artículo 35. Sacrificio."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-40",
+      "Artículo 40. Sacrificio."
     ]
   ],
   "amplitud": [
@@ -10065,6 +10203,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-60",
+      "Artículo 60. Personal especializado."
     ]
   ],
   "ampliando": [
@@ -10347,6 +10491,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title12",
       "art-116",
       "Artículo 116. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-11",
+      "Artículo 11. De las ampliaciones e incorporaciones de c"
     ]
   ],
   "ampare": [
@@ -11029,6 +11179,66 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-12",
       "Artículo 12. Modificaciones estatutarias."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-10",
+      "Artículo 10. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-11",
+      "Artículo 11. De las ampliaciones e incorporaciones de c"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-9",
+      "Artículo 9. Autorización y registro."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-25",
+      "Artículo 25. Autorización y registro."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-17",
+      "Artículo 17. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-24",
+      "Artículo 24. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-27",
+      "Artículo 27. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "ampliaran": [
@@ -11129,6 +11339,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-11",
       "Art. 11."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-119",
+      "Artículo 119. Exenciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-10-2",
+      "Artículo 10. Servicios sanitarios."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-24-2",
+      "Artículo 24. Servicios sanitarios."
     ]
   ],
   "amejoramiento": [
@@ -11199,6 +11433,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11. Información sobre las transacciones comerc"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-4",
+      "Artículo 4. Pauta de vacunación."
     ]
   ],
   "amarillo": [
@@ -11297,6 +11537,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-21",
       "Artículo 21. Manteca de palma."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-123",
+      "Artículo 123. Visibilidad del peatón."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-127",
+      "Artículo 127. Normas especiales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-9-2",
+      "Artículo 9. Condiciones de la circulación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-23-2",
+      "Artículo 23. Condiciones de la circulación."
     ]
   ],
   "ampara": [
@@ -11371,6 +11635,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-20",
       "Artículo 20. Sistemas de información crediticia."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-16",
+      "Artículo 16. Sacrificio en mataderos."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-44",
+      "Artículo 44. Supuestos y requisitos para su concesión."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-48",
+      "Artículo 48. Supuestos y requisitos para su concesión."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-48-bis",
+      "Artículo 48 bis. Supuestos y requisitos para su concesi"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-36",
+      "Artículo 36. Acreditación de la verificación de las car"
     ]
   ],
   "ampliarse": [
@@ -11637,6 +11931,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-24",
       "Art. 24."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-21",
+      "Artículo 21. Inscripción en el registro."
     ]
   ],
   "amortizacion": [
@@ -12813,6 +13113,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-12",
       "Artículo 12. Evaluación de los planes de recuperación."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por maternidad."
+    ],
+    [
+      "BOE-A-2026-19846",
+      "title1",
+      "art-7",
+      "Artículo 7. Ingreso del capital coste de la pensión de "
     ]
   ],
   "amortizar": [
@@ -12937,6 +13249,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-30",
       "Artículo 30. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-10-2",
+      "Artículo 10. Servicios sanitarios."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-24-2",
+      "Artículo 24. Servicios sanitarios."
     ]
   ],
   "ampliados": [
@@ -12993,6 +13323,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-28",
       "Artículo 28. Levantamiento de la suspensión de los plaz"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-50",
+      "Artículo 50. Límites de velocidad en vías urbanas y tra"
     ]
   ],
   "amortizaciones": [
@@ -13175,6 +13511,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen aplicable a la revisión periódica n"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-48",
+      "Artículo 48. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-68",
+      "Artículo 68. Reducción de las rentas procedentes de det"
     ]
   ],
   "ampliada": [
@@ -13563,6 +13911,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title4",
+      "art-73",
+      "Artículo 73. Observatorio Estatal de la Discapacidad."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title1",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 51/2003, de 2 de dic"
     ]
   ],
   "amparandose": [
@@ -13867,6 +14233,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-120",
       "Artículo 120. Incentivos."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-41",
+      "Artículo 41. Notificaciones operacionales limitadas de "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-16",
+      "Artículo 16. Ampliación temporal de la ayuda extraordin"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-20",
+      "Artículo 20. Ampliación temporal de la ayuda compensato"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-27",
+      "Artículo 27. Investigación epidemiológica."
     ]
   ],
   "amplie": [
@@ -13955,6 +14345,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "amortizados": [
@@ -14081,6 +14477,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-57",
       "Artículo 57. Contenido de las prestaciones sanitarias."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-102",
+      "Artículo 102. Aportación de los usuarios y sus benefici"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-8-ter",
+      "Artículo 8 ter. Cartera común suplementaria del Sistema"
     ]
   ],
   "amparado": [
@@ -14305,6 +14713,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-19",
       "Artículo 19. Tratamiento de datos de contacto, de empre"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-16",
+      "Artículo 16. Sacrificio en mataderos."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-33",
+      "Artículo 33. Tramitación."
     ]
   ],
   "amparara": [
@@ -14325,6 +14745,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales de las actuaciones de "
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones técnicas de los dispositivos d"
     ]
   ],
   "amortizado": [
@@ -14459,6 +14885,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-190",
       "Artículo 190."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title4",
+      "art-72",
+      "Artículo 72. Iniciativa privada."
     ]
   ],
   "amonestados": [
@@ -14703,6 +15135,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title18",
       "art-45-6",
       "Artículo 45. Normas generales relativas a las concesion"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-86",
+      "Artículo 86. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-17",
+      "Artículo 17. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-24",
+      "Artículo 24. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-27",
+      "Artículo 27. Suplemento de crédito en el Ministerio de "
     ]
   ],
   "amenazados": [
@@ -14945,6 +15401,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-81",
       "Art. 81."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-51",
+      "Artículo 51. Medicamentos de plantas medicinales."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-112",
+      "Artículo 112. Infracciones en materia de productos sani"
     ]
   ],
   "amenazada": [
@@ -15095,6 +15569,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-42",
       "Artículo 42. Supuestos sometidos a autorización previa "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-51",
+      "Artículo 51. Exención del canon de regulación y de la t"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control en las partidas present"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-43",
+      "Artículo 43. Supuestos y requisitos para su concesión."
     ]
   ],
   "amateur": [
@@ -15515,6 +16007,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-52",
       "Artículo 52. Deber de colaboración."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres."
     ]
   ],
   "amortizadas": [
@@ -15777,6 +16275,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-38-5",
       "Artículo 38. Ocupación o utilización de terrenos de dom"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title6",
+      "art-32",
+      "Artículo 32. Normas especiales para las escuelas y fede"
     ]
   ],
   "amplios": [
@@ -15999,6 +16503,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-9",
       "Artículo 9. Categorías especiales de datos."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-40",
+      "Artículo 40. Vehículos en régimen de matrícula turístic"
     ]
   ],
   "amenace": [
@@ -16113,6 +16629,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-53",
       "Artículo 53. Imposibilidad de corte a los suministros d"
+    ],
+    [
+      "BOE-A-2024-22438",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad y objeto de la norma."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-14",
+      "Artículo 14. Prestación de atención sociosanitaria."
     ]
   ],
   "aminorar": [
@@ -16133,6 +16661,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title43",
       "art-41-9",
       "Artículo 41. Vertidos directos de contaminantes en agua"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title1",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-15",
+      "Artículo 15. Dimensiones de la carga."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-86",
+      "Artículo 86. Obligaciones de su conductor."
     ]
   ],
   "amoniaco": [
@@ -16533,6 +17079,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-15",
       "Artículo 15. Cooperación internacional para la conserva"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title5",
+      "art-19",
+      "Artículo 19. Duración y obligaciones de la autorización"
     ]
   ],
   "america": [
@@ -17099,6 +17651,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-16",
+      "Artículo 16. Sacrificio en mataderos."
     ]
   ],
   "amigable": [
@@ -17191,6 +17749,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-57",
       "Artículo 57. Contenido de las prestaciones sanitarias."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-107",
+      "Artículo 107. Fundamentos de los sistemas de informació"
     ]
   ],
   "amarras": [
@@ -17391,6 +17955,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Principio de desarrollo territorial y urban"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitaciones a la circulación."
     ]
   ],
   "amplificacion": [
@@ -17587,6 +18157,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Arrendamientos excluidos."
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "amonico": [
@@ -17613,6 +18189,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-96",
       "Art. 96. Emergencias."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Abonos a base de nitrato amónico con al"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title2",
+      "art-8",
+      "Artículo 8. Envasado."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos del fabricante."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title7",
+      "art-30",
+      "Artículo 30. Medidas de control."
     ]
   ],
   "amamanten": [
@@ -17669,6 +18269,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-84",
       "Art. 84. Almacenamiento."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-13-2",
+      "Artículo 13. Personal auxiliar."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-27-2",
+      "Artículo 27. Personal auxiliar."
     ]
   ],
   "amnistiables": [
@@ -17693,6 +18305,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "amonestar": [
@@ -17907,6 +18525,38 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-25",
       "Artículo 25. Comprobación material de la inversión."
+    ]
+  ],
+  "ampicilina": [
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones que debe cumplir la prueba de "
+    ]
+  ],
+  "amoxicilina": [
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones que debe cumplir la prueba de "
+    ]
+  ],
+  "aminoacidos": [
+    [
+      "BOE-A-2013-1275",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "amarradas": [
+    [
+      "BOE-A-2015-11722",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de los municipios."
     ]
   ]
 };

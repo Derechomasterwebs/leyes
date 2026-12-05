@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["15"] = {
       "art-307",
       "Artículo 307. Infracciones por incumplimiento de las ob"
     ]
+  ],
+  "152a": [
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-85",
+      "Artículo 85. Tipo Impositivo."
+    ]
   ]
 };

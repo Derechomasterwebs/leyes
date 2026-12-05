@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["13"] = {
       "title2",
       "art-26",
       "Artículo 26. Suplementos de crédito en el presupuesto d"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "131m": [
@@ -29,6 +35,14 @@ window.BOE_SEARCH_SHARDS["13"] = {
       "title2",
       "art-2",
       "Artículo 2. Disposiciones comunes aplicables a las ayud"
+    ]
+  ],
+  "134a": [
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-85",
+      "Artículo 85. Tipo Impositivo."
     ]
   ]
 };

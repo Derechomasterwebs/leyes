@@ -61,6 +61,24 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-5",
       "Artículo 5. Laboratorios participantes y acreditación."
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para operar como plataforma pri"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-19",
+      "Artículo 19. Laboratorio de análisis."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title7",
+      "art-31",
+      "Artículo 31. Laboratorios."
     ]
   ],
   "iet": [

@@ -3387,6 +3387,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-11",
       "Artículo 11. Transparencia e información al afectado."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-93",
+      "Artículo 93. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title2",
+      "art-7",
+      "Artículo 7. Del aprendizaje en la Formación Reglada."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control en las partidas present"
     ]
   ],
   "facultad": [
@@ -5487,6 +5511,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-3",
       "Artículo 3. Principio de desarrollo territorial y urban"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-62",
+      "Artículo 62. Voluntariado."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title5",
+      "art-45",
+      "Artículo 45. Iniciativa sectorial de investigación en s"
     ]
   ],
   "favorables": [
@@ -5957,6 +6005,78 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-48",
       "Artículo 48. La Presidencia de la Agencia Española de P"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title5",
+      "art-59",
+      "Artículo 59. Garantías de idoneidad."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-43",
+      "Artículo 43. Empresas para la inclusión laboral de las "
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title4",
+      "art-68",
+      "Artículo 68. Contenido de las medidas de acción positiv"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title1",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-7",
+      "Artículo 7. Controles oficiales y otras actividades ofi"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-19",
+      "Artículo 19. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-34",
+      "Artículo 34. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-37",
+      "Artículo 37. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-39",
+      "Artículo 39. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-42",
+      "Artículo 42. Movimiento y reposición."
     ]
   ],
   "favorecer": [
@@ -7065,6 +7185,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-52",
       "Artículo 52. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-48",
+      "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title2",
+      "art-6",
+      "Artículo 6. Modalidades de reparto."
     ]
   ],
   "facultada": [
@@ -7241,6 +7373,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-46",
       "Artículo 46. Cómputo de las participaciones en empresas"
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title2",
+      "art-1",
+      "Artículo 1. Ambito de aplicación y definiciones."
     ]
   ],
   "facturar": [
@@ -7899,6 +8037,84 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title12",
       "art-122",
       "Artículo 122. Inspectores."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-24",
+      "Artículo 24. Garantías de disponibilidad de medicamento"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-42",
+      "Artículo 42. Requisitos de las fórmulas magistrales."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-48",
+      "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-79",
+      "Artículo 79. La receta médica y la prescripción hospita"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-101",
+      "Artículo 101. Obligaciones de los pacientes."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-112",
+      "Artículo 112. Infracciones en materia de productos sani"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-28",
+      "Artículo 28. Garantías de calidad y servicios de refere"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title4",
+      "art-22",
+      "Artículo 22. Realización de los reconocimientos psicofí"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title5",
+      "art-26",
+      "Artículo 26. Validez de los títulos y tarjetas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-22",
+      "Artículo 22. Pruebas de detección alcohólica mediante e"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-23",
+      "Artículo 23. Práctica de las pruebas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-28",
+      "Artículo 28. Pruebas para la detección de sustancias es"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-92",
+      "Artículo 92. Tablón Edictal de Sanciones de Tráfico (TE"
     ]
   ],
   "facilitada": [
@@ -8699,6 +8915,54 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-27",
       "Artículo 27. Tratamiento de datos relativos a infraccio"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-79",
+      "Artículo 79. Servicios de telecomunicaciones, de radiod"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title4",
+      "articulo-setenta-y-ocho",
+      "Artículo setenta y ocho."
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title4",
+      "art-15",
+      "Artículo 15. Sistema de Información sobre consumo de me"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-97",
+      "Artículo 97. Información económica."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-106",
+      "Artículo 106. Gestión de información sobre prestación f"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificación y actualización de la cuantía"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-23",
+      "Artículo 23. Cesión de datos y confidencialidad de los "
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-17",
+      "Artículo 17. Introducción de animales de especies porta"
     ]
   ],
   "falta": [
@@ -10715,6 +10979,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-19",
       "Artículo 19. Revocación del derecho."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title8",
+      "art-39",
+      "Artículo 39. Sanciones."
     ]
   ],
   "facultado": [
@@ -11101,6 +11371,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-65",
       "Artículo 65. Reconocimiento y ejecución de los procedim"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-84",
+      "Artículo 84. Impuesto Especial sobre la Electricidad."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title7",
+      "art-35",
+      "Artículo 35. Requisitos de las habilitaciones."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-7",
+      "Artículo 7. Otras obligaciones."
     ]
   ],
   "faciliten": [
@@ -12491,6 +12779,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-77",
+      "Artículo 77. Garantías de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-17",
+      "Artículo 17. Apoyo para la actividad profesional."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title10",
+      "art-68",
+      "Artículo 68. Redes de conocimiento."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 49/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diez",
+      "Artículo diez."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-152",
+      "Artículo 152. Normas básicas relativas a movilidad y es"
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-49-1960-de-21-de-jul",
+      "Artículo segundo. Modificación de la Ley 49/1960, de 21"
     ]
   ],
   "familiar": [
@@ -14807,6 +15137,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-ochenta-y-ocho",
+      "Artículo ochenta y ocho."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-21",
+      "Artículo 21. Acreditación de los requisitos."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title4",
+      "art-17-bis",
+      "Artículo 17 bis. Subproductos conforme a la Ley 7/2022,"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title4",
+      "art-17-ter",
+      "Artículo 17 ter. Subproductos de la industria alimentar"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title8",
+      "art-44",
+      "Artículo 44. Infracciones y sanciones."
     ]
   ],
   "fases": [
@@ -16287,6 +16647,54 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-16",
       "Artículo 16. Cooperación con autoridades de otros Estad"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-106",
+      "Artículo 106. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-38",
+      "Artículo 38. Prórroga de la tarifa último recurso de ga"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-45",
+      "Artículo 45. Valores unitarios de aplicación para la fi"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title7",
+      "art-30",
+      "Artículo 30. Medidas de control."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-23",
+      "Artículo 23. Base liquidable en el almacenamiento centr"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-33",
+      "Artículo 33. Sistema de balance de masa y transformació"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-36",
+      "Artículo 36. Acreditación de la verificación de las car"
     ]
   ],
   "facturas": [
@@ -17239,6 +17647,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-42",
       "Art. 42."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de las etiquetas y de los docume"
     ]
   ],
   "fase": [
@@ -19537,6 +19951,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-3",
       "Artículo 3. Principio de desarrollo territorial y urban"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title5",
+      "art-19",
+      "Artículo 19. Duración y obligaciones de la autorización"
     ]
   ],
   "facilitara": [
@@ -20555,6 +20975,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-28",
       "Artículo 28. Órganos operativos."
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones generales de los operadores."
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title4",
+      "art-28",
+      "Artículo 28. Obligaciones de colaboración."
     ]
   ],
   "factores": [
@@ -23167,6 +23599,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-95",
       "Artículo 95. Derecho de portabilidad en servicios de re"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-117",
+      "Artículo 117. Cinturones de seguridad y sistemas de ret"
     ]
   ],
   "familia": [
@@ -25039,6 +25477,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-segundo-trafico-circulacion-de-vehiculos-a-motor-y-",
       "Artículo segundo. Tráfico, Circulación de Vehículos a M"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-106",
+      "Artículo 106. Tratamiento residual del vehículo."
     ]
   ],
   "facultativa": [
@@ -25227,6 +25671,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-39",
       "Art. 39."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-43",
+      "Artículo 43. Requisitos de los preparados oficinales."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de los ciudadanos en el conjunto d"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-8-ter",
+      "Artículo 8 ter. Cartera común suplementaria del Sistema"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-14",
+      "Artículo 14. Bebidas alcohólicas y drogas."
     ]
   ],
   "facultadas": [
@@ -25349,6 +25829,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Documento de la emisión."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-55",
+      "Artículo 55. Puesta en servicio y ejecución de sondeos "
     ]
   ],
   "fabricacion": [
@@ -26517,6 +27003,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-95",
       "Artículo 95. Información relativa a los instrumentos fi"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-86",
+      "Artículo 86. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-23",
+      "Artículo 23. Comunicaciones comerciales en servicios de"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-11",
+      "Artículo 11. Generalidades. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-86",
+      "Artículo 86. Obligaciones de su conductor."
     ]
   ],
   "falsa": [
@@ -26777,6 +27287,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-73",
       "Artículo 73. Personas legitimadas para ejercitar la acc"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-8",
+      "Artículo 8. Principio de veracidad."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-13",
+      "Artículo 13. Actividades de promoción."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-14",
+      "Artículo 14. Aplicaciones de juego gratuito."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-52",
+      "Artículo 52. Publicidad."
     ]
   ],
   "falseados": [
@@ -27219,6 +27759,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title13",
       "art-126",
       "Artículo 126. Infracciones de los asegurados y benefici"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title8",
+      "art-38",
+      "Artículo 38. Infracciones y sujetos responsables."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title5",
+      "art-21",
+      "Artículo 21. Extinción de autorizaciones de ensayos con"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-23",
+      "Artículo 23. Revisión de la inscripción."
     ]
   ],
   "favorecida": [
@@ -27245,6 +27803,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-245-bis",
       "Artículo 245 bis. Tramitación y decisión de la solicitu"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-32",
+      "Artículo 32. Tramitación."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-37",
+      "Artículo 37. Tramitación."
     ]
   ],
   "farmaceuticos": [
@@ -27655,6 +28225,204 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-32",
       "Artículo 32. Derechos adquiridos en la República Democr"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title4",
+      "art-13",
+      "Artículo 13. Comunicación, disponibilidad y acceso al N"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title3",
+      "art-3",
+      "Artículo 3. Garantías de abastecimiento y dispensación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title3",
+      "art-4",
+      "Artículo 4. Garantías de independencia."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-12",
+      "Artículo 12. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-28",
+      "Artículo 28. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías de información."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-38",
+      "Artículo 38. Distribución y dispensación de medicamento"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-41",
+      "Artículo 41. Sistema Español de Farmacovigilancia de me"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-42",
+      "Artículo 42. Requisitos de las fórmulas magistrales."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-43",
+      "Artículo 43. Requisitos de los preparados oficinales."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-44",
+      "Artículo 44. Formulario Nacional."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title5",
+      "art-60",
+      "Artículo 60. Garantías de respeto a los postulados étic"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-64",
+      "Artículo 64. Garantías para la correcta fabricación de "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-66",
+      "Artículo 66. Fabricación por terceros."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-69",
+      "Artículo 69. Exigencias de funcionamiento."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title7",
+      "art-72",
+      "Artículo 72. Importaciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title8",
+      "art-75",
+      "Artículo 75. Registro de laboratorios farmacéuticos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-85",
+      "Artículo 85. Farmacia hospitalaria."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-86",
+      "Artículo 86. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-90",
+      "Artículo 90. Garantías de trazabilidad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-94",
+      "Artículo 94. Fijación de precios."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-100",
+      "Artículo 100. Fomento de la competencia y la competitiv"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-107",
+      "Artículo 107. Fundamentos de los sistemas de informació"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-108",
+      "Artículo 108. Inspección."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones en materia de medicamentos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-114",
+      "Artículo 114. Sanciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-120",
+      "Artículo 120. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title3",
+      "art-33",
+      "Artículo 33. Colaboración de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title11",
+      "art-71",
+      "Artículo 71. Funciones."
     ]
   ],
   "farmaceutica": [
@@ -28005,6 +28773,342 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-38",
       "Artículo 38. Del control financiero de las Entidades ge"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-78",
+      "Artículo 78. Normas sobre determinación y revalorizació"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-3",
+      "Artículo 3. Conjuntos de referencia de medicamentos."
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-5",
+      "Artículo 5. Aplicación del sistema de precios de refere"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-6",
+      "Artículo 6. Plazos de aplicación de los nuevos precios "
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title3",
+      "art-7",
+      "Artículo 7. Sistema de agrupaciones homogéneas de medic"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title3",
+      "art-8",
+      "Artículo 8. Agrupaciones homogéneas de medicamentos, fi"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title3",
+      "art-9",
+      "Artículo 9. Bajadas voluntarias de precios sin cambio d"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title4",
+      "art-10",
+      "Artículo 10. Concepto, naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title4",
+      "art-11",
+      "Artículo 11. Información a recoger en el Nomenclátor of"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title4",
+      "art-12",
+      "Artículo 12. Actualización del Nomenclátor oficial de l"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title4",
+      "art-13",
+      "Artículo 13. Comunicación, disponibilidad y acceso al N"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title4",
+      "art-15",
+      "Artículo 15. Sistema de Información sobre consumo de me"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-9",
+      "Artículo 9. Autorización y registro."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-22",
+      "Artículo 22. Suspensión y revocación de la autorización"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-25",
+      "Artículo 25. Autorización y registro."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías de información."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-33",
+      "Artículo 33. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-69",
+      "Artículo 69. Exigencias de funcionamiento."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-79",
+      "Artículo 79. La receta médica y la prescripción hospita"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-83",
+      "Artículo 83. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-85",
+      "Artículo 85. Farmacia hospitalaria."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-86",
+      "Artículo 86. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-89",
+      "Artículo 89. Sustitución por el farmacéutico."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-91",
+      "Artículo 91. Principio de igualdad territorial y coordi"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-92",
+      "Artículo 92. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-93",
+      "Artículo 93. Exclusión de la prestación farmacéutica de"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-94",
+      "Artículo 94. Fijación de precios."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-95",
+      "Artículo 95. Del Comité Asesor para la Financiación de "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-96",
+      "Artículo 96. Revisión del precio."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-97",
+      "Artículo 97. Información económica."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-98",
+      "Artículo 98. Sistema de precios de referencia."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-99",
+      "Artículo 99. Sistema de precios seleccionados."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-100",
+      "Artículo 100. Fomento de la competencia y la competitiv"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-101",
+      "Artículo 101. Obligaciones de los pacientes."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-102",
+      "Artículo 102. Aportación de los usuarios y sus benefici"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-103",
+      "Artículo 103. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-106",
+      "Artículo 106. Gestión de información sobre prestación f"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-107",
+      "Artículo 107. Fundamentos de los sistemas de informació"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones en materia de medicamentos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-112",
+      "Artículo 112. Infracciones en materia de productos sani"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistema especial de prestaciones sociales y"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-9",
+      "Artículo 9. Prestación farmacéutica del sistema especia"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-7",
+      "Artículo 7. Catálogo de prestaciones del Sistema Nacion"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-8-ter",
+      "Artículo 8 ter. Cartera común suplementaria del Sistema"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-8-quater",
+      "Artículo 8 quáter. Cartera común de servicios accesorio"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-16",
+      "Artículo 16. Prestación farmacéutica."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title3",
+      "art-31",
+      "Artículo 31. Ejercicio de las competencias del Estado e"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title3",
+      "art-33",
+      "Artículo 33. Colaboración de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title6",
+      "art-57",
+      "Artículo 57. La tarjeta sanitaria individual."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title11",
+      "art-71",
+      "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-ciento-cinco",
+      "Artículo ciento cinco."
     ]
   ],
   "facilitandoles": [
@@ -28525,6 +29629,54 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-12",
       "Artículo 12. Disposiciones generales sobre ejercicio de"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-ciento-seis-quater",
+      "Artículo ciento seis quáter."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-12",
+      "Artículo 12. Medios de identificación de los lepóridos "
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-8",
+      "Artículo 8. Marcas."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-11",
+      "Artículo 11. Generalidades. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-50",
+      "Artículo 50. Placas de matrícula, distintivos y documen"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-66",
+      "Artículo 66. Prioridad de paso de los conductores sobre"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-141",
+      "Artículo 141. Señales con el brazo y otras."
     ]
   ],
   "facilite": [
@@ -29409,6 +30561,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-151",
       "Artículo 151. Requisitos de difusión y tratamiento de l"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-30",
+      "Artículo 30. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-50",
+      "Artículo 50. Medicamentos homeopáticos."
     ]
   ],
   "faculten": [
@@ -29905,6 +31075,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-152",
       "Artículo 152. Requisitos de difusión y tratamiento de l"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías de información."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de los establecimientos de fabri"
     ]
   ],
   "faculta": [
@@ -30351,6 +31545,54 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-115",
       "Artículo 115. Desclasificación de materiales residuales"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-74",
+      "Artículo 74. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2026-8283",
+      "title2",
+      "art-3",
+      "Artículo 3. Línea de ayudas directas a empresas ferrovi"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-28",
+      "Artículo 28. Línea de ayudas directas a empresas ferrov"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones básicas de las titulaciones de"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-9",
+      "Artículo 9. Atribuciones complementarias de las titulac"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title5",
+      "art-23",
+      "Artículo 23. Otorgamiento de los títulos y expedición d"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title7",
+      "art-35",
+      "Artículo 35. Requisitos de las habilitaciones."
     ]
   ],
   "facultativamente": [
@@ -30413,6 +31655,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title12",
       "art-47",
       "Art. 47."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitaciones a la circulación."
     ]
   ],
   "facilitarles": [
@@ -30469,6 +31717,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-37",
       "Artículo 37. Desarrollo."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-13",
+      "Artículo 13. Prestación de atención especializada."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-14",
+      "Artículo 14. Prestación de atención sociosanitaria."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-69",
+      "Artículo 69. Comportamiento de los demás conductores re"
     ]
   ],
   "favoreceran": [
@@ -30923,6 +32189,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title4",
+      "art-18",
+      "Artículo 18. Visitas y controles."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "fabricaciones": [
@@ -31107,6 +32391,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-90",
       "Artículo 90. Registros."
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title3",
+      "art-14",
+      "Artículo 14. Comunicación"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "favoritismo": [
@@ -31171,6 +32467,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-21",
       "Artículo 21. Prestación patrimonial de carácter público"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-113",
+      "Artículo 113. Infracciones en materia de productos cosm"
     ]
   ],
   "falsee": [
@@ -32659,6 +33961,108 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title12",
       "art-121",
       "Artículo 121. Inspección."
+    ],
+    [
+      "BOE-A-2021-794",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-153-2016-de-1",
+      "Artículo segundo. Modificación del Real Decreto 153/201"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-52",
+      "Artículo 52. Gases medicinales."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-64",
+      "Artículo 64. Garantías para la correcta fabricación de "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title7",
+      "art-72",
+      "Artículo 72. Importaciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title8",
+      "art-76",
+      "Artículo 76. Registro de fabricantes, importadores o di"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-80",
+      "Artículo 80. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos del fabricante."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title3",
+      "art-14",
+      "Artículo 14. Sistemas internos de control de calidad."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title3",
+      "art-15",
+      "Artículo 15. Trazabilidad de los productos fertilizante"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title7",
+      "art-30",
+      "Artículo 30. Medidas de control."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-14",
+      "Artículo 14. Vacunación."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title2",
+      "art-2",
+      "Artículo 2. Registro Nacional de Vehículos."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title2",
+      "art-3",
+      "Artículo 3. Conceptos básicos."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-44",
+      "Artículo 44. Supuestos y requisitos para su concesión."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-47",
+      "Artículo 47. Pruebas o ensayos de investigación extraor"
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title3",
+      "art-14",
+      "Artículo 14. Sistemas internos de control de calidad."
     ]
   ],
   "fabricante": [
@@ -33129,6 +34533,276 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-17",
       "Artículo 17. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-10",
+      "Artículo 10. Garantías exigibles para la autorización d"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-27",
+      "Artículo 27. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-48",
+      "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-64",
+      "Artículo 64. Garantías para la correcta fabricación de "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones en materia de medicamentos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-112",
+      "Artículo 112. Infracciones en materia de productos sani"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones que debe cumplir la prueba de "
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Abonos a base de nitrato amónico con al"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos del fabricante."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title3",
+      "art-13",
+      "Artículo 13. Márgenes de tolerancia."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title3",
+      "art-14",
+      "Artículo 14. Sistemas internos de control de calidad."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title3",
+      "art-15",
+      "Artículo 15. Trazabilidad de los productos fertilizante"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title4",
+      "art-16",
+      "Artículo 16. Declaración de ingredientes."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-21",
+      "Artículo 21. Inscripción en el registro."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-25",
+      "Artículo 25. Contenidos del Registro de productos ferti"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-26",
+      "Artículo 26. Publicidad del Registro de productos ferti"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title6",
+      "art-27",
+      "Artículo 27. Modificación de los anexos."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title6",
+      "art-28",
+      "Artículo 28. Inclusión de nuevos tipos de productos fer"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title7",
+      "art-30",
+      "Artículo 30. Medidas de control."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-11",
+      "Artículo 11. Licencias expedidas por las federaciones d"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title7",
+      "art-35",
+      "Artículo 35. Requisitos de las habilitaciones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title2",
+      "art-3",
+      "Artículo 3. Conceptos básicos."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-8",
+      "Artículo 8. Marcas."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-22-bis",
+      "Artículo 22 bis. Vehículos de movilidad personal."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-25",
+      "Artículo 25. Normas generales."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-49",
+      "Artículo 49. Caracteres, dimensiones y otros requisitos"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-50",
+      "Artículo 50. Placas de matrícula, distintivos y documen"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-117",
+      "Artículo 117. Cinturones de seguridad y sistemas de ret"
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos del fabricante."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title3",
+      "art-13",
+      "Artículo 13. Márgenes de tolerancia."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title3",
+      "art-14",
+      "Artículo 14. Sistemas internos de control de calidad."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title3",
+      "art-15",
+      "Artículo 15. Trazabilidad de los sustratos de cultivo y"
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title4",
+      "art-16",
+      "Artículo 16. Declaración de ingredientes."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title5",
+      "art-21",
+      "Artículo 21. Modificación de los anexos."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title5",
+      "art-22",
+      "Artículo 22. Inclusión de nuevos tipos de sustratos o d"
     ]
   ],
   "facilita": [
@@ -33257,6 +34931,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo segundo. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "facilitadas": [
@@ -33397,6 +35077,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-13",
       "Artículo 13. Comunicación de deficiencias."
+    ],
+    [
+      "BOE-A-2026-19846",
+      "title1",
+      "art-8",
+      "Artículo 8. Ingreso de la fracción de cuota por las per"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-21",
+      "Artículo 21. Actualización de la cartera de servicios d"
     ]
   ],
   "favorecera": [
@@ -33525,6 +35217,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Compatibilidad de la actividad educativa co"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title6",
+      "art-53",
+      "Artículo 53. Sistema de información sanitaria del Siste"
     ]
   ],
   "fabriquen": [
@@ -33623,6 +35321,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-63",
+      "Artículo 63. Autorización del laboratorio farmacéutico."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones en materia de medicamentos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-112",
+      "Artículo 112. Infracciones en materia de productos sani"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-113",
+      "Artículo 113. Infracciones en materia de productos cosm"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Abonos a base de nitrato amónico con al"
     ]
   ],
   "fabricado": [
@@ -33691,6 +35425,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-12",
       "Artículo 12. Condiciones generales de los materiales."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-19",
+      "Artículo 19. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-24",
+      "Artículo 24. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-29",
+      "Artículo 29. Confirmación de la enfermedad"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-34",
+      "Artículo 34. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-39",
+      "Artículo 39. Confirmación de la enfermedad."
     ]
   ],
   "facturacion": [
@@ -34677,6 +36441,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-9",
       "Artículo 9. Productos petrolíferos sujetos a la obligac"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title2",
+      "art-6",
+      "Artículo 6. Inscripción en el registro general e identi"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fabrica": [
@@ -35075,6 +36857,60 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-17",
       "Art. 17."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-cuarenta",
+      "Artículo cuarenta."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diez",
+      "Artículo diez."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-142",
+      "Artículo 142. Señalización circunstancial, elementos de"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "fachadas": [
@@ -35735,6 +37571,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-63",
       "Artículo 63. Verificación de los requisitos de admisión"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-125",
+      "Artículo 125. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-32",
+      "Artículo 32. Tramitación."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-33",
+      "Artículo 33. Tramitación."
     ]
   ],
   "farmacia": [
@@ -36085,6 +37945,318 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos y procedimiento para el establec"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-3",
+      "Artículo 3. Conjuntos de referencia de medicamentos."
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-5",
+      "Artículo 5. Aplicación del sistema de precios de refere"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-6",
+      "Artículo 6. Plazos de aplicación de los nuevos precios "
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title3",
+      "art-7",
+      "Artículo 7. Sistema de agrupaciones homogéneas de medic"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title3",
+      "art-9",
+      "Artículo 9. Bajadas voluntarias de precios sin cambio d"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title4",
+      "art-10",
+      "Artículo 10. Concepto, naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title4",
+      "art-11",
+      "Artículo 11. Información a recoger en el Nomenclátor of"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title4",
+      "art-15",
+      "Artículo 15. Sistema de Información sobre consumo de me"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title3",
+      "art-3",
+      "Artículo 3. Garantías de abastecimiento y dispensación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title3",
+      "art-4",
+      "Artículo 4. Garantías de independencia."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías de información."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-38",
+      "Artículo 38. Distribución y dispensación de medicamento"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-42",
+      "Artículo 42. Requisitos de las fórmulas magistrales."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-43",
+      "Artículo 43. Requisitos de los preparados oficinales."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-44",
+      "Artículo 44. Formulario Nacional."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title5",
+      "art-59",
+      "Artículo 59. Garantías de idoneidad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-64",
+      "Artículo 64. Garantías para la correcta fabricación de "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-66",
+      "Artículo 66. Fabricación por terceros."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-67",
+      "Artículo 67. Garantías de accesibilidad y disponibilida"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-69",
+      "Artículo 69. Exigencias de funcionamiento."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-83",
+      "Artículo 83. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-84",
+      "Artículo 84. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-85",
+      "Artículo 85. Farmacia hospitalaria."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-86",
+      "Artículo 86. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-89",
+      "Artículo 89. Sustitución por el farmacéutico."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-90",
+      "Artículo 90. Garantías de trazabilidad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-91",
+      "Artículo 91. Principio de igualdad territorial y coordi"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-92",
+      "Artículo 92. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-94",
+      "Artículo 94. Fijación de precios."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-98",
+      "Artículo 98. Sistema de precios de referencia."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-101",
+      "Artículo 101. Obligaciones de los pacientes."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-102",
+      "Artículo 102. Aportación de los usuarios y sus benefici"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-105",
+      "Artículo 105. Colaboración entre oficinas de farmacia y"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-106",
+      "Artículo 106. Gestión de información sobre prestación f"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-107",
+      "Artículo 107. Fundamentos de los sistemas de informació"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones en materia de medicamentos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-112",
+      "Artículo 112. Infracciones en materia de productos sani"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-114",
+      "Artículo 114. Sanciones."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title3",
+      "art-30",
+      "Artículo 30. Competencias de la Administración General "
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title3",
+      "art-31",
+      "Artículo 31. Ejercicio de las competencias del Estado e"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title3",
+      "art-33",
+      "Artículo 33. Colaboración de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title6",
+      "art-53",
+      "Artículo 53. Sistema de información sanitaria del Siste"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title11",
+      "art-71",
+      "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title11",
+      "art-72",
+      "Artículo 72. Acciones sanitarias conjuntas."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 39/2007, de 19 de n"
     ]
   ],
   "falsificados": [
@@ -36141,6 +38313,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-36",
       "Artículo 36. El Departamento de Productos Sanitarios."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones en materia de medicamentos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-113",
+      "Artículo 113. Infracciones en materia de productos cosm"
     ]
   ],
   "favorezca": [
@@ -36257,6 +38441,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-97",
       "Artículo 97. Diversidad en la composición del órgano de"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title4",
+      "art-36",
+      "Artículo 36. Formación de pregrado."
     ]
   ],
   "falsificacion": [
@@ -36737,6 +38927,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Unidad de representación y planes de contin"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-94",
+      "Artículo 94. Tasas en materia de Propiedad Industrial: "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-95",
+      "Artículo 95. Tasas en materia de Propiedad Industrial: "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-96",
+      "Artículo 96. Tasas en materia de Propiedad Industrial: "
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-12",
+      "Artículo 12. Otras condiciones."
     ]
   ],
   "fallecieren": [
@@ -36795,6 +39009,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "falsas": [
@@ -37213,6 +39433,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-50",
       "Artículo 50. Objeto."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-63",
+      "Artículo 63. Autorización del laboratorio farmacéutico."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-9",
+      "Artículo 9. Prestación farmacéutica del sistema especia"
     ]
   ],
   "faltando": [
@@ -37911,6 +40161,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-94",
       "Artículo 94. Derecho al olvido en servicios de redes so"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-21",
+      "Artículo 21. Acreditación de los requisitos."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligaciones del titular del vehículo y de"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-100-bis",
+      "Artículo 100 bis. Cesión de datos a las entidades respo"
     ]
   ],
   "fallado": [
@@ -38259,6 +40527,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-79",
       "Art. 79."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones en materia de medicamentos."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-17",
+      "Artículo 17. Dispositivos facultativos de alumbrado y s"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-20",
+      "Artículo 20. Condicionamiento de los dispositivos en fu"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-14",
+      "Artículo 14. Bebidas alcohólicas y drogas."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-77",
+      "Artículo 77. Infracciones muy graves."
     ]
   ],
   "faltaren": [
@@ -38413,6 +40723,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-78",
+      "Artículo 78. Normas sobre determinación y revalorizació"
     ]
   ],
   "falsedades": [
@@ -38597,6 +40919,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-39",
       "Artículo 39. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-sesenta-y-tres",
+      "Artículo sesenta y tres."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title5",
+      "art-18",
+      "Artículo 18. Registro oficial de empresas que realicen "
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title7",
+      "art-35",
+      "Artículo 35. Requisitos de las habilitaciones."
     ]
   ],
   "facilitan": [
@@ -38653,6 +40999,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "favorecen": [
@@ -38703,6 +41055,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-40",
       "Artículo 40. Cuidado de la salud."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-18",
+      "Artículo 18. Contenido del derecho."
     ]
   ],
   "falseando": [
@@ -38965,6 +41323,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Art. 3."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title5",
+      "art-58",
+      "Artículo 58. Ensayos clínicos y estudios observacionale"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title5",
+      "art-60",
+      "Artículo 60. Garantías de respeto a los postulados étic"
     ]
   ],
   "falseen": [
@@ -39277,6 +41659,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-61",
       "Artículo 61. Ejercicio de las actividades profesionales"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-69",
+      "Artículo 69. Exigencias de funcionamiento."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-85",
+      "Artículo 85. Farmacia hospitalaria."
     ]
   ],
   "fallecimientos": [
@@ -39799,6 +42193,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-96",
       "Artículo 96. Derecho al testamento digital."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-treinta-y-cuatro",
+      "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-ciento-seis-bis",
+      "Artículo ciento seis bis."
     ]
   ],
   "fabriles": [
@@ -39901,6 +42313,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Operaciones con sustancias no catalogadas"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-63",
+      "Artículo 63. Autorización del laboratorio farmacéutico."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones en materia de medicamentos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-112",
+      "Artículo 112. Infracciones en materia de productos sani"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-113",
+      "Artículo 113. Infracciones en materia de productos cosm"
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title4",
+      "art-17",
+      "Artículo 17. Positividad."
     ]
   ],
   "fabricarse": [
@@ -39927,6 +42369,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Art. 4.º Homologación y Registros Oficiales de Plaguici"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-52",
+      "Artículo 52. Gases medicinales."
     ]
   ],
   "fabricados": [
@@ -40115,6 +42563,66 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones de uso."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-74",
+      "Artículo 74. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-9",
+      "Artículo 9. Autorización y registro."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-25",
+      "Artículo 25. Autorización y registro."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-64",
+      "Artículo 64. Garantías para la correcta fabricación de "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-106",
+      "Artículo 106. Gestión de información sobre prestación f"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-113",
+      "Artículo 113. Infracciones en materia de productos cosm"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title6",
+      "art-45",
+      "Artículo 45. Vacunación."
     ]
   ],
   "fabricadas": [
@@ -40165,6 +42673,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Información a las autoridades competentes."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
     ]
   ],
   "fallido": [
@@ -40283,6 +42797,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-137",
       "Artículo 137. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-51",
+      "Artículo 51. Avales para garantizar valores de renta fi"
     ]
   ],
   "falso": [
@@ -40461,6 +42981,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title4",
+      "articulo-ciento-siete",
+      "Artículo ciento siete."
     ]
   ],
   "favorecidos": [
@@ -40625,6 +43151,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Limitación de la variación del valor del co"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-6",
+      "Artículo 6. Plazos de aplicación de los nuevos precios "
     ]
   ],
   "facturados": [
@@ -40729,6 +43261,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-33",
       "Artículo 33. Principios generales."
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-4",
+      "Artículo 4. Fijación de los precios de referencia."
     ]
   ],
   "facturando": [
@@ -41013,6 +43551,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-19",
       "Artículo 19. Medidas para garantizar la prestación sani"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-13",
+      "Artículo 13. Garantías de eficacia."
     ]
   ],
   "farmacopea": [
@@ -41063,6 +43607,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-17",
       "Artículo 17. Confidencialidad de ingredientes."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-43",
+      "Artículo 43. Requisitos de los preparados oficinales."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-50",
+      "Artículo 50. Medicamentos homeopáticos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones en materia de medicamentos."
     ]
   ],
   "factible": [
@@ -41173,6 +43741,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-74",
       "Artículo 74. Elementos para la determinación del requer"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-130",
+      "Artículo 130. Inmovilización del vehículo y caída de la"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-51",
+      "Artículo 51. Obligaciones en caso de accidente o avería"
     ]
   ],
   "fabrique": [
@@ -41205,6 +43785,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-18",
       "Artículo 18. Autorización de actividades."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-63",
+      "Artículo 63. Autorización del laboratorio farmacéutico."
     ]
   ],
   "farmaceutico": [
@@ -41411,6 +43997,180 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-61",
       "Artículo 61. Ejercicio de las actividades profesionales"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title3",
+      "art-3",
+      "Artículo 3. Garantías de abastecimiento y dispensación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title3",
+      "art-4",
+      "Artículo 4. Garantías de independencia."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-33",
+      "Artículo 33. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-38",
+      "Artículo 38. Distribución y dispensación de medicamento"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-42",
+      "Artículo 42. Requisitos de las fórmulas magistrales."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-43",
+      "Artículo 43. Requisitos de los preparados oficinales."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-63",
+      "Artículo 63. Autorización del laboratorio farmacéutico."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-64",
+      "Artículo 64. Garantías para la correcta fabricación de "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-69",
+      "Artículo 69. Exigencias de funcionamiento."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-70",
+      "Artículo 70. Director técnico."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-78",
+      "Artículo 78. Objetividad y calidad de la información y "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-79",
+      "Artículo 79. La receta médica y la prescripción hospita"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-80",
+      "Artículo 80. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-85",
+      "Artículo 85. Farmacia hospitalaria."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-86",
+      "Artículo 86. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-87",
+      "Artículo 87. Prescripción de medicamentos y productos s"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-89",
+      "Artículo 89. Sustitución por el farmacéutico."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-97",
+      "Artículo 97. Información económica."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-109",
+      "Artículo 109. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones en materia de medicamentos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-8-quinquies",
+      "Artículo 8 quinquies. Cartera de servicios complementar"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title10",
+      "art-67",
+      "Artículo 67. Consejo de Participación Social del Sistem"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title11",
+      "art-71",
+      "Artículo 71. Funciones."
     ]
   ],
   "farmacologia": [
@@ -41431,6 +44191,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-18",
       "Artículo 18. El Comité de Medicamentos de Uso Humano."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title5",
+      "art-59",
+      "Artículo 59. Garantías de idoneidad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-84",
+      "Artículo 84. Estructuras de soporte para el uso raciona"
     ]
   ],
   "fachhochschulen": [
@@ -41467,6 +44239,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-10",
       "Artículo 10. Etiquetado y rotulación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
     ]
   ],
   "facturarse": [
@@ -41547,6 +44325,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-34",
       "Artículo 34. El Departamento de Medicamentos Veterinari"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-57",
+      "Artículo 57. Farmacovigilancia veterinaria."
     ]
   ],
   "farmacovigilancia": [
@@ -41669,6 +44453,96 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-64",
       "Artículo 64. Información."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-12",
+      "Artículo 12. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-21",
+      "Artículo 21. Validez de la autorización."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-22",
+      "Artículo 22. Suspensión y revocación de la autorización"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-25",
+      "Artículo 25. Autorización y registro."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-36",
+      "Artículo 36. Validez de la autorización."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-41",
+      "Artículo 41. Sistema Español de Farmacovigilancia de me"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-53",
+      "Artículo 53. Farmacovigilancia y obligación de declarar"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-54",
+      "Artículo 54. Sistema Español de Farmacovigilancia."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-56",
+      "Artículo 56. Objetividad en la evaluación de la segurid"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-57",
+      "Artículo 57. Farmacovigilancia veterinaria."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-65",
+      "Artículo 65. Modificación, suspensión y revocación de l"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-84",
+      "Artículo 84. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones en materia de medicamentos."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title6",
+      "art-45",
+      "Artículo 45. Vacunación."
     ]
   ],
   "farmacoepidemiologia": [
@@ -41707,6 +44581,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-21",
       "Artículo 21. El Comité Técnico del Sistema Español de F"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-55",
+      "Artículo 55. Farmacoepidemiología y gestión de los ries"
     ]
   ],
   "farmacologicamente": [
@@ -41727,6 +44607,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Mesa de Coordinación de Laboratorios de San"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-14",
+      "Artículo 14. Análisis de las muestras tomadas en la exp"
     ]
   ],
   "farmacopeas": [
@@ -41735,6 +44621,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-26",
       "Artículo 26. El Comité de la Farmacopea y el Formulario"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
     ]
   ],
   "farmacoepizootiologicos": [
@@ -41809,6 +44701,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-73",
       "Artículo 73. Comercio internacional de especies silvest"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title4",
+      "art-16",
+      "Artículo 16. Programa plurianual de controles oficiales"
     ]
   ],
   "favorecedor": [
@@ -41849,6 +44747,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-70",
       "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
     ]
   ],
   "facilitadores": [
@@ -41949,6 +44853,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11-bis",
       "Artículo 11 bis. Investigación, recopilación y producci"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-92",
+      "Artículo 92. Procedimiento para la financiación pública"
     ]
   ],
   "favorecedora": [
@@ -42083,6 +44993,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-25",
       "Artículo 25. Planes de resolución."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligaciones del titular del vehículo y de"
     ]
   ],
   "facilitarle": [
@@ -42109,6 +45025,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-56",
       "Artículo 56. Catálogo de servicios garantizados a perso"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title2",
+      "art-10",
+      "Artículo 10. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title3",
+      "art-19",
+      "Artículo 19. Acceso a los bienes y servicios a disposic"
     ]
   ],
   "facilitarlos": [
@@ -42775,6 +45703,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-43",
       "Art. 43."
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibición de reventa por consumidores y u"
     ]
   ],
   "facsimiles": [
@@ -42873,6 +45807,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "farmacologicas": [
@@ -42893,6 +45833,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos y procedimiento para el establec"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-77",
+      "Artículo 77. Garantías de las Administraciones públicas"
     ]
   ],
   "fasciculo": [
@@ -43279,6 +46225,128 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-23",
       "Artículo 23. Operaciones de distribución de beneficios "
+    ]
+  ],
+  "farmacoterapeutico": [
+    [
+      "BOE-A-2015-8343",
+      "title3",
+      "art-3",
+      "Artículo 3. Garantías de abastecimiento y dispensación."
+    ]
+  ],
+  "farmacodinamicos": [
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-40",
+      "Artículo 40. Ensayos clínicos con medicamentos veterina"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title5",
+      "art-58",
+      "Artículo 58. Ensayos clínicos y estudios observacionale"
+    ]
+  ],
+  "farmacocineticos": [
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-40",
+      "Artículo 40. Ensayos clínicos con medicamentos veterina"
+    ]
+  ],
+  "fabrican": [
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-53",
+      "Artículo 53. Farmacovigilancia y obligación de declarar"
+    ]
+  ],
+  "farmacologos": [
+    [
+      "BOE-A-2015-8343",
+      "title5",
+      "art-60",
+      "Artículo 60. Garantías de respeto a los postulados étic"
+    ]
+  ],
+  "farmacoterapeuticas": [
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-77",
+      "Artículo 77. Garantías de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-83",
+      "Artículo 83. Estructuras de soporte para el uso raciona"
+    ]
+  ],
+  "farmacoterapia": [
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-83",
+      "Artículo 83. Estructuras de soporte para el uso raciona"
+    ]
+  ],
+  "farmacoterapeutica": [
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-83",
+      "Artículo 83. Estructuras de soporte para el uso raciona"
+    ]
+  ],
+  "farmacocinetica": [
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-84",
+      "Artículo 84. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-98",
+      "Artículo 98. Sistema de precios de referencia."
+    ]
+  ],
+  "farmacoeconomica": [
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-95",
+      "Artículo 95. Del Comité Asesor para la Financiación de "
+    ]
+  ],
+  "falsificar": [
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-112",
+      "Artículo 112. Infracciones en materia de productos sani"
+    ]
+  ],
+  "facturae": [
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-7",
+      "Artículo 7. Interoperabilidad de formatos de factura el"
+    ]
+  ],
+  "fallidas": [
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-99",
+      "Artículo 99. Punto de contacto nacional."
     ]
   ]
 };

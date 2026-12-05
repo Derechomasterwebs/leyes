@@ -5871,6 +5871,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-61",
       "Artículo 61. Informes."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-28",
+      "Artículo 28. Características de sostenibilidad y de red"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-34",
+      "Artículo 34. Operadores económicos integrados en la cad"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-35",
+      "Artículo 35. Sistema Nacional de Verificación de la Sos"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-36",
+      "Artículo 36. Acreditación de la verificación de las car"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title7",
+      "art-41",
+      "Artículo 41. Sistema de garantías de origen para gases "
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title7",
+      "art-43",
+      "Artículo 43. Expedición de garantías de origen para pro"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title8",
+      "art-44",
+      "Artículo 44. Infracciones y sanciones."
     ]
   ],
   "garantizan": [
@@ -6161,6 +6215,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-14",
       "Artículo 14. Contenido de la revisión y evaluación supe"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto de esta ley."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-16",
+      "Artículo 16. Plazos de identificación."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-11",
+      "Artículo 11. Licencias expedidas por las federaciones d"
     ]
   ],
   "garantizara": [
@@ -8777,6 +8849,90 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-108",
       "Artículo 108. Remuneración variable."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-86-bis",
+      "Artículo 86 bis. Régimen de cobranza."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-treinta",
+      "Artículo treinta."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-sesenta-y-tres",
+      "Artículo sesenta y tres."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title4",
+      "articulo-setenta-y-nueve",
+      "Artículo setenta y nueve."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title2",
+      "art-11",
+      "Artículo 11. Situación de vulnerabilidad económica."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-13",
+      "Artículo 13. Determinación de la cuantía."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-23",
+      "Artículo 23. Cesión de datos y confidencialidad de los "
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-14",
+      "Artículo 14. Prestación de atención sociosanitaria."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-cuarenta",
+      "Artículo cuarenta."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-setenta-y-seis-c",
+      "Artículo setenta y seis c)."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-ochenta-y-tres-a",
+      "Artículo ochenta y tres a)."
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-11",
+      "Artículo 11. Solución pública de facturación electrónic"
     ]
   ],
   "garantizaran": [
@@ -9915,6 +10071,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-31",
       "Artículo 31. Habilitación como agentes de control del d"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Atención integral y comunitaria en mat"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-3",
+      "Artículo 3. Efectos de la Ley."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-8-quinquies",
+      "Artículo 8 quinquies. Cartera de servicios complementar"
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 30/1979, de 27 de oc"
     ]
   ],
   "garantizando": [
@@ -11431,6 +11611,174 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-24",
       "Artículo 24. Medidas aplicables."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-64",
+      "Artículo 64. Importe de los pagos a cuenta en Ceuta y M"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title3",
+      "art-4",
+      "Artículo 4. Garantías de independencia."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías de información."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-38",
+      "Artículo 38. Distribución y dispensación de medicamento"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-90",
+      "Artículo 90. Garantías de trazabilidad."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-16",
+      "Artículo 16. Plazos de identificación."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title6",
+      "art-24",
+      "Artículo 24. Bases de datos informatizadas."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-11",
+      "Artículo 11. Responsabilidades de los titulares de las "
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para la aplicación del método B"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title5",
+      "art-18",
+      "Artículo 18. Control oficial."
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-5",
+      "Artículo 5. Programa nacional voluntario para la preven"
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-12",
+      "Artículo 12. Registro de calificaciones oficiales de la"
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los agricultores."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title2",
+      "art-5",
+      "Artículo 5. Código de identificación de los agentes, es"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-15",
+      "Artículo 15. Controles obligatorios en el centro lácteo"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-6",
+      "Artículo 6. Calificación sanitaria."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorización y registro."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title2",
+      "art-6",
+      "Artículo 6. Registro de explotaciones, establecimientos"
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-5",
+      "Artículo 5. Registro de explotaciones equinas."
     ]
   ],
   "ganadera": [
@@ -11613,6 +11961,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de la circulación de productos d"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title5",
+      "art-23",
+      "Artículo 23. Libro de registro de explotación."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para la aplicación del método B"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-15",
+      "Artículo 15. Comisión Nacional de Control Lechero."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-6",
+      "Artículo 6. Calificación sanitaria."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-13",
+      "Artículo 13. Programa de formación y divulgación."
     ]
   ],
   "ganado": [
@@ -12059,6 +12443,216 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte y eliminación de material de rie"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title4",
+      "art-20",
+      "Artículo 20. Documento de movimiento."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title6",
+      "art-24",
+      "Artículo 24. Bases de datos informatizadas."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para la autorización de las enti"
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-3",
+      "Artículo 3. Calificación sanitaria de explotaciones."
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-4",
+      "Artículo 4. Vacunación."
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-6",
+      "Artículo 6. Obtención de la calificación sanitaria ofic"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivo de los programas de selección gené"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title4",
+      "art-10",
+      "Artículo 10. Concepto y contenido del sistema de inform"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos, aplicación y uso de las vacunas"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-7",
+      "Artículo 7. Agrupaciones de defensa sanitaria."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-14",
+      "Artículo 14. Programas de erradicación."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-9",
+      "Artículo 9. Indemnización."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-13",
+      "Artículo 13. Programa de formación y divulgación."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-16",
+      "Artículo 16. Sacrificio en mataderos."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-19",
+      "Artículo 19. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas profilácticas."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-24",
+      "Artículo 24. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas profilácticas."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas profilácticas."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-36",
+      "Artículo 36. Medidas profilácticas."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-39",
+      "Artículo 39. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas profilácticas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-60",
+      "Artículo 60. Tramos en obras y estrechamientos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-66",
+      "Artículo 66. Prioridad de paso de los conductores sobre"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-126",
+      "Artículo 126. Normas generales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-127",
+      "Artículo 127. Normas especiales."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-50",
+      "Artículo 50. Animales."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ganaderos": [
@@ -12415,6 +13009,108 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-21",
       "Artículo 21. Situaciones básicas del suelo."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-16",
+      "Artículo 16. Ampliación temporal de la ayuda extraordin"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-22",
+      "Artículo 22. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para la autorización de las enti"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-9",
+      "Artículo 9. Bases de datos para el control lechero."
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title3",
+      "art-9",
+      "Artículo 9. Uso de machos reproductores inscritos en li"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-11",
+      "Artículo 11. Comunicación de información."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title2",
+      "art-6",
+      "Artículo 6. Registro de explotaciones, establecimientos"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de información."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-17",
+      "Artículo 17. Indemnización por sacrificio."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-22",
+      "Artículo 22. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-42",
+      "Artículo 42. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title5",
+      "art-21",
+      "Artículo 21. Modificación de los anexos."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title5",
+      "art-22",
+      "Artículo 22. Inclusión de nuevos tipos de sustratos o d"
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-5",
+      "Artículo 5. Registro de explotaciones equinas."
     ]
   ],
   "garanticen": [
@@ -13679,6 +14375,48 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-13",
       "Artículo 13. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-5",
+      "Artículo 5. Medios de identificación de los bovinos."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-9",
+      "Artículo 9. Bases de datos para el control lechero."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-10",
+      "Artículo 10. Controladores autorizados."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-11",
+      "Artículo 11. Responsabilidades de los titulares de las "
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para la aplicación del método B"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-9",
+      "Artículo 9. Traslado de animales entre explotaciones de"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-16",
+      "Artículo 16. Sacrificio en mataderos."
     ]
   ],
   "garantiza": [
@@ -14407,6 +15145,54 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-19",
       "Artículo 19. Garantías por daños materiales ocasionados"
+    ],
+    [
+      "BOE-A-2021-794",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-319-2015-de-2",
+      "Artículo primero. Modificación del Real Decreto 319/201"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title7",
+      "art-72",
+      "Artículo 72. Importaciones."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis. Respeto al derecho a la familia, al hog"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y naturaleza."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-12",
+      "Artículo 12. Prestación de atención primaria."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "garantizarse": [
@@ -14853,6 +15639,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title22",
       "art-44-2",
       "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-98",
+      "Artículo 98. Sistema de precios de referencia."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-5",
+      "Artículo 5. Grupos y tipos de productos fertilizantes."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos del fabricante."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de mantenimiento de registros "
     ]
   ],
   "garantizado": [
@@ -15461,6 +16271,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-65",
       "Artículo 65. Admisión a trámite de las reclamaciones."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-28",
+      "Artículo 28. Garantías de calidad y servicios de refere"
     ]
   ],
   "galerias": [
@@ -15571,6 +16405,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-28",
       "Art. 28."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales de almacenamiento de "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de los establecimientos de fabri"
     ]
   ],
   "ganaderia": [
@@ -16251,6 +17103,84 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-43",
       "Art. 43."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-19",
+      "Artículo 19. Límites para la aplicación del régimen sim"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-9",
+      "Artículo 9. Devolución parcial del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-16",
+      "Artículo 16. Ampliación temporal de la ayuda extraordin"
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibición de reventa por consumidores y u"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-11",
+      "Artículo 11. Responsabilidades de los titulares de las "
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para la aplicación del método B"
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title7",
+      "art-25",
+      "Artículo 25. Deber de información."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title7",
+      "art-26",
+      "Artículo 26. Comisión Nacional del Programa Integral Co"
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title7",
+      "art-27",
+      "Artículo 27. Registros."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-25",
+      "Artículo 25. Sacrificio."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-30",
+      "Artículo 30. Sacrificio."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "garantizarles": [
@@ -17703,6 +18633,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-81",
       "Artículo 81. Exención aplicable a un organismo central "
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-43",
+      "Artículo 43. Requisitos de los preparados oficinales."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gas": [
@@ -18997,6 +19945,48 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-67",
       "Artículo 67. Fijación del colchón contra riesgos sistém"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-51",
+      "Artículo 51. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title3",
+      "art-14",
+      "Artículo 14. Sistemas internos de control de calidad."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-26",
+      "Artículo 26. Publicidad del Registro de productos ferti"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title7",
+      "art-29",
+      "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title3",
+      "art-14",
+      "Artículo 14. Sistemas internos de control de calidad."
     ]
   ],
   "garante": [
@@ -19299,6 +20289,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-80",
       "Artículo 80. Aplicación del requerimiento mínimo de fon"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7-ter",
+      "Artículo 7 ter. Promoción y protección reforzadas de lo"
     ]
   ],
   "garantes": [
@@ -19573,6 +20569,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-9",
       "Artículo 9. Productos petrolíferos sujetos a la obligac"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-103",
+      "Artículo 103. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-111",
+      "Artículo 111. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipos impositivos de gravamen del Impuesto "
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title2",
+      "art-1",
+      "Artículo 1. Ambito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-4",
+      "Artículo 4. Disposiciones generales sobre los objetivos"
     ]
   ],
   "gasoleos": [
@@ -19725,6 +20775,54 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-9",
       "Artículo 9. Productos petrolíferos sujetos a la obligac"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-103",
+      "Artículo 103. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-111",
+      "Artículo 111. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipos impositivos de gravamen del Impuesto "
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title2",
+      "art-1",
+      "Artículo 1. Ambito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "garajes": [
@@ -19799,6 +20897,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title9",
       "art-45",
       "Artículo 45. Limitaciones a los usos en el resto de la "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-76",
+      "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "galvanicos": [
@@ -20449,6 +21565,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-127",
       "Artículo 127."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
     ]
   ],
   "gaseosas": [
@@ -20863,6 +21991,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. División territorial."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-129",
+      "Artículo 129. Fondos de Compensación Interterritorial."
     ]
   ],
   "gallego": [
@@ -21347,6 +22481,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-60",
       "Artículo 60. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-10",
+      "Artículo 10. Principio de juego seguro."
     ]
   ],
   "gama": [
@@ -21727,6 +22867,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-16",
       "Artículo 16. Usos compatibles."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-17",
+      "Artículo 17. Control del vehículo o de animales."
     ]
   ],
   "garantizarlo": [
@@ -21827,6 +22973,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-10",
       "Artículo 10. Contabilización de existencias mínimas de "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipos impositivos de gravamen del Impuesto "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-11",
+      "Artículo 11. Subobjetivo de bioalcoholes avanzados."
     ]
   ],
   "gasoleo": [
@@ -22105,6 +23275,102 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-19",
       "Artículo 19. Exenciones, devoluciones y tipos reducidos"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-44",
+      "Artículo 44. Previsiones relativas a la actualización d"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipos impositivos de gravamen del Impuesto "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-8",
+      "Artículo 8. Devolución parcial del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-9",
+      "Artículo 9. Devolución parcial del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-16",
+      "Artículo 16. Ampliación temporal de la ayuda extraordin"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-17",
+      "Artículo 17. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-20",
+      "Artículo 20. Ampliación temporal de la ayuda compensato"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-22",
+      "Artículo 22. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-23",
+      "Artículo 23. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-24",
+      "Artículo 24. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-27",
+      "Artículo 27. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibición de reventa por consumidores y u"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "gaseoso": [
@@ -22119,6 +23385,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-56",
       "Art. 56. Gases comprimidos."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-74",
+      "Artículo 74. Impuesto sobre Actividades Económicas."
     ]
   ],
   "ganada": [
@@ -22843,6 +24115,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-40",
       "Artículo 40. Aplicación de las existencias mínimas de s"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-38",
+      "Artículo 38. Prórroga de la tarifa último recurso de ga"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-34",
+      "Artículo 34. Operadores económicos integrados en la cad"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title7",
+      "art-41",
+      "Artículo 41. Sistema de garantías de origen para gases "
     ]
   ],
   "galvanica": [
@@ -23083,6 +24379,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Articulo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "garantizandoles": [
@@ -23155,6 +24457,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-33",
       "Art. 33."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de los establecimientos de fabri"
     ]
   ],
   "garantir": [
@@ -23545,6 +24853,48 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-122",
       "Artículo 122. Incentivos en relación con el análisis."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-12",
+      "Artículo 12. Naturaleza."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-15",
+      "Artículo 15. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-17",
+      "Artículo 17. Base imponible."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-17-quater",
+      "Artículo 17 quáter. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-19",
+      "Artículo 19. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-22",
+      "Artículo 22. Base imponible."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-24",
+      "Artículo 24. Tipo impositivo y cuota tributaria."
     ]
   ],
   "gatos": [
@@ -23679,6 +25029,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-75",
       "Artículo 75. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-38",
+      "Artículo 38. Distribución y dispensación de medicamento"
     ]
   ],
   "gala": [
@@ -23715,6 +25071,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title9",
       "art-47",
       "Artículo 47. Normas específicas para el diseño de puent"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-16",
+      "Artículo 16. Dispositivos obligatorios de alumbrado y s"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-17",
+      "Artículo 17. Dispositivos facultativos de alumbrado y s"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-15",
+      "Artículo 15. Dimensiones de la carga."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-99",
+      "Artículo 99. Alumbrados de posición y de gálibo."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-105",
+      "Artículo 105. Inmovilizaciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-130",
+      "Artículo 130. Inmovilización del vehículo y caída de la"
     ]
   ],
   "gaseros": [
@@ -23747,6 +25139,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-44",
+      "Artículo 44. Previsiones relativas a la actualización d"
     ]
   ],
   "galianas": [
@@ -23973,6 +25371,50 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-35",
       "Artículo 35. Derogación parcial de las normas de calida"
+    ]
+  ],
+  "galenica": [
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-51",
+      "Artículo 51. Medicamentos de plantas medicinales."
+    ]
+  ],
+  "ganar": [
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-10",
+      "Artículo 10. Principio de juego seguro."
+    ]
+  ],
+  "ganaderias": [
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para la aplicación del método B"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "galgas": [
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-23",
+      "Artículo 23. Vehículos de tracción animal."
     ]
   ]
 };

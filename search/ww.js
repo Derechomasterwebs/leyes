@@ -277,6 +277,18 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-28",
+      "Artículo 28. Matriculación de los vehículos."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-99",
+      "Artículo 99. Punto de contacto nacional."
     ]
   ]
 };

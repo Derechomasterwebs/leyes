@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["29"] = {
       "art-72",
       "Artículo 72. Definiciones."
     ]
+  ],
+  "291m": [
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ]
   ]
 };

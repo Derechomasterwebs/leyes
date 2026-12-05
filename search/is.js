@@ -1115,6 +1115,48 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-34",
       "Artículo 34. Registro Central."
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para operar como plataforma pri"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para la autorización de las enti"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-19",
+      "Artículo 19. Laboratorio de análisis."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-26",
+      "Artículo 26. Recuento de gérmenes totales en leche crud"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title7",
+      "art-31",
+      "Artículo 31. Laboratorios."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "isla": [
@@ -1429,6 +1471,72 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-9",
       "Artículo 9. Comisión de Asistencia Jurídica Gratuita."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-20",
+      "Artículo 20. Tipo impositivo del Impuesto sobre el Valo"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-36",
+      "Artículo 36. Ampliación del alcance temporal de la limi"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-75",
+      "Artículo 75. Prórroga del aplazamiento del pago de cuot"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-76",
+      "Artículo 76. Prestación de cese de actividad para los t"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-77",
+      "Artículo 77. Prórroga de las exenciones en la cotizació"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-78",
+      "Artículo 78. Normas sobre determinación y revalorizació"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-82",
+      "Artículo 82. Prórroga de los expedientes de regulación "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-91",
+      "Artículo 91. Modificación del Real Decreto-ley 20/2021,"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-6",
+      "Artículo 6. Calificación sanitaria."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-9",
+      "Artículo 9. Traslado de animales entre explotaciones de"
     ]
   ],
   "islenos": [
@@ -1933,6 +2041,30 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-51",
       "Artículo 51. Régimen Especial de la Seguridad Social de"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-131",
+      "Artículo 131. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-6",
+      "Artículo 6. Plazos de aplicación de los nuevos precios "
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title3",
+      "art-9",
+      "Artículo 9. Bajadas voluntarias de precios sin cambio d"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-106",
+      "Artículo 106. Gestión de información sobre prestación f"
     ]
   ],
   "isciii": [
@@ -2017,6 +2149,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-44",
       "Artículo 44. Definición y clasificación."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-74",
+      "Artículo 74. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-48",
+      "Artículo 48. Radiofármacos."
     ]
   ],
   "israel": [
@@ -2047,6 +2191,24 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-46",
       "Artículo 46. Travesías."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-43",
+      "Artículo 43. Sentido de la circulación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-91",
+      "Artículo 91. Modo y forma de ejecución."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-19",
+      "Artículo 19. Refugios, isletas o dispositivos de guía."
     ]
   ],
   "isfg": [
@@ -2217,6 +2379,22 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title11",
       "art-107",
       "Artículo 107. Materiales radiactivos, equipos, aparatos"
+    ]
+  ],
+  "ispa": [
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ]
+  ],
+  "isomeros": [
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

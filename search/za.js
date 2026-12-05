@@ -233,6 +233,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title6",
       "art-86",
       "Artículo 86. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
     ]
   ],
   "zamora": [
@@ -311,6 +317,14 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-35",
       "Artículo 35. Derogación parcial de las normas de calida"
+    ]
+  ],
+  "zambullirse": [
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

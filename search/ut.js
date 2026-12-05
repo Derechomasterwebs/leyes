@@ -5515,6 +5515,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "utiles": [
@@ -5895,6 +5901,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-20",
       "Artículo 20. Subdirección General de Sistemas Espaciale"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-78",
+      "Artículo 78. Normas sobre determinación y revalorizació"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-84",
+      "Artículo 84. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-129",
+      "Artículo 129. Obligación de auxilio."
     ]
   ],
   "utilizaran": [
@@ -6647,6 +6677,96 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-134",
       "Artículo 134. Información a obtener por los distribuido"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-27",
+      "Artículo 27. Actualización de las referencias relativas"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title5",
+      "art-58",
+      "Artículo 58. Ensayos clínicos y estudios observacionale"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-4",
+      "Artículo 4. Titulares de los derechos."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-29",
+      "Artículo 29. Financiación y transferencias de fondos."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-14",
+      "Artículo 14. Análisis de las muestras tomadas en la exp"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones que debe cumplir la prueba de "
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title7",
+      "art-47",
+      "Artículo 47. Zonas o compartimentos libres de enfermeda"
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-11",
+      "Artículo 11. Toma de muestras y métodos de diagnóstico."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title3",
+      "art-15",
+      "Artículo 15. Reglas generales sobre la realización de l"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-36",
+      "Artículo 36. Utilización de los arcenes."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-71",
+      "Artículo 71. Normas de circulación y señalización."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-117",
+      "Artículo 117. Cinturones de seguridad y sistemas de ret"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-141",
+      "Artículo 141. Señales con el brazo y otras."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-142",
+      "Artículo 142. Señalización circunstancial, elementos de"
     ]
   ],
   "utilizarse": [
@@ -7949,6 +8069,42 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-51",
+      "Artículo 51. Exención del canon de regulación y de la t"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones técnicas de los dispositivos d"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de los municipios."
     ]
   ],
   "utilicen": [
@@ -9681,6 +9837,78 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-122",
       "Artículo 122. Incentivos en relación con el análisis."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-68",
+      "Artículo 68. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-75",
+      "Artículo 75. Exenciones interiores."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-84",
+      "Artículo 84. Impuesto Especial sobre la Electricidad."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-22",
+      "Artículo 22. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipos impositivos de gravamen del Impuesto "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-12",
+      "Artículo 12. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-7",
+      "Artículo 7. Principio de identificación de las comunica"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-14",
+      "Artículo 14. Aplicaciones de juego gratuito."
     ]
   ],
   "utilizasen": [
@@ -10659,6 +10887,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-15",
       "Artículo 15. Revisión permanente de la autorización de "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-72",
+      "Artículo 72. Obligaciones de los conductores que se inc"
     ]
   ],
   "utilizadas": [
@@ -13185,6 +13419,90 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-7",
       "Artículo 7. Intercambio de información."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-5",
+      "Artículo 5. Aplicación del sistema de precios de refere"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-30",
+      "Artículo 30. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-48",
+      "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-12",
+      "Artículo 12. Actividades de patrocinio."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-7",
+      "Artículo 7. Medios de identificación de los porcinos."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title3",
+      "art-15",
+      "Artículo 15. Trazabilidad de los productos fertilizante"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-14",
+      "Artículo 14. Vacunación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-30",
+      "Artículo 30. Utilización de los carriles en calzadas co"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-60",
+      "Artículo 60. Domicilio y Dirección Electrónica Vial (DE"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-22",
+      "Artículo 22. Sujetos obligados al reporte de informació"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-33",
+      "Artículo 33. Sistema de balance de masa y transformació"
     ]
   ],
   "utilizables": [
@@ -13337,6 +13655,60 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title18",
       "art-40-6",
       "Artículo 40. Actuaciones en situaciones de escasez de r"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-45",
+      "Artículo 45. Vacunas y demás medicamentos biológicos."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipos impositivos de gravamen del Impuesto "
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title4",
+      "art-20",
+      "Artículo 20. Nivel máximo de metales pesados."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "utensilios": [
@@ -13381,6 +13753,60 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-veintiuno",
+      "Artículo veintiuno."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-cuarenta-y-dos",
+      "Artículo cuarenta y dos."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas profilácticas."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas profilácticas."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas profilácticas."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-36",
+      "Artículo 36. Medidas profilácticas."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas profilácticas."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "utilizo": [
@@ -13771,6 +14197,54 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-25",
       "Artículo 25. Colaboración y cooperación en el ejercicio"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "utilizandolas": [
@@ -14001,6 +14475,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "articulo-cincuenta-y-siete",
       "Artículo cincuenta y siete"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "utilizaciones": [
@@ -14081,6 +14573,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-73",
       "Artículo 73. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
     ]
   ],
   "uti": [
@@ -14199,6 +14697,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-25",
       "Artículo 25. Prohibiciones generales con respecto a los"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-cuarenta-y-tres",
+      "Artículo cuarenta y tres."
     ]
   ],
   "utillajes": [
@@ -14267,6 +14771,14 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-33",
       "Artículo 33. Encargado del tratamiento."
+    ]
+  ],
+  "utilizaren": [
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-veintiuno-impago-de-los-gastos-comunes-medidas-prev",
+      "Artículo veintiuno. Impago de los gastos comunes, medid"
     ]
   ]
 };

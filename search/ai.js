@@ -253,6 +253,78 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-36",
       "Art. 36."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-6",
+      "Artículo 6. Respeto a la autonomía de las personas con "
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-16",
+      "Artículo 16. Plazos de identificación."
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-8",
+      "Artículo 8. Bioseguridad y requisitos generales para lo"
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-6",
+      "Artículo 6. Sospecha de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-18",
+      "Artículo 18. Sospecha de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-19",
+      "Artículo 19. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-23",
+      "Artículo 23. Sospecha de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-28",
+      "Artículo 28. Sospecha de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-33",
+      "Artículo 33. Sospecha de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-38",
+      "Artículo 38. Sospecha de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-39",
+      "Artículo 39. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "aire": [
@@ -1789,6 +1861,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-9",
       "Artículo 9. Deducción por doble imposición internaciona"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-28",
+      "Artículo 28. Cuantía y compatibilidad de las subvencion"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-68",
+      "Artículo 68. Facultades de los conductores de los vehíc"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-100",
+      "Artículo 100. Alumbrado de largo alcance o carretera."
     ]
   ],
   "aislada": [
@@ -2187,6 +2277,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title8",
       "art-42",
       "Artículo 42. Régimen de las expropiaciones por razón de"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-106",
+      "Artículo 106. Condiciones que disminuyen la visibilidad"
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "aisladas": [
@@ -2423,6 +2525,30 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones específicas en relación con la"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-14",
+      "Artículo 14. Vacunación."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-42",
+      "Artículo 42. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-126",
+      "Artículo 126. Normas generales."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-50",
+      "Artículo 50. Animales."
     ]
   ],
   "aislando": [
@@ -2771,6 +2897,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-30",
       "Art. 30."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de los establecimientos de fabri"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-16",
+      "Artículo 16. Toma de muestras en el centro lácteo de pr"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-42",
+      "Artículo 42. Movimiento y reposición."
     ]
   ],
   "aires": [
@@ -2859,6 +3003,36 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title18",
       "art-46-5",
       "Artículo 46. Condiciones para la realización de captaci"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-19",
+      "Artículo 19. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-24",
+      "Artículo 24. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-34",
+      "Artículo 34. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-39",
+      "Artículo 39. Confirmación de la enfermedad."
     ]
   ],
   "airef": [
@@ -2925,6 +3099,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title7",
       "art-38",
       "Artículo 38. Suspensión y desistimiento de la operación"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title3",
+      "art-15",
+      "Artículo 15. Reglas generales sobre la realización de l"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title6",
+      "art-33",
+      "Artículo 33. De las embarcaciones de las escuelas."
     ]
   ],
   "aida": [
@@ -3003,6 +3189,36 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title43",
       "art-25-12",
       "Artículo 25. Aprovechamiento de las aguas subterráneas."
+    ]
+  ],
+  "aica": [
+    [
+      "BOE-A-2021-794",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-319-2015-de-2",
+      "Artículo primero. Modificación del Real Decreto 319/201"
+    ],
+    [
+      "BOE-A-2021-794",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-153-2016-de-1",
+      "Artículo segundo. Modificación del Real Decreto 153/201"
+    ]
+  ],
+  "aisle": [
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-29",
+      "Artículo 29. Confirmación de la enfermedad"
+    ]
+  ],
+  "airbag": [
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-117",
+      "Artículo 117. Cinturones de seguridad y sistemas de ret"
     ]
   ]
 };

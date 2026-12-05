@@ -299,6 +299,36 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title4",
       "art-75",
       "Art. 75."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-86",
+      "Artículo 86. Tasas."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-10",
+      "Artículo 10. Principio de juego seguro."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-12",
+      "Artículo 12. Actividades de patrocinio."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-23",
+      "Artículo 23. Comunicaciones comerciales en servicios de"
     ]
   ],
   "azucares": [
@@ -531,6 +561,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title4",
       "art-15",
       "Artículo 15. Elementos identificativos de los buques y "
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
     ]
   ],
   "azudes": [
@@ -711,6 +747,24 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-15",
       "Art. 15. Mercancías que por su especial peligrosidad ex"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-85",
+      "Artículo 85. Tipo Impositivo."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado."
     ]
   ],
   "azulejos": [
@@ -817,6 +871,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "azagadores": [
@@ -869,6 +929,36 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title15",
       "art-18-11",
       "Artículo 18. Sistema Mijares-Plana de Castellón."
+    ]
+  ],
+  "azufres": [
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-74",
+      "Artículo 74. Impuesto sobre Actividades Económicas."
+    ]
+  ],
+  "azidiol": [
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-26",
+      "Artículo 26. Recuento de gérmenes totales en leche crud"
+    ]
+  ],
+  "azida": [
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
     ]
   ]
 };

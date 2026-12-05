@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-63",
       "Artículo 63. Acción ante Tribunales ordinarios."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title4",
+      "art-36",
+      "Artículo 36. Régimen de supervisión, inspección y contr"
     ]
   ],
   "vulnerar": [
@@ -189,6 +195,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-28",
       "Artículo 28. Decisión conjunta sobre el plan de resoluc"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-67",
+      "Artículo 67. Vehículos prioritarios."
     ]
   ],
   "vulnerado": [
@@ -381,6 +393,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-59",
       "Artículo 59. Tratamientos contrarios al Reglamento (UE)"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title4",
+      "art-63",
+      "Artículo 63. Vulneración del derecho a la igualdad de o"
     ]
   ],
   "vulneracion": [
@@ -629,6 +647,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-73",
       "Artículo 73. Infracciones consideradas graves."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title4",
+      "art-63",
+      "Artículo 63. Vulneración del derecho a la igualdad de o"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-41",
+      "Artículo 41. Carriles de utilización en sentido contrar"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-42",
+      "Artículo 42. Carriles adicionales circunstanciales de c"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ],
   "vulneraciones": [
@@ -649,6 +691,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-26",
       "Artículo 26. Apoyo a entidades sociales especializadas."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-80",
+      "Artículo 80. Objeto de las infracciones."
     ]
   ],
   "vulnerables": [
@@ -1401,6 +1449,42 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-97",
       "Artículo 97. Políticas de impulso de los derechos digit"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-35",
+      "Artículo 35. Extensión temporal de los descuentos del b"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7",
+      "Artículo 7. Derecho a la igualdad."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title5",
+      "art-33",
+      "Artículo 33. Comisión de seguimiento del ingreso mínimo"
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 23/1998, de 7 de ju"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-158",
+      "Artículo 158. Caminos escolares seguros y otras medidas"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-10",
+      "Artículo 10. Usuarios, conductores y titulares de vehíc"
     ]
   ],
   "vuelos": [
@@ -1571,6 +1655,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-106",
       "Artículo 106. Implantación por las compañías aéreas de "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-77",
+      "Artículo 77. Exenciones en las operaciones asimiladas a"
     ]
   ],
   "vuelo": [
@@ -1903,6 +1993,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-41",
       "Artículo 41. Bienes de la Agencia."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "vulneran": [
@@ -2051,6 +2147,36 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-33",
       "Artículo 33. Reducción del precio del billete para jóve"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-65",
+      "Artículo 65. Beneficiarios."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-73",
+      "Artículo 73. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-68",
+      "Artículo 68. Facultades de los conductores de los vehíc"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-86",
+      "Artículo 86. Obligaciones de su conductor."
     ]
   ],
   "vulnerabilidad": [
@@ -2991,6 +3117,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title1",
+      "articulo-quince",
+      "Artículo quince."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title6",
+      "art-27",
+      "Artículo 27. Programa de controles oficiales."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-17-ter",
+      "Artículo 17 ter. Período impositivo y devengo."
     ]
   ],
   "vulnerada": [
@@ -3377,6 +3521,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-112",
       "Artículo 112. Protección de población especialmente vul"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-21",
+      "Artículo 21. Tipo impositivo del Impuesto sobre el Valo"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-45",
+      "Artículo 45. Valores unitarios de aplicación para la fi"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipo impositivo aplicable del Impuesto sob"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-11",
+      "Artículo 11. Tipo impositivo aplicable del Impuesto sob"
     ]
   ],
   "vui": [
@@ -3465,6 +3633,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-142",
+      "Artículo 142. Señalización circunstancial, elementos de"
     ]
   ],
   "vulneraren": [

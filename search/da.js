@@ -3911,6 +3911,66 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-14",
       "Artículo 14. Indicadores del plan de recuperación."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por maternidad."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas profilácticas."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas profilácticas."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas profilácticas."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-36",
+      "Artículo 36. Medidas profilácticas."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas profilácticas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-13-2",
+      "Artículo 13. Personal auxiliar."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-27-2",
+      "Artículo 27. Personal auxiliar."
     ]
   ],
   "datos": [
@@ -5839,6 +5899,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-24",
       "Artículo 24. Medidas aplicables."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales de almacenamiento de "
     ]
   ],
   "dato": [
@@ -7307,6 +7373,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-47",
       "Artículo 47. Requisitos de notificación y consulta en l"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-22",
+      "Artículo 22. Movimiento y reposición."
     ]
   ],
   "darse": [
@@ -7909,6 +7993,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-128",
       "Artículo 128. Mercado objetivo o destinatario de los in"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-6",
+      "Artículo 6. Respeto a la autonomía de las personas con "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-74",
+      "Artículo 74. Normas generales."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-30",
+      "Artículo 30. Cambios de vía, calzada y carril."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "dado": [
@@ -9041,6 +9155,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-16-5",
       "Artículo 16. Protección de las captaciones de agua pota"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-40",
+      "Artículo 40. Vehículos en régimen de matrícula turístic"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-91",
+      "Artículo 91. Notificaciones en el «Boletín Oficial del "
     ]
   ],
   "dada": [
@@ -9727,6 +9853,48 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-37",
       "Artículo 37. Intervención del delegado de protección de"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-72",
+      "Artículo 72. Régimen transitorio de la reducción de ing"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-35",
+      "Artículo 35. Extensión temporal de los descuentos del b"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-19",
+      "Artículo 19. Financiación de la ayuda extraordinaria po"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-17",
+      "Artículo 17. Toma de muestras."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "darle": [
@@ -10141,6 +10309,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-34",
       "Artículo 34. Informes de control financiero provisional"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-11",
+      "Artículo 11. Prevención de deficiencias y de intensific"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title6",
+      "art-53",
+      "Artículo 53. Sistema de información sanitaria del Siste"
     ]
   ],
   "dandosele": [
@@ -10175,6 +10355,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-98",
       "Artículo 98. Calificación de los programas audiovisuale"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-10",
+      "Artículo 10. Principio de juego seguro."
     ]
   ],
   "dados": [
@@ -10429,6 +10615,42 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-primero-regimen-local",
       "Artículo primero. Régimen Local."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-62",
+      "Artículo 62. Deducciones por familia numerosa o persona"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-48",
+      "Artículo 48. Supuestos y requisitos para su concesión."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title7",
+      "art-43",
+      "Artículo 43. Expedición de garantías de origen para pro"
     ]
   ],
   "darles": [
@@ -10571,6 +10793,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-27",
       "Artículo 27. Concepto, finalidad y financiación."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-sesenta-y-cinco",
+      "Artículo sesenta y cinco."
     ]
   ],
   "danosa": [
@@ -10591,6 +10819,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "articulo-ciento-ochenta-y-tres",
       "Artículo ciento ochenta y tres"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-veintisiete",
+      "Artículo veintisiete."
     ]
   ],
   "danosas": [
@@ -10605,6 +10839,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-242",
       "Artículo 242. Recurso extraordinario de alzada para la "
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
     ]
   ],
   "dane": [
@@ -11133,6 +11373,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-56",
       "Artículo 56. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title1",
+      "articulo-doce",
+      "Artículo doce."
     ]
   ],
   "danen": [
@@ -11621,6 +11867,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-63",
       "Art. 63."
+    ]
+  ],
+  "datado": [
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-45",
+      "Artículo 45. Boletines de circulación."
+    ]
+  ],
+  "danarlos": [
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-10",
+      "Artículo 10. Emplazamiento y acondicionamiento de las p"
+    ]
+  ],
+  "danan": [
+    [
+      "BOE-A-2015-11722",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de los municipios."
     ]
   ]
 };

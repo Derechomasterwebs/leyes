@@ -1725,6 +1725,54 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-149",
       "Artículo 149. Derecho de garantía financiera por antici"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-cuarenta-y-uno",
+      "Artículo cuarenta y uno."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis. Respeto al derecho a la familia, al hog"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7-ter",
+      "Artículo 7 ter. Promoción y protección reforzadas de lo"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-51",
+      "Artículo 51. Clases de servicios sociales."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title12",
+      "art-76",
+      "Artículo 76. Funciones y actividades de la Alta Inspecc"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-setenta-y-ocho",
+      "Artículo setenta y ocho."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-121",
+      "Artículo 121. Normas generales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-4-2",
+      "Artículo 4. Uso de las vías."
     ]
   ],
   "gobernanza": [
@@ -2201,6 +2249,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-14",
       "Artículo 14. Contenido de la revisión y evaluación supe"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-13",
+      "Artículo 13. Autorización para firmar los acuerdos con "
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para operar como plataforma pri"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title2",
+      "art-2",
+      "Artículo 2. Registro Nacional de Vehículos."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-36",
+      "Artículo 36. Acreditación de la verificación de las car"
     ]
   ],
   "gozando": [
@@ -2421,6 +2493,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-23",
       "Artículo 23. Incorporación a instancia de parte."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-84",
+      "Artículo 84. Impuesto Especial sobre la Electricidad."
     ]
   ],
   "gobiernos": [
@@ -2705,6 +2783,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-40",
+      "Artículo 40. Vehículos en régimen de matrícula turístic"
     ]
   ],
   "goce": [
@@ -2875,6 +2959,66 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-51",
       "Art. 51."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación en materia de igualdad"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-6",
+      "Artículo 6. Respeto a la autonomía de las personas con "
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7-ter",
+      "Artículo 7 ter. Promoción y protección reforzadas de lo"
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 51/2003, de 2 de dic"
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 30/1979, de 27 de oc"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-46",
+      "Artículo 46. Moderación de la velocidad. Casos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-59",
+      "Artículo 59. Intersecciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-87",
+      "Artículo 87. Prohibiciones."
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "gozara": [
@@ -3231,6 +3375,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title8",
       "art-33",
       "Artículo 33. Beneficios tributarios."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title1",
+      "articulo-diez",
+      "Artículo diez."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-8-ter",
+      "Artículo 8 ter. Cartera común suplementaria del Sistema"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro."
     ]
   ],
   "gozan": [
@@ -3557,6 +3719,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-154",
       "Artículo 154. Requisitos relativos al órgano de adminis"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis. Respeto al derecho a la familia, al hog"
     ]
   ],
   "goza": [
@@ -3999,6 +4167,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-16",
       "Artículo 16. Apertura de sucursales y libre prestación "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-92",
+      "Artículo 92. Procedimiento para la financiación pública"
     ]
   ],
   "gob": [
@@ -4567,6 +4741,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-35",
       "Artículo 35. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
     ]
   ],
   "gondola": [
@@ -5187,6 +5367,28 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title21",
       "art-13-11",
       "Artículo 13. Requerimientos hídricos de lagos y zonas h"
+    ]
+  ],
+  "gobernar": [
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-5",
+      "Artículo 5. Atribuciones de las titulaciones profesiona"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title5",
+      "art-25",
+      "Artículo 25. Autorizaciones para navegar durante la tra"
+    ]
+  ],
+  "gotas": [
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

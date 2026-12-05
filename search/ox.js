@@ -107,6 +107,18 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title2",
       "art-15",
       "Art. 15. Mercancías que por su especial peligrosidad ex"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado."
     ]
   ],
   "oxigeno": [
@@ -211,6 +223,18 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-8",
       "Artículo 8. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-52",
+      "Artículo 52. Gases medicinales."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "oxidante": [
@@ -281,6 +305,14 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones específicas en relación con lo"
+    ]
+  ],
+  "oxitetraciclina": [
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones que debe cumplir la prueba de "
     ]
   ]
 };

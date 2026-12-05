@@ -2973,6 +2973,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title16",
       "art-17-2",
       "Artículo 17. Registro de Zonas Protegidas y régimen de "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-112",
+      "Artículo 112. Infracciones en materia de productos sani"
     ]
   ],
   "agente": [
@@ -8499,6 +8505,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "articulo-ciento-setenta-y-uno",
       "Artículo ciento setenta y uno"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-20-2",
+      "Artículo 20. Obligaciones de los participantes."
     ]
   ],
   "agroalimentaria": [
@@ -8669,6 +8681,150 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-11",
       "Artículo 11. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-9",
+      "Artículo 9. Laboratorios oficiales y Laboratorios nacio"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-16",
+      "Artículo 16. Laboratorio nacional de referencia."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title4",
+      "art-16",
+      "Artículo 16. Programa plurianual de controles oficiales"
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-10",
+      "Artículo 10. Laboratorios."
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Laboratorios Nacionales de Referencia."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-20",
+      "Artículo 20. Laboratorio Nacional de Referencia."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title6",
+      "art-28",
+      "Artículo 28. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title6",
+      "art-14",
+      "Artículo 14. Laboratorios Nacionales de Referencia."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title7",
+      "art-16",
+      "Artículo 16. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-13",
+      "Artículo 13. Laboratorio nacional de referencia y labor"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-17",
+      "Artículo 17. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title7",
+      "art-31",
+      "Artículo 31. Laboratorios."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title7",
+      "art-33",
+      "Artículo 33. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title8",
+      "art-53",
+      "Artículo 53. Laboratorios nacionales de referencia."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title6",
+      "art-11",
+      "Artículo 11. Laboratorios."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title2",
+      "art-3",
+      "Artículo 3. Laboratorios Nacionales de Referencia."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-6",
+      "Artículo 6. Sospecha de la enfermedad."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title4",
+      "art-17",
+      "Artículo 17. Positividad."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title6",
+      "art-23",
+      "Artículo 23. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-9",
+      "Artículo 9. Laboratorios autorizados."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title6",
+      "art-25",
+      "Artículo 25. Laboratorios."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title6",
+      "art-27",
+      "Artículo 27. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-11",
+      "Artículo 11. Laboratorios Nacionales de Referencia."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-10",
+      "Artículo 10. Laboratorio Nacional de Referencia de Insp"
     ]
   ],
   "agropecuaria": [
@@ -9009,6 +9165,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-39",
       "Artículo 39. Facturación."
+    ],
+    [
+      "BOE-A-2021-794",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-319-2015-de-2",
+      "Artículo primero. Modificación del Real Decreto 319/201"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-4",
+      "Artículo 4. Fijación de los precios de referencia."
     ]
   ],
   "agroalimentario": [
@@ -9493,6 +9661,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-13",
       "Artículo 13. De las normas de desarrollo y aplicación a"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-16",
+      "Artículo 16. Ampliación temporal de la ayuda extraordin"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-19",
+      "Artículo 19. Financiación de la ayuda extraordinaria po"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-20",
+      "Artículo 20. Ampliación temporal de la ayuda compensato"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "agrarias": [
@@ -10335,6 +10533,66 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-33",
+      "Artículo 33. Prórroga de la flexibilización temporal de"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-38",
+      "Artículo 38. Prórroga de la tarifa último recurso de ga"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-51",
+      "Artículo 51. Exención del canon de regulación y de la t"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-17",
+      "Artículo 17. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibición de reventa por consumidores y u"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-7",
+      "Artículo 7. Agrupaciones de defensa sanitaria."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades y periodicidad."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-7",
+      "Artículo 7. Titulares de las ITEAF."
     ]
   ],
   "agroalimentarias": [
@@ -11371,6 +11629,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-13",
       "Artículo 13. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-cincuenta-y-dos",
+      "Artículo cincuenta y dos."
     ]
   ],
   "agrupe": [
@@ -11779,6 +12043,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-120",
       "Artículo 120. Incentivos."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-64",
+      "Artículo 64. Ayudas directas al transporte de viajeros."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-65",
+      "Artículo 65. Beneficiarios."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades y periodicidad."
     ]
   ],
   "agoten": [
@@ -14373,6 +14655,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title18",
       "art-23-4",
       "Artículo 23. Definición del Programa de medidas."
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-4",
+      "Artículo 4. Fijación de los precios de referencia."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-98",
+      "Artículo 98. Sistema de precios de referencia."
     ]
   ],
   "agregada": [
@@ -14807,6 +15101,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-30",
       "Artículo 30. Obligaciones de publicidad de la CNMV en m"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-97",
+      "Artículo 97. Información económica."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-106",
+      "Artículo 106. Gestión de información sobre prestación f"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-36",
+      "Artículo 36. Acreditación de la verificación de las car"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title7",
+      "art-43",
+      "Artículo 43. Expedición de garantías de origen para pro"
     ]
   ],
   "agrupando": [
@@ -15069,6 +15387,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-42",
       "Artículo 42. Obligación de dar información."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title4",
+      "art-26",
+      "Artículo 26. Emisión de créditos de electricidad renova"
     ]
   ],
   "agravamiento": [
@@ -15343,6 +15673,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-6",
       "Artículo 6. Concepto."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrucción, resolución, justificación, co"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-17",
+      "Artículo 17. Dispositivos facultativos de alumbrado y s"
     ]
   ],
   "agiles": [
@@ -15381,6 +15723,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-107",
       "Artículo 107. Enajenación mediante adjudicación directa"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-10",
+      "Artículo 10. Obligación de información de los destinata"
     ]
   ],
   "agregadas": [
@@ -15461,6 +15815,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-138",
       "Artículo 138. Obligaciones de información de los gestor"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-107",
+      "Artículo 107. Fundamentos de los sistemas de informació"
     ]
   ],
   "agilizacion": [
@@ -16831,6 +17191,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title18",
       "art-25-4",
       "Artículo 25. Normas singulares sobre autorizaciones de "
+    ],
+    [
+      "BOE-A-2021-794",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-153-2016-de-1",
+      "Artículo segundo. Modificación del Real Decreto 153/201"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-94",
+      "Artículo 94. Fijación de precios."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-106",
+      "Artículo 106. Gestión de información sobre prestación f"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-107",
+      "Artículo 107. Fundamentos de los sistemas de informació"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diez",
+      "Artículo diez."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "agropecuarios": [
@@ -17573,6 +17975,144 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-16",
       "Artículo 16. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-47",
+      "Artículo 47. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-19",
+      "Artículo 19. Financiación de la ayuda extraordinaria po"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-3",
+      "Artículo 3. Plagas cuarentenarias y plagas prioritarias"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-11",
+      "Artículo 11. Elaboración del programa nacional de errad"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title4",
+      "art-22",
+      "Artículo 22. Composición."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control en las partidas present"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title3",
+      "art-12",
+      "Artículo 12. Medios para realizar los controles en fron"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title4",
+      "art-16",
+      "Artículo 16. Programa plurianual de controles oficiales"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title5",
+      "art-18",
+      "Artículo 18. Registro oficial de empresas que realicen "
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-11",
+      "Artículo 11. Control oficial y mapas epidemiológicos de"
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-3",
+      "Artículo 3. Administraciones competentes."
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los agricultores."
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-6",
+      "Artículo 6. Programa de Control Oficial de la Producció"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title2",
+      "art-3",
+      "Artículo 3. Registro general de agentes y contenedores "
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-21",
+      "Artículo 21. Inscripción en el registro."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title2",
+      "art-3",
+      "Artículo 3. Laboratorios Nacionales de Referencia."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de información."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-16",
+      "Artículo 16. Sacrificio en mataderos."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-7",
+      "Artículo 7. Titulares de las ITEAF."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-8",
+      "Artículo 8. Personal de la ITEAF."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title3",
+      "art-13",
+      "Artículo 13. Unidad de Formación de la Inspección."
     ]
   ],
   "aguamarina": [
@@ -17681,6 +18221,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-49",
       "Artículo 49. Consejo Consultivo de la Agencia Española "
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-54",
+      "Artículo 54. Derecho de participación en la vida públic"
     ]
   ],
   "agricultores": [
@@ -17947,6 +18493,60 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominaciones y definiciones de los produc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-16",
+      "Artículo 16. Ampliación temporal de la ayuda extraordin"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-19",
+      "Artículo 19. Financiación de la ayuda extraordinaria po"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-22",
+      "Artículo 22. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones de los particulares."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los agricultores."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades y periodicidad."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-8",
+      "Artículo 8. Personal de la ITEAF."
     ]
   ],
   "agotadas": [
@@ -18224,6 +18824,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2022-22128",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2018-9268",
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
@@ -18565,6 +19171,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-64",
       "Artículo 64. Principios orientadores y medidas de fomen"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title6",
+      "art-53",
+      "Artículo 53. Sistema de información sanitaria del Siste"
     ]
   ],
   "agregaciones": [
@@ -18731,6 +19343,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-18",
       "Artículo 18. El Centro Nacional de Seguimiento y Coordi"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-77",
+      "Artículo 77. Garantías de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-11",
+      "Artículo 11. Solución pública de facturación electrónic"
     ]
   ],
   "agotamiento": [
@@ -18985,6 +19609,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-26",
       "Artículo 26. Formación de fincas y parcelas, relación e"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title2",
+      "art-11",
+      "Artículo 11. Situación de vulnerabilidad económica."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-94",
+      "Artículo 94. Procedimiento sancionador abreviado."
     ]
   ],
   "agrarios": [
@@ -19749,6 +20385,120 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-5",
       "Artículo 5. Cooperación con otras autoridades nacionale"
+    ],
+    [
+      "BOE-A-2021-794",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-319-2015-de-2",
+      "Artículo primero. Modificación del Real Decreto 319/201"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-16",
+      "Artículo 16. Ampliación temporal de la ayuda extraordin"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-17",
+      "Artículo 17. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-9",
+      "Artículo 9. Bases de datos para el control lechero."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-15",
+      "Artículo 15. Comisión Nacional de Control Lechero."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-16",
+      "Artículo 16. Laboratorio nacional de referencia."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-17",
+      "Artículo 17. Registro de entidades y datos generales de"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title5",
+      "art-18",
+      "Artículo 18. Control oficial."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios aplicables a la territorializaci"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title6",
+      "art-15",
+      "Artículo 15. Laboratorios oficiales de las comunidades "
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos del fabricante."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-21",
+      "Artículo 21. Inscripción en el registro."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-23",
+      "Artículo 23. Revisión de la inscripción."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-25",
+      "Artículo 25. Contenidos del Registro de productos ferti"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title6",
+      "art-27",
+      "Artículo 27. Modificación de los anexos."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title6",
+      "art-28",
+      "Artículo 28. Inclusión de nuevos tipos de productos fer"
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades y periodicidad."
     ]
   ],
   "agotan": [
@@ -19943,6 +20693,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-tercero-contingencias-protegidas-y-prestaciones",
       "Artículo tercero. Contingencias protegidas y prestacion"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7",
+      "Artículo 7. Derecho a la igualdad."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title1",
+      "articulo-once",
+      "Artículo once."
     ]
   ],
   "agravado": [
@@ -20007,6 +20769,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-50",
       "Artículo 50. Medidas provisionales."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title1",
+      "articulo-once",
+      "Artículo once."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title1",
+      "articulo-doce",
+      "Artículo doce."
     ]
   ],
   "agotar": [
@@ -20111,6 +20885,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title18",
       "art-29-6",
       "Artículo 29. Condiciones específicas para el aprovecham"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
     ]
   ],
   "agricultora": [
@@ -20271,6 +21051,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los agricultores."
     ]
   ],
   "agroturismo": [
@@ -20323,6 +21115,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-96",
       "Artículo 96. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro."
     ]
   ],
   "agraviada": [
@@ -20625,6 +21423,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title4",
+      "art-25",
+      "Artículo 25. Sujetos del mecanismo de créditos de elect"
     ]
   ],
   "aglomeracion": [
@@ -20841,6 +21651,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title15",
       "art-16-10",
       "Artículo 16. Dotaciones y demanda de regadío."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title6",
+      "art-27",
+      "Artículo 27. Modificación de los anexos."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title5",
+      "art-21",
+      "Artículo 21. Modificación de los anexos."
     ]
   ],
   "agrupadoras": [
@@ -21013,6 +21835,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-132",
       "Artículo 132. Denominaciones de origen e indicaciones g"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-15",
+      "Artículo 15. Comisión Nacional de Control Lechero."
     ]
   ],
   "agrifish": [
@@ -21083,6 +21911,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-14",
       "Artículo 14. Autorización de productores."
+    ],
+    [
+      "BOE-A-2026-8283",
+      "title2",
+      "art-3",
+      "Artículo 3. Línea de ayudas directas a empresas ferrovi"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-28",
+      "Artículo 28. Línea de ayudas directas a empresas ferrov"
     ]
   ],
   "agotasen": [
@@ -21167,6 +22007,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-2",
       "Artículo 2. Creación de los fondos, número, naturaleza "
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title2",
+      "art-3",
+      "Artículo 3. Registro general de agentes y contenedores "
     ]
   ],
   "age": [
@@ -21175,6 +22021,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-86",
       "Artículo 86. Créditos gestionados por las comunidades a"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-71",
+      "Artículo 71. Reducción del precio de los títulos multiv"
     ]
   ],
   "agresoras": [
@@ -21319,6 +22171,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-35",
       "Artículo 35. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
     ]
   ],
   "agujero": [
@@ -21493,6 +22351,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-36",
       "Artículo 36. Operaciones realizadas en un mismo día y c"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-2",
+      "Artículo 2. De la financiación de las presentaciones de"
     ]
   ],
   "agronomicos": [
@@ -21559,6 +22423,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-66",
       "Art. 66."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
     ]
   ],
   "agrupandolas": [
@@ -21573,6 +22443,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-115",
       "Artículo 115. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "aglutina": [
@@ -21671,6 +22547,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-58",
       "Artículo 58. Contenido de la asistencia hospitalaria."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-12",
+      "Artículo 12. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-28",
+      "Artículo 28. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales de almacenamiento de "
     ]
   ],
   "agroclimatologicas": [
@@ -21931,6 +22825,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-28",
       "Artículo 28. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-12",
+      "Artículo 12. Controles higiénico-sanitarios obligatorio"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
     ]
   ],
   "agarrar": [
@@ -21955,6 +22861,70 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-11",
       "Artículo 11. Planes de inversión y autorización del vol"
+    ]
+  ],
+  "agudos": [
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-87",
+      "Artículo 87. Prescripción de medicamentos y productos s"
+    ]
+  ],
+  "agotaron": [
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Atención integral y comunitaria en mat"
+    ]
+  ],
+  "agitador": [
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
+    ]
+  ],
+  "agitadores": [
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
+    ]
+  ],
+  "agitara": [
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
+    ]
+  ],
+  "agnatha": [
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "aglutinantes": [
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-22",
+      "Artículo 22. Movimiento y reposición."
+    ]
+  ],
+  "agitando": [
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-70",
+      "Artículo 70. Vehículos no prioritarios en servicio de u"
     ]
   ]
 };

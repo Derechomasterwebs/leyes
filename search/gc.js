@@ -14,5 +14,21 @@ window.BOE_SEARCH_SHARDS["gc"] = {
       "art-47",
       "Artículo 47. Entidades de protección animal tipo GCOF."
     ]
+  ],
+  "gco": [
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "gco2eq": [
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
   ]
 };

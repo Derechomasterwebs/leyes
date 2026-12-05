@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title31",
       "art-37-7",
       "Artículo 37. Condicionado particular para extracción de"
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "artificiales": [
@@ -359,6 +365,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones relativas a los buques."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "arsenales": [
@@ -621,6 +633,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-3",
       "Artículo 3. Cooperación con otras autoridades superviso"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-10",
+      "Artículo 10. Obligación de información de los destinata"
     ]
   ],
   "areas": [
@@ -3995,6 +4019,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-7",
       "Artículo 7. Estructura y contenido."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-cincuenta-y-cuatro",
+      "Artículo cincuenta y cuatro."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title4",
+      "articulo-setenta",
+      "Artículo setenta."
     ]
   ],
   "arqueologico": [
@@ -4341,6 +4377,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-59",
       "Art. 59."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-10",
+      "Artículo 10. Excepciones."
     ]
   ],
   "arqueo": [
@@ -4607,6 +4655,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-91",
       "Artículo 91. Patrón Portuario."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "armador": [
@@ -5649,6 +5709,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Cooperación con las Comunidades Autónomas."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "articulara": [
@@ -5885,6 +5951,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-8",
+      "Artículo 8. Cartera común de servicios del Sistema Naci"
     ]
   ],
   "articula": [
@@ -5953,6 +6025,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "articule": [
@@ -8575,6 +8659,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-46",
       "Artículo 46. Función arbitral"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title4",
+      "art-74",
+      "Artículo 74. Arbitraje."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-setenta-y-seis-a",
+      "Artículo setenta y seis a)."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title7",
+      "art-30",
+      "Artículo 30. Medidas de control."
     ]
   ],
   "arbitraje": [
@@ -9129,6 +9231,60 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-65",
       "Artículo 65. Posibilidad de solicitar la aplicación del"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-13",
+      "Artículo 13. Autorización para firmar los acuerdos con "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización para firmar los acuerdos con "
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title4",
+      "art-64",
+      "Artículo 64. Garantías del derecho a la igualdad de opo"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title4",
+      "art-66",
+      "Artículo 66. Contenido de las medidas contra la discrim"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title4",
+      "art-74",
+      "Artículo 74. Arbitraje."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 51/2003, de 2 de dic"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diez",
+      "Artículo diez."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-veintiuno-impago-de-los-gastos-comunes-medidas-prev",
+      "Artículo veintiuno. Impago de los gastos comunes, medid"
     ]
   ],
   "arbitrales": [
@@ -9437,6 +9593,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-11",
       "Artículo 11. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title4",
+      "art-74",
+      "Artículo 74. Arbitraje."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title4",
+      "art-16",
+      "Artículo 16. Programa plurianual de controles oficiales"
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-6-ter",
+      "Artículo 6 ter. Laboratorios para el programa de vigila"
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-10",
+      "Artículo 10. Laboratorio Nacional de Referencia de Insp"
     ]
   ],
   "archivados": [
@@ -9711,6 +9891,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-81",
       "Art. 81."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-85",
+      "Artículo 85. Modificación del Real Decreto-ley 1/2023, "
     ]
   ],
   "artes": [
@@ -11975,6 +12167,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-106",
       "Artículo 106. Implantación por las compañías aéreas de "
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-6",
+      "Artículo 6. Calificación sanitaria."
     ]
   ],
   "arbitros": [
@@ -12209,6 +12407,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-78",
       "Artículo 78. El Fondo de restauración ecológica y resil"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "aras": [
@@ -12481,6 +12685,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-44",
       "Artículo 44. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-59",
+      "Artículo 59. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title5",
+      "art-45",
+      "Artículo 45. Iniciativa sectorial de investigación en s"
     ]
   ],
   "arancel": [
@@ -13143,6 +13365,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-27",
       "Artículo 27. Transmisión de fincas y deberes urbanístic"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-29",
+      "Artículo 29. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title2",
+      "art-1",
+      "Artículo 1. Ambito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control en las partidas present"
     ]
   ],
   "archivos": [
@@ -14247,6 +14487,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-113",
       "Artículo 113. Formalización."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control en las partidas present"
     ]
   ],
   "arriben": [
@@ -14565,6 +14811,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-6",
       "Artículo 6. Deberes del ciudadano."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-32",
+      "Artículo 32. Reserva de viviendas para personas con dis"
     ]
   ],
   "armonizacion": [
@@ -14963,6 +15215,54 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-134",
       "Artículo 134. Información a obtener por los distribuido"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-72",
+      "Artículo 72. Régimen transitorio de la reducción de ing"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-32",
+      "Artículo 32. Procedimiento de autorización y sus modifi"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-121",
+      "Artículo 121. Exenciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title7",
+      "art-31",
+      "Artículo 31. Laboratorios."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title6",
+      "art-25",
+      "Artículo 25. Laboratorios."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-10",
+      "Artículo 10. Laboratorio Nacional de Referencia de Insp"
     ]
   ],
   "aran": [
@@ -15463,6 +15763,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-49",
       "Artículo 49. Concesión directa de subvenciones a entida"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-69",
+      "Artículo 69. Deducción por inversiones en producciones "
     ]
   ],
   "articulado": [
@@ -15615,6 +15921,522 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-segundo-trafico-circulacion-de-vehiculos-a-motor-y-",
       "Artículo segundo. Tráfico, Circulación de Vehículos a M"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-14",
+      "Artículo 14. Masas y dimensiones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-general-de-circulac",
+      "Artículo único. Aprobación del Reglamento General de Ci"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-2",
+      "Artículo 2. Usuarios."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-3",
+      "Artículo 3. Conductores."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-4",
+      "Artículo 4. Actividades que afectan a la seguridad de l"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-5",
+      "Artículo 5. Señalización de obstáculos y peligros."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-6",
+      "Artículo 6. Prevención de incendios."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-7",
+      "Artículo 7. Emisión de perturbaciones y contaminantes."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-9",
+      "Artículo 9. Del transporte de personas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-10",
+      "Artículo 10. Emplazamiento y acondicionamiento de las p"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-13",
+      "Artículo 13. Dimensiones del vehículo y su carga."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-17",
+      "Artículo 17. Control del vehículo o de animales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-18",
+      "Artículo 18. Otras obligaciones del conductor."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-19",
+      "Artículo 19. Visibilidad en el vehículo."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-21",
+      "Artículo 21. Investigación de la alcoholemia. Personas "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-22",
+      "Artículo 22. Pruebas de detección alcohólica mediante e"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-25",
+      "Artículo 25. Inmovilización del vehículo."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones del personal sanitario."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-27",
+      "Artículo 27. Estupefacientes, psicotrópicos, estimulant"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-28",
+      "Artículo 28. Pruebas para la detección de sustancias es"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-29",
+      "Artículo 29. Norma general."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-30",
+      "Artículo 30. Utilización de los carriles en calzadas co"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-38",
+      "Artículo 38. Circulación en autopistas, autovías y otra"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-40",
+      "Artículo 40. Carriles reversibles."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-41",
+      "Artículo 41. Carriles de utilización en sentido contrar"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-42",
+      "Artículo 42. Carriles adicionales circunstanciales de c"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-43",
+      "Artículo 43. Sentido de la circulación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-44",
+      "Artículo 44. Utilización de las calzadas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-45",
+      "Artículo 45. Adecuación de la velocidad a las circunsta"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-46",
+      "Artículo 46. Moderación de la velocidad. Casos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-49",
+      "Artículo 49. Velocidades mínimas en poblado y fuera de "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-52",
+      "Artículo 52. Velocidades prevalentes."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-53",
+      "Artículo 53. Reducción de velocidad."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-54",
+      "Artículo 54. Distancias entre vehículos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-55",
+      "Artículo 55. Pruebas deportivas, marchas ciclistas y ot"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-57",
+      "Artículo 57. Intersecciones sin señalizar."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-58",
+      "Artículo 58. Normas generales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-59",
+      "Artículo 59. Intersecciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-60",
+      "Artículo 60. Tramos en obras y estrechamientos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-61",
+      "Artículo 61. Paso de puentes u obras de paso señalizado"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-62",
+      "Artículo 62. Orden de preferencia en ausencia de señali"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-63",
+      "Artículo 63. Tramos de gran pendiente."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-66",
+      "Artículo 66. Prioridad de paso de los conductores sobre"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-67",
+      "Artículo 67. Vehículos prioritarios."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-68",
+      "Artículo 68. Facultades de los conductores de los vehíc"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-70",
+      "Artículo 70. Vehículos no prioritarios en servicio de u"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-71",
+      "Artículo 71. Normas de circulación y señalización."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-72",
+      "Artículo 72. Obligaciones de los conductores que se inc"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-73",
+      "Artículo 73. Obligación de los demás conductores de fac"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-74",
+      "Artículo 74. Normas generales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-75",
+      "Artículo 75. Ejecución de la maniobra de cambio de dire"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-76",
+      "Artículo 76. Supuestos especiales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-78",
+      "Artículo 78. Ejecución de la maniobra."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-79",
+      "Artículo 79. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-80",
+      "Artículo 80. Normas generales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-81",
+      "Artículo 81. Ejecución de la maniobra."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-82",
+      "Artículo 82. Adelantamiento por la izquierda."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-83",
+      "Artículo 83. Adelantamiento en calzadas de varios carri"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-84",
+      "Artículo 84. Obligaciones del que adelanta antes de ini"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-85",
+      "Artículo 85. Obligaciones del que adelanta durante la e"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-86",
+      "Artículo 86. Obligaciones de su conductor."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-87",
+      "Artículo 87. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-89",
+      "Artículo 89. Obstáculos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-90",
+      "Artículo 90. Lugares en que deben efectuarse."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-91",
+      "Artículo 91. Modo y forma de ejecución."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-94",
+      "Artículo 94. Lugares prohibidos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-95",
+      "Artículo 95. Obligaciones de los usuarios y titulares d"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-97",
+      "Artículo 97. Detención de un vehículo en paso a nivel, "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-99",
+      "Artículo 99. Alumbrados de posición y de gálibo."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-100",
+      "Artículo 100. Alumbrado de largo alcance o carretera."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-101",
+      "Artículo 101. Alumbrado de corto alcance o de cruce."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-102",
+      "Artículo 102. Deslumbramiento."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-105",
+      "Artículo 105. Inmovilizaciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-108",
+      "Artículo 108. Obligación de advertir las maniobras."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-114",
+      "Artículo 114. Puertas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-115",
+      "Artículo 115. Apagado de motor."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-116",
+      "Artículo 116. Obligatoriedad de su uso y excepciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-117",
+      "Artículo 117. Cinturones de seguridad y sistemas de ret"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-120",
+      "Artículo 120. Normas generales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-126",
+      "Artículo 126. Normas generales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-128",
+      "Artículo 128. Normas relativas a autopistas y autovías."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-129",
+      "Artículo 129. Obligación de auxilio."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title8",
+      "art-44",
+      "Artículo 44. Infracciones y sanciones."
     ]
   ],
   "artesanal": [
@@ -15697,6 +16519,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "arrendatario": [
@@ -16191,6 +17019,126 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-33",
       "Artículo 33. Convenios para la financiación de las actu"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-veintitres",
+      "Artículo veintitrés."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-veinticinco",
+      "Artículo veinticinco."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-veintiocho",
+      "Artículo veintiocho."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-treinta-y-tres",
+      "Artículo treinta y tres."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-noventa",
+      "Artículo noventa."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-28",
+      "Artículo 28. Matriculación de los vehículos."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-36",
+      "Artículo 36. Bajas temporales."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-10",
+      "Artículo 10. Usuarios, conductores y titulares de vehíc"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-11",
+      "Artículo 11. Obligaciones del titular del vehículo y de"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-60",
+      "Artículo 60. Domicilio y Dirección Electrónica Vial (DE"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-77",
+      "Artículo 77. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-82",
+      "Artículo 82. Responsables."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-93",
+      "Artículo 93. Clases de procedimientos sancionadores."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-104",
+      "Artículo 104. Inmovilización del vehículo."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-105",
+      "Artículo 105. Retirada y depósito del vehículo."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-111",
+      "Artículo 111. Responsables subsidiarios del pago de mul"
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo tercero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title4",
+      "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-r",
+      "Artículo cuarto. Modificación del texto refundido de la"
     ]
   ],
   "articulan": [
@@ -16621,6 +17569,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title18",
       "art-41-7",
       "Artículo 41. Vertidos a dominio público hidráulico de a"
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-11",
+      "Artículo 11. Realización de las inspecciones."
     ]
   ],
   "arbitrar": [
@@ -16979,6 +17933,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title18",
       "art-41-7",
       "Artículo 41. Vertidos a dominio público hidráulico de a"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title2",
+      "art-7",
+      "Artículo 7. Controles oficiales."
     ]
   ],
   "armadas": [
@@ -18033,6 +18993,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-26",
       "Artículo 26. Rectificación de inscripciones."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-19",
+      "Artículo 19. Reintegro de prestaciones indebidamente pe"
     ]
   ],
   "armamento": [
@@ -18211,6 +19177,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-29",
       "Artículo 29. Procedimiento de recaudación de la Segurid"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-21",
+      "Artículo 21. Tipo impositivo del Impuesto sobre el Valo"
     ]
   ],
   "arbitraran": [
@@ -20117,6 +21089,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos reducidos."
     ]
   ],
   "arquitectonicos": [
@@ -20179,6 +21157,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-62",
       "Artículo 62. Formación básica en Arquitectura."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
     ]
   ],
   "arruina": [
@@ -20357,6 +21347,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-31",
       "Artículo 31. Acceso sin los títulos de Graduado en Educ"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-44",
+      "Artículo 44. Previsiones relativas a la actualización d"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-17",
+      "Artículo 17. Base imponible."
     ]
   ],
   "arriendo": [
@@ -20407,6 +21409,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-11",
       "Artículo 11. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "arrendador": [
@@ -20799,6 +21807,66 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-34",
       "Artículo 34. Cumplimentación de la declaración anual de"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-veintitres",
+      "Artículo veintitrés."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-veintinueve",
+      "Artículo veintinueve."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-treinta-y-uno",
+      "Artículo treinta y uno."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-ochenta-y-nueve",
+      "Artículo ochenta y nueve."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-32",
+      "Artículo 32. Tramitación."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-36",
+      "Artículo 36. Bajas temporales."
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo tercero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "arquitecto": [
@@ -21619,6 +22687,84 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-veintitres",
+      "Artículo veintitrés."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-veintiseis",
+      "Artículo veintiséis."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-treinta-y-uno",
+      "Artículo treinta y uno."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-ochenta-y-nueve",
+      "Artículo ochenta y nueve."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-20",
+      "Artículo 20. Cómputo de los ingresos y patrimonio."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-49-1960-de-21-de-jul",
+      "Artículo segundo. Modificación de la Ley 49/1960, de 21"
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo tercero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title4",
+      "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
+      "Artículo quinto. Modificación del texto refundido de la"
     ]
   ],
   "arrendadores": [
@@ -21645,6 +22791,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-34",
       "Artículo 34. Calidad de los productos."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-90",
+      "Artículo 90. Modificación del Real Decreto 401/2021, de"
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "arrendados": [
@@ -21761,6 +22919,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-34",
       "Artículo 34. Cumplimentación de la declaración anual de"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-20",
+      "Artículo 20. Cómputo de los ingresos y patrimonio."
     ]
   ],
   "arquitectonicas": [
@@ -21829,6 +22993,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones y requisitos para la creación y"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
     ]
   ],
   "arrendada": [
@@ -21975,6 +23145,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-133",
       "Artículo 133. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "argumento": [
@@ -21989,6 +23165,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-137",
       "Artículo 137 (1). Regímenes especiales aplicables en la"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-80",
+      "Artículo 80. Garantías en la publicidad de medicamentos"
     ]
   ],
   "artisticos": [
@@ -22243,6 +23425,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-137",
       "Artículo 137. Patrimonio cultural."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title2",
+      "art-10",
+      "Artículo 10. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title3",
+      "art-19",
+      "Artículo 19. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-cuarenta-y-seis",
+      "Artículo cuarenta y seis."
     ]
   ],
   "arroz": [
@@ -22597,6 +23797,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-18",
       "Artículo 18. Patrimonio: Régimen jurídico y normas gene"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-99",
+      "Artículo 99. Punto de contacto nacional."
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "armarios": [
@@ -22617,6 +23829,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-18",
       "Artículo 18. Obligaciones específicas aplicables a los "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de almacenamiento de productos "
     ]
   ],
   "arrienden": [
@@ -22707,6 +23937,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-56",
       "Art. 56."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "arancelarios": [
@@ -23387,6 +24623,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-9",
       "Art. 9. Control."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-32",
+      "Artículo 32. Tramitación."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-33",
+      "Artículo 33. Tramitación."
     ]
   ],
   "arbitrariedad": [
@@ -23723,6 +24971,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-16",
       "Art. 16. Admisión de contenedores."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones básicas de las titulaciones de"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-9",
+      "Artículo 9. Atribuciones complementarias de las titulac"
     ]
   ],
   "armonizar": [
@@ -23887,6 +25147,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-3",
       "Artículo 3. Cooperación con otras autoridades superviso"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-9",
+      "Artículo 9. Laboratorios oficiales y Laboratorios nacio"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-16",
+      "Artículo 16. Laboratorio nacional de referencia."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-20",
+      "Artículo 20. Laboratorio Nacional de Referencia."
     ]
   ],
   "aragones": [
@@ -24641,6 +25919,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. División territorial."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-54",
+      "Artículo 54. De la Comisión Permanente de la Sequía de "
     ]
   ],
   "aragoneses": [
@@ -25147,6 +26437,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-51",
       "Artículo 51. Solicitud del derecho."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-setenta-y-seis-f",
+      "Artículo setenta y seis f)."
     ]
   ],
   "armonizado": [
@@ -25247,6 +26543,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-88",
+      "Artículo 88. Sistemas de información para apoyo a la pr"
     ]
   ],
   "armonico": [
@@ -25303,6 +26611,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. El Sistema Nacional de Protección Civil."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title4",
+      "art-35",
+      "Artículo 35. Comisión de Recursos Humanos."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title4",
+      "art-43",
+      "Artículo 43. Movilidad de los profesionales."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title12",
+      "art-76",
+      "Artículo 76. Funciones y actividades de la Alta Inspecc"
     ]
   ],
   "arroje": [
@@ -25431,6 +26757,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-55",
       "Artículo 55. Requisitos de honorabilidad, honestidad e "
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title11",
+      "art-71",
+      "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-setenta-y-ocho",
+      "Artículo setenta y ocho."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title3",
+      "art-7",
+      "Artículo 7. Vigilancia de la resistencia a los antimicr"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-14",
+      "Artículo 14. Bebidas alcohólicas y drogas."
     ]
   ],
   "arroyos": [
@@ -25483,6 +26833,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-47",
       "Artículo 47. Obligaciones de los predios inferiores."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-122",
+      "Artículo 122. Circulación por la calzada o el arcén."
     ]
   ],
   "aridos": [
@@ -25791,6 +27147,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Consejo Rector."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title5",
+      "art-27",
+      "Artículo 27. Convalidación de los títulos."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title6",
+      "art-31",
+      "Artículo 31. Requisitos de titulación del personal de l"
     ]
   ],
   "arranque": [
@@ -25985,6 +27353,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-61",
       "Artículo 61. Informes."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-55",
+      "Artículo 55. Puesta en servicio y ejecución de sondeos "
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title4",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-92",
+      "Artículo 92. Colocación del vehículo."
     ]
   ],
   "armonizara": [
@@ -26183,6 +27569,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-3",
       "Artículo 3. Ayudas destinadas a paliar daños personales"
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "arena": [
@@ -26251,6 +27643,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-91",
       "Art. 91. Emergencias."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-46",
+      "Artículo 46. Condiciones para circular con estos permis"
     ]
   ],
   "arrastre": [
@@ -26373,6 +27771,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title22",
       "art-44-2",
       "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "arboladas": [
@@ -26505,6 +27909,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title22",
       "art-36-3",
       "Artículo 36. Medidas relativas a los usos del agua, del"
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades y periodicidad."
     ]
   ],
   "arqueos": [
@@ -26525,6 +27935,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-35",
       "Artículo 35. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
     ]
   ],
   "arc": [
@@ -26841,6 +28257,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-13-bis",
       "Artículo 13 bis. Remisión del expediente a la Intervenc"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-85",
+      "Artículo 85. Actuaciones administrativas y jurisdiccion"
     ]
   ],
   "argumentar": [
@@ -26981,6 +28403,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-54-ter",
       "Artículo 54 ter. Obligación de información de determina"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-veinticinco",
+      "Artículo veinticinco."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-36",
+      "Artículo 36. Bajas temporales."
     ]
   ],
   "arrendaticia": [
@@ -27043,6 +28477,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo tercero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "arbol": [
@@ -27143,6 +28583,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-137",
       "Artículo 137."
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "arrojan": [
@@ -27421,6 +28867,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-12",
+      "Artículo 12. Otras condiciones."
     ]
   ],
   "arista": [
@@ -28027,6 +29479,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Estrategias de conservación de especies am"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-35",
+      "Artículo 35. Utilización de los carriles en función de "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-48",
+      "Artículo 48. Velocidades máximas en vías fuera de pobla"
     ]
   ],
   "articulandose": [
@@ -28307,6 +29783,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title31",
       "art-59-2",
       "Artículo 59. Medidas relativas al control de la expansi"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-16",
+      "Artículo 16. Dispositivos obligatorios de alumbrado y s"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-109",
+      "Artículo 109. Advertencias ópticas."
     ]
   ],
   "arrendar": [
@@ -28417,6 +29929,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de autorización y registro de"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-15",
+      "Artículo 15. Comisión Nacional de Control Lechero."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-17",
+      "Artículo 17. Registro de entidades y datos generales de"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title5",
+      "art-18",
+      "Artículo 18. Control oficial."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios aplicables a la territorializaci"
     ]
   ],
   "arancelario": [
@@ -28585,6 +30133,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-79",
       "Artículo 79. Establecimiento de referencias de supervis"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-104",
+      "Artículo 104. Inmovilización del vehículo."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-39",
+      "Artículo 39. Supervisión del funcionamiento de las enti"
     ]
   ],
   "armadoras": [
@@ -28623,6 +30183,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-27",
       "Artículo 27. Ampliación temporal de la ayuda compensato"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-20",
+      "Artículo 20. Ampliación temporal de la ayuda compensato"
     ]
   ],
   "arrastreros": [
@@ -29169,6 +30741,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-59",
       "Art. 59."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro."
     ]
   ],
   "armazon": [
@@ -29289,6 +30873,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-6",
       "Artículo 6. Registro retributivo de las empresas con au"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-21",
+      "Artículo 21. Información desde los laboratorios de anál"
     ]
   ],
   "arrancada": [
@@ -29769,6 +31359,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-36",
       "Artículo 36. Fianza."
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "artilugio": [
@@ -29997,6 +31593,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-4",
+      "Artículo 4. Actividades que afectan a la seguridad de l"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-6",
+      "Artículo 6. Prevención de incendios."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-12",
+      "Artículo 12. Obras y actividades prohibidas."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-76",
+      "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-77",
+      "Artículo 77. Infracciones muy graves."
     ]
   ],
   "arbitrarias": [
@@ -30075,6 +31701,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-64",
       "Artículo 64. Catálogo Español de Especies Exóticas Inva"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-52",
+      "Artículo 52. Publicidad."
     ]
   ],
   "armoniosa": [
@@ -30113,6 +31745,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Escalas a integrar."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la Ley 39/2007, de 19 de n"
     ]
   ],
   "armeros": [
@@ -30145,6 +31783,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de ayudas a corporaciones locales."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "arriar": [
@@ -30217,6 +31861,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title18",
       "art-37-2",
       "Artículo 37. Actuaciones menores de conservación en el "
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-cuarenta-y-seis",
+      "Artículo cuarenta y seis."
     ]
   ],
   "arquetas": [
@@ -30357,6 +32007,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-42",
       "Artículo 42. Derogación de la Reglamentación Técnico-Sa"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-74",
+      "Artículo 74. Impuesto sobre Actividades Económicas."
     ]
   ],
   "arm": [
@@ -30629,6 +32285,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-3",
       "Artículo 3. Grasas animales."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones generales del programa nacional"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title3",
+      "art-8",
+      "Artículo 8. Certificación de machos reproductores inscr"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title4",
+      "art-10",
+      "Artículo 10. Concepto y contenido del sistema de inform"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title4",
+      "art-11",
+      "Artículo 11. Introducción de datos de animales no inscr"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title5",
+      "art-13",
+      "Artículo 13. Procedimiento para el reconocimiento ofici"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title6",
+      "art-15",
+      "Artículo 15. Laboratorios oficiales de las comunidades "
     ]
   ],
   "aromatico": [
@@ -30811,6 +32503,342 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-50",
       "Artículo 50. Publicidad."
+    ]
+  ],
+  "armonizaciones": [
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ]
+  ],
+  "armario": [
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones de almacenamiento de productos "
+    ]
+  ],
+  "arr": [
+    [
+      "BOE-A-2013-1275",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de machos reproductores en fu"
+    ]
+  ],
+  "arneses": [
+    [
+      "BOE-A-2014-10344",
+      "title6",
+      "art-33",
+      "Artículo 33. De las embarcaciones de las escuelas."
+    ]
+  ],
+  "arrastrar": [
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-9",
+      "Artículo 9. Conjuntos de vehículos."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-21",
+      "Artículo 21. Homologación y características técnicas."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-23",
+      "Artículo 23. Vehículos de tracción animal."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-12",
+      "Artículo 12. Normas relativas a ciclomotores y motocicl"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-14",
+      "Artículo 14. Disposición de la carga."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-154",
+      "Artículo 154. Otras normas relativas a la circulación e"
+    ]
+  ],
+  "arrastran": [
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-26",
+      "Artículo 26. Documentación de los vehículos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-62",
+      "Artículo 62. Orden de preferencia en ausencia de señali"
+    ]
+  ],
+  "arrancadas": [
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-11",
+      "Artículo 11. Transporte colectivo de personas."
+    ]
+  ],
+  "arcen": [
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-16",
+      "Artículo 16. Operaciones de carga y descarga."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-30",
+      "Artículo 30. Utilización de los carriles en calzadas co"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-31",
+      "Artículo 31. Utilización de los carriles, fuera de pobl"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-36",
+      "Artículo 36. Utilización de los arcenes."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-46",
+      "Artículo 46. Moderación de la velocidad. Casos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-64",
+      "Artículo 64. Normas generales y prioridad de paso de ci"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-65",
+      "Artículo 65. Supuestos de prioridad de paso de los peat"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-66",
+      "Artículo 66. Prioridad de paso de los conductores sobre"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-68",
+      "Artículo 68. Facultades de los conductores de los vehíc"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-85",
+      "Artículo 85. Obligaciones del que adelanta durante la e"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-86",
+      "Artículo 86. Obligaciones de su conductor."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-90",
+      "Artículo 90. Lugares en que deben efectuarse."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-105",
+      "Artículo 105. Inmovilizaciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-118",
+      "Artículo 118. Cascos y otros elementos de protección."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-122",
+      "Artículo 122. Circulación por la calzada o el arcén."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-123",
+      "Artículo 123. Visibilidad del peatón."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-127",
+      "Artículo 127. Normas especiales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-130",
+      "Artículo 130. Inmovilización del vehículo y caída de la"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-147",
+      "Artículo 147. Marcas viales. Objeto y clases."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-152",
+      "Artículo 152. Normas básicas relativas a movilidad y es"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-34-2",
+      "Artículo 34. Normativa aplicable. Reglas generales."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-16",
+      "Artículo 16. Utilización de los carriles."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-17",
+      "Artículo 17. Utilización del arcén."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-25",
+      "Artículo 25. Conductores, peatones y animales."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-35",
+      "Artículo 35. Ejecución."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-39",
+      "Artículo 39. Normas generales."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-49",
+      "Artículo 49. Peatones."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-98",
+      "Artículo 98. Infracciones."
+    ]
+  ],
+  "arcenes": [
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-36",
+      "Artículo 36. Utilización de los arcenes."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-37",
+      "Artículo 37. Ordenación especial del tráfico por razone"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-38",
+      "Artículo 38. Circulación en autopistas, autovías y otra"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-42",
+      "Artículo 42. Carriles adicionales circunstanciales de c"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-130",
+      "Artículo 130. Inmovilización del vehículo y caída de la"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-18",
+      "Artículo 18. Supuestos especiales del sentido de circul"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-20",
+      "Artículo 20. Circulación en autopistas y autovías."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-76",
+      "Artículo 76. Infracciones graves."
+    ]
+  ],
+  "arrimado": [
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-60",
+      "Artículo 60. Tramos en obras y estrechamientos."
+    ]
+  ],
+  "arrienda": [
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ]
+  ],
+  "arcilla": [
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ]
 };

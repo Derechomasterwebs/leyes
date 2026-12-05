@@ -109,6 +109,54 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title5",
       "art-30",
       "Artículo 30. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipos impositivos de gravamen del Impuesto "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-9",
+      "Artículo 9. Devolución parcial del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipo impositivo aplicable del Impuesto sob"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-11",
+      "Artículo 11. Tipo impositivo aplicable del Impuesto sob"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-12",
+      "Artículo 12. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "iprem": [
@@ -267,6 +315,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title6",
       "art-52",
       "Artículo 52. Beneficiarios de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 49/1960, de 21 de j"
     ]
   ],
   "ipeem": [
@@ -337,6 +391,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-83",
       "Artículo 83. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-103",
+      "Artículo 103. Cesión de la recaudación líquida por Impu"
     ]
   ],
   "ipp": [
@@ -351,6 +411,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-91",
       "Artículo 91. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-111",
+      "Artículo 111. Cesión de la recaudación líquida por Impu"
     ]
   ],
   "ipsi": [
@@ -359,6 +425,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-113",
       "Artículo 113. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-121",
+      "Artículo 121. Otras compensaciones y subvenciones a las"
     ]
   ],
   "ipcmedio": [

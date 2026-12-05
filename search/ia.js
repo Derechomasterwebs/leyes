@@ -33,6 +33,12 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title2",
       "art-9",
       "Artículo 9. Adhesión y acreditación de puntos de venta "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "ia2023": [
@@ -69,6 +75,20 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title7",
       "art-88",
       "Artículo 88. Cesión de rendimientos recaudatorios del I"
+    ]
+  ],
+  "ia2018": [
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de rendimientos recaudatorios del "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-108",
+      "Artículo 108. Cesión de rendimientos recaudatorios del "
     ]
   ]
 };

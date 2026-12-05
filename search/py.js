@@ -205,6 +205,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title4",
       "art-128",
       "Artículo 128. Mercado de PYME en expansión."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-22",
+      "Artículo 22. Beneficiarios."
     ]
   ],
   "pymes": [
@@ -345,6 +351,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title3",
       "art-23",
       "Artículo 23. Mecanismo de financiación para las pymes a"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
     ]
   ]
 };

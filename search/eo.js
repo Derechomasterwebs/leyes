@@ -49,6 +49,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-13",
       "Artículo 13. Parte II: Medidas previstas para la rehabi"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-29",
+      "Artículo 29. Extensión de los hitos administrativos est"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "eolicidad": [
@@ -131,6 +143,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title17",
       "art-188",
       "Artículo 188. Previsiones relativas a la actualización "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-44",
+      "Artículo 44. Previsiones relativas a la actualización d"
     ]
   ],
   "eoi": [

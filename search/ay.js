@@ -2919,6 +2919,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title6",
       "art-109",
       "Artículo 109. Actitud como prisionero."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-43",
+      "Artículo 43. Empresas para la inclusión laboral de las "
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-44",
+      "Artículo 44. Compensación económica para las empresas p"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-146",
+      "Artículo 146. Señales de indicación. Objeto y tipos."
     ]
   ],
   "ayuntamiento": [
@@ -3925,6 +3943,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-17",
       "Art. 17."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-86",
+      "Artículo 86. Oficinas de farmacia."
     ]
   ],
   "ayudarse": [

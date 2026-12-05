@@ -2519,6 +2519,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title10",
       "art-97",
       "Artículo 97. Políticas de impulso de los derechos digit"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-9",
+      "Artículo 9. Gestión y funcionamiento del Fondo."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-14",
+      "Artículo 14. Aplicaciones de juego gratuito."
     ]
   ],
   "economica": [
@@ -8003,6 +8027,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-21",
       "Artículo 21. Situaciones básicas del suelo."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-53",
+      "Artículo 53. Medidas administrativas excepcionales."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-56",
+      "Artículo 56. Contratos de cesión de derechos de usos de"
     ]
   ],
   "economatos": [
@@ -9629,6 +9665,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-80",
       "Artículo 80. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-100",
+      "Artículo 100. Cesión de rendimientos recaudatorios del "
     ]
   ],
   "ecivam": [
@@ -9643,6 +9685,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-81",
       "Artículo 81. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-101",
+      "Artículo 101. Cesión de la recaudación líquida del Impu"
     ]
   ],
   "eciiee": [
@@ -9693,6 +9741,36 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-91",
       "Artículo 91. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-102",
+      "Artículo 102. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-103",
+      "Artículo 103. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-110",
+      "Artículo 110. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-111",
+      "Artículo 111. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-25",
+      "Artículo 25. Revisión cuatrienal del ámbito subjetivo d"
     ]
   ],
   "ecirpfp": [
@@ -9707,6 +9785,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-88",
       "Artículo 88. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-108",
+      "Artículo 108. Cesión de rendimientos recaudatorios del "
     ]
   ],
   "ecivap": [
@@ -9721,6 +9805,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-89",
       "Artículo 89. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-109",
+      "Artículo 109. Cesión de la recaudación líquida del Impu"
     ]
   ],
   "ecd": [
@@ -10043,6 +10133,54 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-5",
       "Artículo 5. Información al cliente de las condiciones d"
+    ]
+  ],
+  "ecfc2024m": [
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-25",
+      "Artículo 25. Revisión cuatrienal del ámbito subjetivo d"
+    ]
+  ],
+  "ect2023m": [
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-25",
+      "Artículo 25. Revisión cuatrienal del ámbito subjetivo d"
+    ]
+  ],
+  "eciva2023m": [
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-25",
+      "Artículo 25. Revisión cuatrienal del ámbito subjetivo d"
+    ]
+  ],
+  "ecirpf2023m": [
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-25",
+      "Artículo 25. Revisión cuatrienal del ámbito subjetivo d"
+    ]
+  ],
+  "ectoparasitos": [
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "ecv": [
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
     ]
   ]
 };

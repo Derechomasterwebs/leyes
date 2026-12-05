@@ -2277,6 +2277,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-9",
       "Artículo 9. Categorías especiales de datos."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-104",
+      "Artículo 104. Inmovilización del vehículo."
     ]
   ],
   "legales": [
@@ -7979,6 +7985,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-tercero-contingencias-protegidas-y-prestaciones",
       "Artículo tercero. Contingencias protegidas y prestacion"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-93",
+      "Artículo 93. Exclusión de la prestación farmacéutica de"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title4",
+      "art-75",
+      "Artículo 75. Tutela judicial y protección contra las re"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-ciento",
+      "Artículo ciento."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-85",
+      "Artículo 85. Actuaciones administrativas y jurisdiccion"
     ]
   ],
   "legislativo": [
@@ -9799,6 +9835,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-81",
+      "Artículo 81. Ejecución de la maniobra."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-32",
+      "Artículo 32. Marcha atrás."
     ]
   ],
   "leguminosas": [
@@ -10031,6 +10079,84 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-32",
       "Artículo 32. Rotulación y etiquetado."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-11",
+      "Artículo 11. Medios de identificación de las aves de co"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-12",
+      "Artículo 12. Medios de identificación de los lepóridos "
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-13",
+      "Artículo 13. Medio de identificación de las abejas."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title2",
+      "art-6",
+      "Artículo 6. Inscripción en el registro general e identi"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-8",
+      "Artículo 8. Marcas."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-67",
+      "Artículo 67. Otra documentación."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado."
     ]
   ],
   "legitimo": [
@@ -10597,6 +10723,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-22",
       "Artículo 22. Expedición."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-12",
+      "Artículo 12. Confidencialidad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title12",
+      "art-117",
+      "Artículo 117. Solicitud previa al ejercicio de la acció"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title12",
+      "art-118",
+      "Artículo 118. Acción de cesación."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-29",
+      "Artículo 29. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 51/2003, de 2 de dic"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title2",
+      "art-2",
+      "Artículo 2. Registro Nacional de Vehículos."
     ]
   ],
   "levante": [
@@ -10803,6 +10965,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-114",
       "Artículo 114. Reglas comunes a la exclusión o suspensió"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control en las partidas present"
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo tercero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-39",
+      "Artículo 39. Supervisión del funcionamiento de las enti"
     ]
   ],
   "lenguaje": [
@@ -11141,6 +11321,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-39",
       "Artículo 39. Trámites que comprende la notificación a l"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-121",
+      "Artículo 121. Exenciones."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lectivos": [
@@ -12191,6 +12389,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-17",
       "Artículo 17. Responsabilidad por el contenido y la publ"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title12",
+      "art-118",
+      "Artículo 118. Acción de cesación."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-treinta-y-tres",
+      "Artículo treinta y tres."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
     ]
   ],
   "lectura": [
@@ -12967,6 +13183,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-93",
       "Artículo 93. Autorización de los Servicios de dosimetrí"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías de información."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title6",
+      "art-57",
+      "Artículo 57. La tarjeta sanitaria individual."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-10",
+      "Artículo 10. Usuarios, conductores y titulares de vehíc"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ],
   "levantara": [
@@ -13437,6 +13689,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Inspección y acta de inspección en el contr"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title5",
+      "art-22",
+      "Artículo 22. Inspección y control de los ensayos."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-104",
+      "Artículo 104. Inmovilización del vehículo."
     ]
   ],
   "legitimidad": [
@@ -14371,6 +14635,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-37",
       "Artículo 37. Reglas de inscripción, bloqueo y cancelaci"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title4",
+      "art-76",
+      "Artículo 76. Legitimación."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-89",
+      "Artículo 89. Legitimación."
     ]
   ],
   "legitimadas": [
@@ -14649,6 +14925,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-96",
       "Artículo 96. Derecho al testamento digital."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-89",
+      "Artículo 89. Legitimación."
     ]
   ],
   "legitima": [
@@ -14999,6 +15281,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-13",
       "Artículo 13. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-35",
+      "Artículo 35. Garantías del derecho al trabajo."
     ]
   ],
   "lealtad": [
@@ -15331,6 +15625,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-25",
       "Artículo 25. Colaboración y cooperación en el ejercicio"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title3",
+      "art-9",
+      "Artículo 9. Conferencia Sectorial de Tráfico y Segurida"
     ]
   ],
   "legislativas": [
@@ -16005,6 +16311,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-77",
       "Artículo 77. Régimen aplicable a determinadas categoría"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title2",
+      "art-13",
+      "Artículo 13. Participación política."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title3",
+      "art-22",
+      "Artículo 22. Participación política."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title11",
+      "art-71",
+      "Artículo 71. Funciones."
     ]
   ],
   "legislativos": [
@@ -16689,6 +17013,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-octavo-reconocimiento-del-derecho-y-pago",
       "Artículo octavo. Reconocimiento del derecho y pago."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-11",
+      "Artículo 11. Prestaciones de salud pública."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-33",
+      "Artículo 33. Sospecha de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-34",
+      "Artículo 34. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-12",
+      "Artículo 12. Otras condiciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-22",
+      "Artículo 22. Pruebas de detección alcohólica mediante e"
     ]
   ],
   "lesividad": [
@@ -16841,6 +17195,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de ejercicio del control interno"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title3",
+      "art-5",
+      "Artículo 5. Competencias del Ministerio del Interior."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-69",
+      "Artículo 69. Nulidad y lesividad."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-72",
+      "Artículo 72. Suspensión cautelar."
     ]
   ],
   "legados": [
@@ -18685,6 +19057,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-22",
       "Artículo 22. Del ejercicio de la iniciativa legislativa"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "legislatura": [
@@ -19313,6 +19691,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-43",
       "Artículo 43. Supuestos sometidos a información previa a"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-cincuenta-y-dos",
+      "Artículo cincuenta y dos."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title4",
+      "art-76",
+      "Artículo 76. Legitimación."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-ochenta-y-ocho",
+      "Artículo ochenta y ocho."
     ]
   ],
   "levantan": [
@@ -20051,6 +20447,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-12",
       "Artículo 12. Principios generales."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones en materia de medicamentos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-113",
+      "Artículo 113. Infracciones en materia de productos cosm"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-95",
+      "Artículo 95. Infracciones."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title8",
+      "art-38",
+      "Artículo 38. Infracciones y sujetos responsables."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipos."
     ]
   ],
   "levantamiento": [
@@ -20649,6 +21075,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-96",
+      "Artículo 96. Barreras, semibarreras y semáforos."
     ]
   ],
   "levantandose": [
@@ -21279,6 +21711,234 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-10",
       "Artículo 10. Etiquetado y rotulación."
+    ],
+    [
+      "BOE-A-2021-794",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-319-2015-de-2",
+      "Artículo primero. Modificación del Real Decreto 319/201"
+    ],
+    [
+      "BOE-A-2021-794",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-153-2016-de-1",
+      "Artículo segundo. Modificación del Real Decreto 153/201"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para la autorización de las enti"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-9",
+      "Artículo 9. Bases de datos para el control lechero."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-10",
+      "Artículo 10. Controladores autorizados."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-13",
+      "Artículo 13. Caracteres de producción lechera a registr"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para la aplicación del método B"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-16",
+      "Artículo 16. Laboratorio nacional de referencia."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios aplicables a la territorializaci"
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-7",
+      "Artículo 7. Mantenimiento, suspensión y pérdida de la c"
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-9",
+      "Artículo 9. Toma de muestras y análisis."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title3",
+      "art-7",
+      "Artículo 7. Registro de entregas de leche, recibo de en"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title3",
+      "art-8",
+      "Artículo 8. Comunicación de movimientos a la «base de d"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title4",
+      "art-9",
+      "Artículo 9. Base de datos Letra Q."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-12",
+      "Artículo 12. Controles higiénico-sanitarios obligatorio"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-13",
+      "Artículo 13. Toma de muestras en la explotación."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-14",
+      "Artículo 14. Análisis de las muestras tomadas en la exp"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-15",
+      "Artículo 15. Controles obligatorios en el centro lácteo"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-16",
+      "Artículo 16. Toma de muestras en el centro lácteo de pr"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-17",
+      "Artículo 17. Análisis de las muestras recogidas en el c"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-18",
+      "Artículo 18. Actuación tras realizar la prueba de detec"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-19",
+      "Artículo 19. Laboratorio de análisis."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-20",
+      "Artículo 20. Laboratorio Nacional de Referencia."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-21",
+      "Artículo 21. Información desde los laboratorios de anál"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-22",
+      "Artículo 22. Información desde los primeros compradores"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-23",
+      "Artículo 23. Información desde los responsables de los "
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones que debe cumplir la prueba de "
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-26",
+      "Artículo 26. Recuento de gérmenes totales en leche crud"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title6",
+      "art-27",
+      "Artículo 27. Programa de controles oficiales."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-19",
+      "Artículo 19. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-24",
+      "Artículo 24. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-29",
+      "Artículo 29. Confirmación de la enfermedad"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-39",
+      "Artículo 39. Confirmación de la enfermedad."
     ]
   ],
   "legibilidad": [
@@ -21329,6 +21989,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-49",
+      "Artículo 49. Caracteres, dimensiones y otros requisitos"
     ]
   ],
   "lectora": [
@@ -21473,6 +22139,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-80",
       "Art. 80."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-6",
+      "Artículo 6. Sospecha de la enfermedad."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title4",
+      "art-17",
+      "Artículo 17. Positividad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-18",
+      "Artículo 18. Sospecha de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-23",
+      "Artículo 23. Sospecha de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-28",
+      "Artículo 28. Sospecha de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-33",
+      "Artículo 33. Sospecha de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-38",
+      "Artículo 38. Sospecha de la enfermedad."
     ]
   ],
   "letrada": [
@@ -22341,6 +23049,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-177",
       "Artículo 177. Asignaciones complementarias."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-38",
+      "Artículo 38. Distribución y dispensación de medicamento"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-86",
+      "Artículo 86. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los agricultores."
     ]
   ],
   "lesa": [
@@ -24153,6 +24879,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Facultades del personal controlador."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-131",
+      "Artículo 131. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "letradas": [
@@ -24479,6 +25229,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-47",
       "Artículo 47. Nulidad de pleno derecho."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title12",
+      "art-118",
+      "Artículo 118. Acción de cesación."
     ]
   ],
   "legitime": [
@@ -24635,6 +25391,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-77",
+      "Artículo 77. Infracciones muy graves."
     ]
   ],
   "lesionan": [
@@ -24763,6 +25525,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-27",
       "Artículo 27. Contenido del folleto."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-100",
+      "Artículo 100. Alumbrado de largo alcance o carretera."
     ]
   ],
   "leida": [
@@ -24931,6 +25699,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-45",
       "Artículo 45. Adquisición libre de cargas."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-34",
+      "Artículo 34. Confirmación de la enfermedad."
     ]
   ],
   "legatarios": [
@@ -25117,6 +25891,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "lechos": [
@@ -25491,6 +26271,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-10",
       "Artículo 10. Demarcaciones de los Juzgados Togados Mili"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-129",
+      "Artículo 129. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-54",
+      "Artículo 54. De la Comisión Permanente de la Sequía de "
     ]
   ],
   "lesivos": [
@@ -25565,6 +26369,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-39",
       "Artículo 39. Modificaciones en materia de Mutuas de Acc"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
     ]
   ],
   "lento": [
@@ -25573,6 +26383,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-62",
       "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-16",
+      "Artículo 16. Utilización de los carriles."
     ]
   ],
   "legislado": [
@@ -25631,6 +26447,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas muy graves."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis"
     ]
   ],
   "legitiman": [
@@ -25663,6 +26485,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-7",
       "Artículo 7. Actuaciones de transformación urbanística y"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title12",
+      "art-118",
+      "Artículo 118. Acción de cesación."
     ]
   ],
   "lesbianas": [
@@ -25865,6 +26693,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-60",
       "Art. 60."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-9",
+      "Artículo 9. Traslado de animales entre explotaciones de"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos específicos para el traslado de"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-16",
+      "Artículo 16. Marcado de animales positivos."
     ]
   ],
   "ler": [
@@ -25989,6 +26835,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-56",
       "Artículo 56. Identificación y marcado."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-50",
+      "Artículo 50. Placas de matrícula, distintivos y documen"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-136",
+      "Artículo 136. Visibilidad."
     ]
   ],
   "lenguajes": [
@@ -26067,6 +26925,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-39",
       "Artículo 39. Modificaciones en materia de Mutuas de Acc"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "lecciones": [
@@ -26465,6 +27329,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-19",
       "Artículo 19. Tipo impositivo aplicable del Impuesto sob"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-21",
+      "Artículo 21. Tipo impositivo del Impuesto sobre el Valo"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipo impositivo aplicable del Impuesto sob"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-11",
+      "Artículo 11. Tipo impositivo aplicable del Impuesto sob"
     ]
   ],
   "ley38": [
@@ -26513,6 +27395,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-69",
       "Artículo 69. Situaciones de permanencia en alta sin ret"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-13",
+      "Artículo 13. Caracteres de producción lechera a registr"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para la aplicación del método B"
     ]
   ],
   "lepidopteros": [
@@ -26669,6 +27563,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-297",
       "Artículo 297 (1)."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-27",
+      "Artículo 27. Matriculación única. Excepciones."
     ]
   ],
   "lejona": [
@@ -26781,6 +27681,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones de cría en las explotaciones de"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-8",
+      "Artículo 8. Vigilancia epizootiológica de la enfermedad"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-9",
+      "Artículo 9. Traslado de animales entre explotaciones de"
     ]
   ],
   "lee": [
@@ -26859,6 +27771,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-60",
       "Art. 60."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-117",
+      "Artículo 117. Cinturones de seguridad y sistemas de ret"
     ]
   ],
   "legionella": [
@@ -27205,6 +28123,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-110",
       "Artículo 110. Trato a los prisioneros o detenidos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-97",
+      "Artículo 97. Detención de un vehículo en paso a nivel, "
     ]
   ],
   "lera": [
@@ -27329,6 +28253,276 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ]
+  ],
+  "leporidos": [
+    [
+      "BOE-A-2023-22499",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-12",
+      "Artículo 12. Medios de identificación de los lepóridos "
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-16",
+      "Artículo 16. Plazos de identificación."
+    ]
+  ],
+  "lechero": [
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-5",
+      "Artículo 5. Control lechero por parte de las asociacion"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de autorización y registro de"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para la autorización de las enti"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-9",
+      "Artículo 9. Bases de datos para el control lechero."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-10",
+      "Artículo 10. Controladores autorizados."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-11",
+      "Artículo 11. Responsabilidades de los titulares de las "
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos de las lactaciones para el cont"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-13",
+      "Artículo 13. Caracteres de producción lechera a registr"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para la aplicación del método B"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-15",
+      "Artículo 15. Comisión Nacional de Control Lechero."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-16",
+      "Artículo 16. Laboratorio nacional de referencia."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-17",
+      "Artículo 17. Registro de entidades y datos generales de"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title5",
+      "art-18",
+      "Artículo 18. Control oficial."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title5",
+      "art-19",
+      "Artículo 19. Sistema de auditorías internas."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-21",
+      "Artículo 21. Objeto de las subvenciones y régimen juríd"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-22",
+      "Artículo 22. Beneficiarios."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-23",
+      "Artículo 23. Actuaciones objeto de subvención."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-24",
+      "Artículo 24. Procedimiento de concesión y criterios obj"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-25",
+      "Artículo 25. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrucción, resolución, justificación, co"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios aplicables a la territorializaci"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-28",
+      "Artículo 28. Cuantía y compatibilidad de las subvencion"
+    ]
+  ],
+  "lecheras": [
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "leucosis": [
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-10",
+      "Artículo 10. Métodos de diagnóstico."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-14",
+      "Artículo 14. Vacunación."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-22",
+      "Artículo 22. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-28",
+      "Artículo 28. Sospecha de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-29",
+      "Artículo 29. Confirmación de la enfermedad"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-30",
+      "Artículo 30. Sacrificio."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-32",
+      "Artículo 32. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-34",
+      "Artículo 34. Confirmación de la enfermedad."
+    ]
+  ],
+  "levadizos": [
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-41",
+      "Artículo 41. Normas generales."
+    ]
+  ],
+  "levadizo": [
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-41",
+      "Artículo 41. Normas generales."
     ]
   ]
 };

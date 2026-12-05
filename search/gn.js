@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title1",
       "art-17",
       "Artículo 17. Contabilización de existencias mínimas de "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "gnc": [
@@ -111,6 +117,18 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title5",
       "art-30",
       "Artículo 30. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
     ]
   ]
 };

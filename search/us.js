@@ -1889,6 +1889,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-24",
       "Artículo 24. Operaciones susceptibles de estar relacion"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-13",
+      "Artículo 13. Autorización para firmar los acuerdos con "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización para firmar los acuerdos con "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
     ]
   ],
   "uso": [
@@ -3513,6 +3531,78 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-51",
       "Art. 51."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title4",
+      "art-74",
+      "Artículo 74. Arbitraje."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title2",
+      "art-4",
+      "Artículo 4. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-3",
+      "Artículo 3. Efectos de la Ley."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title2",
+      "art-9",
+      "Artículo 9. Objeto."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title2",
+      "art-10",
+      "Artículo 10. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title2",
+      "art-12",
+      "Artículo 12. Relaciones con las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title3",
+      "art-18",
+      "Artículo 18. Objeto."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title3",
+      "art-19",
+      "Artículo 19. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title2",
+      "art-2",
+      "Artículo 2. Registro Nacional de Vehículos."
     ]
   ],
   "usar": [
@@ -3845,6 +3935,78 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-58",
       "Art. 58."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-cincuenta-y-nueve",
+      "Artículo cincuenta y nueve."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-33",
+      "Artículo 33. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-79",
+      "Artículo 79. La receta médica y la prescripción hospita"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-112",
+      "Artículo 112. Infracciones en materia de productos sani"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-10",
+      "Artículo 10. Controladores autorizados."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title3",
+      "art-8",
+      "Artículo 8. Certificación de machos reproductores inscr"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-18",
+      "Artículo 18. Otras obligaciones del conductor."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-118",
+      "Artículo 118. Cascos y otros elementos de protección."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-142",
+      "Artículo 142. Señalización circunstancial, elementos de"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-13",
+      "Artículo 13. Normas generales de conducción."
     ]
   ],
   "usadas": [
@@ -3925,6 +4087,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title22",
       "art-39-3",
       "Artículo 39. Limitaciones para aprovechamientos mineros"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
     ]
   ],
   "usados": [
@@ -4287,6 +4455,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-59",
       "Art. 59."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-25",
+      "Artículo 25. Normas generales."
     ]
   ],
   "usuario": [
@@ -5281,6 +5461,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-81",
       "Art. 81."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-5",
+      "Artículo 5. Grupos y tipos de productos fertilizantes."
     ]
   ],
   "usando": [
@@ -5477,6 +5669,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-46",
       "Artículo 46. Cómputo de las participaciones en empresas"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-quince",
+      "Artículo quince."
     ]
   ],
   "usualmente": [
@@ -5683,6 +5887,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-10",
+      "Artículo 10. Principio de juego seguro."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-13",
+      "Artículo 13. Actividades de promoción."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "usen": [
@@ -5837,6 +6059,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-56",
       "Artículo 56. Inscripción de las transmisiones."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-quince",
+      "Artículo quince."
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "usufructos": [
@@ -6031,6 +6265,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-134",
       "Artículo 134. Aplazamiento de pago."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-30",
+      "Artículo 30. Garantías de identificación."
     ]
   ],
   "usura": [
@@ -6091,6 +6337,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-28",
+      "Artículo 28. Características de sostenibilidad y de red"
     ]
   ],
   "usa": [
@@ -6149,6 +6401,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-90",
       "Artículo 90. Medios de comunicación a bordo."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-149",
+      "Artículo 149. Uso de señales en obra y otras actuacione"
     ]
   ],
   "usurarios": [
@@ -6237,6 +6495,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title17",
       "art-188",
       "Artículo 188. Previsiones relativas a la actualización "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-44",
+      "Artículo 44. Previsiones relativas a la actualización d"
     ]
   ],
   "usurpador": [

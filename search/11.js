@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["11"] = {
       "title2",
       "art-28",
       "Artículo 28. Concesión de suplementos de crédito en el "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "11d": [

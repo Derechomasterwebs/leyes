@@ -181,6 +181,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title11",
       "art-70",
       "Artículo 70. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-90",
+      "Artículo 90. Bonificaciones aplicables en los puertos d"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-19",
+      "Artículo 19. Accesorios, repuestos y herramientas de lo"
     ]
   ],
   "xiv": [
@@ -333,6 +345,36 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title2",
       "art-16",
       "Artículo 16. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-71",
+      "Artículo 71. Régimen legal de los pagos fraccionados."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-27",
+      "Artículo 27. Matriculación única. Excepciones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-32",
+      "Artículo 32. Tramitación."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-33",
+      "Artículo 33. Tramitación."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-36",
+      "Artículo 36. Bajas temporales."
     ]
   ],
   "xiii": [
@@ -443,6 +485,36 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-16",
       "Artículo 16. Pasaporte fitosanitario."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-27",
+      "Artículo 27. Matriculación única. Excepciones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-28",
+      "Artículo 28. Matriculación de los vehículos."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-29",
+      "Artículo 29. Modelos de permiso de circulación y de lic"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-30",
+      "Artículo 30. Duplicados y renovaciones del permiso o li"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-39",
+      "Artículo 39. Vehículos en régimen de matrícula diplomát"
     ]
   ],
   "xiphias": [

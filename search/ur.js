@@ -883,6 +883,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-76",
       "Art. 76."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-34",
+      "Artículo 34. Otras medidas públicas de accesibilidad."
     ]
   ],
   "urbanistica": [
@@ -4149,6 +4155,108 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-6",
       "Artículo 6. Valoración de entidades."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-122",
+      "Artículo 122. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-123",
+      "Artículo 123. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-52",
+      "Artículo 52. Actuaciones de ejecución inmediata y actua"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-89",
+      "Artículo 89. Sustitución por el farmacéutico."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Cartera común básica de servicios asist"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-8-ter",
+      "Artículo 8 ter. Cartera común suplementaria del Sistema"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-12",
+      "Artículo 12. Prestación de atención primaria."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title9",
+      "art-65",
+      "Artículo 65. Actuaciones coordinadas en salud pública y"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title9",
+      "art-65-bis",
+      "Artículo 65 bis. Aportación de información al Ministeri"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-setenta-y-cuatro",
+      "Artículo setenta y cuatro."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-ciento-tres",
+      "Artículo ciento tres."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title6",
+      "art-27",
+      "Artículo 27. Programa de controles oficiales."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-29",
+      "Artículo 29. Confirmación de la enfermedad"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-60",
+      "Artículo 60. Tramos en obras y estrechamientos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-67",
+      "Artículo 67. Vehículos prioritarios."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-68",
+      "Artículo 68. Facultades de los conductores de los vehíc"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-112",
+      "Artículo 112. Advertencias de los vehículos de servicio"
     ]
   ],
   "urgentes": [
@@ -7669,6 +7777,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones y competencias."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "urbanos": [
@@ -10403,6 +10517,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-11",
       "Artículo 11. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación en materia de igualdad"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-25",
+      "Artículo 25. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 51/2003, de 2 de dic"
     ]
   ],
   "url": [
@@ -10599,6 +10731,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title33",
       "art-11-9",
       "Artículo 11. Dotaciones y demanda de abastecimiento."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "urbanas": [
@@ -11123,6 +11261,168 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-43",
       "Art. 43."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención integral."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-22",
+      "Artículo 22. Derecho a la Accesibilidad Universal."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diez",
+      "Artículo diez."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-28",
+      "Artículo 28. Matriculación de los vehículos."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-47",
+      "Artículo 47. Pruebas o ensayos de investigación extraor"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-7",
+      "Artículo 7. Emisión de perturbaciones y contaminantes."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-9",
+      "Artículo 9. Del transporte de personas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-48",
+      "Artículo 48. Velocidades máximas en vías fuera de pobla"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-50",
+      "Artículo 50. Límites de velocidad en vías urbanas y tra"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-90",
+      "Artículo 90. Lugares en que deben efectuarse."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-101",
+      "Artículo 101. Alumbrado de corto alcance o de cruce."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-105",
+      "Artículo 105. Inmovilizaciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-117",
+      "Artículo 117. Cinturones de seguridad y sistemas de ret"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-118",
+      "Artículo 118. Cascos y otros elementos de protección."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-119",
+      "Artículo 119. Exenciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-121",
+      "Artículo 121. Normas generales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-141",
+      "Artículo 141. Señales con el brazo y otras."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-153",
+      "Artículo 153. Normas básicas de circulación de biciclet"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-156",
+      "Artículo 156. Régimen de parada y estacionamiento."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición y funciones."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-21",
+      "Artículo 21. Límites de velocidad."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-39",
+      "Artículo 39. Normas generales."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-47",
+      "Artículo 47. Cinturón, casco y restantes elementos de s"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-84",
+      "Artículo 84. Competencia."
     ]
   ],
   "urna": [
@@ -11247,6 +11547,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-9",
       "Artículo 9. Bienes y servicios a disposición del públic"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-7",
+      "Artículo 7. Catálogo de prestaciones del Sistema Nacion"
     ]
   ],
   "urbanizado": [
@@ -11797,6 +12103,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-70",
       "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
     ]
   ],
   "urgell": [
@@ -11843,6 +12155,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title11",
       "art-111",
       "Artículo 111. Declaración de utilización de uranio o to"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-17",
+      "Artículo 17. Base imponible."
     ]
   ],
   "urola": [
@@ -11903,6 +12221,14 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-31",
       "Art. 31."
+    ]
+  ],
+  "urea": [
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

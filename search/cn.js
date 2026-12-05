@@ -163,6 +163,18 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido del Registro de producción y gest"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cnig": [
@@ -1233,6 +1245,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title6",
       "art-70",
       "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
     ]
   ],
   "cni": [

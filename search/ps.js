@@ -121,6 +121,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-37",
+      "Artículo 37. Prescripción de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-49",
+      "Artículo 49. Medicamentos con sustancias psicoactivas c"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-80",
+      "Artículo 80. Garantías en la publicidad de medicamentos"
     ]
   ],
   "psicologicos": [
@@ -201,6 +219,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-28",
       "Artículo 28. Procedimiento para la indemnización por da"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-57",
+      "Artículo 57. Prestación de servicios."
     ]
   ],
   "psicologica": [
@@ -377,6 +401,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-12",
       "Artículo 12. Responsabilidad del titular."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención integral."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención, tratamiento y orientación psicol"
     ]
   ],
   "psiquiatricos": [
@@ -609,6 +645,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "art-88",
       "Artículo 88. Término de la vigencia."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-95",
+      "Artículo 95. Infracciones."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-102",
+      "Artículo 102. Medidas cautelares."
     ]
   ],
   "psicologos": [
@@ -757,6 +805,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-35",
       "Artículo 35. Sustitución de penas."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 30/1979, de 27 de oc"
     ]
   ],
   "psiquico": [
@@ -867,6 +921,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la regulación de la invali"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-51",
+      "Artículo 51. Clases de servicios sociales."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 30/1979, de 27 de oc"
     ]
   ],
   "psiquicamente": [
@@ -881,6 +947,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-74",
       "Artículo 74. Plazos y documentación para el reingreso d"
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 30/1979, de 27 de oc"
     ]
   ],
   "psicosociales": [
@@ -937,6 +1009,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-12",
       "Artículo 12. Estructura de los ciclos de grado superior"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-14",
+      "Artículo 14. Habilitación y rehabilitación."
     ]
   ],
   "psiquicas": [
@@ -1023,6 +1101,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "art-90",
       "Artículo 90. Comunicaciones necesarias."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 30/1979, de 27 de oc"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-45",
+      "Artículo 45. Adecuación de la velocidad a las circunsta"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-21",
+      "Artículo 21. Límites de velocidad."
     ]
   ],
   "psiquicos": [
@@ -1297,6 +1393,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-63",
       "Artículo 63. Suspensión o inejecución de sanciones."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title4",
+      "art-21",
+      "Artículo 21. Reconocimientos psicofísicos."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title4",
+      "art-22",
+      "Artículo 22. Realización de los reconocimientos psicofí"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos de solicitud de las tarjetas."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title5",
+      "art-26",
+      "Artículo 26. Validez de los títulos y tarjetas."
     ]
   ],
   "psicofisicas": [
@@ -1383,6 +1503,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-40",
       "Artículo 40. Cuidado de la salud."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title4",
+      "art-21",
+      "Artículo 21. Reconocimientos psicofísicos."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title4",
+      "art-22",
+      "Artículo 22. Realización de los reconocimientos psicofí"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title3",
+      "art-5",
+      "Artículo 5. Competencias del Ministerio del Interior."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-62",
+      "Artículo 62. Centros de formación y reconocimiento de c"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-70",
+      "Artículo 70. Pérdida de vigencia por desaparición de lo"
     ]
   ],
   "psiquiatrico": [
@@ -1421,6 +1571,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-94",
       "Artículo 94. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-114",
+      "Artículo 114. Determinación de las entregas a cuenta."
     ]
   ],
   "psicosocial": [
@@ -1459,6 +1615,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-17",
       "Artículo 17. Garantía de los derechos de las víctimas."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-10",
+      "Artículo 10. Principio de juego seguro."
     ]
   ],
   "psicofisico": [
@@ -1473,6 +1635,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-46",
       "Artículo 46. Medicamentos que pueden perturbar o dismin"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para la obtención de los título"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title4",
+      "art-21",
+      "Artículo 21. Reconocimientos psicofísicos."
     ]
   ],
   "psicoactivas": [
@@ -1529,6 +1703,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-46",
       "Artículo 46. Medicamentos que pueden perturbar o dismin"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-24",
+      "Artículo 24. Garantías de disponibilidad de medicamento"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-37",
+      "Artículo 37. Prescripción de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-49",
+      "Artículo 49. Medicamentos con sustancias psicoactivas c"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-84",
+      "Artículo 84. Estructuras de soporte para el uso raciona"
     ]
   ],
   "psicotropicos": [
@@ -1543,6 +1747,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Operadores y usuarios de sustancias catalog"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-27",
+      "Artículo 27. Estupefacientes, psicotrópicos, estimulant"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-28",
+      "Artículo 28. Pruebas para la detección de sustancias es"
     ]
   ],
   "psicologicas": [
@@ -1624,6 +1840,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
   "psa": [
     [
       "BOE-A-2022-22128",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2018-9268",
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
@@ -1757,6 +1979,54 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-34",
       "Artículo 34. Clasificación de las funciones."
+    ]
+  ],
+  "psicotropos": [
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ]
+  ],
+  "psitacidas": [
+    [
+      "BOE-A-2023-22499",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-14",
+      "Artículo 14. Medios de identificación de las psitácidas"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-16",
+      "Artículo 16. Plazos de identificación."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title4",
+      "art-20",
+      "Artículo 20. Documento de movimiento."
+    ]
+  ],
+  "psicofisicos": [
+    [
+      "BOE-A-2014-10344",
+      "title4",
+      "art-21",
+      "Artículo 21. Reconocimientos psicofísicos."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title4",
+      "art-22",
+      "Artículo 22. Realización de los reconocimientos psicofí"
     ]
   ]
 };

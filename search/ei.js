@@ -484,5 +484,13 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "art-34",
       "Artículo 34. Acreditación de la representación mediante"
     ]
+  ],
+  "eidis": [
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-43",
+      "Artículo 43. Empresas para la inclusión laboral de las "
+    ]
   ]
 };

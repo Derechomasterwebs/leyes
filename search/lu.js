@@ -2015,6 +2015,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-10",
       "Artículo 10. Pensión de orfandad."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 13/1982, de 7 de ab"
     ]
   ],
   "lugares": [
@@ -4305,6 +4311,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-56",
       "Artículo 56. Exposiciones frente al sector público."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "luchar": [
@@ -4575,6 +4593,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes vinculados a la promoción de las a"
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "lubricantes": [
@@ -4901,6 +4925,138 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones específicas en relación con lo"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-17",
+      "Artículo 17. Introducción de animales de especies porta"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones técnicas de los dispositivos d"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-16",
+      "Artículo 16. Dispositivos obligatorios de alumbrado y s"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-17",
+      "Artículo 17. Dispositivos facultativos de alumbrado y s"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-21",
+      "Artículo 21. Homologación y características técnicas."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-22",
+      "Artículo 22. Ciclos y bicicletas."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-23",
+      "Artículo 23. Vehículos de tracción animal."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-24",
+      "Artículo 24. Tranvías."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-15",
+      "Artículo 15. Dimensiones de la carga."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-40",
+      "Artículo 40. Carriles reversibles."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-41",
+      "Artículo 41. Carriles de utilización en sentido contrar"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-69",
+      "Artículo 69. Comportamiento de los demás conductores re"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-70",
+      "Artículo 70. Vehículos no prioritarios en servicio de u"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-71",
+      "Artículo 71. Normas de circulación y señalización."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-100",
+      "Artículo 100. Alumbrado de largo alcance o carretera."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-104",
+      "Artículo 104. Uso del alumbrado durante el día."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-106",
+      "Artículo 106. Condiciones que disminuyen la visibilidad"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-109",
+      "Artículo 109. Advertencias ópticas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-130",
+      "Artículo 130. Inmovilización del vehículo y caída de la"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ],
   "lucrativas": [
@@ -5167,6 +5323,126 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-81",
       "Art. 81."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones técnicas de los dispositivos d"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-16",
+      "Artículo 16. Dispositivos obligatorios de alumbrado y s"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-17",
+      "Artículo 17. Dispositivos facultativos de alumbrado y s"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-21",
+      "Artículo 21. Homologación y características técnicas."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-23",
+      "Artículo 23. Vehículos de tracción animal."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-24",
+      "Artículo 24. Tranvías."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-49",
+      "Artículo 49. Velocidades mínimas en poblado y fuera de "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-67",
+      "Artículo 67. Vehículos prioritarios."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-71",
+      "Artículo 71. Normas de circulación y señalización."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-97",
+      "Artículo 97. Detención de un vehículo en paso a nivel, "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-99",
+      "Artículo 99. Alumbrados de posición y de gálibo."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-105",
+      "Artículo 105. Inmovilizaciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-109",
+      "Artículo 109. Advertencias ópticas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-115",
+      "Artículo 115. Apagado de motor."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-123",
+      "Artículo 123. Visibilidad del peatón."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-127",
+      "Artículo 127. Normas especiales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-130",
+      "Artículo 130. Inmovilización del vehículo y caída de la"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-143",
+      "Artículo 143. Tipos de semáforos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-9-2",
+      "Artículo 9. Condiciones de la circulación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-23-2",
+      "Artículo 23. Condiciones de la circulación."
     ]
   ],
   "lucernarios": [
@@ -5183,6 +5459,48 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-24",
+      "Artículo 24. Tranvías."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-97",
+      "Artículo 97. Detención de un vehículo en paso a nivel, "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-109",
+      "Artículo 109. Advertencias ópticas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-118",
+      "Artículo 118. Cascos y otros elementos de protección."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-123",
+      "Artículo 123. Visibilidad del peatón."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-144",
+      "Artículo 144. Señales de advertencia de peligro. Objeto"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-145",
+      "Artículo 145. Señales de reglamentación. Objeto, clases"
     ]
   ],
   "luminiscencia": [
@@ -5261,6 +5579,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Principios generales para la publicidad"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-9",
+      "Artículo 9. Principio de responsabilidad social."
     ]
   ],
   "luchando": [
@@ -5339,6 +5663,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-41",
       "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones técnicas de los dispositivos d"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-17",
+      "Artículo 17. Dispositivos facultativos de alumbrado y s"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-123",
+      "Artículo 123. Visibilidad del peatón."
     ]
   ],
   "ludicos": [
@@ -5441,6 +5783,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-107",
       "Artículo 107. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-109",
+      "Artículo 109. Advertencias ópticas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-144",
+      "Artículo 144. Señales de advertencia de peligro. Objeto"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-145",
+      "Artículo 145. Señales de reglamentación. Objeto, clases"
     ]
   ],
   "luna": [
@@ -5487,6 +5847,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "lumbreras": [
@@ -5525,6 +5891,60 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-72",
       "Art. 72."
+    ]
+  ],
+  "ludopatia": [
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-10",
+      "Artículo 10. Principio de juego seguro."
+    ]
+  ],
+  "luminosa": [
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-14",
+      "Artículo 14. Disposición de la carga."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-68",
+      "Artículo 68. Facultades de los conductores de los vehíc"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-71",
+      "Artículo 71. Normas de circulación y señalización."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-108",
+      "Artículo 108. Obligación de advertir las maniobras."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-113",
+      "Artículo 113. Advertencias de otros vehículos."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-44",
+      "Artículo 44. Normas generales."
+    ]
+  ],
+  "luminosamente": [
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-148",
+      "Artículo 148. Señalización de tramos con obras o tareas"
     ]
   ]
 };

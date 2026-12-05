@@ -145,6 +145,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title21",
       "art-10-11",
       "Artículo 10. Definición del régimen de caudales ecológi"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Atención integral y comunitaria en mat"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ],
   "epoca": [
@@ -377,6 +389,126 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-39",
       "Artículo 39. Información sanitaria."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-11",
+      "Artículo 11. Prestaciones de salud pública."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title9",
+      "art-65",
+      "Artículo 65. Actuaciones coordinadas en salud pública y"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title9",
+      "art-65-bis",
+      "Artículo 65 bis. Aportación de información al Ministeri"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación de los programas nacionales d"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos generales para la puesta en el "
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-26",
+      "Artículo 26. Medidas de control iniciales."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-27",
+      "Artículo 27. Investigación epidemiológica."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-39",
+      "Artículo 39. Enfermedades emergentes."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title6",
+      "art-42",
+      "Artículo 42. Contenido de los programas."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title7",
+      "art-50",
+      "Artículo 50. Suspensión y restablecimiento de la califi"
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad, objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas generales de vigilancia de las zoono"
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title4",
+      "art-8",
+      "Artículo 8. Investigación epidemiológica de los brotes "
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title4",
+      "art-9",
+      "Artículo 9. Investigación epidemiológica de los brotes "
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-7",
+      "Artículo 7. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title7",
+      "art-27",
+      "Artículo 27. Registros."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-14",
+      "Artículo 14. Vacunación."
     ]
   ],
   "epigrafes": [
@@ -637,6 +769,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-13",
       "Artículo 13. Contenido mínimo de las cuentas anuales re"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-85",
+      "Artículo 85. Tipo Impositivo."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "epigrafe": [
@@ -1125,6 +1287,84 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Deberes del personal controlador."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-74",
+      "Artículo 74. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-85",
+      "Artículo 85. Tipo Impositivo."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipos impositivos de gravamen del Impuesto "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-9",
+      "Artículo 9. Devolución parcial del Impuesto sobre Hidro"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-22",
+      "Artículo 22. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title2",
+      "art-1",
+      "Artículo 1. Ambito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "epocas": [
@@ -1231,6 +1471,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-38",
       "Artículo 38. Colaboración con el Sistema Nacional de Sa"
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title4",
+      "art-8",
+      "Artículo 8. Investigación epidemiológica de los brotes "
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title4",
+      "art-9",
+      "Artículo 9. Investigación epidemiológica de los brotes "
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-34",
+      "Artículo 34. Confirmación de la enfermedad."
     ]
   ],
   "epidemiologicos": [
@@ -1287,6 +1545,42 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-37",
       "Artículo 37. Funciones de nivel superior."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title5",
+      "art-58",
+      "Artículo 58. Ensayos clínicos y estudios observacionale"
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-11",
+      "Artículo 11. Control oficial y mapas epidemiológicos de"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-11",
+      "Artículo 11. Comunicación de información."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title4",
+      "art-8",
+      "Artículo 8. Investigación epidemiológica de los brotes "
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title4",
+      "art-9",
+      "Artículo 9. Investigación epidemiológica de los brotes "
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-13",
+      "Artículo 13. Programa de formación y divulgación."
     ]
   ],
   "epizootias": [
@@ -1349,6 +1643,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-39",
+      "Artículo 39. Garantías de disponibilidad de medicamento"
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title2",
+      "art-4",
+      "Artículo 4. Laboratorios autorizados o reconocidos."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-11",
+      "Artículo 11. Toma de muestras y métodos de diagnóstico."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title6",
+      "art-23",
+      "Artículo 23. Infracciones y sanciones."
     ]
   ],
   "episiotomia": [
@@ -1429,6 +1747,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-21",
       "Artículo 21. El Consejo de Participación Social."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title8",
+      "art-51",
+      "Artículo 51. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas generales de vigilancia de las zoono"
     ]
   ],
   "epidemiologico": [
@@ -1455,6 +1797,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "articulo-treinta-y-nueve",
       "Artículo treinta y nueve"
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-11",
+      "Artículo 11. Control oficial y mapas epidemiológicos de"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "epresa": [
@@ -1723,6 +2077,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eppo": [
@@ -1731,6 +2091,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-26",
       "Artículo 26. Medidas específicas que deben cumplir los "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title5",
+      "art-19",
+      "Artículo 19. Duración y obligaciones de la autorización"
     ]
   ],
   "epifania": [
@@ -1739,6 +2105,94 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-45",
       "Art. 45."
+    ]
+  ],
+  "epizooticas": [
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-28",
+      "Artículo 28. Garantías de seguridad."
+    ]
+  ],
+  "epa": [
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ]
+  ],
+  "epizootiologica": [
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-8",
+      "Artículo 8. Vigilancia epizootiológica de la enfermedad"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-14",
+      "Artículo 14. Programas de erradicación."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-8",
+      "Artículo 8. Programas sanitarios."
+    ]
+  ],
+  "epizootiologicas": [
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-4",
+      "Artículo 4. Pauta de vacunación."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-9",
+      "Artículo 9. Traslado de animales entre explotaciones de"
+    ]
+  ],
+  "epidemico": [
+    [
+      "BOE-A-2004-16934",
+      "title4",
+      "art-9",
+      "Artículo 9. Investigación epidemiológica de los brotes "
+    ]
+  ],
+  "epizootiologicamente": [
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-34",
+      "Artículo 34. Confirmación de la enfermedad."
+    ]
+  ],
+  "epizotiologico": [
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas profilácticas."
+    ]
+  ],
+  "epizootiologico": [
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ]
 };

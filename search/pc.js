@@ -85,6 +85,18 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title7",
       "art-102",
       "Artículo 102. Cesión de la recaudación líquida del Impu"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-101",
+      "Artículo 101. Cesión de la recaudación líquida del Impu"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-109",
+      "Artículo 109. Cesión de la recaudación líquida del Impu"
     ]
   ],
   "pciiee": [
@@ -111,6 +123,30 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title7",
       "art-104",
       "Artículo 104. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-102",
+      "Artículo 102. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-103",
+      "Artículo 103. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-110",
+      "Artículo 110. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-111",
+      "Artículo 111. Cesión de la recaudación líquida por Impu"
     ]
   ],
   "pcr": [
@@ -127,6 +163,28 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title4",
       "art-49",
       "Artículo 49. Procedimiento especial para la protección "
+    ]
+  ],
+  "pca": [
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-85",
+      "Artículo 85. Tipo Impositivo."
+    ]
+  ],
+  "pcf": [
+    [
+      "BOE-A-2021-7689",
+      "title3",
+      "art-10",
+      "Artículo 10. Obligaciones en las importaciones de produ"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de control en las partidas present"
     ]
   ]
 };

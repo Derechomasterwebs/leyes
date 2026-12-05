@@ -31,6 +31,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-2",
       "Artículo 2. Puertos marítimos: Concepto."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-7-2",
+      "Artículo 7. Vehículos de apoyo."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-21-2",
+      "Artículo 21. Vehículos piloto de apoyo."
     ]
   ],
   "avituallamiento": [
@@ -791,6 +803,66 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-35",
       "Artículo 35. Límites a la obtención de créditos, avales"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-10",
+      "Artículo 10. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-51",
+      "Artículo 51. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-52",
+      "Artículo 52. Avales de las entidades públicas empresari"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-53",
+      "Artículo 53. Información sobre avales públicos otorgado"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización para firmar los acuerdos con "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-86",
+      "Artículo 86. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-86-bis",
+      "Artículo 86 bis. Régimen de cobranza."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-ochenta-y-ocho",
+      "Artículo ochenta y ocho."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-7",
+      "Artículo 7. Titulares de las ITEAF."
     ]
   ],
   "aval": [
@@ -1417,6 +1489,48 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-14",
       "Artículo 14. Contenido de la revisión y evaluación supe"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-86",
+      "Artículo 86. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-86-bis",
+      "Artículo 86 bis. Régimen de cobranza."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-64",
+      "Artículo 64. Garantías para la correcta fabricación de "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title7",
+      "art-72",
+      "Artículo 72. Importaciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones en materia de medicamentos."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrucción, resolución, justificación, co"
     ]
   ],
   "avanzada": [
@@ -1659,6 +1773,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-23",
       "Artículo 23. Colaboración de la CNMV con otras autorida"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-121",
+      "Artículo 121. Exenciones."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 34/2002, de 11 de j"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-7",
+      "Artículo 7. Interoperabilidad de formatos de factura el"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para operar como plataforma pri"
     ]
   ],
   "aviso": [
@@ -2249,6 +2393,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-86",
       "Artículo 86. Derecho a la actualización de informacione"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-93",
+      "Artículo 93. Deber de colaboración."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-setenta",
+      "Artículo setenta."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-11",
+      "Artículo 11. Responsabilidades de los titulares de las "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title5",
+      "art-22",
+      "Artículo 22. Inspección y control de los ensayos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-18",
+      "Artículo 18. Otras obligaciones del conductor."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-13",
+      "Artículo 13. Normas generales de conducción."
     ]
   ],
   "avalen": [
@@ -2511,6 +2691,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-59",
       "Artículo 59. Efectos de la inclusión en el Catálogo Esp"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-86-bis",
+      "Artículo 86 bis. Régimen de cobranza."
     ]
   ],
   "avalados": [
@@ -2561,6 +2747,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-11",
       "Artículo 11. Determinación de los criterios de selecció"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-23",
+      "Artículo 23. Actuaciones objeto de subvención."
     ]
   ],
   "avanza": [
@@ -2717,6 +2909,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-20",
       "Artículo 20. Medidas automáticas de corrección."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title4",
+      "art-16",
+      "Artículo 16. Programa plurianual de controles oficiales"
     ]
   ],
   "avanzadas": [
@@ -2869,6 +3067,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios de la actuación de la Agencia."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ],
   "avalista": [
@@ -3239,6 +3443,48 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-12",
       "Artículo 12. Cooperación en materias de la Directiva 20"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-13",
+      "Artículo 13. Garantías de eficacia."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-33",
+      "Artículo 33. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-92",
+      "Artículo 92. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title5",
+      "art-51",
+      "Artículo 51. Redes de investigación cooperativa."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-13",
+      "Artículo 13. Normas generales de conducción."
     ]
   ],
   "averias": [
@@ -3593,6 +3839,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Escalas a integrar."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aviacion": [
@@ -4237,6 +4489,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-106",
       "Artículo 106. Implantación por las compañías aéreas de "
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-5",
+      "Artículo 5. Verificación del cumplimiento de los objeti"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-10",
+      "Artículo 10. Subobjetivo de biocarburantes y biogás ava"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-13",
+      "Artículo 13. Límites al reconocimiento de biocarburante"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-17",
+      "Artículo 17. Sujetos obligados a acreditar el cumplimie"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-27",
+      "Artículo 27. Finalidad de la verificación de la sosteni"
     ]
   ],
   "avanzado": [
@@ -4401,6 +4689,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-13",
       "Artículo 13. Momento y plazo de ejercicio de la función"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-68",
+      "Artículo 68. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para operar como plataforma pri"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "avanzar": [
@@ -4717,6 +5023,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-66",
       "Artículo 66. Prueba."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-95",
+      "Artículo 95. Procedimiento sancionador ordinario."
     ]
   ],
   "avenidas": [
@@ -5207,6 +5519,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-45",
       "Artículo 45. Contenido y ejecución del plan de reorgani"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-18",
+      "Artículo 18. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-27",
+      "Artículo 27. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-83",
+      "Artículo 83. Adelantamiento en calzadas de varios carri"
     ]
   ],
   "avanzados": [
@@ -5341,6 +5677,54 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title8",
+      "art-51",
+      "Artículo 51. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-4",
+      "Artículo 4. Disposiciones generales sobre los objetivos"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-10",
+      "Artículo 10. Subobjetivo de biocarburantes y biogás ava"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-11",
+      "Artículo 11. Subobjetivo de bioalcoholes avanzados."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-14",
+      "Artículo 14. Senda de flexibilidad para el cumplimiento"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-15",
+      "Artículo 15. Mecanismos de flexibilidad para el cumplim"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-20",
+      "Artículo 20. Sujetos obligados a acreditar el cumplimie"
     ]
   ],
   "avisar": [
@@ -5397,6 +5781,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-113",
       "Art. 113. Emergencias."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-10",
+      "Artículo 10. Controladores autorizados."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-12",
+      "Artículo 12. Controles higiénico-sanitarios obligatorio"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-129",
+      "Artículo 129. Obligación de auxilio."
     ]
   ],
   "avenencia": [
@@ -5655,6 +6057,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-83",
       "Artículo 83. Pérdida o suspensión del derecho a las pre"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-112",
+      "Artículo 112. Prescripción y caducidad."
     ]
   ],
   "avalistas": [
@@ -6001,6 +6409,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-6",
       "Artículo 6. Cooperación con otras autoridades superviso"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones técnicas de los dispositivos d"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-81",
+      "Artículo 81. Ejecución de la maniobra."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-60",
+      "Artículo 60. Domicilio y Dirección Electrónica Vial (DE"
     ]
   ],
   "avisado": [
@@ -6027,6 +6453,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-141",
       "Artículo 141."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-129",
+      "Artículo 129. Obligación de auxilio."
     ]
   ],
   "averia": [
@@ -6197,6 +6629,60 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-14",
       "Art. 14."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-71",
+      "Artículo 71. Normas de circulación y señalización."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-88",
+      "Artículo 88. Vehículos inmovilizados."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-97",
+      "Artículo 97. Detención de un vehículo en paso a nivel, "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-107",
+      "Artículo 107. Inutilización o avería del alumbrado."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-130",
+      "Artículo 130. Inmovilización del vehículo y caída de la"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-9-2",
+      "Artículo 9. Condiciones de la circulación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-23-2",
+      "Artículo 23. Condiciones de la circulación."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-51",
+      "Artículo 51. Obligaciones en caso de accidente o avería"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-106",
+      "Artículo 106. Tratamiento residual del vehículo."
     ]
   ],
   "avanzaran": [
@@ -6263,6 +6749,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-65",
       "Artículo 65. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-64",
+      "Artículo 64. Importe de los pagos a cuenta en Ceuta y M"
     ]
   ],
   "averien": [
@@ -6537,6 +7029,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-11",
       "Artículo 11. Requisitos higiénico-sanitarios."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-11",
+      "Artículo 11. Medios de identificación de las aves de co"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-16",
+      "Artículo 16. Plazos de identificación."
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-6",
+      "Artículo 6. Programa de Control Oficial de la Producció"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "avocarlas": [
@@ -6599,6 +7127,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-52",
       "Artículo 52. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-86-bis",
+      "Artículo 86 bis. Régimen de cobranza."
     ]
   ],
   "avise": [
@@ -6657,6 +7197,48 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-52",
       "Artículo 52. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-4",
+      "Artículo 4. Disposiciones generales sobre los objetivos"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-5",
+      "Artículo 5. Verificación del cumplimiento de los objeti"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-10",
+      "Artículo 10. Subobjetivo de biocarburantes y biogás ava"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-13",
+      "Artículo 13. Límites al reconocimiento de biocarburante"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-17",
+      "Artículo 17. Sujetos obligados a acreditar el cumplimie"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-27",
+      "Artículo 27. Finalidad de la verificación de la sosteni"
     ]
   ],
   "avisadores": [
@@ -6851,6 +7433,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-148",
       "Artículo 148."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-71",
+      "Artículo 71. Normas de circulación y señalización."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-156",
+      "Artículo 156. Régimen de parada y estacionamiento."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-39",
+      "Artículo 39. Normas generales."
     ]
   ],
   "avisara": [
@@ -7037,6 +7637,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de la plantilla orgánica del Min"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-91",
+      "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-92",
+      "Artículo 92. Coeficientes correctores de aplicación a l"
     ]
   ],
   "avod": [
@@ -7147,6 +7759,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-31",
       "Artículo 31. Reducción del precio del billete para jóve"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-73",
+      "Artículo 73. Reducción del precio de abonos y títulos m"
     ]
   ],
   "avalanchas": [
@@ -7189,6 +7807,50 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title22",
       "art-42-3",
       "Artículo 42. Medidas relativas a la navegación y las ac"
+    ]
+  ],
+  "avalan": [
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-31",
+      "Artículo 31. Garantías de información."
+    ]
+  ],
+  "avancen": [
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-59",
+      "Artículo 59. Intersecciones."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-26",
+      "Artículo 26. Cesión de paso e intersecciones."
+    ]
+  ],
+  "avisador": [
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-70",
+      "Artículo 70. Vehículos no prioritarios en servicio de u"
+    ]
+  ],
+  "avisa": [
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-109",
+      "Artículo 109. Advertencias ópticas."
     ]
   ]
 };

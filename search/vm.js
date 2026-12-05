@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["vm"] = {
       "art-51",
       "Artículo 51. Ayuda compensatoria a empresas armadoras d"
     ]
+  ],
+  "vmx": [
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-23",
+      "Artículo 23. Base liquidable en el almacenamiento centr"
+    ]
   ]
 };

@@ -132,5 +132,13 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "art-5",
       "Artículo 5. Prohibiciones."
     ]
+  ],
+  "ccaa": [
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-127",
+      "Artículo 127. Liquidación definitiva de los recursos de"
+    ]
   ]
 };

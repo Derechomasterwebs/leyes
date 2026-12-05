@@ -453,6 +453,84 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-41",
       "Artículo 41. Actuación transfronteriza en España de emp"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-42",
+      "Artículo 42. Requisitos de las fórmulas magistrales."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención, tratamiento y orientación psicol"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-83",
+      "Artículo 83. Sanciones."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-19",
+      "Artículo 19. Financiación de la ayuda extraordinaria po"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-20",
+      "Artículo 20. Ampliación temporal de la ayuda compensato"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-27",
+      "Artículo 27. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title4",
+      "art-23",
+      "Artículo 23. Documentos de acompañamiento."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-11",
+      "Artículo 11. Toma de muestras y métodos de diagnóstico."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-23",
+      "Artículo 23. Vehículos de tracción animal."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-127",
+      "Artículo 127. Normas especiales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-9-2",
+      "Artículo 9. Condiciones de la circulación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-23-2",
+      "Artículo 23. Condiciones de la circulación."
     ]
   ],
   "ira": [
@@ -1103,6 +1181,78 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-14",
       "Artículo 14. Apertura de sucursales y libre prestación "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-39",
+      "Artículo 39. Aportación extraordinaria al sector eléctr"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title6",
+      "art-53",
+      "Artículo 53. Sistema de información sanitaria del Siste"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-9",
+      "Artículo 9. Traslado de animales entre explotaciones de"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos específicos para el traslado de"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-16",
+      "Artículo 16. Marcado de animales positivos."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title4",
+      "art-8",
+      "Artículo 8. Investigación epidemiológica de los brotes "
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title4",
+      "art-9",
+      "Artículo 9. Investigación epidemiológica de los brotes "
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-13",
+      "Artículo 13. Programa de formación y divulgación."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos de solicitud de las tarjetas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-9-2",
+      "Artículo 9. Condiciones de la circulación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-23-2",
+      "Artículo 23. Condiciones de la circulación."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-4",
+      "Artículo 4. Censo de equipos a inspeccionar."
     ]
   ],
   "irregular": [
@@ -1727,6 +1877,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios rectores de los poderes públicos"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "irretroactividad": [
@@ -2369,6 +2525,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-21",
       "Artículo 21. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-84",
+      "Artículo 84. Impuesto Especial sobre la Electricidad."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title5",
+      "art-19",
+      "Artículo 19. Sistema de auditorías internas."
     ]
   ],
   "irrevocables": [
@@ -2407,6 +2581,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title16",
       "art-181",
       "Artículo 181. Autorización para el otorgamiento de aval"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización para firmar los acuerdos con "
     ]
   ],
   "irrevocabilidad": [
@@ -2639,6 +2819,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-37",
       "Artículo 37. Novedades o irregularidades."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title3",
+      "art-20",
+      "Artículo 20. Certificación de las prácticas."
     ]
   ],
   "irrevocable": [
@@ -2785,6 +2971,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "articulo-doce-cuantia-de-las-prestaciones",
       "Artículo doce. Cuantía de las prestaciones."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-noventa-y-nueve",
+      "Artículo noventa y nueve."
     ]
   ],
   "irse": [
@@ -2839,6 +3031,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-112",
       "Artículo 112. Objeto y clases."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-107",
+      "Artículo 107. Inutilización o avería del alumbrado."
     ]
   ],
   "irrelevante": [
@@ -3099,6 +3297,42 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-25",
       "Artículo 25. El Catálogo Español de Hábitats en Peligro"
+    ],
+    [
+      "BOE-A-2024-22438",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad y objeto de la norma."
+    ],
+    [
+      "BOE-A-2024-22438",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-22438",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento de la situación de discapaci"
+    ],
+    [
+      "BOE-A-2024-22438",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de urgencia para la revisión "
+    ],
+    [
+      "BOE-A-2024-22438",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la calificación y revisi"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-14",
+      "Artículo 14. Prestación de atención sociosanitaria."
     ]
   ],
   "irrogarian": [
@@ -3439,6 +3673,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-192",
       "Artículo 192. Infracciones."
+    ],
+    [
+      "BOE-A-2024-22438",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "irrecuperable": [
@@ -3597,6 +3837,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-80",
       "Art. 80. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-15",
+      "Artículo 15. Hecho imponible."
     ]
   ],
   "irav": [
@@ -3775,6 +4021,44 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-68",
       "Artículo 68. Excepción de todos los requisitos de infor"
+    ]
+  ],
+  "irrision": [
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-81",
+      "Artículo 81. Infracciones."
+    ]
+  ],
+  "irreflexiva": [
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-10",
+      "Artículo 10. Principio de juego seguro."
+    ]
+  ],
+  "irremediablemente": [
+    [
+      "BOE-A-2013-7540",
+      "title2",
+      "art-8",
+      "Artículo 8. Envasado."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title2",
+      "art-8",
+      "Artículo 8. Envasado."
+    ]
+  ],
+  "irrupcion": [
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-46",
+      "Artículo 46. Moderación de la velocidad. Casos."
     ]
   ]
 };

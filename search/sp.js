@@ -70,5 +70,13 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "art-110",
       "Art. 110. Manipulación."
     ]
+  ],
+  "spain": [
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-69",
+      "Artículo 69. Deducción por inversiones en producciones "
+    ]
   ]
 };

@@ -409,6 +409,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-34",
+      "Artículo 34. Otras medidas públicas de accesibilidad."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "jazz": [
@@ -467,6 +479,24 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-57",
       "Art. 57. Manipulación."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-11",
+      "Artículo 11. Medios de identificación de las aves de co"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-12",
+      "Artículo 12. Medios de identificación de los lepóridos "
     ]
   ],
   "jardin": [
@@ -543,6 +573,48 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-90",
       "Artículo 90. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-5",
+      "Artículo 5. Grupos y tipos de productos fertilizantes."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "jaen": [
@@ -667,6 +739,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title11",
       "art-62-ter",
       "Artículo 62 ter. Contenido de los registros de proveedo"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title4",
+      "art-15",
+      "Artículo 15. Registro electrónico de transacciones y op"
     ]
   ],
   "javier": [
@@ -713,6 +791,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title5",
       "art-35",
       "Artículo 35. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
     ]
   ],
   "japonicus": [
@@ -737,6 +821,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title5",
       "art-35",
       "Artículo 35. Artes menores de trampa."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-11",
+      "Artículo 11. Medios de identificación de las aves de co"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-12",
+      "Artículo 12. Medios de identificación de los lepóridos "
     ]
   ],
   "jarcia": [
@@ -947,6 +1043,14 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title5",
       "art-53",
       "Artículo 53. Estilo de mando."
+    ]
+  ],
+  "jarcias": [
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

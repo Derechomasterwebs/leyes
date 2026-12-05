@@ -1671,6 +1671,84 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-2",
       "Artículo 2. Registros oficiales."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-25",
+      "Artículo 25. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title5",
+      "art-32",
+      "Artículo 32. Mecanismos de colaboración con las adminis"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-5",
+      "Artículo 5. Sistema español de factura electrónica."
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de los sujetos intervinientes "
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-7",
+      "Artículo 7. Interoperabilidad de formatos de factura el"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos mínimos de interconexión entre p"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-9",
+      "Artículo 9. Procedimiento de interconexión entre plataf"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-10",
+      "Artículo 10. Obligación de información de los destinata"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-11",
+      "Artículo 11. Solución pública de facturación electrónic"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para operar como plataforma pri"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "plataforma": [
@@ -9231,6 +9309,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-68",
       "Artículo 68. Licencias."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title5",
+      "art-19",
+      "Artículo 19. Duración y obligaciones de la autorización"
     ]
   ],
   "planeamiento": [
@@ -10909,6 +10993,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-79",
       "Artículo 79. Establecimiento de referencias de supervis"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-33",
+      "Artículo 33. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-42",
+      "Artículo 42. Cuota de reserva de puestos de trabajo par"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-43",
+      "Artículo 43. Empresas para la inclusión laboral de las "
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 30/2007, de 30 de o"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "playas": [
@@ -11013,6 +11127,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-95",
       "Artículo 95. Patrón de Embarcaciones de Socorrismo en P"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title7",
+      "art-34",
+      "Artículo 34. Habilitaciones anejas."
     ]
   ],
   "pleno": [
@@ -13137,6 +13257,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-47",
       "Art. 47."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-94",
+      "Artículo 94. Procedimiento sancionador abreviado."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-96",
+      "Artículo 96. Recursos en el procedimiento sancionador o"
     ]
   ],
   "plenamente": [
@@ -13931,6 +14075,54 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title10",
       "art-79",
       "Artículo 79. Los derechos en la Era digital."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-22",
+      "Artículo 22. Derecho a la Accesibilidad Universal."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title2",
+      "art-13",
+      "Artículo 13. Participación política."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title2",
+      "art-14",
+      "Artículo 14. Medios de comunicación social, telecomunic"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title3",
+      "art-22",
+      "Artículo 22. Participación política."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-veintinueve",
+      "Artículo veintinueve."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 51/2003, de 2 de dic"
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 30/1979, de 27 de oc"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-31",
+      "Artículo 31. Publicación anual de los valores de emisio"
     ]
   ],
   "plazas": [
@@ -15885,6 +16077,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-147",
       "Artículo 147. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "plantee": [
@@ -16117,6 +16315,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-49",
       "Artículo 49. Criterios de evaluación y de oposición por"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de la autorización."
     ]
   ],
   "planteados": [
@@ -17671,6 +17875,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-24",
       "Artículo 24. Funcionamiento de los colegios de supervis"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title7",
+      "art-31",
+      "Artículo 31. Laboratorios."
     ]
   ],
   "pluriprovinciales": [
@@ -17723,6 +17933,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-29",
       "Artículo 29. Procedimiento de declaración de sucursales"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title11",
+      "art-73",
+      "Artículo 73. Régimen de Funcionamiento. Acuerdos."
     ]
   ],
   "plenipotenciario": [
@@ -17965,6 +18181,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-9",
       "Artículo 9"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis. Respeto al derecho a la familia, al hog"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7-ter",
+      "Artículo 7 ter. Promoción y protección reforzadas de lo"
     ]
   ],
   "plenaria": [
@@ -18147,6 +18375,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-regimen-local",
       "Artículo primero. Régimen Local."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title4",
+      "art-22",
+      "Artículo 22. Composición."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title4",
+      "art-24",
+      "Artículo 24. Funcionamiento."
     ]
   ],
   "plenas": [
@@ -18257,6 +18497,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-24",
       "Artículo 24. Registro de actividad y detección de códig"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-22",
+      "Artículo 22. Derecho a la Accesibilidad Universal."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 30/1979, de 27 de oc"
     ]
   ],
   "pluralismo": [
@@ -20065,6 +20323,96 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-11",
       "Artículo 11. Demarcaciones de los Juzgados Togados Mili"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-30",
+      "Artículo 30. Liberación de capacidad para autoconsumo e"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-60",
+      "Artículo 60. Nuevas actuaciones en relación con el cost"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title3",
+      "art-15",
+      "Artículo 15. Trazabilidad de los productos fertilizante"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title4",
+      "art-18-bis",
+      "Artículo 18 bis. Microorganismos que pueden formar part"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-15",
+      "Artículo 15. Dimensiones de la carga."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-92",
+      "Artículo 92. Colocación del vehículo."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title3",
+      "art-15",
+      "Artículo 15. Trazabilidad de los sustratos de cultivo y"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title7",
+      "art-41",
+      "Artículo 41. Sistema de garantías de origen para gases "
     ]
   ],
   "planteles": [
@@ -20345,6 +20693,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios de ejercicio."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-32",
+      "Artículo 32. Extracción y eliminación."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-37",
+      "Artículo 37. Medidas de confinamiento."
     ]
   ],
   "plurales": [
@@ -20469,6 +20829,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-25",
       "Artículo 25. Colaboración de la CNMV con autoridades de"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-ochenta-y-ocho",
+      "Artículo ochenta y ocho."
     ]
   ],
   "planos": [
@@ -20993,6 +21359,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title11",
       "art-107",
       "Artículo 107. Materiales radiactivos, equipos, aparatos"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-68",
+      "Artículo 68. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "plata": [
@@ -21245,6 +21623,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-42",
       "Artículo 42. Derogación de la Reglamentación Técnico-Sa"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipos impositivos de gravamen del Impuesto "
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "plasticos": [
@@ -21337,6 +21745,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-9-quater",
       "Artículo 9 quater. Medidas para la reducción de plástic"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
     ]
   ],
   "plasma": [
@@ -21429,6 +21843,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title44",
       "art-53-5",
       "Artículo 53. Evaluación ambiental estratégica."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-46",
+      "Artículo 46. Medicamentos de origen humano."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-98",
+      "Artículo 98. Sistema de precios de referencia."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "plasmaticas": [
@@ -21595,6 +22027,150 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-segundo-trafico-circulacion-de-vehiculos-a-motor-y-",
       "Artículo segundo. Tráfico, Circulación de Vehículos a M"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-8",
+      "Artículo 8. Marcas."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-25",
+      "Artículo 25. Normas generales."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-27",
+      "Artículo 27. Matriculación única. Excepciones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-33",
+      "Artículo 33. Tramitación."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-39",
+      "Artículo 39. Vehículos en régimen de matrícula diplomát"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-40",
+      "Artículo 40. Vehículos en régimen de matrícula turístic"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-43",
+      "Artículo 43. Supuestos y requisitos para su concesión."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-44",
+      "Artículo 44. Supuestos y requisitos para su concesión."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-46",
+      "Artículo 46. Condiciones para circular con estos permis"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-47",
+      "Artículo 47. Pruebas o ensayos de investigación extraor"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-48",
+      "Artículo 48. Supuestos y requisitos para su concesión."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-48-bis",
+      "Artículo 48 bis. Supuestos y requisitos para su concesi"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-49",
+      "Artículo 49. Caracteres, dimensiones y otros requisitos"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-50",
+      "Artículo 50. Placas de matrícula, distintivos y documen"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-9",
+      "Artículo 9. Del transporte de personas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-14",
+      "Artículo 14. Disposición de la carga."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-103",
+      "Artículo 103. Alumbrado de placa de matricula."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-140",
+      "Artículo 140. Obligaciones relativas a la señalización."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title3",
+      "art-5",
+      "Artículo 5. Competencias del Ministerio del Interior."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-10",
+      "Artículo 10. Usuarios, conductores y titulares de vehíc"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title5",
+      "art-58",
+      "Artículo 58. Retirada, sustitución y alteración."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-68",
+      "Artículo 68. Matrículas."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-76",
+      "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-106",
+      "Artículo 106. Tratamiento residual del vehículo."
     ]
   ],
   "plastico": [
@@ -21807,6 +22383,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-74",
       "Artículo 74. Requisitos de la certificación de encontra"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-15",
+      "Artículo 15. Régimen de los medios de identificación."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-9",
+      "Artículo 9. Traslado de animales entre explotaciones de"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos específicos para el traslado de"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-16",
+      "Artículo 16. Marcado de animales positivos."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "plaguicidas": [
@@ -21953,6 +22559,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title4",
+      "art-16",
+      "Artículo 16. Programa plurianual de controles oficiales"
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4786",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos competentes."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title3",
+      "art-13",
+      "Artículo 13. Unidad de Formación de la Inspección."
     ]
   ],
   "plantacion": [
@@ -22099,6 +22741,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-2",
       "Artículo 2. Ampliación de la vigencia de las autorizaci"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-5",
+      "Artículo 5. Plagas reguladas no cuarentenarias de la Un"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-7",
+      "Artículo 7. Controles oficiales y otras actividades ofi"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas a adoptar en el programa nacional "
     ]
   ],
   "plantaciones": [
@@ -22353,6 +23019,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-36",
       "Artículo 36. Valoración en el suelo rural."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones de los particulares."
     ]
   ],
   "plantas": [
@@ -22985,6 +23657,162 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-84",
+      "Artículo 84. Impuesto Especial sobre la Electricidad."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-121",
+      "Artículo 121. Otras compensaciones y subvenciones a las"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-22",
+      "Artículo 22. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-51",
+      "Artículo 51. Medicamentos de plantas medicinales."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipos impositivos de gravamen del Impuesto "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-12",
+      "Artículo 12. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diez",
+      "Artículo diez."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de los establecimientos de fabri"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title3",
+      "art-14",
+      "Artículo 14. Sistemas internos de control de calidad."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title7",
+      "art-30",
+      "Artículo 30. Medidas de control."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title3",
+      "art-14",
+      "Artículo 14. Sistemas internos de control de calidad."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title4",
+      "art-20",
+      "Artículo 20. Nivel máximo de metales pesados."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title6",
+      "art-24",
+      "Artículo 24. Medidas de control."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "plusvalias": [
@@ -23083,6 +23911,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-38",
       "Artículo 38. Indemnización de la facultad de participar"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-42",
+      "Artículo 42. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-8",
+      "Artículo 8. Recursos y obligaciones del Fondo."
     ]
   ],
   "planchas": [
@@ -23757,6 +24597,78 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-segundo-trafico-circulacion-de-vehiculos-a-motor-y-",
       "Artículo segundo. Tráfico, Circulación de Vehículos a M"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-26",
+      "Artículo 26. Recuento de gérmenes totales en leche crud"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-8",
+      "Artículo 8. Marcas."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones técnicas de los dispositivos d"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-16",
+      "Artículo 16. Dispositivos obligatorios de alumbrado y s"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-17",
+      "Artículo 17. Dispositivos facultativos de alumbrado y s"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-21",
+      "Artículo 21. Homologación y características técnicas."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-22-bis",
+      "Artículo 22 bis. Vehículos de movilidad personal."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-49",
+      "Artículo 49. Caracteres, dimensiones y otros requisitos"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-50",
+      "Artículo 50. Placas de matrícula, distintivos y documen"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-100",
+      "Artículo 100. Alumbrado de largo alcance o carretera."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-103",
+      "Artículo 103. Alumbrado de placa de matricula."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-137",
+      "Artículo 137. Inscripciones."
     ]
   ],
   "pleito": [
@@ -24391,6 +25303,48 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-13",
       "Art. 13."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-10",
+      "Artículo 10. Normas relativas al control de animales ob"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-11",
+      "Artículo 11. Generalidades. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-12",
+      "Artículo 12. Otras condiciones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-24",
+      "Artículo 24. Tranvías."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-66",
+      "Artículo 66. Prioridad de paso de los conductores sobre"
     ]
   ],
   "planificara": [
@@ -24633,6 +25587,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-80",
       "Artículo 80"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title2",
+      "art-13",
+      "Artículo 13. Participación política."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title3",
+      "art-22",
+      "Artículo 22. Participación política."
     ]
   ],
   "plenarios": [
@@ -24807,6 +25773,90 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-28",
       "Artículo 28. Controles oficiales y otras actividades of"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-3",
+      "Artículo 3. Plagas cuarentenarias y plagas prioritarias"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-4",
+      "Artículo 4. Plagas cuarentenarias de zonas protegidas."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-5",
+      "Artículo 5. Plagas reguladas no cuarentenarias de la Un"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-6",
+      "Artículo 6. Plagas no reguladas no cuarentenarias."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-7",
+      "Artículo 7. Controles oficiales y otras actividades ofi"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-9",
+      "Artículo 9. Laboratorios oficiales y Laboratorios nacio"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-10",
+      "Artículo 10. Notificación de presencia de plagas y medi"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-11",
+      "Artículo 11. Elaboración del programa nacional de errad"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-17",
+      "Artículo 17. Toma de muestras."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-8",
+      "Artículo 8. Personal de la ITEAF."
     ]
   ],
   "plasmara": [
@@ -25173,6 +26223,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2022-12482",
+      "title1",
+      "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo primero. Modificación del texto refundido de l"
     ]
   ],
   "platano": [
@@ -25423,6 +26485,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-91",
       "Artículo 91. Patrón Portuario."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-10",
+      "Artículo 10. Excepciones."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title7",
+      "art-34",
+      "Artículo 34. Habilitaciones anejas."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title7",
+      "art-35",
+      "Artículo 35. Requisitos de las habilitaciones."
     ]
   ],
   "plastica": [
@@ -25953,6 +27045,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title17",
       "art-188",
       "Artículo 188. Previsiones relativas a la actualización "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-44",
+      "Artículo 44. Previsiones relativas a la actualización d"
     ]
   ],
   "plantean": [
@@ -25997,6 +27095,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title30",
       "art-30-7",
       "Artículo 30. Masas de agua sobre las que se plantean nu"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title4",
+      "art-42",
+      "Artículo 42. Evaluación de competencias."
     ]
   ],
   "planificados": [
@@ -26023,6 +27127,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title22",
       "art-46-2",
       "Artículo 46. Riesgo de inundación y planificación terri"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-13",
+      "Artículo 13. Garantías de eficacia."
     ]
   ],
   "pleamar": [
@@ -26261,6 +27371,72 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-26",
       "Artículo 26. Medidas específicas que deben cumplir los "
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-3",
+      "Artículo 3. Plagas cuarentenarias y plagas prioritarias"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-4",
+      "Artículo 4. Plagas cuarentenarias de zonas protegidas."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-7",
+      "Artículo 7. Controles oficiales y otras actividades ofi"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-9",
+      "Artículo 9. Laboratorios oficiales y Laboratorios nacio"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-10",
+      "Artículo 10. Notificación de presencia de plagas y medi"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-13",
+      "Artículo 13. Programas de la Unión Europea."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas a adoptar en el programa nacional "
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-17",
+      "Artículo 17. Toma de muestras."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones de los particulares."
     ]
   ],
   "plasmen": [
@@ -26311,6 +27487,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-97",
       "Artículo 97. Objeto y contenido de las inspecciones en "
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title2",
+      "art-7",
+      "Artículo 7. Controles oficiales."
     ]
   ],
   "platica": [
@@ -26541,6 +27723,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-99",
       "Artículo 99. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "planifique": [
@@ -26555,6 +27743,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-38",
       "Artículo 38. Colaboración con el Sistema Nacional de Sa"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-11",
+      "Artículo 11. Responsable de los controles higiénico-san"
     ]
   ],
   "plaguicida": [
@@ -26705,6 +27899,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-17",
+      "Artículo 17. Base imponible."
     ]
   ],
   "plumbismo": [
@@ -26779,6 +27979,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title15",
       "art-23-11",
       "Artículo 23. Sistema Marina Alta."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title4",
+      "art-35",
+      "Artículo 35. Comisión de Recursos Humanos."
     ]
   ],
   "pluviometrica": [
@@ -26827,6 +28033,52 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-22",
       "Artículo 22. Delegación de la prestación de servicios o"
+    ]
+  ],
+  "placebo": [
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "plasmaferesis": [
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-46",
+      "Artículo 46. Medicamentos de origen humano."
+    ]
+  ],
+  "plasmas": [
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ]
+  ],
+  "pluridiscapacidad": [
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7",
+      "Artículo 7. Derecho a la igualdad."
+    ]
+  ],
+  "placentas": [
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-19",
+      "Artículo 19. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-39",
+      "Artículo 39. Confirmación de la enfermedad."
     ]
   ]
 };

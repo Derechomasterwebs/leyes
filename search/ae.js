@@ -787,6 +787,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-28",
       "Artículo 28. Órganos operativos."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-27",
+      "Artículo 27. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 51/2003, de 2 de dic"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-13",
+      "Artículo 13. Límites al reconocimiento de biocarburante"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-17",
+      "Artículo 17. Sujetos obligados a acreditar el cumplimie"
     ]
   ],
   "aerea": [
@@ -1659,6 +1683,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title10",
       "art-106",
       "Artículo 106. Implantación por las compañías aéreas de "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-77",
+      "Artículo 77. Exenciones en las operaciones asimiladas a"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-98",
+      "Artículo 98. Prestaciones patrimoniales de carácter púb"
     ]
   ],
   "aeroportuario": [
@@ -1817,6 +1859,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte y eliminación de material de rie"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-22",
+      "Artículo 22. Sujetos obligados al reporte de informació"
     ]
   ],
   "aereas": [
@@ -2763,6 +2811,96 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title10",
       "art-106",
       "Artículo 106. Implantación por las compañías aéreas de "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-98",
+      "Artículo 98. Prestaciones patrimoniales de carácter púb"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-doce",
+      "Artículo doce."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-catorce",
+      "Artículo catorce."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title4",
+      "articulo-sesenta-y-ocho",
+      "Artículo sesenta y ocho."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title4",
+      "articulo-sesenta-y-nueve",
+      "Artículo sesenta y nueve."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title4",
+      "articulo-setenta-y-seis",
+      "Artículo setenta y seis."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-4",
+      "Artículo 4. Censo de equipos a inspeccionar."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-5",
+      "Artículo 5. Verificación del cumplimiento de los objeti"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-13",
+      "Artículo 13. Límites al reconocimiento de biocarburante"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-22",
+      "Artículo 22. Sujetos obligados al reporte de informació"
     ]
   ],
   "aeropuerto": [
@@ -3113,6 +3251,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-14",
       "Artículo 14. Funciones e Informes de las Salas del Cons"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-77",
+      "Artículo 77. Exenciones en las operaciones asimiladas a"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-5",
+      "Artículo 5. Verificación del cumplimiento de los objeti"
     ]
   ],
   "aeroportuarios": [
@@ -3313,6 +3469,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-22",
+      "Artículo 22. Sujetos obligados al reporte de informació"
     ]
   ],
   "aeroportuarias": [
@@ -3591,6 +3753,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-22",
+      "Artículo 22. Sujetos obligados al reporte de informació"
     ]
   ],
   "aespj": [
@@ -4327,6 +4501,42 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-28",
       "Artículo 28. Órganos operativos."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title2",
+      "art-11",
+      "Artículo 11. Transportes."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title3",
+      "art-20",
+      "Artículo 20. Transportes."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-cincuenta-y-cinco",
+      "Artículo cincuenta y cinco."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-5",
+      "Artículo 5. Verificación del cumplimiento de los objeti"
     ]
   ],
   "aeroportuaria": [
@@ -4793,6 +5003,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-79",
       "Artículo 79. Del comandante o jefe de unidad, buque o a"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-treinta-y-nueve",
+      "Artículo treinta y nueve."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-cuarenta",
+      "Artículo cuarenta."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-cuarenta-y-uno",
+      "Artículo cuarenta y uno."
     ]
   ],
   "aereos": [
@@ -5059,6 +5293,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-9",
       "Art. 9."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aeronautica": [
@@ -5675,6 +5921,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-56",
       "Art. 56. Gases comprimidos."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de los establecimientos de fabri"
     ]
   ],
   "aeepp": [
@@ -5809,6 +6061,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-26",
       "Artículo 26. Dirección de los campus del Instituto Naci"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-47",
+      "Artículo 47. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "aerotermica": [
@@ -5841,6 +6099,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-53",
       "Artículo 53. Control de requisitos adicionales sobre el"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
     ]
   ],
   "aesap": [
@@ -7145,6 +7409,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-8",
       "Artículo 8. Objeto de la Agencia Estatal de Seguridad A"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
     ]
   ],
   "aeronavegabilidad": [
@@ -7215,6 +7485,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-6",
       "Artículo 6. Alcance de la compatibilidad entre las boni"
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aei": [
@@ -7351,6 +7627,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "aerotermia": [
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ]
+  ],
+  "aerobica": [
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "aerobios": [
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

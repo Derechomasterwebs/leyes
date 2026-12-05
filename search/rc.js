@@ -65,6 +65,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title7",
       "art-86",
       "Artículo 86. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-106",
+      "Artículo 106. Participación de los municipios en los tr"
     ]
   ],
   "rcer": [

@@ -2219,6 +2219,30 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title3",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title2",
+      "art-14",
+      "Artículo 14. Medios de comunicación social, telecomunic"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title3",
+      "art-23",
+      "Artículo 23. Medios de comunicación social, telecomunic"
     ]
   ],
   "joven": [

@@ -3463,6 +3463,60 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-68",
       "Artículo 68. Procedimiento de definición o redefinición"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-59",
+      "Artículo 59. Reducción por obtención de rendimientos de"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-127",
+      "Artículo 127. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación."
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-9",
+      "Artículo 9. Traslado de animales entre explotaciones de"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-22",
+      "Artículo 22. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-23",
+      "Artículo 23. Práctica de las pruebas."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-39",
+      "Artículo 39. Supervisión del funcionamiento de las enti"
     ]
   ],
   "necesaria": [
@@ -8865,6 +8919,54 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-21",
       "Artículo 21. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-9",
+      "Artículo 9. Gestión y funcionamiento del Fondo."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-114",
+      "Artículo 114. Sanciones."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-84",
+      "Artículo 84. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title8",
+      "art-39",
+      "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-cuarenta-y-ocho",
+      "Artículo cuarenta y ocho."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-cincuenta-y-dos",
+      "Artículo cincuenta y dos."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title5",
+      "art-21",
+      "Artículo 21. Extinción de autorizaciones de ensayos con"
     ]
   ],
   "negativa": [
@@ -9889,6 +9991,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-88",
       "Artículo 88. Término de la vigencia."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-3",
+      "Artículo 3. Conductores."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-76",
+      "Artículo 76. Infracciones graves."
     ]
   ],
   "negarse": [
@@ -10143,6 +10257,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-10",
       "Artículo 10. Negativa a cooperar o al intercambio de in"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones en materia de medicamentos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-112",
+      "Artículo 112. Infracciones en materia de productos sani"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-113",
+      "Artículo 113. Infracciones en materia de productos cosm"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title7",
+      "art-41",
+      "Artículo 41. Sistema de garantías de origen para gases "
     ]
   ],
   "negra": [
@@ -10671,6 +10809,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-79",
       "Artículo 79. Régimen jurídico de la negociación sobre i"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
     ]
   ],
   "necrofaga": [
@@ -10851,6 +10995,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-40",
       "Artículo 40. Cambio de uso y cambio de actividad en el "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-4",
+      "Artículo 4. Actividades que afectan a la seguridad de l"
     ]
   ],
   "negociados": [
@@ -11405,6 +11555,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-138",
       "Artículo 138. Obligaciones de información de los gestor"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-44",
+      "Artículo 44. Previsiones relativas a la actualización d"
     ]
   ],
   "negociadora": [
@@ -11727,6 +11883,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-16",
       "Artículo 16. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-86-bis",
+      "Artículo 86 bis. Régimen de cobranza."
     ]
   ],
   "negociacion": [
@@ -13683,6 +13851,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-23",
       "Artículo 23. Colaboración de la CNMV con otras autorida"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title4",
+      "articulo-setenta-y-ocho",
+      "Artículo setenta y ocho."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-12",
+      "Artículo 12. Equipos multiprofesionales de atención a l"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-17",
+      "Artículo 17. Utilización del arcén."
     ]
   ],
   "negociar": [
@@ -17051,6 +17237,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-15",
       "Art. 15. Mercancías que por su especial peligrosidad ex"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title4",
+      "articulo-sesenta-y-ocho",
+      "Artículo sesenta y ocho."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-62",
+      "Artículo 62. Centros de formación y reconocimiento de c"
     ]
   ],
   "negociadores": [
@@ -18343,6 +18541,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-136",
       "Artículo 136. Supervisión de los límites de posición al"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-46",
+      "Artículo 46. Deuda Pública."
     ]
   ],
   "necesiten": [
@@ -18621,6 +18825,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-25",
       "Artículo 25. Colaboración y cooperación en el ejercicio"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7",
+      "Artículo 7. Derecho a la igualdad."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title2",
+      "art-10",
+      "Artículo 10. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title3",
+      "art-19",
+      "Artículo 19. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-36",
+      "Artículo 36. Utilización de los arcenes."
     ]
   ],
   "netos": [
@@ -19061,6 +19301,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-107",
       "Artículo 107. Empresas de servicios de inversión que se"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-59",
+      "Artículo 59. Reducción por obtención de rendimientos de"
     ]
   ],
   "negativos": [
@@ -19477,6 +19723,60 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-108",
       "Artículo 108. Remuneración variable."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-127",
+      "Artículo 127. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-11",
+      "Artículo 11. Prestaciones de salud pública."
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-3",
+      "Artículo 3. Calificación sanitaria de explotaciones."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-9",
+      "Artículo 9. Traslado de animales entre explotaciones de"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-35",
+      "Artículo 35. Suspensión de las medidas."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title6",
+      "art-45",
+      "Artículo 45. Vacunación."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-10",
+      "Artículo 10. Normas relativas al control de animales ob"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-42",
+      "Artículo 42. Movimiento y reposición."
     ]
   ],
   "necesitadas": [
@@ -19577,6 +19877,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-43",
       "Artículo 43. Negativa a recibir la notificación."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-37",
+      "Artículo 37. Tramitación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-24",
+      "Artículo 24. Diligencias del agente de la autoridad."
     ]
   ],
   "negada": [
@@ -19617,6 +19929,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos y criterios de actuación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title5",
+      "art-61",
+      "Artículo 61. Garantías de asunción de responsabilidades"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "negativas": [
@@ -20003,6 +20327,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-128",
       "Artículo 128. Mercado objetivo o destinatario de los in"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción aplicable a las unidades familia"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-68",
+      "Artículo 68. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title4",
+      "art-16",
+      "Artículo 16. Programa plurianual de controles oficiales"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-22",
+      "Artículo 22. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-42",
+      "Artículo 42. Movimiento y reposición."
     ]
   ],
   "negare": [
@@ -20201,6 +20555,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-61",
+      "Artículo 61. Paso de puentes u obras de paso señalizado"
     ]
   ],
   "negar": [
@@ -20617,6 +20977,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-63",
       "Artículo 63. Plazos para oponerse al nombramiento de nu"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-12",
+      "Artículo 12. Equipos multiprofesionales de atención a l"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-12",
+      "Artículo 12. Obras y actividades prohibidas."
     ]
   ],
   "negros": [
@@ -20747,6 +21119,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "articulo-ciento",
       "Artículo ciento"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-ochenta-y-siete",
+      "Artículo ochenta y siete."
     ]
   ],
   "negrita": [
@@ -20993,6 +21371,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-15",
       "Articulo 15. Grasas comestibles."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-35",
+      "Artículo 35. Garantías del derecho al trabajo."
     ]
   ],
   "neonatal": [
@@ -21007,6 +21397,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-58",
       "Artículo 58. Contenido de la asistencia hospitalaria."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-21",
+      "Artículo 21. Actualización de la cartera de servicios d"
     ]
   ],
   "neurodegenerativos": [
@@ -21365,6 +21761,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-166",
       "Artículo 166. Procedimiento de actuación de la entidad "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-46",
+      "Artículo 46. Deuda Pública."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "necesitase": [
@@ -21447,6 +21855,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "negandoles": [
@@ -21633,6 +22047,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-425",
       "Artículo 425 (1)."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-12",
+      "Artículo 12. Otras condiciones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-13",
+      "Artículo 13. Condiciones técnicas de los dispositivos d"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-92",
+      "Artículo 92. Colocación del vehículo."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "network": [
@@ -21703,6 +22141,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-18",
       "Artículo 18. Menús especiales y necesidades nutricional"
+    ],
+    [
+      "BOE-A-2024-22438",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "nested": [
@@ -21847,6 +22291,96 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-44",
       "Artículo 44. Definición y clasificación."
+    ]
+  ],
+  "neurologicos": [
+    [
+      "BOE-A-2024-22438",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-6",
+      "Artículo 6. Sospecha de la enfermedad."
+    ]
+  ],
+  "nematodos": [
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-17",
+      "Artículo 17. Toma de muestras."
+    ]
+  ],
+  "neutralicen": [
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales de almacenamiento de "
+    ]
+  ],
+  "neutralizante": [
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "neurologica": [
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-13",
+      "Artículo 13. Programa de formación y divulgación."
+    ]
+  ],
+  "neumatica": [
+    [
+      "BOE-A-2014-10344",
+      "title6",
+      "art-33",
+      "Artículo 33. De las embarcaciones de las escuelas."
+    ]
+  ],
+  "neumaticas": [
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-23",
+      "Artículo 23. Vehículos de tracción animal."
+    ]
+  ],
+  "nevada": [
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-46",
+      "Artículo 46. Moderación de la velocidad. Casos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-106",
+      "Artículo 106. Condiciones que disminuyen la visibilidad"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-43",
+      "Artículo 43. Uso obligatorio."
+    ]
+  ],
+  "neumatico": [
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

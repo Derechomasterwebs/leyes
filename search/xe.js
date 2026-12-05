@@ -102,5 +102,13 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "art-66",
       "Artículo 66."
     ]
+  ],
+  "xenogenicas": [
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
+    ]
   ]
 };

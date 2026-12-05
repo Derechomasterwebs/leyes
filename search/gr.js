@@ -1455,6 +1455,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-57",
       "Artículo 57. Inscripción de derechos reales limitados u"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-17",
+      "Artículo 17. Base liquidable del Impuesto Temporal de S"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title4",
+      "articulo-setenta-y-cuatro",
+      "Artículo setenta y cuatro."
     ]
   ],
   "grave": [
@@ -5883,6 +5895,72 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-23",
       "Artículo 23. Colaboración de la CNMV con otras autorida"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-20",
+      "Artículo 20. Garantías adicionales."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-95",
+      "Artículo 95. Infracciones."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-4",
+      "Artículo 4. Excepciones a la obligación de factura elec"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-36",
+      "Artículo 36. Utilización de los arcenes."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-91",
+      "Artículo 91. Modo y forma de ejecución."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-129",
+      "Artículo 129. Obligación de auxilio."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-17",
+      "Artículo 17. Utilización del arcén."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-76",
+      "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-77",
+      "Artículo 77. Infracciones muy graves."
     ]
   ],
   "graduacion": [
@@ -6323,6 +6401,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-21",
       "Artículo 21. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-114",
+      "Artículo 114. Sanciones."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-84",
+      "Artículo 84. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title8",
+      "art-39",
+      "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-81",
+      "Artículo 81. Graduación."
     ]
   ],
   "gratuito": [
@@ -7437,6 +7539,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7",
       "Artículo 7. Conservación documental."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-71",
+      "Artículo 71. Reducción del precio de los títulos multiv"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-73",
+      "Artículo 73. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-19",
+      "Artículo 19. Gratuidad de la enseñanza."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-13",
+      "Artículo 13. Actividades de promoción."
     ]
   ],
   "gratuita": [
@@ -8467,6 +8593,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-3",
       "Artículo 3. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2021-794",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-319-2015-de-2",
+      "Artículo primero. Modificación del Real Decreto 319/201"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-13",
+      "Artículo 13. Toma de muestras en la explotación."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-14",
+      "Artículo 14. Análisis de las muestras tomadas en la exp"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-21",
+      "Artículo 21. Información desde los laboratorios de anál"
     ]
   ],
   "gradual": [
@@ -8661,6 +8811,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-67",
       "Artículo 67. Fijación del colchón contra riesgos sistém"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-85",
+      "Artículo 85. Obligaciones del que adelanta durante la e"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-35",
+      "Artículo 35. Ejecución."
     ]
   ],
   "grafica": [
@@ -8927,6 +9101,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-56",
       "Artículo 56. Identificación y marcado."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-10",
+      "Artículo 10. Principio de juego seguro."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-11",
+      "Artículo 11. Principio de protección de menores de edad"
     ]
   ],
   "grosor": [
@@ -9607,6 +9793,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-34",
       "Artículo 34. Criterios de admisión."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-5",
+      "Artículo 5. Medios de identificación de los bovinos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-6",
+      "Artículo 6. Medios de identificación de los ovinos y ca"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-7",
+      "Artículo 7. Medios de identificación de los porcinos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-8",
+      "Artículo 8. Medios de identificación de los equinos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-9",
+      "Artículo 9. Medios de identificación de los camélidos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-10",
+      "Artículo 10. Medios de identificación de los cérvidos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-14",
+      "Artículo 14. Medios de identificación de las psitácidas"
     ]
   ],
   "graduada": [
@@ -10663,6 +10891,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "gratificaciones": [
@@ -10857,6 +11091,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-71",
       "Artículo 71. Prestación económica."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal del Cuerpo Naci"
     ]
   ],
   "gran": [
@@ -13795,6 +14053,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-25",
       "Artículo 25. Colaboración de la CNMV con autoridades de"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-17",
+      "Artículo 17. Base liquidable del Impuesto Temporal de S"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title5",
+      "art-52",
+      "Artículo 52. Apoyo a la investigación."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title4",
+      "articulo-ciento-siete",
+      "Artículo ciento siete."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-86",
+      "Artículo 86. Obligaciones de su conductor."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-119",
+      "Artículo 119. Exenciones."
     ]
   ],
   "greuges": [
@@ -14847,6 +15147,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-325",
       "Artículo 325. Régimen aplicable a los incumplimientos d"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-36",
+      "Artículo 36. Acreditación de la verificación de las car"
     ]
   ],
   "granel": [
@@ -15203,6 +15509,72 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-17",
       "Artículo 17. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title2",
+      "art-8",
+      "Artículo 8. Envasado."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title2",
+      "art-8",
+      "Artículo 8. Envasado."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado."
     ]
   ],
   "gracia": [
@@ -15345,6 +15717,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
       "Artículo octavo. Creación de la entidad pública empresa"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
     ]
   ],
   "gratuitas": [
@@ -15551,6 +15929,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-12",
       "Artículo 12. Disposiciones generales sobre ejercicio de"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-24",
+      "Artículo 24. Garantías de disponibilidad de medicamento"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-13",
+      "Artículo 13. Actividades de promoción."
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para operar como plataforma pri"
     ]
   ],
   "graficos": [
@@ -15601,6 +15997,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-7",
       "Artículo 7. Espacios públicos urbanizados, infraestruct"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-69",
+      "Artículo 69. Deducción por inversiones en producciones "
     ]
   ],
   "gratuitos": [
@@ -15971,6 +16373,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-20",
+      "Artículo 20. Tasas de alcohol en sangre y aire espirado"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-23",
+      "Artículo 23. Práctica de las pruebas."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-14",
+      "Artículo 14. Bebidas alcohólicas y drogas."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gratuitamente": [
@@ -16599,6 +17025,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-67",
+      "Artículo 67. Otra documentación."
     ]
   ],
   "gravados": [
@@ -16811,6 +17243,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-9",
       "Artículo 9. Deducción por doble imposición internaciona"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
     ]
   ],
   "grasas": [
@@ -17053,6 +17491,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
     ]
   ],
   "grano": [
@@ -17327,6 +17771,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 24/2013, de 26 de di"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-79",
+      "Artículo 79. Servicios de telecomunicaciones, de radiod"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-73",
+      "Artículo 73. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificación del texto refundido de la Ley"
     ]
   ],
   "gravado": [
@@ -17851,6 +18319,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-35",
       "Artículo 35. Criterios generales para la valoración de "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-81",
+      "Artículo 81. Tipos de gravamen."
     ]
   ],
   "grandeza": [
@@ -17889,6 +18363,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-41",
       "Artículo 41. Supresión de títulos nobiliarios."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-80",
+      "Artículo 80. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "gravoso": [
@@ -18137,6 +18617,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-59",
       "Artículo 59. Resolución."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-31",
+      "Artículo 31. Modificación de la resolución, incumplimie"
     ]
   ],
   "grabado": [
@@ -18247,6 +18733,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-56",
       "Artículo 56. Identificación y marcado."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-8",
+      "Artículo 8. Marcas."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-49",
+      "Artículo 49. Caracteres, dimensiones y otros requisitos"
     ]
   ],
   "graduandose": [
@@ -18377,6 +18875,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-regimen-local",
       "Artículo primero. Régimen Local."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-cuarenta-y-cinco",
+      "Artículo cuarenta y cinco."
     ]
   ],
   "gravimetrica": [
@@ -18479,6 +18983,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-41",
       "Artículo 41. Supresión de títulos nobiliarios."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-80",
+      "Artículo 80. Escala por transmisiones y rehabilitacione"
     ]
   ],
   "gravaran": [
@@ -18629,6 +19139,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-42",
       "Artículo 42. Limitaciones a los usos en la zona de fluj"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-5",
+      "Artículo 5. Medios de identificación de los bovinos."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title4",
+      "art-18",
+      "Artículo 18. Visitas y controles."
     ]
   ],
   "gravan": [
@@ -18637,6 +19159,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza de los impuestos especiales."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-12",
+      "Artículo 12. Naturaleza."
     ]
   ],
   "grad": [
@@ -18759,6 +19287,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-9",
       "Artículo 9. Participación pública y privada en las actu"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title1",
+      "articulo-once",
+      "Artículo once."
     ]
   ],
   "graficas": [
@@ -18821,6 +19355,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-56",
       "Artículo 56. Identificación y marcado."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-9",
+      "Artículo 9. Principio de responsabilidad social."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrucción, resolución, justificación, co"
     ]
   ],
   "grande": [
@@ -18871,6 +19417,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-141",
       "Artículo 141. Obligaciones relativas a la gestión y eje"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-27",
+      "Artículo 27. Investigación epidemiológica."
     ]
   ],
   "graneles": [
@@ -18891,6 +19443,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-245",
       "Artículo 245. Bonificaciones de las tasas de actividad "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-45",
+      "Artículo 45. Vacunas y demás medicamentos biológicos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
     ]
   ],
   "grafico": [
@@ -18953,6 +19517,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-38",
       "Artículo 38. Área de control del dopaje."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-69",
+      "Artículo 69. Deducción por inversiones en producciones "
     ]
   ],
   "granada": [
@@ -19191,6 +19761,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-132",
       "Art. 132. Recursos básicos."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-39",
+      "Artículo 39. Normas generales."
     ]
   ],
   "grua": [
@@ -19259,6 +19835,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "graciosa": [
@@ -19285,6 +19867,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-35",
       "Artículo 35. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
     ]
   ],
   "graduando": [
@@ -19519,6 +20107,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-13",
       "Artículo 13. Condiciones para la autorización de los pr"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gramofonos": [
@@ -19631,6 +20225,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-70",
       "Artículo 70. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-sesenta-y-cinco",
+      "Artículo sesenta y cinco."
     ]
   ],
   "gradualidad": [
@@ -19703,6 +20309,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-26",
       "Artículo 26. Principios de la comunicación de riesgos."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-12",
+      "Artículo 12. Controles higiénico-sanitarios obligatorio"
     ]
   ],
   "grifos": [
@@ -19995,6 +20607,46 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-120",
       "Artículo 120. Incentivos."
+    ]
+  ],
+  "granulacion": [
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "granulo": [
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "gravilla": [
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-46",
+      "Artículo 46. Moderación de la velocidad. Casos."
+    ]
+  ],
+  "granular": [
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "gravillas": [
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ]
 };

@@ -33,6 +33,12 @@ window.BOE_SEARCH_SHARDS["hf"] = {
       "title7",
       "art-20",
       "Artículo 20. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-85",
+      "Artículo 85. Tipo Impositivo."
     ]
   ],
   "hfp": [
@@ -95,6 +101,18 @@ window.BOE_SEARCH_SHARDS["hf"] = {
       "title4",
       "art-11",
       "Artículo 11. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-22",
+      "Artículo 22. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
     ]
   ]
 };

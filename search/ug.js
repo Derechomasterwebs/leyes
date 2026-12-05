@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "art-3",
       "Artículo 3. Definiciones."
     ]
+  ],
+  "ugm": [
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

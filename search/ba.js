@@ -1311,6 +1311,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. División territorial."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-91",
+      "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-92",
+      "Artículo 92. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-74",
+      "Artículo 74. Establecimiento de un descuento del 100 % "
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-9",
+      "Artículo 9. Atribuciones complementarias de las titulac"
     ]
   ],
   "bases": [
@@ -4109,6 +4139,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title31",
       "art-35-7",
       "Artículo 35. Criterios generales de diseño para obras d"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-41",
+      "Artículo 41. Carriles de utilización en sentido contrar"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-42",
+      "Artículo 42. Carriles adicionales circunstanciales de c"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-131",
+      "Artículo 131. Concepto."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-133",
+      "Artículo 133. Orden de preferencia."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-142",
+      "Artículo 142. Señalización circunstancial, elementos de"
     ]
   ],
   "bancarios": [
@@ -6359,6 +6419,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title17",
       "art-307",
       "Artículo 307. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-148",
+      "Artículo 148. Señalización de tramos con obras o tareas"
     ]
   ],
   "bandera": [
@@ -6655,6 +6721,72 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-primero-regimen-local",
       "Artículo primero. Régimen Local."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-5",
+      "Artículo 5. Medios de identificación de los bovinos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-6",
+      "Artículo 6. Medios de identificación de los ovinos y ca"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-7",
+      "Artículo 7. Medios de identificación de los porcinos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-9",
+      "Artículo 9. Medios de identificación de los camélidos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-10",
+      "Artículo 10. Medios de identificación de los cérvidos."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title6",
+      "art-33",
+      "Artículo 33. De las embarcaciones de las escuelas."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-50",
+      "Artículo 50. Placas de matrícula, distintivos y documen"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-4-2",
+      "Artículo 4. Uso de las vías."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-6-2",
+      "Artículo 6. Obligaciones de los participantes."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-9-2",
+      "Artículo 9. Condiciones de la circulación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-23-2",
+      "Artículo 23. Condiciones de la circulación."
     ]
   ],
   "basico": [
@@ -7901,6 +8033,108 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-62",
       "Artículo 62. Licencias."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-4",
+      "Artículo 4. Titulares de los derechos."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-6",
+      "Artículo 6. Respeto a la autonomía de las personas con "
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7",
+      "Artículo 7. Derecho a la igualdad."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-10",
+      "Artículo 10. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-12",
+      "Artículo 12. Equipos multiprofesionales de atención a l"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Atención integral y comunitaria en mat"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-21",
+      "Artículo 21. Valoración de las necesidades educativas."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-23",
+      "Artículo 23. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-39",
+      "Artículo 39. Ayudas a la generación de empleo de las pe"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-43",
+      "Artículo 43. Empresas para la inclusión laboral de las "
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-49",
+      "Artículo 49. Criterios de aplicación de la protección s"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-28",
+      "Artículo 28. Garantías de calidad y servicios de refere"
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 51/2003, de 2 de dic"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-96",
+      "Artículo 96. Barreras, semibarreras y semáforos."
     ]
   ],
   "basara": [
@@ -8347,6 +8581,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-128",
       "Artículo 128. Mercado objetivo o destinatario de los in"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-93",
+      "Artículo 93. Exclusión de la prestación farmacéutica de"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-7",
+      "Artículo 7. Controles oficiales y otras actividades ofi"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para la aplicación del método B"
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas generales de vigilancia de las zoono"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-62",
+      "Artículo 62. Centros de formación y reconocimiento de c"
     ]
   ],
   "basada": [
@@ -9087,6 +9357,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-13-ter",
       "Artículo 13 ter. Formalización del resultado de la func"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-95",
+      "Artículo 95. Infracciones."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title5",
+      "art-44",
+      "Artículo 44. Principios."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title8",
+      "art-51",
+      "Artículo 51. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
     ]
   ],
   "basado": [
@@ -9833,6 +10127,48 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Tratamiento basado en el consentimiento del"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-21",
+      "Artículo 21. Valoración de las necesidades educativas."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title5",
+      "art-45",
+      "Artículo 45. Iniciativa sectorial de investigación en s"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-3",
+      "Artículo 3. Plagas cuarentenarias y plagas prioritarias"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-4",
+      "Artículo 4. Pauta de vacunación."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistema de vigilancia zoosanitaria."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-6",
+      "Artículo 6. Sospecha de la enfermedad."
     ]
   ],
   "basandose": [
@@ -10177,6 +10513,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-3",
       "Artículo 3. Cooperación con otras autoridades superviso"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-22",
+      "Artículo 22. Suspensión y revocación de la autorización"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-3",
+      "Artículo 3. Plagas cuarentenarias y plagas prioritarias"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos generales para la puesta en el "
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-6",
+      "Artículo 6. Sospecha de la enfermedad."
     ]
   ],
   "basicas": [
@@ -12231,6 +12591,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-4",
       "Artículo 4. Solicitud de informe previo y de informació"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención integral."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Atención integral y comunitaria en mat"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-13",
+      "Artículo 13. Actividades de promoción."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title3",
+      "art-8",
+      "Artículo 8. Certificación de machos reproductores inscr"
     ]
   ],
   "baremar": [
@@ -12739,6 +13123,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-13",
       "Artículo 13. Derecho de acceso."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-32-2",
+      "Artículo 32. Participación de vehículos históricos. Com"
     ]
   ],
   "basadas": [
@@ -13437,6 +13833,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-122",
       "Artículo 122. Incentivos en relación con el análisis."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-7",
+      "Artículo 7. Controles oficiales y otras actividades ofi"
     ]
   ],
   "basan": [
@@ -14371,6 +14773,72 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-3",
       "Artículo 3. Autorización y registro de bancos."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2022-10677",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento General s"
+    ],
+    [
+      "BOE-A-2022-12482",
+      "title1",
+      "articulo-cuarto-modificacion-del-reglamento-general-sobre-in",
+      "Artículo cuarto. Modificación del Reglamento general so"
+    ],
+    [
+      "BOE-A-2022-12482",
+      "title1",
+      "articulo-sexto-modificacion-del-real-decreto-504-2022-de-27-",
+      "Artículo sexto. Modificación del Real Decreto 504/2022,"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-102",
+      "Artículo 102. Aportación de los usuarios y sus benefici"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-10",
+      "Artículo 10. Controladores autorizados."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title2",
+      "art-3",
+      "Artículo 3. Registro general de agentes y contenedores "
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-15",
+      "Artículo 15. Controles obligatorios en el centro lácteo"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-35",
+      "Artículo 35. Bajas definitivas."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-36",
+      "Artículo 36. Bajas temporales."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-37",
+      "Artículo 37. Tramitación."
     ]
   ],
   "baremos": [
@@ -14529,6 +14997,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-59",
       "Artículo 59. Prestaciones complementarias."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-ciento-cuatro",
+      "Artículo ciento cuatro."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-14",
+      "Artículo 14. Programas de erradicación."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-9",
+      "Artículo 9. Indemnización."
     ]
   ],
   "bay": [
@@ -15569,6 +16055,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-42",
       "Art. 42."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-74",
+      "Artículo 74. Impuesto sobre Actividades Económicas."
     ]
   ],
   "bancaria": [
@@ -16787,6 +17279,54 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-75",
       "Artículo 75. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-23",
+      "Artículo 23. Determinación de la base imponible y del i"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-14",
+      "Artículo 14. Determinación de la base imponible y del i"
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title1",
+      "art-4",
+      "Artículo 4. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title1",
+      "art-6",
+      "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title1",
+      "art-10",
+      "Artículo 10. Liquidación y pago."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title4",
+      "art-29",
+      "Artículo 29. Modificación del texto refundido de la Ley"
     ]
   ],
   "barcelona": [
@@ -17095,6 +17635,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-9",
       "Artículo 9. Demarcaciones de los Juzgados Togados Milit"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-91",
+      "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-92",
+      "Artículo 92. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
     ]
   ],
   "barcos": [
@@ -17229,6 +17793,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "basa": [
@@ -18069,6 +18645,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-24",
       "Artículo 24. Funcionamiento de los colegios de supervis"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-46",
+      "Artículo 46. Medicamentos de origen humano."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title5",
+      "art-52",
+      "Artículo 52. Apoyo a la investigación."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "balances": [
@@ -18487,6 +19081,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-6",
       "Artículo 6. Disposición de fondos."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-20",
+      "Artículo 20. Cómputo de los ingresos y patrimonio."
     ]
   ],
   "bancario": [
@@ -18741,6 +19347,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-11",
       "Artículo 11. Actividades accesorias."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrucción, resolución, justificación, co"
     ]
   ],
   "basaran": [
@@ -18959,6 +19571,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-45",
       "Artículo 45. Contenido y ejecución del plan de reorgani"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención, tratamiento y orientación psicol"
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-9",
+      "Artículo 9. Toma de muestras y análisis."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-33",
+      "Artículo 33. Vacío o barbecho sanitarios."
     ]
   ],
   "bastantes": [
@@ -19051,6 +19681,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-setenta",
+      "Artículo setenta."
     ]
   ],
   "baso": [
@@ -19331,6 +19967,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-9",
       "Artículo 9. Documento de la emisión."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-ochenta-y-siete",
+      "Artículo ochenta y siete."
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title4",
+      "art-18",
+      "Artículo 18. Condiciones generales."
     ]
   ],
   "basen": [
@@ -19599,6 +20247,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title24",
       "art-20-4",
       "Artículo 20. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-12",
+      "Artículo 12. Otras condiciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-5",
+      "Artículo 5. Señalización de obstáculos y peligros."
     ]
   ],
   "banda": [
@@ -19955,6 +20621,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Compatibilidad de la actividad educativa co"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-12",
+      "Artículo 12. Otras condiciones."
     ]
   ],
   "baremo": [
@@ -20251,6 +20929,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-21",
       "Artículo 21. Daños materiales."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-17",
+      "Artículo 17. Indemnización por sacrificio."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-64",
+      "Artículo 64. Pérdida de puntos."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-71",
+      "Artículo 71. Pérdida de vigencia por pérdida del crédit"
     ]
   ],
   "barnices": [
@@ -21111,6 +21807,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "bastase": [
@@ -21943,6 +22645,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-9",
       "Artículo 9. Demarcaciones de los Juzgados Togados Milit"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-70",
+      "Artículo 70. Compatibilidad de las medidas de apoyo."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-74",
+      "Artículo 74. Establecimiento de un descuento del 100 % "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
     ]
   ],
   "barrios": [
@@ -22069,6 +22789,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-16",
       "Art. 16. Admisión de contenedores."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones básicas de las titulaciones de"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-9",
+      "Artículo 9. Atribuciones complementarias de las titulac"
     ]
   ],
   "bandos": [
@@ -22109,6 +22841,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-7",
       "Artículo 7. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title2",
+      "art-5",
+      "Artículo 5. Programas coordinados de vigilancia."
     ]
   ],
   "basta": [
@@ -22211,6 +22949,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title24",
       "art-20-4",
       "Artículo 20. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-27",
+      "Artículo 27. Condiciones básicas de accesibilidad y no "
     ]
   ],
   "basicamente": [
@@ -22337,6 +23081,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title15",
       "art-22-11",
       "Artículo 22. Sistema Serpis."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-35",
+      "Artículo 35. Extensión temporal de los descuentos del b"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title3",
+      "art-7",
+      "Artículo 7. Sistema de agrupaciones homogéneas de medic"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title3",
+      "art-8",
+      "Artículo 8. Agrupaciones homogéneas de medicamentos, fi"
     ]
   ],
   "bateas": [
@@ -22569,6 +23337,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-91",
       "Artículo 91. Patrón Portuario."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-quince",
+      "Artículo quince."
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo tercero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "baterias": [
@@ -22625,6 +23405,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-15",
       "Art. 15."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bajada": [
@@ -22669,6 +23455,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title31",
       "art-51-3",
       "Artículo 51. Medidas relativas a las concesiones de agu"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title3",
+      "art-9",
+      "Artículo 9. Bajadas voluntarias de precios sin cambio d"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-18",
+      "Artículo 18. Otras obligaciones del conductor."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-156",
+      "Artículo 156. Régimen de parada y estacionamiento."
     ]
   ],
   "bajados": [
@@ -22689,6 +23493,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-57",
       "Artículo 57. Nuevos cruces entre andenes."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
     ]
   ],
   "bandeja": [
@@ -22703,6 +23513,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-86",
       "Artículo 86. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
     ]
   ],
   "bateria": [
@@ -22801,6 +23617,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title31",
       "art-35-7",
       "Artículo 35. Criterios generales de diseño para obras d"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "basura": [
@@ -22897,6 +23719,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-108",
       "Art. 108. Emergencias."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-11",
+      "Artículo 11. Medios de identificación de las aves de co"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-12",
+      "Artículo 12. Medios de identificación de los lepóridos "
     ]
   ],
   "balas": [
@@ -23065,6 +23899,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-21",
       "Artículo 21. Solicitud."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-95",
+      "Artículo 95. Obligaciones de los usuarios y titulares d"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-41",
+      "Artículo 41. Normas generales."
     ]
   ],
   "basar": [
@@ -23497,6 +24343,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-91",
       "Artículo 91. Patrón Portuario."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-91",
+      "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-92",
+      "Artículo 92. Coeficientes correctores de aplicación a l"
     ]
   ],
   "bajamar": [
@@ -23551,6 +24409,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-7",
       "Artículo 7. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-7",
+      "Artículo 7. Emisión de perturbaciones y contaminantes."
     ]
   ],
   "bastare": [
@@ -23813,6 +24677,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-50",
       "Artículo 50. Ayuda extraordinaria por el incremento de "
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas a adoptar en el programa nacional "
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-33",
+      "Artículo 33. Vacío o barbecho sanitarios."
     ]
   ],
   "barril": [
@@ -23881,6 +24757,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-15",
       "Artículo 15. Elementos identificativos de los buques y "
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title6",
+      "art-33",
+      "Artículo 33. De las embarcaciones de las escuelas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-13-2",
+      "Artículo 13. Personal auxiliar."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-27-2",
+      "Artículo 27. Personal auxiliar."
     ]
   ],
   "balancin": [
@@ -24317,6 +25211,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-86",
       "Artículo 86. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-65",
+      "Artículo 65. Supuestos de prioridad de paso de los peat"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-25",
+      "Artículo 25. Conductores, peatones y animales."
     ]
   ],
   "baylio": [
@@ -24561,6 +25473,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Principios generales para la publicidad"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-9",
+      "Artículo 9. Principio de responsabilidad social."
     ]
   ],
   "barometro": [
@@ -24707,6 +25625,66 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title3",
+      "art-7",
+      "Artículo 7. Registro de entregas de leche, recibo de en"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-12",
+      "Artículo 12. Controles higiénico-sanitarios obligatorio"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-13",
+      "Artículo 13. Toma de muestras en la explotación."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-14",
+      "Artículo 14. Análisis de las muestras tomadas en la exp"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-17",
+      "Artículo 17. Análisis de las muestras recogidas en el c"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-18",
+      "Artículo 18. Actuación tras realizar la prueba de detec"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-21",
+      "Artículo 21. Información desde los laboratorios de anál"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-23",
+      "Artículo 23. Información desde los responsables de los "
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones que debe cumplir la prueba de "
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title6",
+      "art-27",
+      "Artículo 27. Programa de controles oficiales."
     ]
   ],
   "bable": [
@@ -25039,6 +26017,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title15",
       "art-24-11",
       "Artículo 24. Sistema Marina Baja."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bacarot": [
@@ -25107,6 +26091,130 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title10",
       "art-74",
       "Artículo 74. Elementos para la determinación del requer"
+    ]
+  ],
+  "barna": [
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
+    ]
+  ],
+  "bastidor": [
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-treinta-y-cinco",
+      "Artículo treinta y cinco."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-8",
+      "Artículo 8. Marcas."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-16",
+      "Artículo 16. Dispositivos obligatorios de alumbrado y s"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-17",
+      "Artículo 17. Dispositivos facultativos de alumbrado y s"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-40",
+      "Artículo 40. Vehículos en régimen de matrícula turístic"
+    ]
+  ],
+  "bajadas": [
+    [
+      "BOE-A-2014-3189",
+      "title3",
+      "art-9",
+      "Artículo 9. Bajadas voluntarias de precios sin cambio d"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-11",
+      "Artículo 11. Transporte colectivo de personas."
+    ]
+  ],
+  "bacterias": [
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-17",
+      "Artículo 17. Toma de muestras."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-26",
+      "Artículo 26. Recuento de gérmenes totales en leche crud"
+    ]
+  ],
+  "batido": [
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
+    ]
+  ],
+  "bacteriologico": [
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-20",
+      "Artículo 20. Sacrificio."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-25",
+      "Artículo 25. Sacrificio."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-35",
+      "Artículo 35. Sacrificio."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-40",
+      "Artículo 40. Sacrificio."
+    ]
+  ],
+  "barra": [
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-13",
+      "Artículo 13. Condiciones técnicas de los dispositivos d"
+    ]
+  ],
+  "banderines": [
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-7-2",
+      "Artículo 7. Vehículos de apoyo."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-21-2",
+      "Artículo 21. Vehículos piloto de apoyo."
     ]
   ]
 };

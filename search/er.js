@@ -451,6 +451,270 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto de esta ley."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 23/1998, de 7 de ju"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-3",
+      "Artículo 3. Plagas cuarentenarias y plagas prioritarias"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-4",
+      "Artículo 4. Plagas cuarentenarias de zonas protegidas."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-7",
+      "Artículo 7. Controles oficiales y otras actividades ofi"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-9",
+      "Artículo 9. Laboratorios oficiales y Laboratorios nacio"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-10",
+      "Artículo 10. Notificación de presencia de plagas y medi"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-11",
+      "Artículo 11. Elaboración del programa nacional de errad"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación de los programas nacionales d"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas a adoptar en el programa nacional "
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-16",
+      "Artículo 16. Ejecución de las medidas obligatorias."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro de información."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones de los particulares."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-5",
+      "Artículo 5. Programa nacional voluntario para la preven"
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-8",
+      "Artículo 8. Bioseguridad y requisitos generales para lo"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-13",
+      "Artículo 13. Laboratorio nacional de referencia y labor"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-14",
+      "Artículo 14. Programas de erradicación."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-14",
+      "Artículo 14. Certificación sanitaria."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-35",
+      "Artículo 35. Suspensión de las medidas."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-36",
+      "Artículo 36. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title6",
+      "art-41",
+      "Artículo 41. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title6",
+      "art-44",
+      "Artículo 44. Plan de contingencia para enfermedades eme"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title6",
+      "art-45",
+      "Artículo 45. Vacunación."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-5",
+      "Artículo 5. Objeto y contenido."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de elaboración de los programas."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de información."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-13",
+      "Artículo 13. Identificación."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-16",
+      "Artículo 16. Sacrificio en mataderos."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-17",
+      "Artículo 17. Indemnización por sacrificio."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-20",
+      "Artículo 20. Sacrificio."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-25",
+      "Artículo 25. Sacrificio."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-27",
+      "Artículo 27. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-30",
+      "Artículo 30. Sacrificio."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-35",
+      "Artículo 35. Sacrificio."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-40",
+      "Artículo 40. Sacrificio."
     ]
   ],
   "errores": [
@@ -1161,6 +1425,30 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-156",
       "Artículo 156. Requisitos de organización para asegurar "
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-19",
+      "Artículo 19. Reintegro de prestaciones indebidamente pe"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title5",
+      "art-19",
+      "Artículo 19. Sistema de auditorías internas."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-77",
+      "Artículo 77. Infracciones muy graves."
     ]
   ],
   "error": [
@@ -1907,6 +2195,48 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-16",
       "Artículo 16. Diferencias entre el informe financiero an"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-30",
+      "Artículo 30. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-78",
+      "Artículo 78. Objetividad y calidad de la información y "
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-7",
+      "Artículo 7. Principio de identificación de las comunica"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-8",
+      "Artículo 8. Principio de veracidad."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-10",
+      "Artículo 10. Principio de juego seguro."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-veintiocho",
+      "Artículo veintiocho."
     ]
   ],
   "erosion": [
@@ -2157,6 +2487,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-3",
+      "Artículo 3. Plagas cuarentenarias y plagas prioritarias"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-10",
+      "Artículo 10. Notificación de presencia de plagas y medi"
     ]
   ],
   "eran": [
@@ -2287,6 +2629,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-77",
       "Art. 77. Manipulación. Clase 6.2."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-75",
+      "Artículo 75. Prórroga del aplazamiento del pago de cuot"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-91",
+      "Artículo 91. Modificación del Real Decreto-ley 20/2021,"
     ]
   ],
   "erario": [
@@ -2507,6 +2861,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title10",
       "art-79",
       "Artículo 79. Los derechos en la Era digital."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-71",
+      "Artículo 71. Pérdida de vigencia por pérdida del crédit"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-82",
+      "Artículo 82. Responsables."
     ]
   ],
   "erasmus": [
@@ -2615,6 +2981,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-10",
       "Artículo 10. Comité Español de Ética de la Investigació"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-22",
+      "Artículo 22. Derecho a la Accesibilidad Universal."
     ]
   ],
   "erroneamente": [
@@ -2687,6 +3059,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-156",
       "Artículo 156. Requisitos de organización para asegurar "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-20",
+      "Artículo 20. Denegación de la autorización."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-22",
+      "Artículo 22. Suspensión y revocación de la autorización"
     ]
   ],
   "erupcion": [
@@ -2707,6 +3091,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title15",
       "art-178",
       "Artículo 178. Prórroga de los expedientes de regulación"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-76",
+      "Artículo 76. Prestación de cese de actividad para los t"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-77",
+      "Artículo 77. Prórroga de las exenciones en la cotizació"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-82",
+      "Artículo 82. Prórroga de los expedientes de regulación "
     ]
   ],
   "erigidos": [
@@ -2819,6 +3221,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Delegación del Gobierno contra la Violencia"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "erosionabilidad": [
@@ -2841,6 +3249,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-65",
       "Artículo 65. Comité de Inteligencia Financiera."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "eresma": [

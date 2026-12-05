@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["uf"] = {
       "title18",
       "art-40-9",
       "Artículo 40. Condiciones particulares de los vertidos."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-26",
+      "Artículo 26. Recuento de gérmenes totales en leche crud"
     ]
   ]
 };

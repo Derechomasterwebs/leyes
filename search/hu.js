@@ -3753,6 +3753,48 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-62",
       "Artículo 62. Formación básica en Arquitectura."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad, objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas generales de vigilancia de las zoono"
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title3",
+      "art-7",
+      "Artículo 7. Vigilancia de la resistencia a los antimicr"
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title4",
+      "art-8",
+      "Artículo 8. Investigación epidemiológica de los brotes "
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title4",
+      "art-9",
+      "Artículo 9. Investigación epidemiológica de los brotes "
     ]
   ],
   "hundimiento": [
@@ -8373,6 +8415,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-4",
       "Artículo 4. Etiquetado."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "humeral": [
@@ -8481,6 +8529,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-34",
       "Art. 34."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales de almacenamiento de "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones de almacenamiento de productos "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de los establecimientos de fabri"
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "huida": [
@@ -8791,6 +8869,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-87",
       "Artículo 87. Condiciones para el ejercicio profesional "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-7",
+      "Artículo 7. Emisión de perturbaciones y contaminantes."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-46",
+      "Artículo 46. Moderación de la velocidad. Casos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-106",
+      "Artículo 106. Condiciones que disminuyen la visibilidad"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-43",
+      "Artículo 43. Uso obligatorio."
     ]
   ],
   "humos": [
@@ -8823,6 +8925,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-17",
       "Art. 17."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-11",
+      "Artículo 11. Generalidades. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-7",
+      "Artículo 7. Emisión de perturbaciones y contaminantes."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-12",
+      "Artículo 12. Obras y actividades prohibidas."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-104",
+      "Artículo 104. Inmovilización del vehículo."
     ]
   ],
   "humanitaria": [
@@ -9335,6 +9461,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-54",
       "Artículo 54. Derogación total de disposiciones."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-11",
+      "Artículo 11. Medios de identificación de las aves de co"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title4",
+      "art-20",
+      "Artículo 20. Documento de movimiento."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title4",
+      "art-21",
+      "Artículo 21. Certificado sanitario de origen."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "humanidades": [
@@ -10065,6 +10215,42 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title11",
       "art-107",
       "Artículo 107. Beneficiarios."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-42",
+      "Artículo 42. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title3",
+      "art-3",
+      "Artículo 3. Garantías de abastecimiento y dispensación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-98",
+      "Artículo 98. Sistema de precios de referencia."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title2",
+      "art-4",
+      "Artículo 4. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title2",
+      "art-5",
+      "Artículo 5. Titulares del ingreso mínimo vital."
     ]
   ],
   "humanizacion": [
@@ -10073,6 +10259,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de Carreteras."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-28",
+      "Artículo 28. Garantías de calidad y servicios de refere"
     ]
   ],
   "humanisticos": [
@@ -10411,6 +10603,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "articulo-treinta-y-ocho-incremento-de-las-pensiones-de-orfan",
       "Artículo treinta y ocho. Incremento de las pensiones de"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-62",
+      "Artículo 62. Deducciones por familia numerosa o persona"
     ]
   ],
   "huerfanas": [
@@ -10449,6 +10647,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-83",
       "Artículo 83. Regulación."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-78",
+      "Artículo 78. Normas sobre determinación y revalorizació"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-20",
+      "Artículo 20. Exenciones."
     ]
   ],
   "huertos": [
@@ -10623,6 +10833,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-treinta-y-seis",
+      "Artículo treinta y seis."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-111",
+      "Artículo 111. Responsables subsidiarios del pago de mul"
     ]
   ],
   "huelva": [
@@ -10691,6 +10913,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-8",
       "Artículo 8. Demarcaciones de los Juzgados Togados Milit"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-91",
+      "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-92",
+      "Artículo 92. Coeficientes correctores de aplicación a l"
     ]
   ],
   "huella": [
@@ -10815,6 +11049,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-103",
       "Artículo 103. Régimen de los valores representativos de"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-cuarenta-y-nueve",
+      "Artículo cuarenta y nueve."
     ]
   ],
   "humillantes": [
@@ -10835,6 +11075,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-112",
       "Artículo 112. Protección de población especialmente vul"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-95",
+      "Artículo 95. Infracciones."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-9",
+      "Artículo 9. Principio de responsabilidad social."
     ]
   ],
   "hundimientos": [
@@ -10863,6 +11115,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title12",
       "art-72",
       "Artículo 72. Clases y prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "huertas": [
@@ -11253,6 +11511,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-3",
       "Artículo 3. Grasas animales."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "huevo": [
@@ -11269,6 +11533,22 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Configuración general de las pruebas."
+    ]
+  ],
+  "huesped": [
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-9",
+      "Artículo 9. Laboratorios oficiales y Laboratorios nacio"
+    ]
+  ],
+  "huellas": [
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-129",
+      "Artículo 129. Obligación de auxilio."
     ]
   ]
 };

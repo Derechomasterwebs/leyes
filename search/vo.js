@@ -4197,6 +4197,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-14",
       "Artículo 14. La Secretaría General y del Consejo."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-21",
+      "Artículo 21. Retribuciones de los miembros del Consejo "
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title4",
+      "art-22",
+      "Artículo 22. Composición."
     ]
   ],
   "vocales": [
@@ -8587,6 +8599,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title4",
+      "art-74",
+      "Artículo 74. Arbitraje."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-noventa-y-tres",
+      "Artículo noventa y tres."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-60",
+      "Artículo 60. Domicilio y Dirección Electrónica Vial (DE"
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-7",
+      "Artículo 7. Otras obligaciones."
     ]
   ],
   "voluntarias": [
@@ -8985,6 +9021,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-45",
       "Artículo 45. Financiación."
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title3",
+      "art-9",
+      "Artículo 9. Bajadas voluntarias de precios sin cambio d"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Atención integral y comunitaria en mat"
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "votacion": [
@@ -10313,6 +10367,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-78",
       "Artículo 78. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-116",
+      "Artículo 116. Prescripción."
     ]
   ],
   "votado": [
@@ -10579,6 +10639,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-167",
       "Artículo 167"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
     ]
   ],
   "vote": [
@@ -11047,6 +11119,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-7-quater",
       "Artículo 7 quáter. Voluntariado en el ámbito de la prot"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-62",
+      "Artículo 62. Voluntariado."
     ]
   ],
   "vocalias": [
@@ -11409,6 +11487,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-73",
       "Artículo 73. Concesión."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-15",
+      "Artículo 15. Comisión Nacional de Control Lechero."
     ]
   ],
   "vocabulario": [
@@ -11515,6 +11599,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-120",
       "Artículo 120. Incentivos."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-6",
+      "Artículo 6. Objeto."
     ]
   ],
   "volcanicas": [
@@ -11571,6 +11661,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-11",
       "Artículo 11. Comisionado especial para la Reconstrucció"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-75",
+      "Artículo 75. Prórroga del aplazamiento del pago de cuot"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-91",
+      "Artículo 91. Modificación del Real Decreto-ley 20/2021,"
     ]
   ],
   "voluntariedad": [
@@ -11843,6 +11945,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-132",
       "Artículo 132. Revisión de los límites por la CNMV."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-36",
+      "Artículo 36. Bajas temporales."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-35",
+      "Artículo 35. Ejecución."
     ]
   ],
   "voluntarios": [
@@ -12067,6 +12181,48 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-35",
       "Artículo 35. Cualificación del delegado de protección d"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-45",
+      "Artículo 45. Valores unitarios de aplicación para la fi"
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 49/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diez",
+      "Artículo diez."
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title2",
+      "articulo-segundo-modificacion-de-la-ley-49-1960-de-21-de-jul",
+      "Artículo segundo. Modificación de la Ley 49/1960, de 21"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-34",
+      "Artículo 34. Operadores económicos integrados en la cad"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-38",
+      "Artículo 38. Inspección del cumplimiento de los requisi"
     ]
   ],
   "volante": [
@@ -12197,6 +12353,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "articulo-doscientos-diez",
       "Artículo doscientos diez."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-quince",
+      "Artículo quince."
     ]
   ],
   "votarse": [
@@ -12473,6 +12635,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title15",
       "art-178",
       "Artículo 178. Prórroga de los expedientes de regulación"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-76",
+      "Artículo 76. Prestación de cese de actividad para los t"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-77",
+      "Artículo 77. Prórroga de las exenciones en la cotizació"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-82",
+      "Artículo 82. Prórroga de los expedientes de regulación "
     ]
   ],
   "volumenes": [
@@ -13111,6 +13291,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-53",
       "Artículo 53. Riesgo de liquidez."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
     ]
   ],
   "volatilidad": [
@@ -13167,6 +13353,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-86",
       "Artículo 86. Mecanismos de gestión de volatilidad."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-45",
+      "Artículo 45. Valores unitarios de aplicación para la fi"
     ]
   ],
   "vocaciones": [
@@ -13361,6 +13553,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-66",
       "Artículo 66. Concesión."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-15",
+      "Artículo 15. Comisión Nacional de Control Lechero."
     ]
   ],
   "voluminosos": [
@@ -13427,6 +13625,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-30",
       "Artículo 30. Ciclos formativos de grado básico."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-17",
+      "Artículo 17. Apoyo para la actividad profesional."
     ]
   ],
   "volatiles": [
@@ -13537,6 +13741,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-24",
       "Artículo 24. Asignación del número de identificación fi"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Atención integral y comunitaria en mat"
     ]
   ],
   "volviesen": [
@@ -13745,6 +13955,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-86",
       "Artículo 86. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
     ]
   ],
   "volverla": [
@@ -13855,6 +14071,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-15",
       "Artículo 15. Tipos de Planes."
+    ]
+  ],
+  "voluminoso": [
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-40",
+      "Artículo 40. Prohibiciones."
     ]
   ]
 };

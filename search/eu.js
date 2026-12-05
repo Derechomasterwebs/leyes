@@ -3603,6 +3603,36 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title8",
       "art-61",
       "Artículo 61. Colegios de autoridades de resolución euro"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-47",
+      "Artículo 47. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title5",
+      "art-51",
+      "Artículo 51. Redes de investigación cooperativa."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-9",
+      "Artículo 9. Laboratorios oficiales y Laboratorios nacio"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-16",
+      "Artículo 16. Ejecución de las medidas obligatorias."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-19",
+      "Artículo 19. Suministro de información."
     ]
   ],
   "europeas": [
@@ -4561,6 +4591,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-17",
       "Artículo 17. Publicidad."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-44",
+      "Artículo 44. Previsiones relativas a la actualización d"
     ]
   ],
   "eutanasia": [
@@ -4847,6 +4883,48 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-35",
       "Artículo 35. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-84",
+      "Artículo 84. Impuesto Especial sobre la Electricidad."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-86",
+      "Artículo 86. Tasas."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-22",
+      "Artículo 22. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-12",
+      "Artículo 12. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "europa": [
@@ -5197,6 +5275,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-45",
       "Artículo 45. Requerimientos de información para los emi"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
     ]
   ],
   "euromediterranea": [
@@ -5409,6 +5493,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-52",
       "Artículo 52. Cálculo de la ayuda."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-44",
+      "Artículo 44. Previsiones relativas a la actualización d"
     ]
   ],
   "eurosistema": [
@@ -5439,6 +5529,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-30",
       "Artículo 30. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "eurotaxis": [
@@ -5453,6 +5549,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-30",
       "Artículo 30. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
     ]
   ],
   "euraxess": [
@@ -5579,6 +5681,22 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominaciones y definiciones de los produc"
+    ]
+  ],
+  "eusko": [
+    [
+      "BOE-A-2026-8283",
+      "title2",
+      "art-4",
+      "Artículo 4. Créditos extraordinarios en el Ministerio d"
+    ]
+  ],
+  "europhyt": [
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-3",
+      "Artículo 3. Plagas cuarentenarias y plagas prioritarias"
     ]
   ]
 };

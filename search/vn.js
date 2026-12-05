@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["vn"] = {
       "art-16",
       "Artículo 16. Retribución a la inversión de la instalaci"
     ]
+  ],
+  "vnc": [
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-23",
+      "Artículo 23. Base liquidable en el almacenamiento centr"
+    ]
   ]
 };

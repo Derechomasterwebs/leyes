@@ -929,6 +929,12 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title7",
+      "art-27",
+      "Artículo 27. Registros."
     ]
   ],
   "webinar": [

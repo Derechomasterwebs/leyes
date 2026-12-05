@@ -51,6 +51,18 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title2",
       "art-10",
       "Artículo 10. Formalización y presentación de solicitude"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-38",
+      "Artículo 38. Prórroga de la tarifa último recurso de ga"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title4",
+      "art-21",
+      "Artículo 21. Certificado sanitario de origen."
     ]
   ],
   "csc": [

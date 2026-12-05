@@ -1311,6 +1311,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-49",
       "Artículo 49. Consejo Consultivo de la Agencia Española "
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title6",
+      "art-27",
+      "Artículo 27. Modificación de los anexos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-5",
+      "Artículo 5. Señalización de obstáculos y peligros."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-130",
+      "Artículo 130. Inmovilización del vehículo y caída de la"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-12",
+      "Artículo 12. Obras y actividades prohibidas."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-51",
+      "Artículo 51. Obligaciones en caso de accidente o avería"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-81",
+      "Artículo 81. Graduación."
     ]
   ],
   "criterios": [
@@ -2635,6 +2677,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-148",
       "Artículo 148. Registro de proveedores de servicios de s"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-73",
+      "Artículo 73. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title6",
+      "art-58",
+      "Artículo 58. Instituto de Información Sanitaria."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title7",
+      "art-60",
+      "Artículo 60. Agencia de Calidad del Sistema Nacional de"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title10",
+      "art-68",
+      "Artículo 68. Redes de conocimiento."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-9",
+      "Artículo 9. Bases de datos para el control lechero."
     ]
   ],
   "creacion": [
@@ -3911,6 +3983,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-52",
       "Artículo 52. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title4",
+      "art-9",
+      "Artículo 9. Base de datos Letra Q."
     ]
   ],
   "creditos": [
@@ -5951,6 +6035,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-11",
       "Artículo 11. Demarcaciones de los Juzgados Togados Mili"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-30",
+      "Artículo 30. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-91",
+      "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-92",
+      "Artículo 92. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-8",
+      "Artículo 8. Medios de identificación de los equinos."
     ]
   ],
   "crean": [
@@ -6247,6 +6361,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title4",
+      "art-35",
+      "Artículo 35. Comisión de Recursos Humanos."
     ]
   ],
   "crudo": [
@@ -6619,6 +6745,168 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-40",
       "Artículo 40. Obligación de comunicar y sujeto obligado "
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones técnicas de los dispositivos d"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-16",
+      "Artículo 16. Dispositivos obligatorios de alumbrado y s"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-17",
+      "Artículo 17. Dispositivos facultativos de alumbrado y s"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-21",
+      "Artículo 21. Homologación y características técnicas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-29",
+      "Artículo 29. Norma general."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-40",
+      "Artículo 40. Carriles reversibles."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-41",
+      "Artículo 41. Carriles de utilización en sentido contrar"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-42",
+      "Artículo 42. Carriles adicionales circunstanciales de c"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-46",
+      "Artículo 46. Moderación de la velocidad. Casos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-61",
+      "Artículo 61. Paso de puentes u obras de paso señalizado"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-64",
+      "Artículo 64. Normas generales y prioridad de paso de ci"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-65",
+      "Artículo 65. Supuestos de prioridad de paso de los peat"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-66",
+      "Artículo 66. Prioridad de paso de los conductores sobre"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-71",
+      "Artículo 71. Normas de circulación y señalización."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-80",
+      "Artículo 80. Normas generales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-95",
+      "Artículo 95. Obligaciones de los usuarios y titulares d"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-100",
+      "Artículo 100. Alumbrado de largo alcance o carretera."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-101",
+      "Artículo 101. Alumbrado de corto alcance o de cruce."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-102",
+      "Artículo 102. Deslumbramiento."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-104",
+      "Artículo 104. Uso del alumbrado durante el día."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-124",
+      "Artículo 124. Pasos para peatones y cruce de calzadas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-127",
+      "Artículo 127. Normas especiales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-9-2",
+      "Artículo 9. Condiciones de la circulación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-23-2",
+      "Artículo 23. Condiciones de la circulación."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-15",
+      "Artículo 15. Sentido de la circulación."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-25",
+      "Artículo 25. Conductores, peatones y animales."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-41",
+      "Artículo 41. Normas generales."
     ]
   ],
   "cruces": [
@@ -6771,6 +7059,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-36",
       "Artículo 36. Operaciones realizadas en un mismo día y c"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-30",
+      "Artículo 30. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "cria": [
@@ -7091,6 +7385,216 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-51",
       "Artículo 51. Formación básica en Veterinaria."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-5",
+      "Artículo 5. Control lechero por parte de las asociacion"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para la autorización de las enti"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-9",
+      "Artículo 9. Bases de datos para el control lechero."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-10",
+      "Artículo 10. Controladores autorizados."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-11",
+      "Artículo 11. Responsabilidades de los titulares de las "
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos de las lactaciones para el cont"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-13",
+      "Artículo 13. Caracteres de producción lechera a registr"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para la aplicación del método B"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-15",
+      "Artículo 15. Comisión Nacional de Control Lechero."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios aplicables a la territorializaci"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-4",
+      "Artículo 4. Pauta de vacunación."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-6",
+      "Artículo 6. Calificación sanitaria."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorización y registro."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones de la autorización."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de mantenimiento de registros "
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistema de vigilancia zoosanitaria."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-14",
+      "Artículo 14. Certificación sanitaria."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-15",
+      "Artículo 15. Requisitos generales para la puesta en el "
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-16",
+      "Artículo 16. Introducción de animales de especies sensi"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-20",
+      "Artículo 20. Liberación de animales acuáticos silvestre"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-26",
+      "Artículo 26. Medidas de control iniciales."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-27",
+      "Artículo 27. Investigación epidemiológica."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-30",
+      "Artículo 30. Medidas generales."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-33",
+      "Artículo 33. Vacío o barbecho sanitarios."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-37",
+      "Artículo 37. Medidas de confinamiento."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-5",
+      "Artículo 5. Registro de explotaciones equinas."
     ]
   ],
   "critico": [
@@ -7655,6 +8159,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-67",
       "Artículo 67. Resolución de sucursales de entidades de t"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-86",
+      "Artículo 86. Tasas."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title3",
+      "art-4",
+      "Artículo 4. Garantías de independencia."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-45",
+      "Artículo 45. Creación de empresas para la inclusión lab"
     ]
   ],
   "crediticia": [
@@ -9215,6 +9737,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-31",
       "Artículo 31. Control de la gestión económico-financiera"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Atención integral y comunitaria en mat"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-20",
+      "Artículo 20. Garantías adicionales."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title5",
+      "art-33",
+      "Artículo 33. Comisión de seguimiento del ingreso mínimo"
     ]
   ],
   "crearse": [
@@ -9541,6 +10081,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-23",
       "Artículo 23. Sistemas de exclusión publicitaria."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición y funciones."
     ]
   ],
   "creen": [
@@ -9801,6 +10347,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-29",
       "Artículo 29. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-13",
+      "Artículo 13. Autorización para firmar los acuerdos con "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización para firmar los acuerdos con "
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title5",
+      "art-33",
+      "Artículo 33. Comisión de seguimiento del ingreso mínimo"
     ]
   ],
   "cree": [
@@ -9953,6 +10517,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-26",
       "Artículo 26. Deber de información sobre el control ofic"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-5",
+      "Artículo 5. Señalización de obstáculos y peligros."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-129",
+      "Artículo 129. Obligación de auxilio."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-156",
+      "Artículo 156. Régimen de parada y estacionamiento."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-39",
+      "Artículo 39. Normas generales."
     ]
   ],
   "creados": [
@@ -10315,6 +10903,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-109",
       "Artículo 109. Comité de remuneraciones."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-64",
+      "Artículo 64. Ayudas directas al transporte de viajeros."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-65",
+      "Artículo 65. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-5",
+      "Artículo 5. Registro General de la Producción Agrícola."
     ]
   ],
   "criminal": [
@@ -10743,6 +11349,60 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-tercero-contingencias-protegidas-y-prestaciones",
       "Artículo tercero. Contingencias protegidas y prestacion"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-cincuenta-y-nueve",
+      "Artículo cincuenta y nueve."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-ochenta-y-ocho",
+      "Artículo ochenta y ocho."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title2",
+      "art-12",
+      "Artículo 12. Relaciones con las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title3",
+      "art-21",
+      "Artículo 21. Relaciones con las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title6",
+      "art-23",
+      "Artículo 23. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-24",
+      "Artículo 24. Diligencias del agente de la autoridad."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-28",
+      "Artículo 28. Pruebas para la detección de sustancias es"
     ]
   ],
   "crueles": [
@@ -10777,6 +11437,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro."
     ]
   ],
   "creativas": [
@@ -11947,6 +12613,138 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-61",
       "Artículo 61. Fijación de los porcentajes de los colchon"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-32",
+      "Artículo 32. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-107",
+      "Artículo 107. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-6",
+      "Artículo 6. Objeto."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title5",
+      "art-33",
+      "Artículo 33. Comisión de seguimiento del ingreso mínimo"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-8-quinquies",
+      "Artículo 8 quinquies. Cartera de servicios complementar"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-14",
+      "Artículo 14. Acceso a la información sobre facturas ele"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title3",
+      "art-7",
+      "Artículo 7. Registro de entregas de leche, recibo de en"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-12",
+      "Artículo 12. Controles higiénico-sanitarios obligatorio"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-13",
+      "Artículo 13. Toma de muestras en la explotación."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-14",
+      "Artículo 14. Análisis de las muestras tomadas en la exp"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-17",
+      "Artículo 17. Análisis de las muestras recogidas en el c"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-18",
+      "Artículo 18. Actuación tras realizar la prueba de detec"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-21",
+      "Artículo 21. Información desde los laboratorios de anál"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-23",
+      "Artículo 23. Información desde los responsables de los "
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones que debe cumplir la prueba de "
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title6",
+      "art-27",
+      "Artículo 27. Programa de controles oficiales."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-4",
+      "Artículo 4. Pauta de vacunación."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "crediticias": [
@@ -12301,6 +13099,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Articulo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-36",
+      "Artículo 36. Disposiciones generales."
     ]
   ],
   "crudos": [
@@ -12419,6 +13229,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-21",
+      "Artículo 21. Actualización de la cartera de servicios d"
     ]
   ],
   "crisis": [
@@ -13021,6 +13837,78 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-25",
       "Artículo 25. Colaboración de la CNMV con autoridades de"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-35",
+      "Artículo 35. Extensión temporal de los descuentos del b"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Atención integral y comunitaria en mat"
+    ],
+    [
+      "BOE-A-2026-8283",
+      "title2",
+      "art-3",
+      "Artículo 3. Línea de ayudas directas a empresas ferrovi"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Real Decreto-ley 7/2026, d"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-16",
+      "Artículo 16. Ampliación temporal de la ayuda extraordin"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-18",
+      "Artículo 18. Modificación del artículo 50 del Real Decr"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-20",
+      "Artículo 20. Ampliación temporal de la ayuda compensato"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-21",
+      "Artículo 21. Modificación del artículo 51 del Real Decr"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-24",
+      "Artículo 24. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-28",
+      "Artículo 28. Línea de ayudas directas a empresas ferrov"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-22",
+      "Artículo 22. Beneficiarios."
     ]
   ],
   "credencial": [
@@ -13191,6 +14079,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-61",
+      "Artículo 61. Paso de puentes u obras de paso señalizado"
     ]
   ],
   "criminales": [
@@ -13277,6 +14171,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-ochenta-y-siete",
+      "Artículo ochenta y siete."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-noventa-y-cuatro",
+      "Artículo noventa y cuatro."
     ]
   ],
   "crucen": [
@@ -13297,6 +14203,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "articulo-ciento",
       "Artículo ciento"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-65",
+      "Artículo 65. Supuestos de prioridad de paso de los peat"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-127",
+      "Artículo 127. Normas especiales."
     ]
   ],
   "cronicidad": [
@@ -13421,6 +14339,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-65",
       "Artículo 65. Comité de Inteligencia Financiera."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los miembros de las Carre"
     ]
   ],
   "credenciales": [
@@ -13713,6 +14643,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Mecanismo central de almacenamiento de la i"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-cuarenta-y-uno",
+      "Artículo cuarenta y uno."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-2-2",
+      "Artículo 2. Tramitación de las solicitudes de autorizac"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-32-2",
+      "Artículo 32. Participación de vehículos históricos. Com"
     ]
   ],
   "creciente": [
@@ -13831,6 +14779,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones específicas en relación con la"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-81",
+      "Artículo 81. Tipos de gravamen."
     ]
   ],
   "creadores": [
@@ -14125,6 +15079,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title25",
       "art-11-5",
       "Artículo 11. Normas complementarias para el mantenimien"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales de almacenamiento de "
     ]
   ],
   "croquis": [
@@ -14163,6 +15123,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-173",
       "Artículo 173. Obligación de atender a los órganos de in"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-2-2",
+      "Artículo 2. Tramitación de las solicitudes de autorizac"
     ]
   ],
   "crediticio": [
@@ -14343,6 +15309,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "articulo-veintiseis-normas-particulares-para-la-silicosis",
       "Artículo veintiséis. Normas particulares para la silico"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-12",
+      "Artículo 12. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-28",
+      "Artículo 28. Garantías de seguridad."
     ]
   ],
   "criaderos": [
@@ -14363,6 +15341,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-42",
       "Artículo 42. Limitaciones a los usos en la zona de fluj"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title4",
+      "articulo-setenta",
+      "Artículo setenta."
     ]
   ],
   "crie": [
@@ -14383,6 +15367,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Articulo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "creosota": [
@@ -14467,6 +15463,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-132",
       "Artículo 132. Pago o compensación de las devoluciones t"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-102",
+      "Artículo 102. Deslumbramiento."
     ]
   ],
   "crucetas": [
@@ -14501,6 +15503,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-22",
       "Artículo 22. Delegación de la prestación de servicios o"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para operar como plataforma pri"
     ]
   ],
   "credit": [
@@ -14561,6 +15569,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "croacia": [
@@ -14699,6 +15713,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-11",
       "Artículo 11. Planes de inversión y autorización del vol"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-18",
+      "Artículo 18. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-32",
+      "Artículo 32. Requisitos para la determinación o modific"
     ]
   ],
   "crecimientoyalamejora": [
@@ -14745,6 +15771,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-77",
+      "Artículo 77. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "creativa": [
@@ -14945,6 +15983,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-13",
       "Artículo 13. Cribado nutricional."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-14",
+      "Artículo 14. Prestación de atención sociosanitaria."
     ]
   ],
   "crece": [
@@ -14965,6 +16009,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Articulo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-86",
+      "Artículo 86. Aprobación de una línea de avales para la "
     ]
   ],
   "creativo": [
@@ -14991,6 +16041,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-125",
       "Artículo 125. Desarrollo de la personalidad de los alum"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-69",
+      "Artículo 69. Deducción por inversiones en producciones "
     ]
   ],
   "cruzamientos": [
@@ -15043,6 +16099,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación y clasificación de las infrac"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis. Respeto al derecho a la familia, al hog"
     ]
   ],
   "criminalizacion": [
@@ -15189,6 +16251,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones para la concesión de una autori"
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title4",
+      "art-17",
+      "Artículo 17. Positividad."
     ]
   ],
   "cronologica": [
@@ -15237,6 +16305,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-13",
       "Artículo 13. Cribado nutricional."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-21",
+      "Artículo 21. Actualización de la cartera de servicios d"
     ]
   ],
   "cruda": [
@@ -15281,6 +16355,126 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-10",
       "Artículo 10. Producciones ecológicas."
+    ],
+    [
+      "BOE-A-2021-794",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-319-2015-de-2",
+      "Artículo primero. Modificación del Real Decreto 319/201"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title3",
+      "art-8",
+      "Artículo 8. Comunicación de movimientos a la «base de d"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title4",
+      "art-9",
+      "Artículo 9. Base de datos Letra Q."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-12",
+      "Artículo 12. Controles higiénico-sanitarios obligatorio"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-13",
+      "Artículo 13. Toma de muestras en la explotación."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-14",
+      "Artículo 14. Análisis de las muestras tomadas en la exp"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-15",
+      "Artículo 15. Controles obligatorios en el centro lácteo"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-16",
+      "Artículo 16. Toma de muestras en el centro lácteo de pr"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-18",
+      "Artículo 18. Actuación tras realizar la prueba de detec"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-19",
+      "Artículo 19. Laboratorio de análisis."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-22",
+      "Artículo 22. Información desde los primeros compradores"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-23",
+      "Artículo 23. Información desde los responsables de los "
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones que debe cumplir la prueba de "
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-26",
+      "Artículo 26. Recuento de gérmenes totales en leche crud"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title6",
+      "art-27",
+      "Artículo 27. Programa de controles oficiales."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-19",
+      "Artículo 19. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-39",
+      "Artículo 39. Confirmación de la enfermedad."
     ]
   ],
   "criadores": [
@@ -15331,6 +16525,132 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-54",
       "Artículo 54. Inscripción en el Registro de Criadores de"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-5",
+      "Artículo 5. Control lechero por parte de las asociacion"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para la autorización de las enti"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-9",
+      "Artículo 9. Bases de datos para el control lechero."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-10",
+      "Artículo 10. Controladores autorizados."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-11",
+      "Artículo 11. Responsabilidades de los titulares de las "
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-13",
+      "Artículo 13. Caracteres de producción lechera a registr"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para la aplicación del método B"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title5",
+      "art-18",
+      "Artículo 18. Control oficial."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title5",
+      "art-19",
+      "Artículo 19. Sistema de auditorías internas."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-22",
+      "Artículo 22. Beneficiarios."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-25",
+      "Artículo 25. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios aplicables a la territorializaci"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivo de los programas de selección gené"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title3",
+      "art-8",
+      "Artículo 8. Certificación de machos reproductores inscr"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title4",
+      "art-11",
+      "Artículo 11. Introducción de datos de animales no inscr"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title5",
+      "art-13",
+      "Artículo 13. Procedimiento para el reconocimiento ofici"
     ]
   ],
   "criadoras": [
@@ -15401,6 +16721,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de programación de los menús par"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-14",
+      "Artículo 14. Certificación sanitaria."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-18",
+      "Artículo 18. Transformación complementaria previa al co"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-19",
+      "Artículo 19. Animales y productos sin transformación co"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-32",
+      "Artículo 32. Extracción y eliminación."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-37",
+      "Artículo 37. Medidas de confinamiento."
     ]
   ],
   "cruciales": [
@@ -15517,6 +16873,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-7",
       "Artículo 7. Principio de cautela."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-102",
+      "Artículo 102. Aportación de los usuarios y sus benefici"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-8-quater",
+      "Artículo 8 quáter. Cartera común de servicios accesorio"
     ]
   ],
   "cronograma": [
@@ -15695,6 +17063,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-53",
       "Artículo 53. Cría de animales de compañía."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-33",
+      "Artículo 33. Vacío o barbecho sanitarios."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "crowdfunding": [
@@ -15877,6 +17269,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-57",
       "Artículo 57. Prohibiciones y garantía de conservación p"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-cincuenta-y-dos",
+      "Artículo cincuenta y dos."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title4",
+      "articulo-setenta",
+      "Artículo setenta."
     ]
   ],
   "criadora": [
@@ -16485,6 +17889,232 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title10",
       "art-74",
       "Artículo 74. Elementos para la determinación del requer"
+    ]
+  ],
+  "cronicos": [
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-87",
+      "Artículo 87. Prescripción de medicamentos y productos s"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-12",
+      "Artículo 12. Prestación de atención primaria."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-14",
+      "Artículo 14. Prestación de atención sociosanitaria."
+    ]
+  ],
+  "cristianas": [
+    [
+      "BOE-A-2026-19846",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2026-19846",
+      "title1",
+      "art-8",
+      "Artículo 8. Ingreso de la fracción de cuota por las per"
+    ]
+  ],
+  "crotales": [
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-5",
+      "Artículo 5. Medios de identificación de los bovinos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-16",
+      "Artículo 16. Plazos de identificación."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-16",
+      "Artículo 16. Sacrificio en mataderos."
+    ]
+  ],
+  "crotal": [
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-5",
+      "Artículo 5. Medios de identificación de los bovinos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-6",
+      "Artículo 6. Medios de identificación de los ovinos y ca"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-7",
+      "Artículo 7. Medios de identificación de los porcinos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-8",
+      "Artículo 8. Medios de identificación de los equinos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-9",
+      "Artículo 9. Medios de identificación de los camélidos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-10",
+      "Artículo 10. Medios de identificación de los cérvidos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-12",
+      "Artículo 12. Medios de identificación de los lepóridos "
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title3",
+      "art-18",
+      "Artículo 18. Documento de identificación de los bovinos"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-9",
+      "Artículo 9. Traslado de animales entre explotaciones de"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-10",
+      "Artículo 10. Requisitos específicos para el traslado de"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-16",
+      "Artículo 16. Marcado de animales positivos."
+    ]
+  ],
+  "crioscopico": [
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-13",
+      "Artículo 13. Toma de muestras en la explotación."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-14",
+      "Artículo 14. Análisis de las muestras tomadas en la exp"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-21",
+      "Artículo 21. Información desde los laboratorios de anál"
+    ]
+  ],
+  "cromosomico": [
+    [
+      "BOE-A-2013-1275",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "criarlos": [
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-9",
+      "Artículo 9. Traslado de animales entre explotaciones de"
+    ]
+  ],
+  "crecer": [
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos de la solicitud."
+    ]
+  ],
+  "crustacea": [
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "criado": [
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "crc": [
+    [
+      "BOE-A-2014-10344",
+      "title4",
+      "art-22",
+      "Artículo 22. Realización de los reconocimientos psicofí"
+    ]
+  ],
+  "cronometro": [
+    [
+      "BOE-A-2014-10344",
+      "title6",
+      "art-33",
+      "Artículo 33. De las embarcaciones de las escuelas."
+    ]
+  ],
+  "cruzarse": [
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-61",
+      "Artículo 61. Paso de puentes u obras de paso señalizado"
+    ]
+  ],
+  "cruzandola": [
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-65",
+      "Artículo 65. Supuestos de prioridad de paso de los peat"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-66",
+      "Artículo 66. Prioridad de paso de los conductores sobre"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-25",
+      "Artículo 25. Conductores, peatones y animales."
     ]
   ]
 };

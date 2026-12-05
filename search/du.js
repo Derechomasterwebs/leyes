@@ -1647,6 +1647,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-59",
       "Art. 59."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-27",
+      "Artículo 27. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-94",
+      "Artículo 94. Fijación de precios."
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-9",
+      "Artículo 9. Procedimiento de interconexión entre plataf"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-80",
+      "Artículo 80. Tipos."
     ]
   ],
   "duplicacion": [
@@ -1867,6 +1897,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-4",
       "Artículo 4. Proyecto."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-126",
+      "Artículo 126. Supuestos de devolución de tasas."
     ]
   ],
   "duplicidades": [
@@ -2497,6 +2533,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-76",
       "Artículo 76. Medidas de organización interna en materia"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title5",
+      "art-60",
+      "Artículo 60. Garantías de respeto a los postulados étic"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title7",
+      "art-41",
+      "Artículo 41. Sistema de garantías de origen para gases "
     ]
   ],
   "durara": [
@@ -3053,6 +3101,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-115",
       "Artículo 115. Conflictos de interés."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-ochenta-y-tres-a",
+      "Artículo ochenta y tres a)."
     ]
   ],
   "duplicados": [
@@ -3169,6 +3223,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-24",
       "Artículo 24. Medidas aplicables."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-30",
+      "Artículo 30. Duplicados y renovaciones del permiso o li"
     ]
   ],
   "duda": [
@@ -3375,6 +3435,48 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-60",
       "Art. 60."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-8",
+      "Artículo 8. Medicamentos legalmente reconocidos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-113",
+      "Artículo 113. Infracciones en materia de productos cosm"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-21",
+      "Artículo 21. Acreditación de los requisitos."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title1",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-60",
+      "Artículo 60. Tramos en obras y estrechamientos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-63",
+      "Artículo 63. Tramos de gran pendiente."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-24",
+      "Artículo 24. Tramos estrechos y de gran pendiente."
     ]
   ],
   "duren": [
@@ -3413,6 +3515,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-101",
       "Art. 101. Manipulación."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diez",
+      "Artículo diez."
     ]
   ],
   "dueno": [
@@ -3751,6 +3859,48 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-19",
       "Artículo 19. Los derechos de realojamiento y de retorno"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-diecinueve",
+      "Artículo diecinueve."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-cuarenta-y-cuatro",
+      "Artículo cuarenta y cuatro."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-cincuenta-y-siete",
+      "Artículo cincuenta y siete."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-cincuenta-y-nueve",
+      "Artículo cincuenta y nueve."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-sesenta-y-tres",
+      "Artículo sesenta y tres."
     ]
   ],
   "duovicies": [
@@ -4235,6 +4385,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-13",
       "Artículo 13. Documentación de las actuaciones inspector"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-15",
+      "Artículo 15. Régimen de los medios de identificación."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-30",
+      "Artículo 30. Duplicados y renovaciones del permiso o li"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-45",
+      "Artículo 45. Boletines de circulación."
     ]
   ],
   "duodecimo": [
@@ -4299,6 +4467,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-13",
       "Artículo 13. Resolución del derecho del arrendador."
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "duodecima": [
@@ -4433,6 +4607,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-11",
       "Artículo 11. Autorización y registro de modificaciones "
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title9",
+      "art-41",
+      "Artículo 41. Control de la prestación."
     ]
   ],
   "duplicadas": [
@@ -4893,6 +5073,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title28",
       "art-11-10",
       "Artículo 11. Requerimientos hídricos de zonas húmedas."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "duchas": [
@@ -5059,6 +5245,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-60",
       "Art. 60."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "duplicaran": [
@@ -5303,6 +5495,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-46",
       "Artículo 46. Riesgo de crédito y de contraparte."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title2",
+      "art-3",
+      "Artículo 3. Laboratorios Nacionales de Referencia."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-11",
+      "Artículo 11. Toma de muestras y métodos de diagnóstico."
     ]
   ],
   "dudosa": [
@@ -5467,6 +5671,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-30-2",
+      "Artículo 30. Desarrollo de las marchas."
     ]
   ],
   "durabilidad": [
@@ -6083,6 +6293,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-44",
       "Artículo 44. Observación de la persona deportista."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "dudara": [
@@ -6099,6 +6315,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-68",
       "Artículo 68. Procedimiento de definición o redefinición"
+    ]
+  ],
+  "dudosas": [
+    [
+      "BOE-A-2000-23669",
+      "title2",
+      "art-4",
+      "Artículo 4. Laboratorios autorizados o reconocidos."
     ]
   ]
 };

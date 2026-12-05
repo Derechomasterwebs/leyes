@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["rn"] = {
       "title4",
       "art-23",
       "Artículo 23. Inspecciones fitosanitarias por parte de l"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

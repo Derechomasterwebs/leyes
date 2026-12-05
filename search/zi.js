@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["zi"] = {
       "title1",
       "art-41",
       "Artículo 41. Derogación parcial del Real Decreto 1044/1"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

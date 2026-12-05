@@ -3759,6 +3759,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title4",
+      "art-37",
+      "Artículo 37. Responsabilidad."
     ]
   ],
   "ofrecer": [
@@ -5723,6 +5729,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title3",
+      "art-4",
+      "Artículo 4. Garantías de independencia."
     ]
   ],
   "oficiales": [
@@ -7311,6 +7323,222 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Situación especial de vulnerabilidad o ries"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-101",
+      "Artículo 101. Cesión de la recaudación líquida del Impu"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-102",
+      "Artículo 102. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-106",
+      "Artículo 106. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-107",
+      "Artículo 107. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-109",
+      "Artículo 109. Cesión de la recaudación líquida del Impu"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-110",
+      "Artículo 110. Cesión de la recaudación líquida por Impu"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-27",
+      "Artículo 27. Actualización de las referencias relativas"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-4",
+      "Artículo 4. Fijación de los precios de referencia."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-4",
+      "Artículo 4. Titulares de los derechos."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-3",
+      "Artículo 3. Plagas cuarentenarias y plagas prioritarias"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-6",
+      "Artículo 6. Plagas no reguladas no cuarentenarias."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-10",
+      "Artículo 10. Notificación de presencia de plagas y medi"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas a adoptar en el programa nacional "
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-13",
+      "Artículo 13. Caracteres de producción lechera a registr"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-15",
+      "Artículo 15. Comisión Nacional de Control Lechero."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios aplicables a la territorializaci"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title4",
+      "art-16",
+      "Artículo 16. Programa plurianual de controles oficiales"
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-3",
+      "Artículo 3. Calificación sanitaria de explotaciones."
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-6",
+      "Artículo 6. Obtención de la calificación sanitaria ofic"
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-7",
+      "Artículo 7. Mantenimiento, suspensión y pérdida de la c"
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-6-ter",
+      "Artículo 6 ter. Laboratorios para el programa de vigila"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title4",
+      "art-11",
+      "Artículo 11. Introducción de datos de animales no inscr"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-4",
+      "Artículo 4. Pauta de vacunación."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-6",
+      "Artículo 6. Calificación sanitaria."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-8",
+      "Artículo 8. Vigilancia epizootiológica de la enfermedad"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-9",
+      "Artículo 9. Traslado de animales entre explotaciones de"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-14",
+      "Artículo 14. Programas de erradicación."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-30",
+      "Artículo 30. Medidas generales."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title6",
+      "art-44",
+      "Artículo 44. Plan de contingencia para enfermedades eme"
     ]
   ],
   "ofrezcan": [
@@ -8611,6 +8839,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-13",
       "Artículo 13. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-10",
+      "Artículo 10. Garantías exigibles para la autorización d"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-26",
+      "Artículo 26. Garantías exigibles para la autorización d"
     ]
   ],
   "ofertados": [
@@ -10027,6 +10267,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-120",
       "Artículo 120. Incentivos."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-29",
+      "Artículo 29. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-26",
+      "Artículo 26. Reglas específicas sobre comunicaciones co"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-ciento-seis-bis",
+      "Artículo ciento seis bis."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-ciento-seis-quater",
+      "Artículo ciento seis quáter."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 51/2003, de 2 de dic"
     ]
   ],
   "ofertan": [
@@ -10115,6 +10391,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-8",
       "Artículo 8. Vigilancia de la salud de las personas trab"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-21",
+      "Artículo 21. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
     ]
   ],
   "ofertadas": [
@@ -10351,6 +10639,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-34",
       "Artículo 34. Criterios de admisión."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 44/2003, de 21 de n"
     ]
   ],
   "ofertada": [
@@ -10601,6 +10907,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-31",
       "Artículo 31. Acceso sin los títulos de Graduado en Educ"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-17",
+      "Artículo 17. Comunicaciones comerciales a través de med"
     ]
   ],
   "ofrecido": [
@@ -10981,6 +11299,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-20",
       "Artículo 20. Establecimiento de incentivo de disponibil"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-ochenta-y-siete",
+      "Artículo ochenta y siete."
     ]
   ],
   "ofensas": [
@@ -11561,6 +11885,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title9",
       "art-73",
       "Artículo 73. Infracciones consideradas graves."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-25",
+      "Artículo 25. Inmovilización del vehículo."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-52",
+      "Artículo 52. Publicidad."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-85",
+      "Artículo 85. Actuaciones administrativas y jurisdiccion"
     ]
   ],
   "ofrecida": [
@@ -11803,6 +12145,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-79",
       "Artículo 79. Depósito de fondos de la clientela."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-ochenta-y-nueve",
+      "Artículo ochenta y nueve."
     ]
   ],
   "ofrecen": [
@@ -12123,6 +12471,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-138",
       "Artículo 138. Organización interna de los distribuidore"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-51",
+      "Artículo 51. Clases de servicios sociales."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "oferentes": [
@@ -12373,6 +12733,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-134",
       "Artículo 134. Notificación de los límites de posiciones"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title6",
+      "art-53",
+      "Artículo 53. Sistema de información sanitaria del Siste"
     ]
   ],
   "ofertado": [
@@ -12713,6 +13079,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-92",
       "Artículo 92. Obligaciones de publicidad en materia de g"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-54",
+      "Artículo 54. Derecho de participación en la vida públic"
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 41/2002, de 14 de no"
     ]
   ],
   "ofreciera": [
@@ -13033,6 +13411,72 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-65",
       "Artículo 65. Accidente en acto de servicio."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-8",
+      "Artículo 8. Medicamentos legalmente reconocidos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-37",
+      "Artículo 37. Prescripción de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-38",
+      "Artículo 38. Distribución y dispensación de medicamento"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-42",
+      "Artículo 42. Requisitos de las fórmulas magistrales."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-43",
+      "Artículo 43. Requisitos de los preparados oficinales."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-44",
+      "Artículo 44. Formulario Nacional."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-51",
+      "Artículo 51. Medicamentos de plantas medicinales."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-83",
+      "Artículo 83. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-84",
+      "Artículo 84. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-109",
+      "Artículo 109. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones en materia de medicamentos."
     ]
   ],
   "oferte": [
@@ -13071,6 +13515,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "ofendida": [
@@ -13141,6 +13591,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de programación de los menús par"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title2",
+      "art-7",
+      "Artículo 7. Del aprendizaje en la Formación Reglada."
     ]
   ],
   "ofendido": [
@@ -13243,6 +13699,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-24",
       "Artículo 24. Tipos de oferta."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
     ]
   ],
   "oficios": [
@@ -13755,6 +14217,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title3",
+      "articulo-cincuenta-y-seis",
+      "Artículo cincuenta y seis"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-ochenta-y-siete",
+      "Artículo ochenta y siete."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-29",
+      "Artículo 29. Ámbito de las garantías de seguridad y cal"
     ]
   ],
   "ofrecerla": [
@@ -13791,6 +14271,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-64",
       "Artículo 64. Ferias, exposiciones y concursos."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-6",
+      "Artículo 6. Respeto a la autonomía de las personas con "
     ]
   ],
   "ofrecerseles": [
@@ -13919,6 +14405,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-9",
       "Artículo 9. Estructura del ciclo de grado superior en b"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "off": [
@@ -13953,6 +14445,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-82",
       "Artículo 82. Control de la moderación de costes."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-99",
+      "Artículo 99. Sistema de precios seleccionados."
     ]
   ],
   "ofrecieran": [
@@ -13999,6 +14497,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-36",
       "Artículo 36. Deducción por inversiones en producciones "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-69",
+      "Artículo 69. Deducción por inversiones en producciones "
     ]
   ],
   "ofesauto": [
@@ -14135,6 +14639,22 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-13",
       "Artículo 13. Contenido mínimo de las cuentas anuales re"
+    ]
+  ],
+  "oficinal": [
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "ofenden": [
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-59",
+      "Artículo 59. Toma de conciencia social."
     ]
   ]
 };

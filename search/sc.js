@@ -373,6 +373,20 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title3",
       "art-3",
       "Artículo 3. Grasas animales."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "scrapie": [
+    [
+      "BOE-A-2013-1275",
+      "title3",
+      "art-9",
+      "Artículo 9. Uso de machos reproductores inscritos en li"
     ]
   ]
 };

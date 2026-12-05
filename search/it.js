@@ -703,6 +703,42 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-23",
       "Art. 23. Itinerarios de buques y vehículos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-37",
+      "Artículo 37. Ordenación especial del tráfico por razone"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-146",
+      "Artículo 146. Señales de indicación. Objeto y tipos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-8-2",
+      "Artículo 8. Señalización de itinerarios."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-22-2",
+      "Artículo 22. Señalización de itinerarios."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-18",
+      "Artículo 18. Supuestos especiales del sentido de circul"
     ]
   ],
   "itinerario": [
@@ -1413,6 +1449,72 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones de la Administración penitenciari"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-17",
+      "Artículo 17. Apoyo para la actividad profesional."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-sesenta",
+      "Artículo sesenta."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-47",
+      "Artículo 47. Pruebas o ensayos de investigación extraor"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-37",
+      "Artículo 37. Ordenación especial del tráfico por razone"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-38",
+      "Artículo 38. Circulación en autopistas, autovías y otra"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-48",
+      "Artículo 48. Velocidades máximas en vías fuera de pobla"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-126",
+      "Artículo 126. Normas generales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-141",
+      "Artículo 141. Señales con el brazo y otras."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-2-2",
+      "Artículo 2. Tramitación de las solicitudes de autorizac"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-50",
+      "Artículo 50. Animales."
     ]
   ],
   "itinerantes": [
@@ -1831,6 +1933,30 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title3",
       "art-15",
       "Artículo 15. Actas de inspección."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title2",
+      "art-3",
+      "Artículo 3. Conceptos básicos."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-32",
+      "Artículo 32. Tramitación."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-33",
+      "Artículo 33. Tramitación."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-35",
+      "Artículo 35. Bajas definitivas."
     ]
   ],
   "items": [
@@ -1867,6 +1993,56 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica y adscripción."
+    ]
+  ],
+  "iteaf": [
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-7",
+      "Artículo 7. Titulares de las ITEAF."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-8",
+      "Artículo 8. Personal de la ITEAF."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-9",
+      "Artículo 9. Equipamiento de las ITEAF."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-10",
+      "Artículo 10. Laboratorio Nacional de Referencia de Insp"
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-11",
+      "Artículo 11. Realización de las inspecciones."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-12",
+      "Artículo 12. Resultados de las inspecciones."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title3",
+      "art-13",
+      "Artículo 13. Unidad de Formación de la Inspección."
     ]
   ]
 };

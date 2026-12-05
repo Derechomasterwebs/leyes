@@ -1725,6 +1725,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-12",
       "Artículo 12. Sustituciones de los Jueces Togados Milita"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title4",
+      "art-22",
+      "Artículo 22. Realización de los reconocimientos psicofí"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-65",
+      "Artículo 65. Supuestos de prioridad de paso de los peat"
     ]
   ],
   "ministerios": [
@@ -2793,6 +2817,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-25",
       "Art. 25. Señalización."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones básicas de las titulaciones de"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-9",
+      "Artículo 9. Atribuciones complementarias de las titulac"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-10",
+      "Artículo 10. Excepciones."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-11",
+      "Artículo 11. Licencias expedidas por las federaciones d"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title7",
+      "art-34",
+      "Artículo 34. Habilitaciones anejas."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title7",
+      "art-35",
+      "Artículo 35. Requisitos de las habilitaciones."
     ]
   ],
   "militar": [
@@ -11255,6 +11321,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-77",
       "Artículo 77. Protección de los activos de la clientela."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-56",
+      "Artículo 56. Objetividad en la evaluación de la segurid"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-57",
+      "Artículo 57. Farmacovigilancia veterinaria."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "millon": [
@@ -11509,6 +11599,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-76",
       "Artículo 76. Sanciones y medidas correctivas."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-69",
+      "Artículo 69. Deducción por inversiones en producciones "
     ]
   ],
   "mientras": [
@@ -15115,6 +15211,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Tratamiento de datos por obligación legal, "
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-39",
+      "Artículo 39. Vehículos en régimen de matrícula diplomát"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-131",
+      "Artículo 131. Concepto."
     ]
   ],
   "microacreditaciones": [
@@ -15533,6 +15641,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-26",
       "Artículo 26. Ejecución de garantías y comunicación de r"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-38",
+      "Artículo 38. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción aplicable a las unidades familia"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-106",
+      "Artículo 106. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-13",
+      "Artículo 13. Determinación de la cuantía."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-120",
+      "Artículo 120. Normas generales."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-104",
+      "Artículo 104. Inmovilización del vehículo."
     ]
   ],
   "migraciones": [
@@ -16267,6 +16411,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title15",
       "art-12-10",
       "Artículo 12. Prioridad y compatibilidad entre diferente"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-21",
+      "Artículo 21. Acreditación de los requisitos."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title5",
+      "art-31",
+      "Artículo 31. Cooperación para la inclusión social de la"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title5",
+      "art-32",
+      "Artículo 32. Mecanismos de colaboración con las adminis"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title5",
+      "art-33",
+      "Artículo 33. Comisión de seguimiento del ingreso mínimo"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title5",
+      "art-34",
+      "Artículo 34. Consejo consultivo del ingreso mínimo vita"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title7",
+      "art-36",
+      "Artículo 36. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title8",
+      "art-38",
+      "Artículo 38. Infracciones y sujetos responsables."
     ]
   ],
   "minutos": [
@@ -16515,6 +16701,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-152",
       "Artículo 152. Requisitos de difusión y tratamiento de l"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-23",
+      "Artículo 23. Práctica de las pruebas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-115",
+      "Artículo 115. Apagado de motor."
     ]
   ],
   "ministerial": [
@@ -19069,6 +19273,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-47",
+      "Artículo 47. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-cuarenta-y-dos",
+      "Artículo cuarenta y dos."
     ]
   ],
   "minerales": [
@@ -19497,6 +19713,54 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title11",
       "art-117",
       "Artículo 117. Planes de restauración, proyectos de aban"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-92",
+      "Artículo 92. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-5",
+      "Artículo 5. Grupos y tipos de productos fertilizantes."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-5",
+      "Artículo 5. Grupos y tipos de sustratos de cultivo y co"
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-6",
+      "Artículo 6. Ingredientes autorizados."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "minas": [
@@ -20521,6 +20785,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Financiación mediante subvenciones. Cuestio"
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 30/2007, de 30 de o"
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación de la Ley 13/1982, de 7 de ab"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-94",
+      "Artículo 94. Lugares prohibidos."
     ]
   ],
   "mineros": [
@@ -21089,6 +21371,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title3",
+      "art-15",
+      "Artículo 15. Reglas generales sobre la realización de l"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-35",
+      "Artículo 35. Utilización de los carriles en función de "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-48",
+      "Artículo 48. Velocidades máximas en vías fuera de pobla"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-118",
+      "Artículo 118. Cascos y otros elementos de protección."
     ]
   ],
   "mixta": [
@@ -22095,6 +22401,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-27",
       "Artículo 27. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-8",
+      "Artículo 8. Vigilancia epizootiológica de la enfermedad"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-23",
+      "Artículo 23. Base liquidable en el almacenamiento centr"
     ]
   ],
   "minoraran": [
@@ -22259,6 +22583,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-197-quinquies",
       "Artículo 197 quinquies. Cálculo y tramitación de la liq"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-59",
+      "Artículo 59. Reducción por obtención de rendimientos de"
     ]
   ],
   "minusvalias": [
@@ -22297,6 +22627,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-67",
       "Artículo 67. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-8",
+      "Artículo 8. Recursos y obligaciones del Fondo."
     ]
   ],
   "mitigacion": [
@@ -23033,6 +23369,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-80",
       "Artículo 80. Cuantía y régimen de las prestaciones."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-38",
+      "Artículo 38. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por maternidad."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción aplicable a las unidades familia"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-78",
+      "Artículo 78. Normas sobre determinación y revalorizació"
     ]
   ],
   "mineras": [
@@ -23221,6 +23587,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title22",
       "art-39-3",
       "Artículo 39. Limitaciones para aprovechamientos mineros"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "minusvalia": [
@@ -23397,6 +23769,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Gastos deducibles e incrementos y disminuci"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "minorias": [
@@ -23483,6 +23861,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-59",
       "Artículo 59. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7",
+      "Artículo 7. Derecho a la igualdad."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 23/1998, de 7 de ju"
     ]
   ],
   "microfilmes": [
@@ -23553,6 +23943,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
     [
       "BOE-A-2024-25205",
       "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-84",
+      "Artículo 84. Impuesto Especial sobre la Electricidad."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
       "art-2",
       "Artículo 2. Definiciones."
     ]
@@ -23789,6 +24197,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-49",
       "Artículo 49. Procedencia y alcance de la venta o sustit"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-71",
+      "Artículo 71. Régimen legal de los pagos fraccionados."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-23",
+      "Artículo 23. Determinación de la base imponible y del i"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-14",
+      "Artículo 14. Determinación de la base imponible y del i"
     ]
   ],
   "mineralogia": [
@@ -24357,6 +24783,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-144",
       "Artículo 144. Información en formato electrónico."
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones generales de los operadores."
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title2",
+      "art-4",
+      "Artículo 4. Garantía de suministro por los operadores."
     ]
   ],
   "minorista": [
@@ -24779,6 +25217,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-144",
       "Artículo 144. Información en formato electrónico."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-35",
+      "Artículo 35. Extensión temporal de los descuentos del b"
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title4",
+      "art-22",
+      "Artículo 22. Capacidad financiera suficiente."
     ]
   ],
   "milesima": [
@@ -25249,6 +25699,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-55",
       "Art. 55."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-39",
+      "Artículo 39. Vehículos en régimen de matrícula diplomát"
     ]
   ],
   "minorada": [
@@ -25359,6 +25815,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-12",
       "Artículo 12. Control de ejecución de los planes de inve"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-23",
+      "Artículo 23. Determinación de la base imponible y del i"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-20",
+      "Artículo 20. Cómputo de los ingresos y patrimonio."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title1",
+      "art-4",
+      "Artículo 4. Hecho imponible."
     ]
   ],
   "migracion": [
@@ -25627,6 +26101,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title10",
       "art-94",
       "Artículo 94. Derecho al olvido en servicios de redes so"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-78",
+      "Artículo 78. Normas sobre determinación y revalorizació"
     ]
   ],
   "miras": [
@@ -25963,6 +26449,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title34",
       "art-28-9",
       "Artículo 28. Excepciones a la aplicación del principio "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-13",
+      "Artículo 13. Autorización para firmar los acuerdos con "
     ]
   ],
   "microempresas": [
@@ -26409,6 +26913,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-15",
       "Artículo 15. Revisión permanente de la autorización de "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title4",
+      "art-14",
+      "Artículo 14. Condiciones de venta a distancia de produc"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-142",
+      "Artículo 142. Señalización circunstancial, elementos de"
     ]
   ],
   "minimamente": [
@@ -26423,6 +26939,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de programación para los estable"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "microempresa": [
@@ -26791,6 +27313,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-13",
       "Artículo 13. De las normas de desarrollo y aplicación a"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "minoritarios": [
@@ -26923,6 +27451,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-35",
       "Artículo 35. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
     ]
   ],
   "minore": [
@@ -27191,6 +27725,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-10",
       "Art. 10º. Manipulaciones y prácticas de seguridad."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
     ]
   ],
   "miles": [
@@ -27475,6 +28015,96 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen de ayudas a entidades locales para "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-3",
+      "Artículo 3. De los beneficios fiscales."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-4",
+      "Artículo 4. De la financiación de los créditos aprobado"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-46",
+      "Artículo 46. Deuda Pública."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-49",
+      "Artículo 49. Recursos ajenos del Fondo de Reestructurac"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-52",
+      "Artículo 52. Avales de las entidades públicas empresari"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-54",
+      "Artículo 54. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-57",
+      "Artículo 57. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-129",
+      "Artículo 129. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "milimetros": [
@@ -27579,6 +28209,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-16",
+      "Artículo 16. Dispositivos obligatorios de alumbrado y s"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-21",
+      "Artículo 21. Homologación y características técnicas."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-49",
+      "Artículo 49. Caracteres, dimensiones y otros requisitos"
     ]
   ],
   "mililitro": [
@@ -27593,6 +28241,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-30",
       "Artículo 30. Etiquetado, envasado y diseño del producto"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-14",
+      "Artículo 14. Análisis de las muestras tomadas en la exp"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-22",
+      "Artículo 22. Movimiento y reposición."
     ]
   ],
   "miligramos": [
@@ -27631,6 +28291,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-5",
       "Artículo 5. Manipulaciones permitidas y prohibidas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-20",
+      "Artículo 20. Tasas de alcohol en sangre y aire espirado"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-23",
+      "Artículo 23. Práctica de las pruebas."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-14",
+      "Artículo 14. Bebidas alcohólicas y drogas."
     ]
   ],
   "mineralogicos": [
@@ -27651,6 +28329,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-34",
       "Artículo 34. Los Monumentos Naturales."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-84",
+      "Artículo 84. Impuesto Especial sobre la Electricidad."
     ]
   ],
   "minorar": [
@@ -27839,6 +28523,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-26",
       "Artículo 26. Ejecución de garantías y comunicación de r"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-59",
+      "Artículo 59. Reducción por obtención de rendimientos de"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por maternidad."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-62",
+      "Artículo 62. Deducciones por familia numerosa o persona"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-77",
+      "Artículo 77. Infracciones muy graves."
     ]
   ],
   "miercoles": [
@@ -28283,6 +28997,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-60",
       "Artículo 60. Formación básica en Farmacia."
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-6",
+      "Artículo 6. Programa de Control Oficial de la Producció"
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title4",
+      "art-8",
+      "Artículo 8. Investigación epidemiológica de los brotes "
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title4",
+      "art-9",
+      "Artículo 9. Investigación epidemiológica de los brotes "
     ]
   ],
   "mitiguen": [
@@ -28349,6 +29081,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. La Dirección General de Cooperación Autonóm"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-7",
+      "Artículo 7. Instrumentos."
     ]
   ],
   "minimizaran": [
@@ -29003,6 +29741,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-12",
+      "Artículo 12. Controles higiénico-sanitarios obligatorio"
     ]
   ],
   "minoradas": [
@@ -29083,6 +29827,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-28",
       "Artículo 28. Cotización individual."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción aplicable a las unidades familia"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-131",
+      "Artículo 131. Cotización a derechos pasivos y a las Mut"
     ]
   ],
   "midad": [
@@ -29219,6 +29975,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-121",
       "Artículo 121. Incentivos respecto al asesoramiento inde"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-28",
+      "Artículo 28. Cuantía y compatibilidad de las subvencion"
     ]
   ],
   "mibgas": [
@@ -29233,6 +29995,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Flexibilización de contratos de suministro "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-44",
+      "Artículo 44. Previsiones relativas a la actualización d"
     ]
   ],
   "mitigadoras": [
@@ -29385,6 +30153,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-6",
       "Artículo 6. Documentación técnica."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-12",
+      "Artículo 12. Controles higiénico-sanitarios obligatorio"
     ]
   ],
   "microorganismos": [
@@ -29435,6 +30209,54 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-113",
+      "Artículo 113. Infracciones en materia de productos cosm"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title4",
+      "art-18-bis",
+      "Artículo 18 bis. Microorganismos que pueden formar part"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title4",
+      "art-19",
+      "Artículo 19. Nivel máximo de microorganismos patógenos."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-21",
+      "Artículo 21. Inscripción en el registro."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title4",
+      "art-19",
+      "Artículo 19. Nivel máximo de microorganismos."
     ]
   ],
   "migas": [
@@ -29553,6 +30375,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-86",
       "Artículo 86. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
     ]
   ],
   "minuciosidad": [
@@ -29675,6 +30503,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-8",
       "Artículo 8. Condiciones para la fabricación y el almace"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "miel": [
@@ -29715,6 +30549,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos de la solicitud."
     ]
   ],
   "minimizara": [
@@ -29801,6 +30641,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-14",
+      "Artículo 14. Análisis de las muestras tomadas en la exp"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title4",
+      "art-19",
+      "Artículo 19. Nivel máximo de microorganismos patógenos."
     ]
   ],
   "migradoras": [
@@ -30183,6 +31035,84 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ]
+  ],
+  "minorandose": [
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-8",
+      "Artículo 8. Recursos y obligaciones del Fondo."
+    ]
+  ],
+  "microcapsulas": [
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
+    ]
+  ],
+  "miv": [
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ]
+  ],
+  "micropipeta": [
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
+    ]
+  ],
+  "microbiana": [
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
+    ]
+  ],
+  "micronutriente": [
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "micronutrientes": [
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title2",
+      "art-8",
+      "Artículo 8. Envasado."
+    ]
+  ],
+  "microbiologia": [
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
+    ]
+  ],
+  "microbiologicamente": [
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-34",
+      "Artículo 34. Confirmación de la enfermedad."
     ]
   ]
 };

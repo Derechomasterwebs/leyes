@@ -2453,6 +2453,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "gestionadas": [
@@ -3001,6 +3013,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-108",
       "Artículo 108. Remuneración variable."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-17",
+      "Artículo 17. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-24",
+      "Artículo 24. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-27",
+      "Artículo 27. Suplemento de crédito en el Ministerio de "
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-34",
+      "Artículo 34. Operadores económicos integrados en la cad"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title7",
+      "art-41",
+      "Artículo 41. Sistema de garantías de origen para gases "
     ]
   ],
   "gestionados": [
@@ -5047,6 +5095,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de trazabilidad."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-142",
+      "Artículo 142. Señalización circunstancial, elementos de"
     ]
   ],
   "gestores": [
@@ -7537,6 +7591,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-155",
       "Artículo 155. Requisitos de organización para la gestió"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-65",
+      "Artículo 65. Beneficiarios."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-73",
+      "Artículo 73. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "gestionara": [
@@ -7797,6 +7875,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-155",
       "Artículo 155. Requisitos de organización para la gestió"
+    ],
+    [
+      "BOE-A-2021-794",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-319-2015-de-2",
+      "Artículo primero. Modificación del Real Decreto 319/201"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title4",
+      "art-15",
+      "Artículo 15. Registro electrónico de transacciones y op"
     ]
   ],
   "genere": [
@@ -8225,6 +8315,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Condiciones para la ayuda financiera de gr"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-62",
+      "Artículo 62. Deducciones por familia numerosa o persona"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-6",
+      "Artículo 6. Ingredientes autorizados."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-69",
+      "Artículo 69. Comportamiento de los demás conductores re"
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-6",
+      "Artículo 6. Ingredientes autorizados."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-28",
+      "Artículo 28. Características de sostenibilidad y de red"
     ]
   ],
   "gerentes": [
@@ -8517,6 +8637,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-51",
       "Artículo 51. Solicitud del derecho."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones básicas de las titulaciones de"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title2",
+      "art-9",
+      "Artículo 9. Atribuciones complementarias de las titulac"
     ]
   ],
   "generar": [
@@ -9263,6 +9395,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title2",
+      "art-16",
+      "Artículo 16. Aplicación de remanentes de Tesorería en e"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title2",
+      "art-17",
+      "Artículo 17. Agencia Estatal de Administración Tributar"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-95",
+      "Artículo 95. Infracciones."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title6",
+      "art-57",
+      "Artículo 57. La tarjeta sanitaria individual."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title12",
+      "art-79",
+      "Artículo 79. Coordinación y cooperación de la inspecció"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-22",
+      "Artículo 22. Duración de la inscripción."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-12",
+      "Artículo 12. Obras y actividades prohibidas."
     ]
   ],
   "generados": [
@@ -10111,6 +10285,60 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-122",
       "Artículo 122. Incentivos en relación con el análisis."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-92",
+      "Artículo 92. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-93",
+      "Artículo 93. Revisión de las tasas aplicables al sistem"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-125",
+      "Artículo 125. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-25",
+      "Artículo 25. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title5",
+      "art-19",
+      "Artículo 19. Duración y obligaciones de la autorización"
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-21",
+      "Artículo 21. Sujetos habilitados a la obtención de cert"
     ]
   ],
   "geografica": [
@@ -13143,6 +13371,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-83",
       "Artículo 83. Señalización de órdenes generadas mediante"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-68",
+      "Artículo 68. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-20",
+      "Artículo 20. Cómputo de los ingresos y patrimonio."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios aplicables a la territorializaci"
     ]
   ],
   "geografico": [
@@ -13823,6 +14069,60 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen de la representación."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-49",
+      "Artículo 49. Criterios de aplicación de la protección s"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title4",
+      "art-42",
+      "Artículo 42. Evaluación de competencias."
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title2",
+      "art-7",
+      "Artículo 7. Ambito geográfico y funcional de la autoriz"
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title4",
+      "art-23",
+      "Artículo 23. Solicitud de la autorización."
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-14",
+      "Artículo 14. Programas de erradicación."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title7",
+      "art-34",
+      "Artículo 34. Habilitaciones anejas."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-27",
+      "Artículo 27. Finalidad de la verificación de la sosteni"
     ]
   ],
   "gestionarse": [
@@ -14115,6 +14415,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-142",
       "Artículo 142. Política de implicación de las empresas d"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-30",
+      "Artículo 30. Deber de información."
     ]
   ],
   "genitales": [
@@ -14127,6 +14433,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
     [
       "BOE-A-1997-23067",
       "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
       "art-2",
       "Artículo 2. Definiciones."
     ]
@@ -14269,6 +14581,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-15",
       "Artículo 15. Controles para la verificación del cumplim"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-112",
+      "Artículo 112. Infracciones en materia de productos sani"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-11",
+      "Artículo 11. Prevención de deficiencias y de intensific"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-11",
+      "Artículo 11. Responsabilidades de los titulares de las "
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos de las lactaciones para el cont"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "genetica": [
@@ -14463,6 +14817,72 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para la autorización de las enti"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios aplicables a la territorializaci"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones generales del programa nacional"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivo de los programas de selección gené"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title6",
+      "art-15",
+      "Artículo 15. Laboratorios oficiales de las comunidades "
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad, objeto y ámbito de aplicación."
     ]
   ],
   "genealogico": [
@@ -14477,6 +14897,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-26",
       "Artículo 26. Normativa sancionadora en materia de cría "
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-5",
+      "Artículo 5. Medios de identificación de los bovinos."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-10",
+      "Artículo 10. Controladores autorizados."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-11",
+      "Artículo 11. Responsabilidades de los titulares de las "
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos para la aplicación del método B"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title3",
+      "art-8",
+      "Artículo 8. Certificación de machos reproductores inscr"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title3",
+      "art-9",
+      "Artículo 9. Uso de machos reproductores inscritos en li"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title4",
+      "art-11",
+      "Artículo 11. Introducción de datos de animales no inscr"
     ]
   ],
   "gestor": [
@@ -15507,6 +15975,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-22",
       "Artículo 22. Evaluación y seguimiento de la sostenibili"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-84",
+      "Artículo 84. Impuesto Especial sobre la Electricidad."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Protección de la salud y atención sanit"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-94",
+      "Artículo 94. Lugares prohibidos."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title4",
+      "art-17",
+      "Artículo 17. Utilización de residuos."
     ]
   ],
   "generador": [
@@ -15707,6 +16205,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-51",
       "Artículo 51. Cambios y modificaciones."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-28",
+      "Artículo 28. Extensión excepcional de los hitos adminis"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-48",
+      "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-14",
+      "Artículo 14. Aplicaciones de juego gratuito."
     ]
   ],
   "generalista": [
@@ -15879,6 +16395,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-52",
       "Artículo 52. Consultas y accesos al Fichero de Titulari"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title11",
+      "art-71",
+      "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title12",
+      "art-76",
+      "Artículo 76. Funciones y actividades de la Alta Inspecc"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-47",
+      "Artículo 47. Pruebas o ensayos de investigación extraor"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-12",
+      "Artículo 12. Normas relativas a ciclomotores y motocicl"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-24",
+      "Artículo 24. Diligencias del agente de la autoridad."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-50",
+      "Artículo 50. Límites de velocidad en vías urbanas y tra"
     ]
   ],
   "gestionado": [
@@ -16277,6 +16829,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-38",
       "Artículo 38. Códigos de conducta."
+    ],
+    [
+      "BOE-A-2021-794",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-319-2015-de-2",
+      "Artículo primero. Modificación del Real Decreto 319/201"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-131",
+      "Artículo 131. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-13",
+      "Artículo 13. Requisitos para operar como plataforma pri"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-17",
+      "Artículo 17. Registro de entidades y datos generales de"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios aplicables a la territorializaci"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title4",
+      "art-11",
+      "Artículo 11. Introducción de datos de animales no inscr"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title2",
+      "art-2",
+      "Artículo 2. Registro Nacional de Vehículos."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-92",
+      "Artículo 92. Tablón Edictal de Sanciones de Tráfico (TE"
     ]
   ],
   "generan": [
@@ -16441,6 +17041,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-11",
       "Artículo 11. Actividades accesorias."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-14",
+      "Artículo 14. Prestación de atención sociosanitaria."
     ]
   ],
   "geolocalizacion": [
@@ -17955,6 +18561,60 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-57",
       "Artículo 57. Capacidad para ejercer un buen gobierno e "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-68",
+      "Artículo 68. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-73",
+      "Artículo 73. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-95",
+      "Artículo 95. Infracciones."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-14",
+      "Artículo 14. Aplicaciones de juego gratuito."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-19",
+      "Artículo 19. Reintegro de prestaciones indebidamente pe"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title10",
+      "art-68",
+      "Artículo 68. Redes de conocimiento."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-21",
+      "Artículo 21. Objeto de las subvenciones y régimen juríd"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-16",
+      "Artículo 16. Contribuyentes."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-34",
+      "Artículo 34. Operadores económicos integrados en la cad"
     ]
   ],
   "gestantes": [
@@ -18797,6 +19457,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-25",
       "Artículo 25. Colaboración y cooperación en el ejercicio"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-84",
+      "Artículo 84. Impuesto Especial sobre la Electricidad."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title6",
+      "art-58",
+      "Artículo 58. Instituto de Información Sanitaria."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-39",
+      "Artículo 39. Supervisión del funcionamiento de las enti"
     ]
   ],
   "generos": [
@@ -19183,6 +19861,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-50",
       "Artículo 50. Definición de servicio público de comunica"
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "geotermicos": [
@@ -20009,6 +20693,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title15",
       "art-24-11",
       "Artículo 24. Sistema Marina Baja."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "generau": [
@@ -20229,6 +20919,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-13",
       "Artículo 13. Condiciones para la autorización de los pr"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-10",
+      "Artículo 10. De las limitaciones presupuestarias."
     ]
   ],
   "generaus": [
@@ -21341,6 +22043,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-26",
       "Art. 26. Obligaciones del Capitán."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title3",
+      "art-15",
+      "Artículo 15. Reglas generales sobre la realización de l"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title7",
+      "art-35",
+      "Artículo 35. Requisitos de las habilitaciones."
     ]
   ],
   "generado": [
@@ -21841,6 +22555,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-108",
       "Artículo 108. Remuneración variable."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-38",
+      "Artículo 38. Prórroga de la tarifa último recurso de ga"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-84",
+      "Artículo 84. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-14",
+      "Artículo 14. Prestación de atención sociosanitaria."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-27",
+      "Artículo 27. Criterios aplicables a la territorializaci"
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-12",
+      "Artículo 12. Resultados de las inspecciones."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title3",
+      "art-28",
+      "Artículo 28. Modificación de la Ley 38/1992, de 28 de d"
     ]
   ],
   "generadoras": [
@@ -22237,6 +22993,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-156",
       "Artículo 156. Requisitos de organización para asegurar "
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-setenta-y-uno",
+      "Artículo setenta y uno."
     ]
   ],
   "generica": [
@@ -22557,6 +23319,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-121",
       "Artículo 121. Incentivos respecto al asesoramiento inde"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-ochenta-y-cinco",
+      "Artículo ochenta y cinco."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-47",
+      "Artículo 47. Velocidades máximas y mínimas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-49",
+      "Artículo 49. Velocidades mínimas en poblado y fuera de "
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-21",
+      "Artículo 21. Límites de velocidad."
     ]
   ],
   "generalmente": [
@@ -22847,6 +23633,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-64",
+      "Artículo 64. Garantías para la correcta fabricación de "
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-14",
+      "Artículo 14. Prestación de atención sociosanitaria."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 34/2002, de 11 de j"
     ]
   ],
   "gestione": [
@@ -23197,6 +24013,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-122",
       "Artículo 122. Incentivos en relación con el análisis."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-73",
+      "Artículo 73. Reducción del precio de abonos y títulos m"
     ]
   ],
   "generico": [
@@ -23397,6 +24219,60 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-121",
       "Artículo 121. Incentivos respecto al asesoramiento inde"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-3",
+      "Artículo 3. Conjuntos de referencia de medicamentos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-17",
+      "Artículo 17. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-30",
+      "Artículo 30. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-33",
+      "Artículo 33. Expediente de autorización."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-98",
+      "Artículo 98. Sistema de precios de referencia."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-50",
+      "Artículo 50. Límites de velocidad en vías urbanas y tra"
     ]
   ],
   "geotecnico": [
@@ -23437,6 +24313,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-11",
       "Artículo 11. Estudios de carreteras."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-14",
+      "Artículo 14. Análisis de las muestras tomadas en la exp"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-21",
+      "Artículo 21. Información desde los laboratorios de anál"
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "generalizar": [
@@ -23781,6 +24675,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title12",
       "art-123",
       "Artículo 123. Obligaciones del titular."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-48",
+      "Artículo 48. Radiofármacos."
     ]
   ],
   "gerencia": [
@@ -24113,6 +25013,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Facultades del personal controlador."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-33",
+      "Artículo 33. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-9",
+      "Artículo 9. Gestión y funcionamiento del Fondo."
     ]
   ],
   "gerente": [
@@ -24409,6 +25321,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-39",
       "Artículo 39. Modificaciones en materia de Mutuas de Acc"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "genericos": [
@@ -24567,6 +25485,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-37",
       "Artículo 37. Política de prevención de accidentes grave"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-14",
+      "Artículo 14. Garantías de identificación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-18",
+      "Artículo 18. Exclusividad de datos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-34",
+      "Artículo 34. Exclusividad de datos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-50",
+      "Artículo 50. Límites de velocidad en vías urbanas y tra"
     ]
   ],
   "gestacion": [
@@ -25083,6 +26031,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-65",
       "Artículo 65. Comité de Inteligencia Financiera."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-73",
+      "Artículo 73. Reducción del precio de abonos y títulos m"
     ]
   ],
   "gerencias": [
@@ -25285,6 +26239,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-155",
       "Artículo 155. Requisitos de organización para la gestió"
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-4",
+      "Artículo 4. Censo de equipos a inspeccionar."
     ]
   ],
   "gestoria": [
@@ -25473,6 +26433,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-35",
       "Artículo 35. Funciones de nivel básico."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title4",
+      "art-17-bis",
+      "Artículo 17 bis. Subproductos conforme a la Ley 7/2022,"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title4",
+      "art-17-ter",
+      "Artículo 17 ter. Subproductos de la industria alimentar"
     ]
   ],
   "genericamente": [
@@ -25523,6 +26495,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. La lotería instantánea o presorteada."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "geoportal": [
@@ -26311,6 +27289,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title18",
       "art-45-5",
       "Artículo 45. Normas específicas sobre concesiones y aut"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-47",
+      "Artículo 47. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "generaran": [
@@ -26409,6 +27393,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title31",
       "art-50-3",
       "Artículo 50. Medidas relativas a los usos privativos po"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-55",
+      "Artículo 55. Puesta en servicio y ejecución de sondeos "
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-6",
+      "Artículo 6. Respeto a la autonomía de las personas con "
     ]
   ],
   "generarse": [
@@ -26489,6 +27491,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-136",
       "Artículo 136. Mercado objetivo y estrategia de distribu"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de los establecimientos de fabri"
     ]
   ],
   "generaron": [
@@ -26847,6 +27861,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-47",
       "Artículo 47. Exclusiones en el cómputo de una participa"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-5",
+      "Artículo 5. Sistema español de factura electrónica."
     ]
   ],
   "germenes": [
@@ -26867,6 +27887,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-13",
+      "Artículo 13. Toma de muestras en la explotación."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-14",
+      "Artículo 14. Análisis de las muestras tomadas en la exp"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-17",
+      "Artículo 17. Análisis de las muestras recogidas en el c"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-21",
+      "Artículo 21. Información desde los laboratorios de anál"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-26",
+      "Artículo 26. Recuento de gérmenes totales en leche crud"
     ]
   ],
   "generase": [
@@ -27081,6 +28131,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-115",
       "Artículo 115. Desclasificación de materiales residuales"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales de almacenamiento de "
     ]
   ],
   "generalist": [
@@ -27135,6 +28191,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-26",
       "Artículo 26. Normativa sancionadora en materia de cría "
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para la autorización de las enti"
     ]
   ],
   "gestionables": [
@@ -27177,6 +28245,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
     ]
   ],
   "generarle": [
@@ -27317,6 +28391,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-69",
       "Artículo 69. Objetivos de la Red española de Reservas d"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-111",
+      "Artículo 111. Infracciones en materia de medicamentos."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-112",
+      "Artículo 112. Infracciones en materia de productos sani"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-113",
+      "Artículo 113. Infracciones en materia de productos cosm"
     ]
   ],
   "generalizaran": [
@@ -27451,6 +28543,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-12",
       "Artículo 12. Conservación ex situ y propagación de espe"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-9",
+      "Artículo 9. Bases de datos para el control lechero."
     ]
   ],
   "gerontologica": [
@@ -27473,6 +28571,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-19",
       "Artículo 19. Derechos en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-11",
+      "Artículo 11. Prevención de deficiencias y de intensific"
     ]
   ],
   "geometrico": [
@@ -27507,6 +28611,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "geoquimicos": [
@@ -27957,6 +29067,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-26",
       "Artículo 26. Normativa sancionadora en materia de cría "
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "generarian": [
@@ -27973,6 +29089,174 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-54",
       "Artículo 54. Planes de seguimiento."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-4",
+      "Artículo 4. Disposiciones generales sobre los objetivos"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos de reducción de emisiones de gase"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos de reducción de emisiones de gase"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-9",
+      "Artículo 9. Objetivos de reducción de emisiones de gase"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-10",
+      "Artículo 10. Subobjetivo de biocarburantes y biogás ava"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-15",
+      "Artículo 15. Mecanismos de flexibilidad para el cumplim"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-18",
+      "Artículo 18. Sujetos obligados a acreditar el cumplimie"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-19",
+      "Artículo 19. Sujetos obligados a acreditar el cumplimie"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-20",
+      "Artículo 20. Sujetos obligados a acreditar el cumplimie"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-21",
+      "Artículo 21. Sujetos habilitados a la obtención de cert"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-23",
+      "Artículo 23. Sellos de liderazgo de la transición energ"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title4",
+      "art-24",
+      "Artículo 24. Creación del mecanismo de créditos de elec"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title4",
+      "art-26",
+      "Artículo 26. Emisión de créditos de electricidad renova"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-27",
+      "Artículo 27. Finalidad de la verificación de la sosteni"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-28",
+      "Artículo 28. Características de sostenibilidad y de red"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-29",
+      "Artículo 29. Criterio de reducción de emisiones de gase"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-30",
+      "Artículo 30. Criterio de reducción de emisiones de gase"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-31",
+      "Artículo 31. Publicación anual de los valores de emisio"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-32",
+      "Artículo 32. Verificación del cumplimiento de las carac"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-33",
+      "Artículo 33. Sistema de balance de masa y transformació"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-34",
+      "Artículo 34. Operadores económicos integrados en la cad"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-35",
+      "Artículo 35. Sistema Nacional de Verificación de la Sos"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-36",
+      "Artículo 36. Acreditación de la verificación de las car"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-37",
+      "Artículo 37. Inspección del cumplimiento de los requisi"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title6",
+      "art-38",
+      "Artículo 38. Inspección del cumplimiento de los requisi"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title7",
+      "art-41",
+      "Artículo 41. Sistema de garantías de origen para gases "
     ]
   ],
   "genuina": [
@@ -28121,6 +29405,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-41",
       "Artículo 41. Generalidades."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-11",
+      "Artículo 11. Generalidades. Condiciones técnicas."
     ]
   ],
   "gerona": [
@@ -28203,6 +29493,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-13",
       "Artículo 13. Parte II: Medidas previstas para la rehabi"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-21",
+      "Artículo 21. Información desde los laboratorios de anál"
     ]
   ],
   "geles": [
@@ -28273,6 +29569,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title6",
+      "art-15",
+      "Artículo 15. Laboratorios oficiales de las comunidades "
     ]
   ],
   "gesiton": [
@@ -28541,6 +29855,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-25",
       "Artículo 25. Diseño y construcción de una instalación d"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-15",
+      "Artículo 15. Dimensiones de la carga."
     ]
   ],
   "germinales": [
@@ -28737,6 +30057,110 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-81",
       "Artículo 81. Derecho de acceso universal a Internet."
+    ]
+  ],
+  "genica": [
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
+    ]
+  ],
+  "gestual": [
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "genotipo": [
+    [
+      "BOE-A-2013-1275",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones generales del programa nacional"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de machos reproductores en fu"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title3",
+      "art-8",
+      "Artículo 8. Certificación de machos reproductores inscr"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title5",
+      "art-13",
+      "Artículo 13. Procedimiento para el reconocimiento ofici"
+    ]
+  ],
+  "genotipado": [
+    [
+      "BOE-A-2013-1275",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones generales del programa nacional"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title3",
+      "art-8",
+      "Artículo 8. Certificación de machos reproductores inscr"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title4",
+      "art-10",
+      "Artículo 10. Concepto y contenido del sistema de inform"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title5",
+      "art-13",
+      "Artículo 13. Procedimiento para el reconocimiento ofici"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title6",
+      "art-15",
+      "Artículo 15. Laboratorios oficiales de las comunidades "
+    ]
+  ],
+  "genealogica": [
+    [
+      "BOE-A-2013-1275",
+      "title3",
+      "art-8",
+      "Artículo 8. Certificación de machos reproductores inscr"
+    ]
+  ],
+  "genotipos": [
+    [
+      "BOE-A-2013-1275",
+      "title6",
+      "art-15",
+      "Artículo 15. Laboratorios oficiales de las comunidades "
+    ]
+  ],
+  "gelatina": [
+    [
+      "BOE-A-2000-23669",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

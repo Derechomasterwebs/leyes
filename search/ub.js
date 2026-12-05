@@ -685,6 +685,60 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-72",
       "Artículo 72. Reconocimiento del porcentaje de colchón c"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title5",
+      "art-17",
+      "Artículo 17. Requisitos para la realización de ensayos "
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-6",
+      "Artículo 6. Obtención de la calificación sanitaria ofic"
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title3",
+      "art-9",
+      "Artículo 9. Uso de machos reproductores inscritos en li"
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-4",
+      "Artículo 4. Pauta de vacunación."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-9",
+      "Artículo 9. Traslado de animales entre explotaciones de"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title6",
+      "art-32",
+      "Artículo 32. Normas especiales para las escuelas y fede"
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-5",
+      "Artículo 5. Registro de explotaciones equinas."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-9",
+      "Artículo 9. Equipamiento de las ITEAF."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-22",
+      "Artículo 22. Sujetos obligados al reporte de informació"
     ]
   ],
   "ubique": [
@@ -1101,6 +1155,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title10",
       "art-103",
       "Artículo 103. Declaración y estudios adicionales."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-23",
+      "Artículo 23. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-26",
+      "Artículo 26. Administración competente para la tramitac"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones."
     ]
   ],
   "ubicados": [
@@ -1631,6 +1709,42 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-24",
       "Artículo 24. Medidas aplicables."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-46",
+      "Artículo 46. Medicamentos de origen humano."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales de almacenamiento de "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de los establecimientos de fabri"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title2",
+      "art-3",
+      "Artículo 3. Registro general de agentes y contenedores "
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title6",
+      "art-15",
+      "Artículo 15. Laboratorios oficiales de las comunidades "
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-16",
+      "Artículo 16. Sacrificio en mataderos."
     ]
   ],
   "ubicacion": [
@@ -3043,6 +3157,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones de las empresas dedicadas a la "
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-4",
+      "Artículo 4. Plagas cuarentenarias de zonas protegidas."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-25",
+      "Artículo 25. Presentación de solicitudes."
     ]
   ],
   "ubica": [
@@ -3255,6 +3381,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-7",
       "Artículo 7. Actualización de datos de registro en el RO"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-22",
+      "Artículo 22. Movimiento y reposición."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title4",
+      "art-42",
+      "Artículo 42. Movimiento y reposición."
     ]
   ],
   "ubicada": [
@@ -3467,6 +3605,36 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title11",
       "art-110",
       "Artículo 110. Registro de Transportistas de Materiales "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de los establecimientos de fabri"
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-16",
+      "Artículo 16. Sacrificio en mataderos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-138",
+      "Artículo 138. Idioma de las señales."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title5",
+      "art-56",
+      "Artículo 56. Lengua."
     ]
   ],
   "ubicarla": [
@@ -3803,6 +3971,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-18",
       "Art. 18."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución de competencias."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-16",
+      "Artículo 16. Sacrificio en mataderos."
     ]
   ],
   "ubicaran": [
@@ -3959,6 +4139,32 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento de determinación de afección "
+    ]
+  ],
+  "ubl": [
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de los sujetos intervinientes "
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-7",
+      "Artículo 7. Interoperabilidad de formatos de factura el"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-11",
+      "Artículo 11. Solución pública de facturación electrónic"
     ]
   ]
 };

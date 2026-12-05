@@ -19,6 +19,18 @@ window.BOE_SEARCH_SHARDS["14"] = {
       "title5",
       "art-58",
       "Artículo 58. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-54",
+      "Artículo 54. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-85",
+      "Artículo 85. Tipo Impositivo."
     ]
   ]
 };

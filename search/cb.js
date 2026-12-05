@@ -30,5 +30,13 @@ window.BOE_SEARCH_SHARDS["cb"] = {
       "art-65",
       "Artículo 65. Costes de banda de regulación de despacho."
     ]
+  ],
+  "cbp": [
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-8",
+      "Artículo 8. Vigilancia epizootiológica de la enfermedad"
+    ]
   ]
 };

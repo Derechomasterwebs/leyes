@@ -2243,6 +2243,60 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad, objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas generales de vigilancia de las zoono"
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title2",
+      "art-5",
+      "Artículo 5. Programas coordinados de vigilancia."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los explotadores de empresa"
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title4",
+      "art-8",
+      "Artículo 8. Investigación epidemiológica de los brotes "
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title5",
+      "art-10",
+      "Artículo 10. Evaluación de las fuentes y tendencias de "
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title6",
+      "art-11",
+      "Artículo 11. Laboratorios."
     ]
   ],
   "zootecnica": [
@@ -2257,6 +2311,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-4",
       "Artículo 4. Ayudas directas a sectores ganaderos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-8",
+      "Artículo 8. Medios de identificación de los equinos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-16",
+      "Artículo 16. Plazos de identificación."
+    ],
+    [
+      "BOE-A-2009-6070",
+      "title1",
+      "art-6",
+      "Artículo 6. Calificación sanitaria."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "zootecnico": [
@@ -2271,6 +2349,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-67",
       "Artículo 67. Validez y cancelación de las autorizacione"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-35",
+      "Artículo 35. Causas de denegación, suspensión o revocac"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de autorización y registro de"
     ]
   ],
   "zootecnicos": [
@@ -2279,6 +2369,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-26",
       "Artículo 26. Normativa sancionadora en materia de cría "
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-12",
+      "Artículo 12. Seguimiento y control de los animales proc"
     ]
   ],
   "zootecnicas": [
@@ -2293,6 +2389,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "zorro": [
@@ -2435,6 +2543,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-4",
       "Art. 4.º Homologación y Registros Oficiales de Plaguici"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title8",
+      "art-28",
+      "Artículo 28. Controles."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-25",
+      "Artículo 25. Condiciones que debe cumplir la prueba de "
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title2",
+      "art-4",
+      "Artículo 4. Autorización y registro."
     ]
   ],
   "zoosanitario": [
@@ -2491,6 +2623,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-70",
       "Artículo 70. Competencias insulares."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title4",
+      "art-23",
+      "Artículo 23. Documentos de acompañamiento."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title9",
+      "art-55",
+      "Artículo 55. Inspecciones y auditorías comunitarias."
     ]
   ],
   "zoologico": [
@@ -2577,6 +2721,116 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-54",
       "Artículo 54."
+    ]
+  ],
+  "zootecnia": [
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-6",
+      "Artículo 6. Procedimiento de autorización y registro de"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title4",
+      "art-15",
+      "Artículo 15. Comisión Nacional de Control Lechero."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title5",
+      "art-18",
+      "Artículo 18. Control oficial."
+    ]
+  ],
+  "zoosanitaria": [
+    [
+      "BOE-A-2008-16090",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistema de vigilancia zoosanitaria."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title4",
+      "art-23",
+      "Artículo 23. Documentos de acompañamiento."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-7",
+      "Artículo 7. Otras obligaciones."
+    ]
+  ],
+  "zoonoticos": [
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad, objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas generales de vigilancia de las zoono"
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title2",
+      "art-5",
+      "Artículo 5. Programas coordinados de vigilancia."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los explotadores de empresa"
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title3",
+      "art-7",
+      "Artículo 7. Vigilancia de la resistencia a los antimicr"
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title5",
+      "art-10",
+      "Artículo 10. Evaluación de las fuentes y tendencias de "
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title6",
+      "art-11",
+      "Artículo 11. Laboratorios."
+    ]
+  ],
+  "zoonotico": [
+    [
+      "BOE-A-2004-16934",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas generales de vigilancia de las zoono"
     ]
   ]
 };

@@ -5191,6 +5191,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-aprobacion-de-los-planes-hidrologicos-de-las-",
       "Artículo único. Aprobación de los planes hidrológicos d"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title3",
+      "art-15",
+      "Artículo 15. Trazabilidad de los productos fertilizante"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-27",
+      "Artículo 27. Matriculación única. Excepciones."
     ]
   ],
   "nucleos": [
@@ -5727,6 +5739,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-31",
       "Art. 31."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-73",
+      "Artículo 73. Reducción del precio de abonos y títulos m"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-138",
+      "Artículo 138. Idioma de las señales."
     ]
   ],
   "numericos": [
@@ -6267,6 +6297,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-17",
       "Artículo 17. Incorporación de instalaciones existentes "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title5",
+      "art-31",
+      "Artículo 31. Prohibición del despido."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title1",
+      "articulo-veinticuatro",
+      "Artículo veinticuatro."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-veinticinco",
+      "Artículo veinticinco."
     ]
   ],
   "nula": [
@@ -6437,6 +6491,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-32",
       "Artículo 32. Sujetos obligados a notificar que tengan s"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-68",
+      "Artículo 68. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-ciento-dos",
+      "Artículo ciento dos."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-23",
+      "Artículo 23. Revisión de la inscripción."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-46",
+      "Artículo 46. Moderación de la velocidad. Casos."
     ]
   ],
   "nulas": [
@@ -7029,6 +7107,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-23",
       "Artículo 23. Alcance de los certificados."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-32",
+      "Artículo 32. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-34",
+      "Artículo 34. Competencia del Ministerio de Hacienda y F"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-35",
+      "Artículo 35. Garantías del derecho al trabajo."
     ]
   ],
   "numerosa": [
@@ -7205,6 +7307,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Situación especial de vulnerabilidad o ries"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-62",
+      "Artículo 62. Deducciones por familia numerosa o persona"
     ]
   ],
   "nuclear": [
@@ -8541,6 +8649,48 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-48",
       "Artículo 48. Fondo de Resolución Nacional."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-75",
+      "Artículo 75. Prórroga del aplazamiento del pago de cuot"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-dieciseis",
+      "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-15",
+      "Artículo 15. Controles obligatorios en el centro lácteo"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-18",
+      "Artículo 18. Actuación tras realizar la prueba de detec"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title3",
+      "art-18",
+      "Artículo 18. Cursos de formación de radiooperador."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-63",
+      "Artículo 63. Asignación de puntos."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title6",
+      "art-71",
+      "Artículo 71. Pérdida de vigencia por pérdida del crédit"
     ]
   ],
   "numerosas": [
@@ -8711,6 +8861,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title31",
       "art-38-7",
       "Artículo 38. Medidas relativas a las masas de agua subt"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-62",
+      "Artículo 62. Deducciones por familia numerosa o persona"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-78",
+      "Artículo 78. Normas sobre determinación y revalorizació"
     ]
   ],
   "nucleo": [
@@ -9073,6 +9235,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-62",
       "Artículo 62. Licencias."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
     ]
   ],
   "numerados": [
@@ -9657,6 +9825,66 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title12",
+      "art-117",
+      "Artículo 117. Solicitud previa al ejercicio de la acció"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title12",
+      "art-118",
+      "Artículo 118. Acción de cesación."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-18",
+      "Artículo 18. Prestación de productos dietéticos."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title9",
+      "art-65",
+      "Artículo 65. Actuaciones coordinadas en salud pública y"
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-3",
+      "Artículo 3. Administraciones competentes."
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title6",
+      "art-27",
+      "Artículo 27. Programa de controles oficiales."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title6",
+      "art-28",
+      "Artículo 28. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de las etiquetas y de los docume"
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "numerador": [
@@ -9695,6 +9923,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-197-quinquies",
       "Artículo 197 quinquies. Cálculo y tramitación de la liq"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-68",
+      "Artículo 68. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-17-quater",
+      "Artículo 17 quáter. Liquidación y pago."
     ]
   ],
   "numeradas": [
@@ -10165,6 +10405,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones, requisitos simplificados y ex"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7",
+      "Artículo 7. Derecho a la igualdad."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-3",
+      "Artículo 3. Plagas cuarentenarias y plagas prioritarias"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-27",
+      "Artículo 27. Matriculación única. Excepciones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-48",
+      "Artículo 48. Supuestos y requisitos para su concesión."
     ]
   ],
   "nucleares": [
@@ -10563,6 +10827,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title12",
       "art-124",
       "Artículo 124. Actas de inspección."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-42",
+      "Artículo 42. Habilitación al Consejo de Ministros para "
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-16",
+      "Artículo 16. Contribuyentes."
     ]
   ],
   "numerico": [
@@ -10607,6 +10889,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos de la solicitud."
     ]
   ],
   "num": [
@@ -10709,6 +10997,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-46",
+      "Artículo 46. Moderación de la velocidad. Casos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-106",
+      "Artículo 106. Condiciones que disminuyen la visibilidad"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-43",
+      "Artículo 43. Uso obligatorio."
     ]
   ],
   "nutricional": [
@@ -10931,6 +11237,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-23",
       "Artículo 23. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-26",
+      "Artículo 26. Garantías de información."
+    ],
+    [
+      "BOE-A-2015-710",
+      "title1",
+      "art-5",
+      "Artículo 5. Registro General de la Producción Agrícola."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title7",
+      "art-27",
+      "Artículo 27. Registros."
     ]
   ],
   "nuda": [
@@ -10957,6 +11281,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-54-bis",
       "Artículo 54 bis. Obligación de informar sobre bienes in"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "nudo": [
@@ -11151,6 +11481,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-17",
       "Artículo 17. Utilización temporal de la capacidad reser"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-30",
+      "Artículo 30. Liberación de capacidad para autoconsumo e"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-43",
+      "Artículo 43. Inclusión de La Pereda 220 como nudo de tr"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-quince",
+      "Artículo quince."
     ]
   ],
   "numeral": [
@@ -11427,6 +11775,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title18",
       "art-31-4",
       "Artículo 31. Normas generales sobre las autorizaciones "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-30",
+      "Artículo 30. Liberación de capacidad para autoconsumo e"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-42",
+      "Artículo 42. Habilitación al Consejo de Ministros para "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-43",
+      "Artículo 43. Inclusión de La Pereda 220 como nudo de tr"
     ]
   ],
   "numericamente": [
@@ -11553,6 +11919,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-17",
       "Artículo 17. La Dirección de Prestación de Infraestruct"
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nutritiva": [
@@ -11561,6 +11933,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-35",
       "Artículo 35. Coordinador o Coordinadora de bienestar y "
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-5",
+      "Artículo 5. Grupos y tipos de productos fertilizantes."
     ]
   ],
   "nutrientes": [
@@ -11629,6 +12007,66 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title31",
       "art-55-2",
       "Artículo 55. Control de las autorizaciones de vertido y"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-5",
+      "Artículo 5. Grupos y tipos de productos fertilizantes."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title4",
+      "art-18-bis",
+      "Artículo 18 bis. Microorganismos que pueden formar part"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-21",
+      "Artículo 21. Inscripción en el registro."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-25",
+      "Artículo 25. Contenidos del Registro de productos ferti"
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "numera": [
@@ -11873,6 +12311,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-13",
       "Artículo 13. Comunicación de deficiencias."
+    ],
+    [
+      "BOE-A-2021-794",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-319-2015-de-2",
+      "Artículo primero. Modificación del Real Decreto 319/201"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title4",
+      "art-22",
+      "Artículo 22. Realización de los reconocimientos psicofí"
     ]
   ],
   "numeraran": [
@@ -11959,6 +12409,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-74",
       "Artículo 74. Requisitos de la certificación de encontra"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-12",
+      "Artículo 12. Naturaleza."
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-15",
+      "Artículo 15. Hecho imponible."
     ]
   ],
   "nutricionales": [
@@ -12123,6 +12585,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-18",
+      "Artículo 18. Prestación de productos dietéticos."
     ]
   ],
   "nutritivas": [
@@ -12131,6 +12599,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "articulo-dieciocho",
       "Artículo dieciocho"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title7",
+      "art-29",
+      "Artículo 29. Competencias."
     ]
   ],
   "nutriran": [
@@ -12177,6 +12657,38 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-4",
       "Artículo 4. Grasas vegetales."
+    ]
+  ],
+  "nucleico": [
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-47",
+      "Artículo 47. Medicamentos de terapia avanzada."
+    ]
+  ],
+  "nucal": [
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-8",
+      "Artículo 8. Medios de identificación de los equinos."
+    ]
+  ],
+  "nuca": [
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-8",
+      "Artículo 8. Medios de identificación de los equinos."
+    ]
+  ],
+  "nutriente": [
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

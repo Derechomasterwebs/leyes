@@ -7753,6 +7753,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-9",
       "Artículo 9. Cuantías mínimas de las pensiones de viuded"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-21",
+      "Artículo 21. Reglas de difusión de comunicaciones comer"
     ]
   ],
   "edificio": [
@@ -8307,6 +8313,54 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-36",
       "Art. 36."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-septimo",
+      "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diez",
+      "Artículo diez."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-veintitres",
+      "Artículo veintitrés."
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "edificados": [
@@ -9601,6 +9655,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-7",
       "Artículo 7. Publicidad, patrocinio y promoción de las a"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "editorial": [
@@ -9795,6 +9855,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-14",
       "Artículo 14. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "editor": [
@@ -9951,6 +10017,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-11",
+      "Artículo 11. Toma de muestras y métodos de diagnóstico."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-2-2",
+      "Artículo 2. Tramitación de las solicitudes de autorizac"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-32-2",
+      "Artículo 32. Participación de vehículos históricos. Com"
     ]
   ],
   "ediciones": [
@@ -10057,6 +10141,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-decimoquinto-modificacion-de-la-ley-1-2000-de-7-de-",
       "Artículo decimoquinto. Modificación de la Ley 1/2000, d"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-92",
+      "Artículo 92. Tablón Edictal de Sanciones de Tráfico (TE"
     ]
   ],
   "edificabilidad": [
@@ -10227,6 +10317,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-98",
       "Artículo 98. Competencias del Ministerio de Empleo y Se"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-37",
+      "Artículo 37. Prescripción de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-79",
+      "Artículo 79. La receta médica y la prescripción hospita"
     ]
   ],
   "editaran": [
@@ -10495,6 +10597,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-11",
       "Artículo 11. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-79",
+      "Artículo 79. La receta médica y la prescripción hospita"
     ]
   ],
   "educador": [
@@ -11039,6 +11147,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-21",
       "Artículo 21. Derechos en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "edu": [
@@ -11241,6 +11355,14 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-12",
       "Artículo 12. El plan de acción anual, el informe de act"
+    ]
+  ],
+  "edifact": [
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-7",
+      "Artículo 7. Interoperabilidad de formatos de factura el"
     ]
   ]
 };

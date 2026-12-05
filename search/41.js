@@ -75,6 +75,12 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title3",
       "art-14",
       "Artículo 14. Subvenciones destinadas a la obtención de "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-16",
+      "Artículo 16. Ampliación temporal de la ayuda extraordin"
     ]
   ],
   "415b": [
@@ -107,6 +113,12 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title3",
       "art-17",
       "Artículo 17. Ayuda extraordinaria para compensar la pér"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-20",
+      "Artículo 20. Ampliación temporal de la ayuda compensato"
     ]
   ],
   "412m": [
@@ -139,6 +151,12 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title3",
       "art-9",
       "Artículo 9. Ayuda extraordinaria para compensar la pérd"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-19",
+      "Artículo 19. Financiación de la ayuda extraordinaria po"
     ]
   ],
   "41a": [
@@ -169,6 +187,14 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas de recuperación de la capacidad pr"
+    ]
+  ],
+  "415a": [
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ]
 };

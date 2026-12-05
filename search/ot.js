@@ -403,6 +403,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-9",
       "Artículo 9. La Presidencia."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-70",
+      "Artículo 70. Compatibilidad de las medidas de apoyo."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title4",
+      "articulo-sesenta-y-ocho",
+      "Artículo sesenta y ocho."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-9",
+      "Artículo 9. Principio de responsabilidad social."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title5",
+      "art-32",
+      "Artículo 32. Mecanismos de colaboración con las adminis"
     ]
   ],
   "otorgado": [
@@ -4653,6 +4677,54 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-86",
       "Artículo 86. Medidas de organización interna en materia"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-50",
+      "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-51",
+      "Artículo 51. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title5",
+      "art-53",
+      "Artículo 53. Información sobre avales públicos otorgado"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización para firmar los acuerdos con "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-86",
+      "Artículo 86. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-86-bis",
+      "Artículo 86 bis. Régimen de cobranza."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-13",
+      "Artículo 13. Actividades de promoción."
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "otorgada": [
@@ -5665,6 +5737,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-86",
       "Artículo 86. Medidas de organización interna en materia"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-23",
+      "Artículo 23. Sellos de liderazgo de la transición energ"
     ]
   ],
   "otorgue": [
@@ -6297,6 +6375,42 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-88",
       "Artículo 88. Beneficios discrecionales de pensión."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title4",
+      "articulo-sesenta-y-ocho",
+      "Artículo sesenta y ocho."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-34",
+      "Artículo 34. Exclusividad de datos."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 30/1979, de 27 de oc"
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title4",
+      "art-20",
+      "Artículo 20. Medios de almacenamiento para el desarroll"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-10",
+      "Artículo 10. Controladores autorizados."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-23",
+      "Artículo 23. Sellos de liderazgo de la transición energ"
     ]
   ],
   "otorgarse": [
@@ -6869,6 +6983,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-42",
       "Artículo 42. Supuestos sometidos a autorización previa "
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-22",
+      "Artículo 22. Beneficiarios."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-47",
+      "Artículo 47. Pruebas o ensayos de investigación extraor"
     ]
   ],
   "otorgase": [
@@ -7677,6 +7803,48 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-22",
       "Art. 22."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización para firmar los acuerdos con "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-74",
+      "Artículo 74. Establecimiento de un descuento del 100 % "
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-ochenta-y-siete",
+      "Artículo ochenta y siete."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-ochenta-y-nueve",
+      "Artículo ochenta y nueve."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-10",
+      "Artículo 10. Garantías exigibles para la autorización d"
+    ],
+    [
+      "BOE-A-2024-22438",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento para la calificación y revisi"
     ]
   ],
   "otorgo": [
@@ -7799,6 +7967,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-19",
       "Artículo 19. Inversiones singulares."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-112",
+      "Artículo 112. Infracciones en materia de productos sani"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title5",
+      "art-20",
+      "Artículo 20. Renovación de autorizaciones de ensayos co"
     ]
   ],
   "otorgaron": [
@@ -8065,6 +8245,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title4",
+      "articulo-setenta-y-dos",
+      "Artículo setenta y dos."
     ]
   ],
   "otorgaran": [
@@ -8457,6 +8643,42 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title43",
       "art-32-12",
       "Artículo 32. Usos recreativos del dominio público hidrá"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-67",
+      "Artículo 67. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-4",
+      "Artículo 4. Titulares de los derechos."
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title4",
+      "art-18",
+      "Artículo 18. Condiciones generales."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title5",
+      "art-20",
+      "Artículo 20. Renovación de autorizaciones de ensayos co"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-23",
+      "Artículo 23. Sellos de liderazgo de la transición energ"
     ]
   ],
   "otorgarlos": [
@@ -8917,6 +9139,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-6",
       "Artículo 6. Tratamiento basado en el consentimiento del"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-89",
+      "Artículo 89. Legitimación."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "otorgable": [
@@ -8957,6 +9191,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
     ]
   ],
   "otpce": [
@@ -9321,6 +9561,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-113",
       "Artículo 113. Sanciones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-51",
+      "Artículo 51. Procedimientos y recursos."
     ]
   ],
   "otorgare": [

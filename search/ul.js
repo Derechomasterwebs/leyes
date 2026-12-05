@@ -3403,6 +3403,54 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen de la representación."
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-setenta",
+      "Artículo setenta."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 30/1979, de 27 de oc"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-32",
+      "Artículo 32. Extracción y eliminación."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-37",
+      "Artículo 37. Medidas de confinamiento."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-38",
+      "Artículo 38. Control de las enfermedades en animales ac"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-15",
+      "Artículo 15. Hecho imponible."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-33",
+      "Artículo 33. Sistema de balance de masa y transformació"
     ]
   ],
   "ultimar": [
@@ -4673,6 +4721,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-132",
       "Artículo 132. Revisión de los instrumentos financieros."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title4",
+      "art-75",
+      "Artículo 75. Tutela judicial y protección contra las re"
     ]
   ],
   "ultimaran": [
@@ -4975,6 +5029,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title8",
       "art-195",
       "Artículo 195. Acción exterior."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ultimados": [
@@ -5211,6 +5271,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title8",
       "art-198",
       "Artículo 198. Información y participación en los tratad"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-129",
+      "Artículo 129. Fondos de Compensación Interterritorial."
     ]
   ],
   "ultrarrapida": [
@@ -5497,6 +5563,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-113",
+      "Artículo 113. Infracciones en materia de productos cosm"
     ]
   ],
   "ultrarrapidas": [

@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["mg"] = {
       "title1",
       "art-15",
       "Artículo 15. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title2",
+      "art-9",
+      "Artículo 9. Etiquetado."
     ]
   ]
 };

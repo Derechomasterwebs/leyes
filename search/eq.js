@@ -3783,6 +3783,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-55",
       "Artículo 55. Restricciones en la ejecución de las garan"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title11",
+      "art-69",
+      "Artículo 69. Objeto."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-156",
+      "Artículo 156. Régimen de parada y estacionamiento."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title3",
+      "art-7",
+      "Artículo 7. Competencias de los municipios."
     ]
   ],
   "equivalencia": [
@@ -4861,6 +4879,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-55",
       "Artículo 55. Régimen de solvencia aplicable a las sucur"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-18",
+      "Artículo 18. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-40",
+      "Artículo 40. Vehículos en régimen de matrícula turístic"
     ]
   ],
   "equidad": [
@@ -5607,6 +5637,42 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-61",
       "Artículo 61. Ejercicio de la autoridad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-88",
+      "Artículo 88. Sistemas de información para apoyo a la pr"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-102",
+      "Artículo 102. Aportación de los usuarios y sus benefici"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Cartera común básica de servicios asist"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title7",
+      "art-63",
+      "Artículo 63. Observatorio de Salud."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
     ]
   ],
   "equivaldran": [
@@ -5739,6 +5805,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-16",
       "Artículo 16. Constitución de derechos reales limitados "
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title4",
+      "art-26",
+      "Artículo 26. Emisión de créditos de electricidad renova"
     ]
   ],
   "eqar": [
@@ -6831,6 +6903,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Tope máximo de cotización a la Seguridad So"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "equivalentes": [
@@ -7837,6 +7915,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-19",
       "Artículo 19. Los derechos de realojamiento y de retorno"
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title3",
+      "articulo-tercero-modificacion-de-la-ley-1-2000-de-7-de-enero",
+      "Artículo tercero. Modificación de la Ley 1/2000, de 7 d"
     ]
   ],
   "equipajes": [
@@ -8079,6 +8163,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-34",
       "Artículo 34. Cumplimentación de la declaración anual de"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-77",
+      "Artículo 77. Exenciones en las operaciones asimiladas a"
     ]
   ],
   "equipamiento": [
@@ -8789,6 +8879,42 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-93",
       "Artículo 93. Autorización de los Servicios de dosimetrí"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos para la autorización de las enti"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title3",
+      "art-15",
+      "Artículo 15. Reglas generales sobre la realización de l"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title6",
+      "art-33",
+      "Artículo 33. De las embarcaciones de las escuelas."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-9",
+      "Artículo 9. Equipamiento de las ITEAF."
     ]
   ],
   "equilibrado": [
@@ -10009,6 +10135,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-9",
       "Artículo 9. Cuantías mínimas de las pensiones de viuded"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-42",
+      "Artículo 42. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de los complementos por mín"
     ]
   ],
   "equitativo": [
@@ -10299,6 +10437,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title11",
+      "art-71",
+      "Artículo 71. Funciones."
     ]
   ],
   "equiparada": [
@@ -10401,6 +10545,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-100",
+      "Artículo 100. Alumbrado de largo alcance o carretera."
     ]
   ],
   "equivalent": [
@@ -10647,6 +10797,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-19",
       "Artículo 19. Contenido de los títulos."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-18",
+      "Artículo 18. Bases y coordinación de la planificación g"
     ]
   ],
   "equiparable": [
@@ -10739,6 +10895,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-26",
       "Artículo 26. Comprobaciones in situ de la actividad de "
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-4",
+      "Artículo 4. Titulares de los derechos."
     ]
   ],
   "equiparado": [
@@ -11855,6 +12017,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-9",
+      "Artículo 9. Del transporte de personas."
     ]
   ],
   "equipan": [
@@ -11913,6 +12081,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-77",
       "Artículo 77. Requisitos de organización."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-18",
+      "Artículo 18. Transformación complementaria previa al co"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-31",
+      "Artículo 31. Recogida y transformación complementaria."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-12",
+      "Artículo 12. Otras condiciones."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-21",
+      "Artículo 21. Homologación y características técnicas."
     ]
   ],
   "equipar": [
@@ -11927,6 +12119,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencia general del ciclo de grado supe"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-16",
+      "Artículo 16. Dispositivos obligatorios de alumbrado y s"
     ]
   ],
   "equivaler": [
@@ -12157,6 +12355,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-46",
       "Artículo 46. Normas sobre servicios de localización com"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title2",
+      "art-5",
+      "Artículo 5. Verificación del cumplimiento de los objeti"
     ]
   ],
   "equivaldria": [
@@ -12213,6 +12423,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-81",
       "Artículo 81. Entidades no pertenecientes al Sistema de "
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-13",
+      "Artículo 13. Actividades de promoción."
     ]
   ],
   "equavet": [
@@ -12269,6 +12485,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-16",
       "Artículo 16. Relación de cualificaciones y unidades de "
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title1",
+      "art-4",
+      "Artículo 4. Componentes del sistema de identificación, "
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-8",
+      "Artículo 8. Medios de identificación de los equinos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-16",
+      "Artículo 16. Plazos de identificación."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "equilibrios": [
@@ -12421,6 +12661,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title31",
       "art-44-4",
       "Artículo 44. Condicionantes a los aprovechamientos subt"
+    ],
+    [
+      "BOE-A-2019-3108",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
+      "Artículo primero. Modificación de la Ley 29/1994, de 24"
     ]
   ],
   "equiparando": [
@@ -12485,6 +12731,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-5",
       "Artículo 5. Criterios generales de retribución de redes"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-27",
+      "Artículo 27. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title6",
+      "art-33",
+      "Artículo 33. De las embarcaciones de las escuelas."
     ]
   ],
   "equiparse": [
@@ -12569,6 +12833,48 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-99",
       "Artículo 99. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-8",
+      "Artículo 8. Medios de identificación de los equinos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-16",
+      "Artículo 16. Plazos de identificación."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title6",
+      "art-25",
+      "Artículo 25. Obligaciones de los titulares respecto a l"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title7",
+      "art-27",
+      "Artículo 27. Identificación de animales procedentes de "
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "equidistribucion": [
@@ -12719,6 +13025,156 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios de la actuación de la Agencia."
+    ]
+  ],
+  "equipaciones": [
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-12",
+      "Artículo 12. Actividades de patrocinio."
+    ]
+  ],
+  "equinos": [
+    [
+      "BOE-A-2023-22499",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-8",
+      "Artículo 8. Medios de identificación de los equinos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-16",
+      "Artículo 16. Plazos de identificación."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title3",
+      "art-19",
+      "Artículo 19. Documento de identificación de los equinos"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title6",
+      "art-25",
+      "Artículo 25. Obligaciones de los titulares respecto a l"
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-9",
+      "Artículo 9. Información sanitaria."
+    ]
+  ],
+  "equinas": [
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-8",
+      "Artículo 8. Medios de identificación de los equinos."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-16",
+      "Artículo 16. Plazos de identificación."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de las explotaciones."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-5",
+      "Artículo 5. Registro de explotaciones equinas."
+    ]
+  ],
+  "equina": [
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-16",
+      "Artículo 16. Plazos de identificación."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-6",
+      "Artículo 6. Libro de explotación."
+    ]
+  ],
+  "equidae": [
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-5",
+      "Artículo 5. Registro de explotaciones equinas."
+    ]
+  ],
+  "equido": [
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-7",
+      "Artículo 7. Otras obligaciones."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-9",
+      "Artículo 9. Información sanitaria."
     ]
   ]
 };

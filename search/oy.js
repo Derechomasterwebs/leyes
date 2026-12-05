@@ -97,6 +97,12 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
     ]
   ],
   "oyente": [
@@ -121,6 +127,14 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title7",
       "art-65",
       "Artículo 65."
+    ]
+  ],
+  "oyera": [
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-81",
+      "Artículo 81. Ejecución de la maniobra."
     ]
   ]
 };

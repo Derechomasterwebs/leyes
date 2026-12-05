@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["fs"] = {
       "title2",
       "art-20",
       "Artículo 20. Fondo de Suficiencia Global: Determinación"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-23",
+      "Artículo 23. Base liquidable en el almacenamiento centr"
     ]
   ],
   "fsp": [

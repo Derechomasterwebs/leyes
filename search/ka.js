@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["ka"] = {
       "art-4",
       "Artículo 4. Especializaciones del título de Técnico Dep"
     ]
+  ],
+  "kayaks": [
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
   ]
 };

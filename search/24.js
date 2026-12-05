@@ -8,5 +8,21 @@ window.BOE_SEARCH_SHARDS["24"] = {
       "art-6",
       "Artículo 6. Derechos del consumidor de energía eléctric"
     ]
+  ],
+  "245ca": [
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-85",
+      "Artículo 85. Tipo Impositivo."
+    ]
+  ],
+  "245fa": [
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-85",
+      "Artículo 85. Tipo Impositivo."
+    ]
   ]
 };

@@ -181,6 +181,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-38",
       "Art. 38."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-32",
+      "Artículo 32. Requisitos para la determinación o modific"
     ]
   ],
   "evaluacion": [
@@ -2545,6 +2551,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-59",
       "Artículo 59. Contenido del diario de operación."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-28",
+      "Artículo 28. Extensión excepcional de los hitos adminis"
     ]
   ],
   "evacuaciones": [
@@ -4741,6 +4753,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-9",
       "Artículo 9. Consulta previa a otras autoridades compete"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-8",
+      "Artículo 8. Recursos y obligaciones del Fondo."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-9",
+      "Artículo 9. Gestión y funcionamiento del Fondo."
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title4",
+      "art-24",
+      "Artículo 24. Acreditación de condiciones y autorización"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title5",
+      "art-19",
+      "Artículo 19. Sistema de auditorías internas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-127",
+      "Artículo 127. Normas especiales."
     ]
   ],
   "eventos": [
@@ -5415,6 +5457,84 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-132",
       "Artículo 132. Revisión de los instrumentos financieros."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title7",
+      "art-74",
+      "Artículo 74. Medicamentos destinados al tratamiento de "
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-11",
+      "Artículo 11. Principio de protección de menores de edad"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-12",
+      "Artículo 12. Actividades de patrocinio."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-27",
+      "Artículo 27. Reglas específicas sobre comunicaciones co"
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-ochenta-y-tres",
+      "Artículo ochenta y tres."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-55",
+      "Artículo 55. Pruebas deportivas, marchas ciclistas y ot"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-32-2",
+      "Artículo 32. Participación de vehículos históricos. Com"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-33-2",
+      "Artículo 33. Eventos que precisan autorización."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-34-2",
+      "Artículo 34. Normativa aplicable. Reglas generales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-35-2",
+      "Artículo 35. Eventos que precisan autorización."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-12",
+      "Artículo 12. Obras y actividades prohibidas."
     ]
   ],
   "evitara": [
@@ -5537,6 +5657,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-113",
       "Artículo 113. Protección de bienes culturales."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
     ]
   ],
   "evaluara": [
@@ -6247,6 +6373,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-14",
       "Artículo 14. Contenido de la revisión y evaluación supe"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-54",
+      "Artículo 54. Sistema Español de Farmacovigilancia."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-57",
+      "Artículo 57. Farmacovigilancia veterinaria."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title6",
+      "art-27",
+      "Artículo 27. Programa de controles oficiales."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-32",
+      "Artículo 32. Verificación del cumplimiento de las carac"
     ]
   ],
   "evitando": [
@@ -6777,6 +6933,48 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-12",
       "Artículo 12. Evaluación de los planes de recuperación."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-29",
+      "Artículo 29. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-11",
+      "Artículo 11. Prestaciones de salud pública."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 51/2003, de 2 de dic"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-39",
+      "Artículo 39. Normas generales."
     ]
   ],
   "eventuales": [
@@ -7373,6 +7571,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-53",
       "Artículo 53. Riesgo de liquidez."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-6",
+      "Artículo 6. Objeto."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-33",
+      "Artículo 33. Prórroga de la flexibilización temporal de"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-38",
+      "Artículo 38. Prórroga de la tarifa último recurso de ga"
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 30/1979, de 27 de oc"
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-7",
+      "Artículo 7. Controles oficiales y otras actividades ofi"
     ]
   ],
   "eventualidades": [
@@ -7539,6 +7767,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-137",
       "Artículo 137. Revisión de los mecanismos de vigilancia "
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title3",
+      "articulo-ochenta-y-tres",
+      "Artículo ochenta y tres."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-14-bis",
+      "Artículo 14 bis. Comunicación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-18-2",
+      "Artículo 18. Comunicación a las autoridades competentes"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-32-2",
+      "Artículo 32. Participación de vehículos históricos. Com"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-33-2",
+      "Artículo 33. Eventos que precisan autorización."
     ]
   ],
   "evaluado": [
@@ -7727,6 +7991,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Configuración general de las pruebas."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title5",
+      "art-31",
+      "Artículo 31. Cooperación para la inclusión social de la"
     ]
   ],
   "evaluativo": [
@@ -8983,6 +9253,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-32",
       "Artículo 32. Bloqueo de los datos."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-11",
+      "Artículo 11. Prevención de deficiencias y de intensific"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-12",
+      "Artículo 12. Equipos multiprofesionales de atención a l"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-11",
+      "Artículo 11. Prestaciones de salud pública."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title5",
+      "art-44",
+      "Artículo 44. Principios."
+    ],
+    [
+      "BOE-A-1996-28539",
+      "title3",
+      "art-17",
+      "Artículo 17. Indemnización por sacrificio."
     ]
   ],
   "evaluaran": [
@@ -9261,6 +9561,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-31",
       "Artículo 31. Información sobre solvencia de las empresa"
+    ],
+    [
+      "BOE-A-2004-16934",
+      "title5",
+      "art-10",
+      "Artículo 10. Evaluación de las fuentes y tendencias de "
     ]
   ],
   "evaluaciones": [
@@ -10375,6 +10681,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-88",
       "Artículo 88. Derecho a la desconexión digital en el ámb"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-24",
+      "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-7",
+      "Artículo 7. Emisión de perturbaciones y contaminantes."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-109",
+      "Artículo 109. Advertencias ópticas."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "evaluada": [
@@ -10597,6 +10927,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-84-bis",
       "Artículo 84 bis. Gastos derivados de la gestión de fond"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-21",
+      "Artículo 21. Investigación de la alcoholemia. Personas "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-23",
+      "Artículo 23. Práctica de las pruebas."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-24",
+      "Artículo 24. Diligencias del agente de la autoridad."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-28",
+      "Artículo 28. Pruebas para la detección de sustancias es"
     ]
   ],
   "evaluen": [
@@ -11171,6 +11525,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-21",
       "Artículo 21. Daños materiales."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-14",
+      "Artículo 14. Aplicaciones de juego gratuito."
     ]
   ],
   "evacuados": [
@@ -11275,6 +11635,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-27",
       "Artículo 27. Revocación de la acreditación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-22",
+      "Artículo 22. Pruebas de detección alcohólica mediante e"
     ]
   ],
   "evacuara": [
@@ -11423,6 +11789,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-29",
       "Artículo 29. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-80",
+      "Artículo 80. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-35",
+      "Artículo 35. Bajas definitivas."
     ]
   ],
   "evaporada": [
@@ -11885,6 +12263,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-50",
       "Artículo 50. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de los establecimientos de fabri"
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-12",
+      "Artículo 12. Controles higiénico-sanitarios obligatorio"
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title5",
+      "art-31",
+      "Artículo 31. Recogida y transformación complementaria."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-12",
+      "Artículo 12. Otras condiciones."
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "evitarse": [
@@ -12149,6 +12557,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-329",
       "Artículo 329. Criterios determinantes de las sanciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-14",
+      "Artículo 14. Disposición de la carga."
     ]
   ],
   "evangelicas": [
@@ -12163,6 +12577,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-29",
       "Artículo 29. Clérigos de la Iglesia Católica y demás Mi"
+    ],
+    [
+      "BOE-A-2026-19846",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito subjetivo de aplicación."
     ]
   ],
   "evaluador": [
@@ -12613,6 +13033,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-53-bis",
       "Artículo 53 bis. Actuaciones de investigación a través "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-56",
+      "Artículo 56. Objetividad en la evaluación de la segurid"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-57",
+      "Artículo 57. Farmacovigilancia veterinaria."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-21",
+      "Artículo 21. Actualización de la cartera de servicios d"
     ]
   ],
   "evolucionar": [
@@ -12829,6 +13267,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-48",
       "Artículo 48. Drenaje en las nuevas áreas a urbanizar y "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-42",
+      "Artículo 42. Habilitación al Consejo de Ministros para "
     ]
   ],
   "evaluativas": [
@@ -13191,6 +13635,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-30",
       "Artículo 30. Funciones del tribunal evaluador de la pru"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-95",
+      "Artículo 95. Del Comité Asesor para la Financiación de "
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title7",
+      "art-62",
+      "Artículo 62. Evaluación externa."
     ]
   ],
   "evaluarlos": [
@@ -13265,6 +13721,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-142",
+      "Artículo 142. Señalización circunstancial, elementos de"
     ]
   ],
   "evaluando": [
@@ -14021,6 +14483,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-122",
       "Artículo 122. Incentivos en relación con el análisis."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evisceracion": [
@@ -14237,6 +14705,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title22",
       "art-44-2",
       "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title7",
+      "art-41",
+      "Artículo 41. Sistema de garantías de origen para gases "
     ]
   ],
   "evaporaciones": [
@@ -14363,6 +14837,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-94",
       "Artículo 94. Derecho al olvido en servicios de redes so"
+    ]
+  ],
+  "evidenciarse": [
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-21",
+      "Artículo 21. Actualización de la cartera de servicios d"
+    ]
+  ],
+  "evisceren": [
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-14",
+      "Artículo 14. Certificación sanitaria."
+    ]
+  ],
+  "evisceran": [
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-18",
+      "Artículo 18. Transformación complementaria previa al co"
     ]
   ]
 };

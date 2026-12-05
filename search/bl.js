@@ -259,6 +259,42 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-48",
       "Art. 48."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-15",
+      "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-15",
+      "Artículo 15. Dimensiones de la carga."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-123",
+      "Artículo 123. Visibilidad del peatón."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-127",
+      "Artículo 127. Normas especiales."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-144",
+      "Artículo 144. Señales de advertencia de peligro. Objeto"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-145",
+      "Artículo 145. Señales de reglamentación. Objeto, clases"
     ]
   ],
   "blanqueo": [
@@ -1343,6 +1379,42 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title7",
       "art-24",
       "Artículo 24. Tipos de oferta."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-7",
+      "Artículo 7. Principio de identificación de las comunica"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-20",
+      "Artículo 20. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-21",
+      "Artículo 21. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-22",
+      "Artículo 22. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title7",
+      "art-27",
+      "Artículo 27. Registros."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-46",
+      "Artículo 46. Condiciones para circular con estos permis"
     ]
   ],
   "bloqueada": [
@@ -1461,6 +1533,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-15",
+      "Artículo 15. Dimensiones de la carga."
     ]
   ],
   "bloqueo": [
@@ -1619,6 +1703,30 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title9",
       "art-72",
       "Artículo 72. Infracciones consideradas muy graves."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-109",
+      "Artículo 109. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-25",
+      "Artículo 25. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-26",
+      "Artículo 26. Reglas específicas sobre comunicaciones co"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-42",
+      "Artículo 42. Bloqueo de pasos a nivel."
     ]
   ],
   "bloque": [
@@ -2211,6 +2319,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-32",
       "Artículo 32. Bloqueo de los datos."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-11",
+      "Artículo 11. Generalidades. Condiciones técnicas."
     ]
   ],
   "blending": [
@@ -2307,6 +2421,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-11",
       "Artículo 11. Requisitos para el suministro de alimentos"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-7",
+      "Artículo 7. Medios de identificación de los porcinos."
     ]
   ],
   "blandas": [
@@ -2355,6 +2475,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-48",
       "Artículo 48. Congelación o bloqueo de fondos o recursos"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-23",
+      "Artículo 23. Comunicaciones comerciales en servicios de"
     ]
   ],
   "blanes": [
@@ -2451,6 +2577,14 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-104",
       "Artículo 104. Participaciones de control en organismos "
+    ]
+  ],
+  "bloqueando": [
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-23",
+      "Artículo 23. Comunicaciones comerciales en servicios de"
     ]
   ]
 };

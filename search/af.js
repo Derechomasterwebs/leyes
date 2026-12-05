@@ -2039,6 +2039,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones relativas a los buques."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
     ]
   ],
   "afectos": [
@@ -4439,6 +4445,42 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title10",
       "art-68",
       "Artículo 68. Expedientes de distribución de beneficios "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-44",
+      "Artículo 44. Previsiones relativas a la actualización d"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-7",
+      "Artículo 7. Emisión de perturbaciones y contaminantes."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-139",
+      "Artículo 139. Responsabilidad."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-33-2",
+      "Artículo 33. Eventos que precisan autorización."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-34-2",
+      "Artículo 34. Normativa aplicable. Reglas generales."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-12",
+      "Artículo 12. Obras y actividades prohibidas."
     ]
   ],
   "afectado": [
@@ -8691,6 +8733,72 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-41",
       "Artículo 41. Contribución al Mecanismo de Protección Ci"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-125",
+      "Artículo 125. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-80",
+      "Artículo 80. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-29",
+      "Artículo 29. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13241",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 51/2003, de 2 de dic"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-31",
+      "Artículo 31. Modificación de la resolución, incumplimie"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-32",
+      "Artículo 32. Tramitación."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-33",
+      "Artículo 33. Tramitación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-120",
+      "Artículo 120. Normas generales."
     ]
   ],
   "afiliacion": [
@@ -9239,6 +9347,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-9",
       "Artículo 9. Categorías especiales de datos."
+    ],
+    [
+      "BOE-A-2022-10677",
+      "title1",
+      "articulo-primero-modificacion-del-reglamento-general-sobre-i",
+      "Artículo primero. Modificación del Reglamento General s"
+    ],
+    [
+      "BOE-A-2022-12482",
+      "title1",
+      "articulo-cuarto-modificacion-del-reglamento-general-sobre-in",
+      "Artículo cuarto. Modificación del Reglamento general so"
+    ],
+    [
+      "BOE-A-2022-12482",
+      "title1",
+      "articulo-sexto-modificacion-del-real-decreto-504-2022-de-27-",
+      "Artículo sexto. Modificación del Real Decreto 504/2022,"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-35",
+      "Artículo 35. Garantías del derecho al trabajo."
     ]
   ],
   "afectan": [
@@ -9937,6 +10069,60 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-25",
       "Artículo 25. Planes de resolución."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-3",
+      "Artículo 3. De los beneficios fiscales."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title5",
+      "art-60",
+      "Artículo 60. Garantías de respeto a los postulados étic"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title5",
+      "art-33",
+      "Artículo 33. Comisión de seguimiento del ingreso mínimo"
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-4",
+      "Artículo 4. Actividades que afectan a la seguridad de l"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-77",
+      "Artículo 77. Infracciones muy graves."
     ]
   ],
   "afines": [
@@ -10553,6 +10739,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-76",
       "Artículo 76. Contenido de la revisión y evaluación supe"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title2",
+      "art-6",
+      "Artículo 6. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title2",
+      "art-8",
+      "Artículo 8. Consideración del domicilio en supuestos es"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-21",
+      "Artículo 21. Acreditación de los requisitos."
     ]
   ],
   "afectara": [
@@ -12291,6 +12495,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-76",
       "Artículo 76. Sanciones y medidas correctivas."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-69",
+      "Artículo 69. Afectación de los recursos."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-5",
+      "Artículo 5. Señalización de obstáculos y peligros."
     ]
   ],
   "afectase": [
@@ -12437,6 +12659,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-44",
       "Artículo 44. Ocupación e inscripción en el Registro de "
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-30",
+      "Artículo 30. Duplicados y renovaciones del permiso o li"
     ]
   ],
   "afiliado": [
@@ -12823,6 +13051,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title5",
+      "art-33",
+      "Artículo 33. Sistema de balance de masa y transformació"
     ]
   ],
   "afectarse": [
@@ -13049,6 +13283,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-quinto-condiciones-de-acceso-a-las-prestaciones",
       "Artículo quinto. Condiciones de acceso a las prestacion"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "afectarles": [
@@ -13321,6 +13561,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-27",
       "Artículo 27. Transmisión de fincas y deberes urbanístic"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-1995-1741",
+      "title4",
+      "art-20",
+      "Artículo 20. Medios de almacenamiento para el desarroll"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "afectaran": [
@@ -13557,6 +13815,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-86",
       "Artículo 86. Funcionamiento de los colegios de supervis"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-11",
+      "Artículo 11. Solución pública de facturación electrónic"
     ]
   ],
   "afectiva": [
@@ -13571,6 +13835,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "articulo-ciento-cincuenta-y-nueve",
       "Artículo ciento cincuenta y nueve"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis. Respeto al derecho a la familia, al hog"
     ]
   ],
   "afloren": [
@@ -13767,6 +14037,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-111",
       "Artículo 111. Principio de distinción."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-127",
+      "Artículo 127. Normas especiales."
     ]
   ],
   "afectividad": [
@@ -14057,6 +14333,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-52",
       "Artículo 52. Condecoraciones."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-44",
+      "Artículo 44. Determinación inicial y revalorización de "
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis. Respeto al derecho a la familia, al hog"
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title2",
+      "art-6",
+      "Artículo 6. Unidad de convivencia."
     ]
   ],
   "afluencia": [
@@ -14207,6 +14501,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-ochenta-y-ocho",
+      "Artículo ochenta y ocho."
     ]
   ],
   "afrontar": [
@@ -14437,6 +14737,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-94",
       "Artículo 94. Requerimiento sobre recursos propios adici"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-49",
+      "Artículo 49. Objeto."
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title9",
+      "art-65",
+      "Artículo 65. Actuaciones coordinadas en salud pública y"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diez",
+      "Artículo diez."
     ]
   ],
   "afirmativos": [
@@ -15363,6 +15681,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-92",
+      "Artículo 92. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-101",
+      "Artículo 101. Obligaciones de los pacientes."
     ]
   ],
   "afectarla": [
@@ -15743,6 +16073,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-6",
       "Artículo 6. De las Comisiones Delegadas del Gobierno."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title12",
+      "art-117",
+      "Artículo 117. Solicitud previa al ejercicio de la acció"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-12",
+      "Artículo 12. Obras y actividades prohibidas."
     ]
   ],
   "afianzar": [
@@ -15929,6 +16277,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General para la Igualdad real y e"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7-bis",
+      "Artículo 7 bis. Respeto al derecho a la familia, al hog"
     ]
   ],
   "afectivas": [
@@ -16187,6 +16541,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2021-21007",
+      "title3",
+      "art-21",
+      "Artículo 21. Acreditación de los requisitos."
     ]
   ],
   "afectaria": [
@@ -16255,6 +16615,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-16",
       "Artículo 16. Publicidad."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de las etiquetas y de los docume"
     ]
   ],
   "afirmativa": [
@@ -16447,6 +16813,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "articulo-cincuenta-y-cuatro",
       "Artículo cincuenta y cuatro"
+    ],
+    [
+      "BOE-A-2011-11344",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones mínimas que deben reunir las ex"
     ]
   ],
   "afrodescendientes": [
@@ -16713,6 +17085,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-74",
       "Artículo 74. Infracciones consideradas leves."
+    ]
+  ],
+  "afectarlas": [
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-92",
+      "Artículo 92. Procedimiento para la financiación pública"
     ]
   ]
 };

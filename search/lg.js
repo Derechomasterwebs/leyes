@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General para la Igualdad real y e"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-7",
+      "Artículo 7. Derecho a la igualdad."
     ]
   ],
   "lgtbifobia": [

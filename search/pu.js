@@ -7793,6 +7793,48 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-55",
       "Artículo 55. Potestades de regulación. Circulares de la"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-44",
+      "Artículo 44. Previsiones relativas a la actualización d"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-23",
+      "Artículo 23. Modificaciones de la autorización por razo"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-64",
+      "Artículo 64. Garantías para la correcta fabricación de "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title6",
+      "art-71",
+      "Artículo 71. Intermediación en la distribución de medic"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-114",
+      "Artículo 114. Sanciones."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-30",
+      "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitaciones a la circulación."
     ]
   ],
   "pueda": [
@@ -16489,6 +16531,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-134",
       "Artículo 134. Información a obtener por los distribuido"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title3",
+      "art-19",
+      "Artículo 19. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title5",
+      "art-62",
+      "Artículo 62. Garantías de transparencia."
     ]
   ],
   "puesta": [
@@ -18757,6 +18811,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-25",
       "Art. 25."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title2",
+      "articulo-cuarenta-y-cinco",
+      "Artículo cuarenta y cinco."
+    ],
+    [
+      "BOE-A-2021-15095",
+      "title3",
+      "art-17",
+      "Artículo 17. Toma de muestras."
+    ],
+    [
+      "BOE-A-2022-21135",
+      "title5",
+      "art-18",
+      "Artículo 18. Actuación tras realizar la prueba de detec"
     ]
   ],
   "puesto": [
@@ -19763,6 +19835,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
     ]
   ],
   "puro": [
@@ -20043,6 +20121,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-8",
       "Artículo 8. Habitualidad y profesionalidad."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-6",
+      "Artículo 6. Sujeción a autorización previa."
     ]
   ],
   "publicara": [
@@ -25155,6 +25251,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-142",
       "Artículo 142. Política de implicación de las empresas d"
+    ],
+    [
+      "BOE-A-2026-7295",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligaciones de los sujetos intervinientes "
     ]
   ],
   "publicitaria": [
@@ -25349,6 +25451,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-23",
       "Artículo 23. Sistemas de exclusión publicitaria."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title12",
+      "art-117",
+      "Artículo 117. Solicitud previa al ejercicio de la acció"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-16",
+      "Artículo 16. Sistemas de exclusión publicitaria."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-27",
+      "Artículo 27. Reglas específicas sobre comunicaciones co"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-28",
+      "Artículo 28. Acuerdos de corregulación."
     ]
   ],
   "pura": [
@@ -25435,6 +25561,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-29",
       "Artículo 29. Prohibiciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "puntual": [
@@ -25659,6 +25803,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-77",
       "Artículo 77. Requisitos de organización."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "puestas": [
@@ -26069,6 +26219,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-22",
       "Artículo 22. Tratamientos con fines de videovigilancia."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title7",
+      "art-30",
+      "Artículo 30. Medidas de control."
     ]
   ],
   "puntualidad": [
@@ -26819,6 +26975,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-24",
       "Artículo 24. Departamentos tecnológicos del INTA."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-78",
+      "Artículo 78. Objetividad y calidad de la información y "
     ]
   ],
   "pusieran": [
@@ -27431,6 +27593,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-93",
       "Artículo 93. Derecho al olvido en búsquedas de Internet"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-44",
+      "Artículo 44. Previsiones relativas a la actualización d"
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title5",
+      "articulo-ochenta-y-ocho",
+      "Artículo ochenta y ocho."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-92",
+      "Artículo 92. Procedimiento para la financiación pública"
     ]
   ],
   "publique": [
@@ -27763,6 +27943,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-67",
       "Artículo 67. Aplicación del proceso de autoevaluación d"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-6",
+      "Artículo 6. Tipos de gravamen del Impuesto sobre Hidroc"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipos impositivos de gravamen del Impuesto "
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-10",
+      "Artículo 10. Tipo impositivo aplicable del Impuesto sob"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-11",
+      "Artículo 11. Tipo impositivo aplicable del Impuesto sob"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-12",
+      "Artículo 12. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipo impositivo del Impuesto Especial sobr"
     ]
   ],
   "punibles": [
@@ -28485,6 +28701,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title6",
+      "art-33",
+      "Artículo 33. De las embarcaciones de las escuelas."
     ]
   ],
   "pubica": [
@@ -28765,6 +28987,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-28",
       "Artículo 28. Obligaciones generales del responsable y e"
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-7",
+      "Artículo 7. Confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title7",
+      "art-41",
+      "Artículo 41. Sistema de garantías de origen para gases "
     ]
   ],
   "publicarlas": [
@@ -28923,6 +29157,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-7",
       "Artículo 7. Publicidad, patrocinio y promoción de las a"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "puja": [
@@ -29397,6 +29637,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-62",
       "Artículo 62. Identificación de entidades de importancia"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-24",
+      "Artículo 24. Procedimiento de concesión y criterios obj"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title6",
+      "art-26",
+      "Artículo 26. Instrucción, resolución, justificación, co"
     ]
   ],
   "pudieron": [
@@ -29483,6 +29741,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-62",
       "Artículo 62. Asistencia sanitaria prestada por servicio"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-9",
+      "Artículo 9. Personal y centros autorizados."
     ]
   ],
   "publicandolos": [
@@ -29553,6 +29823,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-26",
       "Artículo 26. Rectificación de inscripciones."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "puentes": [
@@ -29693,6 +29969,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title24",
       "art-20-4",
       "Artículo 20. Perímetros de protección."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title4",
+      "art-25",
+      "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-61",
+      "Artículo 61. Paso de puentes u obras de paso señalizado"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-95",
+      "Artículo 95. Obligaciones de los usuarios y titulares d"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-41",
+      "Artículo 41. Normas generales."
     ]
   ],
   "publicitarios": [
@@ -29875,6 +30181,72 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-18",
       "Artículo 18. Patrimonio: Régimen jurídico y normas gene"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-81",
+      "Artículo 81. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-80",
+      "Artículo 80. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-6",
+      "Artículo 6. Sujeción a autorización previa."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-7",
+      "Artículo 7. Principio de identificación de las comunica"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-13",
+      "Artículo 13. Actividades de promoción."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-20",
+      "Artículo 20. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-21",
+      "Artículo 21. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-22",
+      "Artículo 22. Reglas de difusión de comunicaciones comer"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-27",
+      "Artículo 27. Reglas específicas sobre comunicaciones co"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-28",
+      "Artículo 28. Acuerdos de corregulación."
     ]
   ],
   "publicitario": [
@@ -30021,6 +30393,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-80",
+      "Artículo 80. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-27",
+      "Artículo 27. Reglas específicas sobre comunicaciones co"
     ]
   ],
   "puros": [
@@ -30339,6 +30723,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-81",
       "Art. 81."
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales de almacenamiento de "
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de los establecimientos de fabri"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-12",
+      "Artículo 12. Otras condiciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-97",
+      "Artículo 97. Detención de un vehículo en paso a nivel, "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title5",
+      "art-114",
+      "Artículo 114. Puertas."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-45",
+      "Artículo 45. Puertas."
     ]
   ],
   "puntuales": [
@@ -30491,6 +30911,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title18",
       "art-39-9",
       "Artículo 39. Condiciones generales de los vertidos."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
     ]
   ],
   "punible": [
@@ -30759,6 +31185,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-96",
       "Artículo 96. Derecho al testamento digital."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2000-23669",
+      "title3",
+      "art-6",
+      "Artículo 6. Sospecha de la enfermedad."
     ]
   ],
   "pudiere": [
@@ -31091,6 +31529,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-17",
       "Artículo 17. Responsabilidad civil de los agentes que i"
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-diecisiete",
+      "Artículo diecisiete."
     ]
   ],
   "publiquen": [
@@ -31515,6 +31959,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-63",
       "Artículo 63. De la protección de datos y las limitacion"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title3",
+      "art-17",
+      "Artículo 17. Dispositivos facultativos de alumbrado y s"
     ]
   ],
   "publicitadas": [
@@ -31649,6 +32099,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-13",
       "Art. 13."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "purificado": [
@@ -31943,6 +32399,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "articulo-setenta",
       "Artículo setenta"
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-1275",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivo de los programas de selección gené"
     ]
   ],
   "puntualmente": [
@@ -32047,6 +32521,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-11",
       "Artículo 11. Comprobación del autocontrol del operador "
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title8",
+      "art-20-2",
+      "Artículo 20. Obligaciones de los participantes."
     ]
   ],
   "puntuaciones": [
@@ -32433,6 +32913,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-53",
       "Artículo 53. Utilización del sistema de garantía de dep"
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-5",
+      "Artículo 5. Atribuciones de las titulaciones profesiona"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-95",
+      "Artículo 95. Obligaciones de los usuarios y titulares d"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-97",
+      "Artículo 97. Detención de un vehículo en paso a nivel, "
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-41",
+      "Artículo 41. Normas generales."
     ]
   ],
   "pusieren": [
@@ -32455,6 +32959,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title13",
       "art-163",
       "Artículo 163. Gestión de las ayudas."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title5",
+      "art-67",
+      "Artículo 67. Gestión de las ayudas."
     ]
   ],
   "puntal": [
@@ -32675,6 +33185,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-octavo-creacion-de-la-entidad-publica-empresarial-e",
       "Artículo octavo. Creación de la entidad pública empresa"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-7",
+      "Artículo 7. Principio de identificación de las comunica"
     ]
   ],
   "purgar": [
@@ -32997,6 +33513,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-6",
       "Art. 6.º Requisitos de los establecimientos de fabricac"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de los establecimientos de fabri"
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "pulgas": [
@@ -33021,6 +33555,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title11",
       "art-58",
       "Artículo 58. Cuantías."
+    ],
+    [
+      "BOE-A-2008-16090",
+      "title3",
+      "art-19",
+      "Artículo 19. Animales y productos sin transformación co"
     ]
   ],
   "pubicas": [
@@ -33229,6 +33769,62 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-42",
       "Art. 42."
+    ]
+  ],
+  "publicitarse": [
+    [
+      "BOE-A-2015-8343",
+      "title10",
+      "art-93",
+      "Artículo 93. Exclusión de la prestación farmacéutica de"
+    ]
+  ],
+  "punitivo": [
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Atención integral y comunitaria en mat"
+    ]
+  ],
+  "pusiesen": [
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-treinta-y-ocho",
+      "Artículo treinta y ocho."
+    ]
+  ],
+  "pulsera": [
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-6",
+      "Artículo 6. Medios de identificación de los ovinos y ca"
+    ]
+  ],
+  "pure": [
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-24",
+      "Artículo 24. Requisitos de la solicitud."
+    ]
+  ],
+  "pulverizador": [
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "pulverizadores": [
+    [
+      "BOE-A-2011-19296",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ]
 };

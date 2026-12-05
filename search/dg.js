@@ -8,5 +8,19 @@ window.BOE_SEARCH_SHARDS["dg"] = {
       "art-56",
       "Artículo 56. Agrupación de inversores."
     ]
+  ],
+  "dgt": [
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-28",
+      "Artículo 28. Matriculación de los vehículos."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-99",
+      "Artículo 99. Punto de contacto nacional."
+    ]
   ]
 };

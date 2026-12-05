@@ -90,5 +90,13 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "art-11-12",
       "Artículo 11. Asignación y reserva de recursos."
     ]
+  ],
+  "yegua": [
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-16",
+      "Artículo 16. Plazos de identificación."
+    ]
   ]
 };

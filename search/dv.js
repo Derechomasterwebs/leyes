@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["dv"] = {
       "title7",
       "art-59-bis",
       "Artículo 59 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title3",
+      "art-18",
+      "Artículo 18. Otras obligaciones del conductor."
     ]
   ],
   "dvb": [

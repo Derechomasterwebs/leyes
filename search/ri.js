@@ -245,6 +245,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-73",
       "Artículo 73. Declaración de obras de interés general."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-91",
+      "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-92",
+      "Artículo 92. Coeficientes correctores de aplicación a l"
     ]
   ],
   "rios": [
@@ -2785,6 +2797,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-124",
       "Artículo 124. Cualidades necesarias."
+    ],
+    [
+      "BOE-A-2023-16725",
+      "title2",
+      "art-10",
+      "Artículo 10. Controladores autorizados."
     ]
   ],
   "ritmo": [
@@ -2901,6 +2919,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
     ]
   ],
   "rigen": [
@@ -3551,6 +3575,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-11",
       "Artículo 11. Comprobación del autocontrol del operador "
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title2",
+      "art-12",
+      "Artículo 12. Relaciones con las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title3",
+      "art-21",
+      "Artículo 21. Relaciones con las Administraciones Públic"
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title5",
+      "art-40",
+      "Artículo 40. Vehículos en régimen de matrícula turístic"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "rige": [
@@ -4057,6 +4105,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-45",
       "Artículo 45. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-13-bis",
+      "Artículo 13 bis. Atención integral y comunitaria en mat"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-22",
+      "Artículo 22. Uso tutelado."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title4",
+      "art-12",
+      "Artículo 12. Obras y actividades prohibidas."
     ]
   ],
   "rijan": [
@@ -4835,6 +4907,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title43",
       "art-40-10",
       "Artículo 40. Vertidos en desagües o colectores de riego"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-51",
+      "Artículo 51. Exención del canon de regulación y de la t"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-60",
+      "Artículo 60. Nuevas actuaciones en relación con el cost"
     ]
   ],
   "rinde": [
@@ -5239,6 +5323,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title26",
       "art-11-12",
       "Artículo 11. Asignación y reserva de recursos."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-84",
+      "Artículo 84. Impuesto Especial sobre la Electricidad."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-22",
+      "Artículo 22. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-12",
+      "Artículo 12. Tipo impositivo del Impuesto Especial sobr"
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipo impositivo del Impuesto Especial sobr"
     ]
   ],
   "rigiendo": [
@@ -5279,6 +5387,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-24",
       "Artículo 24. Registro de actividad y detección de códig"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title9",
+      "art-78",
+      "Artículo 78. Objetividad y calidad de la información y "
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-45",
+      "Artículo 45. Creación de empresas para la inclusión lab"
     ]
   ],
   "riqueza": [
@@ -5485,6 +5605,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title15",
       "art-11-6",
       "Artículo 11. Orden de preferencia entre diferentes usos"
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-11",
+      "Artículo 11. Garantías de calidad."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-5",
+      "Artículo 5. Grupos y tipos de productos fertilizantes."
     ]
   ],
   "riadas": [
@@ -6131,6 +6269,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title43",
       "art-32-12",
       "Artículo 32. Usos recreativos del dominio público hidrá"
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title6",
+      "art-146",
+      "Artículo 146. Señales de indicación. Objeto y tipos."
     ]
   ],
   "riberenos": [
@@ -6285,6 +6429,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title43",
       "art-25-12",
       "Artículo 25. Aprovechamiento de las aguas subterráneas."
+    ],
+    [
+      "BOE-A-2010-11153",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rin": [
@@ -6391,6 +6541,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-1954-15448",
+      "title4",
+      "articulo-setenta-y-uno",
+      "Artículo setenta y uno."
     ]
   ],
   "ritmos": [
@@ -6511,6 +6667,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-15",
       "Artículo 15. Sistema de identificación y registro anima"
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title6",
+      "art-24",
+      "Artículo 24. Bases de datos informatizadas."
+    ],
+    [
+      "BOE-A-2023-22499",
+      "title6",
+      "art-25",
+      "Artículo 25. Obligaciones de los titulares respecto a l"
     ]
   ],
   "rifas": [
@@ -6549,6 +6717,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-48",
       "Artículo 48. Impuesto sobre actividades de juego."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-81",
+      "Artículo 81. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-22",
+      "Artículo 22. Reglas de difusión de comunicaciones comer"
     ]
   ],
   "rinda": [
@@ -6605,6 +6785,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-11",
       "Artículo 11. Requisitos higiénico-sanitarios."
+    ],
+    [
+      "BOE-A-2003-23514",
+      "title4",
+      "art-95",
+      "Artículo 95. Obligaciones de los usuarios y titulares d"
     ]
   ],
   "rina": [
@@ -6687,6 +6873,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-10",
       "Artículo 10. Demarcaciones de los Juzgados Togados Mili"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-99",
+      "Artículo 99. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-113",
+      "Artículo 113. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title4",
+      "art-54",
+      "Artículo 54. De la Comisión Permanente de la Sequía de "
     ]
   ],
   "rico": [
@@ -6703,6 +6913,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-13",
       "Artículo 13. Otras facultades asociadas a las competenc"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title3",
+      "art-14",
+      "Artículo 14. Sistemas internos de control de calidad."
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title5",
+      "art-26",
+      "Artículo 26. Publicidad del Registro de productos ferti"
+    ],
+    [
+      "BOE-A-2013-7540",
+      "title7",
+      "art-29",
+      "Artículo 29. Competencias."
     ]
   ],
   "rioseco": [
@@ -6771,6 +7017,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-4",
       "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ],
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rigurosidad": [
@@ -7035,6 +7287,20 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-26",
       "Artículo 26. Deber de información sobre el control ofic"
+    ]
+  ],
+  "rinotraqueitis": [
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-3",
+      "Artículo 3. Calificación sanitaria de explotaciones."
     ]
   ]
 };

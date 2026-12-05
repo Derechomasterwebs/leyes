@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["20"] = {
       "art-48-bis",
       "Artículo 48 bis. Incumplimiento del requisito combinado"
     ]
+  ],
+  "2023m": [
+    [
+      "BOE-A-2023-26452",
+      "title2",
+      "art-25",
+      "Artículo 25. Revisión cuatrienal del ámbito subjetivo d"
+    ]
   ]
 };

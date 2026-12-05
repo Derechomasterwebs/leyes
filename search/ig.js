@@ -3717,6 +3717,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-112",
       "Artículo 112. Relaciones con entidades religiosas."
+    ],
+    [
+      "BOE-A-2026-19846",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2026-19846",
+      "title1",
+      "art-2",
+      "Artículo 2. Acreditación y certificación."
+    ],
+    [
+      "BOE-A-2026-19846",
+      "title1",
+      "art-8",
+      "Artículo 8. Ingreso de la fracción de cuota por las per"
     ]
   ],
   "iguale": [
@@ -3761,6 +3779,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title22",
       "art-36-3",
       "Artículo 36. Medidas relativas a los usos del agua, del"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-44",
+      "Artículo 44. Previsiones relativas a la actualización d"
     ]
   ],
   "igualitario": [
@@ -3951,6 +3975,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido de los asientos registrales relat"
+    ],
+    [
+      "BOE-A-2026-19846",
+      "title1",
+      "art-2",
+      "Artículo 2. Acreditación y certificación."
     ]
   ],
   "ignorancia": [
@@ -4357,6 +4387,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-decimocuarto-enajenacion-de-los-terrenos-de-las-cen",
       "Artículo decimocuarto. Enajenación de los terrenos de l"
+    ],
+    [
+      "BOE-A-2014-3189",
+      "title3",
+      "art-9",
+      "Artículo 9. Bajadas voluntarias de precios sin cambio d"
     ]
   ],
   "igualen": [

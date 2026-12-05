@@ -3181,6 +3181,42 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title10",
       "art-93",
       "Artículo 93. Derecho al olvido en búsquedas de Internet"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-17",
+      "Artículo 17. Apoyo para la actividad profesional."
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-37",
+      "Artículo 37. Tipos de empleo de las personas con discap"
+    ],
+    [
+      "BOE-A-2013-12632",
+      "title3",
+      "art-38",
+      "Artículo 38. Orientación, colocación y registro de trab"
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-26",
+      "Artículo 26. Reglas específicas sobre comunicaciones co"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-100",
+      "Artículo 100. Intercambio de datos."
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-100-bis",
+      "Artículo 100 bis. Cesión de datos a las entidades respo"
     ]
   ],
   "buscan": [
@@ -4085,6 +4121,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-10",
       "Artículo 10. Mejora de la percepción de los consumidore"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del Real Decreto-ley 19/2022, "
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-12",
+      "Artículo 12. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title4",
+      "art-53",
+      "Artículo 53. Farmacovigilancia y obligación de declarar"
     ]
   ],
   "buena": [
@@ -5157,6 +5211,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-12",
       "Artículo 12. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-veintiuno-impago-de-los-gastos-comunes-medidas-prev",
+      "Artículo veintiuno. Impago de los gastos comunes, medid"
+    ],
+    [
+      "BOE-A-2011-19296",
+      "title2",
+      "art-8",
+      "Artículo 8. Personal de la ITEAF."
     ]
   ],
   "bulto": [
@@ -6561,6 +6633,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title10",
       "art-93",
       "Artículo 93. Derecho al olvido en búsquedas de Internet"
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-99",
+      "Artículo 99. Punto de contacto nacional."
     ]
   ],
   "bursatiles": [
@@ -6699,6 +6777,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-48",
       "Artículo 48. Ejercicio de las actividades profesionales"
+    ],
+    [
+      "BOE-A-2003-10715",
+      "title2",
+      "art-12",
+      "Artículo 12. Prestación de atención primaria."
     ]
   ],
   "buscando": [
@@ -7175,6 +7259,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bucodentales": [
@@ -7247,6 +7337,44 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-2",
       "Artículo 2."
+    ]
+  ],
+  "bus": [
+    [
+      "BOE-A-2018-9268",
+      "title7",
+      "art-119",
+      "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2015-11722",
+      "title7",
+      "art-76",
+      "Artículo 76. Infracciones graves."
+    ]
+  ],
+  "burla": [
+    [
+      "BOE-A-2013-12632",
+      "title5",
+      "art-81",
+      "Artículo 81. Infracciones."
+    ]
+  ],
+  "buscarse": [
+    [
+      "BOE-A-2003-10715",
+      "title4",
+      "art-43",
+      "Artículo 43. Movilidad de los profesionales."
+    ]
+  ],
+  "buhardilla": [
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ]
 };

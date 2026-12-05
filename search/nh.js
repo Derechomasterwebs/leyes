@@ -52,5 +52,13 @@ window.BOE_SEARCH_SHARDS["nh"] = {
       "art-22",
       "Artículo 22. Estimación del precio de mercado y ajuste "
     ]
+  ],
+  "nh4no3": [
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Abonos a base de nitrato amónico con al"
+    ]
   ]
 };

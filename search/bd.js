@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title18",
       "art-191",
       "Artículo 191. Aprobación de una línea de avales para la"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-86",
+      "Artículo 86. Aprobación de una línea de avales para la "
     ]
   ],
   "bda": [

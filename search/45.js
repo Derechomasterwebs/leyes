@@ -27,6 +27,12 @@ window.BOE_SEARCH_SHARDS["45"] = {
       "title7",
       "art-42",
       "Artículo 42. Obras de emergencia para la reparación de "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "456d": [
@@ -35,6 +41,12 @@ window.BOE_SEARCH_SHARDS["45"] = {
       "title7",
       "art-42",
       "Artículo 42. Obras de emergencia para la reparación de "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "456c": [
@@ -43,6 +55,12 @@ window.BOE_SEARCH_SHARDS["45"] = {
       "title7",
       "art-43",
       "Artículo 43. Ayudas directas para la recuperación de ca"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "453c": [

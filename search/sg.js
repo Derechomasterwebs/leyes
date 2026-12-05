@@ -604,5 +604,19 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "art-102",
       "Artículo 102. Medidas de intervención y sustitución."
     ]
+  ],
+  "sgico": [
+    [
+      "BOE-A-2021-15095",
+      "title2",
+      "art-3",
+      "Artículo 3. Plagas cuarentenarias y plagas prioritarias"
+    ],
+    [
+      "BOE-A-2021-7689",
+      "title4",
+      "art-16",
+      "Artículo 16. Programa plurianual de controles oficiales"
+    ]
   ]
 };

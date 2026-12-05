@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["dd"] = {
       "art-131",
       "Artículo 131. Ámbito de aplicación."
     ]
+  ],
+  "ddd": [
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-4",
+      "Artículo 4. Fijación de los precios de referencia."
+    ]
   ]
 };

@@ -126,5 +126,13 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "art-3",
       "Artículo 3. Coherencia de políticas para el desarrollo "
     ]
+  ],
+  "cpo": [
+    [
+      "BOE-A-2026-16011",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
   ]
 };

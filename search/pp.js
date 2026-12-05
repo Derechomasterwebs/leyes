@@ -36,5 +36,13 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "art-93",
       "Art. 93. Propiedades."
     ]
+  ],
+  "pp1": [
+    [
+      "BOE-A-2021-7689",
+      "title5",
+      "art-19",
+      "Artículo 19. Duración y obligaciones de la autorización"
+    ]
   ]
 };

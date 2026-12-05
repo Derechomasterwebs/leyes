@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["ud"] = {
       "art-16-10",
       "Artículo 16. Dotaciones y demanda de regadío."
     ]
+  ],
+  "udi": [
+    [
+      "BOE-A-2015-8343",
+      "title13",
+      "art-123",
+      "Artículo 123. Cuantía y particularidades que afectan al"
+    ]
   ]
 };

@@ -28,5 +28,21 @@ window.BOE_SEARCH_SHARDS["cf"] = {
       "art-24",
       "Artículo 24. Anualidad de la retribución fija."
     ]
+  ],
+  "cfp": [
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Abonos a base de nitrato amónico con al"
+    ]
+  ],
+  "cfp1": [
+    [
+      "BOE-A-2013-7540",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Abonos a base de nitrato amónico con al"
+    ]
   ]
 };

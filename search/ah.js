@@ -1292,5 +1292,13 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "art-22-bis",
       "Artículo 22 bis. Presencia de los recursos preventivos."
     ]
+  ],
+  "ahijado": [
+    [
+      "BOE-A-2023-22499",
+      "title2",
+      "art-5",
+      "Artículo 5. Medios de identificación de los bovinos."
+    ]
   ]
 };

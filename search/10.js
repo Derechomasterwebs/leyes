@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["10"] = {
       "art-21",
       "Artículo 21. Línea de ayudas directas a empresas y prof"
     ]
+  ],
+  "10mee": [
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-85",
+      "Artículo 85. Tipo Impositivo."
+    ]
   ]
 };

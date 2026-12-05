@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2022-12482 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2022-12482"] = {
+  "idBoe": "BOE-A-2022-12482",
+  "titulo": "Real Decreto-ley 13/2022, de 26 de julio, por el que se establece un nuevo sistema de cotización para los trabajadores por cuenta propia o autónomos y se mejora la protección por cese de actividad.",
+  "rango": "Real Decreto-ley",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20220726",
+  "fechaPublicacion": "20220727",
+  "fechaVigencia": "20230101",
+  "fechaActualizacionBoe": "20261007T095006Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rdl/2022/07/26/13",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
+      "titulo": "Artículo primero. Modificación del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-12482/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-segundo-modificacion-de-la-ley-47-2015-de-21-de-oct",
+      "titulo": "Artículo segundo. Modificación de la Ley 47/2015, de 21 de octubre, reguladora de la protección social de las personas trabajadoras del sector marítimo-pesquero.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-12482/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-tercero-modificacion-de-la-ley-20-2007-de-11-de-jul",
+      "titulo": "Artículo tercero. Modificación de la Ley 20/2007, de 11 de julio, del Estatuto del trabajo autónomo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-12482/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-cuarto-modificacion-del-reglamento-general-sobre-in",
+      "titulo": "Artículo cuarto. Modificación del Reglamento general sobre inscripción de empresas y afiliación, altas, bajas y variaciones de datos de trabajadores en la Seguridad Social, aprobado por el Real Decreto 84/1996, de 26 de enero.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-12482/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-quinto-modificacion-del-reglamento-general-sobre-co",
+      "titulo": "Artículo quinto. Modificación del Reglamento General sobre Cotización y Liquidación de otros Derechos de la Seguridad Social, aprobado por el Real Decreto 2064/1995, de 22 de diciembre.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-12482/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "articulo-sexto-modificacion-del-real-decreto-504-2022-de-27-",
+      "titulo": "Artículo sexto. Modificación del Real Decreto 504/2022, de 27 de junio, por el que se modifican el Reglamento General sobre inscripción de empresas y afiliación, altas, bajas y variaciones de datos de trabajadores en la Seguridad Social, aprobado por el Real Decreto 84/1996, de 26 de enero, y el Reglamento General sobre Cotización y Liquidación de otros Derechos de la Seguridad Social, aprobado por el Real Decreto 2064/1995, de 22 de diciembre, para actualizar su regulación respecto a los trabajadores por cuenta propia o autónomos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-12482/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

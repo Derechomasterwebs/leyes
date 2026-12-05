@@ -2457,6 +2457,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-52",
       "Art. 52."
+    ],
+    [
+      "BOE-A-2015-8343",
+      "title11",
+      "art-113",
+      "Artículo 113. Infracciones en materia de productos cosm"
     ]
   ],
   "omitirse": [
@@ -2559,6 +2565,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-5",
       "Artículo 5. Actualización de los parámetros retributivo"
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-44",
+      "Artículo 44. Previsiones relativas a la actualización d"
     ]
   ],
   "oms": [
@@ -2589,6 +2601,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-61",
       "Artículo 61. Información sobre los datos declarados."
+    ],
+    [
+      "BOE-A-2020-13495",
+      "title2",
+      "art-8",
+      "Artículo 8. Principio de veracidad."
     ]
   ],
   "omc": [
@@ -2627,6 +2645,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-303",
       "Artículo 303 (1)."
+    ],
+    [
+      "BOE-A-1980-22501",
+      "title2",
+      "articulo-treinta-y-dos",
+      "Artículo treinta y dos."
     ]
   ],
   "omitiesen": [
@@ -2687,6 +2711,14 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-72",
       "Artículo 72. Responsabilidad de la entidad directora."
+    ]
+  ],
+  "omisiva": [
+    [
+      "BOE-A-2021-21007",
+      "title8",
+      "art-38",
+      "Artículo 38. Infracciones y sujetos responsables."
     ]
   ]
 };

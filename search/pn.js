@@ -118,5 +118,13 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "art-22",
       "Artículo 22. Definiciones a efectos del incentivo a la "
     ]
+  ],
+  "pnb": [
+    [
+      "BOE-A-2014-10344",
+      "title6",
+      "art-31",
+      "Artículo 31. Requisitos de titulación del personal de l"
+    ]
   ]
 };

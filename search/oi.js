@@ -703,6 +703,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title9",
       "art-38",
       "Artículo 38. Convalidaciones entre módulos de enseñanza"
+    ],
+    [
+      "BOE-A-2007-18476",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "oida": [
@@ -1035,6 +1041,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-19",
       "Artículo 19. Supervisión de los grupos consolidables."
+    ],
+    [
+      "BOE-A-1960-10906",
+      "title2",
+      "articulo-dieciocho",
+      "Artículo dieciocho."
     ]
   ],
   "oidos": [
@@ -1741,6 +1753,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-104",
       "Artículo 104. Participaciones de control en organismos "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title8",
+      "art-130",
+      "Artículo 130. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "oicvm": [
@@ -2095,6 +2113,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title17",
       "art-188",
       "Artículo 188. Previsiones relativas a la actualización "
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title3",
+      "art-44",
+      "Artículo 44. Previsiones relativas a la actualización d"
     ]
   ],
   "oirles": [
@@ -2127,6 +2151,14 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición de los sistemas de explotación d"
+    ]
+  ],
+  "oie": [
+    [
+      "BOE-A-2019-14553",
+      "title1",
+      "art-9",
+      "Artículo 9. Toma de muestras y análisis."
     ]
   ]
 };

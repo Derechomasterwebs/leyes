@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["mr"] = {
       "title7",
       "art-26",
       "Artículo 26. Régimen aplicable."
+    ],
+    [
+      "BOE-A-2023-26452",
+      "title6",
+      "art-86",
+      "Artículo 86. Aprobación de una línea de avales para la "
     ]
   ],
   "mrem": [

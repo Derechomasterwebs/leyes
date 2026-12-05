@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "art-36",
       "Artículo 36. Multiplicadores aplicables a contratos de "
     ]
+  ],
+  "ctd": [
+    [
+      "BOE-A-2014-3189",
+      "title2",
+      "art-4",
+      "Artículo 4. Fijación de los precios de referencia."
+    ]
   ]
 };

@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title2",
       "art-2",
       "Artículo 2. Fines de la Agencia."
+    ],
+    [
+      "BOE-A-1999-1826",
+      "title4",
+      "art-22-bis",
+      "Artículo 22 bis. Vehículos de movilidad personal."
     ]
   ],
   "xxii": [
@@ -149,6 +155,14 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title4",
       "art-16",
       "Artículo 16. Pasaporte fitosanitario."
+    ]
+  ],
+  "xxxx": [
+    [
+      "BOE-A-2021-7689",
+      "title5",
+      "art-24",
+      "Artículo 24. Designación del órgano de evaluación y cer"
     ]
   ]
 };

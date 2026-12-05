@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title3",
       "art-13",
       "Artículo 13. Registro de transacciones de biocidas."
+    ],
+    [
+      "BOE-A-2014-10344",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cmh": [
@@ -103,6 +109,14 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title7",
       "art-69",
       "Artículo 69. Efectos de las sanciones."
+    ]
+  ],
+  "cmc": [
+    [
+      "BOE-A-2013-7540",
+      "title4",
+      "art-17-ter",
+      "Artículo 17 ter. Subproductos de la industria alimentar"
     ]
   ]
 };

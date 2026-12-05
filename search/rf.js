@@ -54,5 +54,13 @@ window.BOE_SEARCH_SHARDS["rf"] = {
       "art-11",
       "Artículo 11. Competencias profesionales, personales y s"
     ]
+  ],
+  "rfnbos": [
+    [
+      "BOE-A-2026-16011",
+      "title3",
+      "art-23",
+      "Artículo 23. Sellos de liderazgo de la transición energ"
+    ]
   ]
 };

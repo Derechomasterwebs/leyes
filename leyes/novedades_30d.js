@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-05T00:32:39.258860+00:00",
+  "generado": "2026-12-05T01:02:22.579989+00:00",
   "desde": "2026-11-05",
   "hasta": "2026-12-05",
-  "total": 78,
+  "total": 81,
   "items": [
     {
       "idBoe": "BOE-A-2026-24928",
@@ -342,6 +342,18 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2005-6970/indice.js"
     },
     {
+      "idBoe": "BOE-A-2003-4786",
+      "titulo": "Real Decreto 290/2003, de 7 de marzo, por el que se establecen los métodos de muestreo para el control de residuos de plaguicidas en los productos de origen vegetal y animal.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 2,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2003-4786/indice.js"
+    },
+    {
       "idBoe": "BOE-A-2003-23186",
       "titulo": "Ley 58/2003, de 17 de diciembre, General Tributaria.",
       "rango": "Ley",
@@ -424,6 +436,30 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-1987-11621/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-19849",
+      "titulo": "Real Decreto 739/2026, de 23 de septiembre, por el que se establece el régimen jurídico para el cómputo como cotizados al Régimen General de la Seguridad Social, a efectos de la pensión de jubilación, de los periodos de actividad ejercidos como deportista profesional con anterioridad a su integración en el Régimen General de la Seguridad Social.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2026-12-25",
+      "totalArticulos": 7,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-19849/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-19846",
+      "titulo": "Real Decreto 737/2026, de 23 de septiembre, sobre reconocimiento como cotizados a la Seguridad Social de los periodos de actividad ejercidos como ministros de culto de las iglesias pertenecientes a la Federación de Entidades Religiosas Evangélicas de España con anterioridad a su integración en el Régimen General de la Seguridad Social.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2026-12-25",
+      "totalArticulos": 9,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-19846/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-24315",

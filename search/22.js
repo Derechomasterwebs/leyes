@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["22"] = {
       "art-78",
       "Artículo 78. Anticipos de caja fija y fondos de maniobr"
     ]
+  ],
+  "227ea": [
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-85",
+      "Artículo 85. Tipo Impositivo."
+    ]
   ]
 };

@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["vl"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por la prestación de servicios y real"
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
     ]
   ],
   "vli": [
@@ -33,6 +39,12 @@ window.BOE_SEARCH_SHARDS["vl"] = {
       "title4",
       "art-26",
       "Artículo 26. Cálculo del valor de la inversión reconoci"
+    ],
+    [
+      "BOE-A-2012-15649",
+      "title2",
+      "art-23",
+      "Artículo 23. Base liquidable en el almacenamiento centr"
     ]
   ],
   "vll": [
@@ -49,6 +61,12 @@ window.BOE_SEARCH_SHARDS["vl"] = {
       "title6",
       "art-86",
       "Artículo 86. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
     ]
   ],
   "vl2": [
@@ -57,6 +75,12 @@ window.BOE_SEARCH_SHARDS["vl"] = {
       "title6",
       "art-86",
       "Artículo 86. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-97",
+      "Artículo 97. Cánones ferroviarios."
     ]
   ],
   "vla": [

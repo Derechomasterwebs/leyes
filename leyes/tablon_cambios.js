@@ -1,7 +1,7 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-05T00:32:39.258860+00:00",
-  "total": 56,
+  "generado": "2026-12-05T01:02:22.579989+00:00",
+  "total": 61,
   "entradas": [
     {
       "fecha": "2026-11-28",
@@ -5434,6 +5434,126 @@ window.BOE_TABLON_CAMBIOS = {
       "indiceScript": "leyes/BOE-A-2026-20264/indice.js"
     },
     {
+      "fecha": "2026-09-25",
+      "idBoe": "BOE-A-2026-19849",
+      "titulo": "Real Decreto 739/2026, de 23 de septiembre, por el que se establece el régimen jurídico para el cómputo como cotizados al Régimen General de la Seguridad Social, a efectos de la pensión de jubilación, de los periodos de actividad ejercidos como deportista profesional con anterioridad a su integración en el Régimen General de la Seguridad Social.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "2026-12-25",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-19849 (vigencia 2026-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2026-19849 (vigencia 2026-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Acreditación de los periodos de ejercicio como deportista profesional.",
+          "nota": "Ref. BOE-A-2026-19849 (vigencia 2026-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Solicitud de reconocimiento de periodos computables como cotizados al Régimen General de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2026-19849 (vigencia 2026-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Efectos de los periodos computables como cotizados sobre la pensión de jubilación.",
+          "nota": "Ref. BOE-A-2026-19849 (vigencia 2026-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Integración de las bases de cotización.",
+          "nota": "Ref. BOE-A-2026-19849 (vigencia 2026-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ingreso del capital coste de la pensión de jubilación por el Consejo Superior de Deportes.",
+          "nota": "Ref. BOE-A-2026-19849 (vigencia 2026-12-25)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-19849/indice.js"
+    },
+    {
+      "fecha": "2026-09-25",
+      "idBoe": "BOE-A-2026-19846",
+      "titulo": "Real Decreto 737/2026, de 23 de septiembre, sobre reconocimiento como cotizados a la Seguridad Social de los periodos de actividad ejercidos como ministros de culto de las iglesias pertenecientes a la Federación de Entidades Religiosas Evangélicas de España con anterioridad a su integración en el Régimen General de la Seguridad Social.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "2026-12-25",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito subjetivo de aplicación.",
+          "nota": "Ref. BOE-A-2026-19846 (vigencia 2026-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Acreditación y certificación.",
+          "nota": "Ref. BOE-A-2026-19846 (vigencia 2026-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Solicitud de reconocimiento de periodos.",
+          "nota": "Ref. BOE-A-2026-19846 (vigencia 2026-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Efectos del reconocimiento de periodos sobre la pensión de jubilación.",
+          "nota": "Ref. BOE-A-2026-19846 (vigencia 2026-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Integración de las bases de cotización.",
+          "nota": "Ref. BOE-A-2026-19846 (vigencia 2026-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Efectos del reconocimiento de periodos sobre las prestaciones de incapacidad permanente y muerte y supervivencia.",
+          "nota": "Ref. BOE-A-2026-19846 (vigencia 2026-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ingreso del capital coste de la pensión de jubilación por las personas interesadas.",
+          "nota": "Ref. BOE-A-2026-19846 (vigencia 2026-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ingreso de la fracción de cuota por las personas interesadas.",
+          "nota": "Ref. BOE-A-2026-19846 (vigencia 2026-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Garantía de pensión.",
+          "nota": "Ref. BOE-A-2026-19846 (vigencia 2026-12-25)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-19846/indice.js"
+    },
+    {
       "fecha": "2026-09-15",
       "idBoe": "BOE-A-2026-19200",
       "titulo": "Real Decreto 723/2026, de 9 de septiembre, por el que se transpone la Directiva (UE) 2019/1152 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a unas condiciones laborales transparentes y previsibles en la Unión Europea.",
@@ -5836,6 +5956,186 @@ window.BOE_TABLON_CAMBIOS = {
       "indiceScript": "leyes/BOE-A-2026-18429/indice.js"
     },
     {
+      "fecha": "2026-08-26",
+      "idBoe": "BOE-A-2026-18203",
+      "titulo": "Real Decreto 705/2026, de 26 de agosto, por el que se aprueba la Declaración de Recursos a emplear en la situación de interés para la Seguridad Nacional en la ciudad de Ceuta, en aplicación de lo dispuesto en el artículo 29 de la Ley 36/2015, de 28 de septiembre, de Seguridad Nacional.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "articulo-unico-declaracion-de-recursos-a-emplear-en-la-situa",
+          "titulo": "Artículo único. Declaración de Recursos a emplear en la situación de interés para la seguridad nacional en la ciudad de Ceuta.",
+          "nota": "Ref. BOE-A-2026-18203 (vigencia 2026-08-26)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-18203/indice.js"
+    },
+    {
+      "fecha": "2026-07-23",
+      "idBoe": "BOE-A-2026-16011",
+      "titulo": "Real Decreto 611/2026, de 22 de julio, de impulso a la descarbonización del sector del transporte y fomento de los combustibles renovables, y por el que se modifican diversos reales decretos en la materia.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Disposiciones generales sobre los objetivos de descarbonización en el sector del transporte.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Verificación del cumplimiento de los objetivos establecidos en el Reglamento ReFuelEU Aviation en el transporte aéreo.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Objetivos de reducción de emisiones de gases de efecto invernadero en la navegación de cabotaje.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Subobjetivo de combustibles renovables en la navegación de cabotaje.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Objetivos de reducción de emisiones de gases de efecto invernadero en el transporte por ferrocarril no electrificado.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Objetivos de reducción de emisiones de gases de efecto invernadero en el transporte por carretera.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Subobjetivo de biocarburantes y biogás avanzados y combustibles renovables de origen no biológico en el transporte por carretera.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Subobjetivo de bioalcoholes avanzados.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Límites al cómputo en los objetivos de descarbonización en el sector del transporte de biocarburantes, biolíquidos y combustibles de biomasa producidos a partir de cultivos alimentarios y forrajeros.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Límites al reconocimiento de biocarburantes, biolíquidos y combustibles de biomasa producidos a partir de materias primas de la parte B del anexo I.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Senda de flexibilidad para el cumplimiento del subobjetivo de combustibles renovables de origen no biológico en el transporte por carretera.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Mecanismos de flexibilidad para el cumplimiento de los objetivos de descarbonización en el sector del transporte.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Disposiciones generales sobre sujetos obligados al cumplimiento de objetivos de descarbonización en el sector del transporte.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Sujetos obligados a acreditar el cumplimiento de las obligaciones del Reglamento ReFuelEU Aviation.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Sujetos obligados a acreditar el cumplimiento de los objetivos de reducción de emisiones de gases de efecto invernadero y los subobjetivos de combustibles renovables en la navegación de cabotaje.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Sujetos obligados a acreditar el cumplimiento de los objetivos de reducción de emisiones GEI en el transporte por ferrocarril.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sujetos obligados a acreditar el cumplimiento de los objetivos de reducción de emisiones de gases de efecto invernadero y subobjetivos de biocarburantes y biogás avanzados y combustibles renovables de origen no biológico en el transporte por carretera.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Sujetos habilitados a la obtención de certificación de combustibles renovables.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Sujetos obligados al reporte de información de la electricidad y combustibles suministrados en sus instalaciones.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Sellos de liderazgo de la transición energética en el sector del transporte.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Creación del mecanismo de créditos de electricidad renovable en el sector del transporte.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Sujetos del mecanismo de créditos de electricidad renovable en el transporte por carretera.",
+          "nota": "Ref. BOE-A-2026-16011 (vigencia 2026-07-24)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-16011/indice.js"
+    },
+    {
       "fecha": "2026-07-09",
       "idBoe": "BOE-A-2026-14879",
       "titulo": "Real Decreto 560/2026, de 8 de julio, por el que se amplía y modifica la plantilla orgánica del Ministerio Fiscal para adecuarla a las necesidades existentes.",
@@ -5858,6 +6158,168 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-14879/indice.js"
+    },
+    {
+      "fecha": "2026-06-30",
+      "idBoe": "BOE-A-2026-14112",
+      "titulo": "Real Decreto-ley 18/2026, de 29 de junio, por el que se adoptan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley 17/2013, de 29 de octubre, para la garantía del suministro e incremento de la competencia en los sistemas eléctricos insulares y extrapeninsulares.",
+          "nota": "«1. En los sistemas eléctricos insulares y extrapeninsulares las instalaciones de bombeo tendrán como finalidades principales la garantía del suministro, la seguridad del sistema y la integración de energías renovables no gestionables. En el caso de los territorios no peninsulares de la Comunidad Autónoma de Canarias, la titularidad de las instalaciones de bombeo deberá corresponder al operador del sistema. En los restantes territorios no peninsulares y en todos los demás supuestos, la titularidad de estas instalaciones se asignará conforme a lo establecido en los apartados siguientes de este artículo.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 24/2013, de 26 de diciembre, del Sector Eléctrico.",
+          "nota": "«Las infraestructuras de evacuación compartidas deberán ser operadas en los términos que se desarrollen reglamentariamente.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de la Ley 7/2021, de 20 de mayo, de cambio climático y transición energética.",
+          "nota": "«Quienes ostenten la titularidad de las instalaciones de suministro de combustibles y carburantes a vehículos cuyo volumen anual agregado de ventas de gasolina y gasóleo A en 2025 sea superior o igual a 10 millones de litros instalarán, por cada una de estas instalaciones, al menos una infraestructura consistente en un grupo de recarga eléctrica de potencia igual o superior a 400 kW, que incluya al menos un punto de recarga con una potencia disponible individual de al menos 150 kW de recarga eléctrica en corriente continua. Adicionalmente, quienes ostenten la titularidad de las instalaciones de suministro de combustibles y carburantes a vehículos cuyo volumen anual agregado de ventas de gasolina y gasóleo A en 2027 y en adelante, sea superior o igual a 10 millones de litros instalarán, por cada una de estas instalaciones, al menos una infraestructura consistente en un grupo de recarga eléctrica de potencia igual o superior a 600 kW, que incluya al menos un punto de recarga con una potencia disponible individual de al menos 150 kW de recarga eléctrica en corriente continua. En ambos casos, la infraestructura de recarga eléctrica deberá prestar servicio en el plazo de veintiún meses desde la publicación de las resoluciones a las que hace referencia el apartado 7 de este artículo.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del Real Decreto-ley 7/2026, de 20 de marzo, por el que se aprueba el Plan Integral de Respuesta a la Crisis en Oriente Medio.",
+          "nota": "«Asimismo, este artículo también será de aplicación para repotenciaciones de las redes de transporte y distribución siempre que la modificación no suponga un cambio del trazado afectado.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Tipos de gravamen del Impuesto sobre Hidrocarburos aplicables en el mes de julio de 2026.",
+          "nota": "Ref. BOE-A-2026-14112 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Tipos de gravamen del Impuesto sobre Hidrocarburos aplicables en el mes de agosto de 2026.",
+          "nota": "Ref. BOE-A-2026-14112 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Tipos impositivos de gravamen del Impuesto sobre Hidrocarburos aplicables en el mes de septiembre de 2026.",
+          "nota": "Ref. BOE-A-2026-14112 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Devolución parcial del Impuesto sobre Hidrocarburos por el gasóleo de uso profesional.",
+          "nota": "Ref. BOE-A-2026-14112 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Devolución parcial del Impuesto sobre Hidrocarburos por el gasóleo empleado en la agricultura y ganadería.",
+          "nota": "Ref. BOE-A-2026-14112 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Tipo impositivo aplicable del Impuesto sobre el Valor Añadido a determinadas entregas, importaciones y adquisiciones intracomunitarias de productos energéticos aplicable durante el mes de agosto de 2026.",
+          "nota": "Ref. BOE-A-2026-14112 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tipo impositivo aplicable del Impuesto sobre el Valor Añadido a determinadas entregas, importaciones y adquisiciones intracomunitarias de productos energéticos aplicable durante el mes de septiembre de 2026.",
+          "nota": "Ref. BOE-A-2026-14112 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Tipo impositivo del Impuesto Especial sobre la Electricidad durante el mes de agosto de 2026.",
+          "nota": "Ref. BOE-A-2026-14112 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tipo impositivo del Impuesto Especial sobre la Electricidad durante el mes de septiembre de 2026.",
+          "nota": "Ref. BOE-A-2026-14112 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Determinación de la base imponible y del importe de los pagos fraccionados del Impuesto sobre el valor de la producción de la energía eléctrica durante el ejercicio 2026.",
+          "nota": "Ref. BOE-A-2026-14112 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación de la Ley 15/2012, de 27 de diciembre, de medidas fiscales para la sostenibilidad energética.",
+          "nota": "«Artículo 8. Tipo de gravamen.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Ampliación temporal de la ayuda extraordinaria y temporal para sufragar el precio del gasóleo consumido por los productores agrarios prevista en el artículo 46 del Real Decreto-ley 7/2026, de 20 de marzo, por el que se aprueba el Plan Integral de Respuesta a la Crisis en Oriente Medio.",
+          "nota": "Ref. BOE-A-2026-14112 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Suplemento de crédito en el Ministerio de Hacienda para financiar las ayudas para sufragar el precio del gasóleo consumido por los productores agrarios.",
+          "nota": "Ref. BOE-A-2026-14112 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación del artículo 50 del Real Decreto-ley 7/2026, de 20 de marzo, por el que se aprueba el Plan Integral de Respuesta a la Crisis en Oriente Medio.",
+          "nota": "«a) Superficie de secano: 38,33 euros por hectárea.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Financiación de la ayuda extraordinaria por el incremento de los costes de los agricultores por el uso de productos fertilizantes prevista en el artículo 50 del Real Decreto-ley 7/2026, de 20 de marzo.",
+          "nota": "Ref. BOE-A-2026-14112 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Ampliación temporal de la ayuda compensatoria a empresas armadoras de buques pesqueros por el incremento de costes productivos provocados por el aumento del precio de los combustibles prevista en el artículo 51 del Real Decreto-ley 7/2026, de 20 de marzo, por el que se aprueba el Plan Integral de Respuesta a la Crisis en Oriente Medio.",
+          "nota": "Ref. BOE-A-2026-14112 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Modificación del artículo 51 del Real Decreto-ley 7/2026, de 20 de marzo, por el que se aprueba el Plan Integral de Respuesta a la Crisis en Oriente Medio.",
+          "nota": "«Artículo 51. Ayuda compensatoria a empresas armadoras de buques pesqueros por el incremento de costes de costes del combustible provocados por la escalada de su precio.»",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Ayuda extraordinaria y temporal para sufragar el precio del gasóleo consumido por los titulares de los vehículos que tienen derecho a la devolución parcial del Impuesto sobre Hidrocarburos por el gasóleo de uso profesional.",
+          "nota": "Téngase en cuenta que se prorroga para los meses de octubre, noviembre y diciembre de 2026 la ayuda extraordinaria y temporal regulada en este artículo, en la forma establecida por el art. 28 del Real Decreto-ley 25/2026, de 29 de septiembre. Ref. BOE-A-2026-20265#a2-10",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Administración competente para la tramitación y pago de las ayudas.",
+          "nota": "Ref. BOE-A-2026-14112 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Suplemento de crédito en el Ministerio de Hacienda para financiar las ayudas al gasóleo profesional.",
+          "nota": "Ref. BOE-A-2026-14112 (vigencia 2026-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Ayuda extraordinaria y temporal para sufragar el precio de los carburantes consumidos por profesionales del transporte terrestre por carretera que, respecto de determinados de sus vehículos, no puedan ser beneficiarios de la devolución parcial del Impuesto sobre Hidrocarburos por el gasóleo de uso profesional.",
+          "nota": "Ref. BOE-A-2026-14112 (vigencia 2026-07-01)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-14112/indice.js"
     }
   ]
 };

@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["mh"] = {
       "title1",
       "art-2",
       "Artículo 2. Disponibilidad de espectro radioeléctrico."
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title6",
+      "art-87",
+      "Artículo 87. Tasa por reserva del dominio público radio"
     ]
   ],
   "mhb": [

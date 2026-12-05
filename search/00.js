@@ -85,6 +85,18 @@ window.BOE_SEARCH_SHARDS["00"] = {
       "title7",
       "art-42",
       "Artículo 42. Obras de emergencia para la reparación de "
+    ],
+    [
+      "BOE-A-2018-9268",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2026-14112",
+      "title3",
+      "art-19",
+      "Artículo 19. Financiación de la ayuda extraordinaria po"
     ]
   ]
 };
