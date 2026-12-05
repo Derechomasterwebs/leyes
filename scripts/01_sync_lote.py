@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Paso 1: Sincronizador por lotes (máx. 50 normas por ejecución) de legislación
-consolidada del BOE agrupada por Título (titleN.md), excluyendo Órdenes/Circulares
-y normas derogadas o anuladas hace más de 5 años (o sin fecha de baja informada).
+consolidada del BOE agrupada por Título (titleN.md). Lee la cola priorizada
+de 00_radar_catalogo.py y persiste los descartes en leyes/descartadas_boe.js.
 """
 
 from __future__ import annotations
@@ -10,7 +10,6 @@ from __future__ import annotations
 import argparse
 import sys
 import time
-import unicodedata
 from datetime import datetime
 from pathlib import Path
 
@@ -19,24 +18,8 @@ import boe_core as core
 
 LOTE_MAXIMO = 50
 ANOS_RETENCION_DEROGADAS = 5
-
-RANGOS_EXCLUIDOS_PREFIJOS = (
-    "orden",
-    "resolucion",
-    "circular",
-    "instruccion",
-    "acuerdo",
-    "convenio",
-    "correccion",
-    "anuncio",
-)
-
-
-def _norm_str(texto: str) -> str:
-    sin_tildes = "".join(
-        c for c in unicodedata.normalize("NFKD", texto or "") if not unicodedata.combining(c)
-    )
-    return sin_tildes.strip().lower()
+DESCARTADAS_FILE = core.LEYES_DIR / "descartadas_boe.js"
+COLA_FILE = core.LEYES_DIR / "cola_descarga.js"
 
 
 def hace_mas_de_n_anos(fecha_str: str, ref_dt: datetime, anos: int = ANOS_RETENCION_DEROGADAS) -> bool:
@@ -48,49 +31,6 @@ def hace_mas_de_n_anos(fecha_str: str, ref_dt: datetime, anos: int = ANOS_RETENC
     except ValueError:
         return False
     return (ref_dt - dt_fecha).days > int(anos * 365.25)
-
-
-def es_rango_excluido(meta: dict) -> bool:
-    rango_norm = _norm_str(meta.get("rango", ""))
-    if not rango_norm:
-        return False
-    return any(rango_norm.startswith(pref) for pref in RANGOS_EXCLUIDOS_PREFIJOS)
-
-
-def normalizar_item_catalogo_boe(item: dict) -> dict | None:
-    id_boe = (
-        item.get("identificador")
-        or item.get("id")
-        or item.get("id_norma")
-        or ""
-    ).strip().upper()
-    if not id_boe.startswith("BOE-"):
-        return None
-
-    rango = item.get("rango")
-    if isinstance(rango, dict):
-        rango = rango.get("texto") or rango.get("nombre") or ""
-
-    ambito = item.get("ambito")
-    if isinstance(ambito, dict):
-        ambito = ambito.get("texto") or ambito.get("nombre") or ""
-
-    return {
-        "idBoe": id_boe,
-        "titulo": " ".join(str(item.get("titulo") or id_boe).split()),
-        "rango": str(rango or ""),
-        "ambito": str(ambito or ""),
-        "fechaDisposicion": str(item.get("fecha_disposicion") or ""),
-        "fechaPublicacion": str(item.get("fecha_publicacion") or ""),
-        "fechaActualizacionBoe": str(item.get("fecha_actualizacion") or ""),
-        "estatusDerogacion": str(item.get("estatus_derogacion") or ""),
-        "fechaDerogacion": str(item.get("fecha_derogacion") or ""),
-        "estatusAnulacion": str(item.get("estatus_anulacion") or ""),
-        "fechaAnulacion": str(item.get("fecha_anulacion") or ""),
-        "fechaVigencia": str(item.get("fecha_vigencia") or ""),
-        "vigenciaAgotada": str(item.get("vigencia_agotada") or ""),
-        "urlEli": str(item.get("url_eli") or ""),
-    }
 
 
 def completar_fechas_desde_metadatos(meta: dict) -> bool:
@@ -127,15 +67,6 @@ def es_excluida_por_derogacion_antigua(meta: dict, ref_dt: datetime) -> bool:
         if f_fin and hace_mas_de_n_anos(f_fin, ref_dt, ANOS_RETENCION_DEROGADAS):
             return True
     return False
-
-
-def prioridad_ambito(meta: dict) -> int:
-    amb = (meta.get("ambito") or "").lower()
-    if "auton" in amb:
-        return 2
-    if "estatal" in amb or "europ" in amb:
-        return 0
-    return 1
 
 
 def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, hoy_aaaammdd: str) -> dict | None:
@@ -294,83 +225,25 @@ def procesar_norma(meta_remota: dict, prev_local: dict | None, fecha_hoy: str, h
 def main() -> int:
     parser = argparse.ArgumentParser(description="Sincronizador por lotes de legislación BOE")
     parser.add_argument("--limite", type=int, default=LOTE_MAXIMO)
-    parser.add_argument("--solo-comprobar", action="store_true")
     args = parser.parse_args()
 
     ahora = core.ahora_utc()
     fecha_hoy = ahora.strftime("%Y-%m-%d")
     hoy_aaaammdd = ahora.strftime("%Y%m%d")
 
-    print("Consultando catálogo global de legislación consolidada en API BOE...")
-    lista_raw = core.obtener_catalogo_remoto_boe()
-    if not lista_raw:
-        print("[ERROR] No se recibieron datos del catálogo BOE.")
+    cola = core.leer_js_global(COLA_FILE, None)
+    if not isinstance(cola, dict) or not isinstance(cola.get("pendientes"), list):
+        print("[ERROR] No se encontró leyes/cola_descarga.js. Ejecuta 00_radar_catalogo.py primero.")
         return 1
 
+    pendientes: list[dict] = cola["pendientes"]
+    excluidas_derog = int(cola.get("excluidasDerogadas", 0))
+    excluidas_rango = int(cola.get("excluidasRango", 0))
+
     catalogo_local = core.cargar_catalogo()
-    pendientes: list[dict] = []
-    excluidas_derog = 0
-    excluidas_rango = 0
-
-    for item_raw in lista_raw:
-        meta = normalizar_item_catalogo_boe(item_raw)
-        if not meta:
-            continue
-        if es_rango_excluido(meta):
-            excluidas_rango += 1
-            continue
-        if es_excluida_por_derogacion_antigua(meta, ahora):
-            excluidas_derog += 1
-            continue
-
-        id_boe = meta["idBoe"]
-        prev = catalogo_local.get(id_boe)
-
-        if prev is None:
-            pendientes.append(meta)
-            continue
-
-        for campo_fecha in ("fechaDerogacion", "fechaAnulacion", "fechaVigencia", "estatusDerogacion", "estatusAnulacion"):
-            if prev.get(campo_fecha) and not meta.get(campo_fecha):
-                meta[campo_fecha] = prev[campo_fecha]
-
-        if es_excluida_por_derogacion_antigua(meta, ahora):
-            excluidas_derog += 1
-            continue
-
-        prev["estatusDerogacion"] = meta["estatusDerogacion"]
-        prev["fechaDerogacion"] = meta["fechaDerogacion"]
-        prev["estatusAnulacion"] = meta["estatusAnulacion"]
-        prev["fechaAnulacion"] = meta["fechaAnulacion"]
-        prev["fechaVigencia"] = meta["fechaVigencia"]
-        prev["vigenciaAgotada"] = meta["vigenciaAgotada"]
-
-        vence_vacatio = bool(prev.get("proximaVigenciaBoe") and prev["proximaVigenciaBoe"] <= hoy_aaaammdd)
-        cambio_boe = prev.get("fechaActualizacionBoe") != meta["fechaActualizacionBoe"]
-        falta_indice = not prev.get("sinArticulado") and not (core.LEYES_DIR / id_boe / "indice.js").exists()
-
-        if cambio_boe or vence_vacatio or falta_indice:
-            meta["metadatosAuditados"] = False
-            pendientes.append(meta)
-
-    pendientes.sort(
-        key=lambda m: (
-            0 if m["idBoe"] in catalogo_local else 1,
-            prioridad_ambito(m),
-            -(int(m["fechaActualizacionBoe"]) if m["fechaActualizacionBoe"].isdigit() else 0),
-        )
-    )
-
-    pend_autonomicas = sum(1 for m in pendientes if prioridad_ambito(m) == 2)
-    print(
-        f"Catálogo BOE: {len(lista_raw)} totales | "
-        f"{excluidas_rango} excluidas por rango | "
-        f"{excluidas_derog} excluidas (>{ANOS_RETENCION_DEROGADAS} años derogadas) | "
-        f"{len(pendientes)} pendientes ({len(pendientes) - pend_autonomicas} estatales/otros, {pend_autonomicas} autonómicas)."
-    )
-
-    if args.solo_comprobar:
-        return 0
+    descartadas = core.leer_js_global(DESCARTADAS_FILE, {})
+    if not isinstance(descartadas, dict):
+        descartadas = {}
 
     if not pendientes:
         core.guardar_catalogo(
@@ -406,7 +279,11 @@ def main() -> int:
             descartadas_metadatos += 1
             excluidas_derog += 1
             f_baja = meta.get("fechaDerogacion") or meta.get("fechaAnulacion") or "sin fecha informada"
-            print(f"[DESCARTADA] {id_boe} — Derogada/anulada ({core.fmt_fecha(f_baja)}).")
+            descartadas[id_boe] = {
+                "fechaAct": meta.get("fechaActualizacionBoe", ""),
+                "motivo": f_baja,
+            }
+            print(f"[DESCARTADA -> lista negra] {id_boe} — Derogada/anulada ({core.fmt_fecha(f_baja)}).")
             continue
 
         print(f"[{procesadas + 1}/{args.limite}] ({meta.get('ambito') or 'N/D'} · {meta.get('rango') or 'Norma'}) {id_boe} — {meta['titulo'][:70]}...")
@@ -414,6 +291,7 @@ def main() -> int:
             reg = procesar_norma(meta, catalogo_local.get(id_boe), fecha_hoy, hoy_aaaammdd)
             if reg:
                 catalogo_local[id_boe] = reg
+                descartadas.pop(id_boe, None)
                 procesadas += 1
                 print(
                     f"   -> OK: {reg['totalArticulos']} arts en {reg.get('totalBloques', 1)} bloque(s) | "
@@ -423,6 +301,15 @@ def main() -> int:
             print(f"   -> [ERROR] {id_boe}: {exc}")
 
         time.sleep(0.35)
+
+    # Persistimos la lista negra de descartes para no volver a consultarlas
+    if descartadas_metadatos > 0:
+        core.escribir_js_global(
+            DESCARTADAS_FILE,
+            "window.BOE_DESCARTADAS",
+            descartadas,
+            "Caché persistente de normas derogadas/anuladas descartadas para evitar re-consultas.",
+        )
 
     restantes = max(0, len(pendientes) - idx_cola)
     core.guardar_catalogo(
@@ -436,7 +323,7 @@ def main() -> int:
     )
     print(
         f"Lote completado: {procesadas} normas descargadas | "
-        f"{descartadas_metadatos} descartadas tras verificar fecha de derogación | "
+        f"{descartadas_metadatos} enviadas a lista negra | "
         f"Pendientes restantes: {restantes}."
     )
     return 0
