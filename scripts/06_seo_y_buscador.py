@@ -3,7 +3,7 @@
 Paso 6: Generador de SEO estático (prerender HTTP 200 en /l/{idBoe}/titleN/,
 sitemap.xml, robots.txt), manifiesto para agentes IA (llms.txt), API REST
 estática JSON + OpenAPI (/openapi.json, /api/v1/*), motor de relevancia/alias
-jurídicos e índice invertido fragmentado por prefijos en .js.
+jurídicos (fusionando alias_ia.js) e índice invertido fragmentado por prefijos en .js.
 """
 
 from __future__ import annotations
@@ -167,8 +167,16 @@ def calcular_relevancia_y_alias(id_boe: str, meta: dict) -> tuple[int, list[str]
 
 
 def enriquecer_catalogo_relevancia(catalogo: dict[str, dict]) -> None:
+    alias_ia_data = core.leer_js_global(core.LEYES_DIR / "alias_ia.js", {})
+    alias_ia_normas = alias_ia_data.get("normas", {}) if isinstance(alias_ia_data, dict) else {}
+
     for id_boe, meta in catalogo.items():
         rel, aliases = calcular_relevancia_y_alias(id_boe, meta)
+        extra_ia = alias_ia_normas.get(id_boe)
+        if isinstance(extra_ia, list):
+            for a in extra_ia:
+                if isinstance(a, str) and a not in aliases:
+                    aliases.append(a)
         meta["relevancia"] = rel
         if aliases:
             meta["alias"] = aliases
