@@ -509,6 +509,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title2",
       "art-10",
       "Artículo 10. Cooperativas de Explotación Comunitaria de"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title5",
+      "articulo-veintiuno-promocion-profesional",
+      "Artículo veintiuno. Promoción profesional."
     ]
   ],
   "ionizante": [

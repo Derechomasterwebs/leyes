@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title10",
       "art-42",
       "Artículo 42. Idioma de las comunicaciones tierra-aire."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación de títulos multiviaje y bonificaci"
     ]
   ],
   "rural": [
@@ -1541,6 +1547,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-10",
       "Artículo 10. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-34",
+      "Artículo 34. Hoja de ruta."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-148",
+      "Artículo 148. Infracciones muy graves."
     ]
   ],
   "ruct": [
@@ -1821,6 +1839,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-27",
       "Artículo 27. De los miembros del Consejo."
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-8",
+      "Artículo 8. Facultades de los miembros del CAPECC."
     ]
   ],
   "rubrica": [
@@ -2117,6 +2141,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-39",
       "Artículo 39. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-17213",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "rurales": [
@@ -2869,6 +2905,102 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-72",
+      "Artículo 72. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-68",
+      "Artículo 68. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-87",
+      "Artículo 87. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias de la Administración General "
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-26",
+      "Artículo 26. Profesiones de seguridad privada."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-27",
+      "Artículo 27. Habilitación profesional."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-29",
+      "Artículo 29. Formación."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-34",
+      "Artículo 34. Guardas rurales y sus especialidades."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-38",
+      "Artículo 38. Prestación de los servicios de seguridad p"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-39",
+      "Artículo 39. Forma de prestación."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-41",
+      "Artículo 41. Servicios de vigilancia y protección."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicios de videovigilancia."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-47",
+      "Artículo 47. Servicios de gestión de alarmas."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title6",
+      "art-54",
+      "Artículo 54. Actuaciones de inspección."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-66",
+      "Artículo 66. Competencia sancionadora."
     ]
   ],
   "rustico": [
@@ -3503,6 +3635,42 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "articulo-ciento-once-cotizacion-a-la-seguridad-social-desemp",
       "Artículo ciento once. Cotización a la Seguridad Social,"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-75",
+      "Artículo 75. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title8",
+      "art-105",
+      "Artículo 105. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-71",
+      "Artículo 71. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title9",
+      "art-104",
+      "Artículo 104. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias especificas en materia de modi"
     ]
   ],
   "rusticos": [
@@ -3865,6 +4033,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title9",
       "art-66",
       "Artículo 66. Productos y tarifas."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-83",
+      "Artículo 83. Participación de los municipios en los tri"
     ]
   ],
   "ruedas": [
@@ -4227,6 +4401,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definición de vehículo a motor y hecho "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-84",
+      "Artículo 84. Impuesto Especial sobre determinados Medio"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-75",
+      "Artículo 75. Impuesto sobre el Valor Añadido."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-81",
+      "Artículo 81. Impuestos especiales sobre determinados me"
     ]
   ],
   "rubi": [
@@ -4247,6 +4451,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-82",
       "Artículo 82. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-101",
+      "Artículo 101. Tipos impositivos en el Impuesto sobre el"
     ]
   ],
   "ruego": [
@@ -4815,6 +5025,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-17",
       "Artículo 17. Patrimonio familiar."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-92",
+      "Artículo 92. Funciones."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-34",
+      "Artículo 34. Guardas rurales y sus especialidades."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-40",
+      "Artículo 40. Servicios con armas de fuego."
     ]
   ],
   "ruinas": [
@@ -4933,6 +5161,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-22",
       "Artículo 22. Cuantía de la tasa."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title2",
+      "art-15",
+      "Artículo 15. Transferencias de crédito del INSALUD."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title2",
+      "art-20",
+      "Artículo 20. Transferencias de crédito del INSALUD."
     ]
   ],
   "ruidos": [
@@ -5195,6 +5435,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-2",
       "Artículo 2. Gravamen temporal de entidades de crédito y"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-4",
+      "Artículo 4. Línea de ayudas directas a empresas y profe"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-5",
+      "Artículo 5. Línea de ayudas directas a empresas del sec"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-6",
+      "Artículo 6. Línea de ayudas directas a empresas ferrovi"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title3",
+      "art-19",
+      "Artículo 19. Ayudas de Estado complementarias a empresa"
     ]
   ],
   "rubricara": [
@@ -5923,6 +6187,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title9",
       "art-92",
       "Artículo 92."
+    ]
+  ],
+  "rumasa": [
+    [
+      "BOE-A-1988-29563",
+      "title5",
+      "art-62",
+      "Artículo 62. Préstamo a Rumasa."
     ]
   ]
 };

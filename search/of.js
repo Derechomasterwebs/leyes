@@ -3831,6 +3831,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-20",
+      "Artículo 20. Constancia de la reducción de precios."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-21",
+      "Artículo 21. Determinación de los artículos ofertados."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-58",
+      "Artículo 58. Oferta de venta en subasta."
     ]
   ],
   "ofrecer": [
@@ -4783,6 +4801,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "articulo-treinta-y-cinco",
       "Artículo treinta y cinco."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title2",
+      "art-14",
+      "Artículo 14. Principio de oficialidad."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title8",
+      "art-122",
+      "Artículo 122. Centro Nacional de Información Geográfica"
     ]
   ],
   "oficinas": [
@@ -6023,6 +6053,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-36",
       "Artículo 36. Derecho de resolución de determinados cont"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-33",
+      "Artículo 33. Entrega de los obsequios."
     ]
   ],
   "oficiales": [
@@ -9283,6 +9319,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-100",
+      "Artículo 100. Secuelas agravatorias de estado previo."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-123",
+      "Artículo 123. Determinación del número de horas necesar"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-50",
+      "Artículo 50. Advertencias obligatorias."
     ]
   ],
   "ofertados": [
@@ -9567,6 +9627,48 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title5",
+      "articulo-veintidos-fomento-de-la-promocion-interna",
+      "Artículo veintidós. Fomento de la promoción interna."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-13",
+      "Artículo 13. Libertad de precios."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-21",
+      "Artículo 21. Determinación de los artículos ofertados."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-34",
+      "Artículo 34. Prohibición de ofertas conjuntas."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-35",
+      "Artículo 35. Veracidad de la oferta."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "oficina": [
@@ -11047,6 +11149,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-33",
+      "Artículo 33. Entrega de los obsequios."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "ofertan": [
@@ -11073,6 +11187,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-24",
+      "Artículo 24. Concepto."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-32",
+      "Artículo 32. Concepto."
     ]
   ],
   "ofrecerse": [
@@ -11243,6 +11369,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "ofertadas": [
@@ -11683,6 +11815,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "ofertada": [
@@ -11805,6 +11943,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-16",
+      "Artículo 16. Retribución de las actividades y funciones"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-9",
+      "Artículo 9. Mora del asegurador."
     ]
   ],
   "ofertar": [
@@ -12047,6 +12203,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-15",
+      "Artículo 15. Ventas con precios reducidos para colectiv"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-56",
+      "Artículo 56. Concepto."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "ofrecido": [
@@ -13951,6 +14137,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-103",
       "Artículo 103. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definición de vehículo a motor y hecho "
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-9",
+      "Artículo 9. Mora del asegurador."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-12",
+      "Artículo 12. Garantía y servicio postventa."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-33",
+      "Artículo 33. Entrega de los obsequios."
     ]
   ],
   "ofrecen": [
@@ -15075,6 +15291,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-45",
+      "Artículo 45. Obligaciones y derechos de las empresas co"
     ]
   ],
   "ofreceran": [
@@ -16053,6 +16275,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-17",
       "Artículo 17. Normas de inscripción y matrícula."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-58",
+      "Artículo 58. Oferta de venta en subasta."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "ofendida": [
@@ -16473,6 +16707,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "ofensivas": [
@@ -16845,6 +17085,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title4",
+      "articulo-quince-relaciones-de-puestos-de-trabajo-de-la-admin",
+      "Artículo quince. Relaciones de puestos de trabajo de la"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas de gestión de créditos de gastos de"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-39",
+      "Artículo 39. Creaciones, reclasificación e integracione"
     ]
   ],
   "ofimaticos": [
@@ -17163,6 +17421,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-27",
       "Artículo 27. Excedencia voluntaria por interés particul"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-50",
+      "Artículo 50. Advertencias obligatorias."
     ]
   ],
   "ofreciese": [
@@ -17915,6 +18179,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-18",
       "Artículo 18. Desistimiento de la incoación del expedien"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "offices": [
@@ -17949,6 +18219,54 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-58",
       "Artículo 58. Requisitos específicos para el seguro de r"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-2",
+      "Artículo 2. De la obligación de asegurarse."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-26",
+      "Artículo 26. Designación."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-27",
+      "Artículo 27. Reclamaciones ante Ofesauto en su condició"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-28",
+      "Artículo 28. Derecho de repetición entre organismos de "
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-29",
+      "Artículo 29. No identificación del vehículo o de la ent"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-30",
+      "Artículo 30. Colaboración y acuerdos entre organismos."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-144",
+      "Artículo 144. Normativa aplicable."
     ]
   ],
   "oficiaran": [
@@ -18059,6 +18377,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-58-bis",
+      "Artículo 58 bis. Matrimonio celebrado en forma religios"
     ]
   ],
   "ofenderlas": [
@@ -18343,6 +18667,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "ofendidas": [

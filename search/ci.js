@@ -4715,6 +4715,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Extensión de los plazos de vencimiento y de"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-29",
+      "Artículo 29. Aprobación de una Línea para la cobertura "
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-31",
+      "Artículo 31. Línea extraordinaria de cobertura asegurad"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "ciudadano": [
@@ -5419,6 +5437,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-13",
+      "Artículo 13. Secretaría General."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-17",
+      "Artículo 17. Departamento de Tecnologías de la Informac"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-13",
+      "Artículo 13. Momento y plazo para el ejercicio de la fu"
     ]
   ],
   "circunstancia": [
@@ -7861,6 +7897,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-53",
       "Artículo 53. Límites de diversificación y dispersión."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-27",
+      "Artículo 27. Concepto."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-34",
+      "Artículo 34. Prohibición de ofertas conjuntas."
     ]
   ],
   "citados": [
@@ -10309,6 +10357,48 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Distribución del Fondo COVID-19 entre las c"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-2",
+      "Artículo 2(1). De la aprobación de los estados de gasto"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-100",
+      "Artículo 100. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-86",
+      "Artículo 86. Entregas a cuenta de las participaciones a"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-109",
+      "Artículo 109. Participación de las provincias, Comunida"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-113",
+      "Artículo 113. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "cincuenta": [
@@ -21221,6 +21311,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantía del suministro."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title2",
+      "art-13",
+      "Artículo 13. Intercambios intracomunitarios e internaci"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-39",
+      "Artículo 39. Cómputo de edades."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "citara": [
@@ -21769,6 +21883,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title10",
       "art-142",
       "Artículo 142. Admisión, señalamiento y citación."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "ciertas": [
@@ -22191,6 +22311,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Prácticas permitidas."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-58",
+      "Artículo 58. Oferta de venta en subasta."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas extraordinarias en materia de prot"
     ]
   ],
   "circunscrita": [
@@ -22247,6 +22379,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "ciclica": [
@@ -22773,6 +22911,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-17",
       "Artículo 17. Extensión y límites del carácter reservado"
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-12",
+      "Artículo 12. Secretaría."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title1",
+      "art-5",
+      "Artículo 5. Facultades del personal controlador."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones generales."
     ]
   ],
   "ciencia": [
@@ -25923,6 +26091,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-106",
       "Artículo 106. Tipos impositivos de los Impuestos Especi"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-83",
+      "Artículo 83. Impuesto sobre las Labores del Tabaco."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-103",
+      "Artículo 103. Tipos impositivos de los Impuestos Especi"
     ]
   ],
   "cigarros": [
@@ -26093,6 +26273,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-106",
       "Artículo 106. Tipos impositivos de los Impuestos Especi"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-83",
+      "Artículo 83. Impuesto sobre las Labores del Tabaco."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-80",
+      "Artículo 80. Impuesto sobre las labores del tabaco."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-103",
+      "Artículo 103. Tipos impositivos de los Impuestos Especi"
     ]
   ],
   "circunscripciones": [
@@ -26425,6 +26623,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Supresión de la Oficina consular honoraria,"
+    ],
+    [
+      "BOE-A-2000-17213",
+      "title1",
+      "art-2",
+      "Artículo 2. Movilidad profesional."
     ]
   ],
   "circunscripcion": [
@@ -27501,6 +27705,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-93",
+      "Artículo 93. Arma reglamentaria."
     ]
   ],
   "cinematografica": [
@@ -27683,6 +27893,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "articulo-setenta-y-dos-deducciones-por-inversiones-y-creacio",
       "Artículo setenta y dos. Deducciones por inversiones y c"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-90",
+      "Artículo 90. Deducciones por inversiones y creación de "
     ]
   ],
   "circo": [
@@ -27965,6 +28181,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "circular": [
@@ -29031,6 +29253,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-101",
+      "Artículo 101. Perjuicio estético de las secuelas."
     ]
   ],
   "circulares": [
@@ -29849,6 +30077,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y contenido del Registro Civil."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title3",
+      "art-26",
+      "Artículo 26. Funciones de la Dirección General de los R"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title1",
+      "art-4",
+      "Artículo 4. Deberes del personal controlador."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-28",
+      "Artículo 28. Comprobación material de la inversión."
     ]
   ],
   "cimentacion": [
@@ -30795,6 +31047,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "cilindrada": [
@@ -30833,6 +31091,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-18",
       "Artículo 18. Joyas, pieles de carácter suntuario y vehí"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-84",
+      "Artículo 84. Impuesto Especial sobre determinados Medio"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-75",
+      "Artículo 75. Impuesto sobre el Valor Añadido."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-81",
+      "Artículo 81. Impuestos especiales sobre determinados me"
     ]
   ],
   "citan": [
@@ -31237,6 +31519,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-10",
       "Artículo 10. Aplicación a las Administraciones Territor"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-97",
+      "Artículo 97. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-39",
+      "Artículo 39. Creaciones, reclasificación e integracione"
     ]
   ],
   "cinematograficas": [
@@ -31611,6 +31905,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-74",
+      "Artículo 74. Deducción por inversiones, creación de emp"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-70",
+      "Artículo 70. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-79",
+      "Artículo 79. Tipos de gravamen para personas físicas no"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-87",
+      "Artículo 87. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-26",
+      "Artículo 26. Incentivos fiscales a las actividades de i"
     ]
   ],
   "ciegos": [
@@ -31715,6 +32045,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen de autorizaciones a la ONCE en mate"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-62",
+      "Artículo 62. Exenciones."
     ]
   ],
   "circuitos": [
@@ -31921,6 +32257,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definición de vehículo a motor y hecho "
     ]
   ],
   "cigarrillos": [
@@ -32319,6 +32661,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-65",
       "Artículo 65. Ajustes por impuestos indirectos."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-83",
+      "Artículo 83. Impuesto sobre las Labores del Tabaco."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-80",
+      "Artículo 80. Impuesto sobre las labores del tabaco."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-103",
+      "Artículo 103. Tipos impositivos de los Impuestos Especi"
     ]
   ],
   "cientificos": [
@@ -33271,6 +33631,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas específicas sobre inversiones en ac"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "cientificas": [
@@ -34601,6 +34967,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-50",
+      "Artículo 50. Suspensión del suministro."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-119",
+      "Artículo 119. Perjuicio patrimonial por el incremento d"
     ]
   ],
   "circos": [
@@ -34627,6 +35005,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "ciclomotores": [
@@ -35013,6 +35397,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-7",
       "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-73",
+      "Artículo 73. Impuesto sobre vehículos de tracción mecán"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "cinegeticas": [
@@ -35177,6 +35573,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Producciones y Mercado"
+    ],
+    [
+      "BOE-A-2026-2727",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición de la Mesa de coordinación sobr"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-40",
+      "Artículo 40. Servicios con armas de fuego."
     ]
   ],
   "cines": [
@@ -35367,6 +35775,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-28",
       "Artículo 28. Precios de cesión de gas natural a otros t"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-5",
+      "Artículo 5. Línea de ayudas directas a empresas del sec"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-6",
+      "Artículo 6. Línea de ayudas directas a empresas ferrovi"
     ]
   ],
   "cios": [
@@ -35793,6 +36213,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-12",
       "Artículo 12. Procedimiento."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title7",
+      "art-54",
+      "Artículo 54. Vigilancia del centro y control de accesos"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-121",
+      "Artículo 121. Requisitos de las cámaras acorazadas y de"
     ]
   ],
   "circunstanciada": [
@@ -36213,6 +36645,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-37",
       "Artículo 37. Celebración de la audiencia."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-1",
+      "Artículo 1. De la responsabilidad civil."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-110",
+      "Artículo 110. Responsabilidad."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones generales."
     ]
   ],
   "cia": [
@@ -36239,6 +36695,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-31",
+      "Artículo 31. Línea extraordinaria de cobertura asegurad"
     ]
   ],
   "citarlos": [
@@ -36377,6 +36839,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-2",
       "Art. 2."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-146",
+      "Artículo 146. Tratamiento de los datos personales duran"
     ]
   ],
   "circulo": [
@@ -36499,6 +36967,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "cinematografia": [
@@ -36807,6 +37281,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "articulo-sesenta-y-tres-fondo-de-garantia-complementaria-del",
       "Artículo sesenta y tres. Fondo de Garantía Complementar"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title5",
+      "art-51",
+      "Artículo 51. Fondo de Garantía Complementaria del Insti"
     ]
   ],
   "circunscriban": [
@@ -37133,6 +37613,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-70",
+      "Artículo 70. Tasa por la prestación de servicios y real"
     ]
   ],
   "circunscribiran": [
@@ -37725,6 +38211,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title16",
       "art-263-bis",
       "Artículo 263 bis."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definición de vehículo a motor y hecho "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "circenses": [
@@ -37851,6 +38349,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-12",
       "Artículo 12. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "cisternas": [
@@ -38955,6 +39459,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-21",
       "Artículo 21. Incomparecencia a reconocimiento médico."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-16",
+      "Artículo 16. Discrepancias."
     ]
   ],
   "cite": [
@@ -39029,6 +39539,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-27",
       "Artículo 27. Participación de personas adscritas a la A"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "cinendose": [
@@ -39245,6 +39761,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "circula": [
@@ -39307,6 +39829,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-53",
       "Artículo 53. Normas generales."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definición de vehículo a motor y hecho "
     ]
   ],
   "cimentaciones": [
@@ -39621,6 +40149,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-16",
+      "Artículo 16. Retribución de las actividades y funciones"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-47-bis",
+      "Artículo 47 bis. Oficina de Cambios de Suministrador."
     ]
   ],
   "cigarrito": [
@@ -39887,6 +40427,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-23",
       "Artículo 23. Canon por utilización de las infraestructu"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones del Consorcio de Compensación de"
     ]
   ],
   "circunscriba": [
@@ -39969,6 +40515,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-97",
       "Artículo 97. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "circularidad": [
@@ -40327,6 +40879,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-44",
+      "Artículo 44. Suministro."
     ]
   ],
   "cic": [
@@ -40731,6 +41289,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones específicas en relación con el"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-127",
+      "Artículo 127. Medidas de seguridad aplicables."
     ]
   ],
   "ciemat": [
@@ -41555,6 +42119,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-92",
+      "Artículo 92. Funciones."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-34",
+      "Artículo 34. Guardas rurales y sus especialidades."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-38",
+      "Artículo 38. Prestación de los servicios de seguridad p"
     ]
   ],
   "citandoles": [
@@ -41589,6 +42171,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-40",
       "Artículo 40. Funciones de la Administración autonómica."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-79",
+      "Artículo 79. Actuación en el exterior de inmuebles."
     ]
   ],
   "cinematograficos": [
@@ -41677,6 +42265,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-10",
       "Artículo 10. Incremento de la transparencia sobre las c"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-81",
+      "Artículo 81. Prestación de servicios con armas."
     ]
   ],
   "cierra": [
@@ -41727,6 +42321,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-45",
       "Artículo 45. Reserva de estabilización."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "circunferencia": [
@@ -41877,6 +42477,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-4",
       "Artículo 4. Agenda Electrónica Notarial."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-13",
+      "Artículo 13. Puntos de Atención al Emprendedor."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-14",
+      "Artículo 14. Inscripción de los emprendedores de respon"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-15",
+      "Artículo 15. Constitución de sociedades de responsabili"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-17",
+      "Artículo 17. Realización de los trámites asociados al i"
     ]
   ],
   "circulaciones": [
@@ -42205,6 +42829,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-1",
+      "Artículo 1. De la responsabilidad civil."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "circulara": [
@@ -42353,6 +42989,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-93",
       "Artículo 93. Cuantía de los cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "citandose": [
@@ -42445,6 +43087,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-88",
       "Artículo 88. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-73",
+      "Artículo 73. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-74",
+      "Artículo 74. Coeficientes correctores de aplicación a l"
     ]
   ],
   "ciclico": [
@@ -43549,6 +44203,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-7",
       "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-75",
+      "Artículo 75. Impuesto sobre el Valor Añadido."
     ]
   ],
   "cinemometros": [
@@ -44043,6 +44709,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "cisticercosis": [
@@ -44385,6 +45057,38 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-6",
       "Artículo 6. En relación con los riesgos extraordinarios"
+    ]
+  ],
+  "circulase": [
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-3",
+      "Artículo 3. Incumplimiento de la obligación de asegurar"
+    ]
+  ],
+  "cicatrices": [
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-102",
+      "Artículo 102. Grados de perjuicio estético."
+    ]
+  ],
+  "civicamente": [
+    [
+      "BOE-A-2014-2749",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes de los internos."
+    ]
+  ],
+  "cifrara": [
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de las Provincias, Comunidad"
     ]
   ]
 };

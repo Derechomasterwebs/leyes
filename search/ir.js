@@ -867,6 +867,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title3",
+      "art-39",
+      "Artículo 39. Informes al Consejo de Ministros."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-26",
+      "Artículo 26. Documentación de ingreso."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-28",
+      "Artículo 28. Examen y depósito de efectos y enseres per"
     ]
   ],
   "ira": [
@@ -2551,6 +2569,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-60",
+      "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-61",
+      "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-18",
+      "Artículo 18. Inadmisión o desistimiento de la oposición"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-7",
+      "Artículo 7. Instalaciones y medios básicos."
     ]
   ],
   "irrecurrible": [
@@ -2883,6 +2925,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-4",
       "Artículo 4. Denominaciones del pan común."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-84",
+      "Artículo 84. Gravamen de rentas irregulares."
     ]
   ],
   "irregularidades": [
@@ -3623,6 +3671,84 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-23",
       "Artículo 23. Del resultado de la investigación."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-18",
+      "Artículo 18. Inadmisión o desistimiento de la oposición"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-15",
+      "Artículo 15. Reparos."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-31",
+      "Artículo 31. De la intervención material del pago, obje"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-71",
+      "Artículo 71. Suspensión temporal de la actividad."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-11",
+      "Artículo 11. Unidad de seguridad."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-13",
+      "Artículo 13. Secretaría."
+    ],
+    [
+      "BOE-A-2005-3241",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento para el establecimiento de m"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title5",
+      "art-144",
+      "Artículo 144. Inspecciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-155",
+      "Artículo 155. Infracciones."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title6",
+      "art-53",
+      "Artículo 53. Actuaciones de control."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title6",
+      "art-54",
+      "Artículo 54. Actuaciones de inspección."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones de los usuarios y centros de "
     ]
   ],
   "irrevocables": [
@@ -4207,6 +4333,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title53",
       "art-959",
       "Artículo 959."
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "irse": [
@@ -4573,6 +4705,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-62",
+      "Artículo 62. Requisitos generales para la estancia o re"
     ]
   ],
   "irrecurribles": [
@@ -4761,6 +4899,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "irrogarian": [
@@ -4905,6 +5049,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-31",
       "Artículo 31. Incapacidad permanente para el servicio."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-45",
+      "Artículo 45. Indemnización por secuelas en caso de fall"
     ]
   ],
   "irrenunciables": [
@@ -5089,6 +5239,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-235",
       "Artículo 235. Efectos de la rescisión."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-61",
+      "Artículo 61. Efectos de la venta en subasta."
     ]
   ],
   "irpf": [
@@ -5223,6 +5379,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-79",
       "Artículo 79. Medidas extraordinarias de Seguridad Socia"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-100",
+      "Artículo 100. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de las Comunidades Autónomas"
     ]
   ],
   "irrogase": [
@@ -5299,6 +5467,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-128",
       "Artículo 128."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-45",
+      "Artículo 45. Indemnización por secuelas en caso de fall"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "irrecuperable": [
@@ -5749,6 +5929,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title29",
       "art-1509",
       "Artículo 1509."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-56",
+      "Artículo 56. Concepto."
     ]
   ],
   "irrision": [
@@ -5979,6 +6165,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de semillas, plantas de vivero y v"
+    ]
+  ],
+  "irta": [
+    [
+      "BOE-A-2026-2727",
+      "title1",
+      "art-7",
+      "Artículo 7. Centro Nacional de Referencia de bienestar "
     ]
   ]
 };

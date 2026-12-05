@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title7",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-121",
+      "Artículo 121. Requisitos de las cámaras acorazadas y de"
     ]
   ]
 };

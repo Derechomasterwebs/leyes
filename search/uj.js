@@ -67,6 +67,30 @@ window.BOE_SEARCH_SHARDS["uj"] = {
       "title4",
       "articulo-cuarenta-determinacion-inicial-de-pensiones-de-case",
       "Artículo cuarenta. Determinación inicial de pensiones d"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-33",
+      "Artículo 33. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-43",
+      "Artículo 43. Determinación inicial de pensiones de Clas"
     ]
   ]
 };

@@ -25,6 +25,18 @@ window.BOE_SEARCH_SHARDS["11"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
     ]
   ],
   "11d": [

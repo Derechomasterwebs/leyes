@@ -2141,6 +2141,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title2",
+      "art-13",
+      "Artículo 13. Clases de pensiones y beneficiarios."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title6",
+      "art-36",
+      "Artículo 36. Ámbito, duración y finalidad de la asociac"
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title6",
+      "art-49",
+      "Artículo 49. Estatutos."
     ]
   ],
   "lugares": [
@@ -4063,6 +4081,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-79",
       "Artículo 79. Tasas Agencia Estatal Boletín Oficial del "
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-19",
+      "Artículo 19. Organización de los Registros."
     ]
   ],
   "lucrativos": [
@@ -4641,6 +4665,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-72",
+      "Artículo 72. Tipos de gravamen en el Impuesto sobre Soc"
     ]
   ],
   "luchar": [
@@ -5049,6 +5079,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "lubricantes": [
@@ -5129,6 +5165,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-noveno-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo noveno. Modificación de la Instrucción Técnica"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "lubrificantes": [
@@ -5633,6 +5681,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2020-15876",
+      "title3",
+      "art-14",
+      "Artículo 14. Devolución de derechos de emisión."
     ]
   ],
   "lucrativas": [
@@ -6705,6 +6759,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-124",
+      "Artículo 124. Oficinas de cambio de divisas y módulos t"
     ]
   ],
   "luminosamente": [

@@ -8047,6 +8047,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-39",
+      "Artículo 39. Cómputo de edades."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-57",
+      "Artículo 57. Transformación de las pensiones temporales"
     ]
   ],
   "edificio": [
@@ -9307,6 +9325,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title9",
+      "art-58",
+      "Artículo 58. Relaciones civiles."
     ]
   ],
   "edificaciones": [
@@ -10773,6 +10797,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-12",
       "Artículo 12. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-3797",
+      "title1",
+      "art-5",
+      "Artículo 5. Secretaría General Técnica."
     ]
   ],
   "editor": [
@@ -10901,6 +10931,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-427",
       "Artículo 427. Subsanación de errores en la publicación."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "edulcorantes": [
@@ -11415,6 +11451,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-40",
       "Artículo 40. Devolución de gastos y concesión de ayudas"
+    ],
+    [
+      "BOE-A-2024-3797",
+      "title1",
+      "art-5",
+      "Artículo 5. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines y principios de actuación."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title7",
+      "art-38",
+      "Artículo 38. Patrimonio y recursos económicos."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-74",
+      "Artículo 74. Deducción por inversiones, creación de emp"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-70",
+      "Artículo 70. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-90",
+      "Artículo 90. Deducciones por inversiones y creación de "
     ]
   ],
   "ediciones": [
@@ -12287,6 +12359,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-60",
+      "Artículo 60. Rendimientos íntegros de determinados bien"
     ]
   ],
   "edificatorio": [

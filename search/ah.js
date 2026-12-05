@@ -1524,5 +1524,13 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "art-11",
       "Artículo 11. Derivados cárnicos curado-madurados."
     ]
+  ],
+  "ahaw": [
+    [
+      "BOE-A-2023-6083",
+      "title1",
+      "art-4",
+      "Artículo 4. Centro Nacional de Referencia de bienestar "
+    ]
   ]
 };

@@ -1221,6 +1221,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-27",
       "Artículo 27. Fomento de la integración y potenciación d"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 3/2022, d"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación del Real Decreto-ley 3/2022, "
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-12",
+      "Artículo 12. Administración."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones generales."
     ]
   ],
   "lograr": [
@@ -2305,6 +2329,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación que acompaña a la solicitud."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-12",
+      "Artículo 12. Administración."
     ]
   ],
   "localizada": [
@@ -2457,6 +2487,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title9",
       "art-59",
       "Artículo 59. Compatibilidad de la ayuda."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-74-ter",
+      "Artículo 74 ter. Requisitos."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-74-quinquies",
+      "Artículo 74 quinquies. Residencia para teletrabajo de c"
     ]
   ],
   "localizacion": [
@@ -5913,6 +5955,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-22",
       "Artículo 22. Reglas para el uso de las designaciones de"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-34",
+      "Artículo 34. Prohibición de ofertas conjuntas."
     ]
   ],
   "lonchas": [
@@ -6185,6 +6233,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title23",
       "art-588-ter-e",
       "Artículo 588 ter e. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-25",
+      "Artículo 25. Finalidad, elaboración y contenido."
     ]
   ],
   "logicos": [
@@ -6315,6 +6369,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-18",
       "Art. 18. Etiquetado y rotulación."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-19",
+      "Artículo 19. Finalidad, elaboración y contenido."
     ]
   ],
   "logicas": [
@@ -6335,6 +6395,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-29",
       "Artículo 29. Secretaría General."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-22",
+      "Artículo 22. Finalidad, elaboración y contenido."
     ]
   ],
   "logicamente": [
@@ -8333,6 +8399,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-44",
       "Artículo 44. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-8",
+      "Artículo 8. Estructura."
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title2",
+      "art-6",
+      "Artículo 6. Contratos relativos al suministro de materi"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title8",
+      "art-101",
+      "Artículo 101. Instituto para la Vivienda de las Fuerzas"
     ]
   ],
   "localizarse": [
@@ -8809,6 +8893,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-7630",
+      "title2",
+      "art-9",
+      "Artículo 9. Delegaciones del Gobierno en las Comunidade"
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title3",
+      "art-9",
+      "Artículo 9. Las Delegaciones del Gobierno en las Comuni"
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-26",
+      "Artículo 26. Aprobación, registro y clasificación."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-31",
+      "Artículo 31. Aprobación, registro y clasificación."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-74-ter",
+      "Artículo 74 ter. Requisitos."
     ]
   ],
   "logra": [
@@ -9389,6 +9503,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-30",
       "Artículo 30. Pagos a cuenta."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-62",
+      "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-124",
+      "Artículo 124. Oficinas de cambio de divisas y módulos t"
     ]
   ],
   "logopedas": [
@@ -10159,6 +10285,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title5",
+      "articulo-veinte-provision-de-puestos-de-trabajo",
+      "Artículo veinte. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-25",
+      "Artículo 25. Incremento de retribuciones del personal a"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-120",
+      "Artículo 120. Medidas de seguridad concretas."
     ]
   ],
   "localicen": [
@@ -10399,6 +10549,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-6",
       "Artículo 6. Formalización, subrogación, renegociación y"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-2",
+      "Artículo 2. De la obligación de asegurarse."
     ]
   ],
   "longitudinal": [
@@ -10759,6 +10915,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-73",
       "Art. 73."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title4",
+      "art-37",
+      "Artículo 37. Concesión de créditos extraordinarios en e"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-63",
+      "Artículo 63. Rendimientos del trabajo."
     ]
   ],
   "localizado": [
@@ -11465,6 +11633,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "logrados": [
@@ -11703,6 +11877,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-28",
       "Artículo 28. Línea de ayudas directas a empresas ferrov"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-6",
+      "Artículo 6. Línea de ayudas directas a empresas ferrovi"
     ]
   ],
   "locomotoras": [
@@ -11753,6 +11933,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-28",
       "Artículo 28. Línea de ayudas directas a empresas ferrov"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-6",
+      "Artículo 6. Línea de ayudas directas a empresas ferrovi"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-69",
+      "Artículo 69. Tasa por homologación de centros, certific"
     ]
   ],
   "lodos": [
@@ -11957,6 +12149,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title1",
+      "art-7",
+      "Artículo 7. Firma electrónica."
     ]
   ],
   "lon": [
@@ -12287,6 +12485,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-11",
       "Artículo 11. Fomento de las razas ganaderas del Catálog"
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title5",
+      "art-26",
+      "Artículo 26. Forma de calificación."
     ]
   ],
   "localiza": [
@@ -12529,6 +12733,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "localmente": [
@@ -12973,6 +13183,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-30",
       "Artículo 30. Pagos a cuenta."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-62",
+      "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-132",
+      "Artículo 132. Administraciones de Lotería y Despachos d"
     ]
   ],
   "locuciones": [
@@ -13959,6 +14181,20 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ]
+  ],
+  "locutorio": [
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-6",
+      "Artículo 6. Departamentos y servicios."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-42",
+      "Artículo 42. Visitas de familiares y otras personas."
     ]
   ]
 };

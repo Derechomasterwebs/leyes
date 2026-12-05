@@ -235,6 +235,12 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title1",
       "art-3",
       "Artículo 3. Autoridad científica."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title4",
+      "art-37",
+      "Artículo 37. Concesión de créditos extraordinarios en e"
     ]
   ],
   "csp": [

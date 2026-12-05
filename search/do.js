@@ -5879,6 +5879,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-60",
+      "Artículo 60. Infracciones muy graves."
     ]
   ],
   "documentos": [
@@ -9321,6 +9327,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-31",
       "Artículo 31. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
     ]
   ],
   "dolo": [
@@ -10031,6 +10043,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-1990-24962",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "documento": [
@@ -12919,6 +12949,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-24",
       "Artículo 24. Patrimonio y provisión técnica de estabili"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-54",
+      "Artículo 54. ICEX España Exportación e Inversiones (ICE"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-58",
+      "Artículo 58. Convenio de Ajuste Recíproco de Intereses "
     ]
   ],
   "dotaran": [
@@ -13173,6 +13221,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-104",
+      "Artículo 104. Transferencias a Comunidades Autónomas co"
     ]
   ],
   "doctorado": [
@@ -13715,6 +13769,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-72",
+      "Artículo 72. Formación, Investigación, desarrollo e inn"
     ]
   ],
   "dominar": [
@@ -14463,6 +14523,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-57",
       "Artículo 57. Selección."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title7",
+      "articulo-veinticinco-grupos-de-clasificacion",
+      "Artículo veinticinco. Grupos de clasificación."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-39",
+      "Artículo 39. Creaciones, reclasificación e integracione"
     ]
   ],
   "doctora": [
@@ -19207,6 +19285,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Artículo 14. Miembros computables."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-26",
+      "Artículo 26. Intervención de la liquidación del gasto."
     ]
   ],
   "documentara": [
@@ -19509,6 +19593,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-52",
+      "Artículo 52. Disposiciones comunes."
     ]
   ],
   "domingos": [
@@ -19679,6 +19769,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "domingo": [
@@ -19783,6 +19879,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-7",
       "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-2000-17213",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "domiciliario": [
@@ -19929,6 +20031,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-67-bis",
       "Artículo 67 bis. Ayudas de asistencia social autorizada"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-3",
+      "Artículo 3. Incumplimiento de la obligación de asegurar"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-113",
+      "Artículo 113. Gastos previsibles de asistencia sanitari"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-116",
+      "Artículo 116. Rehabilitación domiciliaria y ambulatoria"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-120",
+      "Artículo 120. Concepto de ayuda de tercera persona."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de un suplemento de crédito en el"
     ]
   ],
   "dotados": [
@@ -20495,6 +20627,78 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-24",
       "Artículo 24. Patrimonio y provisión técnica de estabili"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title5",
+      "articulo-veintidos-fomento-de-la-promocion-interna",
+      "Artículo veintidós. Fomento de la promoción interna."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title4",
+      "art-26",
+      "Artículo 26. Derechos y obligaciones de los productores"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-146",
+      "Artículo 146. Tratamiento de los datos personales duran"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-103",
+      "Artículo 103. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-100",
+      "Artículo 100. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias especificas en materia de modi"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-122",
+      "Artículo 122. Cajas fuertes, dispensadores de efectivo "
     ]
   ],
   "dotadas": [
@@ -20803,6 +21007,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2011-7630",
+      "title3",
+      "art-14",
+      "Artículo 14. Instrumentos de planificación del Sistema."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-30",
+      "Artículo 30. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-37",
+      "Artículo 37. Relaciones de puestos de trabajo."
     ]
   ],
   "dota": [
@@ -20949,6 +21171,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "articulo-ciento-dos-fondo-de-compensacion-interterritorial",
       "Artículo ciento dos. Fondo de Compensación Interterrito"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-96",
+      "Artículo 96. Compensación a los Ayuntamientos de los be"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-94",
+      "Artículo 94. Compensación de los beneficios fiscales co"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-95",
+      "Artículo 95. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-88",
+      "Artículo 88. Compensación de los beneficios fiscales co"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-116",
+      "Artículo 116. Proyectos de inversión de las Comunidades"
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "dotada": [
@@ -21287,6 +21545,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica del Consorcio de Compen"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-6",
+      "Artículo 6. Línea de ayudas directas a empresas ferrovi"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-25",
+      "Artículo 25. Incentivos fiscales por inversión de benef"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-127",
+      "Artículo 127. Medidas de seguridad aplicables."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-132",
+      "Artículo 132. Administraciones de Lotería y Despachos d"
     ]
   ],
   "dolor": [
@@ -21487,6 +21769,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-17",
       "Artículo 17. Causas de denegación de la autorización pr"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-135",
+      "Artículo 135. Indemnización por traumatismos menores de"
     ]
   ],
   "domestico": [
@@ -21825,6 +22113,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title3",
+      "art-15",
+      "Artículo 15. Daños en viviendas y enseres."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "doctrina": [
@@ -22181,6 +22487,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title8",
+      "art-87",
+      "Artículo 87. Órgano jurisdiccional competente."
     ]
   ],
   "documentales": [
@@ -22903,6 +23215,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title2",
+      "art-7",
+      "Artículo 7. Plazo y presentación de las solicitudes."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-13",
+      "Artículo 13. Secretaría."
     ]
   ],
   "doblaje": [
@@ -23159,6 +23483,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-61",
+      "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-25",
+      "Artículo 25. Incentivos fiscales por inversión de benef"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-51",
+      "Artículo 51. Adopción de medidas."
     ]
   ],
   "documentar": [
@@ -23521,6 +23863,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación sustancial y carga desproporc"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title3",
+      "art-22",
+      "Artículo 22. Oficinas Generales del Registro Civil."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones de las Oficinas Consulares del R"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-17",
+      "Artículo 17. Pagos a los proveedores."
     ]
   ],
   "domiciliado": [
@@ -24293,6 +24653,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-46",
       "Artículo 46. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-4",
+      "Artículo 4. Línea de ayudas directas a empresas y profe"
     ]
   ],
   "dolencia": [
@@ -24417,6 +24783,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2-ter",
       "Artículo 2 ter. Eficacia ejecutiva de la factura electr"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-113",
+      "Artículo 113. Gastos previsibles de asistencia sanitari"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-116",
+      "Artículo 116. Rehabilitación domiciliaria y ambulatoria"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de un suplemento de crédito en el"
     ]
   ],
   "domiciliada": [
@@ -25803,6 +26187,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-34",
       "Artículo 34. Cese de los miembros del Consejo."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-151",
+      "Artículo 151. Infracciones muy graves."
     ]
   ],
   "dominadas": [
@@ -25841,6 +26237,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-67",
       "Artículo 67. Grupo consolidable de entidades asegurador"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "documentados": [
@@ -26695,6 +27097,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Distribución del Fondo COVID-19 entre las c"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-65",
+      "Artículo 65. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-77",
+      "Artículo 77. Transmisiones y rehabilitaciones de título"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-74",
+      "Artículo 74. Transmisiones y rehabilitaciones de título"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-99",
+      "Artículo 99. Tipo de gravamen en Operaciones Societaria"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-100",
+      "Artículo 100. Transmisiones y rehabilitaciones de grand"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-8",
+      "Artículo 8. Eficacia de la limitación de responsabilida"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-15",
+      "Artículo 15. Constitución de sociedades de responsabili"
     ]
   ],
   "documentarse": [
@@ -26871,6 +27315,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Canal interno de información."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-57",
+      "Artículo 57. Contrato de subasta."
     ]
   ],
   "dotar": [
@@ -27479,6 +27929,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-11",
       "Artículo 11. Sustitución del programa de ayuda a las pe"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title5",
+      "art-63",
+      "Artículo 63. Fondo de Financiación Exterior de Autopist"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-25",
+      "Artículo 25. Incentivos fiscales por inversión de benef"
     ]
   ],
   "documentado": [
@@ -27799,6 +28267,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-49",
       "Artículo 49. Constatación de la referencia catastral."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-17",
+      "Artículo 17. Contenido del escrito de oposición."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-17",
+      "Artículo 17. Pagos a los proveedores."
     ]
   ],
   "documentada": [
@@ -28131,6 +28611,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9. Condiciones contractuales."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-62",
+      "Artículo 62. Inscripción de la defunción."
     ]
   ],
   "dolosa": [
@@ -28391,6 +28877,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-83",
       "Artículo 83. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-10",
+      "Artículo 10. Facultad de repetición."
     ]
   ],
   "dotandola": [
@@ -28399,6 +28891,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-232",
       "Artículo 232. Clasificación de las obras."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-77",
+      "Artículo 77. Controles en el acceso a inmuebles."
     ]
   ],
   "documentarios": [
@@ -28759,6 +29257,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-175",
       "Artículo 175."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-62",
+      "Artículo 62. Deducciones."
     ]
   ],
   "documenten": [
@@ -29777,6 +30281,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-34",
       "Artículo 34. Gestión e inspección del impuesto."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-4",
+      "Artículo 4. Línea de ayudas directas a empresas y profe"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-6",
+      "Artículo 6. Línea de ayudas directas a empresas ferrovi"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-72",
+      "Artículo 72. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-68",
+      "Artículo 68. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-87",
+      "Artículo 87. Tipos de gravamen en el Impuesto sobre Soc"
     ]
   ],
   "donante": [
@@ -30671,6 +31205,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-30",
       "Artículo 30. Beneficiarios del subsidio extraordinario "
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-101",
+      "Artículo 101. Funciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-148",
+      "Artículo 148. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicios de videovigilancia."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-48",
+      "Artículo 48. Servicios de investigación privada."
     ]
   ],
   "doctrinal": [
@@ -31235,6 +31793,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-9",
       "Artículo 9. Dotación del fondo de reserva."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-105",
+      "Artículo 105. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-104",
+      "Artículo 104. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-99",
+      "Artículo 99. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-37",
+      "Artículo 37. Relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-115",
+      "Artículo 115. Fondo de Compensación Interterritorial."
     ]
   ],
   "dora": [
@@ -31369,6 +31975,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación de la Ley 3/2013, de 4 de jun"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas para facilitar la ejecución del Re"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-16",
+      "Artículo 16. Compensación de costes al gestor de los ae"
     ]
   ],
   "dopaje": [
@@ -31939,6 +32557,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-67",
       "Artículo 67. Grupo consolidable de entidades asegurador"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "doctorados": [
@@ -32057,6 +32681,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title20",
       "art-356",
       "Artículo 356."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "doctoras": [
@@ -32193,6 +32823,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-22",
+      "Artículo 22. Representantes legales."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-28",
+      "Artículo 28. Requisitos generales."
     ]
   ],
   "domesticos": [
@@ -32897,6 +33539,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-28",
       "Artículo 28. Derecho a percepción del bono social por p"
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title3",
+      "art-15",
+      "Artículo 15. Daños en viviendas y enseres."
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title3",
+      "art-17",
+      "Artículo 17. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-1989-23009",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantía de suministro de agua y energía a "
     ]
   ],
   "domino": [
@@ -33251,6 +33917,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-14",
       "Artículo 14. Cotizaciones a derechos pasivos y a las mu"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-107",
+      "Artículo 107. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-108",
+      "Artículo 108. Cotización a derechos pasivos."
     ]
   ],
   "domiciliacion": [
@@ -33379,6 +34057,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-2001-20850",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de los contratos de t"
     ]
   ],
   "dolencias": [
@@ -33429,6 +34113,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-18",
       "Artículo 18. Informes complementarios."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "dominicales": [
@@ -33605,6 +34295,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-79",
       "Artículo 79. Procedimientos administrativos y judiciale"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-16-bis",
+      "Artículo 16 bis. Régimen de supervisión y sanción."
     ]
   ],
   "dolosas": [
@@ -33711,6 +34407,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-114",
       "Artículo 114. Tramitación."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "dondequiera": [
@@ -34427,6 +35129,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-23",
       "Artículo 23. Animales asilvestrados y animales vagabund"
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title3",
+      "art-15",
+      "Artículo 15. Daños en viviendas y enseres."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-51",
+      "Artículo 51. Actividades esenciales de la vida ordinari"
     ]
   ],
   "donantes": [
@@ -34767,6 +35481,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-100",
       "Artículo 100. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-82",
+      "Artículo 82. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-83",
+      "Artículo 83. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-90",
+      "Artículo 90. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-92",
+      "Artículo 92. Liquidación definitiva."
     ]
   ],
   "dor": [
@@ -34927,6 +35665,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-54",
       "Artículo 54. Cargas del Estado no asumidas por la Comun"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-37",
+      "Artículo 37. Relaciones de puestos de trabajo."
     ]
   ],
   "dotacional": [
@@ -35205,6 +35949,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-119",
       "Artículo 119. Dotación de Compensación de Insularidad."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "dotandolas": [
@@ -35439,6 +36189,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-108",
       "Artículo 108. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-81",
+      "Artículo 81. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-84",
+      "Artículo 84. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-89",
+      "Artículo 89. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-91",
+      "Artículo 91. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-97",
+      "Artículo 97. Otras compensaciones y subvenciones a las "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-99",
+      "Artículo 99. Normas de gestión presupuestaria de determ"
     ]
   ],
   "donadas": [
@@ -35471,6 +36257,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title28",
       "art-1363",
       "Artículo 1363."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-62",
+      "Artículo 62. Deducciones."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
     ]
   ],
   "domain": [
@@ -36183,6 +36981,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-7",
       "Artículo 7. Actas de ensayo."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-69",
+      "Artículo 69. Custodia de las armas y de sus documentaci"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-151",
+      "Artículo 151. Infracciones muy graves."
     ]
   ],
   "domicliaria": [
@@ -36255,6 +37071,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-23",
       "Artículo 23. Resolución de contratos."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-1",
+      "Artículo 1. De la responsabilidad civil."
     ]
   ],
   "dominacion": [
@@ -36343,6 +37165,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-30",
       "Artículo 30. Retribución y compensación económica."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-92",
+      "Artículo 92. Entregas a cuenta de las participaciones a"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-86",
+      "Artículo 86. Entregas a cuenta de las participaciones a"
     ]
   ],
   "dotan": [
@@ -36387,6 +37227,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-117",
       "Artículo 117. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-105",
+      "Artículo 105. Fondos de Compensación Interterritorial."
     ]
   ],
   "donasen": [
@@ -36663,6 +37509,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-29",
       "Artículo 29. Oferta."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title7",
+      "art-54",
+      "Artículo 54. Vigilancia del centro y control de accesos"
     ]
   ],
   "donada": [
@@ -36709,6 +37561,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Explotaciones de animales."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-105",
+      "Artículo 105. Daños morales complementarios por perjuic"
+    ],
+    [
+      "BOE-A-2000-4698",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de los propietarios o criadore"
     ]
   ],
   "dotarlo": [
@@ -37277,6 +38141,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Ingreso del porcentaje del rendimiento de l"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-100",
+      "Artículo 100. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-85",
+      "Artículo 85. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-113",
+      "Artículo 113. Participación de las Comunidades Autónoma"
     ]
   ],
   "dosificaciones": [
@@ -37585,6 +38473,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-76",
       "Artículo 76. Otras operaciones de endeudamiento."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title5",
+      "art-78",
+      "Artículo 78. Anticipos de Tesorería."
     ]
   ],
   "dolar": [
@@ -37711,6 +38605,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Explotaciones de animales."
+    ],
+    [
+      "BOE-A-2000-4698",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de los propietarios o criadore"
     ]
   ],
   "documentarla": [

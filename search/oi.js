@@ -1725,6 +1725,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title5",
+      "articulo-veinte-provision-de-puestos-de-trabajo",
+      "Artículo veinte. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title8",
+      "art-129",
+      "Artículo 129. Del Patrimonio Sindical Acumulado."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "oidos": [
@@ -2399,6 +2417,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "oidas": [
@@ -3067,6 +3091,42 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2005-3241",
+      "title2",
+      "art-6",
+      "Artículo 6. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "oicvm": [
@@ -3601,6 +3661,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title6",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-58",
+      "Artículo 58. Procedimiento de autorización matrimonial."
     ]
   ],
   "oiran": [
@@ -3715,6 +3781,24 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title2",
       "art-2",
       "Artículo 2. Régimen jurídico de la investigación técnic"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-17",
+      "Artículo 17. Entrega al capitán del informe de la inspe"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-18",
+      "Artículo 18. Denuncias."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-18-bis",
+      "Artículo 18 bis. Procedimientos para quejas en tierra r"
     ]
   ],
   "oirse": [

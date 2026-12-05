@@ -169,6 +169,12 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title2",
       "art-28",
       "Artículo 28. Aspectos financieros."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-103",
+      "Artículo 103. Liquidación definitiva de los recursos de"
     ]
   ],
   "cceguci": [
@@ -199,6 +205,14 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de las entidades beneficiarias."
+    ]
+  ],
+  "ccir": [
+    [
+      "BOE-A-1989-23009",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

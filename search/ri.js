@@ -359,6 +359,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-88",
       "Artículo 88. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-73",
+      "Artículo 73. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-74",
+      "Artículo 74. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "rios": [
@@ -2221,6 +2245,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "articulo-cuarenta-y-cinco",
       "Artículo cuarenta y cinco."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-29",
+      "Artículo 29. Compatibilidad con otros planes existentes"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen de personal, presupuestario, patri"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-75",
+      "Artículo 75. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-71",
+      "Artículo 71. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title8",
+      "art-119",
+      "Artículo 119. Escuela de Hacienda Pública."
     ]
   ],
   "rinones": [
@@ -3603,6 +3657,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-34",
       "Artículo 34. Pagos anticipados y abonos a cuenta."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de un suplemento de crédito en el"
     ]
   ],
   "rigen": [
@@ -5829,6 +5889,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-28",
+      "Artículo 28. Comprobación material de la inversión."
     ]
   ],
   "riego": [
@@ -6707,6 +6773,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "rinde": [
@@ -6993,6 +7065,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-12",
       "Artículo 12. Lugar y tiempo de las actuaciones."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-60",
+      "Artículo 60. Inscripción del régimen económico del matr"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "rite": [
@@ -7103,6 +7187,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-45",
       "Artículo 45. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-29",
+      "Artículo 29. Plan de choque de ahorro y gestión energét"
     ]
   ],
   "riegos": [
@@ -7389,6 +7479,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title3",
+      "art-6",
+      "Artículo 6. Creación y objeto de la Comisión de Riesgos"
     ]
   ],
   "rigurosa": [
@@ -7969,6 +8065,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-11",
       "Artículo 11. Observatorio de la gestión del agua en Esp"
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title3",
+      "art-22",
+      "Artículo 22. Incompatibilidades."
     ]
   ],
   "riberas": [
@@ -9223,6 +9325,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-103",
+      "Artículo 103. Carácter reservado de las investigaciones"
     ]
   ],
   "ritmos": [
@@ -9317,6 +9437,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-62",
+      "Artículo 62. Deducciones."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
     ]
   ],
   "rinv": [
@@ -9395,6 +9527,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-6",
       "Artículo 6. Sacrificio o matanza de animales."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-45",
+      "Artículo 45. Práctica religiosa."
     ]
   ],
   "riia": [
@@ -9605,6 +9743,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-49",
       "Artículo 49. Justificación de proyectos con varias admi"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-9",
+      "Artículo 9. La Presidencia."
     ]
   ],
   "ribadeo": [
@@ -10215,6 +10359,54 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-9",
       "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-2",
+      "Artículo 2. Distribución del Fondo Social Extraordinari"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-76",
+      "Artículo 76. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-90",
+      "Artículo 90. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-99",
+      "Artículo 99. Porcentajes de participación de las Comuni"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-101",
+      "Artículo 101. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-94",
+      "Artículo 94. Porcentajes de participación de las Comuni"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-96",
+      "Artículo 96. Participación de las Comunidades Autónomas"
     ]
   ],
   "rico": [
@@ -11129,6 +11321,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "risk": [
+    [
+      "BOE-A-2023-6083",
+      "title1",
+      "art-4",
+      "Artículo 4. Centro Nacional de Referencia de bienestar "
+    ]
+  ],
+  "riva": [
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ]
+  ],
+  "riscal": [
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ]
 };

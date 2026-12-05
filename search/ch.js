@@ -683,6 +683,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-101",
+      "Artículo 101. Tipos impositivos en el Impuesto sobre el"
     ]
   ],
   "champinones": [
@@ -707,6 +713,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-101",
+      "Artículo 101. Tipos impositivos en el Impuesto sobre el"
     ]
   ],
   "china": [
@@ -961,6 +973,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "chafarinas": [
@@ -1047,6 +1065,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-10",
       "Artículo 10. Verificación y justificación de las condic"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-101",
+      "Artículo 101. Tipos impositivos en el Impuesto sobre el"
     ]
   ],
   "children": [
@@ -1383,6 +1407,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title7",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-29",
+      "Artículo 29. Plan de choque de ahorro y gestión energét"
     ]
   ],
   "chera": [
@@ -2181,6 +2211,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "chabola": [

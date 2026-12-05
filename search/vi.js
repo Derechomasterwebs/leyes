@@ -8433,6 +8433,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-11",
+      "Artículo 11. La Dirección."
     ]
   ],
   "vicepresidente": [
@@ -11261,6 +11267,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-110",
+      "Artículo 110. Perjuicio moral por pérdida de calidad de"
     ]
   ],
   "vinculado": [
@@ -14047,6 +14059,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-60",
       "Artículo 60. Cómputo de plazos."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-2",
+      "Artículo 2. Autorización y control judicial."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title8",
+      "art-59",
+      "Artículo 59. Visitas a los centros de las organizacione"
     ]
   ],
   "visualizacion": [
@@ -14217,6 +14241,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-21",
       "Artículo 21. Conservación de las facturas y otros docum"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-29",
+      "Artículo 29. Plan de choque de ahorro y gestión energét"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title7",
+      "art-54",
+      "Artículo 54. Vigilancia del centro y control de accesos"
     ]
   ],
   "violencia": [
@@ -19377,6 +19413,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-42",
+      "Artículo 42. Visitas de familiares y otras personas."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
     ]
   ],
   "vivo": [
@@ -19871,6 +19919,66 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-36",
       "Artículo 36. Endeudamiento."
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title3",
+      "art-9",
+      "Artículo 9. Régimen presupuestario y de financiación y "
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-73",
+      "Artículo 73. Perjuicio particular por fallecimiento del"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-16-bis",
+      "Artículo 16 bis. Régimen de supervisión y sanción."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-47",
+      "Artículo 47. Deuda Pública."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-53",
+      "Artículo 53. Información sobre avales públicos otorgado"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title5",
+      "art-43",
+      "Artículo 43. Deuda Pública."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title5",
+      "art-46",
+      "Artículo 46. Deuda Pública."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title5",
+      "art-51",
+      "Artículo 51. Modificaciones del texto refundido de la L"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title5",
+      "art-58",
+      "Artículo 58. Límite de la Deuda Pública."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title5",
+      "art-72",
+      "Artículo 72. Préstamos del Estado al Crédito Oficial."
     ]
   ],
   "vii": [
@@ -22473,6 +22581,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-70",
       "Artículo 70. Infracciones."
+    ],
+    [
+      "BOE-A-2026-2727",
+      "title1",
+      "art-5",
+      "Artículo 5. Funcionamiento de la Mesa de coordinación s"
     ]
   ],
   "vincule": [
@@ -22825,6 +22939,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-13",
+      "Artículo 13. Puntos de Atención al Emprendedor."
     ]
   ],
   "viabilidad": [
@@ -24491,6 +24611,66 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-8",
       "Artículo 8. Información a facilitar por los proveedores"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title5",
+      "art-46",
+      "Artículo 46. Solicitud y examen para la delegación de t"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-40",
+      "Artículo 40. Horario."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-42",
+      "Artículo 42. Visitas de familiares y otras personas."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title6",
+      "art-50",
+      "Artículo 50. Inspección y control."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title8",
+      "art-59",
+      "Artículo 59. Visitas a los centros de las organizacione"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-69",
+      "Artículo 69. Tasa por homologación de centros, certific"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title5",
+      "art-40",
+      "Artículo 40. Libro de Visitas electrónico de la Inspecc"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-77",
+      "Artículo 77. Controles en el acceso a inmuebles."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-41",
+      "Artículo 41. Servicios de vigilancia y protección."
     ]
   ],
   "vivan": [
@@ -24685,6 +24865,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2000-4698",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "viceversa": [
@@ -25793,6 +25979,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-26-quater",
       "Artículo 26 quater. Tramitación."
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title3",
+      "art-16",
+      "Artículo 16. Beneficiarios."
     ]
   ],
   "videovigilancia": [
@@ -25837,6 +26029,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-5",
+      "Artículo 5. Actividades de seguridad privada."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividades compatibles."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicios de videovigilancia."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-46",
+      "Artículo 46. Servicios de instalación y mantenimiento."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-58",
+      "Artículo 58. Infracciones del personal que desempeñe fu"
     ]
   ],
   "victima": [
@@ -29325,6 +29547,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-82",
+      "Artículo 82. Tarifa del Impuesto sobre la Renta de las "
     ]
   ],
   "viniera": [
@@ -29777,6 +30005,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-veintinueve-situaciones-de-los-funcionarios",
+      "Artículo veintinueve. Situaciones de los funcionarios."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-17",
+      "Artículo 17. Prestación extraordinaria por cese de acti"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-36",
+      "Artículo 36. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-79",
+      "Artículo 79. Actuación en el exterior de inmuebles."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-41",
+      "Artículo 41. Servicios de vigilancia y protección."
     ]
   ],
   "vigesimoquinta": [
@@ -30863,6 +31139,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-treinta-y-uno-regimen-disciplinario",
+      "Artículo treinta y uno. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2020-17265",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "viii": [
@@ -32091,6 +32391,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-61",
+      "Artículo 61. Efectos de la venta en subasta."
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title2",
+      "art-11",
+      "Artículo 11. Contratos en nombre y representación de un"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "videoconferencias": [
@@ -32141,6 +32459,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-16",
       "Artículo 16. Sesiones."
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-9",
+      "Artículo 9. Convocatorias y sesiones."
     ]
   ],
   "visto": [
@@ -33321,6 +33645,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-11",
+      "Artículo 11. Presidencia del CAPECC."
     ]
   ],
   "vinculo": [
@@ -34061,6 +34391,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-67-bis",
       "Artículo 67 bis. Ayudas de asistencia social autorizada"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-44",
+      "Artículo 44. Inscripción de nacimiento y filiación."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-66",
+      "Artículo 66. Los hermanos."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title3",
+      "art-28",
+      "Artículo 28. Contenido de la solicitud de modificación "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos por mínimos"
     ]
   ],
   "vinculacion": [
@@ -35803,6 +36157,72 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "articulo-ciento-once-cotizacion-a-la-seguridad-social-desemp",
       "Artículo ciento once. Cotización a la Seguridad Social,"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title5",
+      "articulo-veintidos-fomento-de-la-promocion-interna",
+      "Artículo veintidós. Fomento de la promoción interna."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas extraordinarias en materia de prot"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-36",
+      "Artículo 36. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-37",
+      "Artículo 37. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title8",
+      "art-105",
+      "Artículo 105. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-40",
+      "Artículo 40. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title9",
+      "art-104",
+      "Artículo 104. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-47",
+      "Artículo 47. Revalorización y modificación de los valor"
     ]
   ],
   "videoconferencia": [
@@ -36099,6 +36519,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas extraordinarias aplicables a las pe"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title5",
+      "art-40",
+      "Artículo 40. Medidas extraordinarias aplicables a las p"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title5",
+      "art-41",
+      "Artículo 41. Medidas extraordinarias aplicables al func"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-16",
+      "Artículo 16. Constitución de sociedades de responsabili"
     ]
   ],
   "viajeros": [
@@ -37523,6 +37961,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2011-7630",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-91",
+      "Artículo 91. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del texto refundido de la Ley "
     ]
   ],
   "vial": [
@@ -38529,6 +38985,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "vicepresidentes": [
@@ -39083,6 +39545,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "articulo-veintidos-retribuciones-de-los-altos-cargos",
       "Artículo veintidós. Retribuciones de los altos cargos."
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-11",
+      "Artículo 11. Presidencia del CAPECC."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-21",
+      "Artículo 21. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-21",
+      "Artículo 21. Retribuciones de los altos cargos."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los Altos Cargos."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los altos cargos."
     ]
   ],
   "vinculan": [
@@ -39235,6 +39727,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "viviendas": [
@@ -41799,6 +42297,114 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "articulo-cuarenta-y-ocho-limitaciones-para-el-reconocimiento",
       "Artículo cuarenta y ocho. Limitaciones para el reconoci"
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantía mínima."
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title2",
+      "art-13",
+      "Artículo 13. Clases de pensiones y beneficiarios."
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title2",
+      "art-14",
+      "Artículo 14. Cuantía de las pensiones."
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title2",
+      "art-17",
+      "Artículo 17. Extinción de las pensiones."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-88",
+      "Artículo 88. Variable relativa a pensiones públicas a f"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-40",
+      "Artículo 40. Criterios para la actualización y modifica"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-46",
+      "Artículo 46. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-34",
+      "Artículo 34. Determinación inicial de pensiones especia"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones para el reconocimiento de com"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitaciones para el reconocimiento de los"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de pensiones especia"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitaciones para el reconocimiento de com"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitaciones para el reconocimiento de los"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-53",
+      "Artículo 53. Plazo de solicitud de los expedientes de l"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-56",
+      "Artículo 56. Compatibilidad de pensiones en favor de fa"
     ]
   ],
   "vinculara": [
@@ -42131,6 +42737,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1983-33957",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "viniendo": [
@@ -42381,6 +42999,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-12",
       "Artículo 12. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-56",
+      "Artículo 56. Compatibilidad de pensiones en favor de fa"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-57",
+      "Artículo 57. Transformación de las pensiones temporales"
     ]
   ],
   "vitalicia": [
@@ -42581,6 +43211,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10",
       "Artículo 10. Finalización y resolución del compromiso d"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-41",
+      "Artículo 41. Indemnización mediante renta vitalicia."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-42",
+      "Artículo 42. Cálculo de la renta vitalicia."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-89",
+      "Artículo 89. Duración de la variable de dependencia eco"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-113",
+      "Artículo 113. Gastos previsibles de asistencia sanitari"
     ]
   ],
   "vincula": [
@@ -43527,6 +44181,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
     ]
   ],
   "vinculantes": [
@@ -44231,6 +44891,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-27-bis",
       "Artículo 27 bis. Impuesto Complementario."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-60",
+      "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-61",
+      "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-66",
+      "Artículo 66. Competencia para imponer sanciones."
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de actuación del Agente Gestor."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title3",
+      "art-21",
+      "Artículo 21. Consultas escritas."
     ]
   ],
   "visados": [
@@ -44737,6 +45445,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-18",
       "Artículo 18. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-62",
+      "Artículo 62. Requisitos generales para la estancia o re"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-71-bis",
+      "Artículo 71 bis. Profesionales altamente cualificados t"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-75",
+      "Artículo 75. Visados de estancia y residencia."
     ]
   ],
   "viniese": [
@@ -46371,6 +47097,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-6",
+      "Artículo 6. Departamentos y servicios."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-9",
+      "Artículo 9. Dirección."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-40",
+      "Artículo 40. Horario."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-41",
+      "Artículo 41. Régimen de las comunicaciones."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-42",
+      "Artículo 42. Visitas de familiares y otras personas."
     ]
   ],
   "vicesecretario": [
@@ -47517,6 +48273,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos generales de las personas aspir"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-150",
+      "Artículo 150. Disposiciones comunes a los sistemas comu"
     ]
   ],
   "vivas": [
@@ -47645,6 +48407,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "viaductos": [
@@ -48303,6 +49071,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-23",
+      "Artículo 23. Régimen especial del criterio de caja."
     ]
   ],
   "viales": [
@@ -48991,6 +49765,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title13",
       "articulo-ciento-diecisiete",
       "Artículo ciento diecisiete."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "vinos": [
@@ -49907,6 +50693,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipos de aceitunas según el color."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "visitantes": [
@@ -50107,6 +50905,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Ferias, exposiciones y concursos, romer"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-11",
+      "Artículo 11. Unidad de seguridad."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes de los internos."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-42",
+      "Artículo 42. Visitas de familiares y otras personas."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividades compatibles."
     ]
   ],
   "visuales": [
@@ -50525,6 +51347,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "video": [
@@ -50719,6 +51547,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-24",
       "Artículo 24. Intercambio de información."
+    ],
+    [
+      "BOE-A-1989-23009",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1989-23009",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title5",
+      "art-40",
+      "Artículo 40. Medidas extraordinarias aplicables a las p"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-39",
+      "Artículo 39. Ambito material."
     ]
   ],
   "videocasetes": [
@@ -50733,6 +51585,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "viniesen": [
@@ -51671,6 +52529,78 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2000-17213",
+      "title1",
+      "art-1",
+      "Artículo 1. Forma de documentación de las actuaciones n"
+    ],
+    [
+      "BOE-A-2020-17265",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-10",
+      "Artículo 10. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-61",
+      "Artículo 61. Tributación mínima."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-75",
+      "Artículo 75. Revisión de las tasas aplicables al sistem"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-37",
+      "Artículo 37. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias especificas en materia de modi"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-40",
+      "Artículo 40. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-27",
+      "Artículo 27. Incentivos fiscales para inversiones en em"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-71",
+      "Artículo 71. Autorización de residencia para profesiona"
     ]
   ],
   "visadas": [
@@ -52143,6 +53073,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-22",
+      "Artículo 22. Venta multinivel."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-52",
+      "Artículo 52. Modificaciones del Texto Refundido de Clas"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-58",
+      "Artículo 58. Infracciones del personal que desempeñe fu"
     ]
   ],
   "viajen": [
@@ -53005,6 +53959,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Colectivos de especial protección."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-67",
+      "Artículo 67. Principios de actuación."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-152",
+      "Artículo 152. Infracciones graves."
     ]
   ],
   "vizcaya": [
@@ -53085,6 +54051,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "violentando": [
@@ -53563,6 +54535,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Definición de masa madre de cultivo."
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title4",
+      "art-19",
+      "Artículo 19. Beneficiarios."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title5",
+      "art-47",
+      "Artículo 47. Información de la evolución de la Deuda de"
     ]
   ],
   "vinieren": [
@@ -53607,6 +54591,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-53",
+      "Artículo 53. Cambio de apellidos mediante declaración d"
     ]
   ],
   "vigesimo": [
@@ -54311,6 +55301,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "viese": [
@@ -54963,6 +55959,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title4",
+      "art-37",
+      "Artículo 37. Concesión de créditos extraordinarios en e"
     ]
   ],
   "visibilidad": [
@@ -55517,6 +56519,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-102",
+      "Artículo 102. Grados de perjuicio estético."
     ]
   ],
   "viario": [
@@ -56225,6 +57233,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-5",
       "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de las normas sobre gestión p"
     ]
   ],
   "vicesecretaria": [
@@ -56413,6 +57433,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-12",
       "Artículo 12. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2024-3797",
+      "title1",
+      "art-5",
+      "Artículo 5. Secretaría General Técnica."
     ]
   ],
   "vitales": [
@@ -57213,6 +58239,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantía del suministro."
     ]
   ],
   "vitalicios": [
@@ -57301,6 +58333,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-28",
       "Artículo 28. Derecho a percepción del bono social por p"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title1",
+      "art-5",
+      "Artículo 5. Mesa de coordinación."
     ]
   ],
   "vicerrectoras": [
@@ -57529,6 +58567,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-16",
       "Artículo 16. Beneficiarios en caso de fallecimiento, se"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-55",
+      "Artículo 55. Ámbito de cobertura en MUFACE, MUGEJU e IS"
     ]
   ],
   "viudas": [
@@ -57621,6 +58665,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-19",
       "Artículo 19. Suministro de información."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones esp"
     ]
   ],
   "vitalicio": [
@@ -57755,6 +58805,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Bienes y derechos exentos."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-114",
+      "Artículo 114. Resarcimiento de los gastos de asistencia"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-122",
+      "Artículo 122. Sustitución de la indemnización de ayuda "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-57",
+      "Artículo 57. Transformación de las pensiones temporales"
     ]
   ],
   "videollamada": [
@@ -57935,6 +59003,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-15",
       "Artículo 15. Comercialización del pan en el punto de ve"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
     ]
   ],
   "vinagre": [
@@ -58259,6 +59333,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-7",
       "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-19",
+      "Artículo 19. Organización de los Registros."
     ]
   ],
   "viere": [
@@ -58395,6 +59475,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title52",
       "art-875",
       "Artículo 875."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "viudo": [
@@ -58577,6 +59663,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-48",
       "Artículo 48. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-36",
+      "Artículo 36. Sujetos perjudicados."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-62",
+      "Artículo 62. Categorías de perjudicados."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-63",
+      "Artículo 63. El cónyuge viudo."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-90",
+      "Artículo 90. Duración de la dependencia económica del c"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos por mín"
     ]
   ],
   "viuda": [
@@ -58747,6 +59863,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "articulo-cuarenta-y-ocho-limitaciones-para-el-reconocimiento",
       "Artículo cuarenta y ocho. Limitaciones para el reconoci"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitaciones para el reconocimiento de los"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitaciones para el reconocimiento de los"
     ]
   ],
   "visibles": [
@@ -59025,6 +60153,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-18",
       "Art. 18. Etiquetado y rotulación."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-102",
+      "Artículo 102. Grados de perjuicio estético."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-29",
+      "Artículo 29. Plan de choque de ahorro y gestión energét"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-130",
+      "Artículo 130. Enumeración de medidas de seguridad."
     ]
   ],
   "vispera": [
@@ -59075,6 +60221,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-80",
       "Artículo 80. Contenido de la gestión."
+    ],
+    [
+      "BOE-A-2001-20850",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de los contratos de t"
     ]
   ],
   "vibraciones": [
@@ -60077,6 +61229,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-34",
       "Artículo 34. Autenticidad, seguridad y confidencialidad"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title4",
+      "art-36",
+      "Artículo 36. Medidas laborales excepcionales en el ámbi"
     ]
   ],
   "viveros": [
@@ -60447,6 +61605,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "vigesimocuarta": [
@@ -62177,6 +63341,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-73",
+      "Artículo 73. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-74",
+      "Artículo 74. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "visitante": [
@@ -62263,6 +63451,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-42",
+      "Artículo 42. Visitas de familiares y otras personas."
     ]
   ],
   "viceconsejeria": [
@@ -62271,6 +63465,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-10",
       "Artículo 10. Consejo Rector."
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del CAPECC."
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-5",
+      "Artículo 5. Comité Ejecutivo."
     ]
   ],
   "visceras": [
@@ -63143,6 +64349,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "vise": [
@@ -63213,6 +64431,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-107",
       "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "viceconsul": [
@@ -63431,6 +64655,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-292",
       "Artículo 292."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-32",
+      "Artículo 32. Vehículos."
     ]
   ],
   "viveres": [
@@ -63523,6 +64753,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias especificas en materia de modi"
     ]
   ],
   "viejo": [
@@ -63975,6 +65223,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "vilagarcia": [
@@ -64013,6 +65267,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-88",
       "Artículo 88. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-73",
+      "Artículo 73. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-74",
+      "Artículo 74. Coeficientes correctores de aplicación a l"
     ]
   ],
   "vic": [
@@ -64205,6 +65471,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2020-15876",
+      "title3",
+      "art-9",
+      "Artículo 9. Ajustes en la cantidad de derechos de emisi"
     ]
   ],
   "visualiza": [
@@ -64545,6 +65817,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title20",
       "art-340",
       "Artículo 340."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-66",
+      "Artículo 66. Certificado médico de defunción."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-67",
+      "Artículo 67. Supuestos especiales de inscripción de la "
     ]
   ],
   "violando": [
@@ -65281,6 +66565,354 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-131",
       "Artículo 131."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-17",
+      "Artículo 17. Apertura de sucursales."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-25",
+      "Artículo 25. Armeros."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-26",
+      "Artículo 26. Armas reglamentarias."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-33",
+      "Artículo 33. Dotación y funciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-37",
+      "Artículo 37. Otros medios de transporte."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-38",
+      "Artículo 38. Transporte de explosivos y objetos peligro"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-49",
+      "Artículo 49. Servicio de custodia de llaves."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-52",
+      "Artículo 52. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-54",
+      "Artículo 54. Requisitos específicos."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-56",
+      "Artículo 56. Formación previa."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-57",
+      "Artículo 57. Formación permanente."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-61",
+      "Artículo 61. Licencias de armas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-70",
+      "Artículo 70. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-71",
+      "Artículo 71. Funciones y ejercicio de las mismas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-72",
+      "Artículo 72. Comprobaciones previas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-73",
+      "Artículo 73. Diligencia."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-74",
+      "Artículo 74. Sustituciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-75",
+      "Artículo 75. Equipos caninos."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-76",
+      "Artículo 76. Prevenciones y actuaciones en casos de del"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-77",
+      "Artículo 77. Controles en el acceso a inmuebles."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-78",
+      "Artículo 78. Represión del tráfico de estupefacientes."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-79",
+      "Artículo 79. Actuación en el exterior de inmuebles."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-80",
+      "Artículo 80. Servicio en polígonos industriales o urban"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-81",
+      "Artículo 81. Prestación de servicios con armas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-82",
+      "Artículo 82. Depósito de las armas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-83",
+      "Artículo 83. Responsabilidad por la custodia de las arm"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-84",
+      "Artículo 84. Ejercicios de tiro."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-85",
+      "Artículo 85. Pruebas psicotécnicas periódicas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-86",
+      "Artículo 86. Arma de fuego y medios de defensa."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-87",
+      "Artículo 87. Uniforme y distintivos."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-90",
+      "Artículo 90. Uso de armas y ejercicios de tiro."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-91",
+      "Artículo 91. Régimen general."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-94",
+      "Artículo 94. Régimen general."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-96",
+      "Artículo 96. Supuestos de existencia obligatoria."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-98",
+      "Artículo 98. Subsanación de deficiencias o anomalías."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-112",
+      "Artículo 112. Enumeración de los servicios o sistemas y"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-114",
+      "Artículo 114. Servicio sustitutorio de vigilantes de se"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-116",
+      "Artículo 116. Cometidos del departamento de seguridad."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-118",
+      "Artículo 118. Dispensa del servicio de vigilantes de se"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-120",
+      "Artículo 120. Medidas de seguridad concretas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-122",
+      "Artículo 122. Cajas fuertes, dispensadores de efectivo "
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-124",
+      "Artículo 124. Oficinas de cambio de divisas y módulos t"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-136",
+      "Artículo 136. Autorización."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-149",
+      "Artículo 149. Infracciones graves."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-152",
+      "Artículo 152. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-26",
+      "Artículo 26. Profesiones de seguridad privada."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-29",
+      "Artículo 29. Formación."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-32",
+      "Artículo 32. Vigilantes de seguridad y su especialidad."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-33",
+      "Artículo 33. Escoltas privados."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-34",
+      "Artículo 34. Guardas rurales y sus especialidades."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-38",
+      "Artículo 38. Prestación de los servicios de seguridad p"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-39",
+      "Artículo 39. Forma de prestación."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-41",
+      "Artículo 41. Servicios de vigilancia y protección."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicios de videovigilancia."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-44",
+      "Artículo 44. Servicios de depósito de seguridad."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-45",
+      "Artículo 45. Servicios de transporte de seguridad."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-47",
+      "Artículo 47. Servicios de gestión de alarmas."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones de las empresas que desarroll"
     ]
   ],
   "virtudes": [
@@ -65339,6 +66971,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho de reunión y manifestación."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-87",
+      "Artículo 87. Uniforme y distintivos."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-39",
+      "Artículo 39. Forma de prestación."
     ]
   ],
   "vij": [
@@ -65397,6 +67047,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Tráfico."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicios de videovigilancia."
     ]
   ],
   "viral": [
@@ -65515,6 +67171,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Funciones de las Comunidades Autónomas."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-14",
+      "Artículo 14. Departamento de Patentes, Diseños e Inform"
     ]
   ],
   "vicealmirante": [
@@ -65983,6 +67645,72 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-25",
+      "Artículo 25. Armeros."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-33",
+      "Artículo 33. Dotación y funciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-49",
+      "Artículo 49. Servicio de custodia de llaves."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-57",
+      "Artículo 57. Formación permanente."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-62",
+      "Artículo 62. Habilitación múltiple."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-70",
+      "Artículo 70. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-71",
+      "Artículo 71. Funciones y ejercicio de las mismas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-74",
+      "Artículo 74. Sustituciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-83",
+      "Artículo 83. Responsabilidad por la custodia de las arm"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-84",
+      "Artículo 84. Ejercicios de tiro."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-26",
+      "Artículo 26. Profesiones de seguridad privada."
     ]
   ],
   "visiten": [
@@ -66567,6 +68295,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipos de aceitunas según el color."
+    ]
+  ],
+  "vigil": [
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-45",
+      "Artículo 45. Indemnización por secuelas en caso de fall"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-113",
+      "Artículo 113. Gastos previsibles de asistencia sanitari"
+    ]
+  ],
+  "vitrina": [
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ]
+  ],
+  "videosensor": [
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-121",
+      "Artículo 121. Requisitos de las cámaras acorazadas y de"
     ]
   ]
 };

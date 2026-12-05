@@ -20,5 +20,13 @@ window.BOE_SEARCH_SHARDS["ua"] = {
       "art-52",
       "Artículo 52. Responsables de las infracciones."
     ]
+  ],
+  "uab": [
+    [
+      "BOE-A-2026-2727",
+      "title1",
+      "art-7",
+      "Artículo 7. Centro Nacional de Referencia de bienestar "
+    ]
   ]
 };

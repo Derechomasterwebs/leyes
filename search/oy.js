@@ -181,6 +181,24 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios de transparencia, de participaci"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-120",
+      "Artículo 120. Medidas de seguridad concretas."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-70",
+      "Artículo 70. Ejecutoriedad."
     ]
   ],
   "oyente": [

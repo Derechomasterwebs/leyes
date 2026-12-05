@@ -115,6 +115,12 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title2",
       "art-2",
       "Artículo 2. Reequilibrio económico de los contratos de "
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-3",
+      "Artículo 3. Destino del superávit de las entidades loca"
     ]
   ]
 };

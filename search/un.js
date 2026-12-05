@@ -2317,6 +2317,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-2023-6083",
+      "title1",
+      "art-2",
+      "Artículo 2. Intercambio de información y puntos de cont"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-94",
+      "Artículo 94. Régimen general."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-153",
+      "Artículo 153. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividades compatibles."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-39",
+      "Artículo 39. Forma de prestación."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones de las empresas que desarroll"
     ]
   ],
   "unicamente": [
@@ -4261,6 +4303,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-7",
       "Artículo 7. Pago de la compensación."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title2",
+      "art-5",
+      "Artículo 5. Ejercicio de la actividad y potestades admi"
     ]
   ],
   "universal": [
@@ -6709,6 +6757,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-siete-del-presupuesto-resumen-de-la-mutualidad-naci",
       "Artículo siete. Del presupuesto resumen de la Mutualida"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-6",
+      "Artículo 6. Presupuesto del Banco de España."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-7",
+      "Artículo 7. Presupuesto del Banco de España."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-6",
+      "Artículo 6. Del Presupuesto resumen de la Mutualidad Na"
     ]
   ],
   "unidades": [
@@ -13435,6 +13507,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "articulo-treinta-y-siete-requisitos-para-la-determinacion-o-",
       "Artículo treinta y siete. Requisitos para la determinac"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-33",
+      "Artículo 33. Determinación o modificación de retribucio"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-31",
+      "Artículo 31. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos para la modificación de retribu"
     ]
   ],
   "unilaterales": [
@@ -14225,6 +14321,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-27",
       "Artículo 27. Régimen tributario de las agrupaciones, un"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title5",
+      "art-42",
+      "Artículo 42. Uniones de empresarios."
     ]
   ],
   "unanimemente": [
@@ -14643,6 +14745,114 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "articulo-noventa-y-seis-informacion-a-suministrar-por-las-co",
       "Artículo noventa y seis. Información a suministrar por "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-76",
+      "Artículo 76. Régimen jurídico y saldos deudores."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-90",
+      "Artículo 90. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-91",
+      "Artículo 91. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-92",
+      "Artículo 92. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-98",
+      "Artículo 98. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-89",
+      "Artículo 89. Porcentaje de participación de las Provinc"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-90",
+      "Artículo 90. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de las Provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-92",
+      "Artículo 92. Entregas a cuenta de las participaciones a"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-96",
+      "Artículo 96. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-101",
+      "Artículo 101. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-85",
+      "Artículo 85. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-86",
+      "Artículo 86. Entregas a cuenta de las participaciones a"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-90",
+      "Artículo 90. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-96",
+      "Artículo 96. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-109",
+      "Artículo 109. Participación de las provincias, Comunida"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-110",
+      "Artículo 110. Asunción por los Ayuntamientos de la reca"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-113",
+      "Artículo 113. Participación de las Comunidades Autónoma"
     ]
   ],
   "universalmente": [
@@ -15741,6 +15951,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1990-24962",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2024-3797",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Derechos de la Infanci"
     ]
   ],
   "undecima": [
@@ -16097,6 +16319,78 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de las autoridades reguladoras"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title2",
+      "art-14",
+      "Artículo 14. Separación de actividades."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title7",
+      "art-42",
+      "Artículo 42. Acceso a las redes de distribución."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-44",
+      "Artículo 44. Suministro."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-60",
+      "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-20850",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-59",
+      "Artículo 59. Límites de reducción en la base imponible "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-90",
+      "Artículo 90. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-75",
+      "Artículo 75. Impuesto sobre el Valor Añadido."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-30",
+      "Artículo 30. Reducciones y bonificaciones de cuotas a l"
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "universalidad": [
@@ -17381,6 +17675,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "articulo-cuarenta-determinacion-inicial-de-pensiones-de-case",
       "Artículo cuarenta. Determinación inicial de pensiones d"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación de títulos multiviaje y bonificaci"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "unesco": [
@@ -18233,6 +18539,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-17",
+      "Artículo 17. Peajes de acceso a las redes."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-44",
+      "Artículo 44. Suministro."
     ]
   ],
   "unitaria": [
@@ -18649,6 +18967,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-4",
       "Artículo 4. Naturaleza de la Mutualidad General de Func"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-68",
+      "Artículo 68. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "unida": [
@@ -18921,6 +19251,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-81",
       "Artículo 81. Competencia, legitimación y postulación."
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title2",
+      "art-13",
+      "Artículo 13. Clases de pensiones y beneficiarios."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-27",
+      "Artículo 27. Incentivos fiscales para inversiones en em"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-124",
+      "Artículo 124. Oficinas de cambio de divisas y módulos t"
     ]
   ],
   "unido": [
@@ -19307,6 +19655,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-127-ter",
       "Artículo 127 ter."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "unipersonales": [
@@ -19723,6 +20083,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-6",
+      "Artículo 6. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-11",
+      "Artículo 11. Cuentas anuales del emprendedor individual"
     ]
   ],
   "unspsc": [
@@ -20627,6 +20999,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-82",
       "Artículo 82. Descuentos en el año 2025 a consumidores d"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "uniformidad": [
@@ -20797,6 +21175,54 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Evaluación de la discapacidad."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-150",
+      "Artículo 150. Infracciones leves."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-153",
+      "Artículo 153. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias de la Administración General "
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-26",
+      "Artículo 26. Profesiones de seguridad privada."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-32",
+      "Artículo 32. Vigilantes de seguridad y su especialidad."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-33",
+      "Artículo 33. Escoltas privados."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones de las empresas que desarroll"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-58",
+      "Artículo 58. Infracciones del personal que desempeñe fu"
     ]
   ],
   "univoca": [
@@ -21017,6 +21443,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-38",
       "Artículo 38. Modificación del momento y plazo para apor"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-74",
+      "Artículo 74. Deducción por inversiones, creación de emp"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-70",
+      "Artículo 70. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-90",
+      "Artículo 90. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
     ]
   ],
   "unifamiliares": [
@@ -21345,6 +21795,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-54",
+      "Artículo 54. Cambio de apellidos o de identidad mediant"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "undecies": [
@@ -21413,6 +21875,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title10",
       "art-83",
       "Artículo 83. Información de supervisión y publicación d"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-23",
+      "Artículo 23. Régimen especial del criterio de caja."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen especial de devengo del Impuesto G"
     ]
   ],
   "unvicies": [
@@ -21719,6 +22193,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "unit": [
@@ -22509,6 +22995,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-18",
       "Artículo 18. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title2",
+      "art-14",
+      "Artículo 14. Autorización de los costes de personal doc"
     ]
   ],
   "universales": [
@@ -22765,6 +23257,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-16",
+      "Artículo 16. Constitución de sociedades de responsabili"
     ]
   ],
   "uniforme": [
@@ -23295,6 +23793,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-8",
       "Artículo 8. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title7",
+      "art-39",
+      "Artículo 39. Regulación de la distribución."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho de reunión y manifestación."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title4",
+      "art-25",
+      "Artículo 25. Uso del uniforme y de armas."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-71-bis",
+      "Artículo 71 bis. Profesionales altamente cualificados t"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-75",
+      "Artículo 75. Visados de estancia y residencia."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-87",
+      "Artículo 87. Uniforme y distintivos."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-39",
+      "Artículo 39. Forma de prestación."
     ]
   ],
   "unan": [
@@ -23815,6 +24355,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de último recurso."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title8",
+      "art-105",
+      "Artículo 105. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title9",
+      "art-104",
+      "Artículo 104. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "unificar": [
@@ -23907,6 +24483,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-22",
       "Artículo 22. Características del Libro de Registro de S"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title7",
+      "articulo-veintisiete-racionalizacion-de-la-estructura-de-cue",
+      "Artículo veintisiete. Racionalización de la estructura "
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-51",
+      "Artículo 51. Normas técnicas y de seguridad de las inst"
     ]
   ],
   "unira": [
@@ -24275,6 +24863,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-16",
+      "Artículo 16. Discrepancias."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-32",
+      "Artículo 32. De la omisión de intervención."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de las normas sobre gestión p"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "unidos": [
@@ -24607,6 +25225,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title3",
+      "art-16",
+      "Artículo 16. Beneficiarios."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-97",
+      "Artículo 97. Otras compensaciones y subvenciones a las "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-95",
+      "Artículo 95. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-89",
+      "Artículo 89. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title5",
+      "art-78",
+      "Artículo 78. Anticipos de Tesorería."
     ]
   ],
   "unificadas": [
@@ -24731,6 +25379,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "articulo-ochenta-y-nueve-participacion-de-las-provincias-com",
       "Artículo ochenta y nueve. Participación de las Provinci"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-92",
+      "Artículo 92. Entregas a cuenta de las participaciones a"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-109",
+      "Artículo 109. Participación de las provincias, Comunida"
     ]
   ],
   "unicameral": [
@@ -24795,6 +25455,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-69",
       "Artículo 69. Agotamiento de la vía administrativa previ"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-32",
+      "Artículo 32. De la omisión de intervención."
     ]
   ],
   "unipersonal": [
@@ -25013,6 +25679,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-48",
       "Artículo 48. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-9",
+      "Artículo 9. La Presidencia."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos por mín"
     ]
   ],
   "unifican": [
@@ -25409,6 +26093,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-6",
       "Artículo 6. Autorización para la instalación de sistema"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title7",
+      "articulo-veintisiete-racionalizacion-de-la-estructura-de-cue",
+      "Artículo veintisiete. Racionalización de la estructura "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "unifilar": [
@@ -25699,6 +26395,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "unaime": [
@@ -26047,6 +26749,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ]
+  ],
+  "uniformado": [
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-39",
+      "Artículo 39. Forma de prestación."
     ]
   ]
 };

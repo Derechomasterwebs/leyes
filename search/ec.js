@@ -7647,6 +7647,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-9",
       "Artículo 9. Dirección General de Pesca Sostenible."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-2",
+      "Artículo 2(1). De la aprobación de los estados de gasto"
     ]
   ],
   "economias": [
@@ -8779,6 +8785,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "ecologicamente": [
@@ -8887,6 +8899,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
       "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-61",
+      "Artículo 61. Inscripción de la separación, nulidad y di"
     ]
   ],
   "ecologico": [
@@ -11117,6 +11135,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-85",
       "Artículo 85. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivam": [
@@ -11155,6 +11179,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-86",
       "Artículo 86. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "eciiee": [
@@ -11307,6 +11337,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-96",
       "Artículo 96. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-80",
+      "Artículo 80. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ecirpfp": [
@@ -11345,6 +11399,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-93",
       "Artículo 93. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-85",
+      "Artículo 85. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivap": [
@@ -11383,6 +11443,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-94",
       "Artículo 94. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "ecd": [
@@ -11883,6 +11949,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "articulo-cuarenta-y-ocho",
       "Artículo cuarenta y ocho."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title9",
+      "art-91",
+      "Artículo 91. Rectificación de los asientos por procedim"
     ]
   ],
   "ectima": [

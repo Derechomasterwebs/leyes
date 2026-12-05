@@ -549,6 +549,30 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title6",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-2",
+      "Artículo 2. De la obligación de asegurarse."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-73",
+      "Artículo 73. Impuesto sobre vehículos de tracción mecán"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-122",
+      "Artículo 122. Cajas fuertes, dispensadores de efectivo "
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-127",
+      "Artículo 127. Medidas de seguridad aplicables."
     ]
   ],
   "kilovatio": [
@@ -563,6 +587,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de último recurso."
     ]
   ],
   "kilometros": [
@@ -1021,6 +1051,24 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-2",
       "Artículo 2. Reequilibrio económico de los contratos de "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-93",
+      "Artículo 93. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-87",
+      "Artículo 87. Subvenciones a las Entidades Locales por s"
     ]
   ],
   "kilogramo": [
@@ -1179,6 +1227,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-103",
+      "Artículo 103. Tipos impositivos de los Impuestos Especi"
     ]
   ],
   "kioto": [
@@ -1425,6 +1479,24 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title7",
       "articulo-noventa-y-uno-subvenciones-a-las-entidades-locales-",
       "Artículo noventa y uno. Subvenciones a las Entidades Lo"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-112",
+      "Artículo 112. Crédito a favor de Entidades Locales por "
     ]
   ],
   "kilotoneladas": [
@@ -1615,6 +1687,14 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-74",
       "Artículo 74."
+    ]
+  ],
+  "kilometricas": [
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ]
 };

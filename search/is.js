@@ -2041,6 +2041,24 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-81",
       "Artículo 81. Modificación del Real Decreto-ley 20/2021,"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title5",
+      "articulo-veinte-provision-de-puestos-de-trabajo",
+      "Artículo veinte. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2022, "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
     ]
   ],
   "islenos": [
@@ -2743,6 +2761,30 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-107",
+      "Artículo 107. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title8",
+      "art-106",
+      "Artículo 106. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title9",
+      "art-105",
+      "Artículo 105. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-55",
+      "Artículo 55. Ámbito de cobertura en MUFACE, MUGEJU e IS"
     ]
   ],
   "isciii": [
@@ -2757,6 +2799,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-3",
       "Artículo 3. La Secretaría General de Investigación."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title4",
+      "art-37",
+      "Artículo 37. Concesión de créditos extraordinarios en e"
     ]
   ],
   "isobata": [

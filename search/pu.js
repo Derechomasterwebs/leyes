@@ -19831,6 +19831,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title7",
+      "art-43",
+      "Artículo 43. Líneas directas."
+    ],
+    [
+      "BOE-A-2023-6083",
+      "title1",
+      "art-4",
+      "Artículo 4. Centro Nacional de Referencia de bienestar "
     ]
   ],
   "puesto": [
@@ -21145,6 +21157,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Prácticas permitidas."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-81",
+      "Artículo 81. Impuesto sobre el Alcohol y Bebidas Deriva"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-78",
+      "Artículo 78. Impuesto sobre el alcohol y bebidas deriva"
     ]
   ],
   "publicitarias": [
@@ -21453,6 +21477,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-8",
       "Artículo 8. Estructura básica del organismo autónomo."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-79",
+      "Artículo 79. Tipos de gravamen para personas físicas no"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-87",
+      "Artículo 87. Tipos de gravamen en el Impuesto sobre Soc"
     ]
   ],
   "publicara": [
@@ -23345,6 +23381,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-196",
       "Artículo 196."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantía de suministro de agua y energía a "
     ]
   ],
   "publicacion": [
@@ -27015,6 +27057,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-50",
       "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title5",
+      "art-33",
+      "Artículo 33. Operador del mercado."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-128",
+      "Artículo 128. Exhibiciones o subastas ocasionales."
     ]
   ],
   "publicitaria": [
@@ -27987,6 +28041,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-29",
+      "Artículo 29. Plan de choque de ahorro y gestión energét"
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-15",
+      "Artículo 15. Seguimiento de las pruebas."
+    ],
+    [
+      "BOE-A-2025-26699",
+      "title1",
+      "art-5",
+      "Artículo 5. Convocatoria y desarrollo de las sesiones."
     ]
   ],
   "puestas": [
@@ -28805,6 +28877,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title3",
+      "art-38",
+      "Artículo 38. Informes de actuación."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title3",
+      "art-38-bis",
+      "Artículo 38 bis. Medidas de corrección de anomalías det"
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title1",
+      "art-5",
+      "Artículo 5. Sujeción al régimen general de control."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-135",
+      "Artículo 135. Revisión. Libro-catálogo."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-47",
+      "Artículo 47. Servicios de gestión de alarmas."
     ]
   ],
   "puntualidad": [
@@ -28885,6 +28987,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "publicandose": [
@@ -31507,6 +31615,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-27",
       "Artículo 27. Capital social y fondo mutual."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-8",
+      "Artículo 8. Eficacia de la limitación de responsabilida"
     ]
   ],
   "punibles": [
@@ -31853,6 +31979,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-quinto",
+      "Artículo quinto."
     ]
   ],
   "pueblo": [
@@ -33313,6 +33445,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title5",
+      "art-41",
+      "Artículo 41. Medidas extraordinarias aplicables al func"
     ]
   ],
   "publicarlas": [
@@ -33515,6 +33653,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title20",
       "art-326",
       "Artículo 326."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title5",
+      "art-33",
+      "Artículo 33. Operador del mercado."
     ]
   ],
   "publicarlo": [
@@ -34781,6 +34925,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-41",
       "Artículo 41. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "publicandolos": [
@@ -35745,6 +35901,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-113",
       "Artículo 113."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-59",
+      "Artículo 59. Protección nacional temporal de las indica"
     ]
   ],
   "puros": [
@@ -35849,6 +36011,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "articulo-treinta",
       "Artículo treinta."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-103",
+      "Artículo 103. Tipos impositivos de los Impuestos Especi"
     ]
   ],
   "puritos": [
@@ -36297,6 +36465,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-29",
+      "Artículo 29. Plan de choque de ahorro y gestión energét"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-120",
+      "Artículo 120. Medidas de seguridad concretas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-124",
+      "Artículo 124. Oficinas de cambio de divisas y módulos t"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-127",
+      "Artículo 127. Medidas de seguridad aplicables."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividades compatibles."
     ]
   ],
   "puntuales": [
@@ -36515,6 +36713,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-9",
       "Artículo 9. Tasas en materia de telecomunicaciones."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "punible": [
@@ -36697,6 +36901,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos generales."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-22",
+      "Artículo 22. Representantes legales."
     ]
   ],
   "pudiesen": [
@@ -37071,6 +37293,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title7",
+      "art-57",
+      "Artículo 57. Contención o separación preventiva de inte"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "pudiere": [
@@ -38055,6 +38289,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title39",
       "art-790",
       "Artículo 790."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "puso": [
@@ -38355,6 +38595,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-120",
+      "Artículo 120. Medidas de seguridad concretas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-121",
+      "Artículo 121. Requisitos de las cámaras acorazadas y de"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-122",
+      "Artículo 122. Cajas fuertes, dispensadores de efectivo "
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-127",
+      "Artículo 127. Medidas de seguridad aplicables."
     ]
   ],
   "publicitadas": [
@@ -38573,6 +38837,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-11",
+      "Artículo 11. Contratación directa de inversiones."
     ]
   ],
   "purificado": [
@@ -38723,6 +38993,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-36",
       "Artículo 36. Subasta presencial."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-56",
+      "Artículo 56. Concepto."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-58",
+      "Artículo 58. Oferta de venta en subasta."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-33",
+      "Artículo 33. Suspensión de plazos en el ámbito tributar"
     ]
   ],
   "punta": [
@@ -38927,6 +39215,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-14",
       "Artículo 14. Procedimiento para la obtención del Sello "
+    ],
+    [
+      "BOE-A-2023-6083",
+      "title1",
+      "art-4",
+      "Artículo 4. Centro Nacional de Referencia de bienestar "
     ]
   ],
   "publicandolas": [
@@ -39101,6 +39395,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
     ]
   ],
   "puntualmente": [
@@ -39259,6 +39559,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-31",
       "Artículo 31. Informe y revisión."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-40",
+      "Artículo 40. Horario."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title3",
+      "art-21",
+      "Artículo 21. Residencia y domicilio."
     ]
   ],
   "puntuaciones": [
@@ -41035,6 +41347,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-10",
       "Artículo 10. Publicidad y promoción de labores del taba"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-120",
+      "Artículo 120. Medidas de seguridad concretas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-124",
+      "Artículo 124. Oficinas de cambio de divisas y módulos t"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-127",
+      "Artículo 127. Medidas de seguridad aplicables."
     ]
   ],
   "pulsacion": [
@@ -41231,6 +41561,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-10",
       "Artículo 10. Criterios objetivos de concesión de las su"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title5",
+      "articulo-veinte-provision-de-puestos-de-trabajo",
+      "Artículo veinte. Provisión de puestos de trabajo."
     ]
   ],
   "publicitaren": [

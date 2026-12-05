@@ -4119,6 +4119,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-54",
+      "Artículo 54. Autorización."
     ]
   ],
   "equivalencia": [
@@ -5269,6 +5275,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-58",
       "Artículo 58. Obligación de disponer del margen de solve"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title7",
+      "art-39",
+      "Artículo 39. Regulación de la distribución."
     ]
   ],
   "equidad": [
@@ -6327,6 +6339,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-60",
       "Artículo 60. Criterios objetivos para la determinación "
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-129",
+      "Artículo 129. Multiplicando de ingresos por trabajo per"
     ]
   ],
   "eqar": [
@@ -7515,6 +7533,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-54",
+      "Artículo 54. Asistencia Sanitaria a pensionistas de Cla"
     ]
   ],
   "equivalentes": [
@@ -8967,6 +8997,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title13",
       "articulo-ciento-dieciocho",
       "Artículo ciento dieciocho."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-7",
+      "Artículo 7. Instalaciones y medios básicos."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-28",
+      "Artículo 28. Examen y depósito de efectos y enseres per"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-75",
+      "Artículo 75. Impuesto sobre el Valor Añadido."
     ]
   ],
   "equipamiento": [
@@ -10171,6 +10225,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-37",
       "Artículo 37. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title2",
+      "art-10",
+      "Artículo 10. Garantía del suministro."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "equilibrio": [
@@ -11093,6 +11159,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-15",
       "Artículo 15. Personas beneficiarias en caso de fallecim"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-veintinueve-situaciones-de-los-funcionarios",
+      "Artículo veintinueve. Situaciones de los funcionarios."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-66",
+      "Artículo 66. Los hermanos."
     ]
   ],
   "equipararan": [
@@ -11293,6 +11371,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-27",
       "Artículo 27. Régimen tributario de las agrupaciones, un"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitaciones para el reconocimiento de los"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitaciones para el reconocimiento de los"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-51",
+      "Artículo 51. Limitaciones para el reconocimiento de com"
     ]
   ],
   "equitativo": [
@@ -11823,6 +11931,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-19",
+      "Artículo 19. Rectificación de deficiencias e inmoviliza"
     ]
   ],
   "equivalent": [
@@ -12321,6 +12435,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "equiparable": [
@@ -12473,6 +12599,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "articulo-treinta-y-cuatro-reconocimiento-de-compatibilidad",
       "Artículo treinta y cuatro. Reconocimiento de compatibil"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-71",
+      "Artículo 71. Autorización de residencia para profesiona"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-73",
+      "Artículo 73. Autorización de residencia por traslado in"
     ]
   ],
   "equiparado": [
@@ -13171,6 +13309,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del asegurador y del perjudica"
     ]
   ],
   "equiparados": [
@@ -14111,6 +14255,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos específicos."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-71",
+      "Artículo 71. Autorización de residencia para profesiona"
     ]
   ],
   "equidistante": [
@@ -14317,6 +14467,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-27",
       "Artículo 27. Funciones de la Organización Interprofesio"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligación de vender."
     ]
   ],
   "equivaldria": [
@@ -14457,6 +14613,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-63",
+      "Artículo 63. El cónyuge viudo."
     ]
   ],
   "equino": [
@@ -14691,6 +14853,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "articulo-ochenta-y-nueve-participacion-de-las-provincias-com",
       "Artículo ochenta y nueve. Participación de las Provinci"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-90",
+      "Artículo 90. Liquidación definitiva de la participación"
     ]
   ],
   "equinoccial": [
@@ -14767,6 +14935,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-44",
+      "Artículo 44. Actividades recreativas."
     ]
   ],
   "equiparando": [
@@ -14915,6 +15089,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-3",
       "Artículo 3. Potencia."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-7",
+      "Artículo 7. Instalaciones y medios básicos."
     ]
   ],
   "equiparse": [

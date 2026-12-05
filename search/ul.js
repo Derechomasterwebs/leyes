@@ -5355,6 +5355,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title24",
       "art-588-sexies-a",
       "Artículo 588 sexies a. Necesidad de motivación individu"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title9",
+      "art-91",
+      "Artículo 91. Rectificación de los asientos por procedim"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones del Consorcio de Compensación de"
     ]
   ],
   "ultimacion": [
@@ -5683,6 +5695,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones del CAPECC."
     ]
   ],
   "ultimados": [
@@ -6123,6 +6141,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-105",
+      "Artículo 105. Fondos de Compensación Interterritorial."
     ]
   ],
   "ultrarrapida": [

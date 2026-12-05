@@ -6231,6 +6231,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-46",
+      "Artículo 46. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title4",
+      "art-25",
+      "Artículo 25. Informe anual sobre transformación digital"
     ]
   ],
   "utilizaran": [
@@ -8151,6 +8163,42 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "articulo-ochenta-y-nueve-participacion-de-las-provincias-com",
       "Artículo ochenta y nueve. Participación de las Provinci"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-115",
+      "Artículo 115. Prótesis y órtesis."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-116",
+      "Artículo 116. Rehabilitación domiciliaria y ambulatoria"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-117",
+      "Artículo 117. Ayudas técnicas o productos de apoyo para"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-90",
+      "Artículo 90. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de las Provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-109",
+      "Artículo 109. Participación de las provincias, Comunida"
     ]
   ],
   "utilizan": [
@@ -8747,6 +8795,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-3",
       "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "utilicen": [
@@ -10595,6 +10649,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-20",
       "Artículo 20. Funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-10",
+      "Artículo 10. Actas."
     ]
   ],
   "utilizada": [
@@ -14549,6 +14609,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-104",
       "Artículo 104. Deber general de información al tomador."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
     ]
   ],
   "utensilios": [
@@ -14713,6 +14779,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos para la financiación e inclusión"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "utilizo": [
@@ -14745,6 +14829,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title11",
       "art-76",
       "Artículo 76. Ayudas destinadas a paliar daños materiale"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-75",
+      "Artículo 75. Impuesto sobre el Valor Añadido."
     ]
   ],
   "utilizarlos": [
@@ -14927,6 +15017,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-8",
       "Artículo 8. Equipo investigador."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-153",
+      "Artículo 153. Infracciones leves."
     ]
   ],
   "utiliza": [
@@ -15427,6 +15529,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definición de vehículo a motor y hecho "
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenido de la solicitud de modificación "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "utilizandolas": [
@@ -15685,6 +15805,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-63",
+      "Artículo 63. Rendimientos del trabajo."
     ]
   ],
   "utilizable": [
@@ -15765,6 +15891,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
     ]
   ],
   "utilizaciones": [
@@ -15917,6 +16049,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "uti": [
@@ -16039,6 +16177,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-7",
       "Artículo 7. Bienes inmuebles urbanos y rústicos."
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title6",
+      "art-27",
+      "Artículo 27. Beneficiarios y requisitos."
     ]
   ],
   "uterinos": [
@@ -16135,6 +16279,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-16",
       "Artículo 16. Mezcla y fraccionamiento."
+    ],
+    [
+      "BOE-A-2026-2727",
+      "title1",
+      "art-5",
+      "Artículo 5. Funcionamiento de la Mesa de coordinación s"
     ]
   ],
   "utcuts": [

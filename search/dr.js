@@ -639,6 +639,48 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-7",
       "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-10",
+      "Artículo 10. Facultad de repetición."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title7",
+      "art-56",
+      "Artículo 56. Objetos prohibidos y no autorizados."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-78",
+      "Artículo 78. Represión del tráfico de estupefacientes."
     ]
   ],
   "dramaticos": [
@@ -943,6 +985,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-13",
       "Artículo 13. Puntos de entrada nacionales."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "dragados": [

@@ -3601,6 +3601,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-11",
       "Artículo 11. Subsecretaría de Agricultura, Pesca y Alim"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "pesqueras": [
@@ -4179,6 +4185,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-17",
+      "Artículo 17. Prestación extraordinaria por cese de acti"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-19",
+      "Artículo 19. Normas de gestión de créditos relativos a "
     ]
   ],
   "perjudique": [
@@ -8203,6 +8221,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Servicios e Inspecció"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-20",
+      "Artículo 20. Intervención comunitaria de mercado."
     ]
   ],
   "permanentemente": [
@@ -8817,6 +8847,48 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de actuación del Agente Gestor."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-29",
+      "Artículo 29. Plan de choque de ahorro y gestión energét"
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-26",
+      "Artículo 26. Aprobación, registro y clasificación."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-31",
+      "Artículo 31. Aprobación, registro y clasificación."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-48",
+      "Artículo 48. Funcionamiento."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-124",
+      "Artículo 124. Oficinas de cambio de divisas y módulos t"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-132",
+      "Artículo 132. Administraciones de Lotería y Despachos d"
     ]
   ],
   "persona": [
@@ -11001,6 +11073,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-136",
       "Artículo 136."
+    ],
+    [
+      "BOE-A-2011-7630",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "persistir": [
@@ -19333,6 +19417,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-13",
+      "Artículo 13. Libertad de precios."
     ]
   ],
   "perdure": [
@@ -22427,6 +22517,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Ordenación Pesquera y"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title2",
+      "articulo-diez-los-delegados-del-gobierno-y-los-gobernadores-",
+      "Artículo diez. Los Delegados del Gobierno y los Goberna"
     ]
   ],
   "periodos": [
@@ -31221,6 +31317,162 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-64",
       "Artículo 64. Reglas de procedimiento."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title3",
+      "art-13",
+      "Artículo 13. Diligencias en el proceso penal preparator"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-21",
+      "Artículo 21. Elección, poderes y funciones del represen"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-22",
+      "Artículo 22. Procedimiento de reclamación de los perjud"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-25",
+      "Artículo 25. Obtención de información del Consorcio de "
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-26",
+      "Artículo 26. Designación."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-27",
+      "Artículo 27. Reclamaciones ante Ofesauto en su condició"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-36",
+      "Artículo 36. Sujetos perjudicados."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-38",
+      "Artículo 38. Momento de la determinación de las circuns"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-47",
+      "Artículo 47. Compatibilidad de la indemnización a los h"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-61",
+      "Artículo 61. Valoración de las indemnizaciones por caus"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-62",
+      "Artículo 62. Categorías de perjudicados."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-65",
+      "Artículo 65. Los descendientes."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-67",
+      "Artículo 67. Los allegados."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-70",
+      "Artículo 70. Perjuicio particular por convivencia del p"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-80",
+      "Artículo 80. Concepto de lucro cesante en los supuestos"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-87",
+      "Artículo 87. Variable relativa a la cuota del perjudica"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-88",
+      "Artículo 88. Variable relativa a pensiones públicas a f"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-91",
+      "Artículo 91. Duración de la dependencia económica de lo"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-92",
+      "Artículo 92. Duración de la dependencia de otros perjud"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-94",
+      "Artículo 94. Determinación de los perjudicados."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-146",
+      "Artículo 146. Tratamiento de los datos personales duran"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-147",
+      "Artículo 147. Tratamiento de datos de salud en caso de "
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-149",
+      "Artículo 149. Sistemas comunes de información para la p"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "perturbar": [
@@ -31367,6 +31619,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-114",
       "Artículo 114. Tramitación."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title6",
+      "art-47",
+      "Artículo 47. Otros derechos."
     ]
   ],
   "perjuicios": [
@@ -32691,6 +32949,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Prácticas permitidas."
+    ],
+    [
+      "BOE-A-2000-17213",
+      "title1",
+      "art-1",
+      "Artículo 1. Forma de documentación de las actuaciones n"
     ]
   ],
   "pendencias": [
@@ -41463,6 +41727,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-4",
+      "Artículo 4. Órganos de inspección."
     ]
   ],
   "peculiaridades": [
@@ -45483,6 +45753,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-31",
       "Artículo 31. Régimen de personal."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
     ]
   ],
   "perdurabilidad": [
@@ -46527,6 +46803,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-10",
       "Artículo 10. Tasa por inspección y control de funcionam"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-4",
+      "Artículo 4. Línea de ayudas directas a empresas y profe"
     ]
   ],
   "pesos": [
@@ -50495,6 +50777,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-treinta-permisos",
+      "Artículo treinta. Permisos."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-18",
+      "Artículo 18. Pasarela de acceso a la actividad."
     ]
   ],
   "permitiran": [
@@ -51259,6 +51559,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Canal interno de información."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-16",
+      "Artículo 16. Retribución de las actividades y funciones"
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-19",
+      "Artículo 19. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title8",
+      "art-59",
+      "Artículo 59. Visitas a los centros de las organizacione"
     ]
   ],
   "permitiendo": [
@@ -51753,6 +52071,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-66",
       "Artículo 66. Cuantificación y liquidación de los ajuste"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "permanezcan": [
@@ -52427,6 +52751,54 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-8",
       "Artículo 8. Domicilio fiscal y residencia habitual."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-veintinueve-situaciones-de-los-funcionarios",
+      "Artículo veintinueve. Situaciones de los funcionarios."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-29",
+      "Artículo 29. Plan de choque de ahorro y gestión energét"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title7",
+      "art-57",
+      "Artículo 57. Contención o separación preventiva de inte"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-74",
+      "Artículo 74. Deducción por inversiones, creación de emp"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-70",
+      "Artículo 70. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-90",
+      "Artículo 90. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-27",
+      "Artículo 27. Incentivos fiscales para inversiones en em"
     ]
   ],
   "periodico": [
@@ -53421,6 +53793,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-48",
       "Artículo 48. Ejercicios."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-treinta-y-uno-regimen-disciplinario",
+      "Artículo treinta y uno. Régimen disciplinario."
     ]
   ],
   "persiguen": [
@@ -53937,6 +54315,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores del CAPECC."
     ]
   ],
   "permanentes": [
@@ -55597,6 +55981,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-59",
+      "Artículo 59. Relaciones entre la empresa subastadora y "
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-11",
+      "Artículo 11. Cuentas anuales del emprendedor individual"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-13",
+      "Artículo 13. Puntos de Atención al Emprendedor."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-25",
+      "Artículo 25. Incentivos fiscales por inversión de benef"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-64",
+      "Artículo 64. Causas."
     ]
   ],
   "personalmente": [
@@ -56843,6 +57257,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "penitenciarias": [
@@ -57151,6 +57571,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-2",
+      "Artículo 2(1). De la aprobación de los estados de gasto"
     ]
   ],
   "pescadores": [
@@ -57965,6 +58391,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-60",
       "Artículo 60. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-14",
+      "Artículo 14. Inspecciones ampliadas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-65",
+      "Artículo 65. Devolución de la tarjeta de identidad."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-124",
+      "Artículo 124. Oficinas de cambio de divisas y módulos t"
     ]
   ],
   "pension": [
@@ -59307,6 +59751,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-4",
+      "Artículo 4. Línea de ayudas directas a empresas y profe"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-5",
+      "Artículo 5. Línea de ayudas directas a empresas del sec"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-6",
+      "Artículo 6. Línea de ayudas directas a empresas ferrovi"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title5",
+      "art-145",
+      "Artículo 145. Ocupación o precinto."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-69",
+      "Artículo 69. Régimen Jurídico."
     ]
   ],
   "percibido": [
@@ -60787,6 +61261,102 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title1",
+      "art-2",
+      "Artículo 2. Legislación reguladora."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-45",
+      "Artículo 45. Actualización de las pensiones no contribu"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-107",
+      "Artículo 107. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-36",
+      "Artículo 36. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitaciones para el reconocimiento de los"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title8",
+      "art-106",
+      "Artículo 106. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitaciones para el reconocimiento de los"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title9",
+      "art-105",
+      "Artículo 105. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-51",
+      "Artículo 51. Limitaciones para el reconocimiento de com"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-55",
+      "Artículo 55. Ámbito de cobertura en MUFACE, MUGEJU e IS"
     ]
   ],
   "pese": [
@@ -61167,6 +61737,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-58",
+      "Artículo 58. Procedimiento de autorización matrimonial."
     ]
   ],
   "perdiendose": [
@@ -63593,6 +64169,96 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-32",
       "Artículo 32. Compatibilidades e incompatibilidades del "
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-125",
+      "Artículo 125. Determinación de la cuantía indemnizatori"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-46",
+      "Artículo 46. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-34",
+      "Artículo 34. Determinación inicial de pensiones especia"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-38",
+      "Artículo 38. Pensiones no revalorizables para 1995."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de pensiones especia"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables para 1994."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-62",
+      "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title9",
+      "art-104",
+      "Artículo 104. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-44",
+      "Artículo 44. Determinación inicial de pensiones especia"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-48",
+      "Artículo 48. Pensiones no revalorizables para 1989."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-49",
+      "Artículo 49. Limitación del importe de la revalorizació"
     ]
   ],
   "percibidas": [
@@ -64563,6 +65229,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-46",
       "Artículo 46. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la actualización"
     ]
   ],
   "periodicas": [
@@ -65685,6 +66357,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-32",
       "Artículo 32. Efectos administrativos."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas extraordinarias en materia de prot"
     ]
   ],
   "percibida": [
@@ -66485,6 +67163,96 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-34",
       "Artículo 34. Gestión e inspección del impuesto."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-11",
+      "Artículo 11. Acreditación de las condiciones subjetivas"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas extraordinarias en materia de prot"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-46",
+      "Artículo 46. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-98",
+      "Artículo 98. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de las Provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-96",
+      "Artículo 96. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-85",
+      "Artículo 85. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-90",
+      "Artículo 90. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-47",
+      "Artículo 47. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-108",
+      "Artículo 108. Participación de los Municipios en los Tr"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-109",
+      "Artículo 109. Participación de las provincias, Comunida"
     ]
   ],
   "perceptores": [
@@ -67315,6 +68083,78 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "articulo-noventa-y-cinco-anticipos-a-favor-de-los-ayuntamien",
       "Artículo noventa y cinco. Anticipos a favor de los Ayun"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-45",
+      "Artículo 45. Actualización de las pensiones no contribu"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-98",
+      "Artículo 98. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-99",
+      "Artículo 99. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-95",
+      "Artículo 95. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-96",
+      "Artículo 96. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-97",
+      "Artículo 97. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-89",
+      "Artículo 89. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-90",
+      "Artículo 90. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-91",
+      "Artículo 91. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
     ]
   ],
   "personara": [
@@ -67679,6 +68519,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-23",
       "Artículo 23. Incumplimiento formal."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-18-bis",
+      "Artículo 18 bis. Procedimientos para quejas en tierra r"
     ]
   ],
   "permaneceran": [
@@ -68125,6 +68971,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-20",
+      "Artículo 20. Contratos de servicio."
     ]
   ],
   "persista": [
@@ -68403,6 +69261,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-10",
       "Artículo 10. Baja, mantenimiento facultativo y suspensi"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-114",
+      "Artículo 114. Servicio sustitutorio de vigilantes de se"
     ]
   ],
   "perpetuacion": [
@@ -68429,6 +69293,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-6",
+      "Artículo 6. Plan MECUIDA."
     ]
   ],
   "perciba": [
@@ -71023,6 +71893,276 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-20",
       "Artículo 20. Recursos."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-60",
+      "Artículo 60. Inscripción del régimen económico del matr"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-1",
+      "Artículo 1. De la responsabilidad civil."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-6",
+      "Artículo 6. Inoponibilidad por el asegurador."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-9",
+      "Artículo 9. Mora del asegurador."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-10",
+      "Artículo 10. Facultad de repetición."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title3",
+      "art-13",
+      "Artículo 13. Diligencias en el proceso penal preparator"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title3",
+      "art-14",
+      "Artículo 14. Medios de solución de controversias en vía"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-20",
+      "Artículo 20. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-21",
+      "Artículo 21. Elección, poderes y funciones del represen"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-22",
+      "Artículo 22. Procedimiento de reclamación de los perjud"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-23",
+      "Artículo 23. Procedimiento de reclamación del perjudica"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-24",
+      "Artículo 24. Designación y funciones del organismo de i"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-25",
+      "Artículo 25. Obtención de información del Consorcio de "
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-27",
+      "Artículo 27. Reclamaciones ante Ofesauto en su condició"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-28",
+      "Artículo 28. Derecho de repetición entre organismos de "
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-29",
+      "Artículo 29. No identificación del vehículo o de la ent"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-36",
+      "Artículo 36. Sujetos perjudicados."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-41",
+      "Artículo 41. Indemnización mediante renta vitalicia."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-42",
+      "Artículo 42. Cálculo de la renta vitalicia."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-62",
+      "Artículo 62. Categorías de perjudicados."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-64",
+      "Artículo 64. Los ascendientes."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-68",
+      "Artículo 68. Resarcimiento de perjuicios particulares."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-69",
+      "Artículo 69. Perjuicio particular por discapacidad físi"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-70",
+      "Artículo 70. Perjuicio particular por convivencia del p"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-71",
+      "Artículo 71. Perjuicio particular del perjudicado único"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-72",
+      "Artículo 72. Perjuicio particular del perjudicado famil"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-73",
+      "Artículo 73. Perjuicio particular por fallecimiento del"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-75",
+      "Artículo 75. Perjuicio particular por fallecimiento del"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-78",
+      "Artículo 78. Perjuicio patrimonial básico."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-81",
+      "Artículo 81. Cálculo del lucro cesante."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-84",
+      "Artículo 84. Multiplicando en el caso de víctimas con d"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-86",
+      "Artículo 86. Multiplicador."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-87",
+      "Artículo 87. Variable relativa a la cuota del perjudica"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-88",
+      "Artículo 88. Variable relativa a pensiones públicas a f"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-90",
+      "Artículo 90. Duración de la dependencia económica del c"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-91",
+      "Artículo 91. Duración de la dependencia económica de lo"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-102",
+      "Artículo 102. Grados de perjuicio estético."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-108",
+      "Artículo 108. Grados del perjuicio moral por pérdida de"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-125",
+      "Artículo 125. Determinación de la cuantía indemnizatori"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-132",
+      "Artículo 132. Multiplicador."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-146",
+      "Artículo 146. Tratamiento de los datos personales duran"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-147",
+      "Artículo 147. Tratamiento de datos de salud en caso de "
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-149",
+      "Artículo 149. Sistemas comunes de información para la p"
     ]
   ],
   "pertenezca": [
@@ -73303,6 +74443,48 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-32",
       "Artículo 32. Nombramiento y mandato de la persona que o"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-13",
+      "Artículo 13. Secretaría."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-58",
+      "Artículo 58. Convenio de Ajuste Recíproco de Intereses "
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-50",
+      "Artículo 50. Desconexión por falsas alarmas."
     ]
   ],
   "persistente": [
@@ -73365,6 +74547,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "perteneciere": [
@@ -75165,6 +76353,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2020-15876",
+      "title2",
+      "art-7",
+      "Artículo 7. Informe sobre el nivel de actividad, inform"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenido de la solicitud de modificación "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "personacion": [
@@ -76069,6 +77287,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-15",
       "Artículo 15. Derivados cárnicos no sometidos a tratamie"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-5",
+      "Artículo 5. De los presupuestos de las entidades referi"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "peticiones": [
@@ -77603,6 +78839,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "pecuniaria": [
@@ -78163,6 +79405,42 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-6",
       "Artículo 6. Representantes de los sujetos pasivos no re"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-3",
+      "Artículo 3. Incumplimiento de la obligación de asegurar"
+    ],
+    [
+      "BOE-A-2020-17265",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title3",
+      "art-28",
+      "Artículo 28. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-160",
+      "Artículo 160. Fraccionamiento del pago."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-69",
+      "Artículo 69. Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-70",
+      "Artículo 70. Ejecutoriedad."
     ]
   ],
   "pecuniarias": [
@@ -78753,6 +80031,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-7",
       "Artículo 7. Ramos de seguro con recargo obligatorio a f"
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title3",
+      "art-27",
+      "Artículo 27. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title3",
+      "art-28",
+      "Artículo 28. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-65",
+      "Artículo 65. Aplicación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-72",
+      "Artículo 72. Multas coercitivas."
     ]
   ],
   "persistencia": [
@@ -79731,6 +81039,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-9",
       "Artículo 9. Defectos."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-110",
+      "Artículo 110. Perjuicio moral por pérdida de calidad de"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title5",
+      "art-25",
+      "Artículo 25. Requisitos para la superación del curso te"
     ]
   ],
   "pervivencia": [
@@ -80273,6 +81599,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-64",
+      "Artículo 64. Los ascendientes."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-67",
+      "Artículo 67. Los allegados."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-76",
+      "Artículo 76. Perjuicio particular por pérdida de feto a"
     ]
   ],
   "perseguiran": [
@@ -80699,6 +82043,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "articulo-ciento-tres-reordenacion-de-organismos-autonomos-y-",
       "Artículo ciento tres. Reordenación de Organismos autóno"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title8",
+      "art-100",
+      "Artículo 100. Reordenación de organismos autónomos y en"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title8",
+      "art-117",
+      "Artículo 117. Reordenación de Organismos Autónomos y En"
     ]
   ],
   "permanecen": [
@@ -80803,6 +82159,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title3",
+      "articulo-doce-regulacion-de-la-situacion-de-los-funcionarios",
+      "Artículo doce. Regulación de la situación de los funcio"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-93",
+      "Artículo 93. Valoración de las indemnizaciones por secu"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "personalizadas": [
@@ -80949,6 +82323,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title4",
+      "art-27",
+      "Artículo 27. Modificación de la normativa reglamentaria"
     ]
   ],
   "penalidad": [
@@ -84111,6 +85491,54 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-17",
       "Artículo 17. Extensión y límites del carácter reservado"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-79",
+      "Artículo 79. Actuación en el exterior de inmuebles."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-148",
+      "Artículo 148. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-151",
+      "Artículo 151. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-41",
+      "Artículo 41. Servicios de vigilancia y protección."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones de las empresas que desarroll"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-58",
+      "Artículo 58. Infracciones del personal que desempeñe fu"
     ]
   ],
   "pena": [
@@ -85793,6 +87221,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-40",
+      "Artículo 40. Servicios con armas de fuego."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-41",
+      "Artículo 41. Servicios de vigilancia y protección."
     ]
   ],
   "personificaciones": [
@@ -86929,6 +88369,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-54",
       "Artículo 54. Centros para la ejecución de las medidas p"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "peculiares": [
@@ -88519,6 +89977,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-13",
       "Artículo 13. Interesados."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-46",
+      "Artículo 46. Comunicación del nacimiento por los centro"
     ]
   ],
   "pequena": [
@@ -89271,6 +90735,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-5",
       "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title2",
+      "art-5",
+      "Artículo 5. Ejercicio de la actividad y potestades admi"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-11",
+      "Artículo 11. Documento único."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title5",
+      "art-46",
+      "Artículo 46. Reducción del plazo para la devolución o c"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-55",
+      "Artículo 55. Sistema español de apoyo financiero oficia"
     ]
   ],
   "personificacion": [
@@ -89685,6 +91179,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-5",
       "Artículo 5. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-79",
+      "Artículo 79. Tipos de gravamen para personas físicas no"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-87",
+      "Artículo 87. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-26",
+      "Artículo 26. Incentivos fiscales a las actividades de i"
     ]
   ],
   "penitenciario": [
@@ -89963,6 +91481,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-47",
       "Artículo 47. Refundición de medidas impuestas."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-37",
+      "Artículo 37. Cese del ingreso."
     ]
   ],
   "perecederas": [
@@ -92847,6 +94377,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-45",
       "Artículo 45. Modificación de la fecha de efectos de las"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-4",
+      "Artículo 4. Línea de ayudas directas a empresas y profe"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-5",
+      "Artículo 5. Línea de ayudas directas a empresas del sec"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-6",
+      "Artículo 6. Línea de ayudas directas a empresas ferrovi"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-97",
+      "Artículo 97. Otras compensaciones y subvenciones a las "
     ]
   ],
   "petroleo": [
@@ -93461,6 +95015,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-31-quinquies",
       "Artículo 31 quinquies. Normativa aplicable y exacción d"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantía de suministro de agua y energía a "
     ]
   ],
   "perseguido": [
@@ -93835,6 +95395,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-2",
+      "Artículo 2. De la obligación de asegurarse."
     ]
   ],
   "perjudiquen": [
@@ -94911,6 +96477,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-121",
+      "Artículo 121. Necesidad de ayuda de tercera persona."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
     ]
   ],
   "persiste": [
@@ -95583,6 +97167,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-40",
       "Artículo 40. Provisión de prestaciones pendientes de li"
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "penalizacion": [
@@ -96723,6 +98313,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-50",
       "Artículo 50. Aplazamiento extraordinario del calendario"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-148",
+      "Artículo 148. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones de las empresas que desarroll"
     ]
   ],
   "perseguidos": [
@@ -97031,6 +98633,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
     ]
   ],
   "perteneciente": [
@@ -98717,6 +100325,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-108",
       "Artículo 108. Pagos a subcontratistas y suministradores"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title2",
+      "art-11",
+      "Artículo 11. Contratos en nombre y representación de un"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title5",
+      "art-47",
+      "Artículo 47. Reducción del plazo de demora en el pago p"
     ]
   ],
   "personificados": [
@@ -99101,6 +100727,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-11",
+      "Artículo 11. Forma de los contratos."
     ]
   ],
   "perfeccionaran": [
@@ -99219,6 +100851,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "articulo-catorce",
       "Artículo catorce."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title5",
+      "art-35",
+      "Artículo 35. Retribuciones."
     ]
   ],
   "penultimo": [
@@ -99353,6 +100991,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-11",
       "Artículo 11. Procedimiento de reembolso del pago de la "
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas en materia de contratación pública"
     ]
   ],
   "perjudicando": [
@@ -99699,6 +101343,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-22",
       "Artículo 22. Procedimiento para los productos que no cu"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title3",
+      "art-14",
+      "Artículo 14. Medios de solución de controversias en vía"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "perjudicara": [
@@ -99947,6 +101609,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title52",
       "art-903",
       "Artículo 903."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "perfeccionados": [
@@ -100075,6 +101743,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-32",
       "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-23",
+      "Artículo 23. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los miembros de las Carre"
     ]
   ],
   "personalisimos": [
@@ -101275,6 +102955,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-188",
       "Artículo 188."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title3",
+      "art-35",
+      "Artículo 35. Formas de ejercicio."
     ]
   ],
   "pequenos": [
@@ -101655,6 +103341,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-21",
       "Artículo 21. La Dirección de Usuarios, Servicios y Apli"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "perfeccione": [
@@ -101699,6 +103391,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-62",
       "Artículo 62. Plazos y abono de la ayuda."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title5",
+      "art-47",
+      "Artículo 47. Reducción del plazo de demora en el pago p"
     ]
   ],
   "peticionarios": [
@@ -103105,6 +104803,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-23",
       "Artículo 23. Infracciones en materia de contratación al"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-17",
+      "Artículo 17. Pagos a los proveedores."
     ]
   ],
   "personandose": [
@@ -103571,6 +105275,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-27",
       "Artículo 27. Participación de personas adscritas a la A"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title3",
+      "art-14",
+      "Artículo 14. Medios de solución de controversias en vía"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-146",
+      "Artículo 146. Tratamiento de los datos personales duran"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "perforacion": [
@@ -103903,6 +105631,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos de la dispensación y el uso rac"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-8",
+      "Artículo 8. Prohibición de ventas al por menor."
     ]
   ],
   "petroleos": [
@@ -104525,6 +106259,66 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de las autoridades reguladoras"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-17",
+      "Artículo 17. Peajes de acceso a las redes."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title4",
+      "art-26",
+      "Artículo 26. Derechos y obligaciones de los productores"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones y derechos de los productores"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title6",
+      "art-38",
+      "Artículo 38. Acceso a las redes de transporte."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title7",
+      "art-42",
+      "Artículo 42. Acceso a las redes de distribución."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-44",
+      "Artículo 44. Suministro."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-45",
+      "Artículo 45. Obligaciones y derechos de las empresas co"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title5",
+      "art-63",
+      "Artículo 63. Fondo de Financiación Exterior de Autopist"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicios de videovigilancia."
     ]
   ],
   "permanecido": [
@@ -105169,6 +106963,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-veintinueve-situaciones-de-los-funcionarios",
+      "Artículo veintinueve. Situaciones de los funcionarios."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación del texto refundido de la Ley "
     ]
   ],
   "perfeccionando": [
@@ -105249,6 +107055,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones de los miembros del Consejo "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-21",
+      "Artículo 21. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los miembros del Consejo "
     ]
   ],
   "perlas": [
@@ -105275,6 +107093,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-15",
       "Artículo 15. Etiquetado."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-101",
+      "Artículo 101. Tipos impositivos en el Impuesto sobre el"
     ]
   ],
   "pequeno": [
@@ -105655,6 +107485,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-20",
+      "Artículo 20. Contabilidad e información."
     ]
   ],
   "perturbaciones": [
@@ -106071,6 +107907,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "peligrosidad": [
@@ -106763,6 +108611,84 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-21",
       "Artículo 21. Resolución."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title6",
+      "articulo-veintitres-conceptos-retributivos",
+      "Artículo veintitrés. Conceptos retributivos."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-19",
+      "Artículo 19. Personal del sector público estatal someti"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal del sector público estatal no som"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-25",
+      "Artículo 25. Incremento de retribuciones del personal a"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los altos cargos."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title5",
+      "art-39",
+      "Artículo 39. Prevención de riesgos laborales en las PYM"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-1",
+      "Artículo 1. Servicios y actividades de seguridad privad"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-32",
+      "Artículo 32. Vehículos."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-36",
+      "Artículo 36. Comunicación previa del transporte."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-79",
+      "Artículo 79. Actuación en el exterior de inmuebles."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-81",
+      "Artículo 81. Prestación de servicios con armas."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-5",
+      "Artículo 5. Actividades de seguridad privada."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-40",
+      "Artículo 40. Servicios con armas de fuego."
     ]
   ],
   "penosidad": [
@@ -106933,6 +108859,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-21",
       "Artículo 21. Resolución."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title6",
+      "articulo-veintitres-conceptos-retributivos",
+      "Artículo veintitrés. Conceptos retributivos."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-19",
+      "Artículo 19. Personal del sector público estatal someti"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal del sector público estatal no som"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-25",
+      "Artículo 25. Incremento de retribuciones del personal a"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los altos cargos."
     ]
   ],
   "persisten": [
@@ -107189,6 +109145,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-113",
       "Artículo 113."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-82",
+      "Artículo 82. Personas perjudicadas."
     ]
   ],
   "permanencias": [
@@ -108657,6 +110619,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-127-ter",
       "Artículo 127 ter."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "perturbados": [
@@ -109035,6 +111003,60 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-101",
+      "Artículo 101. Funciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-102",
+      "Artículo 102. Prohibiciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title5",
+      "art-141",
+      "Artículo 141. Memoria anual de los detectives privados."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-152",
+      "Artículo 152. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-5",
+      "Artículo 5. Actividades de seguridad privada."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-37",
+      "Artículo 37. Detectives privados."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-48",
+      "Artículo 48. Servicios de investigación privada."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-58",
+      "Artículo 58. Infracciones del personal que desempeñe fu"
     ]
   ],
   "perpetrados": [
@@ -110673,6 +112695,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title5",
+      "articulo-veintiuno-promocion-profesional",
+      "Artículo veintiuno. Promoción profesional."
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title2",
+      "art-13",
+      "Artículo 13. Clases de pensiones y beneficiarios."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-57",
+      "Artículo 57. Transformación de las pensiones temporales"
     ]
   ],
   "perseguida": [
@@ -110807,6 +112847,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title7",
+      "art-57",
+      "Artículo 57. Contención o separación preventiva de inte"
     ]
   ],
   "pertenecia": [
@@ -111005,6 +113051,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-64",
       "Artículo 64. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-56",
+      "Artículo 56. Clasificación y prescripción."
     ]
   ],
   "pericia": [
@@ -111489,6 +113541,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "articulo-cincuenta-y-cuatro-ter-exenciones-y-excepciones",
       "Artículo cincuenta y cuatro ter. Exenciones y excepcion"
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title7",
+      "art-56",
+      "Artículo 56. Elección a miembros del Consejo."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title5",
+      "art-25",
+      "Artículo 25. Requisitos para la superación del curso te"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title5",
+      "art-49",
+      "Artículo 49. Formulación de cuentas anuales abreviadas."
     ]
   ],
   "pericialmente": [
@@ -112003,6 +114073,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-27",
       "Artículo 27. Régimen general de cotización."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-veintinueve-situaciones-de-los-funcionarios",
+      "Artículo veintinueve. Situaciones de los funcionarios."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-45",
+      "Artículo 45. Indemnización por secuelas en caso de fall"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-65",
+      "Artículo 65. Los descendientes."
     ]
   ],
   "peores": [
@@ -112251,6 +114339,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-16",
       "Artículo 16. Permuta de bienes inmuebles."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title8",
+      "art-101",
+      "Artículo 101. Instituto para la Vivienda de las Fuerzas"
     ]
   ],
   "pertenecieran": [
@@ -112331,6 +114425,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title20",
       "art-334",
       "Artículo 334."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title6",
+      "art-39",
+      "Artículo 39. Composición."
     ]
   ],
   "perteneciera": [
@@ -112995,6 +115095,42 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-16",
       "Artículo 16. Eficacia de los pagos a cuenta."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-10",
+      "Artículo 10. Del contenido de la función interventora."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-15",
+      "Artículo 15. Reparos."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-31",
+      "Artículo 31. De la intervención material del pago, obje"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-64",
+      "Artículo 64. Reglas especiales en caso de tributación c"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
     ]
   ],
   "permitieran": [
@@ -113045,6 +115181,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-38",
       "Artículo 38. Abono de los premios."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-150",
+      "Artículo 150. Disposiciones comunes a los sistemas comu"
     ]
   ],
   "periurbano": [
@@ -113679,6 +115821,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-10",
       "Artículo 10. Composición del Comité Consultivo del Comi"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-109",
+      "Artículo 109. Participación de las provincias, Comunida"
     ]
   ],
   "perjudiciales": [
@@ -114263,6 +116411,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-4",
       "Artículo 4. Accidentes e incidentes ferroviarios."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-33",
+      "Artículo 33. Principios fundamentales del sistema de va"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-38",
+      "Artículo 38. Momento de la determinación de las circuns"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de ejercicio del control interno"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title6",
+      "art-55",
+      "Artículo 55. Medidas provisionales anteriores al proced"
     ]
   ],
   "perpetue": [
@@ -114345,6 +116523,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-243-quinquies",
       "Artículo 243 quinquies. Zonificación de los perímetros "
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-134",
+      "Artículo 134. Valoración de la indemnización por lesion"
     ]
   ],
   "perturben": [
@@ -114539,6 +116723,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "pecuniario": [
@@ -115329,6 +117519,60 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones generales."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-17",
+      "Artículo 17. Apertura de sucursales."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-24",
+      "Artículo 24. Comunicación entre la sede de la empresa y"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-32",
+      "Artículo 32. Vehículos."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-38",
+      "Artículo 38. Transporte de explosivos y objetos peligro"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-81",
+      "Artículo 81. Prestación de servicios con armas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title5",
+      "art-143",
+      "Artículo 143. Acceso de los funcionarios."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-150",
+      "Artículo 150. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title6",
+      "art-55",
+      "Artículo 55. Medidas provisionales anteriores al proced"
     ]
   ],
   "peligroso": [
@@ -115463,6 +117707,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title5",
+      "art-145",
+      "Artículo 145. Ocupación o precinto."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-69",
+      "Artículo 69. Régimen Jurídico."
     ]
   ],
   "peligrosa": [
@@ -115699,6 +117955,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-11",
       "Artículo 11. Contenido de las solicitudes y presentació"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "perjudican": [
@@ -116031,6 +118293,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-6",
       "Artículo 6. El Pleno."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
     ]
   ],
   "percibiera": [
@@ -116159,6 +118427,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "articulo-cuarenta-y-cinco-pensiones-no-revalorizables-para-1",
       "Artículo cuarenta y cinco. Pensiones no revalorizables "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones que no se actualizan."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-38",
+      "Artículo 38. Pensiones no revalorizables para 1995."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables para 1994."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-48",
+      "Artículo 48. Pensiones no revalorizables para 1989."
     ]
   ],
   "perfecta": [
@@ -116233,6 +118525,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-9",
       "Artículo 9. Transporte del cemento."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-127",
+      "Artículo 127. Medidas de seguridad aplicables."
     ]
   ],
   "petrolero": [
@@ -116915,6 +119213,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title11",
       "articulo-sesenta-y-nueve",
       "Artículo sesenta y nueve."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-84",
+      "Artículo 84. Impuesto Especial sobre determinados Medio"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-102",
+      "Artículo 102. Impuestos Especiales."
     ]
   ],
   "peninsular": [
@@ -117301,6 +119611,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title5",
+      "art-34",
+      "Artículo 34. Operador del sistema."
     ]
   ],
   "pedagogico": [
@@ -117961,6 +120277,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-53",
+      "Artículo 53. Concepto."
     ]
   ],
   "perimetro": [
@@ -118407,6 +120729,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-31-quinquies",
       "Artículo 31 quinquies. Normativa aplicable y exacción d"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-122",
+      "Artículo 122. Cajas fuertes, dispensadores de efectivo "
     ]
   ],
   "personalisimo": [
@@ -118903,6 +121231,96 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "articulo-cuarenta-y-ocho-limitaciones-para-el-reconocimiento",
       "Artículo cuarenta y ocho. Limitaciones para el reconoci"
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title1",
+      "articulo-7-cuantia",
+      "Artículo. 7. Cuantía."
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title2",
+      "art-21",
+      "Artículo 21. Asistencia sanitaria y servicios sociales."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos por mín"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-45",
+      "Artículo 45. Actualización de las pensiones no contribu"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones para el reconocimiento de com"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitaciones para el reconocimiento de los"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-43",
+      "Artículo 43. Limitaciones para el reconocimiento de com"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitaciones para el reconocimiento de los"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-47",
+      "Artículo 47. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-50",
+      "Artículo 50. Limitaciones para el reconocimiento de com"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-51",
+      "Artículo 51. Limitaciones para el reconocimiento de com"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-54",
+      "Artículo 54. Asistencia Sanitaria a pensionistas de Cla"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-55",
+      "Artículo 55. Ámbito de cobertura en MUFACE, MUGEJU e IS"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-56",
+      "Artículo 56. Compatibilidad de pensiones en favor de fa"
     ]
   ],
   "percibiendolos": [
@@ -118983,6 +121401,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-48",
       "Artículo 48. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos por mín"
     ]
   ],
   "percibirla": [
@@ -119039,6 +121469,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-19",
       "Artículo 19. Moratoria de deuda hipotecaria."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas extraordinarias en materia de prot"
     ]
   ],
   "penosa": [
@@ -119491,6 +121927,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-8",
       "Artículo 8. Domicilio fiscal y residencia habitual."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-93",
+      "Artículo 93. Valoración de las indemnizaciones por secu"
     ]
   ],
   "percebeiros": [
@@ -119873,6 +122315,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-9",
       "Artículo 9. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-69",
+      "Artículo 69. Perjuicio particular por discapacidad físi"
     ]
   ],
   "penalizan": [
@@ -119923,6 +122371,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "pesados": [
@@ -121143,6 +123597,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title4",
+      "art-24",
+      "Artículo 24. Demanda y contratación de la energía produ"
     ]
   ],
   "personado": [
@@ -121427,6 +123887,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "personare": [
@@ -122121,6 +124587,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "perseguirse": [
@@ -122367,6 +124839,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-22",
       "Artículo 22. Procedimiento para los productos que no cu"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "periodicidades": [
@@ -122933,6 +125411,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición y funciones."
     ]
   ],
   "perteneceran": [
@@ -123067,6 +125551,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Hechos imponibles."
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición y funcionamiento de la Comisión"
     ]
   ],
   "perfilado": [
@@ -123341,6 +125831,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-40",
+      "Artículo 40. Servicios con armas de fuego."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-41",
+      "Artículo 41. Servicios de vigilancia y protección."
     ]
   ],
   "perpendicularmente": [
@@ -124335,6 +126837,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-202",
       "Artículo 202."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicio de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes de los internos."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-33",
+      "Artículo 33. Traslado del interno a otro centro."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-37",
+      "Artículo 37. Cese del ingreso."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la intimidad y a la vida privada."
     ]
   ],
   "perfecto": [
@@ -124561,6 +127093,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-67",
       "Artículo 67. Grupo consolidable de entidades asegurador"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-146",
+      "Artículo 146. Tratamiento de los datos personales duran"
     ]
   ],
   "personalista": [
@@ -124665,6 +127203,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-28",
       "Artículo 28. Programa de dirección."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-11",
+      "Artículo 11. Supuestos de modificación."
     ]
   ],
   "persuadirla": [
@@ -124803,6 +127347,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title5",
+      "art-142",
+      "Artículo 142. Perfeccionamiento del sector."
     ]
   ],
   "periurbanas": [
@@ -125603,6 +128153,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos sobre la paralización de la act"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "peritajes": [
@@ -126055,6 +128611,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "articulo-cuarenta-y-ocho-limitaciones-para-el-reconocimiento",
       "Artículo cuarenta y ocho. Limitaciones para el reconoci"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitaciones para el reconocimiento de los"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitaciones para el reconocimiento de los"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-51",
+      "Artículo 51. Limitaciones para el reconocimiento de com"
     ]
   ],
   "permaneciese": [
@@ -126127,6 +128701,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-142",
       "Artículo 142. Documentación en procesos por accidente d"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-83",
+      "Artículo 83. Multiplicando en caso de víctimas con ingr"
     ]
   ],
   "peatonales": [
@@ -126707,6 +129287,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title29",
       "art-369-bis",
       "Artículo 369 bis."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-151",
+      "Artículo 151. Infracciones muy graves."
     ]
   ],
   "permitirlo": [
@@ -127463,6 +130049,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "articulo-cuarenta-y-cuatro-revalorizacion-y-modificacion-de-",
       "Artículo cuarenta y cuatro. Revalorización y modificaci"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-32",
+      "Artículo 32. Otras normas comunes."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-37",
+      "Artículo 37. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-40",
+      "Artículo 40. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-47",
+      "Artículo 47. Revalorización y modificación de los valor"
     ]
   ],
   "penadas": [
@@ -127915,6 +130525,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-31",
       "Artículo 31. Artes menores de parada."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-121",
+      "Artículo 121. Requisitos de las cámaras acorazadas y de"
     ]
   ],
   "perpendicular": [
@@ -128135,6 +130751,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2000-4698",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-4698",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de los propietarios o criadore"
     ]
   ],
   "percibiria": [
@@ -128289,6 +130917,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-4",
       "Artículo 4. Facturas simplificadas."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "peluqueros": [
@@ -128347,6 +130981,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-157",
       "Artículo 157."
+    ],
+    [
+      "BOE-A-2000-17213",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "pedirle": [
@@ -128605,6 +131245,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-117",
       "Artículo 117."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-131",
+      "Artículo 131. Oficinas de farmacia."
     ]
   ],
   "pegandoles": [
@@ -128633,6 +131279,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-24",
       "Artículo 24. Silencio administrativo en procedimientos "
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title7",
+      "art-84",
+      "Artículo 84. Acceso a los asientos que contengan datos "
     ]
   ],
   "pesadas": [
@@ -129207,6 +131859,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "articulo-ciento-once-cotizacion-a-la-seguridad-social-desemp",
       "Artículo ciento once. Cotización a la Seguridad Social,"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title8",
+      "art-105",
+      "Artículo 105. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title9",
+      "art-104",
+      "Artículo 104. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias especificas en materia de modi"
     ]
   ],
   "pertrecho": [
@@ -129373,6 +132043,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "percibieran": [
@@ -129411,6 +132087,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-128",
       "Artículo 128. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "perceptivamente": [
@@ -129705,6 +132387,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-11",
       "Artículo 11. Recargos."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-15",
+      "Artículo 15. Comienzo de actividades."
     ]
   ],
   "perros": [
@@ -129923,6 +132611,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-75",
+      "Artículo 75. Equipos caninos."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-94",
+      "Artículo 94. Régimen general."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-153",
+      "Artículo 153. Infracciones leves."
     ]
   ],
   "perro": [
@@ -129999,6 +132705,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-39",
       "Artículo 39. Actualización permanente."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title5",
+      "art-39",
+      "Artículo 39. Régimen especial de convenios relacionados"
     ]
   ],
   "persuadan": [
@@ -130035,6 +132747,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "pecuarios": [
@@ -130171,6 +132889,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes de los internos."
     ]
   ],
   "perdiera": [
@@ -130455,6 +133179,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-14",
+      "Artículo 14. Inspecciones ampliadas."
     ]
   ],
   "permitirian": [
@@ -130615,6 +133345,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-30",
       "Artículo 30. Remisión del expediente al Juez de Menores"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-82",
+      "Artículo 82. Personas perjudicadas."
     ]
   ],
   "pensamientos": [
@@ -132051,6 +134793,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "articulo-cuarenta-y-ocho-limitaciones-para-el-reconocimiento",
       "Artículo cuarenta y ocho. Limitaciones para el reconoci"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-51",
+      "Artículo 51. Limitaciones para el reconocimiento de com"
     ]
   ],
   "pedreras": [
@@ -132829,6 +135577,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title5",
+      "art-77",
+      "Artículo 77. Límite de circulación de moneda metálica."
     ]
   ],
   "peas": [
@@ -133671,6 +136425,62 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-9",
       "Artículo 9. Defectos."
+    ]
+  ],
+  "permitio": [
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-22",
+      "Artículo 22. Seguimiento de las inspecciones e inmovili"
+    ]
+  ],
+  "pedal": [
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-2",
+      "Artículo 2. De la obligación de asegurarse."
+    ]
+  ],
+  "perfilar": [
+    [
+      "BOE-A-2019-6995",
+      "title4",
+      "art-19",
+      "Artículo 19. Tutores y coordinadores."
+    ]
+  ],
+  "pegar": [
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
+    ]
+  ],
+  "permutarse": [
+    [
+      "BOE-A-1988-29563",
+      "title8",
+      "art-129",
+      "Artículo 129. Del Patrimonio Sindical Acumulado."
+    ]
+  ],
+  "perita": [
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-duodecimo",
+      "Artículo duodécimo."
+    ]
+  ],
+  "personarlas": [
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ]
 };

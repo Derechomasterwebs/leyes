@@ -379,6 +379,48 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-127-ter",
       "Artículo 127 ter."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-33",
+      "Artículo 33. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-33",
+      "Artículo 33. Determinación o modificación de retribucio"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-31",
+      "Artículo 31. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos para la modificación de retribu"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-70",
+      "Artículo 70. Definición de actividad emprendedora y emp"
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "evaluacion": [
@@ -3025,6 +3067,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-7",
       "Artículo 7. Bienes inmuebles urbanos y rústicos."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-19",
+      "Artículo 19. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-2005-3241",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de la Administración."
     ]
   ],
   "evacuaciones": [
@@ -5551,6 +5605,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-35",
       "Artículo 35. Funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title2",
+      "art-16",
+      "Artículo 16. Transmisión de las pensiones."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas para facilitar la ejecución del Re"
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title3",
+      "art-6",
+      "Artículo 6. La Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title3",
+      "art-8",
+      "Artículo 8. Los Ministerios y organismos integrados en "
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title3",
+      "art-14",
+      "Artículo 14. Designación de los operadores críticos."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-42",
+      "Artículo 42. Certificado de instalación y conexión a ce"
     ]
   ],
   "eventos": [
@@ -8481,6 +8571,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title7",
+      "art-40",
+      "Artículo 40. Autorización de instalaciones de distribuc"
     ]
   ],
   "eventuales": [
@@ -9427,6 +9523,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-10",
       "Artículo 10. Sistema de investigación técnica de accide"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes de los internos."
     ]
   ],
   "evento": [
@@ -9723,6 +9825,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos sobre la paralización de la act"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-41",
+      "Artículo 41. Servicios de vigilancia y protección."
     ]
   ],
   "evaluado": [
@@ -11785,6 +11893,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-136",
       "Artículo 136."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicios de videovigilancia."
     ]
   ],
   "evaluaran": [
@@ -12171,6 +12285,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-52",
       "Artículo 52. Valoración de las inversiones de las provi"
+    ],
+    [
+      "BOE-A-2011-7630",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title4",
+      "art-16",
+      "Artículo 16. Selección, nombramiento y funciones."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-7",
+      "Artículo 7. Evaluación previa."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-17",
+      "Artículo 17. Examen de resultados."
     ]
   ],
   "evaluaciones": [
@@ -13677,6 +13815,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-16",
       "Artículo 16. Determinación de zonas del escalafón."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title5",
+      "art-46",
+      "Artículo 46. Solicitud y examen para la delegación de t"
     ]
   ],
   "evita": [
@@ -13869,6 +14013,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-7",
       "Artículo 7. Certificación de los niveles Intermedio y A"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-6",
+      "Artículo 6. Apertura, traslado o ampliación de establec"
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title4",
+      "art-23",
+      "Artículo 23. Comisión de coordinación."
     ]
   ],
   "evaluarse": [
@@ -14221,6 +14377,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-24",
       "Artículo 24. Secreto del expediente."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-22",
+      "Artículo 22. Seguimiento de las inspecciones e inmovili"
     ]
   ],
   "evaluadas": [
@@ -14919,6 +15081,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title2",
+      "art-22",
+      "Artículo 22. Medidas excepcionales en relación con los "
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title2",
+      "art-23",
+      "Artículo 23. Medidas excepcionales en relación con los "
     ]
   ],
   "evidente": [
@@ -15185,6 +15359,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-4",
       "Artículo 4. Accidentes e incidentes ferroviarios."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-58",
+      "Artículo 58. Procedimiento de autorización matrimonial."
+    ],
+    [
+      "BOE-A-2020-15876",
+      "title5",
+      "art-17",
+      "Artículo 17. Corrección de la asignación gratuita de de"
     ]
   ],
   "evaporada": [
@@ -15205,6 +15391,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Tipo impositivo aplicable temporalmente del"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "evaluados": [
@@ -15795,6 +15987,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido del Catálogo."
     ]
   ],
   "evitarla": [
@@ -15909,6 +16107,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title32",
       "art-470",
       "Artículo 470."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
     ]
   ],
   "eviten": [
@@ -16295,6 +16499,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-75",
+      "Artículo 75. Equipos caninos."
     ]
   ],
   "evitarse": [
@@ -17675,6 +17885,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de actuación del Agente Gestor."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-6",
+      "Artículo 6. Plan MECUIDA."
+    ],
+    [
+      "BOE-A-2005-3241",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Principios de la acción preventiva."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-42",
+      "Artículo 42. Certificado de instalación y conexión a ce"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-51",
+      "Artículo 51. Adopción de medidas."
     ]
   ],
   "evacuen": [
@@ -19209,6 +19449,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-18",
       "Artículo 18. Declaración UE de conformidad de los produ"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title6",
+      "art-49",
+      "Artículo 49. Reglas de conducta del personal del centro"
     ]
   ],
   "eventualidad": [
@@ -19285,6 +19531,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-19",
       "Artículo 19. Instalaciones existentes que se incorporen"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-16",
+      "Artículo 16. Constitución de sociedades de responsabili"
     ]
   ],
   "evaluativa": [
@@ -19515,6 +19767,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-62",
       "Artículo 62. Responsabilidad de los depositarios."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-149",
+      "Artículo 149. Infracciones graves."
     ]
   ],
   "evitada": [
@@ -19947,6 +20205,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-105-bis",
       "Artículo 105 bis. Deber particular de información en el"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-37",
+      "Artículo 37. Necesidad de informe médico y deberes recí"
     ]
   ],
   "evolucionen": [
@@ -20515,6 +20779,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-118",
       "Artículo 118."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-1",
+      "Artículo 1. De la responsabilidad civil."
     ]
   ],
   "eventulaes": [

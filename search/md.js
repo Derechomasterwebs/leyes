@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["md"] = {
       "title4",
       "art-25",
       "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-4",
+      "Artículo 4. Línea de ayudas directas a empresas y profe"
     ]
   ],
   "mdpe": [
@@ -63,6 +69,12 @@ window.BOE_SEARCH_SHARDS["md"] = {
       "title4",
       "art-25",
       "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-4",
+      "Artículo 4. Línea de ayudas directas a empresas y profe"
     ]
   ],
   "mdt": [
@@ -71,6 +83,14 @@ window.BOE_SEARCH_SHARDS["md"] = {
       "title11",
       "art-75",
       "Artículo 75. Medidas de apoyo del Instituto Geográfico "
+    ]
+  ],
+  "mda": [
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ]
 };

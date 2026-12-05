@@ -79,6 +79,18 @@ window.BOE_SEARCH_SHARDS["43"] = {
       "title5",
       "art-61",
       "Artículo 61. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-57",
+      "Artículo 57. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "432a": [
@@ -109,6 +121,14 @@ window.BOE_SEARCH_SHARDS["43"] = {
       "title1",
       "art-8",
       "Artículo 8. Recursos y obligaciones del Fondo."
+    ]
+  ],
+  "43me": [
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la Internacionalización de la E"
     ]
   ]
 };

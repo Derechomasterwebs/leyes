@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["14"] = {
       "title5",
       "art-61",
       "Artículo 61. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-54",
+      "Artículo 54. Fondo para la Promoción del Desarrollo (FO"
     ]
   ],
   "142a": [

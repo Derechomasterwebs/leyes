@@ -47,6 +47,24 @@ window.BOE_SEARCH_SHARDS["tm"] = {
       "title7",
       "articulo-ochenta-y-siete-participacion-de-los-municipios-en-",
       "Artículo ochenta y siete. Participación de los Municipi"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-87",
+      "Artículo 87. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-88",
+      "Artículo 88. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-108",
+      "Artículo 108. Participación de los Municipios en los Tr"
     ]
   ],
   "tms": [

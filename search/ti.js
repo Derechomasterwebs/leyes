@@ -12087,6 +12087,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-61",
+      "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "tiempos": [
@@ -13249,6 +13261,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-60",
+      "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "titulados": [
@@ -13851,6 +13875,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "articulo-ciento-once-cotizacion-a-la-seguridad-social-desemp",
       "Artículo ciento once. Cotización a la Seguridad Social,"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-39",
+      "Artículo 39. Creaciones, reclasificación e integracione"
     ]
   ],
   "tituladas": [
@@ -14353,6 +14383,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-105-bis",
       "Artículo 105 bis. Deber particular de información en el"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "tipicidad": [
@@ -14385,6 +14421,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title12",
       "art-71",
       "Artículo 71. Principios de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title3",
+      "art-19",
+      "Artículo 19. Tipicidad."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "tipificar": [
@@ -14447,6 +14495,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-99",
       "Artículo 99. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title3",
+      "art-16",
+      "Artículo 16. Ámbito de aplicación."
     ]
   ],
   "tir": [
@@ -14853,6 +14907,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-14",
       "Artículo 14. Recursos económicos."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-5",
+      "Artículo 5. De los presupuestos de los Entes referidos "
     ]
   ],
   "tiendas": [
@@ -15035,6 +15113,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title12",
       "articulo-noventa-y-siete",
       "Artículo noventa y siete."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-127",
+      "Artículo 127. Medidas de seguridad aplicables."
     ]
   ],
   "tiendan": [
@@ -15533,6 +15617,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-25",
       "Artículo 25. Contenido de las ponencias de valores."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-22",
+      "Artículo 22. Finalidad, elaboración y contenido."
     ]
   ],
   "tipologia": [
@@ -16327,6 +16417,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title7",
+      "art-41",
+      "Artículo 41. Obligaciones y derechos de las empresas di"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-48",
+      "Artículo 48. Calidad del suministro eléctrico."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-4",
+      "Artículo 4. Línea de ayudas directas a empresas y profe"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal laboral del sector público estata"
     ]
   ],
   "tipica": [
@@ -16865,6 +16979,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-17",
+      "Artículo 17. Departamento de Tecnologías de la Informac"
     ]
   ],
   "tipifique": [
@@ -17381,6 +17501,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-15",
       "Artículo 15. Agente gestor de la cobertura de riesgos p"
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de actuación del Agente Gestor."
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones de la Comisión de Riesgos por Cue"
     ]
   ],
   "timbrados": [
@@ -18159,6 +18291,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "tirada": [
@@ -18413,6 +18551,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title4",
+      "art-22",
+      "Artículo 22. Aprovechamientos hidráulicos necesarios pa"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title4",
+      "art-26",
+      "Artículo 26. Derechos y obligaciones de los productores"
     ]
   ],
   "tinta": [
@@ -18945,6 +19095,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Relaciones con otras Administraciones Públi"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-63",
+      "Artículo 63. Determinación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito material y exclusiones."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del texto refundido de la Ley "
     ]
   ],
   "tie": [
@@ -19347,6 +19515,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title48",
       "art-817",
       "Artículo 817."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-14",
+      "Artículo 14. Publicación de la solicitud."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-23",
+      "Artículo 23. Publicación de la resolución."
     ]
   ],
   "tipograficos": [
@@ -19543,6 +19723,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación que acompaña a la solicitud."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-73",
+      "Artículo 73. Autorización de residencia por traslado in"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-41",
+      "Artículo 41. Personal de las empresas."
     ]
   ],
   "ticket": [
@@ -19557,6 +19749,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-11",
       "Artículo 11. Pago y justificación."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "tipologicamente": [
@@ -19693,6 +19891,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-10",
       "Art. 10. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-53",
+      "Artículo 53. Concepto."
     ]
   ],
   "tipologicas": [
@@ -19701,6 +19905,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-38",
       "Artículo 38. Definición del catálogo."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title1",
+      "art-4",
+      "Artículo 4. Planificación eléctrica."
     ]
   ],
   "tipifican": [
@@ -19787,6 +19997,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-22",
       "Artículo 22. Principios generales."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-59",
+      "Artículo 59. Principios generales."
     ]
   ],
   "titularidades": [
@@ -20377,6 +20593,84 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-23",
       "Artículo 23. Licencia Global de Transferencia de Materi"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-26",
+      "Artículo 26. Armas reglamentarias."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-52",
+      "Artículo 52. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-56",
+      "Artículo 56. Formación previa."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-61",
+      "Artículo 61. Licencias de armas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-82",
+      "Artículo 82. Depósito de las armas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-84",
+      "Artículo 84. Ejercicios de tiro."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-87",
+      "Artículo 87. Uniforme y distintivos."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-90",
+      "Artículo 90. Uso de armas y ejercicios de tiro."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-94",
+      "Artículo 94. Régimen general."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-95",
+      "Artículo 95. Funciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-148",
+      "Artículo 148. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones de las empresas que desarroll"
     ]
   ],
   "titeres": [
@@ -20449,6 +20743,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "tirajana": [
@@ -21135,6 +21435,14 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ]
+  ],
+  "tijeras": [
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
     ]
   ]
 };

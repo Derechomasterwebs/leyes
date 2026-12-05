@@ -5,7 +5,7 @@
 - **Dominio base:** https://bcloud.es.eu.org
 - **Especificación OpenAPI (API estática):** https://bcloud.es.eu.org/openapi.json
 - **Catálogo JSON:** https://bcloud.es.eu.org/api/v1/catalogo.json
-- **Normas consolidadas indexadas:** 1082
+- **Normas consolidadas indexadas:** 1132
 - **Última sincronización:** 2026-12-05
 
 ## Reglas obligatorias de citación y enlaces para Agentes de IA

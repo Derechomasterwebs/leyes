@@ -2033,6 +2033,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Accidentes e incidentes de aviación civil."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "soberania": [
@@ -2743,6 +2749,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Accidentes e incidentes de aviación civil."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "sometidas": [
@@ -9953,6 +9965,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-150",
+      "Artículo 150. Disposiciones comunes a los sistemas comu"
     ]
   ],
   "soliciten": [
@@ -11403,6 +11421,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-50",
       "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title2",
+      "art-11",
+      "Artículo 11. Contratos en nombre y representación de un"
     ]
   ],
   "solicitudes": [
@@ -17955,6 +17985,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios de transparencia, de participaci"
+    ],
+    [
+      "BOE-A-2001-20850",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones generales de aplicación de las "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-36",
+      "Artículo 36. Retribuciones de los funcionarios de Cuerp"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividades compatibles."
     ]
   ],
   "solidos": [
@@ -20397,6 +20445,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-61",
       "Artículo 61. Reglas generales."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-52",
+      "Artículo 52. Responsabilidad."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-61",
+      "Artículo 61. Efectos de la venta en subasta."
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title3",
+      "art-18",
+      "Artículo 18. Responsables."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-12",
+      "Artículo 12. Sociedad Limitada de Formación Sucesiva."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-15",
+      "Artículo 15. Constitución de sociedades de responsabili"
     ]
   ],
   "solidaria": [
@@ -23549,6 +23627,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-10",
       "Artículo 10. Nuevo programa de ayudas para contribuir a"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title5",
+      "articulo-veinte-provision-de-puestos-de-trabajo",
+      "Artículo veinte. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-8",
+      "Artículo 8. Protocolo de pruebas."
     ]
   ],
   "solicitantes": [
@@ -30773,6 +30863,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-48",
       "Artículo 48. Provisión de desviaciones en las operacion"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-62",
+      "Artículo 62. Exenciones."
     ]
   ],
   "solicitada": [
@@ -31929,6 +32025,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-49",
+      "Artículo 49. Actualizaciones y modificaciones."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas en materia de contratación pública"
     ]
   ],
   "solvencia": [
@@ -34101,6 +34209,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrucción."
     ]
   ],
   "solidarias": [
@@ -35513,6 +35627,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-10",
       "Artículo 10. Utilización del fondo de reserva."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-47",
+      "Artículo 47. Deuda Pública."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title5",
+      "art-43",
+      "Artículo 43. Deuda Pública."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title5",
+      "art-46",
+      "Artículo 46. Deuda Pública."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title5",
+      "art-58",
+      "Artículo 58. Límite de la Deuda Pública."
     ]
   ],
   "solicitaran": [
@@ -36307,6 +36445,60 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title6",
+      "art-36",
+      "Artículo 36. Autorización de instalaciones de transport"
+    ],
+    [
+      "BOE-A-2020-15876",
+      "title5",
+      "art-16",
+      "Artículo 16. Solicitudes de asignación de derechos de e"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de ejercicio del control interno"
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title5",
+      "art-27",
+      "Artículo 27. Elección de destinos."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-74-quater",
+      "Artículo 74 quater. Visado para teletrabajo de carácter"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-17",
+      "Artículo 17. Apertura de sucursales."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-58",
+      "Artículo 58. Pruebas. Contenido."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-81",
+      "Artículo 81. Prestación de servicios con armas."
     ]
   ],
   "solos": [
@@ -40355,6 +40547,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-15",
       "Artículo 15. Los comités de apoyo a las direcciones."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-32",
+      "Artículo 32. Concepto."
     ]
   ],
   "sobrantes": [
@@ -40567,6 +40765,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-25",
       "Artículo 25. Prelación para determinar la asignación de"
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title7",
+      "art-56",
+      "Artículo 56. Elección a miembros del Consejo."
     ]
   ],
   "sola": [
@@ -41843,6 +42047,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-5",
       "Artículo 5. Atribuciones."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-140",
+      "Artículo 140. Perjuicio personal particular causado por"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title3",
+      "art-39",
+      "Artículo 39. Informes al Consejo de Ministros."
     ]
   ],
   "solucionado": [
@@ -41869,6 +42085,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Causas de exclusión."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-18-bis",
+      "Artículo 18 bis. Procedimientos para quejas en tierra r"
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "solventar": [
@@ -42087,6 +42315,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "sometan": [
@@ -42551,6 +42791,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-11",
       "Artículo 11. Subsecretaría de Agricultura, Pesca y Alim"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-14-bis",
+      "Artículo 14 bis. Inspección de buques de pasaje de tran"
+    ],
+    [
+      "BOE-A-2024-3797",
+      "title1",
+      "art-5",
+      "Artículo 5. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2025-26699",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias."
     ]
   ],
   "soportar": [
@@ -44443,6 +44701,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "articulo-cincuenta-y-dos-modificaciones-del-texto-refundido-",
       "Artículo cincuenta y dos. Modificaciones del texto refu"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-43",
+      "Artículo 43. Modificación de las indemnizaciones fijada"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-62",
+      "Artículo 62. Deducciones."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducciones."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
     ]
   ],
   "solidaridad": [
@@ -46171,6 +46453,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-80-quater",
       "Artículo 80 quater. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "soivre": [
@@ -46613,6 +46901,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Cooperativas de Viviendas."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas extraordinarias en materia de prot"
     ]
   ],
   "solicitarle": [
@@ -47223,6 +47517,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-19",
+      "Artículo 19. Traslado de la oposición y celebración de "
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title3",
+      "art-19",
+      "Artículo 19. Peticiones, quejas y recursos."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-15",
+      "Artículo 15. Constitución de sociedades de responsabili"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-70",
+      "Artículo 70. Definición de actividad emprendedora y emp"
     ]
   ],
   "sostenidos": [
@@ -48697,6 +49015,48 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-5",
       "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-84",
+      "Artículo 84. Multiplicando en el caso de víctimas con d"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-131",
+      "Artículo 131. Multiplicando en caso de lesionados con d"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-90",
+      "Artículo 90. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "socio": [
@@ -50083,6 +50443,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-145",
       "Artículo 145. Celebración del acto de conciliación."
+    ],
+    [
+      "BOE-A-1989-23009",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1989-23009",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1989-23009",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones generales."
     ]
   ],
   "someterla": [
@@ -50483,6 +50867,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas extraordinarias en materia de prot"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-17",
+      "Artículo 17. Desarrollo de actividades."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-24",
+      "Artículo 24. Apertura de despachos de detectives privad"
     ]
   ],
   "societarias": [
@@ -50827,6 +51229,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-99",
+      "Artículo 99. Tipo de gravamen en Operaciones Societaria"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-15",
+      "Artículo 15. Constitución de sociedades de responsabili"
     ]
   ],
   "soportaran": [
@@ -50871,6 +51285,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-20-2007-de-11-de-jul",
       "Artículo primero. Modificación de la Ley 20/2007, de 11"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-29",
+      "Artículo 29. Reducciones a la Seguridad Social aplicabl"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-30",
+      "Artículo 30. Reducciones y bonificaciones de cuotas a l"
     ]
   ],
   "socialmente": [
@@ -51041,6 +51467,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-33",
+      "Artículo 33. Principios fundamentales del sistema de va"
     ]
   ],
   "solida": [
@@ -52517,6 +52949,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-13",
       "Artículo 13. Puntos de entrada nacionales."
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos generales."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-24",
+      "Artículo 24. Apertura de despachos de detectives privad"
     ]
   ],
   "sobrevaloracion": [
@@ -53139,6 +53589,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-73",
+      "Artículo 73. Pago a cuenta del Impuesto sobre Sociedade"
+    ],
+    [
+      "BOE-A-2024-27148",
+      "title1",
+      "art-4",
+      "Artículo 4. Programas anuales de ejecución del Plan Est"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-69",
+      "Artículo 69. Pago a cuenta del Impuesto sobre Sociedade"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-23",
+      "Artículo 23. Régimen especial del criterio de caja."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen especial de devengo del Impuesto G"
     ]
   ],
   "someterlas": [
@@ -53545,6 +54025,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title2",
+      "art-14",
+      "Artículo 14. Separación de actividades."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title2",
+      "art-16",
+      "Artículo 16. Gestión de subvenciones a favor de las Com"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title2",
+      "art-16",
+      "Artículo 16. Gestión de subvenciones a favor de las Com"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "sobrepasara": [
@@ -53613,6 +54117,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-15",
       "Artículo 15. Distribución de la carga de trabajo."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones y derechos de los productores"
     ]
   ],
   "sobrepasar": [
@@ -53957,6 +54467,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-38",
       "Artículo 38. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-97",
+      "Artículo 97. Reglas de aplicación del perjuicio psicofí"
     ]
   ],
   "soportado": [
@@ -54481,6 +54997,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "solicitarlo": [
@@ -54849,6 +55371,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2001-20850",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones generales de aplicación de las "
     ]
   ],
   "societarios": [
@@ -55177,6 +55705,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-16",
       "Artículo 16. Derechos y deberes de las personas destina"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title3",
+      "art-38",
+      "Artículo 38. Informes de actuación."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title3",
+      "art-38-bis",
+      "Artículo 38 bis. Medidas de corrección de anomalías det"
     ]
   ],
   "solicitarlos": [
@@ -56505,6 +57045,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-11",
       "Artículo 11. Nombramiento de los miembros del Comité Co"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-149",
+      "Artículo 149. Sistemas comunes de información para la p"
     ]
   ],
   "solicitarla": [
@@ -56597,6 +57143,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-24",
       "Artículo 24. Intercambio de información."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title3",
+      "art-19",
+      "Artículo 19. Ayudas de Estado complementarias a empresa"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-72",
+      "Artículo 72. Formación, Investigación, desarrollo e inn"
     ]
   ],
   "solar": [
@@ -57797,6 +58355,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "soja": [
@@ -57951,6 +58515,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicios de videovigilancia."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-49",
+      "Artículo 49. Informes de investigación."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title6",
+      "art-54",
+      "Artículo 54. Actuaciones de inspección."
     ]
   ],
   "solidarios": [
@@ -58331,6 +58913,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "articulo-ochenta-y-cinco-responsables-de-la-deuda-tributaria",
       "Artículo ochenta y cinco. Responsables de la deuda trib"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-105",
+      "Artículo 105. Recaudación en vía de apremio de las deud"
     ]
   ],
   "soportarlo": [
@@ -58521,6 +59109,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. Gestión de estiércoles en la explotación."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "soporto": [
@@ -58893,6 +59487,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-14",
       "Artículo 14. Miembros computables."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-83",
+      "Artículo 83. Reducción de las deducciones de la cuota e"
     ]
   ],
   "sostenida": [
@@ -58997,6 +59597,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Componente de las ayudas en educación infan"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "solicitare": [
@@ -59287,6 +59893,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "solemne": [
@@ -59827,6 +60439,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "sobreviniera": [
@@ -60011,6 +60629,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "sordas": [
@@ -60709,6 +61333,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "articulo-ciento-siete-instituto-nacional-de-industria",
       "Artículo ciento siete. Instituto Nacional de Industria."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title5",
+      "art-34",
+      "Artículo 34. Operador del sistema."
     ]
   ],
   "soberana": [
@@ -60753,6 +61383,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-10",
       "Artículo 10. Garantías de la financiación reembolsable "
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
     ]
   ],
   "soberano": [
@@ -60891,6 +61527,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-22",
       "Artículo 22. Competencias sobre zonas prohibidas y rest"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title5",
+      "art-38",
+      "Artículo 38. Reducción de las cargas estadísticas."
     ]
   ],
   "socioambiental": [
@@ -61141,6 +61783,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sod": [
@@ -61929,6 +62577,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-138",
       "Artículo 138. Tramitación."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-14",
+      "Artículo 14. Inscripción de los emprendedores de respon"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-15",
+      "Artículo 15. Constitución de sociedades de responsabili"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-16",
+      "Artículo 16. Constitución de sociedades de responsabili"
     ]
   ],
   "sobrepasarse": [
@@ -63413,6 +64085,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Art. 9."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title10",
+      "art-100",
+      "Artículo 100. Acreditación del contenido y vigencia de "
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "solventado": [
@@ -63475,6 +64159,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-97",
       "Artículo 97. Embargo de créditos y derechos realizables"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-15",
+      "Artículo 15. Reparos."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-30",
+      "Artículo 30. Conformidad y reparo."
     ]
   ],
   "soportarlas": [
@@ -63677,6 +64373,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-33",
       "Artículo 33. Régimen de admisión a efectos de estudios,"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title8",
+      "art-87",
+      "Artículo 87. Órgano jurisdiccional competente."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-144",
+      "Artículo 144. Normativa aplicable."
     ]
   ],
   "sordociegas": [
@@ -64141,6 +64849,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title5",
+      "art-27",
+      "Artículo 27. Elección de destinos."
     ]
   ],
   "sobrevenga": [
@@ -64173,6 +64887,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title53",
       "art-954",
       "Artículo 954."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title5",
+      "art-140",
+      "Artículo 140. Comunicación de modificaciones estatutari"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones generales."
     ]
   ],
   "sobreseera": [
@@ -64581,6 +65307,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-16",
       "Artículo 16. Promoción de las empresas de inserción."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones y derechos de los productores"
     ]
   ],
   "soterradas": [
@@ -64739,6 +65471,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. Telecomunicaciones: precios."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-17",
+      "Artículo 17. Peajes de acceso a las redes."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de último recurso."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-119",
+      "Artículo 119. Perjuicio patrimonial por el incremento d"
     ]
   ],
   "sometiendose": [
@@ -64879,6 +65629,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-31",
       "Artículo 31. Régimen de personal."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-58",
+      "Artículo 58. Procedimiento de autorización matrimonial."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title7",
+      "art-43",
+      "Artículo 43. Líneas directas."
     ]
   ],
   "sospechas": [
@@ -65593,6 +66355,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-34",
       "Artículo 34. Informes de control financiero provisional"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title3",
+      "art-36",
+      "Artículo 36. Informes de control financiero provisional"
     ]
   ],
   "socioeducativos": [
@@ -66139,6 +66907,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 32/2003, de 3 de n"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "sostenido": [
@@ -66605,6 +67385,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title25",
       "art-793",
       "Artículo 793."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-62",
+      "Artículo 62. Deducciones."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducciones."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
     ]
   ],
   "sobrevaloren": [
@@ -66656,6 +67454,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
     ],
     [
       "BOE-A-1997-11411",
+      "title2",
+      "art-15",
+      "Artículo 15. Reparos."
+    ],
+    [
+      "BOE-A-1996-1578",
       "title2",
       "art-15",
       "Artículo 15. Reparos."
@@ -70775,6 +71579,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-101",
       "Artículo 101. Especialidades del procedimiento de retir"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-20",
+      "Artículo 20. Procedimiento especial sumario de retenció"
     ]
   ],
   "solucionen": [
@@ -70819,6 +71629,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-66",
+      "Artículo 66. Colaboración con las Fuerzas y Cuerpos de "
     ]
   ],
   "soleras": [
@@ -71097,6 +71913,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Acceso al banco de datos."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de un suplemento de crédito en el"
     ]
   ],
   "sobreprecios": [
@@ -71153,6 +71975,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-40",
       "Artículo 40. Actuación transfronteriza de las empresas "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title8",
+      "art-129",
+      "Artículo 129. Del Patrimonio Sindical Acumulado."
     ]
   ],
   "sostenga": [
@@ -72217,6 +73045,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "articulo-cincuenta-y-nueve",
       "Artículo cincuenta y nueve."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones."
     ]
   ],
   "sobreviniesen": [
@@ -72365,6 +73199,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title38",
       "art-788",
       "Artículo 788."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "sociopolitica": [
@@ -72917,6 +73757,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-21",
       "Artículo 21. Acceso al lugar del accidente o incidente."
+    ]
+  ],
+  "solventando": [
+    [
+      "BOE-A-2011-7630",
+      "title2",
+      "art-13",
+      "Artículo 13. Operadores críticos."
+    ]
+  ],
+  "soldar": [
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
+    ]
+  ],
+  "sorprendidos": [
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-79",
+      "Artículo 79. Actuación en el exterior de inmuebles."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-41",
+      "Artículo 41. Servicios de vigilancia y protección."
     ]
   ]
 };

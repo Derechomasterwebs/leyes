@@ -13439,6 +13439,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-15",
+      "Artículo 15. Retribución de las actividades."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title4",
+      "art-36",
+      "Artículo 36. Medidas laborales excepcionales en el ámbi"
     ]
   ],
   "fijados": [
@@ -22059,6 +22071,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Autorización de un crédito extraordinario p"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-16",
+      "Artículo 16. Retribución de las actividades y funciones"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-47-bis",
+      "Artículo 47 bis. Oficina de Cambios de Suministrador."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas financieras dirigidas a los titula"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-9",
+      "Artículo 9. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title8",
+      "art-124",
+      "Artículo 124. Red Técnica Española de Televisión (RETEV"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
     ]
   ],
   "financieros": [
@@ -30851,6 +30905,78 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Aprobación de una línea de avales para la c"
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación de títulos multiviaje y bonificaci"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-4",
+      "Artículo 4. De la financiación de los créditos aprobado"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-4",
+      "Artículo 4. De la financiación de los créditos aprobado"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-4",
+      "Artículo 4. De la financiación de los créditos aprobado"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-4",
+      "Artículo 4. De la financiación de los créditos aprobado"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-9",
+      "Artículo 9. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-30",
+      "Artículo 30. Reducciones y bonificaciones de cuotas a l"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
     ]
   ],
   "fijaran": [
@@ -35019,6 +35145,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-2",
       "Artículo 2. Potestad tributaria."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-13",
+      "Artículo 13. Momento y plazo para el ejercicio de la fu"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-13-bis",
+      "Artículo 13 bis. Remisión del expediente a la Intervenc"
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title1",
+      "art-4",
+      "Artículo 4. Declaración responsable o comunicación prev"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-58",
+      "Artículo 58. Convenio de Ajuste Recíproco de Intereses "
     ]
   ],
   "fileteado": [
@@ -36197,6 +36353,120 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del Real Decreto-ley 3/2022, d"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación del Real Decreto-ley 3/2022, "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos por mínimos"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-21",
+      "Artículo 21. Retribuciones de los altos cargos."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-23",
+      "Artículo 23. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-34",
+      "Artículo 34. Determinación inicial de pensiones especia"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los Altos Cargos."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de pensiones especia"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los altos cargos."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-44",
+      "Artículo 44. Determinación inicial de pensiones especia"
     ]
   ],
   "finales": [
@@ -39013,6 +39283,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-129",
       "Artículo 129. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "firmeza": [
@@ -41665,6 +41941,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-5",
       "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2011-7630",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-62",
+      "Artículo 62. Deducciones."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-62",
+      "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducciones."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-96",
+      "Artículo 96. Supuestos de existencia obligatoria."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-116",
+      "Artículo 116. Cometidos del departamento de seguridad."
     ]
   ],
   "filiales": [
@@ -44247,6 +44565,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-38",
       "Artículo 38. Contabilidad."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de ejercicio."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "finalizado": [
@@ -46045,6 +46375,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-31",
       "Artículo 31. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-58",
+      "Artículo 58. Procedimiento de autorización matrimonial."
     ]
   ],
   "firmantes": [
@@ -46353,6 +46689,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Formalización, subrogación, renegociación y"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-46",
+      "Artículo 46. Comunicación del nacimiento por los centro"
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title6",
+      "art-47",
+      "Artículo 47. Otros derechos."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title7",
+      "art-56",
+      "Artículo 56. Elección a miembros del Consejo."
     ]
   ],
   "firmado": [
@@ -48103,6 +48457,60 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-8",
       "Artículo 8. Derechos y obligaciones del Consorcio en el"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-49",
+      "Artículo 49. Contenido de la inscripción de nacimiento "
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title4",
+      "articulo-trece-los-registros-administrativos-de-personal",
+      "Artículo trece. Los Registros administrativos de person"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-10",
+      "Artículo 10. Actas."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-59",
+      "Artículo 59. Límites de reducción en la base imponible "
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-decimocuarto",
+      "Artículo decimocuarto."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-2",
+      "Artículo 2. Obligatoriedad de la inscripción y de la au"
     ]
   ],
   "figure": [
@@ -49361,6 +49769,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title1",
+      "art-7",
+      "Artículo 7. Firma electrónica."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "fijo": [
@@ -50391,6 +50811,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "articulo-septimo",
       "Artículo séptimo."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-75",
+      "Artículo 75. Impuesto sobre el Valor Añadido."
     ]
   ],
   "fijen": [
@@ -51445,6 +51871,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-45",
+      "Artículo 45. Práctica religiosa."
     ]
   ],
   "finalizara": [
@@ -52059,6 +52491,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-46-bis",
       "Artículo 46 bis. Coordinación de competencias inspector"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-58",
+      "Artículo 58. Procedimiento de autorización matrimonial."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas financieras dirigidas a los titula"
     ]
   ],
   "finalice": [
@@ -53077,6 +53521,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title2",
+      "art-24",
+      "Artículo 24. Medidas extraordinarias en materia de coti"
     ]
   ],
   "finalizadas": [
@@ -53659,6 +54109,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-76",
       "Artículo 76. Aprobación de una Línea de avales por cuen"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title4",
+      "art-36",
+      "Artículo 36. Medidas laborales excepcionales en el ámbi"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-9",
+      "Artículo 9. De la Seguridad Social."
     ]
   ],
   "finalizo": [
@@ -54335,6 +54797,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-23",
       "Artículo 23. Hecho imponible."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title1",
+      "art-7",
+      "Artículo 7. Firma electrónica."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-13",
+      "Artículo 13. Momento y plazo para el ejercicio de la fu"
     ]
   ],
   "finaliza": [
@@ -54559,6 +55033,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-133",
+      "Artículo 133. Duración del perjuicio."
     ]
   ],
   "fijando": [
@@ -55323,6 +55803,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-26",
       "Artículo 26. Régimen de contratación y acceso al crédit"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-98",
+      "Artículo 98. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-98",
+      "Artículo 98. Retenciones a practicar a los municipios e"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-92",
+      "Artículo 92. Retenciones a practicar a los municipios e"
     ]
   ],
   "firmen": [
@@ -55463,6 +55961,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "ficheros": [
@@ -57509,6 +58019,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-12",
       "Artículo 12. Partes médicos de incapacidad temporal."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-149",
+      "Artículo 149. Sistemas comunes de información para la p"
     ]
   ],
   "financieramente": [
@@ -57921,6 +58437,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-79",
       "Artículo 79. Solicitud y tramitación del expediente."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones del Consorcio de Compensación de"
     ]
   ],
   "fiscalizacion": [
@@ -59169,6 +59691,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-once-de-la-seguridad-social",
       "Artículo once. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title6",
+      "art-37",
+      "Artículo 37. Régimen económico."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-105",
+      "Artículo 105. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-9",
+      "Artículo 9. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-58",
+      "Artículo 58. Convenio de Ajuste Recíproco de Intereses "
     ]
   ],
   "financie": [
@@ -59297,6 +59849,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-59",
       "Artículo 59. Patrimonio propio no comprometido."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-4",
+      "Artículo 4. Línea de ayudas directas a empresas y profe"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen especial de fiscalización limitada"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-58",
+      "Artículo 58. Convenio de Ajuste Recíproco de Intereses "
     ]
   ],
   "firmara": [
@@ -59677,6 +60247,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-31",
+      "Artículo 31. De la intervención material del pago, obje"
     ]
   ],
   "fiscalizador": [
@@ -59855,6 +60431,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/1988, de 5 de abr"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias."
     ]
   ],
   "filosoficas": [
@@ -60003,6 +60585,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-68",
       "Artículo 68. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-2020-17265",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "figuras": [
@@ -60539,6 +61127,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title5",
+      "art-40",
+      "Artículo 40. Anotaciones registrales."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-71",
+      "Artículo 71. Inscripción de la patria potestad y sus mo"
     ]
   ],
   "fiscalia": [
@@ -61303,6 +61903,84 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-20",
       "Artículo 20. Unidad de expediente."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines y principios de actuación."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones y facultades."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title3",
+      "art-6",
+      "Artículo 6. Composición."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title3",
+      "art-11",
+      "Artículo 11. Nombramiento."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title4",
+      "art-16",
+      "Artículo 16. Selección, nombramiento y funciones."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title5",
+      "art-22",
+      "Artículo 22. Cursos de formación inicial."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title5",
+      "art-29",
+      "Artículo 29. Convocatoria de los cursos y selección de "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
     ]
   ],
   "fianzas": [
@@ -61743,6 +62421,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de actuación del Agente Gestor."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-59",
+      "Artículo 59. Relaciones entre la empresa subastadora y "
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title5",
+      "art-30",
+      "Artículo 30. Defensa y seguro de responsabilidad civil."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-13",
+      "Artículo 13. Garantías por daños."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "firman": [
@@ -61957,6 +62671,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "articulo-noventa-y-cinco-anticipos-a-favor-de-los-ayuntamien",
       "Artículo noventa y cinco. Anticipos a favor de los Ayun"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
     ]
   ],
   "financiarlas": [
@@ -62597,6 +63323,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-15",
       "Artículo 15. Solicitudes de pago y documentación a pres"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-27",
+      "Artículo 27. Expediente personal del extranjero."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "fichas": [
@@ -62875,6 +63613,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-9",
       "Artículo 9. Destinos de concurso de méritos."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-27",
+      "Artículo 27. Expediente personal del extranjero."
     ]
   ],
   "finalizados": [
@@ -63147,6 +63891,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title3",
+      "art-19",
+      "Artículo 19. Ayudas de Estado complementarias a empresa"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-16",
+      "Artículo 16. Interrupción de las pruebas."
     ]
   ],
   "fiabilidad": [
@@ -63929,6 +64691,54 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones y derechos de los productores"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title5",
+      "art-34",
+      "Artículo 34. Operador del sistema."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title6",
+      "art-35",
+      "Artículo 35. La red de transporte de energía eléctrica."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title7",
+      "art-41",
+      "Artículo 41. Obligaciones y derechos de las empresas di"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-51",
+      "Artículo 51. Normas técnicas y de seguridad de las inst"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title1",
+      "art-2",
+      "Artículo 2. Formas de ejercicio."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title3",
+      "art-35",
+      "Artículo 35. Formas de ejercicio."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-42",
+      "Artículo 42. Certificado de instalación y conexión a ce"
     ]
   ],
   "fijadas": [
@@ -65241,6 +66051,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-33",
+      "Artículo 33. Principios fundamentales del sistema de va"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-44",
+      "Artículo 44. Indemnización por lesiones temporales en c"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-45",
+      "Artículo 45. Indemnización por secuelas en caso de fall"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-46",
+      "Artículo 46. Indemnización de gastos en caso de falleci"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-47",
+      "Artículo 47. Compatibilidad de la indemnización a los h"
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-6",
+      "Artículo 6. Nombramiento y mandato."
     ]
   ],
   "financiado": [
@@ -65687,6 +66539,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Distribución del Fondo COVID-19 entre las c"
+    ],
+    [
+      "BOE-A-2024-27148",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido del Plan Estadístico Nacional 202"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
     ]
   ],
   "figurando": [
@@ -67817,6 +68681,66 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "articulo-cuarenta-y-cinco-pensiones-no-revalorizables-para-1",
       "Artículo cuarenta y cinco. Pensiones no revalorizables "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones que no se actualizan."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-48",
+      "Artículo 48. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-38",
+      "Artículo 38. Pensiones no revalorizables para 1995."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables para 1994."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-11",
+      "Artículo 11. Contratación directa de inversiones."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-42",
+      "Artículo 42. Concepto de pensiones públicas."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-48",
+      "Artículo 48. Pensiones no revalorizables para 1989."
     ]
   ],
   "figurase": [
@@ -67957,6 +68881,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-62",
+      "Artículo 62. Deducciones."
     ]
   ],
   "filial": [
@@ -68757,6 +69687,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "articulo-setenta-y-dos-deducciones-por-inversiones-y-creacio",
       "Artículo setenta y dos. Deducciones por inversiones y c"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-67",
+      "Artículo 67. Supuestos especiales de inscripción de la "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-74",
+      "Artículo 74. Deducción por inversiones, creación de emp"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-70",
+      "Artículo 70. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-90",
+      "Artículo 90. Deducciones por inversiones y creación de "
     ]
   ],
   "figurasen": [
@@ -68819,6 +69773,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-141",
       "Artículo 141. Contrato de agencia de seguros."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-115",
+      "Artículo 115. Fondo de Compensación Interterritorial."
     ]
   ],
   "figurado": [
@@ -68965,6 +69925,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-61",
       "Artículo 61. Efectos por variación en las competencias "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "fianza": [
@@ -70295,6 +71261,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2003-de-28-de-may",
       "Artículo primero. Modificación de la Ley 16/2003, de 28"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-16",
+      "Artículo 16. Retribución de las actividades y funciones"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la Internacionalización de la E"
     ]
   ],
   "finca": [
@@ -71801,6 +72779,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Sanidad de la Producci"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido de la solicitud de modificación "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "fiscalmente": [
@@ -72187,6 +73177,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-46",
       "Artículo 46. Obligaciones de información."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-72",
+      "Artículo 72. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-68",
+      "Artículo 68. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-70",
+      "Artículo 70. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-26",
+      "Artículo 26. Incentivos fiscales a las actividades de i"
     ]
   ],
   "firmadas": [
@@ -72645,6 +73665,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-39",
       "Artículo 39. Contenido y registro de la sentencia."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title1",
+      "art-7",
+      "Artículo 7. Firma electrónica."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "filatelico": [
@@ -72863,6 +73895,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "articulo-dieciseis",
       "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "finalizada": [
@@ -73735,6 +74773,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-veintinueve-situaciones-de-los-funcionarios",
+      "Artículo veintinueve. Situaciones de los funcionarios."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-72",
+      "Artículo 72. Formación, Investigación, desarrollo e inn"
     ]
   ],
   "filiacion": [
@@ -74331,6 +75381,66 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-26",
       "Artículo 26. Resolución."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title1",
+      "art-4",
+      "Artículo 4. Hechos y actos inscribibles."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-44",
+      "Artículo 44. Inscripción de nacimiento y filiación."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-46",
+      "Artículo 46. Comunicación del nacimiento por los centro"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-48",
+      "Artículo 48. Menores abandonados y menores no inscritos"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-49",
+      "Artículo 49. Contenido de la inscripción de nacimiento "
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-50",
+      "Artículo 50. Derecho al nombre."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-53",
+      "Artículo 53. Cambio de apellidos mediante declaración d"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title7",
+      "art-83",
+      "Artículo 83. Datos con publicidad restringida."
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title2",
+      "art-13",
+      "Artículo 13. Clases de pensiones y beneficiarios."
+    ],
+    [
+      "BOE-A-1990-24962",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "finalizadora": [
@@ -74649,6 +75759,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-32",
       "Artículo 32. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title5",
+      "art-24",
+      "Artículo 24. Enseñanzas prácticas."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "finalizare": [
@@ -74821,6 +75949,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-21",
       "Artículo 21. Derechos y garantías del informante ante l"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-treinta-y-uno-regimen-disciplinario",
+      "Artículo treinta y uno. Régimen disciplinario."
     ]
   ],
   "ficticios": [
@@ -75125,6 +76259,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-166",
       "Artículo 166."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-13",
+      "Artículo 13. Momento y plazo para el ejercicio de la fu"
     ]
   ],
   "fiador": [
@@ -75555,6 +76695,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-91",
       "Artículo 91. Intervención en la liquidación."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-15",
+      "Artículo 15. Reparos."
     ]
   ],
   "finalizaran": [
@@ -75655,6 +76801,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title19",
       "art-577",
       "Artículo 577. Deuda en moneda extranjera."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-duodecimo",
+      "Artículo duodécimo."
     ]
   ],
   "financiables": [
@@ -76423,6 +77575,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-once-de-la-seguridad-social",
       "Artículo once. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-11",
+      "Artículo 11. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-9",
+      "Artículo 9. De la Seguridad Social."
     ]
   ],
   "finalizando": [
@@ -76711,6 +77881,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title35",
       "art-582",
       "Artículo 582."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen de valoración económica de las se"
     ]
   ],
   "fiscalizados": [
@@ -76761,6 +77937,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-27",
+      "Artículo 27. Contenido de las comprobaciones."
     ]
   ],
   "fiscalizaciones": [
@@ -76993,6 +78175,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-105",
+      "Artículo 105. Recaudación en vía de apremio de las deud"
     ]
   ],
   "fiscalizando": [
@@ -77305,6 +78493,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Extensión de los plazos de vencimiento y de"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbito de aplicación de la moratoria de deu"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-10",
+      "Artículo 10. Fiadores, avalistas e hipotecantes no deud"
     ]
   ],
   "filtros": [
@@ -77615,6 +78815,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Derivados cárnicos pasteurizados."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-101",
+      "Artículo 101. Tipos impositivos en el Impuesto sobre el"
     ]
   ],
   "filtrado": [
@@ -77757,6 +78963,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-4698",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de los propietarios o criadore"
     ]
   ],
   "fitogeneticos": [
@@ -78063,6 +79275,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Distribución del Fondo COVID-19 entre las c"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-11",
+      "Artículo 11. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-9",
+      "Artículo 9. De la Seguridad Social."
     ]
   ],
   "fisionables": [
@@ -78289,6 +79525,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias."
     ]
   ],
   "fideicomisos": [
@@ -79379,6 +80621,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-8",
+      "Artículo 8. Desconcentración de competencias."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-14",
+      "Artículo 14. Departamento de Patentes, Diseños e Inform"
+    ],
+    [
+      "BOE-A-2023-6083",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "fitosanitaria": [
@@ -79611,6 +80877,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-56",
+      "Artículo 56. Prótesis."
     ]
   ],
   "financial": [
@@ -79897,6 +81169,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-59",
       "Artículo 59. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-55",
+      "Artículo 55. Sistema español de apoyo financiero oficia"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
     ]
   ],
   "fiex": [
@@ -79911,6 +81201,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Inteligencia Económic"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-55",
+      "Artículo 55. Sistema español de apoyo financiero oficia"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-56",
+      "Artículo 56. Modificación de la Ley 66/1997, de 30 de d"
     ]
   ],
   "fitosanitarias": [
@@ -80639,6 +81941,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-32",
       "Artículo 32. Funciones del organismo que ejecute el IFG"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title8",
+      "art-128",
+      "Artículo 128. Cartera de Valores del Banco de España."
     ]
   ],
   "figurada": [
@@ -80993,6 +82301,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title18",
       "art-38-9",
       "Artículo 38. Definición del programa de medidas."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title5",
+      "art-54",
+      "Artículo 54. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "fidedignamente": [
@@ -81157,6 +82471,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-38",
       "Artículo 38. Del control financiero de las Entidades ge"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-11",
+      "Artículo 11. Fiscalización previa de derechos e ingreso"
     ]
   ],
   "fisiologico": [
@@ -81493,6 +82813,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-46",
       "Artículo 46. Acceso a la ayuda."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen de valoración económica de las se"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-125",
+      "Artículo 125. Determinación de la cuantía indemnizatori"
     ]
   ],
   "fiiapp": [

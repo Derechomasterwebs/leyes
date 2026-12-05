@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title6",
       "art-82",
       "Artículo 82. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-101",
+      "Artículo 101. Tipos impositivos en el Impuesto sobre el"
     ]
   ],
   "zaragoza": [
@@ -347,6 +353,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title6",
       "art-97",
       "Artículo 97. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "zamora": [
@@ -487,6 +499,14 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title2",
       "art-13",
       "Artículo 13. Derivados cárnicos marinado-adobados."
+    ]
+  ],
+  "zarpe": [
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-19",
+      "Artículo 19. Rectificación de deficiencias e inmoviliza"
     ]
   ]
 };

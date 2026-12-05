@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["kv"] = {
       "title2",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2001-20850",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones generales de aplicación de las "
     ]
   ],
   "kvarh": [

@@ -865,6 +865,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-14",
       "Artículo 14. En relación con la liquidación de entidade"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-98",
+      "Artículo 98. Secuelas concurrentes."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-103",
+      "Artículo 103. Reglas de aplicación del perjuicio estéti"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-124",
+      "Artículo 124. Momento de determinación del número de ho"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-62",
+      "Artículo 62. Regulación del régimen de franquicia."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "llevara": [
@@ -4997,6 +5033,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-7",
       "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-30",
+      "Artículo 30. Concepto."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "llevarse": [
@@ -7307,6 +7355,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-30",
       "Artículo 30. Remisión del expediente al Juez de Menores"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-43",
+      "Artículo 43. Comunicaciones telefónicas."
     ]
   ],
   "llevando": [
@@ -7651,6 +7705,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-18",
       "Art. 18. Etiquetado y rotulación."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-109",
+      "Artículo 109. Comunicación de informaciones."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-32",
+      "Artículo 32. Vigilantes de seguridad y su especialidad."
     ]
   ],
   "llevan": [
@@ -8103,6 +8175,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "llamamiento": [
@@ -8525,6 +8603,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-87",
       "Artículo 87. Documentación a remitir a la Dirección Gen"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas extraordinarias en materia de prot"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones generales."
     ]
   ],
   "llegue": [
@@ -9031,6 +9127,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-145",
+      "Artículo 145. Tratamiento de datos personales en el mar"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "llevadas": [
@@ -11095,6 +11203,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-28",
       "Artículo 28. Colaboración con otras Autoridades de Inve"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-14",
+      "Artículo 14. Inspecciones ampliadas."
     ]
   ],
   "llegasen": [
@@ -12047,6 +12161,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-38",
       "Artículo 38. Secretaría General."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-108",
+      "Artículo 108. Libro-registro."
     ]
   ],
   "llega": [
@@ -12687,6 +12807,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-18",
+      "Artículo 18. Denuncias."
     ]
   ],
   "llevaron": [
@@ -13141,6 +13267,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-7",
       "Artículo 7. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-6",
+      "Artículo 6. Plan MECUIDA."
     ]
   ],
   "llegaren": [
@@ -13155,6 +13287,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title10",
       "art-195",
       "Artículo 195."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title10",
+      "art-95",
+      "Artículo 95. Traducción y legalización."
     ]
   ],
   "llegara": [
@@ -13307,6 +13445,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-26",
       "Artículo 26. Sistema de mediación."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 21/2003, de 7 de jul"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-102",
+      "Artículo 102. Prohibiciones."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-37",
+      "Artículo 37. Detectives privados."
     ]
   ],
   "llengua": [
@@ -13413,6 +13575,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title24",
       "art-588-sexies-c",
       "Artículo 588 sexies c. Autorización judicial."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-30",
+      "Artículo 30. Reconocimiento médico y entrevista con el "
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-153",
+      "Artículo 153. Infracciones leves."
     ]
   ],
   "llamada": [
@@ -13865,6 +14039,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-3",
       "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-24",
+      "Artículo 24. Informes de los prácticos y de las autorid"
     ]
   ],
   "llamamientos": [
@@ -14313,6 +14493,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title5",
+      "art-21",
+      "Artículo 21. Modalidades."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-144",
+      "Artículo 144. Normativa aplicable."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title4",
+      "art-25",
+      "Artículo 25. Informe anual sobre transformación digital"
     ]
   ],
   "llamados": [
@@ -14573,6 +14777,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-134",
+      "Artículo 134. Valoración de la indemnización por lesion"
     ]
   ],
   "llamando": [
@@ -15339,6 +15549,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-77",
       "Artículo 77."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito territorial y límites cuantitativos."
     ]
   ],
   "llevarlos": [
@@ -15395,6 +15611,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-112",
       "Artículo 112. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-150",
+      "Artículo 150. Infracciones leves."
     ]
   ],
   "llenado": [
@@ -16003,6 +16225,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-25",
+      "Artículo 25. Armeros."
     ]
   ],
   "llaves": [
@@ -16161,6 +16389,66 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title22",
       "art-239",
       "Artículo 239."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-24",
+      "Artículo 24. Comunicación entre la sede de la empresa y"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-49",
+      "Artículo 49. Servicio de custodia de llaves."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-51",
+      "Artículo 51. Libros registros."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-121",
+      "Artículo 121. Requisitos de las cámaras acorazadas y de"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-130",
+      "Artículo 130. Enumeración de medidas de seguridad."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-150",
+      "Artículo 150. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividades compatibles."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-47",
+      "Artículo 47. Servicios de gestión de alarmas."
     ]
   ],
   "llevo": [
@@ -16181,6 +16469,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title12",
       "art-124",
       "Artículo 124. Actas de inspección."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-8",
+      "Artículo 8. Aplazamiento de las inspecciones y circunst"
     ]
   ],
   "llama": [
@@ -16597,6 +16891,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "articulo-noventa-y-dos-compensacion-de-los-beneficios-fiscal",
       "Artículo noventa y dos. Compensación de los beneficios "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-94",
+      "Artículo 94. Compensación de los beneficios fiscales co"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-88",
+      "Artículo 88. Compensación de los beneficios fiscales co"
     ]
   ],
   "llego": [

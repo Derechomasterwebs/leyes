@@ -3827,6 +3827,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-21",
       "Artículo 21. Modificación de la Ley 24/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-29",
+      "Artículo 29. Plan de choque de ahorro y gestión energét"
     ]
   ],
   "ubiquen": [
@@ -4381,6 +4387,36 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de las autoridades reguladoras"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinación con planes urbanísticos."
+    ],
+    [
+      "BOE-A-2011-7630",
+      "title3",
+      "art-17",
+      "Artículo 17. El Delegado de Seguridad de la Infraestruc"
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title5",
+      "art-35",
+      "Artículo 35. El Delegado de Seguridad de la infraestruc"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-124",
+      "Artículo 124. Oficinas de cambio de divisas y módulos t"
     ]
   ],
   "ubica": [
@@ -5207,6 +5243,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title9",
       "articulo-cincuenta-y-cuatro-bis-control-de-actuaciones-en-zo",
       "Artículo cincuenta y cuatro bis. Control de actuaciones"
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-9",
+      "Artículo 9. Convocatorias y sesiones."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-74-bis",
+      "Artículo 74 bis. Definición."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-74-quater",
+      "Artículo 74 quater. Visado para teletrabajo de carácter"
     ]
   ],
   "ubicarla": [
@@ -5771,6 +5831,42 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-35",
       "Artículo 35. Exacción de los Impuestos Especiales."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-27",
+      "Artículo 27. Reclamaciones ante Ofesauto en su condició"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-7",
+      "Artículo 7. Instalaciones y medios básicos."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-9",
+      "Artículo 9. Dirección."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-11",
+      "Artículo 11. Unidad de seguridad."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-35",
+      "Artículo 35. Desplazamientos para consulta médica o ing"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-40",
+      "Artículo 40. Horario."
     ]
   ],
   "ubicaran": [
@@ -5981,6 +6077,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-13",
+      "Artículo 13. Puntos de Atención al Emprendedor."
     ]
   ],
   "ubicuidad": [

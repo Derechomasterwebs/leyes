@@ -89,6 +89,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-83",
+      "Artículo 83. Participación de los municipios en los tri"
     ]
   ],
   "rcer": [
@@ -111,6 +117,18 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title7",
       "articulo-ochenta-y-siete-participacion-de-los-municipios-en-",
       "Artículo ochenta y siete. Participación de los Municipi"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-87",
+      "Artículo 87. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-88",
+      "Artículo 88. Participación de los municipios en los tri"
     ]
   ],
   "rcm": [
@@ -321,6 +339,22 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title4",
       "art-17",
       "Artículo 17. Estructuras de espacio aéreo asociadas a l"
+    ]
+  ],
+  "rci": [
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-108",
+      "Artículo 108. Participación de los Municipios en los Tr"
+    ]
+  ],
+  "rcii": [
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-108",
+      "Artículo 108. Participación de los Municipios en los Tr"
     ]
   ]
 };

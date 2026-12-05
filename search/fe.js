@@ -6055,6 +6055,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-44",
+      "Artículo 44. Averías."
     ]
   ],
   "fenomenos": [
@@ -9939,6 +9951,72 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-50",
+      "Artículo 50. Suspensión del suministro."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-2001-20850",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de los contratos de t"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-2020-17265",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-45",
+      "Artículo 45. Actualización de las pensiones no contribu"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-36",
+      "Artículo 36. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos para el acceso al espacio contro"
     ]
   ],
   "ferias": [
@@ -10703,6 +10781,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-40",
       "Artículo 40. Devolución de gastos y concesión de ayudas"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-74",
+      "Artículo 74. Deducción por inversiones, creación de emp"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-70",
+      "Artículo 70. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-90",
+      "Artículo 90. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-101",
+      "Artículo 101. Funciones."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-48",
+      "Artículo 48. Servicios de investigación privada."
     ]
   ],
   "ferrocarriles": [
@@ -11143,6 +11257,60 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "articulo-ciento-ocho-red-nacional-de-ferrocarriles-espanoles",
       "Artículo ciento ocho. Red Nacional de Ferrocarriles Esp"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definición de vehículo a motor y hecho "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title5",
+      "art-48",
+      "Artículo 48. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title5",
+      "art-52",
+      "Articulo 52. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-5",
+      "Artículo 5. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title5",
+      "art-66",
+      "Artículo 66. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "fedatarios": [
@@ -12249,6 +12417,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Distribución del Fondo COVID-19 entre las c"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación de títulos multiviaje y bonificaci"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-69",
+      "Artículo 69. Tasa por homologación de centros, certific"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "ferrocarril": [
@@ -13951,6 +14149,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "fermentada": [
@@ -14487,6 +14691,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Procesos básicos de elaboración."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "feto": [
@@ -14621,6 +14837,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-8",
       "Artículo 8. Consideraciones generales de la incapacidad"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-45",
+      "Artículo 45. Indemnización por secuelas en caso de fall"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-76",
+      "Artículo 76. Perjuicio particular por pérdida de feto a"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-111",
+      "Artículo 111. Pérdida de feto a consecuencia del accide"
+    ],
+    [
+      "BOE-A-2005-3241",
+      "title2",
+      "art-10",
+      "Artículo 10. Protección de la maternidad."
     ]
   ],
   "felicitaciones": [
@@ -15555,6 +15795,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-80",
       "Artículo 80. Contenido de la gestión."
+    ],
+    [
+      "BOE-A-2001-20850",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de los contratos de t"
     ]
   ],
   "ferreas": [
@@ -15793,6 +16039,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-1-bis",
+      "Artículo 1 bis. Definición de vehículo a motor y hecho "
     ]
   ],
   "fecales": [
@@ -16109,6 +16361,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-31",
+      "Artículo 31. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-29",
+      "Artículo 29. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-33",
+      "Artículo 33. Recompensas, cruces y medallas."
     ]
   ],
   "feminista": [
@@ -17681,6 +17957,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "fechados": [
@@ -18095,6 +18383,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-88",
       "Artículo 88. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-73",
+      "Artículo 73. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-74",
+      "Artículo 74. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "fecharla": [
@@ -18575,6 +18887,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-19",
+      "Artículo 19. Normas de gestión de créditos relativos a "
     ]
   ],
   "fepyme": [
@@ -18957,6 +19275,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-1-2",
       "Artículo seis. De los Presupuestos de los Entes referid"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-5",
+      "Artículo 5. De los presupuestos de los Entes referidos "
     ]
   ],
   "ferratas": [

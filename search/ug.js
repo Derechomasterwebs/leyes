@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-72",
+      "Artículo 72. Formación, Investigación, desarrollo e inn"
     ]
   ],
   "ugm": [

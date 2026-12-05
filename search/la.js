@@ -5227,6 +5227,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen de valoración económica de las se"
+    ],
+    [
+      "BOE-A-2001-20850",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones generales de aplicación de las "
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-16-bis",
+      "Artículo 16 bis. Régimen de supervisión y sanción."
     ]
   ],
   "lavado": [
@@ -5505,6 +5523,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-8",
       "Art. 8. Prácticas obligatorias."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "laboratorios": [
@@ -6643,6 +6667,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-29",
       "Artículo 29. Actuaciones en los casos de incumplimiento"
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "laudos": [
@@ -7523,6 +7553,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Cómputo del tiempo trabajado."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-treinta-permisos",
+      "Artículo treinta. Permisos."
+    ],
+    [
+      "BOE-A-2005-3241",
+      "title2",
+      "art-10",
+      "Artículo 10. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "lactante": [
@@ -7651,6 +7699,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-8",
       "Artículo 8. Consideraciones generales de la incapacidad"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "laborables": [
@@ -7859,6 +7913,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-13",
       "Artículo 13. Puntos de entrada nacionales."
+    ],
+    [
+      "BOE-A-2001-20850",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de los contratos de t"
     ]
   ],
   "labores": [
@@ -9443,6 +9503,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-34",
       "Artículo 34. Contenido de la cartografía catastral."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
     ]
   ],
   "laboratorio": [
@@ -10613,6 +10679,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-74",
       "Artículo 74. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title7",
+      "art-57",
+      "Artículo 57. Contención o separación preventiva de inte"
     ]
   ],
   "laser": [
@@ -10677,6 +10749,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-29",
       "Artículo 29. Tasa por inspecciones y controles veterina"
+    ],
+    [
+      "BOE-A-2000-4698",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "laminas": [
@@ -10709,6 +10787,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-101",
+      "Artículo 101. Tipos impositivos en el Impuesto sobre el"
     ]
   ],
   "latas": [
@@ -10911,6 +10995,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del CAPECC."
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-5",
+      "Artículo 5. Comité Ejecutivo."
     ]
   ],
   "lanzamientos": [
@@ -11499,6 +11595,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "laminados": [
@@ -11911,6 +12013,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-74",
+      "Artículo 74. Deducción por inversiones, creación de emp"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-70",
+      "Artículo 70. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-90",
+      "Artículo 90. Deducciones por inversiones y creación de "
     ]
   ],
   "largas": [
@@ -12151,6 +12271,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Compromisos y obligaciones de las personas "
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-64",
+      "Artículo 64. Sanciones."
     ]
   ],
   "laminada": [
@@ -13925,6 +14051,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "articulo-treinta-y-tres-recompensas-cruces-y-medallas",
       "Artículo treinta y tres. Recompensas, cruces y medallas"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-31",
+      "Artículo 31. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-29",
+      "Artículo 29. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-33",
+      "Artículo 33. Recompensas, cruces y medallas."
     ]
   ],
   "lactacion": [
@@ -14289,6 +14439,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-18",
+      "Artículo 18. Características de los vehículos."
     ]
   ],
   "labios": [
@@ -15187,6 +15343,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-21",
       "Artículo 21. La Dirección de Usuarios, Servicios y Apli"
+    ]
+  ],
+  "lanzadestellos": [
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-149",
+      "Artículo 149. Infracciones graves."
     ]
   ]
 };

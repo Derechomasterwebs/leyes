@@ -277,6 +277,30 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title1",
       "art-27",
       "Artículo 27. Régimen de supervisión y sanción."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-4",
+      "Artículo 4. Línea de ayudas directas a empresas y profe"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-16-bis",
+      "Artículo 16 bis. Régimen de supervisión y sanción."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-17",
+      "Artículo 17. Prestación extraordinaria por cese de acti"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "cnig": [
@@ -297,6 +321,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title11",
       "art-75",
       "Artículo 75. Medidas de apoyo del Instituto Geográfico "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-48",
+      "Artículo 48. Operaciones de crédito autorizadas a organ"
     ]
   ],
   "cnmv": [
@@ -1407,6 +1437,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "cni": [
@@ -2153,6 +2189,186 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Coordinación y Estudio"
+    ],
+    [
+      "BOE-A-2011-7630",
+      "title2",
+      "art-7",
+      "Artículo 7. El Centro Nacional para la Protección de la"
+    ],
+    [
+      "BOE-A-2011-7630",
+      "title2",
+      "art-13",
+      "Artículo 13. Operadores críticos."
+    ],
+    [
+      "BOE-A-2011-7630",
+      "title3",
+      "art-15",
+      "Artículo 15. Seguridad de las comunicaciones."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido del Catálogo."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title2",
+      "art-5",
+      "Artículo 5. Gestión y actualización del Catálogo."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title3",
+      "art-6",
+      "Artículo 6. La Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title3",
+      "art-7",
+      "Artículo 7. El Centro Nacional para la Protección de la"
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title3",
+      "art-8",
+      "Artículo 8. Los Ministerios y organismos integrados en "
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title3",
+      "art-9",
+      "Artículo 9. Las Delegaciones del Gobierno en las Comuni"
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title3",
+      "art-11",
+      "Artículo 11. La Comisión Nacional para la Protección de"
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title3",
+      "art-12",
+      "Artículo 12. El Grupo de Trabajo Interdepartamental par"
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title3",
+      "art-13",
+      "Artículo 13. Operadores Críticos."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title3",
+      "art-14",
+      "Artículo 14. Designación de los operadores críticos."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title3",
+      "art-15",
+      "Artículo 15. Interlocución con los operadores críticos."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-17",
+      "Artículo 17. Aprobación, registro y clasificación."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-18",
+      "Artículo 18. Revisión y actualización."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-19",
+      "Artículo 19. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-20",
+      "Artículo 20. Aprobación, registro y clasificación."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-22",
+      "Artículo 22. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-23",
+      "Artículo 23. Aprobación, registro y clasificación."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-24",
+      "Artículo 24. Revisión y actualización."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-25",
+      "Artículo 25. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-26",
+      "Artículo 26. Aprobación, registro y clasificación."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-27",
+      "Artículo 27. Revisión y actualización."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-28",
+      "Artículo 28. Aplicación y seguimiento."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-30",
+      "Artículo 30. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-31",
+      "Artículo 31. Aprobación, registro y clasificación."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-32",
+      "Artículo 32. Revisión y actualización."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title5",
+      "art-33",
+      "Artículo 33. Seguridad de las comunicaciones."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title5",
+      "art-34",
+      "Artículo 34. El Responsable de Seguridad y Enlace."
     ]
   ],
   "cnlse": [

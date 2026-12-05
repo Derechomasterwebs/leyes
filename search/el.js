@@ -18961,6 +18961,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title6",
+      "art-52",
+      "Artículo 52. Reuniones de seguimiento de la prestación "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-101",
+      "Artículo 101. Tipos impositivos en el Impuesto sobre el"
     ]
   ],
   "elaborada": [
@@ -19533,6 +19545,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-32",
       "Artículo 32. Ordenación de los puestos de trabajo."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "electronicas": [
@@ -26043,6 +26061,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-8",
       "Artículo 8. Cuerpos Generales y de Infantería de Marina"
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "electorales": [
@@ -27205,6 +27229,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Procesos básicos de elaboración."
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title3",
+      "art-10",
+      "Artículo 10. Procedimiento de elaboración, formulación "
+    ],
+    [
+      "BOE-A-2024-27148",
+      "title1",
+      "art-2",
+      "Artículo 2. Contenido del Plan Estadístico Nacional 202"
     ]
   ],
   "electoral": [
@@ -28955,6 +28991,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "articulo-veintiuno",
       "Artículo veintiuno."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title7",
+      "art-56",
+      "Artículo 56. Elección a miembros del Consejo."
     ]
   ],
   "elecciones": [
@@ -30741,6 +30783,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "articulo-veintiuno",
       "Artículo veintiuno."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-31",
+      "Artículo 31. Línea extraordinaria de cobertura asegurad"
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title7",
+      "art-56",
+      "Artículo 56. Elección a miembros del Consejo."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "elector": [
@@ -33791,6 +33851,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-87",
+      "Artículo 87. Variable relativa a la cuota del perjudica"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "elegira": [
@@ -34279,6 +34357,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-15",
       "Artículo 15. Los comités de apoyo a las direcciones."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title7",
+      "art-56",
+      "Artículo 56. Elección a miembros del Consejo."
     ]
   ],
   "els": [
@@ -35753,6 +35837,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-37",
       "Artículo 37. Direcciones de investigación técnica."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-25",
+      "Artículo 25. Base de datos de inspecciones."
+    ],
+    [
+      "BOE-A-2005-3241",
+      "title3",
+      "art-15",
+      "Artículo 15. Inspección y control."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines y principios de actuación."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones y facultades."
     ]
   ],
   "eleven": [
@@ -35881,6 +35989,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "articulo-cuarenta-y-tres-limitacion-del-senalamiento-inicial",
       "Artículo cuarenta y tres. Limitación del señalamiento i"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-36",
+      "Artículo 36. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del señalamiento inicial de pen"
     ]
   ],
   "elegible": [
@@ -36605,6 +36731,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de las normas sobre gestión p"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-24",
+      "Artículo 24. Del presupuesto de la Seguridad Social."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-113",
+      "Artículo 113. Implantación en organismos públicos."
     ]
   ],
   "elevado": [
@@ -38119,6 +38263,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-7",
       "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-veintinueve-situaciones-de-los-funcionarios",
+      "Artículo veintinueve. Situaciones de los funcionarios."
     ]
   ],
   "elaborarlo": [
@@ -39977,6 +40127,108 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de las autoridades reguladoras"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-20",
+      "Artículo 20. Contabilidad e información."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title4",
+      "art-27",
+      "Artículo 27. Régimen especial de producción eléctrica."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title5",
+      "art-33",
+      "Artículo 33. Operador del mercado."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title7",
+      "art-39",
+      "Artículo 39. Regulación de la distribución."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title7",
+      "art-41",
+      "Artículo 41. Obligaciones y derechos de las empresas di"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-46",
+      "Artículo 46. Gestión de la demanda."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-48",
+      "Artículo 48. Calidad del suministro eléctrico."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-51",
+      "Artículo 51. Normas técnicas y de seguridad de las inst"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title9",
+      "art-52",
+      "Artículo 52. Utilidad pública."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-59",
+      "Artículo 59. Principios generales."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-66",
+      "Artículo 66. Competencia para imponer sanciones."
+    ],
+    [
+      "BOE-A-2001-20850",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-42",
+      "Artículo 42. Certificado de instalación y conexión a ce"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-45",
+      "Artículo 45. Manuales del sistema."
     ]
   ],
   "electromagneticos": [
@@ -40325,6 +40577,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-19",
+      "Artículo 19. Normas de gestión de créditos relativos a "
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-23",
+      "Artículo 23. Régimen especial del criterio de caja."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen especial de devengo del Impuesto G"
     ]
   ],
   "elegidas": [
@@ -40947,6 +41217,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligación de vender."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-36",
+      "Artículo 36. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del señalamiento inicial de pen"
     ]
   ],
   "elevando": [
@@ -41485,6 +41779,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-electrotecnico-",
       "Artículo primero. Modificación del Reglamento electroté"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "electrico": [
@@ -43405,6 +43705,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-30",
       "Artículo 30. Adjudicación de las vacantes y concesión d"
+    ],
+    [
+      "BOE-A-2024-27148",
+      "title1",
+      "art-5",
+      "Artículo 5. Actualización del Plan Estadístico Nacional"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title5",
+      "art-37",
+      "Artículo 37. Simplificación de cargas administrativas."
     ]
   ],
   "elevaciones": [
@@ -44371,6 +44689,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-26",
       "Artículo 26. Declaración definitiva de no aptitud para "
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title2",
+      "articulo-ocho-la-comision-de-coordinacion-de-la-funcion-publ",
+      "Artículo ocho. La Comisión de Coordinación de la Funció"
     ]
   ],
   "eliminarse": [
@@ -44415,6 +44739,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9. Revisión y modificación o supresión de los "
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "elevandose": [
@@ -44483,6 +44813,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-117",
       "Artículo 117. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-105",
+      "Artículo 105. Fondos de Compensación Interterritorial."
     ]
   ],
   "elcano": [
@@ -44863,6 +45199,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones."
     ]
   ],
   "elevarla": [
@@ -44907,6 +45249,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-67",
       "Artículo 67. Comisión Coordinadora."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones."
     ]
   ],
   "elevarlas": [
@@ -44997,6 +45345,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-97",
       "Artículo 97. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "eliminados": [
@@ -45647,6 +46001,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
     ]
   ],
   "elevan": [
@@ -45829,6 +46189,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "articulo-ochenta-y-tres-tasas",
       "Artículo ochenta y tres. Tasas."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasas."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-97",
+      "Artículo 97. Licencias Fiscales."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-98",
+      "Artículo 98. Otros Impuestos Locales."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "electromagneticas": [
@@ -46719,6 +47115,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-27-bis",
       "Artículo 27 bis. Impuesto Complementario."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "elaboradoras": [
@@ -47537,6 +47939,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "articulo-ochenta-y-ocho-porcentaje-de-participacion-de-las-p",
       "Artículo ochenta y ocho. Porcentaje de participación de"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "elevador": [
@@ -47589,6 +47997,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-22",
       "Artículo 22. Subdirección General de Sistemas Terrestre"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
     ]
   ],
   "electrolito": [
@@ -48005,6 +48419,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Empleos."
+    ]
+  ],
+  "electroportatil": [
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ]
 };

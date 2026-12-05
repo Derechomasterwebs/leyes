@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["13"] = {
       "title1",
       "art-9",
       "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "131m": [
@@ -41,6 +47,12 @@ window.BOE_SEARCH_SHARDS["13"] = {
       "title2",
       "art-2",
       "Artículo 2. Disposiciones comunes aplicables a las ayud"
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title1",
+      "art-4",
+      "Artículo 4. Financiación."
     ]
   ],
   "134a": [

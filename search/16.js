@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["16"] = {
       "art-37-4",
       "Artículo 37. Identificación de presas y canales con pos"
     ]
+  ],
+  "16ter": [
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-7",
+      "Artículo 7. Moratoria de deuda hipotecaria."
+    ]
   ]
 };

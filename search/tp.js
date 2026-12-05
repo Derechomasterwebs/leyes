@@ -147,6 +147,12 @@ window.BOE_SEARCH_SHARDS["tp"] = {
       "title2",
       "art-36",
       "Art. 36. Circulación y estancia de vehículos en la zona"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-32",
+      "Artículo 32. Vehículos."
     ]
   ]
 };

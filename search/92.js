@@ -61,6 +61,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title1",
       "art-11",
       "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-10",
+      "Artículo 10. De las limitaciones presupuestarias."
     ]
   ],
   "923m": [
@@ -87,6 +93,18 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title4",
       "art-21",
       "Artículo 21. Línea de ayudas directas a empresas y prof"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-4",
+      "Artículo 4. Línea de ayudas directas a empresas y profe"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-5",
+      "Artículo 5. Línea de ayudas directas a empresas del sec"
     ]
   ],
   "923p": [
@@ -125,6 +143,12 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title5",
       "art-61",
       "Artículo 61. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-58",
+      "Artículo 58. Adquisición de acciones y participaciones "
     ]
   ],
   "921p": [
@@ -171,6 +195,14 @@ window.BOE_SEARCH_SHARDS["92"] = {
       "title5",
       "art-29",
       "Artículo 29. Aprobación de una línea de avales para la "
+    ]
+  ],
+  "925m": [
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ]
 };

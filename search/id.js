@@ -2435,6 +2435,48 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-14",
       "Artículo 14. Retenciones e ingresos a cuenta por determ"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-51",
+      "Artículo 51. Principio de libre elección del nombre pro"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-71",
+      "Artículo 71. Inscripción de la patria potestad y sus mo"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-veintinueve-situaciones-de-los-funcionarios",
+      "Artículo veintinueve. Situaciones de los funcionarios."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-20",
+      "Artículo 20. Constancia de la reducción de precios."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-92",
+      "Artículo 92. Entregas a cuenta de las participaciones a"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-86",
+      "Artículo 86. Entregas a cuenta de las participaciones a"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "identicas": [
@@ -2929,6 +2971,60 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Facultades de organización y dirección."
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title3",
+      "art-15",
+      "Artículo 15. Daños en viviendas y enseres."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title2",
+      "art-16",
+      "Artículo 16. Gestión de subvenciones a favor de las Com"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-93",
+      "Artículo 93. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title2",
+      "art-16",
+      "Artículo 16. Gestión de subvenciones a favor de las Com"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-87",
+      "Artículo 87. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-32",
+      "Artículo 32. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-20",
+      "Artículo 20. Inscripción registral."
     ]
   ],
   "identificara": [
@@ -3585,6 +3681,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-63",
       "Artículo 63. Solicitud."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-20",
+      "Artículo 20. Sectorización universal de la actividad de"
     ]
   ],
   "identificados": [
@@ -5167,6 +5275,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-12",
       "Artículo 12. Identificación de los agentes económicos q"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-57",
+      "Artículo 57. Contrato de subasta."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-83",
+      "Artículo 83. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-22",
+      "Artículo 22. Proyectos de inversión."
     ]
   ],
   "identificar": [
@@ -6899,6 +7025,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-104",
       "Artículo 104."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-150",
+      "Artículo 150. Disposiciones comunes a los sistemas comu"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-31",
+      "Artículo 31. Protección jurídica de agente de la autori"
     ]
   ],
   "identificadas": [
@@ -7747,6 +7891,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-50",
+      "Artículo 50. Derecho al nombre."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-22",
+      "Artículo 22. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title6",
+      "art-49",
+      "Artículo 49. Reglas de conducta del personal del centro"
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen jurídico aplicable a las pruebas."
     ]
   ],
   "identidad": [
@@ -9089,6 +9257,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-16",
       "Artículo 16. Funciones de los comités de apoyo."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title3",
+      "art-19",
+      "Artículo 19. Ayudas de Estado complementarias a empresa"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-20",
+      "Artículo 20. Contestación al traslado de las oposicione"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "idioma": [
@@ -9835,6 +10021,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-22",
       "Artículo 22. Cuantía de la tasa."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-21",
+      "Artículo 21. Elección, poderes y funciones del represen"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de los internos."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-29",
+      "Artículo 29. Información sobre los derechos y obligacio"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title7",
+      "art-57",
+      "Artículo 57. Contención o separación preventiva de inte"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "identico": [
@@ -10629,6 +10845,78 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-17",
+      "Artículo 17. Contenido del escrito de oposición."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones y facultades."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-92",
+      "Artículo 92. Entregas a cuenta de las participaciones a"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-62",
+      "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-86",
+      "Artículo 86. Entregas a cuenta de las participaciones a"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-39",
+      "Artículo 39. Creaciones, reclasificación e integracione"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-49",
+      "Artículo 49. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "identificativos": [
@@ -11483,6 +11771,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-106",
       "Artículo 106. Solicitud y tramitación."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-25",
+      "Artículo 25. Base de datos de inspecciones."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-148",
+      "Artículo 148. Sistemas comunes de información para el c"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-20",
+      "Artículo 20. Contestación al traslado de las oposicione"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "identificativo": [
@@ -11755,6 +12067,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "ideas": [
@@ -11913,6 +12231,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-treinta-y-uno-regimen-disciplinario",
+      "Artículo treinta y uno. Régimen disciplinario."
     ]
   ],
   "identificarse": [
@@ -12449,6 +12773,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title1",
+      "art-7",
+      "Artículo 7. Firma electrónica."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-29",
+      "Artículo 29. No identificación del vehículo o de la ent"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-68",
+      "Artículo 68. Identificación."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-153",
+      "Artículo 153. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-58",
+      "Artículo 58. Infracciones del personal que desempeñe fu"
     ]
   ],
   "idoneos": [
@@ -12901,6 +13261,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Otras definiciones."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-145",
+      "Artículo 145. Tratamiento de datos personales en el mar"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-146",
+      "Artículo 146. Tratamiento de los datos personales duran"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-149",
+      "Artículo 149. Sistemas comunes de información para la p"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-11",
+      "Artículo 11. Unidad de seguridad."
     ]
   ],
   "identica": [
@@ -14183,6 +14567,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-31",
       "Artículo 31. Cuantía del subsidio."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-150",
+      "Artículo 150. Disposiciones comunes a los sistemas comu"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-77",
+      "Artículo 77. Controles en el acceso a inmuebles."
     ]
   ],
   "identificativa": [
@@ -14787,6 +15183,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "ideologicas": [
@@ -14861,6 +15269,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-15",
       "Artículo 15. De las personas destinatarias de la acción"
+    ],
+    [
+      "BOE-A-2024-27148",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligatoriedad de cumplimentación."
     ]
   ],
   "idae": [
@@ -15037,6 +15451,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-1-2",
       "Artículo seis. De los Presupuestos de los Entes referid"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-5",
+      "Artículo 5. De los presupuestos de los Entes referidos "
     ]
   ],
   "idoneas": [
@@ -15351,6 +15783,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title1",
+      "art-4",
+      "Artículo 4. Planificación eléctrica."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-48",
+      "Artículo 48. Calidad del suministro eléctrico."
     ]
   ],
   "identifique": [
@@ -16001,6 +16445,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-5",
       "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-148",
+      "Artículo 148. Sistemas comunes de información para el c"
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-25",
+      "Artículo 25. Finalidad, elaboración y contenido."
     ]
   ],
   "identificable": [
@@ -16195,6 +16651,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-25",
       "Artículo 25. Información sobre los canales interno y ex"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-150",
+      "Artículo 150. Disposiciones comunes a los sistemas comu"
     ]
   ],
   "idiomas": [
@@ -16719,6 +17181,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-21",
+      "Artículo 21. Elección, poderes y funciones del represen"
     ]
   ],
   "idea": [
@@ -17025,6 +17493,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "identificador": [
@@ -17753,6 +18227,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-91",
       "Artículo 91. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "identificando": [
@@ -18343,6 +18823,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-11",
       "Artículo 11. Contenido de las solicitudes y presentació"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-20",
+      "Artículo 20. Procedimiento especial sumario de retenció"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
     ]
   ],
   "identifica": [
@@ -18873,6 +19371,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-8",
       "Artículo 8. Protectorado del Estado."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-145",
+      "Artículo 145. Tratamiento de datos personales en el mar"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-146",
+      "Artículo 146. Tratamiento de los datos personales duran"
     ]
   ],
   "ideales": [
@@ -19413,6 +19923,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de los internos."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios rectores."
     ]
   ],
   "identificarlas": [
@@ -19591,6 +20113,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido de las etiquetas y de los docume"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-89",
+      "Artículo 89. Forma de prestación del servicio."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-151",
+      "Artículo 151. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-33",
+      "Artículo 33. Escoltas privados."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-43",
+      "Artículo 43. Servicios de protección personal."
     ]
   ],
   "idem": [

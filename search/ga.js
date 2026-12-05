@@ -6455,6 +6455,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-13",
       "Artículo 13. Obligaciones de los prestadores de servici"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de los internos."
+    ],
+    [
+      "BOE-A-2024-27148",
+      "title1",
+      "art-7",
+      "Artículo 7. Compromiso con la calidad de las estadístic"
     ]
   ],
   "garantizara": [
@@ -10479,6 +10491,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-8",
       "Artículo 8. Equipo investigador."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-treinta-permisos",
+      "Artículo treinta. Permisos."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title2",
+      "art-14",
+      "Artículo 14. Colaboración profesional."
     ]
   ],
   "garantizando": [
@@ -12861,6 +12885,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Producciones y Mercado"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title8",
+      "art-126",
+      "Artículo 126. Minas de Almadén y Arrayanes."
     ]
   ],
   "ganado": [
@@ -14605,6 +14635,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones y derechos de los productores"
     ]
   ],
   "garanticen": [
@@ -16145,6 +16181,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title9",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title4",
+      "art-27",
+      "Artículo 27. Régimen especial de producción eléctrica."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "garantiza": [
@@ -17799,6 +17847,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
     ]
   ],
   "garantizado": [
@@ -18883,6 +18937,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-26",
+      "Artículo 26. Armas reglamentarias."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-127",
+      "Artículo 127. Medidas de seguridad aplicables."
     ]
   ],
   "ganaderia": [
@@ -21537,6 +21609,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8",
       "Artículo 8. Pago y devolución."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-17",
+      "Artículo 17. Pagos a los proveedores."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-15",
+      "Artículo 15. Inaplicación de intereses moratorios."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a la intimidad y a la vida privada."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title6",
+      "art-40",
+      "Artículo 40. Ejercicio."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title4",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 44/2002, de 22 de n"
     ]
   ],
   "gas": [
@@ -22987,6 +23089,48 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de actuación del Agente Gestor."
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title2",
+      "art-7",
+      "Artículo 7. Garantías del Gobierno extranjero."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-51",
+      "Artículo 51. Importe de los Avales del Estado."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-92",
+      "Artículo 92. Entregas a cuenta de las participaciones a"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-86",
+      "Artículo 86. Entregas a cuenta de las participaciones a"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "garante": [
@@ -23373,6 +23517,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-53",
       "Artículo 53. Límites de diversificación y dispersión."
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title2",
+      "art-4",
+      "Artículo 4. Cobertura de riesgos por cuenta del Estado "
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-17",
+      "Artículo 17. Departamento de Tecnologías de la Informac"
     ]
   ],
   "garantes": [
@@ -23513,6 +23669,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-53",
       "Artículo 53. Límites de diversificación y dispersión."
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title2",
+      "art-3",
+      "Artículo 3. Cobertura de los riesgos de la internaciona"
     ]
   ],
   "gaciones": [
@@ -23845,6 +24007,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-45",
       "Artículo 45. Modificación de la fecha de efectos de las"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-80",
+      "Artículo 80. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
     ]
   ],
   "gasoleos": [
@@ -24123,6 +24303,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-45",
       "Artículo 45. Modificación de la fecha de efectos de las"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-80",
+      "Artículo 80. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-88",
+      "Artículo 88. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-102",
+      "Artículo 102. Impuestos Especiales."
     ]
   ],
   "garajes": [
@@ -24311,6 +24515,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación automática de la moratoria de la"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividades compatibles."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicios de videovigilancia."
     ]
   ],
   "galvanicos": [
@@ -25367,6 +25589,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-91",
       "Artículo 91. Tipos impositivos reducidos."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "galicia": [
@@ -25873,6 +26101,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "articulo-ciento-dos-fondo-de-compensacion-interterritorial",
       "Artículo ciento dos. Fondo de Compensación Interterrito"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-105",
+      "Artículo 105. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-99",
+      "Artículo 99. Porcentajes de participación de las Comuni"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-104",
+      "Artículo 104. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-94",
+      "Artículo 94. Porcentajes de participación de las Comuni"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-99",
+      "Artículo 99. Fondo de Compensación Interterritorial."
     ]
   ],
   "gallego": [
@@ -26263,6 +26521,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-89",
       "Artículo 89. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-veintinueve-situaciones-de-los-funcionarios",
+      "Artículo veintinueve. Situaciones de los funcionarios."
     ]
   ],
   "garantista": [
@@ -26513,6 +26777,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-64",
       "Artículo 64. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-126",
+      "Artículo 126. Concepto de lucro cesante."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-27",
+      "Artículo 27. Incentivos fiscales para inversiones en em"
     ]
   ],
   "gama": [
@@ -26707,6 +26983,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-25",
       "Artículo 25. Redes limitadas."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-119",
+      "Artículo 119. Perjuicio patrimonial por el incremento d"
     ]
   ],
   "gananciales": [
@@ -27629,6 +27911,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "gasoleo": [
@@ -28069,6 +28357,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo cuarto. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-4",
+      "Artículo 4. Línea de ayudas directas a empresas y profe"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-102",
+      "Artículo 102. Impuestos Especiales."
     ]
   ],
   "gaseoso": [
@@ -28975,6 +29275,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-43",
       "Artículo 43. Flexibilización de los contratos de sumini"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-34",
+      "Artículo 34. Tramitación de las modificaciones de insta"
     ]
   ],
   "galvanica": [
@@ -30275,6 +30581,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-14",
+      "Artículo 14. Inspecciones ampliadas."
     ]
   ],
   "gazpachos": [
@@ -30873,6 +31185,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "galisancho": [
@@ -31087,6 +31405,14 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-7",
       "Artículo 7. Derivados cárnicos pasteurizados."
+    ]
+  ],
+  "gallinas": [
+    [
+      "BOE-A-2023-6083",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

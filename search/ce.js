@@ -145,6 +145,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de las explotaciones de ganad"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-1",
+      "Artículo 1. Servicios y actividades de seguridad privad"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-48",
+      "Artículo 48. Servicios de investigación privada."
     ]
   ],
   "ceuta": [
@@ -10123,6 +10135,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-30",
+      "Artículo 30. Concepto."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-31",
+      "Artículo 31. Duración y reiteración."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-5",
+      "Artículo 5. Carácter preferente del trabajo a distancia"
     ]
   ],
   "certificado": [
@@ -12463,6 +12493,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-8",
       "Artículo 8. Domicilio fiscal y residencia habitual."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title8",
+      "art-100",
+      "Artículo 100. Reordenación de organismos autónomos y en"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title8",
+      "art-117",
+      "Artículo 117. Reordenación de Organismos Autónomos y En"
     ]
   ],
   "cerdas": [
@@ -12751,6 +12793,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-6083",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "certificacion": [
@@ -13895,6 +13943,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Materias primas e ingredientes facultativos"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "cebo": [
@@ -17235,6 +17289,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Gestión de la tasa sobre reserva del domini"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-18",
+      "Artículo 18. Legalización de libros."
     ]
   ],
   "certificar": [
@@ -17747,6 +17807,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-129",
       "Artículo 129. Cesión de cartera."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title2",
+      "art-17",
+      "Artículo 17. Eficacia probatoria de la inscripción."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-45",
+      "Artículo 45. Manuales del sistema."
     ]
   ],
   "celebradas": [
@@ -17947,6 +18019,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "articulo-setenta-y-dos-deducciones-por-inversiones-y-creacio",
       "Artículo setenta y dos. Deducciones por inversiones y c"
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-10",
+      "Artículo 10. Actas."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-33",
+      "Artículo 33. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-74",
+      "Artículo 74. Deducción por inversiones, creación de emp"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-70",
+      "Artículo 70. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-90",
+      "Artículo 90. Deducciones por inversiones y creación de "
     ]
   ],
   "cedidas": [
@@ -18279,6 +18381,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title7",
+      "art-41",
+      "Artículo 41. Obligaciones y derechos de las empresas di"
     ]
   ],
   "celebrar": [
@@ -22555,6 +22663,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-9",
       "Artículo 9. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-58",
+      "Artículo 58. Procedimiento de autorización matrimonial."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "cedida": [
@@ -23231,6 +23351,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-6",
       "Artículo 6. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title5",
+      "art-36",
+      "Artículo 36. Asientos electrónicos."
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
     ]
   ],
   "cesionaria": [
@@ -25351,6 +25483,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-29",
       "Artículo 29. Régimen jurídico de la aparcería."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-26",
+      "Artículo 26. Incentivos fiscales a las actividades de i"
     ]
   ],
   "celebrada": [
@@ -25707,6 +25845,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas extraordinarias aplicables a las pe"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title5",
+      "art-40",
+      "Artículo 40. Medidas extraordinarias aplicables a las p"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title5",
+      "art-41",
+      "Artículo 41. Medidas extraordinarias aplicables al func"
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "cesar": [
@@ -26869,6 +27025,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2020-15876",
+      "title3",
+      "art-9",
+      "Artículo 9. Ajustes en la cantidad de derechos de emisi"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "cerradas": [
@@ -27087,6 +27255,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones sobre bioseguridad, infraestruc"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas en materia de contratación pública"
     ]
   ],
   "cerrado": [
@@ -28765,6 +28939,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones relativas a las diferentes cat"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title9",
+      "art-57",
+      "Artículo 57. Limitaciones a la constitución de servidum"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-26",
+      "Artículo 26. Documentación de ingreso."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-80",
+      "Artículo 80. Corrección monetaria de variaciones patrim"
     ]
   ],
   "cesados": [
@@ -29001,6 +29205,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-15",
       "Artículo 15. Los comités de apoyo a las direcciones."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title3",
+      "art-13",
+      "Artículo 13. Nombramiento."
     ]
   ],
   "cesado": [
@@ -30653,6 +30863,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-41",
       "Artículo 41. Recursos procedentes y tramitación."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-25",
+      "Artículo 25. Armeros."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-132",
+      "Artículo 132. Administraciones de Lotería y Despachos d"
     ]
   ],
   "celebra": [
@@ -30793,6 +31021,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-109",
       "Artículo 109."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-58",
+      "Artículo 58. Procedimiento de autorización matrimonial."
     ]
   ],
   "celebrarlo": [
@@ -32031,6 +32265,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "articulo-sesenta",
       "Artículo sesenta."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title5",
+      "articulo-veinte-provision-de-puestos-de-trabajo",
+      "Artículo veinte. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-1",
+      "Artículo 1. De la responsabilidad civil."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "cesante": [
@@ -32351,6 +32603,114 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-127-ter",
       "Artículo 127 ter."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-45",
+      "Artículo 45. Indemnización por secuelas en caso de fall"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-48",
+      "Artículo 48. Bases técnicas actuariales."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-49",
+      "Artículo 49. Actualizaciones y modificaciones."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-61",
+      "Artículo 61. Valoración de las indemnizaciones por caus"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-80",
+      "Artículo 80. Concepto de lucro cesante en los supuestos"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-81",
+      "Artículo 81. Cálculo del lucro cesante."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-85",
+      "Artículo 85. Multiplicando en el caso de víctimas con d"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-88",
+      "Artículo 88. Variable relativa a pensiones públicas a f"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-89",
+      "Artículo 89. Duración de la variable de dependencia eco"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-93",
+      "Artículo 93. Valoración de las indemnizaciones por secu"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-126",
+      "Artículo 126. Concepto de lucro cesante."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-127",
+      "Artículo 127. Cálculo del lucro cesante."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-128",
+      "Artículo 128. Cómputo de ingresos del lesionado por tra"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-131",
+      "Artículo 131. Multiplicando en caso de lesionados con d"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-132",
+      "Artículo 132. Multiplicador."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-134",
+      "Artículo 134. Valoración de la indemnización por lesion"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-143",
+      "Artículo 143. Lucro cesante por lesiones temporales."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-54",
+      "Artículo 54. Autorización."
     ]
   ],
   "cesa": [
@@ -32647,6 +33007,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-treinta-y-ocho",
       "Artículo treinta y ocho."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "cedido": [
@@ -33339,6 +33705,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-23",
       "Artículo 23. Recursos económicos."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-treinta-permisos",
+      "Artículo treinta. Permisos."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-26",
+      "Artículo 26. Incentivos fiscales a las actividades de i"
     ]
   ],
   "cede": [
@@ -33695,6 +34073,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-39",
       "Artículo 39. Provisión de prestaciones."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-62",
+      "Artículo 62. Regulación del régimen de franquicia."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "certificaran": [
@@ -34871,6 +35261,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "articulo-noventa-y-nueve",
       "Artículo noventa y nueve."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-58",
+      "Artículo 58. Procedimiento de autorización matrimonial."
     ]
   ],
   "certificada": [
@@ -35347,6 +35743,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-36",
       "Artículo 36. Reuniones y acuerdos."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title5",
+      "art-34-bis",
+      "Artículo 34 bis. Designación y certificación del gestor"
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title5",
+      "art-33",
+      "Artículo 33. Seguridad de las comunicaciones."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-111",
+      "Artículo 111. Entregas a cuenta y liquidaciones definit"
     ]
   ],
   "celebrando": [
@@ -36527,6 +36947,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de actuación del Agente Gestor."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "cesiones": [
@@ -37279,6 +37711,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-25",
       "Artículo 25. Operaciones patrimoniales."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-26",
+      "Artículo 26. Incentivos fiscales a las actividades de i"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title2",
+      "art-15",
+      "Artículo 15. Acceso a la información por las Fuerzas y "
     ]
   ],
   "centralizar": [
@@ -37547,6 +38003,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-50",
+      "Artículo 50. Desconexión por falsas alarmas."
     ]
   ],
   "celebro": [
@@ -37839,6 +38301,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-39",
       "Artículo 39. Provisión de prestaciones."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "cedulas": [
@@ -38039,6 +38507,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-50",
       "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title4",
+      "art-32",
+      "Artículo 32. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title4",
+      "art-33",
+      "Artículo 33. Modificación de la Ley 44/2002, de 22 de n"
     ]
   ],
   "cedula": [
@@ -38593,6 +39073,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Documentación a aportar para obtener el rec"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "cesen": [
@@ -39051,6 +39537,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-43",
       "Artículo 43. Discrepancias y cambio de domicilio fiscal"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title5",
+      "articulo-veintiuno-promocion-profesional",
+      "Artículo veintiuno. Promoción profesional."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-treinta-y-tres-jubilacion-forzosa",
+      "Artículo treinta y tres. Jubilación forzosa."
     ]
   ],
   "cerramientos": [
@@ -39547,6 +40045,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-65",
       "Artículo 65. Ajustes por impuestos indirectos."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-79",
+      "Artículo 79. Impuesto sobre la Cerveza."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre la cerveza."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-103",
+      "Artículo 103. Tipos impositivos de los Impuestos Especi"
     ]
   ],
   "ceremonias": [
@@ -40333,6 +40861,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-74",
+      "Artículo 74. Deducción por inversiones, creación de emp"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-70",
+      "Artículo 70. Deducciones por inversiones y creación de "
     ]
   ],
   "cedan": [
@@ -41547,6 +42087,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title2",
+      "art-13",
+      "Artículo 13. Principio de legalidad."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title2",
+      "art-17",
+      "Artículo 17. Aplicación de remanentes de Tesorería en e"
     ]
   ],
   "certifique": [
@@ -42303,6 +42855,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-42",
       "Artículo 42. Naturaleza."
+    ],
+    [
+      "BOE-A-2000-17213",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title6",
+      "art-52",
+      "Artículo 52. Reuniones de seguimiento de la prestación "
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title4",
+      "art-23",
+      "Artículo 23. Comisión de coordinación."
     ]
   ],
   "censal": [
@@ -42647,6 +43217,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-17",
+      "Artículo 17. Realización de los trámites asociados al i"
     ]
   ],
   "centrara": [
@@ -42715,6 +43291,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-14",
       "Artículo 14. Contenido y tramitación del informe técnic"
+    ],
+    [
+      "BOE-A-2005-3241",
+      "title2",
+      "art-9",
+      "Artículo 9. Formación."
     ]
   ],
   "cesaran": [
@@ -43173,6 +43755,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title5",
+      "art-140",
+      "Artículo 140. Comunicación de modificaciones estatutari"
     ]
   ],
   "cervantes": [
@@ -43313,6 +43907,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo dos. De la aprobación de los Estados de gastos"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
     ]
   ],
   "certificando": [
@@ -43581,6 +44187,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-41",
       "Artículo 41. Órganos de asistencia a la Presidencia y a"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-17",
+      "Artículo 17. Prestación extraordinaria por cese de acti"
     ]
   ],
   "cesaron": [
@@ -44633,6 +45245,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-15",
       "Artículo 15. Agente gestor de la cobertura de riesgos p"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-31",
+      "Artículo 31. Línea extraordinaria de cobertura asegurad"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-58",
+      "Artículo 58. Convenio de Ajuste Recíproco de Intereses "
     ]
   ],
   "cesta": [
@@ -44795,6 +45425,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-63",
       "Artículo 63. Régimen transitorio."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "cef": [
@@ -45047,6 +45683,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title3",
+      "art-9",
+      "Artículo 9. Régimen presupuestario y de financiación y "
     ]
   ],
   "cederse": [
@@ -45175,6 +45817,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
     ]
   ],
   "cercanas": [
@@ -45279,6 +45927,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-67",
+      "Artículo 67. Los allegados."
     ]
   ],
   "centenario": [
@@ -45391,6 +46045,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-16",
       "Artículo 16. Definición de vulnerabilidad económica a l"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-9",
+      "Artículo 9. Definición de la situación de vulnerabilida"
     ]
   ],
   "ceso": [
@@ -45537,6 +46197,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-65",
       "Artículo 65. Cese en el destino por pase a la situación"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title8",
+      "art-105",
+      "Artículo 105. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title9",
+      "art-104",
+      "Artículo 104. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "cercas": [
@@ -45805,6 +46483,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-84",
+      "Artículo 84. Impuesto Especial sobre determinados Medio"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-75",
+      "Artículo 75. Impuesto sobre el Valor Añadido."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-81",
+      "Artículo 81. Impuestos especiales sobre determinados me"
     ]
   ],
   "cervezas": [
@@ -46247,6 +46949,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title9",
+      "art-58",
+      "Artículo 58. Relaciones civiles."
     ]
   ],
   "cederla": [
@@ -47003,6 +47711,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-63",
       "Artículo 63. Calificación de los activos financieros y "
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-63",
+      "Artículo 63. Obligados a promover la inscripción de fal"
     ]
   ],
   "certificat": [
@@ -47463,6 +48177,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Ofertas públicas de contratación electrónic"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-62",
+      "Artículo 62. Inscripción de la defunción."
     ]
   ],
   "cesadas": [
@@ -48147,6 +48867,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-95",
       "Artículo 95. Importe de las retenciones sobre rendimien"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividades compatibles."
     ]
   ],
   "cerco": [
@@ -48835,6 +49573,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-29",
       "Artículo 29. Aprobación de una línea de avales para la "
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-29",
+      "Artículo 29. Aprobación de una Línea para la cobertura "
     ]
   ],
   "cerillas": [
@@ -48955,6 +49699,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9-bis",
       "Artículo 9 bis. Negociación comercial."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title2",
+      "art-17",
+      "Artículo 17. Plazos de remisión de cuentas a la Interve"
     ]
   ],
   "cestas": [
@@ -49685,6 +50435,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-104",
       "Artículo 104. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-93",
+      "Artículo 93. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-87",
+      "Artículo 87. Subvenciones a las Entidades Locales por s"
     ]
   ],
   "cerradura": [
@@ -50713,6 +51475,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title23",
       "art-570",
       "Artículo 570."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-127",
+      "Artículo 127. Medidas de seguridad aplicables."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-130",
+      "Artículo 130. Enumeración de medidas de seguridad."
     ]
   ],
   "ceim": [
@@ -51115,6 +51889,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-108",
       "Artículo 108. Personas facultadas para la elevación a i"
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title6",
+      "art-49",
+      "Artículo 49. Estatutos."
     ]
   ],
   "ceden": [
@@ -52151,6 +52931,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-177",
       "Artículo 177."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
     ]
   ],
   "ceras": [
@@ -52401,6 +53187,54 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Materias primas e ingredientes facultativos"
+    ]
+  ],
+  "censada": [
+    [
+      "BOE-A-2005-4573",
+      "title5",
+      "art-21",
+      "Artículo 21. Modalidades."
+    ]
+  ],
+  "cervical": [
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-135",
+      "Artículo 135. Indemnización por traumatismos menores de"
+    ]
+  ],
+  "cervicales": [
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-135",
+      "Artículo 135. Indemnización por traumatismos menores de"
+    ]
+  ],
+  "centimo": [
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
+    ]
+  ],
+  "centralizan": [
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-39",
+      "Artículo 39. Ambito material."
+    ]
+  ],
+  "cercos": [
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-127",
+      "Artículo 127. Medidas de seguridad aplicables."
     ]
   ]
 };

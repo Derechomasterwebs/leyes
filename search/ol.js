@@ -233,6 +233,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "articulo-cincuenta-y-nueve-importe-de-los-avales-del-estado",
       "Artículo cincuenta y nueve. Importe de los avales del E"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
     ]
   ],
   "oleaginosos": [

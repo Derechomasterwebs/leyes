@@ -865,6 +865,30 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title3",
       "art-14",
       "Artículo 14. Informe de morbilidad y mortalidad."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title4",
+      "art-27",
+      "Artículo 27. Modificación de la normativa reglamentaria"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-29",
+      "Artículo 29. Plan de choque de ahorro y gestión energét"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title5",
+      "art-43",
+      "Artículo 43. Elevación de umbrales para la exigencia de"
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "umbral": [
@@ -1755,6 +1779,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title2",
       "art-42",
       "Artículo 42. Flexibilización de los contratos de sumini"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-71-bis",
+      "Artículo 71 bis. Profesionales altamente cualificados t"
     ]
   ],
   "umts": [

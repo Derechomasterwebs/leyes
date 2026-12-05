@@ -75,6 +75,24 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title1",
       "art-1-2",
       "Artículo seis. De los Presupuestos de los Entes referid"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title4",
+      "art-38",
+      "Artículo 38. Reglas relativas a las aportaciones dinera"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-5",
+      "Artículo 5. De los presupuestos de los Entes referidos "
     ]
   ],
   "cdgae": [
@@ -177,6 +195,14 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title4",
       "art-17",
       "Artículo 17. Estructuras de espacio aéreo asociadas a l"
+    ]
+  ],
+  "cd11": [
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ]
 };

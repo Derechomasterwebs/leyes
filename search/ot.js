@@ -721,6 +721,60 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-108",
+      "Artículo 108. Grados del perjuicio moral por pérdida de"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title4",
+      "art-19",
+      "Artículo 19. Recursos económicos y patrimonio."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title5",
+      "art-52",
+      "Artículo 52. Información sobre avales públicos otorgado"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title5",
+      "art-55",
+      "Artículo 55. Información sobre avales públicos otorgado"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-112",
+      "Artículo 112. Crédito a favor de Entidades Locales por "
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title5",
+      "art-44",
+      "Artículo 44. Garantías para la contratación pública."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title5",
+      "art-45",
+      "Artículo 45. Prohibición de discriminación a favor de c"
     ]
   ],
   "otorgado": [
@@ -6379,6 +6433,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley Orgánica 4/2015, de "
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "otorgue": [
@@ -9401,6 +9461,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-34",
+      "Artículo 34. Tramitación de las modificaciones de insta"
     ]
   ],
   "otorgaron": [
@@ -9663,6 +9729,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-6",
+      "Artículo 6. Apertura, traslado o ampliación de establec"
     ]
   ],
   "otorgandole": [
@@ -10009,6 +10081,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-49",
       "Artículo 49. Constatación de la referencia catastral."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-15",
+      "Artículo 15. Constitución de sociedades de responsabili"
     ]
   ],
   "otorgaran": [
@@ -10725,6 +10803,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-38",
       "Artículo 38. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-5",
+      "Artículo 5. Línea de ayudas directas a empresas del sec"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-6",
+      "Artículo 6. Línea de ayudas directas a empresas ferrovi"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "otorgarlos": [
@@ -11443,6 +11545,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-8",
       "Artículo 8. Resolución."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-50",
+      "Artículo 50. Fomento de la internacionalización de la e"
     ]
   ],
   "otorgable": [
@@ -11561,6 +11669,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-18",
       "Artículo 18. La Dirección de Seguridad y Planificación."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
     ]
   ],
   "otpce": [
@@ -11839,6 +11953,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title3",
+      "art-19",
+      "Artículo 19. Ayudas de Estado complementarias a empresa"
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones y facultades."
     ]
   ],
   "otorgaren": [
@@ -12081,6 +12207,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-51",
       "Artículo 51. Procedimientos y recursos."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-64",
+      "Artículo 64. Sanciones."
     ]
   ],
   "otorgare": [

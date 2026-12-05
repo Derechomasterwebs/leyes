@@ -427,6 +427,48 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title4",
       "art-79",
       "Artículo 79. Medidas extraordinarias de Seguridad Socia"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-4",
+      "Artículo 4. Línea de ayudas directas a empresas y profe"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-5",
+      "Artículo 5. Línea de ayudas directas a empresas del sec"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-6",
+      "Artículo 6. Línea de ayudas directas a empresas ferrovi"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación del Real Decreto-ley 11/2022, "
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title3",
+      "art-17",
+      "Artículo 17. Tripulantes ucranianos."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title3",
+      "art-19",
+      "Artículo 19. Ayudas de Estado complementarias a empresa"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-30",
+      "Artículo 30. Actuaciones por parte de las administracio"
     ]
   ],
   "ucranianas": [
@@ -451,6 +493,12 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title2",
       "art-22",
       "Artículo 22. Prolongación voluntaria de los contratos t"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title3",
+      "art-17",
+      "Artículo 17. Tripulantes ucranianos."
     ]
   ],
   "ucraniana": [

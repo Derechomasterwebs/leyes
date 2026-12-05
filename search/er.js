@@ -883,6 +883,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-10",
       "Artículo 10. Listados de establecimientos de piensos."
+    ],
+    [
+      "BOE-A-2024-3797",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Juventud e Infancia"
+    ],
+    [
+      "BOE-A-2024-3797",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Derechos de la Infanci"
     ]
   ],
   "errores": [
@@ -3371,6 +3383,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "articulo-noventa-y-tres",
       "Artículo noventa y tres."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title9",
+      "art-91",
+      "Artículo 91. Rectificación de los asientos por procedim"
     ]
   ],
   "erronea": [
@@ -3469,6 +3487,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "eruptivos": [
@@ -3725,6 +3749,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2000-17213",
+      "title1",
+      "art-1",
+      "Artículo 1. Forma de documentación de las actuaciones n"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-26",
+      "Artículo 26. Incentivos fiscales a las actividades de i"
     ]
   ],
   "erasmus": [
@@ -3781,6 +3817,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-23",
       "Artículo 23. Estudios en centros docentes de otros país"
+    ],
+    [
+      "BOE-A-2024-3797",
+      "title1",
+      "art-4",
+      "Artículo 4. Subsecretaría de Juventud e Infancia."
     ]
   ],
   "erroneo": [
@@ -4377,6 +4419,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-13",
       "Artículo 13. Actualización de las bases y tipos de coti"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "eresma": [
@@ -4615,6 +4663,30 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ]
+  ],
+  "erm": [
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-34",
+      "Artículo 34. Tramitación de las modificaciones de insta"
+    ]
+  ],
+  "erigirse": [
+    [
+      "BOE-A-2011-7630",
+      "title2",
+      "art-13",
+      "Artículo 13. Operadores críticos."
+    ]
+  ],
+  "erl": [
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-9",
+      "Artículo 9. Publicidad mercantil del emprendedor de res"
     ]
   ]
 };

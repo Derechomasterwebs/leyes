@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2004-1437 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2004-1437"] = {
+  "idBoe": "BOE-A-2004-1437",
+  "titulo": "Real Decreto 112/2004, de 23 de enero, por el que se constituye y organiza el Real Patronato de la Ciudad de Cuenca.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20040123",
+  "fechaPublicacion": "20040124",
+  "fechaVigencia": "20040125",
+  "fechaActualizacionBoe": "20260130T074818Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2004/01/23/112",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Constitución.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2004-1437/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Atribuciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2004-1437/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Adscripción.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2004-1437/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Composición.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2004-1437/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Funcionamiento.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2004-1437/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Cooperación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2004-1437/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

@@ -14855,6 +14855,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-54",
       "Artículo 54. Circunstancias de exclusión para solicitar"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-47",
+      "Artículo 47. Recepción de entregas y paquetes."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "hacerlo": [
@@ -16859,6 +16871,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-130",
+      "Artículo 130. Lesionados menores de treinta años que no"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-74-bis",
+      "Artículo 74 bis. Definición."
     ]
   ],
   "haciendo": [
@@ -18339,6 +18369,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-20",
+      "Artículo 20. Procedimiento especial sumario de retenció"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-36",
+      "Artículo 36. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de pen"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-46",
+      "Artículo 46. Limitación del señalamiento inicial de pen"
     ]
   ],
   "habilitante": [
@@ -22057,6 +22111,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title23",
       "art-553",
       "Artículo 553."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-90",
+      "Artículo 90. Uso de armas y ejercicios de tiro."
     ]
   ],
   "haciendose": [
@@ -22539,6 +22599,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-52",
       "Artículo 52. Sucesión en el ejercicio de los derechos."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-67",
+      "Artículo 67. Supuestos especiales de inscripción de la "
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title5",
+      "art-33",
+      "Artículo 33. Operador del mercado."
     ]
   ],
   "habilitadas": [
@@ -23321,6 +23393,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title2",
+      "art-11",
+      "Artículo 11. Contratos en nombre y representación de un"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-99",
+      "Artículo 99. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-105",
+      "Artículo 105. Sociedades de detectives."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-112",
+      "Artículo 112. Enumeración de los servicios o sistemas y"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-149",
+      "Artículo 149. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-24",
+      "Artículo 24. Apertura de despachos de detectives privad"
     ]
   ],
   "habiles": [
@@ -25459,6 +25573,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "habilitar": [
@@ -27279,6 +27399,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-90",
       "Artículo 90. Ámbito de aplicación, competencia, postula"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "habilidades": [
@@ -29551,6 +29677,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-107",
       "Artículo 107. Constancia de la recepción de la informac"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones de los usuarios y centros de "
     ]
   ],
   "habil": [
@@ -30911,6 +31043,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-87-ter",
       "Artículo 87 ter."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-92",
+      "Artículo 92. Entregas a cuenta de las participaciones a"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-86",
+      "Artículo 86. Entregas a cuenta de las participaciones a"
     ]
   ],
   "hacersele": [
@@ -31781,6 +31925,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Equipo investigador."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-119",
+      "Artículo 119. Perjuicio patrimonial por el incremento d"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-129",
+      "Artículo 129. Multiplicando de ingresos por trabajo per"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-27",
+      "Artículo 27. Concepto."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-79",
+      "Artículo 79. Actuación en el exterior de inmuebles."
     ]
   ],
   "habiendo": [
@@ -33501,6 +33681,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title6",
+      "art-35",
+      "Artículo 35. La red de transporte de energía eléctrica."
     ]
   ],
   "haciendolo": [
@@ -33785,6 +33971,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-6",
+      "Artículo 6. Plan MECUIDA."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "habidas": [
@@ -36091,6 +36295,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title50",
       "art-842",
       "Artículo 842."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "habilitada": [
@@ -36987,6 +37197,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-42-bis-2",
       "Artículo 42 bis b). Procedimiento."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-99",
+      "Artículo 99. Normas de gestión presupuestaria de determ"
     ]
   ],
   "habitacion": [
@@ -37445,6 +37661,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-60",
       "Artículo 60. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title7",
+      "art-57",
+      "Artículo 57. Contención o separación preventiva de inte"
     ]
   ],
   "habilitarse": [
@@ -37525,6 +37747,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-5",
+      "Artículo 5. Creación."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-16",
+      "Artículo 16. Constitución de sociedades de responsabili"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-26",
+      "Artículo 26. Profesiones de seguridad privada."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-28",
+      "Artículo 28. Requisitos generales."
     ]
   ],
   "habitaciones": [
@@ -37635,6 +37881,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title23",
       "art-562",
       "Artículo 562."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title7",
+      "art-57",
+      "Artículo 57. Contención o separación preventiva de inte"
     ]
   ],
   "haciendas": [
@@ -38977,6 +39229,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-26",
+      "Artículo 26. Profesiones de seguridad privada."
     ]
   ],
   "hallarse": [
@@ -40289,6 +40547,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Personas trabajadoras en inserción."
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title3",
+      "art-15",
+      "Artículo 15. Daños en viviendas y enseres."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-7",
+      "Artículo 7. Instalaciones y medios básicos."
     ]
   ],
   "habilitara": [
@@ -40843,6 +41113,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-100",
+      "Artículo 100. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-72",
+      "Artículo 72. Formación, Investigación, desarrollo e inn"
     ]
   ],
   "habido": [
@@ -41271,6 +41559,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "articulo-cuarenta-y-seis-limitacion-del-importe-de-la-revalo",
       "Artículo cuarenta y seis. Limitación del importe de la "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-49",
+      "Artículo 49. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "hacerlas": [
@@ -41375,6 +41687,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title32",
       "art-684",
       "Artículo 684."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-7",
+      "Artículo 7. Instalaciones y medios básicos."
     ]
   ],
   "habersela": [
@@ -41919,6 +42237,72 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de las normas sobre gestión p"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-58",
+      "Artículo 58. Pruebas. Contenido."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-62",
+      "Artículo 62. Habilitación múltiple."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-11",
+      "Artículo 11. Registro Nacional de Seguridad Privada y r"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-26",
+      "Artículo 26. Profesiones de seguridad privada."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-27",
+      "Artículo 27. Habilitación profesional."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-28",
+      "Artículo 28. Requisitos generales."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-66",
+      "Artículo 66. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-69",
+      "Artículo 69. Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-70",
+      "Artículo 70. Ejecutoriedad."
     ]
   ],
   "haberlos": [
@@ -42071,6 +42455,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-12",
+      "Artículo 12. Examen de la solicitud y petición de infor"
     ]
   ],
   "habrian": [
@@ -42331,6 +42721,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-80",
+      "Artículo 80. Corrección monetaria de variaciones patrim"
     ]
   ],
   "habida": [
@@ -42837,6 +43233,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-17",
       "Artículo 17. Detención de los menores."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title4",
+      "art-38",
+      "Artículo 38. Reglas relativas a las aportaciones dinera"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "hallan": [
@@ -43031,6 +43439,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-3",
+      "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de los internos."
     ]
   ],
   "hayanse": [
@@ -43185,6 +43605,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-118",
       "Artículo 118. Objeto del programa."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-29",
+      "Artículo 29. Plan de choque de ahorro y gestión energét"
     ]
   ],
   "harinas": [
@@ -43295,6 +43721,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-17",
       "Artículo 17. Ingredientes facultativos de los derivados"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "habitualidad": [
@@ -44161,6 +44599,78 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-46-bis",
       "Artículo 46 bis. Coordinación de competencias inspector"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-1",
+      "Artículo 1. De la responsabilidad civil."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-89",
+      "Artículo 89. Duración de la variable de dependencia eco"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-90",
+      "Artículo 90. Duración de la dependencia económica del c"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-91",
+      "Artículo 91. Duración de la dependencia económica de lo"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-92",
+      "Artículo 92. Duración de la dependencia de otros perjud"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title5",
+      "art-40",
+      "Artículo 40. Medidas extraordinarias aplicables a las p"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-74",
+      "Artículo 74. Deducción por inversiones, creación de emp"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-87",
+      "Artículo 87. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-88",
+      "Artículo 88. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-70",
+      "Artículo 70. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-90",
+      "Artículo 90. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-108",
+      "Artículo 108. Participación de los Municipios en los Tr"
     ]
   ],
   "habitante": [
@@ -44361,6 +44871,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "articulo-ochenta-y-nueve-participacion-de-las-provincias-com",
       "Artículo ochenta y nueve. Participación de las Provinci"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-63",
+      "Artículo 63. Obligados a promover la inscripción de fal"
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title5",
+      "art-21",
+      "Artículo 21. Modalidades."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-83",
+      "Artículo 83. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-87",
+      "Artículo 87. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-88",
+      "Artículo 88. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-108",
+      "Artículo 108. Participación de los Municipios en los Tr"
     ]
   ],
   "hallada": [
@@ -44697,6 +45243,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de los internos."
     ]
   ],
   "hallaran": [
@@ -44915,6 +45467,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-141",
       "Artículo 141. Solicitud."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title3",
+      "articulo-doce-regulacion-de-la-situacion-de-los-funcionarios",
+      "Artículo doce. Regulación de la situación de los funcio"
+    ],
+    [
+      "BOE-A-2011-7630",
+      "title1",
+      "art-4",
+      "Artículo 4. El Catálogo Nacional de Infraestructuras Es"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "habitan": [
@@ -45001,6 +45571,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-11",
+      "Artículo 11. Acreditación de las condiciones subjetivas"
     ]
   ],
   "habilitando": [
@@ -45359,6 +45935,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-16-1987-de-30-de-julio",
       "Artículo único. Modificación de la Ley 16/1987, de 30 d"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-43",
+      "Artículo 43. Comunicaciones telefónicas."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title6",
+      "art-46",
+      "Artículo 46. Medios para las asociaciones."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-113",
+      "Artículo 113. Participación de las Comunidades Autónoma"
     ]
   ],
   "habilitaba": [
@@ -45679,6 +46273,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-17",
       "Artículo 17. Detención de los menores."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "hallara": [
@@ -45795,6 +46395,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-12",
       "Artículo 12. Obligaciones del inspeccionado."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-11",
+      "Artículo 11. Unidad de seguridad."
     ]
   ],
   "habilitarlos": [
@@ -46477,6 +47083,108 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-10",
       "Artículo 10. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-2020-15876",
+      "title3",
+      "art-14",
+      "Artículo 14. Devolución de derechos de emisión."
+    ],
+    [
+      "BOE-A-2020-15876",
+      "title4",
+      "art-15",
+      "Artículo 15. Expedición de derechos de emisión."
+    ],
+    [
+      "BOE-A-1983-33957",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-107",
+      "Artículo 107. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-108",
+      "Artículo 108. Cotización a derechos pasivos."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-33",
+      "Artículo 33. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-58",
+      "Artículo 58. Deuda tributaria en obligación real de con"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-65",
+      "Artículo 65. Obligación de declarar."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title8",
+      "art-106",
+      "Artículo 106. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-63",
+      "Artículo 63. Rendimientos del trabajo."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title9",
+      "art-105",
+      "Artículo 105. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-39",
+      "Artículo 39. Creaciones, reclasificación e integracione"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-43",
+      "Artículo 43. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-48",
+      "Artículo 48. Pensiones no revalorizables para 1989."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-79",
+      "Artículo 79. Tipos de gravamen para personas físicas no"
     ]
   ],
   "hallar": [
@@ -47313,6 +48021,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-55",
       "Artículo 55. Reintegro de prestaciones indebidas."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-83",
+      "Artículo 83. Multiplicando en caso de víctimas con ingr"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title5",
+      "art-43",
+      "Artículo 43. Controles basados en las autodeclaraciones"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title5",
+      "art-44",
+      "Artículo 44. Seguimiento del uso en mercado."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title2",
+      "art-25",
+      "Artículo 25. Medidas extraordinarias en materia de prot"
     ]
   ],
   "habilito": [
@@ -47353,6 +48085,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-40",
       "Artículo 40. Becas convocadas sin número predeterminado"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-50",
+      "Artículo 50. Derecho al nombre."
     ]
   ],
   "habia": [
@@ -47565,6 +48303,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title14",
       "art-163",
       "Artículo 163."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-133",
+      "Artículo 133. Duración del perjuicio."
     ]
   ],
   "habitacional": [
@@ -47983,6 +48733,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-50",
       "Artículo 50. Certificación de ejecución de actividades."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-20",
+      "Artículo 20. Contestación al traslado de las oposicione"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-51",
+      "Artículo 51. Procedimiento nacional de oposición por ca"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-30",
+      "Artículo 30. Reconocimiento médico y entrevista con el "
     ]
   ],
   "habitando": [
@@ -48223,6 +48991,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "hallazgo": [
@@ -48547,6 +49321,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-43",
       "Artículo 43. Supuestos y requisitos para su concesión."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-29",
+      "Artículo 29. Información sobre los derechos y obligacio"
     ]
   ],
   "habitada": [
@@ -48759,6 +49539,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-20",
       "Artículo 20. Estatutos."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-153",
+      "Artículo 153. Infracciones leves."
     ]
   ],
   "habilitarla": [
@@ -49435,6 +50221,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "hayase": [
@@ -49681,6 +50473,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-14",
       "Artículo 14. Información alimentaria voluntaria."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "hambrunas": [
@@ -50247,6 +51045,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title34",
       "art-762",
       "Artículo 762."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "hablara": [
@@ -50303,6 +51107,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
+    ]
+  ],
+  "habiendoseles": [
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
     ]
   ]
 };

@@ -119,6 +119,354 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "title14",
       "art-161",
       "Artículo 161. Anualidades."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, adscripción, sede y denominació"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title2",
+      "art-5",
+      "Artículo 5. Ejercicio de la actividad y potestades admi"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-6",
+      "Artículo 6. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-8",
+      "Artículo 8. Desconcentración de competencias."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-9",
+      "Artículo 9. La Presidencia."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-10",
+      "Artículo 10. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-11",
+      "Artículo 11. La Dirección."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-12",
+      "Artículo 12. Unidad de Apoyo."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-13",
+      "Artículo 13. Secretaría General."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-14",
+      "Artículo 14. Departamento de Patentes, Diseños e Inform"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-15",
+      "Artículo 15. Departamento de Signos Distintivos."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-16",
+      "Artículo 16. Departamento de Coordinación Jurídica y Re"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-17",
+      "Artículo 17. Departamento de Tecnologías de la Informac"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-18",
+      "Artículo 18. Nombramiento, suplencia y régimen del pers"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title4",
+      "art-19",
+      "Artículo 19. Recursos económicos y patrimonio."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title4",
+      "art-20",
+      "Artículo 20. Régimen de personal, presupuestario, patri"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title1",
+      "art-4",
+      "Artículo 4. Autoridad nacional competente."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title1",
+      "art-5",
+      "Artículo 5. Mesa de coordinación."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-11",
+      "Artículo 11. Documento único."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-12",
+      "Artículo 12. Examen de la solicitud y petición de infor"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-13",
+      "Artículo 13. Subsanación de defectos."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-14",
+      "Artículo 14. Publicación de la solicitud."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-15",
+      "Artículo 15. Causas de oposición."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-17",
+      "Artículo 17. Contenido del escrito de oposición."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-18",
+      "Artículo 18. Inadmisión o desistimiento de la oposición"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-19",
+      "Artículo 19. Traslado de la oposición y celebración de "
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-20",
+      "Artículo 20. Contestación al traslado de las oposicione"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-21",
+      "Artículo 21. Resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-22",
+      "Artículo 22. Remisión de la resolución favorable a la O"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title3",
+      "art-25",
+      "Artículo 25. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title3",
+      "art-26",
+      "Artículo 26. Contenido de la solicitud de modificación "
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title3",
+      "art-29",
+      "Artículo 29. Relación entre solicitudes de modificación"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title3",
+      "art-31",
+      "Artículo 31. Examen de la solicitud de modificación."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title3",
+      "art-32",
+      "Artículo 32. Publicación de la resolución sobre la soli"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title4",
+      "art-36",
+      "Artículo 36. Examen de la solicitud de anulación."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title4",
+      "art-37",
+      "Artículo 37. Publicación de la resolución de la solicit"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title5",
+      "art-39",
+      "Artículo 39. Colaboración con los productores."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title5",
+      "art-41",
+      "Artículo 41. Asistencia mutua y cooperación."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title5",
+      "art-42",
+      "Artículo 42. Verificación del cumplimiento basada en la"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title5",
+      "art-45",
+      "Artículo 45. Delegación de funciones de control."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title5",
+      "art-46",
+      "Artículo 46. Solicitud y examen para la delegación de t"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title5",
+      "art-47",
+      "Artículo 47. Obligaciones de los delegados de control."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title5",
+      "art-48",
+      "Artículo 48. Obligaciones de la OEPM como autoridad del"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-49",
+      "Artículo 49. Función de enlace de la OEPM entre los órg"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-50",
+      "Artículo 50. Peticiones de información."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-51",
+      "Artículo 51. Procedimiento nacional de oposición por ca"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-52",
+      "Artículo 52. Obligatoriedad de relacionarse electrónica"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-53",
+      "Artículo 53. Comunicación a la OEPM de procedimientos a"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-54",
+      "Artículo 54. Revisión de actos en vía administrativa."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-55",
+      "Artículo 55. Plazo máximo de resolución."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-56",
+      "Artículo 56. Suspensión de la tramitación en fase nacio"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-57",
+      "Artículo 57. Solicitud de suspensión de la tramitación "
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-58",
+      "Artículo 58. Base de datos pública de indicaciones geog"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-59",
+      "Artículo 59. Protección nacional temporal de las indica"
     ]
   ],
   "oece": [
@@ -155,6 +503,14 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición del Observatorio de la Lectura "
+    ]
+  ],
+  "oep": [
+    [
+      "BOE-A-2025-27007",
+      "title4",
+      "art-19",
+      "Artículo 19. Recursos económicos y patrimonio."
     ]
   ]
 };

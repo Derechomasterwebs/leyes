@@ -6277,6 +6277,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-20",
       "Artículo 20. Relaciones con el Poder Judicial y el Mini"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title9",
+      "art-90",
+      "Artículo 90. Rectificación judicial de los asientos."
+    ],
+    [
+      "BOE-A-2005-3241",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Principios de la acción preventiva."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title2",
+      "art-15",
+      "Artículo 15. Acceso a la información por las Fuerzas y "
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-52",
+      "Artículo 52. Tipos de medidas."
     ]
   ],
   "salvo": [
@@ -10601,6 +10631,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas para facilitar la ejecución del Re"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-3",
+      "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-27",
+      "Artículo 27. Expediente personal del extranjero."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-37",
+      "Artículo 37. Cese del ingreso."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-38",
+      "Artículo 38. Reingreso del interno en el centro por imp"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title6",
+      "art-51",
+      "Artículo 51. Libros-registro."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "sancionadora": [
@@ -12767,6 +12839,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-63",
       "Artículo 63. Infracciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-154",
+      "Artículo 154. Infracciones."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones de los usuarios y centros de "
     ]
   ],
   "salido": [
@@ -12973,6 +13057,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-26",
+      "Artículo 26. Intercambio de información y cooperación."
     ]
   ],
   "salvaguardar": [
@@ -13791,6 +13881,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones de investigación."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-98",
+      "Artículo 98. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-96",
+      "Artículo 96. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-90",
+      "Artículo 90. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-110",
+      "Artículo 110. Asunción por los Ayuntamientos de la reca"
     ]
   ],
   "sancionadas": [
@@ -16281,6 +16395,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-30",
       "Artículo 30. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-22",
+      "Artículo 22. Representantes legales."
     ]
   ],
   "sancionado": [
@@ -18669,6 +18789,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría General de Pesca."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-63",
+      "Artículo 63. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title3",
+      "art-17",
+      "Artículo 17. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-7",
+      "Artículo 7. Constitución de garantía."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title5",
+      "art-145",
+      "Artículo 145. Ocupación o precinto."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-66",
+      "Artículo 66. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-72",
+      "Artículo 72. Multas coercitivas."
     ]
   ],
   "salazones": [
@@ -19767,6 +19929,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2023-6083",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-6083",
+      "title1",
+      "art-4",
+      "Artículo 4. Centro Nacional de Referencia de bienestar "
+    ],
+    [
+      "BOE-A-2023-6083",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2000-4698",
+      "title1",
+      "art-6",
+      "Artículo 6. Incumplimientos y sanciones."
+    ],
+    [
+      "BOE-A-2026-2727",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "sacrificado": [
@@ -25289,6 +25481,66 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "articulo-treinta-y-siete-requisitos-para-la-determinacion-o-",
       "Artículo treinta y siete. Requisitos para la determinac"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-33",
+      "Artículo 33. Determinación o modificación de retribucio"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-20",
+      "Artículo 20. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-31",
+      "Artículo 31. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-25",
+      "Artículo 25. Incremento de retribuciones del personal a"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos para la modificación de retribu"
     ]
   ],
   "salarial": [
@@ -27021,6 +27273,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "articulo-catorce-modulo-economico-de-distribucion-de-fondos-",
       "Artículo catorce. Módulo económico de distribución de f"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-63",
+      "Artículo 63. Rendimientos del trabajo."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-105",
+      "Artículo 105. Recaudación en vía de apremio de las deud"
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "salvedad": [
@@ -27467,6 +27761,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-53",
       "Artículo 53. Competencia."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-17",
+      "Artículo 17. Disposiciones generales."
     ]
   ],
   "salario": [
@@ -28557,6 +28857,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 32/2003, de 3 de n"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-8",
+      "Artículo 8. Prohibición de ventas al por menor."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-67",
+      "Artículo 67. Reincidencia."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-70",
+      "Artículo 70. Prescripción."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-15",
+      "Artículo 15. Seguimiento de las pruebas."
     ]
   ],
   "satisfaga": [
@@ -29021,6 +29345,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal de la Seguridad"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal de la Seguridad"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-35",
+      "Artículo 35. Retribuciones del personal de la Seguridad"
     ]
   ],
   "satisfechas": [
@@ -30555,6 +30903,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-28",
       "Artículo 28. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del asegurador y del perjudica"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-9",
+      "Artículo 9. Mora del asegurador."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-11",
+      "Artículo 11. Forma de los contratos."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de las Provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-85",
+      "Artículo 85. Participación de las provincias, Comunidad"
     ]
   ],
   "satisfechos": [
@@ -31301,6 +31679,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-15",
+      "Artículo 15. Retribución de las actividades."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-16-ter",
+      "Artículo 16 ter. Formalización en escritura pública de "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-72",
+      "Artículo 72. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-68",
+      "Artículo 68. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-87",
+      "Artículo 87. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-23",
+      "Artículo 23. Régimen especial del criterio de caja."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen especial de devengo del Impuesto G"
     ]
   ],
   "sabado": [
@@ -31369,6 +31795,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-18",
       "Artículo 18. Período de pago de la factura eléctrica."
+    ],
+    [
+      "BOE-A-2001-20850",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones generales de los contratos de t"
     ]
   ],
   "sancionadores": [
@@ -32615,6 +33047,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "articulo-veintiuno-personal-laboral",
       "Artículo veintiuno. Personal laboral."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-20",
+      "Artículo 20. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-23",
+      "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-25",
+      "Artículo 25. Incremento de retribuciones del personal a"
     ]
   ],
   "sancionarse": [
@@ -32919,6 +33369,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones del jefe de instrucción."
+    ],
+    [
+      "BOE-A-1989-23009",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-31",
+      "Artículo 31. Línea extraordinaria de cobertura asegurad"
     ]
   ],
   "sancionaran": [
@@ -33455,6 +33917,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-13",
       "Artículo 13. Sanciones."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-63",
+      "Artículo 63. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-68",
+      "Artículo 68. Cuantía de las multas."
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title3",
+      "art-17",
+      "Artículo 17. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title3",
+      "art-27",
+      "Artículo 27. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title3",
+      "art-29",
+      "Artículo 29. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación del texto refundido de la Ley "
     ]
   ],
   "sancionada": [
@@ -33979,6 +34477,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title3",
+      "art-24",
+      "Artículo 24. Reiteración y reincidencia."
     ]
   ],
   "sanguesa": [
@@ -35343,6 +35847,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones de la Ley 34/2002, de 11 de "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title8",
+      "art-124",
+      "Artículo 124. Red Técnica Española de Televisión (RETEV"
     ]
   ],
   "satisfactorio": [
@@ -35603,6 +36125,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2020-15876",
+      "title2",
+      "art-8",
+      "Artículo 8. Valoración del informe sobre el nivel de ac"
+    ],
+    [
+      "BOE-A-2020-15876",
+      "title5",
+      "art-16",
+      "Artículo 16. Solicitudes de asignación de derechos de e"
     ]
   ],
   "salvaguardando": [
@@ -35695,6 +36229,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de los internos."
     ]
   ],
   "satisfacerla": [
@@ -35733,6 +36273,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-70",
+      "Artículo 70. Ejecutoriedad."
     ]
   ],
   "sana": [
@@ -37479,6 +38025,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-100",
+      "Artículo 100. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-39",
+      "Artículo 39. Forma de prestación."
     ]
   ],
   "satisfacerlas": [
@@ -37705,6 +38269,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-9",
       "Artículo 9. Habilitaciones."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-8",
+      "Artículo 8. Aplazamiento de las inspecciones y circunst"
+    ],
+    [
+      "BOE-A-2020-15876",
+      "title4",
+      "art-15",
+      "Artículo 15. Expedición de derechos de emisión."
     ]
   ],
   "satisface": [
@@ -37971,6 +38547,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-15",
       "Artículo 15. Externalización de funciones."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligatoriedad de las directrices operativ"
     ]
   ],
   "satisfagan": [
@@ -38675,6 +39257,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-59",
+      "Artículo 59. Límites de reducción en la base imponible "
     ]
   ],
   "sanguineo": [
@@ -39359,6 +39947,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-133",
+      "Artículo 133. Locales de juegos de azar."
     ]
   ],
   "sabia": [
@@ -39423,6 +40017,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-77",
       "Artículo 77. Rectificación de cuotas impositivas reperc"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-6",
+      "Artículo 6. Inoponibilidad por el asegurador."
     ]
   ],
   "sancionara": [
@@ -39857,6 +40457,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-71",
       "Artículo 71. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-3",
+      "Artículo 3. Incumplimiento de la obligación de asegurar"
+    ],
+    [
+      "BOE-A-2020-17265",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "satisfara": [
@@ -39985,6 +40597,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-38",
       "Artículo 38. Exacción por la Comunidad Foral de Navarra"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito territorial y límites cuantitativos."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de las Provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-85",
+      "Artículo 85. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-14",
+      "Artículo 14. Módulo económico de distribución de fondos"
     ]
   ],
   "sano": [
@@ -40301,6 +40943,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Sanidad de la Producci"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-58-bis",
+      "Artículo 58 bis. Matrimonio celebrado en forma religios"
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del CAPECC."
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-5",
+      "Artículo 5. Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-12",
+      "Artículo 12. Secretaría."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-73",
+      "Artículo 73. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-74",
+      "Artículo 74. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "salvoconductos": [
@@ -40761,6 +41451,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Desarrollo Rural, Inno"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-31",
+      "Artículo 31. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-73",
+      "Artículo 73. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-74",
+      "Artículo 74. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-29",
+      "Artículo 29. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-33",
+      "Artículo 33. Recompensas, cruces y medallas."
     ]
   ],
   "sancionar": [
@@ -41159,6 +41891,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de las autoridades reguladoras"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-66",
+      "Artículo 66. Competencia para imponer sanciones."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-3",
+      "Artículo 3. Incumplimiento de la obligación de asegurar"
     ]
   ],
   "sabados": [
@@ -42395,6 +43145,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio de calidad en la arquitectura."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicio de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección de datos de carácter personal."
     ]
   ],
   "salvaguardarse": [
@@ -42433,6 +43195,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-6",
+      "Artículo 6. Apertura, traslado o ampliación de establec"
     ]
   ],
   "sancionables": [
@@ -42555,6 +43323,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 7/1996, de 15 de ene"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-64",
+      "Artículo 64. Infracciones leves."
     ]
   ],
   "salvado": [
@@ -42733,6 +43507,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "articulo-setenta-y-dos-deducciones-por-inversiones-y-creacio",
       "Artículo setenta y dos. Deducciones por inversiones y c"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-74",
+      "Artículo 74. Deducción por inversiones, creación de emp"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-70",
+      "Artículo 70. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-90",
+      "Artículo 90. Deducciones por inversiones y creación de "
     ]
   ],
   "sasemar": [
@@ -43423,6 +44215,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-10",
       "Artículo 10. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-1989-23009",
+      "title1",
+      "art-2-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "saludables": [
@@ -44127,6 +44937,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-37",
       "Artículo 37. Capacidad de las interconexiones."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "saca": [
@@ -44353,6 +45169,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-73",
+      "Artículo 73. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-74",
+      "Artículo 74. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
     ]
   ],
   "santidad": [
@@ -44621,6 +45467,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-90",
       "Artículo 90. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-58",
+      "Artículo 58. Oferta de venta en subasta."
     ]
   ],
   "sabor": [
@@ -45725,6 +46577,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-13",
+      "Artículo 13. Inspecciones iniciales e inspecciones más "
     ]
   ],
   "salvando": [
@@ -46429,6 +47287,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "articulo-veinticuatro-retribuciones-del-personal-de-las-fuer",
       "Artículo veinticuatro. Retribuciones del personal de la"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-23",
+      "Artículo 23. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-52",
+      "Artículo 52. Modificaciones del Texto Refundido de Clas"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-53",
+      "Artículo 53. Plazo de solicitud de los expedientes de l"
     ]
   ],
   "sat": [
@@ -46721,6 +47609,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "sancionandose": [
@@ -46853,6 +47747,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-11",
       "Artículo 11. Subsecretaría de Agricultura, Pesca y Alim"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas financieras dirigidas a los titula"
     ]
   ],
   "salut": [
@@ -47701,6 +48601,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-229",
       "Artículo 229."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-12",
+      "Artículo 12. Sociedad Limitada de Formación Sucesiva."
     ]
   ],
   "saquen": [
@@ -49499,6 +50405,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Distribución del Fondo COVID-19 entre las c"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title4",
+      "art-37",
+      "Artículo 37. Concesión de créditos extraordinarios en e"
     ]
   ],
   "salvarlos": [
@@ -49869,6 +50781,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title25",
       "art-752",
       "Artículo 752."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-63",
+      "Artículo 63. Rendimientos del trabajo."
     ]
   ],
   "sabedor": [
@@ -50483,6 +51401,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "salvaguardado": [
@@ -50807,6 +51731,22 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de presentación."
+    ]
+  ],
+  "safeseanet": [
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-25",
+      "Artículo 25. Base de datos de inspecciones."
+    ]
+  ],
+  "satisfaciere": [
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-59",
+      "Artículo 59. Relaciones entre la empresa subastadora y "
     ]
   ]
 };

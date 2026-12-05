@@ -643,6 +643,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title21",
       "art-520-ter",
       "Artículo 520 ter."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicio de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title7",
+      "art-57",
+      "Artículo 57. Contención o separación preventiva de inte"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title2",
+      "art-22",
+      "Artículo 22. Medidas excepcionales en relación con los "
     ]
   ],
   "aire": [
@@ -2341,6 +2359,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title7",
       "articulo-noventa-y-uno-subvenciones-a-las-entidades-locales-",
       "Artículo noventa y uno. Subvenciones a las Entidades Lo"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-93",
+      "Artículo 93. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-87",
+      "Artículo 87. Subvenciones a las Entidades Locales por s"
     ]
   ],
   "aislada": [
@@ -3027,6 +3063,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-60",
+      "Artículo 60. Infracciones muy graves."
     ]
   ],
   "aisladas": [
@@ -3449,6 +3491,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title8",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-80",
+      "Artículo 80. Servicio en polígonos industriales o urban"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-81",
+      "Artículo 81. Prestación de servicios con armas."
     ]
   ],
   "aislando": [
@@ -3477,6 +3531,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title5",
       "art-43",
       "Artículo 43. Definición."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-29",
+      "Artículo 29. Aprobación de una Línea para la cobertura "
     ]
   ],
   "aislados": [

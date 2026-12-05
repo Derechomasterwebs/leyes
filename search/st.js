@@ -625,6 +625,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title8",
       "art-97",
       "Artículo 97. Objeto y contenido de las inspecciones en "
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "stop": [

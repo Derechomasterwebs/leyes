@@ -2003,6 +2003,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-5",
       "Artículo 5. Accidentes e incidentes marítimos."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-22",
+      "Artículo 22. Seguimiento de las inspecciones e inmovili"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-24",
+      "Artículo 24. Informes de los prácticos y de las autorid"
     ]
   ],
   "omitidos": [
@@ -2271,6 +2289,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-159",
       "Artículo 159. Infracciones de los mutualistas y benefic"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-151",
+      "Artículo 151. Infracciones muy graves."
     ]
   ],
   "omitido": [
@@ -2567,6 +2603,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-32",
+      "Artículo 32. De la omisión de intervención."
+    ],
+    [
+      "BOE-A-2020-17265",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
     ]
   ],
   "omitida": [
@@ -2617,6 +2665,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title2",
+      "art-17",
+      "Artículo 17. Eficacia probatoria de la inscripción."
     ]
   ],
   "omite": [
@@ -2687,6 +2741,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-132",
       "Artículo 132. Doctrina legal."
+    ],
+    [
+      "BOE-A-2020-17265",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
+      "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title4",
+      "art-25",
+      "Artículo 25. Informe anual sobre transformación digital"
     ]
   ],
   "omita": [
@@ -2939,6 +3005,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
       "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "omfn": [
@@ -3069,6 +3141,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-4",
       "Artículo 4. Estudio justificativo de la solicitud de re"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title4",
+      "art-19",
+      "Artículo 19. Recursos económicos y patrimonio."
     ]
   ],
   "omitiera": [
@@ -3277,6 +3355,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "omitio": [
@@ -3293,6 +3377,14 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ]
+  ],
+  "omsa": [
+    [
+      "BOE-A-2026-2727",
+      "title1",
+      "art-6",
+      "Artículo 6. Punto de coordinación con los centros de re"
     ]
   ]
 };

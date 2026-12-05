@@ -53,6 +53,12 @@ window.BOE_SEARCH_SHARDS["aa"] = {
       "title1",
       "art-5",
       "Artículo 5. Propuesta de modificación de los límites."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas financieras dirigidas a los titula"
     ]
   ]
 };

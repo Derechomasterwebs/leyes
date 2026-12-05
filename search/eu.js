@@ -5195,6 +5195,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-6",
       "Artículo 6. Bases, tipos de gravamen y cuotas. Cuantía "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
     ]
   ],
   "europa": [
@@ -5695,6 +5701,30 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-4",
       "Artículo 4. Exenciones temporales relativas a los gasod"
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title2",
+      "art-3",
+      "Artículo 3. Cobertura de los riesgos de la internaciona"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
     ]
   ],
   "euromediterranea": [
@@ -5969,6 +5999,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-21",
       "Artículo 21. Sanciones y penalizaciones."
+    ],
+    [
+      "BOE-A-2024-27148",
+      "title1",
+      "art-7",
+      "Artículo 7. Compromiso con la calidad de las estadístic"
     ]
   ],
   "eurogrupo": [
@@ -6107,6 +6143,120 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-4",
       "Artículo 4. Estudio justificativo de la solicitud de re"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title4",
+      "art-19",
+      "Artículo 19. Recursos económicos y patrimonio."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title1",
+      "art-4",
+      "Artículo 4. Autoridad nacional competente."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-7",
+      "Artículo 7. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-10",
+      "Artículo 10. Pliego de condiciones."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-11",
+      "Artículo 11. Documento único."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-13",
+      "Artículo 13. Subsanación de defectos."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-14",
+      "Artículo 14. Publicación de la solicitud."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-20",
+      "Artículo 20. Contestación al traslado de las oposicione"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-22",
+      "Artículo 22. Remisión de la resolución favorable a la O"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title3",
+      "art-25",
+      "Artículo 25. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title3",
+      "art-29",
+      "Artículo 29. Relación entre solicitudes de modificación"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title4",
+      "art-34",
+      "Artículo 34. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-49",
+      "Artículo 49. Función de enlace de la OEPM entre los órg"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-50",
+      "Artículo 50. Peticiones de información."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-53",
+      "Artículo 53. Comunicación a la OEPM de procedimientos a"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-55",
+      "Artículo 55. Plazo máximo de resolución."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-57",
+      "Artículo 57. Solicitud de suspensión de la tramitación "
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-59",
+      "Artículo 59. Protección nacional temporal de las indica"
     ]
   ],
   "euroarabe": [

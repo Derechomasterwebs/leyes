@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["iu"] = {
       "title6",
       "art-124",
       "Artículo 124. Normas de organización, funcionamiento y "
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title9",
+      "art-93",
+      "Artículo 93. Carácter, anotación y publicidad de las de"
     ]
   ],
   "iupac": [

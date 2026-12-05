@@ -15923,6 +15923,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Entidades prestadoras del servicio de infor"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-27",
+      "Artículo 27. Contenido de las comprobaciones."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "jurisdiccional": [
@@ -23261,6 +23273,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-40",
       "Artículo 40. Exacción de los tributos y normativa aplic"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
     ]
   ],
   "jugadores": [
@@ -23485,6 +23503,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-40",
       "Artículo 40. Exacción de los tributos y normativa aplic"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-66",
+      "Artículo 66. Tasas."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-133",
+      "Artículo 133. Locales de juegos de azar."
     ]
   ],
   "jugada": [
@@ -24849,6 +24885,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-122-bis",
       "Artículo 122 bis."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-17",
+      "Artículo 17. Entrega al capitán del informe de la inspe"
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title2",
+      "art-3",
+      "Artículo 3. Cobertura de los riesgos de la internaciona"
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-8",
+      "Artículo 8. Facultades de los miembros del CAPECC."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "jubilacion": [
@@ -25957,6 +26029,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-104",
       "Artículo 104. Situaciones determinantes de la gran inva"
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title1",
+      "art-2",
+      "Artículo 2. Legislación reguladora."
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones."
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title1",
+      "articulo-7-cuantia",
+      "Artículo. 7. Cuantía."
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title1",
+      "art-8",
+      "Artículo 8. Efectos económicos."
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
     ]
   ],
   "justifique": [
@@ -27491,6 +27605,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-73",
       "Artículo 73. Práctica de inventario de bienes."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-48",
+      "Artículo 48. Operaciones de crédito autorizadas a organ"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-15",
+      "Artículo 15. Constitución de sociedades de responsabili"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-58",
+      "Artículo 58. Infracciones del personal que desempeñe fu"
     ]
   ],
   "justificaron": [
@@ -28883,6 +29015,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-cuarto-modificacion-del-real-decreto-1363-2018-de-2",
       "Artículo cuarto. Modificación del Real Decreto 1363/201"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title4",
+      "articulo-dieciocho-la-oferta-de-empleo-publico",
+      "Artículo dieciocho. La oferta de empleo público."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-23",
+      "Artículo 23. Fiscalización previa de las órdenes de pag"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-25",
+      "Artículo 25. Intervención de las cuentas justificativas"
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "juntas": [
@@ -30495,6 +30651,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title7",
+      "art-42",
+      "Artículo 42. Acceso a las redes de distribución."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-95",
+      "Artículo 95. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-89",
+      "Artículo 89. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "justificandolo": [
@@ -33677,6 +33857,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-60",
+      "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-61",
+      "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-66",
+      "Artículo 66. Competencia para imponer sanciones."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-15",
+      "Artículo 15. Servicios de asistencia social, jurídica y"
     ]
   ],
   "jueces": [
@@ -38281,6 +38485,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2024-3797",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
+    ],
+    [
+      "BOE-A-2024-3797",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Juventud e Infancia"
+    ],
+    [
+      "BOE-A-2024-3797",
+      "title1",
+      "art-4",
+      "Artículo 4. Subsecretaría de Juventud e Infancia."
     ]
   ],
   "juristas": [
@@ -40115,6 +40337,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-76",
       "Artículo 76. Pólizas y tarifas de primas."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-149",
+      "Artículo 149. Sistemas comunes de información para la p"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-99",
+      "Artículo 99. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de las normas sobre gestión p"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-6",
+      "Artículo 6. Habilitación múltiple."
     ]
   ],
   "justificandose": [
@@ -40403,6 +40649,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-136",
       "Artículo 136. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-17",
+      "Artículo 17. Prestación extraordinaria por cese de acti"
     ]
   ],
   "justificante": [
@@ -41293,6 +41545,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-3",
       "Artículo 3. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-17",
+      "Artículo 17. Contenido del escrito de oposición."
     ]
   ],
   "justificandolas": [
@@ -41867,6 +42131,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-28",
+      "Artículo 28. Comprobación material de la inversión."
     ]
   ],
   "justificables": [
@@ -42093,6 +42363,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligación de investigar."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-30",
+      "Artículo 30. Actuaciones por parte de las administracio"
     ]
   ],
   "jurado": [
@@ -42407,6 +42683,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title51",
       "art-846-bis-3",
       "Artículo 846 bis c)"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-15",
+      "Artículo 15. Constitución de sociedades de responsabili"
     ]
   ],
   "justifica": [
@@ -43485,6 +43767,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "articulo-treinta-y-cuatro",
       "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title4",
+      "art-22",
+      "Artículo 22. Colaboración entre autoridades y ejercicio"
     ]
   ],
   "juveniles": [
@@ -44933,6 +45221,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "jubilados": [
@@ -45151,6 +45463,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-67",
       "Artículo 67. Beneficiarios de asistencia sanitaria por "
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title1",
+      "art-2",
+      "Artículo 2. Legislación reguladora."
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1992-18325",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencia y procedimiento."
     ]
   ],
   "jurista": [
@@ -45201,6 +45537,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title6",
+      "art-31",
+      "Artículo 31. Funcionarios en prácticas."
     ]
   ],
   "juro": [
@@ -45293,6 +45635,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-52",
       "Artículo 52. Jubilación voluntaria."
+    ],
+    [
+      "BOE-A-1983-33957",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "juntos": [
@@ -45367,6 +45715,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-7",
+      "Artículo 7. Instalaciones y medios básicos."
     ]
   ],
   "juzgar": [
@@ -45483,6 +45837,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-9",
       "Artículo 9. Ejercicios prácticos."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "jurisprudencial": [
@@ -46571,6 +46931,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 36/2011, de 10 de o"
     ]
   ],
   "juzgador": [
@@ -46885,6 +47251,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title14",
       "articulo-ochenta-y-seis-infracciones",
       "Artículo ochenta y seis. Infracciones."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
     ]
   ],
   "justos": [
@@ -47599,6 +47971,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos protegidos."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-83",
+      "Artículo 83. Multiplicando en caso de víctimas con ingr"
     ]
   ],
   "justificandola": [

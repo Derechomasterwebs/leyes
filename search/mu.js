@@ -9561,6 +9561,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-21",
       "Artículo 21. Autorización y controles de centros de cer"
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-25",
+      "Artículo 25. Intervención de las cuentas justificativas"
     ]
   ],
   "muestre": [
@@ -9833,6 +9839,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-2",
+      "Artículo 2. De la obligación de asegurarse."
     ]
   ],
   "multidisciplinar": [
@@ -10141,6 +10153,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-14",
       "Artículo 14. Comisión Nacional de Coordinación en mater"
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines y principios de actuación."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title5",
+      "art-23",
+      "Artículo 23. Curso teórico-práctico."
     ]
   ],
   "multilingues": [
@@ -11193,6 +11217,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas en el ámbito del transporte aéreo e"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title4",
+      "art-19",
+      "Artículo 19. Recursos económicos y patrimonio."
+    ],
+    [
+      "BOE-A-2026-2727",
+      "title1",
+      "art-6",
+      "Artículo 6. Punto de coordinación con los centros de re"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-27",
+      "Artículo 27. Incentivos fiscales para inversiones en em"
     ]
   ],
   "musicales": [
@@ -11561,6 +11609,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "mutuo": [
@@ -14195,6 +14249,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-33",
       "Artículo 33. Subsidio de desempleo excepcional por fin "
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title3",
+      "art-16",
+      "Artículo 16. Beneficiarios."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-9",
+      "Artículo 9. Definición de la situación de vulnerabilida"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-12",
+      "Artículo 12. Sociedad Limitada de Formación Sucesiva."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-75",
+      "Artículo 75. Visados de estancia y residencia."
     ]
   ],
   "multiple": [
@@ -14671,6 +14749,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-treinta-permisos",
+      "Artículo treinta. Permisos."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title5",
+      "art-40",
+      "Artículo 40. Medidas extraordinarias aplicables a las p"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title5",
+      "art-41",
+      "Artículo 41. Medidas extraordinarias aplicables al func"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-6",
+      "Artículo 6. Habilitación múltiple."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-62",
+      "Artículo 62. Habilitación múltiple."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-70",
+      "Artículo 70. Incompatibilidades."
     ]
   ],
   "muerte": [
@@ -22415,6 +22529,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Coordinación."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-19",
+      "Artículo 19. Traslado de la oposición y celebración de "
     ]
   ],
   "mutua": [
@@ -24069,6 +24189,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
     ]
   ],
   "multilateralidad": [
@@ -24565,6 +24691,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title2",
+      "art-5",
+      "Artículo 5. El emprendimiento en las enseñanzas univers"
     ]
   ],
   "multiplex": [
@@ -24827,6 +24959,78 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "articulo-setenta-y-seis-cuota-tributaria",
       "Artículo setenta y seis. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-81",
+      "Artículo 81. Cálculo del lucro cesante."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-86",
+      "Artículo 86. Multiplicador."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-88",
+      "Artículo 88. Variable relativa a pensiones públicas a f"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-125",
+      "Artículo 125. Determinación de la cuantía indemnizatori"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-127",
+      "Artículo 127. Cálculo del lucro cesante."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-132",
+      "Artículo 132. Multiplicador."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-33",
+      "Artículo 33. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-71",
+      "Artículo 71. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-43",
+      "Artículo 43. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-95",
+      "Artículo 95. Cuota tributaria."
     ]
   ],
   "mutual": [
@@ -26251,6 +26455,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-16",
       "Artículo 16. Definición de vulnerabilidad económica a l"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen de valoración económica de las se"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-9",
+      "Artículo 9. Definición de la situación de vulnerabilida"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-81",
+      "Artículo 81. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-83",
+      "Artículo 83. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "multiplo": [
@@ -26793,6 +27027,114 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-11",
       "Artículo 11. Peso neto escurrido mínimo."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-81",
+      "Artículo 81. Cálculo del lucro cesante."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-83",
+      "Artículo 83. Multiplicando en caso de víctimas con ingr"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-84",
+      "Artículo 84. Multiplicando en el caso de víctimas con d"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-85",
+      "Artículo 85. Multiplicando en el caso de víctimas con d"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-87",
+      "Artículo 87. Variable relativa a la cuota del perjudica"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-125",
+      "Artículo 125. Determinación de la cuantía indemnizatori"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-127",
+      "Artículo 127. Cálculo del lucro cesante."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-128",
+      "Artículo 128. Cómputo de ingresos del lesionado por tra"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-129",
+      "Artículo 129. Multiplicando de ingresos por trabajo per"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-130",
+      "Artículo 130. Lesionados menores de treinta años que no"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-131",
+      "Artículo 131. Multiplicando en caso de lesionados con d"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-83",
+      "Artículo 83. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-33",
+      "Artículo 33. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-74",
+      "Artículo 74. Deducción por inversiones, creación de emp"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-70",
+      "Artículo 70. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-43",
+      "Artículo 43. Determinación inicial de pensiones de Clas"
     ]
   ],
   "mutilacion": [
@@ -27065,6 +27407,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "articulo-treinta-y-tres-recompensas-cruces-y-medallas",
       "Artículo treinta y tres. Recompensas, cruces y medallas"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-31",
+      "Artículo 31. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-29",
+      "Artículo 29. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-34",
+      "Artículo 34. Determinación inicial de pensiones especia"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de pensiones especia"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-33",
+      "Artículo 33. Recompensas, cruces y medallas."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-44",
+      "Artículo 44. Determinación inicial de pensiones especia"
     ]
   ],
   "mutualismo": [
@@ -27613,6 +28003,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-163",
       "Artículo 163. Recursos y prescripción."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-107",
+      "Artículo 107. Cotización a las Mutualidades Generales d"
     ]
   ],
   "multisectoriales": [
@@ -28193,6 +28589,72 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "articulo-ciento-once-cotizacion-a-la-seguridad-social-desemp",
       "Artículo ciento once. Cotización a la Seguridad Social,"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-105",
+      "Artículo 105. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-99",
+      "Artículo 99. Porcentajes de participación de las Comuni"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-101",
+      "Artículo 101. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-104",
+      "Artículo 104. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title8",
+      "art-105",
+      "Artículo 105. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-94",
+      "Artículo 94. Porcentajes de participación de las Comuni"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-96",
+      "Artículo 96. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-99",
+      "Artículo 99. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title9",
+      "art-104",
+      "Artículo 104. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias especificas en materia de modi"
     ]
   ],
   "musical": [
@@ -30359,6 +30821,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-76",
       "Artículo 76. Régimen de la prestación."
+    ],
+    [
+      "BOE-A-2000-17213",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen mutualista."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-59",
+      "Artículo 59. Límites de reducción en la base imponible "
     ]
   ],
   "mugeju": [
@@ -30505,6 +30979,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-107",
+      "Artículo 107. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title8",
+      "art-106",
+      "Artículo 106. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title9",
+      "art-105",
+      "Artículo 105. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-55",
+      "Artículo 55. Ámbito de cobertura en MUFACE, MUGEJU e IS"
     ]
   ],
   "mutilaciones": [
@@ -30627,6 +31125,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-112",
       "Artículo 112. Prescripción."
+    ],
+    [
+      "BOE-A-1990-24962",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-62",
+      "Artículo 62. Exenciones."
     ]
   ],
   "muface": [
@@ -30977,6 +31487,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-107",
+      "Artículo 107. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title8",
+      "art-106",
+      "Artículo 106. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title9",
+      "art-105",
+      "Artículo 105. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-55",
+      "Artículo 55. Ámbito de cobertura en MUFACE, MUGEJU e IS"
     ]
   ],
   "multiplicara": [
@@ -31201,6 +31735,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-62",
       "Artículo 62. Cuantía mínima del margen de solvencia en "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-83",
+      "Artículo 83. Participación de los municipios en los tri"
     ]
   ],
   "mueran": [
@@ -31501,6 +32047,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "articulo-ochenta-y-siete-participacion-de-los-municipios-en-",
       "Artículo ochenta y siete. Participación de los Municipi"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-33",
+      "Artículo 33. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-87",
+      "Artículo 87. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-88",
+      "Artículo 88. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-43",
+      "Artículo 43. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-108",
+      "Artículo 108. Participación de los Municipios en los Tr"
     ]
   ],
   "multigrupo": [
@@ -31757,6 +32345,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-11",
       "Artículo 11. Peso neto escurrido mínimo."
+    ],
+    [
+      "BOE-A-2001-20850",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones generales de aplicación de las "
     ]
   ],
   "mutagenicas": [
@@ -31821,6 +32415,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-122",
+      "Artículo 122. Cajas fuertes, dispensadores de efectivo "
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-127",
+      "Artículo 127. Medidas de seguridad aplicables."
     ]
   ],
   "muelle": [
@@ -32195,6 +32801,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-97",
       "Artículo 97. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "multiplicacion": [
@@ -33677,6 +34289,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-49",
       "Artículo 49. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-46",
+      "Artículo 46. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-62",
+      "Artículo 62. Deducciones."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducciones."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
     ]
   ],
   "mutatis": [
@@ -33997,6 +34639,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-24",
       "Artículo 24. Conformidad de los servicios."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-57",
+      "Artículo 57. Solicitud de suspensión de la tramitación "
     ]
   ],
   "mutandis": [
@@ -34305,6 +34953,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-24",
       "Artículo 24. Conformidad de los servicios."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title6",
+      "art-57",
+      "Artículo 57. Solicitud de suspensión de la tramitación "
     ]
   ],
   "muestrear": [
@@ -34617,6 +35271,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-4",
+      "Artículo 4. Línea de ayudas directas a empresas y profe"
     ]
   ],
   "multimodales": [
@@ -34813,6 +35473,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-63",
       "Artículo 63. Régimen transitorio."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación de títulos multiviaje y bonificaci"
     ]
   ],
   "multinacional": [
@@ -35021,6 +35687,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-32",
       "Artículo 32. Cálculo de la cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "muchas": [
@@ -35609,6 +36281,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title38",
       "art-789",
       "Artículo 789."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "mutilado": [
@@ -35629,6 +36307,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-39",
       "Artículo 39. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones esp"
     ]
   ],
   "municion": [
@@ -35711,6 +36395,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "multiprovincial": [
@@ -35749,6 +36445,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "multiprofesionales": [
@@ -36675,6 +37377,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-20",
       "Artículo 20. Dirección de Alianzas para el Desarrollo S"
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-22",
+      "Artículo 22. Venta multinivel."
     ]
   ],
   "multiprofesional": [
@@ -37529,6 +38237,28 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ]
+  ],
+  "multiplican": [
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-81",
+      "Artículo 81. Cálculo del lucro cesante."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-127",
+      "Artículo 127. Cálculo del lucro cesante."
+    ]
+  ],
+  "mutalidad": [
+    [
+      "BOE-A-2000-17213",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación colegial."
     ]
   ]
 };

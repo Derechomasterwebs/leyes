@@ -517,6 +517,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title4",
       "art-65",
       "Artículo 65. Ajustes por impuestos indirectos."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesión de la recaudación líquida del Impue"
     ]
   ],
   "ive": [

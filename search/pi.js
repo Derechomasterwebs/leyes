@@ -1347,6 +1347,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "piensos": [
@@ -1979,6 +1985,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-2023-6083",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "pienso": [
@@ -2319,6 +2337,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-67",
       "Artículo 67. Comisión de prestaciones especiales."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-21",
+      "Artículo 21. Interrupción del plazo para la devolución "
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-65",
+      "Artículo 65. Devolución de la tarjeta de identidad."
     ]
   ],
   "pierdan": [
@@ -2507,6 +2537,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones relativas a las diferentes cat"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-veintinueve-situaciones-de-los-funcionarios",
+      "Artículo veintinueve. Situaciones de los funcionarios."
     ]
   ],
   "piden": [
@@ -2533,6 +2569,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title18",
       "art-538",
       "Artículo 538. Partes y sujetos de la ejecución forzosa."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title5",
+      "art-27",
+      "Artículo 27. Elección de destinos."
     ]
   ],
   "piscicolas": [
@@ -2789,6 +2831,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas en materia de contratación pública"
     ]
   ],
   "pignoraticio": [
@@ -3065,6 +3113,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-108",
+      "Artículo 108. Grados del perjuicio moral por pérdida de"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-138",
+      "Artículo 138. Grados del perjuicio personal por pérdida"
     ]
   ],
   "pignoracion": [
@@ -3269,6 +3329,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-10",
       "Artículo 10. Obras y títulos originales."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "pinturas": [
@@ -3709,6 +3775,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-159",
       "Artículo 159."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-101",
+      "Artículo 101. Tipos impositivos en el Impuesto sobre el"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-105",
+      "Artículo 105. Recaudación en vía de apremio de las deud"
     ]
   ],
   "pinos": [
@@ -4585,6 +4669,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-31",
       "Artículo 31. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-95",
+      "Artículo 95. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-100",
+      "Artículo 100. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-89",
+      "Artículo 89. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-113",
+      "Artículo 113. Participación de las Comunidades Autónoma"
     ]
   ],
   "piscinas": [
@@ -4973,6 +5087,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-106",
       "Artículo 106. Tipos impositivos de los Impuestos Especi"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-83",
+      "Artículo 83. Impuesto sobre las Labores del Tabaco."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-80",
+      "Artículo 80. Impuesto sobre las labores del tabaco."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-103",
+      "Artículo 103. Tipos impositivos de los Impuestos Especi"
     ]
   ],
   "piloto": [
@@ -5503,6 +5635,66 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-9",
       "Artículo 9. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen jurídico aplicable a las pruebas."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-7",
+      "Artículo 7. Evaluación previa."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-8",
+      "Artículo 8. Protocolo de pruebas."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-9",
+      "Artículo 9. Comienzo de las pruebas."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-15",
+      "Artículo 15. Seguimiento de las pruebas."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-16",
+      "Artículo 16. Interrupción de las pruebas."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-17",
+      "Artículo 17. Examen de resultados."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-18",
+      "Artículo 18. Pasarela de acceso a la actividad."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title4",
+      "art-23",
+      "Artículo 23. Comisión de coordinación."
     ]
   ],
   "pie": [
@@ -5961,6 +6153,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-97",
+      "Artículo 97. Liquidación definitiva de la participación"
     ]
   ],
   "pilas": [
@@ -6199,6 +6403,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "pide": [
@@ -6395,6 +6605,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title39",
       "art-790",
       "Artículo 790."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "pignorados": [
@@ -7017,6 +7233,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-97",
       "Artículo 97. Cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "pictogramas": [
@@ -7495,6 +7717,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-18",
       "Artículo 18. Joyas, pieles de carácter suntuario y vehí"
+    ],
+    [
+      "BOE-A-2000-4698",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pintado": [
@@ -7755,6 +7983,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title31",
       "art-669",
       "Artículo 669."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones del asegurador y del perjudica"
     ]
   ],
   "pidiesen": [
@@ -8089,6 +8323,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de presentación."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "picadas": [
@@ -9161,6 +9401,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-102",
+      "Artículo 102. Grados de perjuicio estético."
     ]
   ],
   "piezometrica": [
@@ -10625,6 +10871,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-33",
+      "Artículo 33. Traslado del interno a otro centro."
     ]
   ],
   "picador": [
@@ -10701,6 +10953,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-23",
+      "Artículo 23. Prohibición de ventas en pirámide."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "picos": [
@@ -10777,6 +11041,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de presentación."
+    ]
+  ],
+  "piramidal": [
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-23",
+      "Artículo 23. Prohibición de ventas en pirámide."
     ]
   ]
 };

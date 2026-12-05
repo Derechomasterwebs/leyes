@@ -403,6 +403,24 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-23",
+      "Artículo 23. Perfil profesional de los inspectores."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-72",
+      "Artículo 72. Bonificaciones aplicables en los puertos d"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-106",
+      "Artículo 106. Transacciones, arbitraje y convenios de l"
     ]
   ],
   "xiv": [
@@ -663,6 +681,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-28",
+      "Artículo 28. Datos que deberán suministrarse para el se"
     ]
   ],
   "xiii": [
@@ -953,6 +977,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-106",
+      "Artículo 106. Transacciones, arbitraje y convenios de l"
     ]
   ],
   "xiphias": [

@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title2",
       "art-38",
       "Artículo 38. Modificación del momento y plazo para apor"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-73",
+      "Artículo 73. Autorización de residencia por traslado in"
     ]
   ],
   "icp": [
@@ -365,6 +371,84 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-1-2",
       "Artículo seis. De los Presupuestos de los Entes referid"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-30",
+      "Artículo 30. Ampliación del límite de endeudamiento net"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-54",
+      "Artículo 54. Fondo para la Promoción del Desarrollo (FO"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la Internacionalización de la E"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-57",
+      "Artículo 57. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title5",
+      "art-54",
+      "Artículo 54. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title5",
+      "art-56",
+      "Artículo 56. Información a las Cortes Generales en mate"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title5",
+      "art-60",
+      "Artículo 60. Información a las Cortes Generales en mate"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title1",
+      "art-5",
+      "Artículo 5. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-55",
+      "Artículo 55. Sistema español de apoyo financiero oficia"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-58",
+      "Artículo 58. Convenio de Ajuste Recíproco de Intereses "
     ]
   ],
   "icom": [
@@ -477,6 +561,84 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title2",
       "art-40",
       "Artículo 40. Devolución de gastos y concesión de ayudas"
+    ],
+    [
+      "BOE-A-2011-6550",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2011-6550",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-6550",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines generales."
+    ],
+    [
+      "BOE-A-2011-6550",
+      "title2",
+      "art-4",
+      "Artículo 4. Recursos económicos."
+    ],
+    [
+      "BOE-A-2011-6550",
+      "title3",
+      "art-5",
+      "Artículo 5. Personal."
+    ],
+    [
+      "BOE-A-2011-6550",
+      "title3",
+      "art-6",
+      "Artículo 6. Integración del personal."
+    ],
+    [
+      "BOE-A-2011-6550",
+      "title5",
+      "art-8",
+      "Artículo 8. Patrimonio."
+    ],
+    [
+      "BOE-A-2011-6550",
+      "title5",
+      "art-9",
+      "Artículo 9. Gestión patrimonial."
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del CAPECC."
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-5",
+      "Artículo 5. Comité Ejecutivo."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-52",
+      "Artículo 52. Instrumentos y Organismos comerciales y de"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-54",
+      "Artículo 54. ICEX España Exportación e Inversiones (ICE"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-60",
+      "Artículo 60. Gestión de los Instrumentos de Ayuda Exter"
     ]
   ],
   "icts": [
@@ -661,6 +823,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title7",
       "art-95",
       "Artículo 95. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-78",
+      "Artículo 78. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-79",
+      "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-86",
+      "Artículo 86. Cesión de la recaudación líquida del Impue"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-87",
+      "Artículo 87. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "icei": [
@@ -1271,6 +1457,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title7",
       "art-131",
       "Artículo 131."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "icae": [

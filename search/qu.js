@@ -8585,6 +8585,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-5",
       "Artículo 5. Importes máximos de financiación en la pres"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-140",
+      "Artículo 140. Perjuicio personal particular causado por"
     ]
   ],
   "quinientos": [
@@ -9165,6 +9171,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-36",
       "Art. 36."
+    ],
+    [
+      "BOE-A-2014-4328",
+      "title3",
+      "art-7",
+      "Artículo 7. Composición y funcionamiento de la Comisión"
     ]
   ],
   "quejas": [
@@ -13217,6 +13229,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-17",
+      "Artículo 17. Entrega al capitán del informe de la inspe"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-18-bis",
+      "Artículo 18 bis. Procedimientos para quejas en tierra r"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "quinto": [
@@ -14955,6 +14985,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-44",
+      "Artículo 44. Suministro."
     ]
   ],
   "quebrantos": [
@@ -15029,6 +15065,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-71",
       "Artículo 71. Sociedad Mixta de Segundo Aval."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-15",
+      "Artículo 15. Reparos."
     ]
   ],
   "quebrados": [
@@ -17225,6 +17267,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "quinque": [
@@ -17837,6 +17885,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-34",
       "Artículo 34. Gestión e inspección del impuesto."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title4",
+      "art-28",
+      "Artículo 28. Autorización de la producción en régimen e"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-101",
+      "Artículo 101. Retenciones a practicar a las Entidades l"
     ]
   ],
   "quaterdecies": [
@@ -17905,6 +17965,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-81",
       "Artículo 81. Actuaciones en relación con la Comisión de"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-23",
+      "Artículo 23. Régimen especial del criterio de caja."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen especial de devengo del Impuesto G"
     ]
   ],
   "quinquiesdecies": [
@@ -17919,6 +17991,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-61-quinquies-2",
       "Artículo 61 quinquiesdecies. Obligaciones de informació"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-23",
+      "Artículo 23. Régimen especial del criterio de caja."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-24",
+      "Artículo 24. Régimen especial de devengo del Impuesto G"
     ]
   ],
   "quatervicies": [
@@ -18333,6 +18417,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-6",
       "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-59",
+      "Artículo 59. Relaciones entre la empresa subastadora y "
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-52",
+      "Artículo 52. Tipos de medidas."
     ]
   ],
   "quisiera": [
@@ -18841,6 +18937,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "quebrantamiento": [
@@ -19137,6 +19239,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-116",
       "Artículo 116. Multas coercitivas."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-treinta-y-uno-regimen-disciplinario",
+      "Artículo treinta y uno. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-3",
+      "Artículo 3. Incumplimiento de la obligación de asegurar"
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones de las empresas que desarroll"
     ]
   ],
   "quebrantado": [
@@ -19895,6 +20021,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2003-20257",
+      "title1",
+      "art-1",
+      "Artículo 1. Adaptación de la clasificación anatómica de"
     ]
   ],
   "quimico": [
@@ -20637,6 +20769,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "articulo-noventa-y-cinco-anticipos-a-favor-de-los-ayuntamien",
       "Artículo noventa y cinco. Anticipos a favor de los Ayun"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones del Consorcio de Compensación de"
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-decimocuarto",
+      "Artículo decimocuarto."
     ]
   ],
   "quieres": [
@@ -20859,6 +21003,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-83",
+      "Artículo 83. Participación de los municipios en los tri"
     ]
   ],
   "quincena": [
@@ -21159,6 +21309,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-7",
       "Artículo 7. Aplicación del tipo del 4 por ciento del Im"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-140",
+      "Artículo 140. Perjuicio personal particular causado por"
     ]
   ],
   "queriendo": [
@@ -21337,6 +21493,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-107",
       "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "querosenos": [
@@ -21369,6 +21537,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-103",
+      "Artículo 103. Tipos impositivos de los Impuestos Especi"
     ]
   ],
   "quad": [
@@ -22585,6 +22759,96 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-67",
       "Artículo 67. Comisión Coordinadora."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-16",
+      "Artículo 16. Compensación de costes al gestor de los ae"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-86",
+      "Artículo 86. Porcentaje de participación de los municip"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-89",
+      "Artículo 89. Porcentaje de participación de las Provinc"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-90",
+      "Artículo 90. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-99",
+      "Artículo 99. Porcentajes de participación de las Comuni"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-100",
+      "Artículo 100. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-102",
+      "Artículo 102. Liquidación definitiva de la participació"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-84",
+      "Artículo 84. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-85",
+      "Artículo 85. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-91",
+      "Artículo 91. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-93",
+      "Artículo 93. Porcentajes de participación de las Comuni"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-94",
+      "Artículo 94. Porcentajes de participación de las Comuni"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-97",
+      "Artículo 97. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-113",
+      "Artículo 113. Participación de las Comunidades Autónoma"
     ]
   ],
   "quedasen": [
@@ -22919,6 +23183,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-14",
+      "Artículo 14. Inspecciones ampliadas."
     ]
   ],
   "quincuagesimo": [
@@ -23149,6 +23419,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-102",
+      "Artículo 102. Grados de perjuicio estético."
     ]
   ],
   "quitarle": [
@@ -23237,6 +23513,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "articulo-cuarenta-y-cinco",
       "Artículo cuarenta y cinco."
+    ],
+    [
+      "BOE-A-2020-15876",
+      "title3",
+      "art-9",
+      "Artículo 9. Ajustes en la cantidad de derechos de emisi"
     ]
   ],
   "quitar": [
@@ -23771,6 +24053,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-6",
       "Artículo 6. Denominaciones del pan especial."
+    ]
+  ],
+  "quota": [
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-87",
+      "Artículo 87. Variable relativa a la cuota del perjudica"
+    ]
+  ],
+  "quiebras": [
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ]
+  ],
+  "quebrantase": [
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-68",
+      "Artículo 68. Prescripción de las sanciones."
     ]
   ]
 };

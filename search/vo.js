@@ -9807,6 +9807,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas extraordinarias aplicables a las pe"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-77",
+      "Artículo 77. Inscripción de medidas de apoyo voluntaria"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title4",
+      "art-19",
+      "Artículo 19. Recursos económicos y patrimonio."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title5",
+      "art-40",
+      "Artículo 40. Medidas extraordinarias aplicables a las p"
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title7",
+      "art-38",
+      "Artículo 38. Patrimonio y recursos económicos."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "votacion": [
@@ -11293,6 +11323,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-35",
       "Artículo 35. Funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "voten": [
@@ -11543,6 +11579,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-68",
       "Artículo 68. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-56",
+      "Artículo 56. Clasificación y prescripción."
     ]
   ],
   "votado": [
@@ -12877,6 +12919,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones del Voluntariado Especial de"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-72",
+      "Artículo 72. Formación, Investigación, desarrollo e inn"
     ]
   ],
   "vocalias": [
@@ -14415,6 +14481,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones relativas a las diferentes cat"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-79",
+      "Artículo 79. Impuesto sobre la Cerveza."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre la cerveza."
     ]
   ],
   "volvera": [
@@ -15385,6 +15463,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-5",
       "Artículo 5. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-56",
+      "Artículo 56. Apellidos con elemento extranjero."
     ]
   ],
   "volante": [
@@ -17553,6 +17637,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-10",
       "Artículo 10. Prácticas permitidas en las diferentes cat"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-79",
+      "Artículo 79. Impuesto sobre la Cerveza."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre la cerveza."
     ]
   ],
   "vocalia": [
@@ -17813,6 +17909,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-8",
       "Artículo 8. Protectorado del Estado."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title3",
+      "art-6",
+      "Artículo 6. Composición."
+    ],
+    [
+      "BOE-A-2025-26699",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "voluminosos": [
@@ -18091,6 +18199,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-45",
       "Artículo 45. Tramitación, resolución y recurso."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "volviesen": [
@@ -18113,6 +18227,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-3",
       "Artículo 3. Finalidad de la verificación de la sostenib"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-121",
+      "Artículo 121. Requisitos de las cámaras acorazadas y de"
     ]
   ],
   "vota": [
@@ -18297,6 +18417,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-de-instalacion",
       "Artículo undécimo. Modificación del Reglamento de insta"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-121",
+      "Artículo 121. Requisitos de las cámaras acorazadas y de"
     ]
   ],
   "volverse": [
@@ -18353,6 +18479,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-93",
       "Artículo 93. Cuantía de los cánones ferroviarios."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "volverla": [
@@ -18801,6 +18933,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-4",
       "Artículo 4. Alumno piloto."
+    ]
+  ],
+  "voce": [
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ]
 };

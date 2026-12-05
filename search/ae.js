@@ -2623,6 +2623,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title18",
       "articulo-ciento-cincuenta-y-uno",
       "Artículo ciento cincuenta y uno."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas en el ámbito del transporte aéreo e"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligatoriedad de las directrices operativ"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de los gestores aeroportuario"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de los pasajeros."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-37",
+      "Artículo 37. Otros medios de transporte."
     ]
   ],
   "aeronaves": [
@@ -4217,6 +4247,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligación especial."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de los gestores aeroportuario"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de los pasajeros."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-37",
+      "Artículo 37. Otros medios de transporte."
     ]
   ],
   "aeroportuarios": [
@@ -4495,6 +4555,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title9",
       "articulo-cincuenta-y-tres-bis-vigilancia-y-medidas-de-ejecuc",
       "Artículo cincuenta y tres bis. Vigilancia y medidas de "
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de los gestores aeroportuario"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de los pasajeros."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-85",
+      "Artículo 85. Tasas."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "aeroportuarias": [
@@ -4845,6 +4929,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-32",
       "Artículo 32. Nombramiento y mandato de la persona que o"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas en el ámbito del transporte aéreo e"
     ]
   ],
   "aespj": [
@@ -6117,6 +6207,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title9",
       "articulo-cincuenta-y-dos-servidumbres-aeronauticas-afectacio",
       "Artículo cincuenta y dos. Servidumbres aeronáuticas, af"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de los pasajeros."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas para facilitar la ejecución del Re"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-16",
+      "Artículo 16. Compensación de costes al gestor de los ae"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "aeronave": [
@@ -7489,6 +7603,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-32",
       "Artículo 32. Nombramiento y mandato de la persona que o"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas en el ámbito del transporte aéreo e"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligatoriedad de las directrices operativ"
     ]
   ],
   "aeronautica": [
@@ -8299,6 +8425,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title18",
       "articulo-ciento-cincuenta",
       "Artículo ciento cincuenta."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-29",
+      "Artículo 29. Compatibilidad con otros planes existentes"
     ]
   ],
   "aesa": [
@@ -8313,6 +8445,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica de la Agencia Estatal d"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas en el ámbito del transporte aéreo e"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligatoriedad de las directrices operativ"
     ]
   ],
   "aeronauticas": [
@@ -8783,6 +8927,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica de la Agencia Estatal d"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-70",
+      "Artículo 70. Tasa por la prestación de servicios y real"
     ]
   ],
   "aerobio": [
@@ -9697,6 +9847,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas para facilitar la ejecución del Re"
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 21/2003, de 7 de jul"
     ]
   ],
   "aede": [
@@ -10171,6 +10333,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Distribución del Fondo COVID-19 entre las c"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title3",
+      "art-19",
+      "Artículo 19. Ayudas de Estado complementarias a empresa"
     ]
   ],
   "aeronauticos": [
@@ -10667,6 +10835,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title16",
       "articulo-ciento-treinta-y-nueve",
       "Artículo ciento treinta y nueve."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "aeronavegabilidad": [
@@ -11677,6 +11857,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title14",
       "art-46",
       "Artículo 46. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2023-6083",
+      "title1",
+      "art-4",
+      "Artículo 4. Centro Nacional de Referencia de bienestar "
     ]
   ],
   "aerotermia": [
@@ -11873,6 +12059,22 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-6",
       "Artículo 6. En relación con los riesgos extraordinarios"
+    ]
+  ],
+  "aerotaxi": [
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas en el ámbito del transporte aéreo e"
+    ]
+  ],
+  "aeroportuados": [
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-83",
+      "Artículo 83. Tasas."
     ]
   ]
 };

@@ -1377,6 +1377,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-13",
       "Artículo 13. Exenciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-96",
+      "Artículo 96. Supuestos de existencia obligatoria."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-120",
+      "Artículo 120. Medidas de seguridad concretas."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-36",
+      "Artículo 36. Directores de seguridad."
     ]
   ],
   "guias": [
@@ -4829,6 +4847,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-32",
       "Artículo 32. Tratamiento de datos personales en el Sist"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-105",
+      "Artículo 105. Recaudación en vía de apremio de las deud"
     ]
   ],
   "guardar": [
@@ -6417,6 +6441,54 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación sustancial y carga desproporc"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-19",
+      "Artículo 19. Personal del sector público estatal someti"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal del sector público estatal no som"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-49",
+      "Artículo 49. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos para el acceso al espacio contro"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title5",
+      "art-47",
+      "Artículo 47. Reducción del plazo de demora en el pago p"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-49",
+      "Artículo 49. Informes de investigación."
     ]
   ],
   "gubernativas": [
@@ -6599,6 +6671,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "articulo-noveno",
       "Artículo noveno."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-6",
+      "Artículo 6. Plan MECUIDA."
     ]
   ],
   "guarde": [
@@ -6931,6 +7009,48 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-119",
+      "Artículo 119. Perjuicio patrimonial por el incremento d"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la actualización"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-25",
+      "Artículo 25. Incremento de retribuciones del personal a"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones de los altos cargos."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-49",
+      "Artículo 49. Limitación del importe de la revalorizació"
     ]
   ],
   "guie": [
@@ -7559,6 +7679,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-23",
+      "Artículo 23. Perfil profesional de los inspectores."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-4",
+      "Artículo 4. Participación y colaboración de órganos de "
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-15",
+      "Artículo 15. Servicios de asistencia social, jurídica y"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de los internos."
+    ],
+    [
+      "BOE-A-2024-3797",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Juventud e Infancia"
     ]
   ],
   "guerra": [
@@ -8687,6 +8837,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-67",
       "Artículo 67. Grupo consolidable de entidades asegurador"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-64",
+      "Artículo 64. Límites para la aplicación del régimen sim"
     ]
   ],
   "guarderia": [
@@ -8797,6 +8953,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-120",
       "Artículo 120."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-93",
+      "Artículo 93. Arma reglamentaria."
     ]
   ],
   "gubernamental": [
@@ -9291,6 +9453,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de los miembros de la Junta de G"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title5",
+      "art-141",
+      "Artículo 141. Memoria anual de los detectives privados."
     ]
   ],
   "guardias": [
@@ -10043,6 +10211,156 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "articulo-veinticinco-retribuciones-del-personal-del-cuerpo-d",
       "Artículo veinticinco. Retribuciones del personal del Cu"
+    ],
+    [
+      "BOE-A-2005-3241",
+      "title2",
+      "art-6",
+      "Artículo 6. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title2",
+      "art-2",
+      "Artículo 2. Titularidad."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title2",
+      "art-6",
+      "Artículo 6. Libertad de desplazamiento y circulación."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title2",
+      "art-7",
+      "Artículo 7. Libertad de expresión y de información."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho de reunión y manifestación."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho de asociación."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de sufragio."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho de sindicación."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de huelga."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de petición."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso al Defensor del Pueblo."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title3",
+      "art-18",
+      "Artículo 18. Neutralidad e imparcialidad."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title3",
+      "art-20",
+      "Artículo 20. Deber de cooperación en caso de catástrofe"
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title3",
+      "art-22",
+      "Artículo 22. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title3",
+      "art-23",
+      "Artículo 23. Reconocimientos psicofísicos."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title4",
+      "art-24",
+      "Artículo 24. Defensa de España."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title5",
+      "art-27",
+      "Artículo 27. Carrera profesional."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title5",
+      "art-28",
+      "Artículo 28. Régimen de horario de servicio."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title5",
+      "art-30",
+      "Artículo 30. Defensa y seguro de responsabilidad civil."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title5",
+      "art-34",
+      "Artículo 34. Derecho a ser informado de sus funciones, "
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title6",
+      "art-36",
+      "Artículo 36. Ámbito, duración y finalidad de la asociac"
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title6",
+      "art-38",
+      "Artículo 38. Derechos de las asociaciones."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title6",
+      "art-39",
+      "Artículo 39. Composición."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title6",
+      "art-42",
+      "Artículo 42. Representantes de la asociación."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title6",
+      "art-47",
+      "Artículo 47. Otros derechos."
     ]
   ],
   "guardaran": [
@@ -10569,6 +10887,174 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title18",
       "art-283",
       "Artículo 283."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-26",
+      "Artículo 26. Armas reglamentarias."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-52",
+      "Artículo 52. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-54",
+      "Artículo 54. Requisitos específicos."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-56",
+      "Artículo 56. Formación previa."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-60",
+      "Artículo 60. Organo competente."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-61",
+      "Artículo 61. Licencias de armas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-65",
+      "Artículo 65. Devolución de la tarjeta de identidad."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-92",
+      "Artículo 92. Funciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-93",
+      "Artículo 93. Arma reglamentaria."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-94",
+      "Artículo 94. Régimen general."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-96",
+      "Artículo 96. Supuestos de existencia obligatoria."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-98",
+      "Artículo 98. Subsanación de deficiencias o anomalías."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-116",
+      "Artículo 116. Cometidos del departamento de seguridad."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-118",
+      "Artículo 118. Dispensa del servicio de vigilantes de se"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title5",
+      "art-137",
+      "Artículo 137. Competencias y funciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-157",
+      "Artículo 157. Iniciación."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias de la Administración General "
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-26",
+      "Artículo 26. Profesiones de seguridad privada."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-27",
+      "Artículo 27. Habilitación profesional."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-29",
+      "Artículo 29. Formación."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-34",
+      "Artículo 34. Guardas rurales y sus especialidades."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-38",
+      "Artículo 38. Prestación de los servicios de seguridad p"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-39",
+      "Artículo 39. Forma de prestación."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-41",
+      "Artículo 41. Servicios de vigilancia y protección."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicios de videovigilancia."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-47",
+      "Artículo 47. Servicios de gestión de alarmas."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title6",
+      "art-54",
+      "Artículo 54. Actuaciones de inspección."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-66",
+      "Artículo 66. Competencia sancionadora."
     ]
   ],
   "guinovart": [
@@ -11851,6 +12337,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title4",
+      "art-52",
+      "Artículo 52. Modificaciones del Texto Refundido de Clas"
     ]
   ],
   "guardase": [
@@ -12557,6 +13055,56 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-11",
       "Artículo 11. Derivados cárnicos curado-madurados."
+    ]
+  ],
+  "guarismo": [
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ]
+  ],
+  "guardapescas": [
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-52",
+      "Artículo 52. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-26",
+      "Artículo 26. Profesiones de seguridad privada."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-29",
+      "Artículo 29. Formación."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-34",
+      "Artículo 34. Guardas rurales y sus especialidades."
+    ]
+  ],
+  "guardapesca": [
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-26",
+      "Artículo 26. Profesiones de seguridad privada."
+    ]
+  ],
+  "guarderio": [
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-29",
+      "Artículo 29. Formación."
     ]
   ]
 };

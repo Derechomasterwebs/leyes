@@ -9627,6 +9627,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Ordenación Pesquera y"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-12",
+      "Artículo 12. Unidad de Apoyo."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-17",
+      "Artículo 17. Departamento de Tecnologías de la Informac"
     ]
   ],
   "planeamiento": [
@@ -13923,6 +13935,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-62",
       "Artículo 62. Convenio de asociación."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title7",
+      "articulo-veintiseis-ordenacion-de-la-adscripcion-y-funciones",
+      "Artículo veintiséis. Ordenación de la adscripción y fun"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-13",
+      "Artículo 13. Concesión de la moratoria."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-17",
+      "Artículo 17. Prestación extraordinaria por cese de acti"
     ]
   ],
   "plenamente": [
@@ -16409,6 +16439,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-2005-3241",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento para el establecimiento de m"
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title7",
+      "art-54",
+      "Artículo 54. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "plurianuales": [
@@ -17107,6 +17155,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title5",
+      "art-34",
+      "Artículo 34. Operador del sistema."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title6",
+      "art-35",
+      "Artículo 35. La red de transporte de energía eléctrica."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title7",
+      "art-41",
+      "Artículo 41. Obligaciones y derechos de las empresas di"
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-10",
+      "Artículo 10. El Consejo Rector."
     ]
   ],
   "plantillas": [
@@ -17535,6 +17607,48 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Del Consejo General."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title4",
+      "articulo-catorce-dotaciones-presupuestarias-de-personal",
+      "Artículo catorce. Dotaciones presupuestarias de persona"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title7",
+      "articulo-veintiocho-racionalizacion-de-las-plantillas-de-per",
+      "Artículo veintiocho. Racionalización de las plantillas "
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de un suplemento de crédito en el"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público, contratos y nomb"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title3",
+      "art-17",
+      "Artículo 17. Desarrollo de actividades."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-29",
+      "Artículo 29. Formación."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-38",
+      "Artículo 38. Prestación de los servicios de seguridad p"
     ]
   ],
   "plantee": [
@@ -17947,6 +18061,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-16",
+      "Artículo 16. Discrepancias."
     ]
   ],
   "planteados": [
@@ -18129,6 +18249,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "plantearse": [
@@ -18871,6 +18997,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-20",
+      "Artículo 20. Reparos y observaciones complementarias en"
     ]
   ],
   "planteada": [
@@ -19173,6 +19305,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-16",
+      "Artículo 16. Discrepancias."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title4",
+      "art-9",
+      "Artículo 9. Modificación del texto refundido de la Ley "
     ]
   ],
   "pluralidad": [
@@ -19919,6 +20063,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-134",
       "Artículo 134."
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title3",
+      "art-18",
+      "Artículo 18. Responsables."
     ]
   ],
   "plantear": [
@@ -21019,6 +21175,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-treinta-permisos",
+      "Artículo treinta. Permisos."
     ]
   ],
   "plenaria": [
@@ -21441,6 +21603,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-20",
       "Artículo 20. Aplicación del artículo 3 del Real Decreto"
+    ],
+    [
+      "BOE-A-2025-26699",
+      "title1",
+      "art-5",
+      "Artículo 5. Convocatoria y desarrollo de las sesiones."
     ]
   ],
   "plenas": [
@@ -21647,6 +21815,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-9",
       "Artículo 9. Comité Consultivo y Comisiones Asesoras."
+    ],
+    [
+      "BOE-A-2020-14205",
+      "title4",
+      "art-22",
+      "Artículo 22. Colaboración entre autoridades y ejercicio"
     ]
   ],
   "pluralismo": [
@@ -24329,6 +24503,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title3",
+      "art-26",
+      "Artículo 26. Funciones de la Dirección General de los R"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-60",
+      "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title1",
+      "art-5",
+      "Artículo 5. Mesa de coordinación."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de ejercicio."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-2",
+      "Artículo 2. Autorización y control judicial."
     ]
   ],
   "plurales": [
@@ -24657,6 +24861,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-67",
       "Artículo 67. Comisión Coordinadora."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-22",
+      "Artículo 22. Procedimiento de reclamación de los perjud"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title4",
+      "art-27",
+      "Artículo 27. Reclamaciones ante Ofesauto en su condició"
     ]
   ],
   "planos": [
@@ -25529,6 +25745,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-26",
+      "Artículo 26. Incentivos fiscales a las actividades de i"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-45",
+      "Artículo 45. Manuales del sistema."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-123",
+      "Artículo 123. Planos de planta."
     ]
   ],
   "plata": [
@@ -25665,6 +25899,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-101",
+      "Artículo 101. Tipos impositivos en el Impuesto sobre el"
     ]
   ],
   "plomo": [
@@ -25841,6 +26081,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-82",
+      "Artículo 82. Impuesto sobre Hidrocarburos."
     ]
   ],
   "plasticos": [
@@ -25981,6 +26227,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1179-2018-de-",
       "Artículo segundo. Modificación del Real Decreto 1179/20"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "plasma": [
@@ -26503,6 +26755,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-76",
       "Artículo 76. Tasas de la Jefatura Central de Tráfico."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-68",
+      "Artículo 68. Identificación."
     ]
   ],
   "plastico": [
@@ -26859,6 +27123,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-65",
       "Artículo 65. Ajustes por impuestos indirectos."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "plaguicidas": [
@@ -27059,6 +27335,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General de Alimentación."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "plantacion": [
@@ -27511,6 +27793,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "articulo-cincuenta-y-cuatro-bis-control-de-actuaciones-en-zo",
       "Artículo cincuenta y cuatro bis. Control de actuaciones"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "plantaciones": [
@@ -28143,6 +28431,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "articulo-cincuenta-y-dos-ter-regimen-especifico-aplicable-a-",
       "Artículo cincuenta y dos ter. Régimen específico aplica"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "plantas": [
@@ -29245,6 +29539,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-63",
       "Artículo 63. Fondo de garantía."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-87",
+      "Artículo 87. Tipos de gravamen en el Impuesto sobre Soc"
     ]
   ],
   "planchas": [
@@ -29967,6 +30273,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-74",
+      "Artículo 74. Traslados intraempresariales de grupos de "
     ]
   ],
   "pluripatologias": [
@@ -30387,6 +30699,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-20",
       "Artículo 20. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-2",
+      "Artículo 2. De la obligación de asegurarse."
     ]
   ],
   "pleito": [
@@ -30905,6 +31223,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-111",
       "Artículo 111."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "plano": [
@@ -31677,6 +32001,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2005-3241",
+      "title2",
+      "art-4",
+      "Artículo 4. Integración de la prevención de riesgos lab"
     ]
   ],
   "plenario": [
@@ -32615,6 +32945,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-27-bis",
       "Artículo 27 bis. Impuesto Complementario."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-51",
+      "Artículo 51. El Plan Estratégico de Internacionalizació"
     ]
   ],
   "planificadas": [
@@ -32731,6 +33067,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "articulo-cincuenta-y-dos-servidumbres-aeronauticas-afectacio",
       "Artículo cincuenta y dos. Servidumbres aeronáuticas, af"
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-30",
+      "Artículo 30. Finalidad, elaboración y contenido."
     ]
   ],
   "pluviales": [
@@ -33135,6 +33477,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-66",
       "Artículo 66. Actualización del tope máximo y mínimo de "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "platano": [
@@ -33281,6 +33629,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-60",
       "Artículo 60. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-79",
+      "Artículo 79. Impuesto sobre la Cerveza."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre la cerveza."
     ]
   ],
   "plancha": [
@@ -33371,6 +33731,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-49",
       "Artículo 49. Actualización de las aportaciones."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "playa": [
@@ -33511,6 +33877,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-7",
       "Artículo 7. Gestión de restos de Posidonia oceanica y C"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "plastica": [
@@ -33573,6 +33945,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-101",
+      "Artículo 101. Perjuicio estético de las secuelas."
     ]
   ],
   "plantar": [
@@ -33699,6 +34077,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-62",
       "Artículo 62. Formación básica en Arquitectura."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-30",
+      "Artículo 30. Finalidad, elaboración y contenido."
     ]
   ],
   "ploidia": [
@@ -33917,6 +34301,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-54",
+      "Artículo 54. Actividades específicas de desarrollo pers"
     ]
   ],
   "plc": [
@@ -34163,6 +34553,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-18",
       "Artículo 18. Controles."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación de títulos multiviaje y bonificaci"
     ]
   ],
   "platanos": [
@@ -35245,6 +35641,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-29",
       "Artículo 29. Tasa por inspecciones y controles veterina"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
     ]
   ],
   "planear": [
@@ -35265,6 +35667,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-12",
       "Artículo 12. Del Director General de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2011-7630",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones a cargo del Ministerio de Defen"
     ]
   ],
   "plasmacion": [
@@ -35471,6 +35885,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-12",
       "Artículo 12. Funciones de las organizaciones."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-14-bis",
+      "Artículo 14 bis. Inspección de buques de pasaje de tran"
     ]
   ],
   "plaguicida": [
@@ -35789,6 +36209,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title22",
       "art-25-3",
       "Artículo 25. Vertidos procedentes de zonas urbanas."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-93",
+      "Artículo 93. Subvenciones a las Entidades Locales por s"
     ]
   ],
   "plasticidad": [
@@ -36247,6 +36673,44 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ]
+  ],
+  "plantares": [
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-46",
+      "Artículo 46. Comunicación del nacimiento por los centro"
+    ]
+  ],
+  "pluses": [
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-63",
+      "Artículo 63. Rendimientos del trabajo."
+    ]
+  ],
+  "platerias": [
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-81",
+      "Artículo 81. Prestación de servicios con armas."
+    ]
+  ],
+  "plateria": [
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-127",
+      "Artículo 127. Medidas de seguridad aplicables."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-128",
+      "Artículo 128. Exhibiciones o subastas ocasionales."
     ]
   ]
 };

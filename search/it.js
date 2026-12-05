@@ -2305,6 +2305,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-6",
       "Artículo 6. Resultado de las actuaciones de control."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantía de suministro de agua y energía a "
     ]
   ],
   "italianos": [
@@ -2441,6 +2447,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-11",
       "Artículo 11. Servicios de transporte."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-29",
+      "Artículo 29. Plan de choque de ahorro y gestión energét"
     ]
   ],
   "itinerante": [
@@ -2663,6 +2675,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title7",
       "art-90",
       "Artículo 90. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-100",
+      "Artículo 100. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de las Comunidades Autónomas"
     ]
   ],
   "itineracion": [
@@ -2699,6 +2723,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title6",
       "art-62",
       "Artículo 62. Participación de las Comunidades Autónomas"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-113",
+      "Artículo 113. Participación de las Comunidades Autónoma"
     ]
   ],
   "itcs": [
@@ -2733,6 +2763,22 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-8",
       "Artículo 8. Tramitación, resolución, pago y control de "
+    ]
+  ],
+  "itp": [
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-14",
+      "Artículo 14. Departamento de Patentes, Diseños e Inform"
+    ]
+  ],
+  "itae1995": [
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-100",
+      "Artículo 100. Participación de las Comunidades Autónoma"
     ]
   ]
 };

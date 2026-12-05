@@ -409,6 +409,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-7",
       "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-10",
+      "Artículo 10. Facultad de repetición."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title7",
+      "art-56",
+      "Artículo 56. Objetos prohibidos y no autorizados."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-78",
+      "Artículo 78. Represión del tráfico de estupefacientes."
     ]
   ],
   "psicologicos": [
@@ -543,6 +561,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-11",
       "Artículo 11. Requisitos del sistema de gestión de la in"
+    ],
+    [
+      "BOE-A-2005-3241",
+      "title2",
+      "art-6",
+      "Artículo 6. Vigilancia de la salud."
     ]
   ],
   "psicologica": [
@@ -863,6 +887,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-27",
       "Artículo 27. Informe del equipo técnico."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title4",
+      "art-28",
+      "Artículo 28. Requisitos generales."
     ]
   ],
   "psiquiatricos": [
@@ -1287,6 +1323,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-7",
       "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-7",
+      "Artículo 7. Instalaciones y medios básicos."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-69",
+      "Artículo 69. Base Liquidable."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-62",
+      "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-93",
+      "Artículo 93. Base liquidable."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-53",
+      "Artículo 53. Requisitos generales."
     ]
   ],
   "psicologos": [
@@ -1543,6 +1609,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-26-quinquies",
       "Artículo 26 quinquies. Resolución."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-36",
+      "Artículo 36. Sujetos perjudicados."
     ]
   ],
   "psiquico": [
@@ -1695,6 +1767,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title4",
+      "art-30",
+      "Artículo 30. Reconocimiento médico y entrevista con el "
     ]
   ],
   "psiquicamente": [
@@ -1959,6 +2037,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-7",
       "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-36",
+      "Artículo 36. Sujetos perjudicados."
     ]
   ],
   "psiquicos": [
@@ -2141,6 +2225,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-4",
       "Artículo 4. Supuestos en los que procede el reconocimie"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-62",
+      "Artículo 62. Deducciones."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-62",
+      "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducciones."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
     ]
   ],
   "psicotecnicas": [
@@ -2167,6 +2275,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-11",
       "Artículo 11. Sistema selectivo."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-85",
+      "Artículo 85. Pruebas psicotécnicas periódicas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-91",
+      "Artículo 91. Régimen general."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-94",
+      "Artículo 94. Régimen general."
     ]
   ],
   "ps40": [
@@ -2515,6 +2641,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-16",
       "Artículo 16. Expedición del parte de alta médica para e"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-103",
+      "Artículo 103. Reglas de aplicación del perjuicio estéti"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen de valoración económica de las se"
     ]
   ],
   "psicofisicas": [
@@ -3197,6 +3335,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "articulo-ochenta-y-nueve-participacion-de-las-provincias-com",
       "Artículo ochenta y nueve. Participación de las Provinci"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-91",
+      "Artículo 91. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-90",
+      "Artículo 90. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-91",
+      "Artículo 91. Participación de las Provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-85",
+      "Artículo 85. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-109",
+      "Artículo 109. Participación de las provincias, Comunida"
     ]
   ],
   "psicosocial": [
@@ -3303,6 +3471,60 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "art-74",
       "Artículo 74. Principios básicos de conducta."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-96",
+      "Artículo 96. El baremo médico."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-97",
+      "Artículo 97. Reglas de aplicación del perjuicio psicofí"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-98",
+      "Artículo 98. Secuelas concurrentes."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-101",
+      "Artículo 101. Perjuicio estético de las secuelas."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-103",
+      "Artículo 103. Reglas de aplicación del perjuicio estéti"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen de valoración económica de las se"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-105",
+      "Artículo 105. Daños morales complementarios por perjuic"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-121",
+      "Artículo 121. Necesidad de ayuda de tercera persona."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-138",
+      "Artículo 138. Grados del perjuicio personal por pérdida"
     ]
   ],
   "psicoactivas": [
@@ -3745,6 +3967,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-8",
       "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
     ]
   ],
   "psiquiatrica": [
@@ -4031,6 +4259,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "art-103",
       "Artículo 103. Sanidad de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title3",
+      "art-23",
+      "Artículo 23. Reconocimientos psicofísicos."
     ]
   ],
   "psicologo": [

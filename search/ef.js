@@ -5393,6 +5393,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "eficiente": [
@@ -11979,6 +11985,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-103",
+      "Artículo 103. Transferencias a Comunidades Autónomas co"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-98",
+      "Artículo 98. Transferencias a Comunidades Autónomas cor"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title7",
+      "art-114",
+      "Artículo 114. Transferencias a Comunidades Autónomas co"
     ]
   ],
   "efectuara": [
@@ -18597,6 +18621,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title8",
+      "art-106",
+      "Artículo 106. Bases y tipos de cotización a la Segurida"
     ]
   ],
   "efectuadas": [
@@ -22321,6 +22351,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-37",
       "Art. 37."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-84",
+      "Artículo 84. Ejercicios de tiro."
     ]
   ],
   "efectuarla": [
@@ -22635,6 +22671,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-10",
       "Artículo 10. Solicitud de ejercicio del derecho de esta"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title7",
+      "art-84",
+      "Artículo 84. Acceso a los asientos que contengan datos "
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-25",
+      "Artículo 25. Incentivos fiscales por inversión de benef"
     ]
   ],
   "eficazmente": [
@@ -22907,6 +22955,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-18",
       "Artículo 18. Colaboración con otras instituciones en el"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-41",
+      "Artículo 41. Indemnización mediante renta vitalicia."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-155",
+      "Artículo 155. Infracciones."
     ]
   ],
   "eficientes": [
@@ -23341,6 +23407,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-27",
       "Artículo 27. Actividades susceptibles de subvención."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title5",
+      "art-30",
+      "Artículo 30. Actuaciones por parte de las administracio"
     ]
   ],
   "efectuando": [
@@ -23589,6 +23661,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-91",
       "Artículo 91. Intervención en la liquidación."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title3",
+      "art-12",
+      "Artículo 12. El Grupo de Trabajo Interdepartamental par"
     ]
   ],
   "efectuarlas": [
@@ -23731,6 +23809,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-75",
+      "Artículo 75. Impuesto sobre el Valor Añadido."
     ]
   ],
   "efectuo": [
@@ -23943,6 +24027,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-81",
       "Artículo 81. Actos de determinación inicial del subsidi"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-101",
+      "Artículo 101. Retenciones a practicar a las Entidades l"
     ]
   ],
   "efluente": [
@@ -24211,6 +24301,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title5",
+      "art-34",
+      "Artículo 34. Operador del sistema."
     ]
   ],
   "efe": [
@@ -24315,6 +24411,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-67",
       "Artículo 67. Comisión Coordinadora."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title4",
+      "art-25",
+      "Artículo 25. Abono de la cuantía complementaria a las p"
     ]
   ],
   "efimero": [
@@ -24445,6 +24547,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title7",
+      "art-83",
+      "Artículo 83. Participación de los municipios en los tri"
     ]
   ],
   "efp": [
@@ -24473,6 +24581,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-40",
       "Artículo 40. Comisión Nacional de Coordinación del Plan"
+    ],
+    [
+      "BOE-A-2023-6083",
+      "title1",
+      "art-4",
+      "Artículo 4. Centro Nacional de Referencia de bienestar "
+    ],
+    [
+      "BOE-A-2026-2727",
+      "title1",
+      "art-6",
+      "Artículo 6. Punto de coordinación con los centros de re"
     ]
   ],
   "eficiencias": [

@@ -960,5 +960,13 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
     ]
+  ],
+  "welfare": [
+    [
+      "BOE-A-2023-6083",
+      "title1",
+      "art-4",
+      "Artículo 4. Centro Nacional de Referencia de bienestar "
+    ]
   ]
 };

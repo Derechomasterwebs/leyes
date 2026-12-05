@@ -319,6 +319,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "fcas": [
@@ -357,6 +363,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title5",
       "art-58",
       "Artículo 58. Fondo de Cooperación para Agua y Saneamien"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Cooperación para Agua y Saneamien"
     ]
   ],
   "fcv": [

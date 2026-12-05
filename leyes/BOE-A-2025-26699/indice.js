@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2025-26699 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2025-26699"] = {
+  "idBoe": "BOE-A-2025-26699",
+  "titulo": "Real Decreto 1187/2025, de 26 de diciembre, por el que se establece la composición, funcionamiento y competencias del Consejo Superior de la Guardia Civil.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20251226",
+  "fechaPublicacion": "20251227",
+  "fechaVigencia": "20260116",
+  "fechaActualizacionBoe": "20260202T094308Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2025/12/26/1187",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Consejo Superior de la Guardia Civil.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-26699/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Régimen jurídico.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-26699/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Composición.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-26699/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Funcionamiento.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-26699/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Convocatoria y desarrollo de las sesiones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-26699/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Competencias.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2025-26699/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

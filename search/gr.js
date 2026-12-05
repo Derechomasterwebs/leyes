@@ -1761,6 +1761,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-3",
       "Artículo 3. Competencias exclusivas del Estado."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title8",
+      "art-124",
+      "Artículo 124. Red Técnica Española de Televisión (RETEV"
     ]
   ],
   "grave": [
@@ -5695,6 +5701,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-24",
       "Artículo 24. Intercambio de información."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicios de videovigilancia."
     ]
   ],
   "gravemente": [
@@ -7319,6 +7331,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-36",
       "Artículo 36. Reintegro."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-69",
+      "Artículo 69. Graduación."
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title3",
+      "art-28",
+      "Artículo 28. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-64",
+      "Artículo 64. Graduación de las sanciones."
     ]
   ],
   "gratuito": [
@@ -8553,6 +8583,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas de gestión de créditos de gastos de"
     ]
   ],
   "gratuita": [
@@ -10023,6 +10059,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Formalización en escritura pública de la ex"
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-23",
+      "Artículo 23. Aprobación, registro y clasificación."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-26",
+      "Artículo 26. Aprobación, registro y clasificación."
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-30",
+      "Artículo 30. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "grafica": [
@@ -10601,6 +10661,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-107",
       "Artículo 107. Resolución."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-53",
+      "Artículo 53. Cambio de apellidos mediante declaración d"
     ]
   ],
   "grosor": [
@@ -10737,6 +10803,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-10",
       "Artículo 10. Deber de información sobre contratación en"
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicios de videovigilancia."
     ]
   ],
   "grabacion": [
@@ -11315,6 +11387,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-8",
       "Artículo 8. Equipo investigador."
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-10",
+      "Artículo 10. Actas."
+    ],
+    [
+      "BOE-A-1989-23009",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-120",
+      "Artículo 120. Medidas de seguridad concretas."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-42",
+      "Artículo 42. Servicios de videovigilancia."
     ]
   ],
   "graduado": [
@@ -12205,6 +12307,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title7",
+      "articulo-veinticinco-grupos-de-clasificacion",
+      "Artículo veinticinco. Grupos de clasificación."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-14",
+      "Artículo 14. Servicio de asistencia sanitaria."
     ]
   ],
   "graduada": [
@@ -12363,6 +12477,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-3",
+      "Artículo 3. Incumplimiento de la obligación de asegurar"
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-16",
+      "Artículo 16. Finalidad, elaboración y contenido."
     ]
   ],
   "grados": [
@@ -13345,6 +13471,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title3",
+      "art-57",
+      "Artículo 57. Contrato de subasta."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "gratificaciones": [
@@ -13791,6 +13929,96 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "articulo-veinticuatro-retribuciones-del-personal-de-las-fuer",
       "Artículo veinticuatro. Retribuciones del personal de la"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title6",
+      "articulo-veintitres-conceptos-retributivos",
+      "Artículo veintitrés. Conceptos retributivos."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas en materia de contratación pública"
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title4",
+      "art-36",
+      "Artículo 36. Medidas laborales excepcionales en el ámbi"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-23",
+      "Artículo 23. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal del Cuerpo de l"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-22",
+      "Artículo 22. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title3",
+      "art-23",
+      "Artículo 23. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-63",
+      "Artículo 63. Rendimientos del trabajo."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "gran": [
@@ -14917,6 +15145,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "articulo-dieciocho",
       "Artículo dieciocho."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-101",
+      "Artículo 101. Tipos impositivos en el Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-74-bis",
+      "Artículo 74 bis. Definición."
     ]
   ],
   "grabarse": [
@@ -14937,6 +15177,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-20",
       "Artículo 20. Funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-10",
+      "Artículo 10. Actas."
     ]
   ],
   "graduaciones": [
@@ -14969,6 +15215,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-48",
       "Artículo 48. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title7",
+      "art-60",
+      "Artículo 60. Colaboración reglamentaria."
     ]
   ],
   "gravedad": [
@@ -16085,6 +16337,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-66",
       "Artículo 66. Graduación."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title4",
+      "art-69",
+      "Artículo 69. Graduación."
     ]
   ],
   "grandes": [
@@ -18001,6 +18259,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title32",
       "art-682",
       "Artículo 682."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-42",
+      "Artículo 42. Visitas de familiares y otras personas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-120",
+      "Artículo 120. Medidas de seguridad concretas."
     ]
   ],
   "gracias": [
@@ -19029,6 +19299,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-23",
       "Artículo 23. Recursos económicos."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "gratuitas": [
@@ -19367,6 +19643,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2020-15876",
+      "title3",
+      "art-11",
+      "Artículo 11. Ajustes en las asignaciones gratuitas de d"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos de los internos."
     ]
   ],
   "graficos": [
@@ -19839,6 +20127,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-37",
       "Artículo 37. Medidas de apoyo."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-45",
+      "Artículo 45. Obligaciones y derechos de las empresas co"
+    ],
+    [
+      "BOE-A-2020-15876",
+      "title3",
+      "art-14",
+      "Artículo 14. Devolución de derechos de emisión."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
     ]
   ],
   "gramos": [
@@ -20917,6 +21223,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-87",
       "Artículo 87. Documentación a remitir a la Dirección Gen"
+    ],
+    [
+      "BOE-A-2020-15876",
+      "title2",
+      "art-4",
+      "Artículo 4. Cumplimiento de los requisitos relativos a "
     ]
   ],
   "grabados": [
@@ -21003,6 +21315,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-19",
       "Artículo 19. Objetos de arte y antigüedades."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-49",
+      "Artículo 49. Informes de investigación."
     ]
   ],
   "gravados": [
@@ -21437,6 +21755,54 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "articulo-ochenta-y-dos-tipos-impositivos-de-los-impuestos-es",
       "Artículo ochenta y dos. Tipos impositivos de los Impues"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-58",
+      "Artículo 58. Deuda tributaria en obligación real de con"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-83",
+      "Artículo 83. Impuesto sobre las Labores del Tabaco."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-80",
+      "Artículo 80. Impuesto sobre las labores del tabaco."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title2",
+      "art-15",
+      "Artículo 15. Normas de gestión de créditos de gastos de"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-79",
+      "Artículo 79. Tipos de gravamen para personas físicas no"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-85",
+      "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-103",
+      "Artículo 103. Tipos impositivos de los Impuestos Especi"
     ]
   ],
   "grasas": [
@@ -21829,6 +22195,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-10",
       "Art. 10. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-71",
+      "Artículo 71. Cánones ferroviarios."
     ]
   ],
   "grano": [
@@ -22325,6 +22697,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-17",
+      "Artículo 17. Peajes de acceso a las redes."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de último recurso."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-72",
+      "Artículo 72. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-68",
+      "Artículo 68. Tipos de gravamen en el Impuesto sobre Soc"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-79",
+      "Artículo 79. Tipos de gravamen para personas físicas no"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-87",
+      "Artículo 87. Tipos de gravamen en el Impuesto sobre Soc"
     ]
   ],
   "gravado": [
@@ -22821,6 +23235,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas de último recurso."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title7",
+      "art-41",
+      "Artículo 41. Obligaciones y derechos de las empresas di"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-45",
+      "Artículo 45. Obligaciones y derechos de las empresas co"
+    ],
+    [
+      "BOE-A-2001-20850",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones generales de aplicación de las "
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title1",
+      "art-14",
+      "Artículo 14. Venta con pérdida."
     ]
   ],
   "granalla": [
@@ -23149,6 +23593,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-40",
       "Artículo 40. Exacción de los tributos y normativa aplic"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-59",
+      "Artículo 59. Escala individual."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-67",
+      "Artículo 67. Cuota íntegra."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-64",
+      "Artículo 64. Escala individual."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-82",
+      "Artículo 82. Tarifa del Impuesto sobre la Renta de las "
     ]
   ],
   "grandeza": [
@@ -23229,6 +23697,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "articulo-ochenta-transmisiones-y-rehabilitaciones-de-titulos",
       "Artículo ochenta. Transmisiones y rehabilitaciones de t"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-65",
+      "Artículo 65. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-77",
+      "Artículo 77. Transmisiones y rehabilitaciones de título"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-74",
+      "Artículo 74. Transmisiones y rehabilitaciones de título"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-100",
+      "Artículo 100. Transmisiones y rehabilitaciones de grand"
     ]
   ],
   "gravoso": [
@@ -23603,6 +24095,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-160",
       "Artículo 160. Sanciones a los mutualistas y beneficiari"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title10",
+      "art-64",
+      "Artículo 64. Sanciones."
     ]
   ],
   "grabado": [
@@ -24005,6 +24503,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-93",
       "Artículo 93. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title8",
+      "art-101",
+      "Artículo 101. Instituto para la Vivienda de las Fuerzas"
     ]
   ],
   "gravimetrica": [
@@ -24087,6 +24591,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-40",
       "Artículo 40. Beneficios fiscales reconocidos."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title9",
+      "art-56",
+      "Artículo 56. Servidumbre de paso."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-84",
+      "Artículo 84. Gravamen de rentas irregulares."
     ]
   ],
   "grandezas": [
@@ -24179,6 +24695,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "articulo-ochenta-transmisiones-y-rehabilitaciones-de-titulos",
       "Artículo ochenta. Transmisiones y rehabilitaciones de t"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-65",
+      "Artículo 65. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-77",
+      "Artículo 77. Transmisiones y rehabilitaciones de título"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-74",
+      "Artículo 74. Transmisiones y rehabilitaciones de título"
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-100",
+      "Artículo 100. Transmisiones y rehabilitaciones de grand"
     ]
   ],
   "gravaran": [
@@ -24661,6 +25201,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title7",
+      "art-57",
+      "Artículo 57. Contención o separación preventiva de inte"
     ]
   ],
   "gravosas": [
@@ -24911,6 +25457,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-23",
       "Artículo 23. Otros elementos del etiquetado."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title4",
+      "articulo-quince-relaciones-de-puestos-de-trabajo-de-la-admin",
+      "Artículo quince. Relaciones de puestos de trabajo de la"
     ]
   ],
   "grande": [
@@ -25187,6 +25739,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-10",
       "Artículo 10. Verificación y justificación de las condic"
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones del CAPECC."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Actividades Económicas."
     ]
   ],
   "granada": [
@@ -26393,6 +26957,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "gradualidad": [
@@ -26777,6 +27347,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-34",
       "Art. 34."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "gregario": [
@@ -26917,6 +27493,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-30",
       "Artículo 30. Estancias formativas en centros y unidades"
+    ],
+    [
+      "BOE-A-2011-8849",
+      "title4",
+      "art-25",
+      "Artículo 25. Finalidad, elaboración y contenido."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "gravasen": [
@@ -27163,6 +27751,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-9",
       "Artículo 9. Transporte del cemento."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-16",
+      "Artículo 16. Medidas de denegación de acceso a determin"
     ]
   ],
   "grises": [
@@ -27203,6 +27797,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-66",
       "Artículo 66. Circuito cerrado de televisión."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "grosera": [
@@ -27323,6 +27923,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-13",
       "Artículo 13. Puntos de entrada nacionales."
+    ],
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-14",
+      "Artículo 14. Inspecciones ampliadas."
     ]
   ],
   "granones": [
@@ -27351,6 +27957,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ]
+  ],
+  "griferia": [
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
+    ]
+  ],
+  "grafologos": [
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
+    ]
+  ],
+  "grilletes": [
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-86",
+      "Artículo 86. Arma de fuego y medios de defensa."
     ]
   ]
 };

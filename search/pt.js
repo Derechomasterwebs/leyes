@@ -44,5 +44,13 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "art-6",
       "Artículo 6. Condiciones generales."
     ]
+  ],
+  "pts": [
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
+    ]
   ]
 };

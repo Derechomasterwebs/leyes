@@ -4541,6 +4541,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-4",
       "Artículo 4. Operación de ultraligeros."
+    ],
+    [
+      "BOE-A-2005-3241",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones del personal."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-1",
+      "Artículo 1. Servicios y actividades de seguridad privad"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-86",
+      "Artículo 86. Arma de fuego y medios de defensa."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividades compatibles."
     ]
   ],
   "usadas": [
@@ -4699,6 +4723,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-54-1997-de-27-de-nov",
       "Artículo único. Modificaciones de la Ley 54/1997, de 27"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title6",
+      "art-37",
+      "Artículo 37. Contenido de las autorizaciones de instala"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "usados": [
@@ -5301,6 +5337,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-37",
       "Artículo 37. Inversiones excluidas."
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title5",
+      "art-43",
+      "Artículo 43. Comunicaciones telefónicas."
+    ],
+    [
+      "BOE-A-2005-3241",
+      "title2",
+      "art-6",
+      "Artículo 6. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-76",
+      "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title3",
+      "art-23",
+      "Artículo 23. Régimen especial del criterio de caja."
     ]
   ],
   "usuario": [
@@ -6477,6 +6537,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades de las medidas de coordinación "
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-53",
+      "Artículo 53. Cambio de apellidos mediante declaración d"
     ]
   ],
   "usufructo": [
@@ -7151,6 +7217,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-103",
       "Artículo 103. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-1989-17832",
+      "title1",
+      "articulo-undecimo",
+      "Artículo undécimo."
     ]
   ],
   "usualmente": [
@@ -7171,6 +7243,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title23",
       "art-579",
       "Artículo 579. De la correspondencia escrita o telegráfi"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-53",
+      "Artículo 53. Cambio de apellidos mediante declaración d"
     ]
   ],
   "usarlos": [
@@ -7191,6 +7269,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-25",
       "Artículo 25. Salud."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-45",
+      "Artículo 45. Manuales del sistema."
     ]
   ],
   "usaran": [
@@ -7543,6 +7627,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-9",
       "Artículo 9. Aportación de las personas usuarias."
+    ],
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de un suplemento de crédito en el"
     ]
   ],
   "usen": [
@@ -7689,6 +7779,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-20",
       "Artículo 20. Conservación y disposición."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title2",
+      "art-2",
+      "Artículo 2. De la obligación de asegurarse."
     ]
   ],
   "usufructuario": [
@@ -8159,6 +8255,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-103",
       "Artículo 103. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title3",
+      "art-15",
+      "Artículo 15. Daños en viviendas y enseres."
     ]
   ],
   "usufructos": [
@@ -8447,6 +8549,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-57",
+      "Artículo 57. Modificación de la Ley 11/2010, de 28 de j"
     ]
   ],
   "usual": [
@@ -8557,6 +8665,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-15",
       "Artículo 15. Valoración de las operaciones cooperativiz"
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-9",
+      "Artículo 9. Instancia de la solicitud."
     ]
   ],
   "usura": [
@@ -8659,6 +8773,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title36",
       "art-613",
       "Artículo 613."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title3",
+      "art-24",
+      "Artículo 24. Solicitante."
     ]
   ],
   "usa": [
@@ -8739,6 +8859,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title5",
+      "art-78",
+      "Artículo 78. Anticipos de Tesorería."
     ]
   ],
   "usara": [
@@ -8831,6 +8957,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title32",
       "art-733",
       "Artículo 733."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-46",
+      "Artículo 46. Comunicación del nacimiento por los centro"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-64",
+      "Artículo 64. Comunicación de la defunción por los centr"
     ]
   ],
   "usurarios": [
@@ -9007,6 +9145,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-54",
       "Artículo 54. Supuestos de equiparación a pérdida total."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-90",
+      "Artículo 90. Uso de armas y ejercicios de tiro."
     ]
   ],
   "usarla": [

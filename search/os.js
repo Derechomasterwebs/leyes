@@ -3557,6 +3557,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-4",
       "Artículo 4. Facultades y prerrogativas de la Hacienda P"
+    ],
+    [
+      "BOE-A-2026-2727",
+      "title1",
+      "art-7",
+      "Artículo 7. Centro Nacional de Referencia de bienestar "
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title3",
+      "art-6",
+      "Artículo 6. Composición."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "oscilaciones": [
@@ -3885,6 +3903,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-9",
       "Artículo 9. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title6",
+      "art-150",
+      "Artículo 150. Disposiciones comunes a los sistemas comu"
     ]
   ],
   "ostentada": [
@@ -5519,6 +5543,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "articulo-ochenta-y-seis-recaudacion-en-via-de-apremio",
       "Artículo ochenta y seis. Recaudación en vía de apremio."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-87",
+      "Artículo 87. Uniforme y distintivos."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-39",
+      "Artículo 39. Forma de prestación."
     ]
   ],
   "ostentaria": [
@@ -5697,6 +5733,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-37",
       "Artículo 37. La Secretaría General del Consejo de Segur"
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title4",
+      "art-25",
+      "Artículo 25. Abono de la cuantía complementaria a las p"
     ]
   ],
   "oscilara": [
@@ -5735,6 +5777,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-63-bis",
       "Artículo 63 bis. Procedimiento ordinario."
+    ],
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-69",
+      "Artículo 69. Perjuicio particular por discapacidad físi"
     ]
   ],
   "ostensiblemente": [
@@ -6019,6 +6067,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title52",
       "art-870",
       "Artículo 870."
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title8",
+      "art-48",
+      "Artículo 48. Calidad del suministro eléctrico."
     ]
   ],
   "ostentare": [
@@ -6119,6 +6173,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-5",
       "Artículo 5. Información y publicidad."
+    ],
+    [
+      "BOE-A-1996-1072",
+      "title2",
+      "art-29",
+      "Artículo 29. Deber de información."
     ]
   ],
   "oscile": [
@@ -6149,6 +6209,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-22",
       "Artículo 22. Retirada del reconocimiento."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title8",
+      "art-124",
+      "Artículo 124. Red Técnica Española de Televisión (RETEV"
     ]
   ],
   "oscuridad": [
@@ -6323,6 +6389,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-7",
       "Artículo 7. Derechos individuales."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-90",
+      "Artículo 90. Uso de armas y ejercicios de tiro."
     ]
   ],
   "osce": [
@@ -6389,6 +6461,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipos de aceitunas según el color."
+    ]
+  ],
+  "osteosintesis": [
+    [
+      "BOE-A-2004-18911",
+      "title5",
+      "art-93",
+      "Artículo 93. Valoración de las indemnizaciones por secu"
     ]
   ]
 };

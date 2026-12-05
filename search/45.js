@@ -96,5 +96,13 @@ window.BOE_SEARCH_SHARDS["45"] = {
       "art-44",
       "Artículo 44. Financiación de obras de reposición de inf"
     ]
+  ],
+  "45meuros": [
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
+    ]
   ]
 };

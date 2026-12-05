@@ -2645,6 +2645,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría General de Pesca."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-16",
+      "Artículo 16. Departamento de Coordinación Jurídica y Re"
     ]
   ],
   "gozando": [
@@ -2731,6 +2737,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2014-2749",
+      "title2",
+      "art-5",
+      "Artículo 5. Creación."
     ]
   ],
   "gozar": [
@@ -3455,6 +3467,42 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title8",
+      "articulo-veintinueve-situaciones-de-los-funcionarios",
+      "Artículo veintinueve. Situaciones de los funcionarios."
+    ],
+    [
+      "BOE-A-2005-4573",
+      "title1",
+      "art-6",
+      "Artículo 6. Colaboración con otras Administraciones púb"
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones a cargo del Ministerio de Defen"
+    ],
+    [
+      "BOE-A-2012-15595",
+      "title2",
+      "art-12",
+      "Artículo 12. Cuentas de situación de fondos destinadas "
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-15",
+      "Artículo 15. Comienzo de actividades."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-158",
+      "Artículo 158. Organos instructores."
     ]
   ],
   "goce": [
@@ -3889,6 +3937,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-10",
       "Artículo 10. Resolución del derecho del concedente."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title2",
+      "art-17",
+      "Artículo 17. Contenido del escrito de oposición."
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-75",
+      "Artículo 75. Impuesto sobre el Valor Añadido."
     ]
   ],
   "gozara": [
@@ -4425,6 +4485,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-8",
       "Artículo 8. Equipo investigador."
+    ],
+    [
+      "BOE-A-1988-29563",
+      "title6",
+      "art-104",
+      "Artículo 104. Tasas."
     ]
   ],
   "gozan": [
@@ -5119,6 +5185,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-62",
       "Artículo 62. Cuantía mínima del margen de solvencia en "
+    ],
+    [
+      "BOE-A-2011-6550",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2014-2219",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 39/2003, de 17 de no"
     ]
   ],
   "gocen": [
@@ -5565,6 +5643,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title5",
+      "articulo-diecinueve-seleccion-del-personal",
+      "Artículo diecinueve. Selección del personal."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-78",
+      "Artículo 78. Tipos impositivos."
     ]
   ],
   "gob": [
@@ -5867,6 +5957,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-2",
       "Artículo 2. Reequilibrio económico de los contratos de "
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title3",
+      "art-19",
+      "Artículo 19. Ayudas de Estado complementarias a empresa"
     ]
   ],
   "goya": [
@@ -6417,6 +6513,42 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title11",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title5",
+      "articulo-veintiuno-promocion-profesional",
+      "Artículo veintiuno. Promoción profesional."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-80",
+      "Artículo 80. Servicio en polígonos industriales o urban"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-93",
+      "Artículo 93. Arma reglamentaria."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-124",
+      "Artículo 124. Oficinas de cambio de divisas y módulos t"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-128",
+      "Artículo 128. Exhibiciones o subastas ocasionales."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-132",
+      "Artículo 132. Administraciones de Lotería y Despachos d"
     ]
   ],
   "goma": [
@@ -6655,6 +6787,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del CAPECC."
+    ],
+    [
+      "BOE-A-2021-5650",
+      "title1",
+      "art-5",
+      "Artículo 5. Comité Ejecutivo."
     ]
   ],
   "gondola": [
@@ -7137,6 +7281,72 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-1984-17387",
+      "title2",
+      "articulo-diez-los-delegados-del-gobierno-y-los-gobernadores-",
+      "Artículo diez. Los Delegados del Gobierno y los Goberna"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-111",
+      "Artículo 111. Obligatoriedad."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-112",
+      "Artículo 112. Enumeración de los servicios o sistemas y"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-113",
+      "Artículo 113. Implantación en organismos públicos."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-118",
+      "Artículo 118. Dispensa del servicio de vigilantes de se"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-129",
+      "Artículo 129. Dispensas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-130",
+      "Artículo 130. Enumeración de medidas de seguridad."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title5",
+      "art-137",
+      "Artículo 137. Competencias y funciones."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title5",
+      "art-147",
+      "Artículo 147. Suspensión de servicios."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-157",
+      "Artículo 157. Iniciación."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-158",
+      "Artículo 158. Organos instructores."
     ]
   ],
   "gorgojo": [
@@ -7623,6 +7833,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-9",
       "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-72",
+      "Artículo 72. Impuesto sobre Actividades Económicas."
     ]
   ],
   "gozado": [

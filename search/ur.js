@@ -8155,6 +8155,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-60",
+      "Artículo 60. Rendimientos íntegros de determinados bien"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-93",
+      "Artículo 93. Subvenciones a las Entidades Locales por s"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-87",
+      "Artículo 87. Subvenciones a las Entidades Locales por s"
     ]
   ],
   "urbanos": [
@@ -9593,6 +9611,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-50",
       "Artículo 50. Bienes y derechos aptos para la inversión "
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinación con planes urbanísticos."
     ]
   ],
   "urbanisticos": [
@@ -10087,6 +10111,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title9",
       "articulo-cincuenta-y-uno-bis-integracion-en-el-planeamiento-",
       "Artículo cincuenta y uno bis. Integración en el planeam"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinación con planes urbanísticos."
     ]
   ],
   "urbana": [
@@ -11373,6 +11403,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-36",
       "Artículo 36. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title2",
+      "art-24",
+      "Artículo 24. Comunicación entre la sede de la empresa y"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-80",
+      "Artículo 80. Servicio en polígonos industriales o urban"
+    ],
+    [
+      "BOE-A-1995-608",
+      "title3",
+      "art-81",
+      "Artículo 81. Prestación de servicios con armas."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-149",
+      "Artículo 149. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3649",
+      "title5",
+      "art-41",
+      "Artículo 41. Servicios de vigilancia y protección."
     ]
   ],
   "urbanas": [
@@ -13097,6 +13157,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2005-3241",
+      "title3",
+      "art-15",
+      "Artículo 15. Inspección y control."
     ]
   ],
   "urda": [
@@ -13237,6 +13303,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title6",
+      "art-67",
+      "Artículo 67. Tasa por reserva del dominio público radio"
     ]
   ],
   "urgell": [
@@ -13375,6 +13447,22 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "urbes": [
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-2",
+      "Artículo 2. Distribución del Fondo Social Extraordinari"
+    ]
+  ],
+  "urbanismos": [
+    [
+      "BOE-A-1988-29563",
+      "title3",
+      "art-39",
+      "Artículo 39. Creaciones, reclasificación e integracione"
     ]
   ]
 };

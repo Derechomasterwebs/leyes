@@ -1479,6 +1479,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición del pleno."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-10",
+      "Artículo 10. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2007-18391",
+      "title3",
+      "art-16",
+      "Artículo 16. Jerarquía, disciplina y subordinación."
     ]
   ],
   "jerarquica": [
@@ -2125,6 +2137,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-8",
       "Artículo 8. Estructura básica del organismo autónomo."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-11",
+      "Artículo 11. La Dirección."
+    ],
+    [
+      "BOE-A-2019-6995",
+      "title6",
+      "art-32",
+      "Artículo 32. Deberes."
     ]
   ],
   "jerarquico": [
@@ -2601,6 +2625,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios de actuación."
+    ],
+    [
+      "BOE-A-2025-27007",
+      "title3",
+      "art-10",
+      "Artículo 10. El Consejo Rector."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "jefatura": [
@@ -4659,6 +4695,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-1996-1578",
+      "title2",
+      "art-28",
+      "Artículo 28. Comprobación material de la inversión."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title4",
+      "art-117",
+      "Artículo 117. Organización del departamento de segurida"
     ]
   ],
   "jefa": [
@@ -4787,6 +4835,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title6",
+      "art-84",
+      "Artículo 84. Impuesto Especial sobre determinados Medio"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title6",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "jefaturas": [
@@ -5065,6 +5125,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "articulo-cuarenta-y-siete",
       "Artículo cuarenta y siete."
+    ],
+    [
+      "BOE-A-1995-608",
+      "title6",
+      "art-157",
+      "Artículo 157. Iniciación."
     ]
   ],
   "jerez": [

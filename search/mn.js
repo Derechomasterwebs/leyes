@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["mn"] = {
       "articulo-quinto-tasa-por-prestacion-de-servicios-y-realizaci",
       "Artículo quinto. Tasa por prestación de servicios y rea"
     ]
+  ],
+  "mnimo": [
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ]
   ]
 };

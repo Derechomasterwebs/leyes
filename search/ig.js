@@ -3861,6 +3861,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-6",
       "Artículo 6. Sacrificio o matanza de animales."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-58-bis",
+      "Artículo 58 bis. Matrimonio celebrado en forma religios"
     ]
   ],
   "iguale": [
@@ -4305,6 +4311,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-58-bis",
+      "Artículo 58 bis. Matrimonio celebrado en forma religios"
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title6",
+      "art-59",
+      "Artículo 59. Inscripción del matrimonio."
     ]
   ],
   "ignorancia": [
@@ -4643,6 +4661,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title37",
       "art-784",
       "Artículo 784."
+    ],
+    [
+      "BOE-A-1988-29621",
+      "title1",
+      "articulo-sexto",
+      "Artículo sexto."
     ]
   ],
   "iguala": [
@@ -4987,6 +5011,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-9",
       "Artículo 9. Bajadas voluntarias de precios sin cambio d"
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title4",
+      "art-23",
+      "Artículo 23. Mercado de producción. Sistema de ofertas "
+    ],
+    [
+      "BOE-A-1997-25340",
+      "title5",
+      "art-33",
+      "Artículo 33. Operador del mercado."
     ]
   ],
   "igualen": [
@@ -5427,6 +5463,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-11",
       "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2025-27011",
+      "title5",
+      "art-42",
+      "Artículo 42. Verificación del cumplimiento basada en la"
     ]
   ],
   "igualase": [
@@ -5725,6 +5767,14 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-36",
       "Artículo 36. Subasta presencial."
+    ]
+  ],
+  "igs": [
+    [
+      "BOE-A-2010-20055",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

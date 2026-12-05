@@ -182,5 +182,35 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "art-4",
       "Artículo 4. Operación de ultraligeros."
     ]
+  ],
+  "ppi": [
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-100",
+      "Artículo 100. Participación de las Comunidades Autónoma"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de las Comunidades Autónomas"
+    ]
+  ],
+  "ppij0": [
+    [
+      "BOE-A-1994-28967",
+      "title7",
+      "art-100",
+      "Artículo 100. Participación de las Comunidades Autónoma"
+    ]
+  ],
+  "ppijo": [
+    [
+      "BOE-A-1993-31087",
+      "title7",
+      "art-95",
+      "Artículo 95. Participación de las Comunidades Autónomas"
+    ]
   ]
 };

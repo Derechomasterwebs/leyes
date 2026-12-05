@@ -109,6 +109,24 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Seguridad."
+    ],
+    [
+      "BOE-A-2022-12925",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas para facilitar la ejecución del Re"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-62",
+      "Artículo 62. Requisitos generales para la estancia o re"
+    ],
+    [
+      "BOE-A-2013-10074",
+      "title6",
+      "art-75",
+      "Artículo 75. Visados de estancia y residencia."
     ]
   ],
   "scheme": [
@@ -509,6 +527,14 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title3",
       "art-2",
       "Art. 2. Horchatas de chufa."
+    ]
+  ],
+  "scientific": [
+    [
+      "BOE-A-2023-6083",
+      "title1",
+      "art-4",
+      "Artículo 4. Centro Nacional de Referencia de bienestar "
     ]
   ]
 };

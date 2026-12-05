@@ -93,6 +93,18 @@ window.BOE_SEARCH_SHARDS["23"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-8",
+      "Artículo 8. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2021-21653",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias específicas en materia de modi"
     ]
   ],
   "231g": [
@@ -145,6 +157,14 @@ window.BOE_SEARCH_SHARDS["23"] = {
       "title2",
       "art-18",
       "Artículo 18. Concesión de un crédito extraordinario des"
+    ]
+  ],
+  "231f": [
+    [
+      "BOE-A-2020-3824",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión de un suplemento de crédito en el"
     ]
   ]
 };

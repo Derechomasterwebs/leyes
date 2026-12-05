@@ -285,6 +285,18 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title1",
       "art-9",
       "Artículo 9. Dotación del fondo de reserva."
+    ],
+    [
+      "BOE-A-1994-28967",
+      "title5",
+      "art-46",
+      "Artículo 46. Asunción por el Estado de Deuda del ente p"
+    ],
+    [
+      "BOE-A-1993-31087",
+      "title5",
+      "art-49",
+      "Artículo 49. Asunción por el Estado de Deuda del Ente P"
     ]
   ],
   "rtc": [

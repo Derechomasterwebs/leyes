@@ -169,6 +169,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2011-12628",
+      "title9",
+      "art-91",
+      "Artículo 91. Rectificación de los asientos por procedim"
     ]
   ],
   "lgtbifobia": [
