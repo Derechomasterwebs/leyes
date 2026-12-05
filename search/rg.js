@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["rg"] = {
       "title1",
       "art-15",
       "Artículo 15. Protección de datos de carácter personal y"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-29",
+      "Artículo 29. Confidencialidad y protección de datos de "
     ]
   ],
   "rgfp": [

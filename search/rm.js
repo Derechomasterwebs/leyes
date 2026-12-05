@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["rm"] = {
       "art-44",
       "Artículo 44. Ayudas destinadas a recuperar el entorno s"
     ]
+  ],
+  "rmz": [
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-36",
+      "Artículo 36. Determinación de las clases de espacio aér"
+    ]
   ]
 };

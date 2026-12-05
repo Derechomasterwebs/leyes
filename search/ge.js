@@ -2651,6 +2651,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de tráfico irregular con fines fra"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-9",
+      "Artículo 9. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-7",
+      "Artículo 7. Supuestos de obligatoriedad en el uso de có"
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title4",
+      "art-22",
+      "Artículo 22. Unidades geográficas mayores que la zona a"
     ]
   ],
   "gestionadas": [
@@ -3385,6 +3421,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-19",
       "Artículo 19. Régimen especial de aplicación del artícul"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-4",
+      "Artículo 4. La Dirección General de Diversidad Familiar"
     ]
   ],
   "gestionados": [
@@ -5509,6 +5551,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title3",
+      "art-19",
+      "Artículo 19. Empleos con carácter eventual."
     ]
   ],
   "gestores": [
@@ -8191,6 +8239,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-68",
       "Artículo 68. Obligaciones del retenedor y del obligado "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-20",
+      "Artículo 20. Obligaciones de las entidades o agrupacion"
     ]
   ],
   "gestionara": [
@@ -8649,6 +8703,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8",
       "Artículo 8. Creación del organismo público ANECA."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis. Gestión conjunta de posibilidades de pe"
     ]
   ],
   "genere": [
@@ -9275,6 +9335,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-69",
       "Artículo 69. Procedimiento de compensación y abono de c"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-11",
+      "Artículo 11. Observatorio de la gestión del agua en Esp"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-7",
+      "Artículo 7. Lanzamiento de objetos o rociado, remolque,"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-segundo-modificacion-del-plan-general-de-contabilid",
+      "Artículo segundo. Modificación del Plan General de Cont"
     ]
   ],
   "gerentes": [
@@ -9361,6 +9445,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-20",
       "Artículo 20. Régimen del personal."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "geograficos": [
@@ -9699,6 +9789,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-15",
       "Artículo 15. Documentación específica del grupo al que "
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title9",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title4",
+      "art-16",
+      "Artículo 16. Ubicación de los nombres geográficos en el"
     ]
   ],
   "generar": [
@@ -15619,6 +15733,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las administraciones públic"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones adicionales para otros agente"
     ]
   ],
   "gestionan": [
@@ -15945,6 +16071,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title12",
       "art-82",
       "Artículo 82. Subvenciones de concesión directa a las en"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Mecanismo de optimización."
     ]
   ],
   "genitales": [
@@ -17895,6 +18033,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-69",
       "Artículo 69. Procedimiento de compensación y abono de c"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "generador": [
@@ -18143,6 +18287,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "generalista": [
@@ -18423,6 +18573,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-55",
       "Artículo 55. Explotaciones económicas propias de los Pa"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title4",
+      "art-34",
+      "Artículo 34. Planes de estudios."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "gestionado": [
@@ -19025,6 +19193,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-26",
       "Artículo 26. Procedimiento de notificación."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión directa de subvenciones a Socieda"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "generan": [
@@ -19285,6 +19465,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-18",
       "Artículo 18. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-15",
+      "Artículo 15. Enajenación. Requisitos y formas."
     ]
   ],
   "geolocalizacion": [
@@ -21063,6 +21255,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-63",
       "Artículo 63. Calificación de los activos financieros y "
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-19",
+      "Artículo 19. Rendimientos financieros."
     ]
   ],
   "gestantes": [
@@ -21363,6 +21573,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones del Observatorio."
     ]
   ],
   "generada": [
@@ -22097,6 +22313,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-19",
       "Artículo 19. Comprobación de las operaciones vinculadas"
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title3",
+      "art-11",
+      "Artículo 11. Concesión directa de subvenciones para tit"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-quater",
+      "Artículo 16 quater. Procedimiento para formalizar las c"
     ]
   ],
   "generos": [
@@ -23821,6 +24061,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gestoras": [
@@ -25525,6 +25771,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-68",
       "Artículo 68. Obligaciones del retenedor y del obligado "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-segundo-modificacion-del-plan-general-de-contabilid",
+      "Artículo segundo. Modificación del Plan General de Cont"
     ]
   ],
   "generadoras": [
@@ -26029,6 +26293,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-82",
       "Artículo 82. Funciones de los centros UNED en el exteri"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title9",
+      "art-230",
+      "Artículo 230."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4-ter",
+      "Artículo 4 ter. Gestión en común de límites del volumen"
     ]
   ],
   "generica": [
@@ -26451,6 +26727,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
+      "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title4",
+      "art-37",
+      "Artículo 37. Consecuencias de la superación de los plan"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-54",
+      "Artículo 54. Curso de capacitación para el ascenso al e"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-78",
+      "Artículo 78. Provisión de destinos."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title3",
+      "art-18",
+      "Artículo 18. Adquisición: Atribuciones."
     ]
   ],
   "generalmente": [
@@ -26903,6 +27227,60 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Documentación específica del contribuyente"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-51",
+      "Artículo 51. Profesorado."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-segundo-modificacion-del-plan-general-de-contabilid",
+      "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-48",
+      "Artículo 48. Cuenta justificativa con informe de audito"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "gestione": [
@@ -27373,6 +27751,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-52",
       "Artículo 52. Ámbito de aplicación: explotación de buque"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-39",
+      "Artículo 39. Competencias de las Juntas de explotación "
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "generico": [
@@ -27723,6 +28113,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-37",
       "Artículo 37. Omisión de indicaciones terapéuticas."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-64",
+      "Artículo 64. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-66",
+      "Artículo 66. Determinación de la cuantía."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-80",
+      "Artículo 80. Ordenación de puestos de trabajo. Relación"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-87",
+      "Artículo 87. Movilidad por razón de la violencia de gén"
     ]
   ],
   "geotecnico": [
@@ -27825,6 +28239,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-33",
       "Artículo 33. Principios generales."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-53",
+      "Artículo 53. Fin del procedimiento."
     ]
   ],
   "gestionandose": [
@@ -28985,6 +29405,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-32",
       "Artículo 32. Naturaleza, competencia y representación."
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title4",
+      "art-13",
+      "Artículo 13. Nombramiento y cese del Director general."
     ]
   ],
   "gerente": [
@@ -29563,6 +29989,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-24",
       "Artículo 24. Procedimiento para la revisión de las eval"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "genericos": [
@@ -29957,6 +30395,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-58",
       "Artículo 58. Efectos de la expulsión y devolución."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-69",
+      "Artículo 69. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-88",
+      "Artículo 88. Movilidad por razones de salud o de rehabi"
     ]
   ],
   "gestiona": [
@@ -30283,6 +30733,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-53",
       "Artículo 53. Procedimiento de solicitud del régimen."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "geograficamente": [
@@ -30719,6 +31181,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-30",
       "Artículo 30. Estancias formativas en centros y unidades"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "gestionaran": [
@@ -31055,6 +31523,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title6",
+      "art-40",
+      "Artículo 40. Colaboración con instituciones y centros e"
     ]
   ],
   "generaria": [
@@ -31295,6 +31769,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-102",
       "Artículo 102. Embargo de los restantes bienes muebles y"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-39",
+      "Artículo 39. Centros docentes."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title6",
+      "art-121",
+      "Artículo 121."
     ]
   ],
   "geoportal": [
@@ -31423,6 +31909,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title9",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "geodesia": [
@@ -31531,6 +32029,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-99",
       "Artículo 99. Amortización de inversiones intangibles y "
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title9",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "geomagnetismo": [
@@ -31899,6 +32427,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-244-bis",
       "Artículo 244 bis. Reservas hidrológicas. Concepto y tip"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "geologicos": [
@@ -32069,6 +32615,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-13",
       "Artículo 13. Caracteres del canon."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title9",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "geologico": [
@@ -32257,6 +32833,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-44-bis",
+      "Artículo 44 bis. Composición de la Junta de explotación"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "generaran": [
@@ -32967,6 +33567,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-12",
       "Artículo 12. Instrumentos."
+    ],
+    [
+      "BOE-A-2006-18375",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios de distribución de la compensació"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "germenes": [
@@ -33061,6 +33673,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo cuarto. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-90",
+      "Artículo 90. Situación de excedencia."
     ]
   ],
   "geotermicas": [
@@ -33285,6 +33903,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-29",
       "Artículo 29. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "generalist": [
@@ -33541,6 +34171,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title25",
       "art-958-bis",
       "Artículo 958 bis."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-88",
+      "Artículo 88. Movilidad por razones de salud o de rehabi"
     ]
   ],
   "generalistas": [
@@ -33709,6 +34345,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-12",
       "Artículo 12. Objeto."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title9",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "ged": [
@@ -33859,6 +34507,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-26",
       "Artículo 26. Caducidad de los permisos de acceso y de c"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "geotermica": [
@@ -33917,6 +34571,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen jurídico de las actividades."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "geofisico": [
@@ -33925,6 +34591,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-14",
       "Artículo 14. Autorizaciones de exploración."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "geneticos": [
@@ -34227,6 +34899,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-83",
       "Artículo 83. Objeto, ámbito de aplicación y asignación "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "geoespaciales": [
@@ -34767,6 +35445,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "gestcuotas": [
@@ -34853,6 +35543,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-11",
       "Artículo 11. Generalidades. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-11",
+      "Artículo 11. Generalidades."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title7",
+      "art-67",
+      "Artículo 67. Generalidades sobre los centros docentes."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title9",
+      "art-76",
+      "Artículo 76. Generalidades."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "gerona": [
@@ -35415,6 +36129,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-22",
       "Artículo 22. Estudio geológico-geotécnico del emplazami"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "geometria": [
@@ -35465,6 +36191,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title11",
       "art-75",
       "Artículo 75. Medidas de apoyo del Instituto Geográfico "
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
     ]
   ],
   "germinales": [
@@ -35835,6 +36567,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "genica": [
@@ -36165,6 +36903,26 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title12",
       "art-81",
       "Artículo 81. Subvenciones de concesión directa para ent"
+    ]
+  ],
+  "geoquimicas": [
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title9",
+      "art-73",
+      "Artículo 73."
     ]
   ]
 };

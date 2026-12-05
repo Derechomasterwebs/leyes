@@ -2839,6 +2839,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "evacuaciones": [
@@ -2877,6 +2895,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-23",
       "Artículo 23. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title10",
+      "art-81",
+      "Artículo 81."
     ]
   ],
   "evaluar": [
@@ -5227,6 +5257,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-93",
+      "Artículo 93. Tramitación de procedimiento penal por los"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-122",
+      "Artículo 122. Funcionamiento."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "eventos": [
@@ -6317,6 +6377,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-4",
       "Artículo 4. Imposición, mantenimiento, modificación y s"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-74",
+      "Artículo 74. Principios básicos de conducta."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-7",
+      "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-147",
+      "Artículo 147."
     ]
   ],
   "evaluara": [
@@ -7971,6 +8049,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-28",
       "Artículo 28. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-53",
+      "Artículo 53. Igualdad de género y conciliación de la vi"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-74",
+      "Artículo 74. Principios básicos de conducta."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-77",
+      "Artículo 77. Bienes y derechos patrimoniales."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "eventuales": [
@@ -8861,6 +8963,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de concesión de las subvencio"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
     ]
   ],
   "eventualidades": [
@@ -9117,6 +9231,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-14",
       "Artículo 14. Límites a los importes destinados a la rea"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "evaluado": [
@@ -9515,6 +9647,48 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-35",
       "Artículo 35. Ascensores, o componentes de seguridad par"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-21",
+      "Artículo 21. Normas generales de evaluación."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-23",
+      "Artículo 23. Evaluaciones para determinar la idoneidad "
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-20",
+      "Artículo 20. Otros requisitos generales de los aspirant"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title8",
+      "art-72",
+      "Artículo 72. Conceptos generales de la evaluación."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title8",
+      "art-74",
+      "Artículo 74. Proceso de evaluación de los centros docen"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-65",
+      "Artículo 65. Condiciones para el ascenso."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-90",
+      "Artículo 90. Situación de excedencia."
     ]
   ],
   "evaluativo": [
@@ -11023,6 +11197,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-8",
       "Artículo 8. Denegación de las solicitudes de autorizaci"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-30",
+      "Artículo 30. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2006-18375",
+      "title1",
+      "art-4",
+      "Artículo 4. Asistencia sanitaria a pacientes residentes"
     ]
   ],
   "evaluaran": [
@@ -11379,6 +11571,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-7",
       "Artículo 7. Certificación de los niveles Intermedio y A"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-69",
+      "Artículo 69. Evaluaciones para el ascenso por antigüeda"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "evaluaciones": [
@@ -12565,6 +12769,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-25",
       "Artículo 25. Condiciones generales de los procedimiento"
+    ],
+    [
+      "BOE-A-1957-11398",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "evaluada": [
@@ -12851,6 +13067,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-9",
       "Artículo 9. Relaciones interprofesionales y trabajo en "
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-138",
+      "Artículo 138."
     ]
   ],
   "evidentes": [
@@ -13551,6 +13773,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-7",
       "Artículo 7. Certificación de los niveles Intermedio y A"
+    ],
+    [
+      "BOE-A-1979-870",
+      "title5",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-segundo-modificacion-del-plan-general-de-contabilid",
+      "Artículo segundo. Modificación del Plan General de Cont"
     ]
   ],
   "evaluables": [
@@ -13721,6 +13961,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-17",
       "Artículo 17. Objeto."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-17",
+      "Artículo 17. Informes personales."
     ]
   ],
   "evacuados": [
@@ -14135,6 +14381,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Disposiciones Legales y Reglamentarias."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "evaporada": [
@@ -14529,6 +14781,102 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-23",
       "Artículo 23. Organismos de control notificados."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-21",
+      "Artículo 21. Normas generales de evaluación."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-22",
+      "Artículo 22. Órganos de evaluación."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-45",
+      "Artículo 45. Bajas."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-53",
+      "Artículo 53. Curso de capacitación para el ascenso a co"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title8",
+      "art-73",
+      "Artículo 73. Evaluación de los centros docentes."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title8",
+      "art-75",
+      "Artículo 75. Evaluación de los planes de estudios."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-59",
+      "Artículo 59. Finalidad."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-61",
+      "Artículo 61. Órganos de evaluación."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-66",
+      "Artículo 66. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-67",
+      "Artículo 67. Evaluaciones para el ascenso por elección."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-68",
+      "Artículo 68. Evaluaciones para el ascenso por clasifica"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-69",
+      "Artículo 69. Evaluaciones para el ascenso por antigüeda"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-70",
+      "Artículo 70. Evaluaciones para asistir a determinados c"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-74",
+      "Artículo 74. Declaración de no aptitud para el ascenso."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-85",
+      "Artículo 85. Carácter de los destinos."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-91",
+      "Artículo 91. Situación de suspensión de empleo."
     ]
   ],
   "evitarla": [
@@ -14581,6 +14929,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title5",
+      "art-22",
+      "Artículo 22. Plazo de emisión de los informes."
     ]
   ],
   "evasion": [
@@ -14957,6 +15311,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-7",
       "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-12",
+      "Artículo 12. Coordinación operativa del proveedor de se"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "evitarse": [
@@ -15615,6 +15987,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-195",
       "Artículo 195. Retribuciones."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title8",
+      "art-74",
+      "Artículo 74. Proceso de evaluación de los centros docen"
+    ],
+    [
+      "BOE-A-2006-18375",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Asistencia sanitaria derivada de usos t"
     ]
   ],
   "evitable": [
@@ -16015,6 +16399,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-26",
       "Artículo 26. Autorizaciones sometidas a condiciones esp"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-19",
+      "Artículo 19. Zonas restringidas para la protección medi"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-22",
+      "Artículo 22. Competencias sobre zonas prohibidas y rest"
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-8",
+      "Artículo 8. Empresas instaladoras."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "evolucionar": [
@@ -16253,6 +16661,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-26",
       "Artículo 26. Autorización para la comercialización de j"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
     ]
   ],
   "evacuen": [
@@ -16803,6 +17217,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-22",
       "Artículo 22. Programas de cualificación y reconocimient"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción del procedimiento y comisión d"
     ]
   ],
   "evaluarlos": [
@@ -16881,6 +17301,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-41",
       "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "evitan": [
@@ -17071,6 +17497,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-77",
+      "Artículo 77. Clasificación de los destinos."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos y medidas de prevención."
     ]
   ],
   "evacue": [
@@ -17311,6 +17749,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-18",
       "Artículo 18. Convocatorias."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-31",
+      "Artículo 31. Vuelo nocturno con reglas de vuelo visual."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "evaluadoras": [
@@ -17419,6 +17869,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Requerimientos territoriales."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-53",
+      "Artículo 53. Fin del procedimiento."
     ]
   ],
   "evitaran": [
@@ -17559,6 +18015,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-35",
       "Artículo 35. Garantía de correcta identificación: nombr"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-22",
+      "Artículo 22. Acuerdos con otros operadores para la fina"
     ]
   ],
   "eventualidad": [
@@ -18089,6 +18551,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title18",
       "art-52-4",
       "Artículo 52. Actuaciones en acuíferos costeros en proce"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "evocacion": [
@@ -18789,6 +19257,14 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Limitaciones temporales y territoriales."
+    ]
+  ],
+  "evidenciada": [
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ]
 };

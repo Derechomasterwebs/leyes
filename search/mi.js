@@ -11549,6 +11549,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-17",
       "Artículo 17. Determinación del valor de mercado de las "
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance de la contribución financiera de l"
     ]
   ],
   "millon": [
@@ -11833,6 +11845,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16",
+      "Artículo 16. Permuta de bienes inmuebles."
     ]
   ],
   "mientras": [
@@ -15843,6 +15861,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-57",
       "Artículo 57. Evaluación y titulación."
+    ],
+    [
+      "BOE-A-2025-24011",
+      "title3",
+      "art-25",
+      "Artículo 25. Plan formativo individual, tutorización y "
     ]
   ],
   "minoracion": [
@@ -16445,6 +16469,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-59-bis",
       "Artículo 59 bis. Autoliquidaciones rectificativas."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-18",
+      "Artículo 18. Compatibilidad con otras subvenciones."
     ]
   ],
   "migraciones": [
@@ -17685,6 +17715,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Pruebas, unidades de evaluación y tipos de "
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-8",
+      "Artículo 8. Vaciado de combustible en vuelo."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "ministerial": [
@@ -20165,6 +20225,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-12",
       "Artículo 12. Formalidades en la solicitud de inscripcio"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title3",
+      "art-33",
+      "Artículo 33. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title3",
+      "art-38",
+      "Artículo 38. Seguimiento y control."
     ]
   ],
   "minero": [
@@ -20449,6 +20521,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-44-bis",
+      "Artículo 44 bis. Composición de la Junta de explotación"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "minerales": [
@@ -21021,6 +21105,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-51",
       "Artículo 51. Criterios que deben de cumplir los medicam"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "minas": [
@@ -22419,6 +22515,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-117",
       "Artículo 117. Entregas a cuenta y liquidaciones definit"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "mixtos": [
@@ -22829,6 +22931,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-51",
       "Artículo 51. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "mixta": [
@@ -23901,6 +24009,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-63",
       "Artículo 63. Calificación de los activos financieros y "
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "minoraran": [
@@ -24095,6 +24209,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-64",
       "Artículo 64. Base para el cálculo de la obligación de r"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "minusvalias": [
@@ -24597,6 +24717,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-94",
       "Artículo 94. Definición y competencias."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones subvencionables. Requisitos y p"
     ]
   ],
   "minorara": [
@@ -25345,6 +25483,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "minusvalia": [
@@ -25957,6 +26101,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title12",
       "art-81",
       "Artículo 81. Subvenciones de concesión directa para ent"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-18",
+      "Artículo 18. Compatibilidad con otras subvenciones."
     ]
   ],
   "milesimas": [
@@ -26207,6 +26357,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-9",
       "Artículo 9. Cobertura del riesgo de crédito."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-segundo-modificacion-del-plan-general-de-contabilid",
+      "Artículo segundo. Modificación del Plan General de Cont"
     ]
   ],
   "mineralogia": [
@@ -26221,6 +26383,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "minoristas": [
@@ -26841,6 +27009,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Alcance y condiciones de la cesión. Atribuc"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "minorista": [
@@ -28165,6 +28339,96 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title6",
+      "art-35",
+      "Artículo 35. El órgano de formación."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title7",
+      "art-47",
+      "Artículo 47. Reserva."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-74",
+      "Artículo 74. Principios básicos de conducta."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title11",
+      "art-109",
+      "Artículo 109. Relaciones con otras Administraciones Púb"
+    ],
+    [
+      "BOE-A-1997-5634",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-20",
+      "Artículo 20. Otros requisitos generales de los aspirant"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-7",
+      "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title3",
+      "art-23",
+      "Artículo 23. Especialidades."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title4",
+      "art-25",
+      "Artículo 25. Plantilla de efectivos."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-75",
+      "Artículo 75. Principios generales."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-90",
+      "Artículo 90. Situación de excedencia."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-19",
+      "Artículo 19. Zonas restringidas para la protección medi"
     ]
   ],
   "minorada": [
@@ -28529,6 +28793,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Página web corporativa y publicaciones."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-19",
+      "Artículo 19. Zonas restringidas para la protección medi"
     ]
   ],
   "minoria": [
@@ -29173,6 +29443,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-13",
       "Artículo 13. Información y documentación sobre entidade"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-42",
+      "Artículo 42. Planes de estudios y programas formativos."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-54",
+      "Artículo 54. Curso de capacitación para el ascenso al e"
     ]
   ],
   "microempresas": [
@@ -30045,6 +30327,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-15",
       "Artículo 15. Protección de datos de carácter personal y"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento para la obtención del Sello "
     ]
   ],
   "microrredes": [
@@ -31429,6 +31717,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-14",
       "Artículo 14. Bebidas alcohólicas y drogas."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
     ]
   ],
   "mineralogicos": [
@@ -31751,6 +32045,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-22",
       "Artículo 22. Contenido del régimen."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "miercoles": [
@@ -31815,6 +32115,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-52",
       "Artículo 52. Coste económico de las pruebas periciales."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-174",
+      "Artículo 174."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-193",
+      "Artículo 193."
     ]
   ],
   "minutas": [
@@ -31847,6 +32165,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-115",
       "Artículo 115. Liquidación de las costas."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-48",
+      "Artículo 48. Derechos."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-109",
+      "Artículo 109. Archivo."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-161",
+      "Artículo 161."
     ]
   ],
   "miedo": [
@@ -32045,6 +32381,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-193",
       "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-13",
+      "Artículo 13. Criterios de valoración."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title9",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "minimicen": [
@@ -32211,6 +32577,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-12",
       "Artículo 12. Responsables de los puntos de medida."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "microfragmentos": [
@@ -32563,6 +32941,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title3",
+      "art-4",
+      "Artículo 4. Mandato y cese."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "milimetro": [
@@ -32847,6 +33237,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-14",
       "Artículo 14. Pago del canon."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "mino": [
@@ -33513,6 +33915,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-42",
       "Artículo 42. Fundaciones y asociaciones."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-5",
+      "Artículo 5. Alturas mínimas sobre aglomeraciones."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-33",
+      "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-35",
+      "Artículo 35. Autorización de vuelos a niveles inferiore"
     ]
   ],
   "minuciosamente": [
@@ -33627,6 +34047,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de cuotas."
     ]
   ],
   "minos": [
@@ -33871,6 +34297,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-78",
       "Artículo 78. Obligaciones posteriores a la inscripción "
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "minuciosa": [
@@ -34169,6 +34601,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-14",
       "Artículo 14. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
     ]
   ],
   "miel": [
@@ -35253,6 +35697,44 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-347",
       "Artículo 347."
+    ]
+  ],
+  "microinformatico": [
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ]
+  ],
+  "microdermales": [
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-20",
+      "Artículo 20. Otros requisitos generales de los aspirant"
+    ]
+  ],
+  "minhap": [
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-9",
+      "Artículo 9. Iniciación del procedimiento."
+    ]
+  ],
+  "minimiza": [
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-segundo-modificacion-del-plan-general-de-contabilid",
+      "Artículo segundo. Modificación del Plan General de Cont"
     ]
   ]
 };

@@ -21,6 +21,12 @@ window.BOE_SEARCH_SHARDS["dd"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos adicionales en materia de trazab"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-7",
+      "Artículo 7. Cálculo del importe de la ayuda."
     ]
   ]
 };

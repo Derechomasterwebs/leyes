@@ -133,6 +133,12 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title3",
       "art-126",
       "Artículo 126."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-20",
+      "Artículo 20. Atribuciones como Jefe de Personal."
     ]
   ],
   "oyente": [

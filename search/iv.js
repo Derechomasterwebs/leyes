@@ -379,6 +379,24 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title2",
       "art-9",
       "Artículo 9. Aplazamiento de facturas correspondientes a"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-7",
+      "Artículo 7. Convocatoria y presentación de solicitudes "
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-13",
+      "Artículo 13. Gastos subvencionables."
     ]
   ],
   "ive": [

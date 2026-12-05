@@ -5901,6 +5901,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-33",
       "Artículo 33. Reducción o retirada de las condiciones de"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-95",
+      "Artículo 95."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-140",
+      "Artículo 140."
     ]
   ],
   "abandonado": [
@@ -6167,6 +6197,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-43",
       "Artículo 43. Cese de la protección subsidiaria."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "abandono": [
@@ -11143,6 +11191,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-20",
       "Artículo 20. Detección de tecnologías emergentes."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-7",
+      "Artículo 7. Convocatoria y presentación de solicitudes "
     ]
   ],
   "abandona": [
@@ -12655,6 +12709,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-61",
       "Artículo 61. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-29",
+      "Artículo 29. Renuncia."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-4",
+      "Artículo 4. Compromisos y obligaciones de las personas "
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title5",
+      "art-14",
+      "Artículo 14. Actividades culturales subvencionadas que "
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-27",
+      "Artículo 27. Pago de impuestos en intervenciones de coo"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "abonaran": [
@@ -13137,6 +13227,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "abonara": [
@@ -15453,6 +15549,54 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-39",
       "Artículo 39. Documentación del Registro."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-102",
+      "Artículo 102. Deliberaciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-103",
+      "Artículo 103. Enmiendas."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-52",
+      "Artículo 52. Renuncias a los cursos de capacitación."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-66",
+      "Artículo 66. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-70",
+      "Artículo 70. Evaluaciones para asistir a determinados c"
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-8",
+      "Artículo 8. Empresas instaladoras."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-160",
+      "Artículo 160."
     ]
   ],
   "abonando": [
@@ -16129,6 +16273,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-84",
       "Artículo 84. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-87",
+      "Artículo 87. Movilidad por razón de la violencia de gén"
+    ],
+    [
+      "BOE-A-2024-18182",
+      "title1",
+      "art-6",
+      "Artículo 6. Riesgo grave e inminente."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones del productor inicial de los r"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-18",
+      "Artículo 18. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "abuso": [
@@ -16857,6 +17037,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-16-bis",
       "Artículo 16 bis. Derechos de información y participació"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-74",
+      "Artículo 74. Principios básicos de conducta."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-94",
+      "Artículo 94. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
     ]
   ],
   "absentismo": [
@@ -17601,6 +17799,48 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-26",
       "Artículo 26. Derecho de voto."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-183",
+      "Artículo 183."
     ]
   ],
   "abstencion": [
@@ -18257,6 +18497,48 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-44",
       "Artículo 44. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title7",
+      "art-45",
+      "Artículo 45. Excedencia."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-76",
+      "Artículo 76. Incompatibilidades y deber de abstención."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-102",
+      "Artículo 102. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-9",
+      "Artículo 9. Convocatoria para la selección de las vocal"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-185",
+      "Artículo 185."
     ]
   ],
   "abstengan": [
@@ -18839,6 +19121,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title12",
       "art-89",
       "Artículo 89. Garantía de acceso a bienes o servicios es"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16",
+      "Artículo 16. Permuta de bienes inmuebles."
     ]
   ],
   "abogacia": [
@@ -21311,6 +21611,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-18",
+      "Artículo 18. Justificación de los gastos y pagos."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "abiotica": [
@@ -21683,6 +21995,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-148",
       "Artículo 148. Cálculo del capital de solvencia obligato"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "abarcar": [
@@ -21931,6 +22249,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-57",
       "Artículo 57. Procedimiento de registro simplificado esp"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "abonado": [
@@ -23605,6 +23941,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-106",
       "Artículo 106. Tipos impositivos de los Impuestos Especi"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-6",
+      "Artículo 6. Código de conducta."
     ]
   ],
   "absorbidas": [
@@ -24299,6 +24647,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-93",
       "Artículo 93. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación y pago de la ayuda destinada"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "abarcando": [
@@ -24741,6 +25101,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-314",
       "Artículo 314."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "abran": [
@@ -25057,6 +25429,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9. Aplazamiento de facturas correspondientes a"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-23",
+      "Artículo 23. Comprobación y control."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title7",
+      "art-96",
+      "Artículo 96. Renuncia a la condición de guardia civil."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinación de la legislación aplicable e"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title2",
+      "art-4",
+      "Artículo 4. Contratos del Sector Público de interpretac"
     ]
   ],
   "abstractas": [
@@ -25217,6 +25613,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley 47/2003, de 26 de n"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-quater",
+      "Artículo 16 quater. Procedimiento para formalizar las c"
     ]
   ],
   "abonarsele": [
@@ -25737,6 +26139,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-28",
       "Artículo 28. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-104",
+      "Artículo 104. Votación."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "abandonados": [
@@ -25973,6 +26387,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title12",
       "art-82",
       "Artículo 82. Subvenciones de concesión directa a las en"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones del productor del producto."
     ]
   ],
   "abstractos": [
@@ -26073,6 +26493,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "abancalamiento": [
@@ -26141,6 +26567,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-64",
       "Artículo 64. Modificación de la Ley 42/1999, de 25 de n"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-93",
+      "Artículo 93. Situación de reserva."
     ]
   ],
   "absorben": [
@@ -26175,6 +26607,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title31",
       "art-1559",
       "Artículo 1559."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
     ]
   ],
   "abandonarlo": [
@@ -26201,6 +26639,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-16",
       "Artículo 16. Utilización de los carriles."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "abreviado": [
@@ -26383,6 +26833,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "abusivo": [
@@ -26653,6 +27109,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title25",
       "art-954",
       "Artículo 954."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-4",
+      "Artículo 4. La Dirección General de Diversidad Familiar"
     ]
   ],
   "absuelto": [
@@ -27137,6 +27599,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "articulo-cincuenta-y-cuatro",
       "Artículo cincuenta y cuatro"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-74",
+      "Artículo 74. Principios básicos de conducta."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-76",
+      "Artículo 76. Incompatibilidades y deber de abstención."
     ]
   ],
   "absolutoria": [
@@ -27295,6 +27769,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-60",
       "Artículo 60. Beneficiarios."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-92",
+      "Artículo 92. Situación de suspensión de funciones."
     ]
   ],
   "abstenga": [
@@ -27627,6 +28107,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-62",
       "Artículo 62. Puntos de acceso seguros y lugares seguros"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title4",
+      "art-17",
+      "Artículo 17. Composición y régimen de funcionamiento de"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title9",
+      "art-41",
+      "Artículo 41. Asistencia jurídica."
     ]
   ],
   "absteniendose": [
@@ -27731,6 +28223,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-62-ter",
       "Artículo 62 ter. Deberes de los extranjeros internados."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-20",
+      "Artículo 20. Obligaciones de las entidades o agrupacion"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "abstracta": [
@@ -28143,6 +28647,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title4",
+      "art-22",
+      "Artículo 22. Unidades geográficas mayores que la zona a"
     ]
   ],
   "abreviados": [
@@ -28365,6 +28875,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-120",
       "Artículo 120. Normas comunes a las uniones, federacione"
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-8",
+      "Artículo 8. Condicionantes para la utilización de códig"
     ]
   ],
   "abrevadero": [
@@ -28557,6 +29073,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8",
       "Articulo 8."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "abastezca": [
@@ -29313,6 +29835,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-5",
       "Artículo 5. Determinación de la base imponible correspo"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-44-bis",
+      "Artículo 44 bis. Composición de la Junta de explotación"
     ]
   ],
   "absolviendo": [
@@ -29443,6 +29977,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-18",
       "Artículo 18. Controles sobre el terreno."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-22",
+      "Artículo 22. Competencias sobre zonas prohibidas y rest"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "abogadas": [
@@ -29751,6 +30303,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-22",
       "Artículo 22. Normas especiales."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "abastecidas": [
@@ -30317,6 +30881,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-25",
       "Artículo 25. Medidas de recuperación del potencial prod"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones subvencionables. Requisitos y p"
     ]
   ],
   "absolvire": [
@@ -30815,6 +31385,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-13",
       "Artículo 13. Anticipo de fondos a los organismos pagado"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "aborde": [
@@ -31333,6 +31909,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-310",
       "Artículo 310. Circunstancias de la inscripción de la em"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title7",
+      "art-100",
+      "Artículo 100. Evaluaciones para determinar si existe in"
     ]
   ],
   "abogacias": [
@@ -31753,6 +32335,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-66-bis",
       "Artículo 66 bis. Planes preventivos de recuperación."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-7",
+      "Artículo 7. Convocatoria y presentación de solicitudes "
     ]
   ],
   "abridoras": [
@@ -31839,6 +32427,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "abandonada": [
@@ -31859,6 +32453,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "abastezcan": [
@@ -31911,6 +32517,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-111",
       "Artículo 111. Fijación del tipo para la enajenación."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "abanicos": [
@@ -31995,6 +32607,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "abarloamiento": [
@@ -32369,6 +32987,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-4",
+      "Artículo 4. Juramento o promesa ante la Bandera de Espa"
     ]
   ],
   "abstracto": [
@@ -32437,6 +33061,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-23",
       "Art. 23. Itinerarios de buques y vehículos."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligación de las aeronaves en el agua de "
     ]
   ],
   "abordada": [
@@ -32911,6 +33541,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-6",
       "Artículo 6. Reglas de comportamiento del militar."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-7",
+      "Artículo 7. Reglas de comportamiento del guardia civil."
     ]
   ],
   "abonare": [
@@ -33291,6 +33927,66 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-263",
       "Artículo 263."
+    ]
+  ],
+  "absolver": [
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de los miembros de la Junta de G"
+    ]
+  ],
+  "aboquen": [
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-quinto-modificacion-del-reglamento-electrotecnico-p",
+      "Artículo quinto. Modificación del Reglamento electrotéc"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
+      "Artículo décimo. Modificación del Reglamento sobre cond"
+    ]
+  ],
+  "abstienen": [
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-100",
+      "Artículo 100."
+    ]
+  ],
+  "abstengo": [
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-101",
+      "Artículo 101."
+    ]
+  ],
+  "abastecerla": [
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
+    ]
+  ],
+  "abarcada": [
+    [
+      "BOE-A-2011-17174",
+      "title4",
+      "art-22",
+      "Artículo 22. Unidades geográficas mayores que la zona a"
     ]
   ]
 };

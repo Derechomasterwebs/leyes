@@ -2143,6 +2143,96 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los propietarios."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-13",
+      "Artículo 13. Propietarios."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-14",
+      "Artículo 14. Personal encargado del aparato."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title5",
+      "art-19",
+      "Artículo 19. Revisiones de conservación e inspecciones "
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title7",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-cuarto-modificacion-de-la-instruccion-tecnica-compl",
+      "Artículo cuarto. Modificación de la instrucción técnica"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-quinto-modificacion-del-reglamento-electrotecnico-p",
+      "Artículo quinto. Modificación del Reglamento electrotéc"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
+      "Artículo décimo. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
+      "Artículo undécimo. Modificación de la instrucción técni"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-duodecimo-modificacion-de-la-instruccion-tecnica-co",
+      "Artículo duodécimo. Modificación de la instrucción técn"
     ]
   ],
   "italianos": [
@@ -2513,6 +2603,14 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title6",
       "art-62",
       "Artículo 62. Participación de las Comunidades Autónomas"
+    ]
+  ],
+  "itcs": [
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ]
 };

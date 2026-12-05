@@ -8063,6 +8063,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-14",
       "Artículo 14. Organismos notificados."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-11",
+      "Artículo 11. Generalidades."
+    ],
+    [
+      "BOE-A-1968-444",
+      "title1",
+      "articulo-trece",
+      "Artículo trece."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-14",
+      "Artículo 14. Comisión Permanente."
     ]
   ],
   "pueda": [
@@ -16993,6 +17017,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-70",
       "Artículo 70. Disolución."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisión de valoración, criterios de valor"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title5",
+      "art-22",
+      "Artículo 22. El plan de acción anual."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-21",
+      "Artículo 21. Convenios de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-14",
+      "Artículo 14. Lanzamiento de globos meteorológicos."
     ]
   ],
   "puesta": [
@@ -19495,6 +19543,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-5",
       "Artículo 5. Exención de autorización."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title7",
+      "art-44",
+      "Artículo 44. Servicios especiales."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-61",
+      "Artículo 61. Cambio de especialidad."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-19",
+      "Artículo 19. Obligaciones comunes a todas las entidades"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-5",
+      "Artículo 5. Transmisión de posibilidades."
     ]
   ],
   "puesto": [
@@ -22913,6 +22991,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-13",
       "Artículo 13. Presunción de conformidad en virtud de nor"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-196",
+      "Artículo 196."
     ]
   ],
   "publicacion": [
@@ -26397,6 +26481,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-24",
       "Artículo 24. Forma y contenido de la convocatoria."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-17",
+      "Artículo 17. Tribunales y Comisiones Permanentes de Sel"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "publicitaria": [
@@ -26729,6 +26825,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-28",
       "Artículo 28. La Subdirección General de Promoción y Aut"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
+      "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Ordenación del Juego."
     ]
   ],
   "pura": [
@@ -27291,6 +27399,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-291",
       "Artículo 291. Iniciativa del procedimiento de reforma e"
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title4",
+      "art-17",
+      "Artículo 17. El Secretario general."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento para la obtención del Sello "
     ]
   ],
   "puestas": [
@@ -28007,6 +28127,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-44",
       "Artículo 44. Prórroga del acuerdo previo de valoración "
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-26",
+      "Artículo 26. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Reserva de posibilidades de pesca."
     ]
   ],
   "puntualidad": [
@@ -28075,6 +28231,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-42",
       "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-96",
+      "Artículo 96. Faltas leves."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "publicandose": [
@@ -28215,6 +28383,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-quinto-modificacion-del-reglamento-electrotecnico-p",
+      "Artículo quinto. Modificación del Reglamento electrotéc"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
+      "Artículo décimo. Modificación del Reglamento sobre cond"
     ]
   ],
   "publicaciones": [
@@ -29167,6 +29353,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-18",
       "Artículo 18. Aplicación y justificación de las bonifica"
+    ],
+    [
+      "BOE-A-2024-18182",
+      "title1",
+      "art-3",
+      "Artículo 3. Evaluación de riesgos y adopción de medidas"
     ]
   ],
   "publicarlos": [
@@ -30065,6 +30257,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos adicionales."
+    ],
+    [
+      "BOE-A-2026-9286",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de endeudamiento autonómico."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructuras de espacio aéreo asociadas a l"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-37",
+      "Artículo 37. Procedimientos operativos del proveedor de"
     ]
   ],
   "publique": [
@@ -30571,6 +30781,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos generales de los aspirantes."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "punibles": [
@@ -30821,6 +31043,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "articulo-diecisiete",
       "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-7",
+      "Artículo 7. Lanzamiento de objetos o rociado, remolque,"
     ]
   ],
   "pueblo": [
@@ -31663,6 +31891,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "articulo-diecisiete",
       "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-89",
+      "Artículo 89. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-4",
+      "Artículo 4. La Dirección General de Diversidad Familiar"
     ]
   ],
   "puntas": [
@@ -32113,6 +32353,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-51",
       "Artículo 51. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-27",
+      "Artículo 27. Evaluaciones para determinar la insuficien"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title7",
+      "art-43",
+      "Artículo 43. Expectativa de destino."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title7",
+      "art-44",
+      "Artículo 44. Servicios especiales."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title7",
+      "art-47",
+      "Artículo 47. Reserva."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "publicarlas": [
@@ -33099,6 +33369,102 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-63",
       "Artículo 63. Sistema de calificación."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción del procedimiento y comisión d"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-16",
+      "Artículo 16. Criterios objetivos de otorgamiento de la "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-10",
+      "Artículo 10. Presentación y priorización de las solicit"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-14",
+      "Artículo 14. Bases específicas."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-26",
+      "Artículo 26. Relaciones de aspirantes propuestos para i"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title4",
+      "art-38",
+      "Artículo 38. Sistema de integración en una única clasif"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-43",
+      "Artículo 43. Selección de los alumnos."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-54",
+      "Artículo 54. Curso de capacitación para el ascenso al e"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title6",
+      "art-64",
+      "Artículo 64. Medidas relativas a los procesos de selecc"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-70",
+      "Artículo 70. Evaluaciones para asistir a determinados c"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-11",
+      "Artículo 11. Valoración de las solicitudes."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-13",
+      "Artículo 13. Criterios de valoración."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-15",
+      "Artículo 15. Resolución."
+    ],
+    [
+      "BOE-A-2020-11415",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de contratación excepcional de pers"
     ]
   ],
   "pudieron": [
@@ -34179,6 +34545,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-33",
       "Artículo 33. Incorporación de símbolos y motivos gráfic"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title3",
+      "art-11",
+      "Artículo 11. Concesión directa de subvenciones para tit"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-113",
+      "Artículo 113."
     ]
   ],
   "puros": [
@@ -34659,6 +35037,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "puntuales": [
@@ -34853,6 +35243,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-10",
       "Artículo 10. Grupos de Trabajo."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance de la contribución financiera de l"
     ]
   ],
   "punible": [
@@ -35199,6 +35595,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-208",
       "Artículo 208."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-88",
+      "Artículo 88. Movilidad por razones de salud o de rehabi"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-43",
+      "Artículo 43. Selección de los alumnos."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Ordenación del Juego."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-220",
+      "Artículo 220."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "pudiere": [
@@ -35609,6 +36041,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "publiquen": [
@@ -35845,6 +36283,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-45",
+      "Artículo 45. Bajas."
     ]
   ],
   "pudo": [
@@ -35973,6 +36417,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-80",
       "Artículo 80. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title6",
+      "art-66",
+      "Artículo 66. Medidas relativas a la enseñanza de perfec"
     ]
   ],
   "puso": [
@@ -36207,6 +36657,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-50",
       "Artículo 50. Protección de datos y limitaciones a la pu"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "publicitadas": [
@@ -36395,6 +36851,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-116",
       "Artículo 116. Descalificación de cooperativas."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "purificado": [
@@ -36689,6 +37151,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-7",
       "Artículo 7. Entidades adheridas."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento para la obtención del Sello "
     ]
   ],
   "publicandolas": [
@@ -36979,6 +37447,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title4",
+      "art-14",
+      "Artículo 14. Funciones del Director general."
     ]
   ],
   "puntuaciones": [
@@ -37155,6 +37629,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-63",
       "Artículo 63. Sistema de calificación."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción del procedimiento y comisión d"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-54",
+      "Artículo 54. Curso de capacitación para el ascenso al e"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title6",
+      "art-64",
+      "Artículo 64. Medidas relativas a los procesos de selecc"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-71",
+      "Artículo 71. Ascenso al empleo de Cabo."
     ]
   ],
   "pulverulentos": [
@@ -37499,6 +37997,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-139",
       "Artículo 139. Suspensión de la tramitación de juicios d"
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "publicandola": [
@@ -37709,6 +38219,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-5",
       "Artículo 5. Celebración de los contratos."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-43",
+      "Artículo 43. Procedimiento de concesión."
     ]
   ],
   "pulica": [
@@ -38687,6 +39203,38 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-6",
       "Artículo 6. Asignaturas que constituyen el currículo."
+    ]
+  ],
+  "puntacion": [
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción del procedimiento y comisión d"
+    ]
+  ],
+  "puntuable": [
+    [
+      "BOE-A-2018-3764",
+      "title6",
+      "art-64",
+      "Artículo 64. Medidas relativas a los procesos de selecc"
+    ]
+  ],
+  "puntuables": [
+    [
+      "BOE-A-2018-3764",
+      "title6",
+      "art-64",
+      "Artículo 64. Medidas relativas a los procesos de selecc"
+    ]
+  ],
+  "pudiendola": [
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ]
 };

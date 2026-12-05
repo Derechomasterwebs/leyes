@@ -8763,6 +8763,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-384",
       "Artículo 384."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Reserva de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de cuotas."
     ]
   ],
   "muladares": [
@@ -9447,6 +9459,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-32",
       "Artículo 32. Vigilancia del mercado de la Unión Europea"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-48",
+      "Artículo 48. Cuenta justificativa con informe de audito"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-49",
+      "Artículo 49. Justificación de proyectos con varias admi"
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title3",
+      "art-14",
+      "Articulo 14. Procedimiento de control de la veracidad d"
     ]
   ],
   "muestre": [
@@ -10941,6 +10971,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-cuarto-tasa-por-los-servicios-de-expedicion-de-cert",
+      "Artículo cuarto. Tasa por los servicios de expedición d"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title2",
+      "art-3",
+      "Artículo 3. Potestades administrativas y relaciones con"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias y funciones."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title7",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "musicales": [
@@ -11297,6 +11351,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title2",
+      "art-3",
+      "Artículo 3. Sistema de ayudas extraordinarias a las art"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "mutuo": [
@@ -13053,6 +13119,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-4",
       "Artículo 4. Amortización según la tabla de amortización"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "multiples": [
@@ -13751,6 +13853,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-130",
+      "Artículo 130. Forma de los dictámenes."
+    ],
+    [
+      "BOE-A-1979-870",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "multiple": [
@@ -14149,6 +14275,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Pruebas, unidades de evaluación y tipos de "
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-69",
+      "Artículo 69. Permisos y licencias."
     ]
   ],
   "muerte": [
@@ -19343,6 +19475,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-25",
       "Artículo 25. Medidas de recuperación del potencial prod"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "multilaterales": [
@@ -21087,6 +21225,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-116",
       "Artículo 116. Descalificación de cooperativas."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de los trabajadores autónomos y "
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "mutuamente": [
@@ -22953,6 +23109,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title2",
+      "art-3",
+      "Artículo 3. Sistema de ayudas extraordinarias a las art"
     ]
   ],
   "multilateralidad": [
@@ -23413,6 +23575,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-93",
       "Artículo 93. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimoseptimo-beneficios-fiscales-aplicables-a-gali",
+      "Artículo decimoséptimo. Beneficios fiscales aplicables "
     ]
   ],
   "multiplex": [
@@ -24895,6 +25063,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-51",
       "Artículo 51. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de cuotas."
     ]
   ],
   "multiplo": [
@@ -24963,6 +25149,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "multimedia": [
@@ -25299,6 +25497,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-53",
       "Artículo 53. Determinación inicial de pensiones de Clas"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-7",
+      "Artículo 7. Cálculo del importe de la ayuda."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-120",
+      "Artículo 120."
     ]
   ],
   "mutilacion": [
@@ -25493,6 +25703,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-54",
       "Artículo 54. Determinación inicial de pensiones especia"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-91",
+      "Artículo 91. Situación de suspensión de empleo."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-92",
+      "Artículo 92. Situación de suspensión de funciones."
     ]
   ],
   "mutualismo": [
@@ -26357,6 +26579,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
+      "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
+    ],
+    [
+      "BOE-A-1997-5634",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "musical": [
@@ -26521,6 +26755,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos específicos de las enseñanzas pro"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión directa de subvenciones a Socieda"
     ]
   ],
   "municipalizacion": [
@@ -26553,6 +26793,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "muestra": [
@@ -27861,6 +28107,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mutualista": [
@@ -29121,6 +29373,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-100",
       "Artículo 100. Imputación de rentas positivas obtenidas "
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "multado": [
@@ -29191,6 +29449,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title15",
       "art-29-11",
       "Artículo 29. Dotaciones de agua para ganadería."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "mutualizacion": [
@@ -30705,6 +30969,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-55",
       "Artículo 55. El Consejo de Cooperación Museística."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title5",
+      "art-17",
+      "Artículo 17. Sistema de ayudas extraordinarias al tejid"
     ]
   ],
   "museisticos": [
@@ -30981,6 +31251,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-11",
       "Artículo 11. Otros umbrales indicativos."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "mutilados": [
@@ -31891,6 +32167,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "mudanza": [
@@ -32357,6 +32639,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-211",
       "Artículo 211. Grupos mutuales."
+    ],
+    [
+      "BOE-A-1979-870",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "mucho": [
@@ -32649,6 +32937,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "mutacion": [
@@ -32705,6 +32999,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-74",
       "Artículo 74. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title7",
+      "art-31",
+      "Artículo 31. Bienes adscritos."
     ]
   ],
   "mutilado": [
@@ -33043,6 +33343,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-20",
       "Artículo 20. Dirección de Alianzas para el Desarrollo S"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mutagenesis": [
@@ -33229,6 +33535,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-15",
       "Artículo 15. Evaluación coste-beneficio, análisis multi"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "murieron": [
@@ -33317,6 +33629,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-185",
       "Artículo 185. Iniciativa de las Administraciones para l"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión directa de subvenciones a Socieda"
     ]
   ],
   "musicas": [
@@ -34146,6 +34464,22 @@ window.BOE_SEARCH_SHARDS["mu"] = {
   "multifasica": [
     [
       "BOE-A-2010-9994",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "multitudinarios": [
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las administraciones públic"
+    ]
+  ],
+  "multisocio": [
+    [
+      "BOE-A-2025-4821",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

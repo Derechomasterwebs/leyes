@@ -229,6 +229,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "razon": [
@@ -1805,6 +1811,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-293",
       "Artículo 293."
+    ],
+    [
+      "BOE-A-1957-11398",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "razones": [
@@ -4597,6 +4621,48 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-17",
       "Artículo 17. La Subdirección General de Información, Pr"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-48",
+      "Artículo 48. Derechos."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-94",
+      "Artículo 94. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-3",
+      "Artículo 3. Destino del importe a percibir por la Liga "
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-7",
+      "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-44",
+      "Artículo 44. Planes de estudios en la enseñanza de form"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-53",
+      "Artículo 53. Historial profesional."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-6",
+      "Artículo 6. El Pleno."
     ]
   ],
   "radial": [
@@ -4919,6 +4985,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-24",
       "Artículo 24. Medidas en favor del sector primario."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones subvencionables. Requisitos y p"
     ]
   ],
   "raza": [
@@ -6229,6 +6307,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-14",
       "Artículo 14. Organismos notificados."
+    ],
+    [
+      "BOE-A-1968-444",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-113",
+      "Artículo 113."
     ]
   ],
   "radique": [
@@ -7261,6 +7351,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-12",
       "Artículo 12. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title4",
+      "art-15",
+      "Artículo 15. Adopción excepcional de acuerdos."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-94",
+      "Artículo 94."
     ]
   ],
   "razonables": [
@@ -8411,6 +8513,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos específicos de titulación."
+    ],
+    [
+      "BOE-A-1979-870",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1979-870",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "razonable": [
@@ -9623,6 +9749,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-40",
       "Artículo 40. Creación, modificación o supresión de cent"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-83",
+      "Artículo 83. Normas generales sobre provisión de puesto"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-33",
+      "Artículo 33. Funciones en el Pleno, en la Comisión Perm"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-34",
+      "Artículo 34. Funciones en la Comisión de Estudios y en "
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-83",
+      "Artículo 83. Cese en los destinos."
     ]
   ],
   "racionalizacion": [
@@ -10195,6 +10345,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1978-28739",
+      "title1",
+      "articulo-primero-organismos-gestores-simplificacion-y-racion",
+      "Artículo primero. Organismos gestores. Simplificación y"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría de Derechos Sociales, Consumo"
     ]
   ],
   "razonada": [
@@ -11001,6 +11163,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-59-bis",
       "Artículo 59 bis. Autoliquidaciones rectificativas."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-102",
+      "Artículo 102. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligaciones en materia de transparencia."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-52",
+      "Artículo 52. Vinculación y transferencia final de los b"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-175",
+      "Artículo 175."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "radicadas": [
@@ -11821,6 +12019,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos exigibles."
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title4",
+      "art-15",
+      "Artículo 15. Adopción excepcional de acuerdos."
     ]
   ],
   "razonablemente": [
@@ -12663,6 +12867,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-17",
       "Artículo 17. Determinación del valor de mercado de las "
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-88",
+      "Artículo 88. Movilidad por razones de salud o de rehabi"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-103",
+      "Artículo 103. Plazos de instrucción."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-segundo-modificacion-del-plan-general-de-contabilid",
+      "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "ratificacion": [
@@ -13217,6 +13451,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-16",
       "Artículo 16. Plazos de presentación."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de los miembros de la Junta de G"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas específicas."
     ]
   ],
   "ratificado": [
@@ -13393,6 +13639,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-82",
       "Artículo 82. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title2",
+      "art-3",
+      "Artículo 3. Potestades administrativas y relaciones con"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-97",
+      "Artículo 97."
     ]
   ],
   "ratificar": [
@@ -13575,6 +13833,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-45",
       "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "rastrojeras": [
@@ -15437,6 +15707,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. Procedimiento de obtención de la homologaci"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-15",
+      "Artículo 15. Enajenación. Requisitos y formas."
     ]
   ],
   "racismo": [
@@ -15535,6 +15811,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-71",
       "Artículo 71. Observatorio Español del Racismo y la Xeno"
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-3",
+      "Artículo 3. Destino del importe a percibir por la Liga "
     ]
   ],
   "racional": [
@@ -16329,6 +16611,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-74",
+      "Artículo 74. Principios básicos de conducta."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones subvencionables. Requisitos y p"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "ratificada": [
@@ -16439,6 +16745,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-45",
+      "Artículo 45. Bajas."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-48",
+      "Artículo 48. Cuenta justificativa con informe de audito"
     ]
   ],
   "ratifican": [
@@ -16989,6 +17313,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-29",
       "Artículo 29. Sistema Coordinado de Intercambio Rápido d"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "ratificadas": [
@@ -17081,6 +17411,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "ratificase": [
@@ -17709,6 +18045,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-67",
       "Artículo 67. Coordinación con autoridades competentes d"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "ratio": [
@@ -18053,6 +18395,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-35-ter",
       "Artículo 35 ter. Modelo de gestión de contingencias mig"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "ratios": [
@@ -19159,6 +19513,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-78-bis",
       "Artículo 78 bis. Declaración Responsable para actividad"
+    ],
+    [
+      "BOE-A-1957-11398",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "razonamiento": [
@@ -19319,6 +19679,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-93",
       "Artículo 93. Título inscribible."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "radiactivas": [
@@ -20093,6 +20459,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "racionales": [
@@ -20611,6 +20989,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Artículo 7. Secretaría General de Instituciones Peniten"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-11",
+      "Artículo 11. Sistema selectivo."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-41",
+      "Artículo 41. Planificación de la enseñanza de perfeccio"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title2",
+      "art-5",
+      "Artículo 5. Sede, estructura territorial y marco de pre"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
     ]
   ],
   "radica": [
@@ -20703,6 +21105,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "radiotelevision": [
@@ -22991,6 +23399,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "articulo-setenta-y-siete",
       "Artículo setenta y siete"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "racionalizando": [
@@ -23117,6 +23531,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-103",
+      "Artículo 103. Enmiendas."
     ]
   ],
   "ratificarse": [
@@ -23169,6 +23589,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-74",
       "Artículo 74. Seguimiento de las pruebas."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "razonandolo": [
@@ -23989,6 +24415,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "rating": [
@@ -24841,6 +25273,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimientos simplificados de autorizació"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
+      "Artículo décimo. Modificación del Reglamento sobre cond"
     ]
   ],
   "radicar": [
@@ -25177,6 +25615,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "articulo-treinta-y-cuatro",
       "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "radiofonico": [
@@ -25795,6 +26239,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-107",
       "Artículo 107. Concepto de limitaciones a la propiedad y"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-13",
+      "Artículo 13. Aplicación del régimen de servidumbres aer"
     ]
   ],
   "rasantes": [
@@ -26409,6 +26865,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-109",
       "Artículo 109. Modificación de la Ley 41/1995, de 22 de "
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-cuarto-tasa-por-los-servicios-de-expedicion-de-cert",
+      "Artículo cuarto. Tasa por los servicios de expedición d"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "radiocomunicaciones": [
@@ -27841,6 +28309,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-20",
       "Artículo 20. Requisito de acceso específico al ciclo in"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-12",
+      "Artículo 12. Orden de actuación de los aspirantes."
     ]
   ],
   "raid": [
@@ -28737,6 +29211,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title20",
       "art-154",
       "Artículo 154. Facultades de supervisión de las Administ"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title9",
+      "art-230",
+      "Artículo 230."
     ]
   ],
   "raro": [
@@ -29113,6 +29593,76 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "radioelec": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-undecimo-modificacion-de-los-puntos-3-y-5-del-apart",
+      "Artículo undécimo. Modificación de los puntos 3 y 5 del"
+    ]
+  ],
+  "ran": [
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimonoveno-beneficios-fiscales-aplicables-al-prog",
+      "Artículo decimonoveno. Beneficios fiscales apli­cables "
+    ]
+  ],
+  "rasgadas": [
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-21",
+      "Artículo 21. Elección de la Presidencia: votación, escr"
+    ]
+  ],
+  "rasgo": [
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-4",
+      "Artículo 4. Explotaciones modelo de acogida."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-7",
+      "Artículo 7. Convocatoria y presentación de solicitudes "
+    ]
+  ],
+  "radiodifundan": [
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-8",
+      "Artículo 8. Vaciado de combustible en vuelo."
+    ]
+  ],
+  "radiodifundira": [
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-8",
+      "Artículo 8. Vaciado de combustible en vuelo."
+    ]
+  ],
+  "radiosondeos": [
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-14",
+      "Artículo 14. Lanzamiento de globos meteorológicos."
+    ]
+  ],
+  "razonas": [
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ]
 };

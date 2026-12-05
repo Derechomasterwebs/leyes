@@ -12635,6 +12635,72 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-8",
       "Artículo 8. Desarrollo y aplicación."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-29",
+      "Artículo 29. Renuncia."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-49",
+      "Artículo 49. Régimen de Seguridad Social."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-58",
+      "Artículo 58. Progresión horizontal."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-64",
+      "Artículo 64. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-81",
+      "Artículo 81. Estructura jerárquica."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-86",
+      "Artículo 86. Permuta."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-13-1996-de-30-de-dic",
+      "Artículo segundo. Modificación de la Ley 13/1996, de 30"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-20",
+      "Artículo 20. Otros requisitos generales de los aspirant"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-93",
+      "Artículo 93. Situación de reserva."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title7",
+      "art-96",
+      "Artículo 96. Renuncia a la condición de guardia civil."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
+      "Artículo décimo. Modificación del Reglamento sobre cond"
     ]
   ],
   "tipificado": [
@@ -12841,6 +12907,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
     ]
   ],
   "titulados": [
@@ -13383,6 +13455,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-15",
       "Artículo 15. La responsabilidad progresiva del resident"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "tituladas": [
@@ -14277,6 +14367,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-128",
       "Artículo 128. Fábrica Nacional de Moneda y Timbre."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "tiendas": [
@@ -14879,6 +14975,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-32",
       "Artículo 32. Obligaciones de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento para la obtención del Sello "
     ]
   ],
   "tipologia": [
@@ -15487,6 +15601,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación de las características, diseñ"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
+      "Artículo décimo. Modificación del Reglamento sobre cond"
     ]
   ],
   "tipica": [
@@ -15513,6 +15639,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-10",
       "Artículo 10. Reiteración."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title4",
+      "art-38",
+      "Artículo 38. Sistema de integración en una única clasif"
     ]
   ],
   "titulizaciones": [
@@ -15557,6 +15689,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-212",
       "Artículo 212. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "tipicas": [
@@ -15917,6 +16055,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-9",
       "Artículo 9. Subsecretaría del Interior."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-16",
+      "Artículo 16. Criterios objetivos de otorgamiento de la "
     ]
   ],
   "tipifique": [
@@ -17061,6 +17217,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-96",
       "Artículo 96. Cesión del uso y aprovechamiento de bienes"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-20",
+      "Artículo 20. Obligaciones de las entidades o agrupacion"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones subvencionables. Requisitos y p"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
+      "Artículo décimo. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title10",
+      "art-81",
+      "Artículo 81."
     ]
   ],
   "tirada": [
@@ -17781,6 +17967,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-13",
       "Artículo 13. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-96",
+      "Artículo 96. Faltas leves."
     ]
   ],
   "tie": [
@@ -17885,6 +18083,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-39",
       "Artículo 39. Pago mediante efectos timbrados."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "timbrar": [
@@ -17901,6 +18105,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-92",
       "Artículo 92. Patrimonio de la Seguridad Social adscrito"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulación e inscripción."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title4",
+      "art-23",
+      "Artículo 23. Adquisición de los bienes inmuebles para l"
     ]
   ],
   "tipificandolas": [
@@ -18283,6 +18499,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-16",
       "Artículo 16. Análisis."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title5",
+      "art-17",
+      "Artículo 17. Puesta en servicio."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-quinto-modificacion-del-reglamento-electrotecnico-p",
+      "Artículo quinto. Modificación del Reglamento electrotéc"
     ]
   ],
   "ticket": [
@@ -18733,6 +18961,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Integración del Servicio Militar de Constru"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "tireostatico": [
@@ -18855,6 +19089,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-75",
       "Artículo 75. Submódulo de riesgo de renta variable basa"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-17-bis",
+      "Artículo 17 bis. Aprovechamiento y explotación de los b"
     ]
   ],
   "tipifi": [
@@ -19305,6 +19545,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-67",
       "Artículo 67. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
     ]
   ],
   "tio": [
@@ -19387,6 +19633,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-7-1997-de-10-",
       "Artículo segundo. Modificación del Real Decreto 7/1997,"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title3",
+      "art-21",
+      "Artículo 21. Titulación."
     ]
   ],
   "titarros": [
@@ -19533,6 +19785,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-6",
       "Artículo 6. Asignaturas que constituyen el currículo."
+    ]
+  ],
+  "titulandose": [
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-31",
+      "Artículo 31. Cese."
+    ]
+  ],
+  "tinte": [
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ]
+  ],
+  "tiraje": [
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligación de etiquetar."
     ]
   ]
 };

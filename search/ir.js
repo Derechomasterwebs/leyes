@@ -79,6 +79,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-22",
       "Artículo 22. Intervención en caso de conservación desfa"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-166",
+      "Artículo 166."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "iran": [
@@ -705,6 +717,42 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-24",
       "Artículo 24. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las personas interesadas que "
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title3",
+      "art-11",
+      "Artículo 11. Concesión directa de subvenciones para tit"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-205",
+      "Artículo 205."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "ira": [
@@ -3311,6 +3359,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-18",
+      "Artículo 18. Presentación de candidaturas para la elecc"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-20",
+      "Artículo 20. Obligaciones de las entidades o agrupacion"
     ]
   ],
   "irrevocables": [
@@ -3641,6 +3701,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-2",
       "Artículo 2. Obtención, utilización y revelación lícitas"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-30",
+      "Artículo 30. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-22",
+      "Artículo 22. Lucha contra el fraude."
     ]
   ],
   "irrevocable": [
@@ -3841,6 +3913,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-14",
       "Artículo 14. Rentas exentas."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "irse": [
@@ -4177,6 +4255,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-59",
       "Artículo 59. Colaboración contra redes organizadas."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "irrecurribles": [
@@ -4335,6 +4425,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-31",
+      "Artículo 31. Incapacidad permanente para el servicio."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title7",
+      "art-101",
+      "Artículo 101. Insuficiencia temporal de condiciones psi"
     ]
   ],
   "irrogarian": [
@@ -4467,6 +4569,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-81",
       "Artículo 81. Clasificación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-31",
+      "Artículo 31. Incapacidad permanente para el servicio."
     ]
   ],
   "irrenunciables": [
@@ -4713,6 +4821,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-24",
       "Artículo 24. Ayuda extraordinaria para compensar la pér"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-12",
+      "Artículo 12. Financiación, cuantía de las ayudas y crit"
     ]
   ],
   "irrogase": [
@@ -4825,6 +4939,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "irun": [
@@ -5147,6 +5267,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-94",
+      "Artículo 94. Faltas muy graves."
     ]
   ],
   "irrevocablemente": [
@@ -5313,6 +5439,28 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-67",
       "Artículo 67. Fusión especial."
+    ]
+  ],
+  "iris": [
+    [
+      "BOE-A-2002-3138",
+      "title4",
+      "art-22-bis",
+      "Artículo 22 bis. Creación, objeto y dirección del Depar"
+    ]
+  ],
+  "irlanda": [
+    [
+      "BOE-A-2020-17266",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen jurídico aplicable a los procedimi"
     ]
   ]
 };

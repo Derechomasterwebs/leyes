@@ -829,6 +829,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-45",
       "Artículo 45. Agroecología: Ecorrégimen de espacios de b"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-4",
+      "Artículo 4. La Dirección General de Diversidad Familiar"
     ]
   ],
   "errores": [
@@ -3163,6 +3169,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-36",
       "Artículo 36. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "erario": [
@@ -3563,6 +3575,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-65",
       "Artículo 65. Derecho de separación del socio."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "erasmus": [
@@ -4003,6 +4021,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-38",
       "Artículo 38. Prórroga de los expedientes de regulación "
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "erigidos": [

@@ -2327,6 +2327,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-17",
       "Artículo 17. La Subdirección General de Información, Pr"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "fuera": [
@@ -6159,6 +6165,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Amortización de elementos patrimoniales del"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-28",
+      "Artículo 28. Enseñanza en la Guardia Civil."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "futuro": [
@@ -7147,6 +7165,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-26",
       "Artículo 26. Extinción."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-51",
+      "Artículo 51. Funcionamiento del Tribunal."
     ]
   ],
   "funcionarios": [
@@ -12517,6 +12541,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-16",
       "Artículo 16. Documentación específica del contribuyente"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "fuere": [
@@ -15181,6 +15217,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-5",
       "Artículo 5. Finalidad de los procedimientos."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-12",
+      "Artículo 12. Adquisición de la condición de personal es"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title6",
+      "art-40",
+      "Artículo 40. Colaboración con instituciones y centros e"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-4",
+      "Artículo 4. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title3",
+      "art-17",
+      "Artículo 17. Categorías."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title4",
+      "art-24",
+      "Artículo 24. Objetivo e instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-28",
+      "Artículo 28. Enseñanza en la Guardia Civil."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
     ]
   ],
   "fuese": [
@@ -18477,6 +18555,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title4",
+      "art-14",
+      "Artículo 14. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-12",
+      "Artículo 12. Adscripción de bienes inmuebles a las enti"
     ]
   ],
   "fundadas": [
@@ -19361,6 +19463,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "articulo-dieciseis",
       "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-78",
+      "Artículo 78. Deber de residencia."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-8",
+      "Artículo 8. Selección y designación de las vocalías en "
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-9",
+      "Artículo 9. Convocatoria para la selección de las vocal"
     ]
   ],
   "fusion": [
@@ -21153,6 +21273,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-26",
       "Artículo 26. Coordinación de los organismos notificados"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "fundado": [
@@ -21503,6 +21629,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-140",
       "Artículo 140."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-139",
+      "Artículo 139."
     ]
   ],
   "fundamentada": [
@@ -21613,6 +21745,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-25",
       "Artículo 25. Personalidad jurídica de las asociaciones "
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la resolución de concesión."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-57",
+      "Artículo 57. Expediente de aptitud psicofísica."
     ]
   ],
   "fundamento": [
@@ -22497,6 +22641,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-39",
       "Artículo 39. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title6",
+      "art-34",
+      "Artículo 34. Enseñanza en el CNI. Finalidad y clases."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-48",
+      "Artículo 48. Derechos."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-164",
+      "Artículo 164."
     ]
   ],
   "fundase": [
@@ -23621,6 +23783,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "articulo-sesenta-y-ocho",
       "Artículo sesenta y ocho"
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-24",
+      "Artículo 24. Moción de censura."
     ]
   ],
   "funcionalmente": [
@@ -24247,6 +24421,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-13",
       "Artículo 13. Composición."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title9",
+      "art-41",
+      "Artículo 41. Asistencia jurídica."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-6",
+      "Artículo 6. Secretaría General de Consumo y Juego."
+    ],
+    [
+      "BOE-A-2021-6944",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 6/198"
     ]
   ],
   "funcionario": [
@@ -26879,6 +27071,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-247",
       "Artículo 247. Centro de Atención al Estudiantado."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "fusionados": [
@@ -29051,6 +29255,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-68",
       "Artículo 68. Admisión de variantes."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-12",
+      "Artículo 12. Funcionalidades del Observatorio de la ges"
     ]
   ],
   "funcionar": [
@@ -29311,6 +29521,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title4",
+      "art-13",
+      "Artículo 13. Régimen de funcionamiento del Consejo Rect"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title4",
+      "art-18",
+      "Artículo 18. Cumplimiento de las condiciones de manteni"
     ]
   ],
   "fumando": [
@@ -29647,6 +29869,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos y medidas de prevención."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones del productor inicial de los r"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las administraciones públic"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones adicionales para otros agente"
     ]
   ],
   "funiculares": [
@@ -30085,6 +30331,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-21",
       "Artículo 21. Régimen de funcionamiento del Consejo Inte"
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-5",
+      "Artículo 5. Funcionamiento."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "fuesen": [
@@ -32185,6 +32443,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-9",
       "Artículo 9. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción del procedimiento y comisión d"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisión de valoración, criterios de valor"
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title3",
+      "art-8",
+      "Artículo 8. Secretaría."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-9",
+      "Artículo 9. Convocatoria para la selección de las vocal"
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen de sustituciones."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-13",
+      "Artículo 13. La Secretaría."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-16",
+      "Artículo 16. Grupos de trabajo."
     ]
   ],
   "funerario": [
@@ -32495,6 +32795,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos específicos de las enseñanzas pro"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-quater",
+      "Artículo 16 quater. Procedimiento para formalizar las c"
     ]
   ],
   "funde": [
@@ -32899,6 +33205,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-121",
       "Artículo 121. Régimen jurídico de la reclamación."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-172",
+      "Artículo 172."
     ]
   ],
   "fundadamente": [
@@ -34555,6 +34867,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-36-bis",
       "Artículo 36 bis. Sistema de límites de depósito conjunt"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-57",
+      "Artículo 57. Sistema de formación continua."
     ]
   ],
   "fundamentara": [
@@ -35679,6 +35997,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-18",
       "Artículo 18. Motivación y notificación de actos y dispo"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-17",
+      "Artículo 17. Resolución."
     ]
   ],
   "funcionaran": [
@@ -35759,6 +36083,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title11",
       "articulo-setenta-y-nueve",
       "Artículo setenta y nueve."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-122",
+      "Artículo 122. Funcionamiento."
     ]
   ],
   "fundamentaran": [
@@ -35925,6 +36255,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "articulo-cuarenta-y-nueve",
       "Artículo cuarenta y nueve"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-19",
+      "Artículo 19. Expediente de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
     ]
   ],
   "fundamentadas": [
@@ -36093,6 +36435,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "articulo-treinta-y-seis",
       "Artículo treinta y seis."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-158",
+      "Artículo 158."
     ]
   ],
   "funcionarias": [
@@ -36347,6 +36695,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias del Consejo General."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisión de valoración, criterios de valor"
     ]
   ],
   "funcionarial": [
@@ -36475,6 +36829,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-15",
       "Artículo 15. Composición."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-11",
+      "Artículo 11. Sistema selectivo."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-51",
+      "Artículo 51. Protección por desempleo."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-97",
+      "Artículo 97. Sanciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-119",
+      "Artículo 119. De los grupos de trabajo."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title6",
+      "art-28",
+      "Artículo 28. Personal directivo."
     ]
   ],
   "fundarse": [
@@ -37093,6 +37477,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "funerarias": [
@@ -37245,6 +37641,54 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-26",
       "Artículo 26. Creación de la Fundación España Deporte Gl"
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-2",
+      "Artículo 2. Distribución del importe obtenido por la re"
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-3",
+      "Artículo 3. Destino del importe a percibir por la Liga "
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-4",
+      "Artículo 4. Destino del importe previsto para la Liga P"
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de concesión de las subvencio"
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-7",
+      "Artículo 7. Formalización y pago de las subvenciones a "
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de justificación y de comprobación"
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-11",
+      "Artículo 11. Reintegro de las subvenciones a la Liga Na"
     ]
   ],
   "fungibles": [
@@ -37361,6 +37805,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title12",
       "art-82",
       "Artículo 82. Subvenciones de concesión directa a las en"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
     ]
   ],
   "fusiones": [
@@ -37657,6 +38107,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-67",
       "Artículo 67. Fusión especial."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "funcionariado": [
@@ -38461,6 +38923,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-3",
       "Artículo 3. Procedimiento de análisis de mercado."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title8",
+      "art-73",
+      "Artículo 73. Evaluación de los centros docentes."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligación de las aeronaves en el agua de "
     ]
   ],
   "fugas": [
@@ -38691,6 +39165,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento para la obtención del Sello "
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "fungible": [
@@ -38825,6 +39317,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-5",
       "Artículo 5. Exención de autorización."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title6",
+      "art-29",
+      "Artículo 29. Inventario."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title7",
+      "art-33",
+      "Artículo 33. Inventario."
     ]
   ],
   "fumadoras": [
@@ -39029,6 +39545,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
+      "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
     ]
   ],
   "fundador": [
@@ -39181,6 +39703,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-413",
       "Artículo 413. Obligatoriedad de la certificación negati"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "fusione": [
@@ -39483,6 +40017,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title4",
+      "art-13",
+      "Artículo 13. Régimen de funcionamiento del Consejo Rect"
     ]
   ],
   "fusiona": [
@@ -39877,6 +40417,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-17",
+      "Artículo 17. Autorizaciones sobre armas, explosivos, ar"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "furgones": [
@@ -40039,6 +40591,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "fundan": [
@@ -40277,6 +40835,58 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-72",
       "Artículo 72. Concesión directa de subvenciones a entida"
+    ]
+  ],
+  "fundamentarla": [
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-105",
+      "Artículo 105. Procedimiento."
+    ]
+  ],
+  "fua": [
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-15",
+      "Artículo 15. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-16",
+      "Artículo 16. Reservas y restricciones de espacio aéreo."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructuras de espacio aéreo asociadas a l"
+    ]
+  ],
+  "fuelling": [
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ]
+  ],
+  "fusibles": [
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
+      "Artículo undécimo. Modificación de la instrucción técni"
+    ]
+  ],
+  "fueseis": [
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-49",
+      "Artículo 49."
     ]
   ]
 };

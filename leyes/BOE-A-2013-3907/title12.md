@@ -1,0 +1,4 @@
+<!-- ART:art-110 -->
+# Artículo 110. Fin de la vía administrativa.
+
+Sin perjuicio de lo dispuesto en el artículo 108, de conformidad con lo dispuesto en los artículos 116 y 117 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, y en el apartado 3 de la disposición adicional decimoquinta de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado, las resoluciones que dicten, en ejercicio de las competencias que tengan atribuidas en materia de personal, el Ministro de la Presidencia y el Secretario de Estado Director ponen fin a la vía administrativa y contra ellas podrá interponerse recurso de reposición, con carácter potestativo, o recurso contencioso-administrativo.

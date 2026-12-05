@@ -21,6 +21,12 @@ window.BOE_SEARCH_SHARDS["yu"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "yute": [

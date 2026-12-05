@@ -183,6 +183,18 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title3",
       "articulo-doce",
       "Artículo doce."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
+      "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
+    ],
+    [
+      "BOE-A-1997-5634",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "zanjas": [

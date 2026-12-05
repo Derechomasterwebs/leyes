@@ -2153,6 +2153,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-19",
       "Artículo 19. Patrimonio."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de los trabajadores autónomos y "
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title8",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "afectos": [
@@ -4829,6 +4847,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-273-quater",
       "Artículo 273 quater. Recarga artificial de acuíferos."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-44-bis",
+      "Artículo 44 bis. Composición de la Junta de explotación"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "afectado": [
@@ -11487,6 +11523,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-85",
+      "Artículo 85. Servicio de Biblioteca."
     ]
   ],
   "afinidad": [
@@ -12071,6 +12113,48 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-83",
       "Artículo 83. Jornada, descanso semanal, fiestas, vacaci"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-69",
+      "Artículo 69. Permisos y licencias."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-16",
+      "Artículo 16. Incompatibilidades e inhibiciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-10",
+      "Artículo 10. Subcontratación de las actividades para la"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-90",
+      "Artículo 90. Situación de excedencia."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-13",
+      "Artículo 13. Incentivo fiscal para fomentar la rebaja d"
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-9",
+      "Artículo 9. Convocatoria para la selección de las vocal"
     ]
   ],
   "afectara": [
@@ -14099,6 +14183,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-18",
       "Artículo 18. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-103",
+      "Artículo 103. Enmiendas."
     ]
   ],
   "afiliado": [
@@ -14257,6 +14347,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-113",
       "Artículo 113."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de los trabajadores autónomos y "
     ]
   ],
   "afianzado": [
@@ -14635,6 +14731,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title10",
       "art-292",
       "Artículo 292. Tramitación de la iniciativa de reforma e"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-100",
+      "Artículo 100."
     ]
   ],
   "afectarse": [
@@ -14697,6 +14799,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-18",
       "Artículo 18. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "afiliados": [
@@ -15095,6 +15203,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-55",
       "Artículo 55. Explotaciones económicas propias de los Pa"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-20",
+      "Artículo 20. Obligaciones de las entidades o agrupacion"
     ]
   ],
   "afectarles": [
@@ -15475,6 +15589,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-61",
       "Artículo 61. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de concesión de las subvencio"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "afectaran": [
@@ -15801,6 +15927,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-66",
+      "Artículo 66. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "afectiva": [
@@ -16517,6 +16655,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-63",
       "Artículo 63. Ayudas para la adquisición de vivienda."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-76",
+      "Artículo 76. Incompatibilidades y deber de abstención."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-10",
+      "Artículo 10. Subcontratación de las actividades para la"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-90",
+      "Artículo 90. Situación de excedencia."
     ]
   ],
   "afluencia": [
@@ -16639,6 +16801,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "afirmada": [
@@ -17035,6 +17209,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-8",
       "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-7",
+      "Artículo 7. Reglas de comportamiento del guardia civil."
     ]
   ],
   "afirmativos": [
@@ -17061,6 +17247,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-8",
+      "Artículo 8. Toma de acuerdos."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "aforo": [
@@ -17767,6 +17971,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-253-ter",
       "Artículo 253 ter. Control y vigilancia de los retornos "
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "afecciones": [
@@ -18255,6 +18465,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-193",
       "Artículo 193. Características del aprovechamiento y det"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-146",
+      "Artículo 146."
     ]
   ],
   "afectarla": [
@@ -18785,6 +19001,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-1",
       "Artículo 1. Integración de las Direcciones Provinciales"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "afianzar": [
@@ -19315,6 +19537,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-24",
       "Artículo 24. Composición del Comité del FIEM."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "aflore": [
@@ -19441,6 +19669,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-15-septies",
       "Artículo 15 septies. Empresa matriz intermedia de la UE"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "afiliada": [
@@ -19617,6 +19851,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-6",
       "Artículo 6. Compatibilidad de las ayudas."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-213",
+      "Artículo 213."
     ]
   ],
   "afirmado": [
@@ -19797,6 +20037,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-78",
       "Artículo 78. Actuaciones."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "afrontando": [

@@ -1571,6 +1571,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-91",
       "Artículo 91. Auditoría de cuentas en las cooperativas d"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "bloqueada": [
@@ -3171,6 +3177,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-4",
       "Artículo 4. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "blas": [
@@ -3279,6 +3291,60 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "blico": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-undecimo-modificacion-de-los-puntos-3-y-5-del-apart",
+      "Artículo undécimo. Modificación de los puntos 3 y 5 del"
+    ]
+  ],
+  "blecida": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
+    ]
+  ],
+  "blicos": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimocuarto-modificacion-de-la-ley-8-1989-de-13-de",
+      "Artículo decimocuarto. Modificación de la Ley 8/1989, d"
+    ]
+  ],
+  "bles": [
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimoctavo-beneficios-fiscales-aplicables-al-iv-ce",
+      "Artículo decimoctavo. Beneficios fiscales aplica­bles a"
+    ]
+  ],
+  "blason": [
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-187",
+      "Artículo 187."
+    ]
+  ],
+  "blasones": [
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-186",
+      "Artículo 186."
     ]
   ]
 };

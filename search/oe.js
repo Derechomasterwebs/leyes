@@ -87,6 +87,12 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "title3",
       "art-16",
       "Artículo 16. Capitalidad y circunscripción de los Regis"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "oepm": [

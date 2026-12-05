@@ -7105,6 +7105,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-44",
       "Artículo 44. Revocación."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "ampararse": [
@@ -7535,6 +7541,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-13",
+      "Artículo 13. Adquisición de la condición de personal es"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title8",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "ambientales": [
@@ -9785,6 +9803,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-182",
       "Artículo 182."
+    ],
+    [
+      "BOE-A-1979-870",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-166",
+      "Artículo 166."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ampliar": [
@@ -10973,6 +11009,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-14",
       "Artículo 14. Ordenación, instrucción, evaluación y reso"
+    ],
+    [
+      "BOE-A-1979-870",
+      "title7",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "amistad": [
@@ -11343,6 +11385,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-26",
       "Artículo 26. Régimen de tesorería y créditos."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title1",
+      "art-6",
+      "Artículo 6. Inembargabilidad del patrimonio y cumplimie"
     ]
   ],
   "ampare": [
@@ -12313,6 +12373,48 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Amortización de elementos patrimoniales del"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-13",
+      "Artículo 13. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-15",
+      "Artículo 15. Ampliación del plazo de ejecución de la in"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-44",
+      "Artículo 44. Plazo de ejecución."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "ampliaran": [
@@ -12579,6 +12681,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-22",
       "Artículo 22. Incentivos a la inversión."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-33",
+      "Artículo 33. Funciones en el Pleno, en la Comisión Perm"
     ]
   ],
   "amarillo": [
@@ -13233,6 +13341,54 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-6",
       "Artículo 6. Ordenación de los niveles Intermedio y Avan"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-12",
+      "Artículo 12. De las Secciones y de las Ponencias especi"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios generales."
+    ],
+    [
+      "BOE-A-2025-24011",
+      "title2",
+      "art-7",
+      "Artículo 7. Duración."
+    ],
+    [
+      "BOE-A-2025-24011",
+      "title3",
+      "art-22",
+      "Artículo 22. Duración."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-59",
+      "Artículo 59. Modificaciones y prórroga de la vigencia d"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-60",
+      "Artículo 60. Exenciones para operaciones especiales en "
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-15",
+      "Artículo 15. Ampliación del plazo de ejecución de la in"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-15",
+      "Artículo 15. Enajenación. Requisitos y formas."
     ]
   ],
   "amortizacion": [
@@ -14553,6 +14709,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-33",
       "Artículo 33. Certificaciones sobre denominaciones."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-15",
+      "Artículo 15. Ampliación del plazo de ejecución de la in"
     ]
   ],
   "amortizar": [
@@ -14675,6 +14837,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6. Amortización según números dígitos."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-132",
+      "Artículo 132."
     ]
   ],
   "ambulancia": [
@@ -15125,6 +15293,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-61",
       "Artículo 61. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-129",
+      "Artículo 129."
     ]
   ],
   "ampliada": [
@@ -15445,6 +15619,108 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-39",
       "Artículo 39. Autorizaciones globales y supuestos especi"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos y medidas de prevención."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-14",
+      "Artículo 14. Inscripción en el Registro de Productores "
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-15",
+      "Artículo 15. Obligaciones anuales de información sobre "
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones del productor del producto."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-17",
+      "Artículo 17. Constitución y funcionamiento de los siste"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-18",
+      "Artículo 18. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones generales de los sistemas ind"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-20",
+      "Artículo 20. Disposiciones adicionales relativas a la o"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-21",
+      "Artículo 21. Convenios de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-22",
+      "Artículo 22. Acuerdos con otros operadores para la fina"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-24",
+      "Artículo 24. Garantías financieras."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title4",
+      "art-25",
+      "Artículo 25. Información a suministrar por los sistemas"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligaciones en materia de transparencia."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title4",
+      "art-28",
+      "Artículo 28. Medidas de concienciación y su financiació"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title5",
+      "art-29",
+      "Artículo 29. Colaboración y supervisión del cumplimient"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title5",
+      "art-30",
+      "Artículo 30. Inspección y control."
     ]
   ],
   "amplio": [
@@ -15693,6 +15969,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-111",
       "Artículo 111."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-43",
+      "Artículo 43. Procedimiento de concesión."
     ]
   ],
   "amparandose": [
@@ -15731,6 +16013,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
     ]
   ],
   "amplia": [
@@ -16183,6 +16471,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-24",
       "Artículo 24. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title3",
+      "art-5",
+      "Artículo 5. Ampliación de plazos para el cumplimiento d"
     ]
   ],
   "amplie": [
@@ -16269,6 +16563,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-111",
       "Artículo 111. Modificaciones no previstas en el pliego "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-13",
+      "Artículo 13. Presentación de solicitudes de ayuda."
     ]
   ],
   "amortizada": [
@@ -16319,6 +16619,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-307",
       "Artículo 307."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title4",
+      "art-25",
+      "Artículo 25. Plantilla de efectivos."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "amortizados": [
@@ -16393,6 +16717,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title3",
+      "art-20",
+      "Artículo 20. Conservación y disposición."
     ]
   ],
   "amueblados": [
@@ -16831,6 +17161,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-1968-444",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "amparara": [
@@ -16997,6 +17333,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-segundo-modificacion-del-plan-general-de-contabilid",
+      "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "ampliatorio": [
@@ -17853,6 +18213,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-69",
       "Artículo 69. Ampliación de plazos para películas benefi"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title3",
+      "art-5",
+      "Artículo 5. Ampliación de plazos para el cumplimiento d"
     ]
   ],
   "amparen": [
@@ -18321,6 +18687,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title11",
       "art-213",
       "Artículo 213. Modificación de la Ley 20/2015, de 14 de "
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "amparada": [
@@ -18987,6 +19377,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-60",
       "Artículo 60. Rentas sujetas a retención o ingreso a cue"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "amplios": [
@@ -19055,6 +19451,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7. Actualización de la cartera de servicios co"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ambulatorio": [
@@ -19117,6 +19519,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-60",
       "Artículo 60. Efectos de la denegación de entrada."
+    ],
+    [
+      "BOE-A-2006-18375",
+      "title1",
+      "art-4",
+      "Artículo 4. Asistencia sanitaria a pacientes residentes"
     ]
   ],
   "amistosos": [
@@ -19469,6 +19877,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "articulo-treinta-y-dos",
       "Artículo treinta y dos."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "amigo": [
@@ -19533,6 +19947,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-25",
       "Artículo 25. Incentivos a la inversión."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "aminoradas": [
@@ -20207,6 +20627,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-22",
       "Artículo 22. El Centro Eurolatinoamericano de Juventud."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimosexto-modificacion-de-la-ley-62-2003-de-30-de",
+      "Artículo decimosexto. Modificación de la Ley 62/2003, d"
     ]
   ],
   "amperios": [
@@ -21029,6 +21455,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de adquisición en el ámbito "
     ]
   ],
   "amigable": [
@@ -21145,6 +21577,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-21",
       "Artículo 21. Detección e intervención en el ámbito soci"
+    ],
+    [
+      "BOE-A-2006-18375",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios de distribución a las comunidades"
     ]
   ],
   "amarras": [
@@ -21593,6 +22031,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-16",
       "Artículo 16. Efectivos y plantillas reglamentarias de l"
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title4",
+      "art-25",
+      "Artículo 25. Plantilla de efectivos."
     ]
   ],
   "amosita": [
@@ -22047,6 +22497,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-25",
       "Artículo 25. Comprobación material de la inversión."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-quater",
+      "Artículo 16 quater. Procedimiento para formalizar las c"
     ]
   ],
   "ampicilina": [
@@ -22381,6 +22837,38 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "ambiguos": [
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
+    ]
+  ],
+  "amaraje": [
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ]
+  ],
+  "amoldara": [
+    [
+      "BOE-A-1986-33252",
+      "title7",
+      "art-143",
+      "Artículo 143."
+    ]
+  ],
+  "amortizarlos": [
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-47",
+      "Artículo 47."
     ]
   ]
 };

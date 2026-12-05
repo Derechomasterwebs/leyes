@@ -631,6 +631,48 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-17",
       "Artículo 17. La Subdirección General de Información, Pr"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-48",
+      "Artículo 48. Derechos."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-94",
+      "Artículo 94. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-3",
+      "Artículo 3. Destino del importe a percibir por la Liga "
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-7",
+      "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-44",
+      "Artículo 44. Planes de estudios en la enseñanza de form"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-53",
+      "Artículo 53. Historial profesional."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-6",
+      "Artículo 6. El Pleno."
     ]
   ],
   "etiquetado": [
@@ -2959,6 +3001,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-19",
       "Artículo 19. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-8",
+      "Artículo 8. Condicionantes para la utilización de códig"
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title4",
+      "art-22",
+      "Artículo 22. Unidades geográficas mayores que la zona a"
     ]
   ],
   "etapas": [
@@ -3759,6 +3813,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación de las características, diseñ"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
+      "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "etiquetada": [
@@ -5287,6 +5353,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-12",
       "Artículo 12. Objeto."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones del Comité."
     ]
   ],
   "etiquetas": [
@@ -5739,6 +5811,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-20",
       "Artículo 20. Fomento de la calidad de los servicios."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title4",
+      "art-21",
+      "Artículo 21. Términos tradicionales."
     ]
   ],
   "etico": [
@@ -6179,6 +6257,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-39",
       "Artículo 39. Composición."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-30",
+      "Artículo 30. Mecanismos para reducir el riesgo de fraud"
     ]
   ],
   "etnicas": [
@@ -6747,6 +6831,96 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-38",
       "Artículo 38. Funciones del OEBA."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title4",
+      "art-15",
+      "Artículo 15. Órganos de apoyo y asesoramiento."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-del-comite-espanol-",
+      "Artículo único. Aprobación del Reglamento del Comité Es"
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica, adscripción y régimen "
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones del Comité."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title3",
+      "art-3",
+      "Artículo 3. Composición y nombramiento de los miembros."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title3",
+      "art-5",
+      "Artículo 5. Estructura del Comité."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title3",
+      "art-7",
+      "Artículo 7. Funciones de la Presidencia y de la Vicepre"
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title3",
+      "art-8",
+      "Artículo 8. Secretaría."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title3",
+      "art-9",
+      "Artículo 9. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title3",
+      "art-10",
+      "Artículo 10. Oficina de Integridad Científica de España"
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones de la Oficina de Integridad Cien"
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title5",
+      "art-16",
+      "Artículo 16. Sesiones."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title5",
+      "art-20",
+      "Artículo 20. Grupos de trabajo y expertos."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title5",
+      "art-21",
+      "Artículo 21. Apoyo administrativo, técnico y jurídico."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title5",
+      "art-23",
+      "Artículo 23. Normativa interna de funcionamiento."
     ]
   ],
   "etiquetados": [
@@ -6839,6 +7013,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-15",
       "Art. 15. Toma de muestras."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title5",
+      "art-30",
+      "Artículo 30. Inspección y control."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligación de etiquetar."
     ]
   ],
   "etnica": [
@@ -7001,6 +7187,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-356",
       "Artículo 356."
+    ],
+    [
+      "BOE-A-1957-11398",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "etanol": [
@@ -7085,6 +7277,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones del productor del producto."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligación de etiquetar."
     ]
   ],
   "etnia": [
@@ -7719,6 +7923,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-12",
       "Artículo 12. Análisis, ensayo o diagnóstico."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "etnozootecnia": [
@@ -7751,6 +7961,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-20",
       "Artículo 20. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-quinto-tasa-por-prestacion-de-servicios-y-realizaci",
+      "Artículo quinto. Tasa por prestación de servicios y rea"
     ]
   ],
   "etysg": [
@@ -7807,6 +8023,22 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos adicionales para perros, gatos "
+    ]
+  ],
+  "etilometro": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
+    ]
+  ],
+  "etilica": [
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-57",
+      "Artículo 57. Expediente de aptitud psicofísica."
     ]
   ]
 };

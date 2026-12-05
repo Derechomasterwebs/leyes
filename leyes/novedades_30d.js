@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-05T04:02:52.423359+00:00",
+  "generado": "2026-12-05T04:32:46.426281+00:00",
   "desde": "2026-11-05",
   "hasta": "2026-12-05",
-  "total": 92,
+  "total": 93,
   "items": [
     {
       "idBoe": "BOE-A-2026-24928",
@@ -340,6 +340,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2022-16586/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2019-1789",
+      "titulo": "Real Decreto 46/2019, de 8 de febrero, por el que se regula la pesquería de atún rojo en el Atlántico Oriental y el Mediterráneo.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 19,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2019-1789/indice.js"
     },
     {
       "idBoe": "BOE-A-2018-5890",

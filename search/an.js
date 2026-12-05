@@ -7485,6 +7485,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/1988, de 5 de abr"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-119",
+      "Artículo 119. De los grupos de trabajo."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-121",
+      "Artículo 121. Ponencias especiales singulares."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-130",
+      "Artículo 130. Forma de los dictámenes."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
+      "Artículo décimo. Modificación del Reglamento sobre cond"
     ]
   ],
   "anuales": [
@@ -13659,6 +13695,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-22",
       "Artículo 22. Cuestionamiento de la competencia de organ"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title9",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title9",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title10",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "antijuridicidad": [
@@ -14097,6 +14169,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-96",
       "Artículo 96. Cesión del uso y aprovechamiento de bienes"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-101",
+      "Artículo 101. Forma de despachar."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-112",
+      "Artículo 112. De la Comisión Permanente."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-113",
+      "Artículo 113. De la Comisión de Estudios."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-13",
+      "Artículo 13. Reuniones."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "analizar": [
@@ -16409,6 +16511,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-21",
       "Artículo 21. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-17",
+      "Artículo 17. Informes personales."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-68",
+      "Artículo 68. Evaluaciones para el ascenso por clasifica"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "anticipar": [
@@ -16753,6 +16879,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-20",
       "Artículo 20. Implantación de las enseñanzas elementales"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "animales": [
@@ -18787,6 +18919,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-28",
       "Artículo 28. Comercialización efectiva."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-79",
+      "Artículo 79. Encargado del Registro."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-95",
+      "Artículo 95."
     ]
   ],
   "anomalias": [
@@ -19137,6 +19287,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-26",
       "Artículo 26. Obligaciones de los organismos de control "
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "anuncios": [
@@ -21221,6 +21377,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-20",
+      "Artículo 20. Otros requisitos generales de los aspirant"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-56",
+      "Artículo 56. Acceso a los cursos de especialización."
     ]
   ],
   "anuncio": [
@@ -22191,6 +22365,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-22",
       "Artículo 22. Evaluación y seguimiento de la sostenibili"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-18",
+      "Artículo 18. Principio general."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-25",
+      "Artículo 25. Aportación de documentación."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "anulados": [
@@ -22343,6 +22535,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "articulo-sesenta-y-tres",
       "Artículo sesenta y tres"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-199",
+      "Artículo 199."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title9",
+      "art-77",
+      "Artículo 77."
     ]
   ],
   "aneca": [
@@ -28319,6 +28529,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-103",
       "Artículo 103."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-21",
+      "Artículo 21. Justificación de los gastos y solicitud de"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title5",
+      "art-22",
+      "Artículo 22. El plan de acción anual."
     ]
   ],
   "anadir": [
@@ -28681,6 +28903,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-101",
+      "Artículo 101. Forma de despachar."
+    ],
+    [
+      "BOE-A-2026-7967",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-5-2011-de-29-de-marz",
+      "Artículo tercero. Modificación de la Ley 5/2011, de 29 "
     ]
   ],
   "anulabilidad": [
@@ -28821,6 +29055,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-23",
       "Artículo 23. Modificaciones registrales."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "aneja": [
@@ -29621,6 +29861,48 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-30",
       "Artículo 30. Modificación de la Ley 38/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-17",
+      "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title7",
+      "art-30",
+      "Artículo 30. Régimen de contratación y actuaciones como"
+    ],
+    [
+      "BOE-A-1979-870",
+      "title6",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-129",
+      "Artículo 129."
     ]
   ],
   "antecedentes": [
@@ -30621,6 +30903,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-11",
       "Artículo 11. Estructura para la docencia en el área de "
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title8",
+      "art-73",
+      "Artículo 73. Evaluación de los centros docentes."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title8",
+      "art-37",
+      "Artículo 37. Régimen presupuestario."
     ]
   ],
   "analogas": [
@@ -33867,6 +34161,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "anejo": [
@@ -35221,6 +35521,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "antiguo": [
@@ -35571,6 +35895,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-8",
       "Artículo 8. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-55",
+      "Artículo 55. Posesión."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-67",
+      "Artículo 67. Sustitución."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "analoga": [
@@ -38521,6 +38863,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-22",
       "Artículo 22. Obligaciones de información de los prestad"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-69",
+      "Artículo 69. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-23",
+      "Artículo 23. Comprobación y control."
+    ],
+    [
+      "BOE-A-1957-11398",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "anticiparse": [
@@ -39413,6 +39779,60 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-72",
       "Artículo 72. Concesión directa de subvenciones a entida"
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-7",
+      "Artículo 7. Formalización y pago de las subvenciones a "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-17",
+      "Artículo 17. Anticipos de pago."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión directa de subvenciones a Socieda"
+    ],
+    [
+      "BOE-A-2020-13491",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-17",
+      "Artículo 17. Pago de las subvenciones."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-27",
+      "Artículo 27. Pago de impuestos en intervenciones de coo"
     ]
   ],
   "anadiendose": [
@@ -40439,6 +40859,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "articulo-veinticuatro-determinacion-inicial-de-haberes-de-cl",
       "Artículo veinticuatro. Determinación inicial de haberes"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-19",
+      "Artículo 19. Obligaciones comunes a todas las entidades"
     ]
   ],
   "anticipo": [
@@ -41775,6 +42207,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-29",
       "Artículo 29. Designación de auditor de cuentas."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "anejas": [
@@ -41921,6 +42359,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-62",
       "Artículo 62. Percepciones anejas a las pensiones de Cla"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "anotaciones": [
@@ -42957,6 +43401,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-21",
+      "Artículo 21. Elección de la Presidencia: votación, escr"
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-14",
+      "Artículo 14. Personal encargado del aparato."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
     ]
   ],
   "analizadas": [
@@ -43287,6 +43755,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-42",
       "Artículo 42. Conflicto de intereses con la cooperativa."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title9",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "anormalmente": [
@@ -43627,6 +44101,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-24",
       "Artículo 24. Forma y contenido de la convocatoria."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "anadido": [
@@ -44821,6 +45301,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-17",
       "Artículo 17. La División Cultural."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "anormales": [
@@ -44961,6 +45447,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-22",
       "Artículo 22. Sistema financiero."
+    ],
+    [
+      "BOE-A-1979-870",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "anadirse": [
@@ -45089,6 +45587,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "anunciados": [
@@ -45371,6 +45875,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-52",
+      "Artículo 52. Plazos y trámites."
     ]
   ],
   "antecedente": [
@@ -45469,6 +45979,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "articulo-cincuenta-y-uno",
       "Artículo cincuenta y uno"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-164",
+      "Artículo 164."
     ]
   ],
   "anonimato": [
@@ -45883,6 +46405,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-126-quinquies",
       "Artículo 126 quinquies. Conservación, mantenimiento e i"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-21",
+      "Artículo 21. Normas generales de evaluación."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-60",
+      "Artículo 60. Normas generales."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-18",
+      "Artículo 18. Constitución, autorización y funcionamient"
     ]
   ],
   "antiguedades": [
@@ -46071,6 +46611,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title12",
       "art-214",
       "Artículo 214. Modificación de la Ley 37/1992, de 28 de "
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "anuarios": [
@@ -46333,6 +46879,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-31",
       "Artículo 31. Acogida de los solicitantes de protección "
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-18",
+      "Artículo 18. Justificación de los gastos y pagos."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación y pago de la ayuda destinada"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-17",
+      "Artículo 17. Pago de las subvenciones."
     ]
   ],
   "anticipadas": [
@@ -46473,6 +47037,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-81",
       "Artículo 81. Reembolsos del Estado al Crédito Oficial."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "anomalo": [
@@ -46951,6 +47521,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-25",
+      "Artículo 25. Devolución a iniciativa del perceptor."
     ]
   ],
   "anatomia": [
@@ -47237,6 +47813,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Áreas de conocimiento."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-4",
+      "Artículo 4. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-67",
+      "Artículo 67. Evaluaciones para el ascenso por elección."
     ]
   ],
   "anadirla": [
@@ -47547,6 +48135,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de la Policía."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-19",
+      "Artículo 19. Obligaciones comunes a todas las entidades"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title4",
+      "art-16",
+      "Artículo 16. Las Direcciones Funcionales."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title8",
+      "art-38",
+      "Artículo 38. Contabilidad."
     ]
   ],
   "angulo": [
@@ -48295,6 +48901,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-107",
+      "Artículo 107. Anotación y cancelación."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-58",
+      "Artículo 58. Registro de personal."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-154",
+      "Artículo 154."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-160",
+      "Artículo 160."
     ]
   ],
   "anotada": [
@@ -49595,6 +50225,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "anunciandolo": [
@@ -49853,6 +50489,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-16",
       "Artículo 16. Plazos de presentación."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title6",
+      "art-64",
+      "Artículo 64. Medidas relativas a los procesos de selecc"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "anteiglesias": [
@@ -49981,6 +50629,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "antiguas": [
@@ -50097,6 +50757,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-12",
       "Artículo 12. Secretaría General de MUFACE."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-148",
+      "Artículo 148."
     ]
   ],
   "animacion": [
@@ -50521,6 +51187,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-215",
+      "Artículo 215."
     ]
   ],
   "anular": [
@@ -50727,6 +51405,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-107",
+      "Artículo 107. Anotación y cancelación."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-20",
+      "Artículo 20. Graduación de incumplimientos, penalizacio"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-54",
+      "Artículo 54. Hoja de servicios."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-215",
+      "Artículo 215."
     ]
   ],
   "ancianidad": [
@@ -51063,6 +51765,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-83-bis",
       "Artículo 83 bis. Planes de igualdad cooperativos."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-20",
+      "Artículo 20. Obligaciones de las entidades o agrupacion"
     ]
   ],
   "anticipen": [
@@ -51145,6 +51853,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-98",
       "Artículo 98. Definición y competencias."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-30",
+      "Artículo 30. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-22",
+      "Artículo 22. Lucha contra el fraude."
     ]
   ],
   "antarticas": [
@@ -52081,6 +52801,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title16",
       "art-184",
       "Artículo 184. Anualidades y tasa de mantenimiento."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "anatomicas": [
@@ -52423,6 +53149,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-28",
       "Artículo 28. Seguimiento y evaluación de los proyectos "
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-quater",
+      "Artículo 16 quater. Procedimiento para formalizar las c"
     ]
   ],
   "anticipaciones": [
@@ -52743,6 +53475,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "andamios": [
@@ -52923,6 +53667,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Clases de cooperativas."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-9",
+      "Artículo 9. Referencia al Estado miembro."
     ]
   ],
   "antieconomicos": [
@@ -52993,6 +53743,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-16",
       "Artículo 16. Contenido de las certificaciones académica"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
     ]
   ],
   "analiticos": [
@@ -53301,6 +54057,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-83-bis",
       "Artículo 83 bis. Planes de igualdad cooperativos."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title3",
+      "art-14",
+      "Articulo 14. Procedimiento de control de la veracidad d"
     ]
   ],
   "analcoholica": [
@@ -53693,6 +54455,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-81",
       "Art. 81."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-107",
+      "Artículo 107. Votos particulares."
     ]
   ],
   "antedichos": [
@@ -54007,6 +54775,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "articulo-dieciseis",
       "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "antivertido": [
@@ -54253,6 +55033,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-94",
       "Artículo 94. Licencias obligatorias para poner remedio "
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-22",
+      "Artículo 22. Acuerdos con otros operadores para la fina"
     ]
   ],
   "anillas": [
@@ -55529,6 +56315,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-54",
       "Artículo 54. etirada del mercado."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-17",
+      "Artículo 17. Informes personales."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-12",
+      "Artículo 12. Adscripción de bienes inmuebles a las enti"
     ]
   ],
   "ancla": [
@@ -55697,6 +56495,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-11",
       "Artículo 11. Laboratorios."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "antropogenicas": [
@@ -55787,6 +56597,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-32-5",
       "Artículo 32. Otros usos."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title3",
+      "art-14",
+      "Articulo 14. Procedimiento de control de la veracidad d"
     ]
   ],
   "anonimos": [
@@ -56621,6 +57437,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-51",
       "Artículo 51. Escrutinio. Proclamación de los resultados"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "anormalidades": [
@@ -56691,6 +57513,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-94",
       "Artículo 94. Copias de respaldo y recuperación."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "anonimizado": [
@@ -56713,6 +57553,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones subvencionables. Requisitos y p"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-13",
+      "Artículo 13. Gastos subvencionables."
     ]
   ],
   "anulable": [
@@ -56839,6 +57691,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa por reserva del dominio público radio"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "antedicha": [
@@ -56877,6 +57735,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-88",
       "Artículo 88. Deslinde."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title9",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "analogias": [
@@ -57197,6 +58061,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "antisepticos": [
@@ -57219,6 +58089,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-19",
       "Artículo 19. Clasificación, envasado y etiquetado de bi"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-septimo-tasa-por-los-servicios-de-inspeccion-y-cont",
+      "Artículo séptimo. Tasa por los servicios de inspección "
     ]
   ],
   "antiincrustantes": [
@@ -57265,6 +58141,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "articulo-ciento-ocho",
       "Artículo ciento ocho"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento general para la adquisición."
     ]
   ],
   "anota": [
@@ -58129,6 +59011,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-39",
       "Artículo 39. Declaración del pase a la situación de res"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-80",
+      "Artículo 80. Asignación de destinos."
     ]
   ],
   "anejamiento": [
@@ -58273,6 +59161,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones subvencionables. Requisitos y p"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-13",
+      "Artículo 13. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-20",
+      "Artículo 20. Graduación de incumplimientos, penalizacio"
     ]
   ],
   "anticompetitiva": [
@@ -58697,6 +59603,76 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-7",
       "Artículo 7. Actas de ensayo."
+    ]
+  ],
+  "analizador": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
+    ]
+  ],
+  "anaerobias": [
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ]
+  ],
+  "anfitrionas": [
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones subvencionables. Requisitos y p"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-13",
+      "Artículo 13. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-15",
+      "Artículo 15. Obligaciones de las beneficiarias y subcon"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-20",
+      "Artículo 20. Graduación de incumplimientos, penalizacio"
+    ]
+  ],
+  "anfitriona": [
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones subvencionables. Requisitos y p"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-13",
+      "Artículo 13. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ]
+  ],
+  "anales": [
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-197",
+      "Artículo 197."
     ]
   ]
 };

@@ -2009,6 +2009,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-5",
       "Artículo 5. Liberalización de servicios."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
+      "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-11",
+      "Artículo 11. Lanzamiento en el entorno de las infraestr"
     ]
   ],
   "aereas": [
@@ -2365,6 +2377,90 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-5",
       "Artículo 5. Liberalización de servicios."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-7",
+      "Artículo 7. Lanzamiento de objetos o rociado, remolque,"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-9",
+      "Artículo 9. Vuelos en formación."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-13",
+      "Artículo 13. Aplicación del régimen de servidumbres aer"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-18",
+      "Artículo 18. Zonas prohibidas y restringidas para la De"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-19",
+      "Artículo 19. Zonas restringidas para la protección medi"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-20",
+      "Artículo 20. Zonas restringidas al vuelo fotográfico."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title5",
+      "art-25",
+      "Artículo 25. Separación mínima entre vehículos y aerona"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-27",
+      "Artículo 27. Planes de vuelo."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-30",
+      "Artículo 30. Visibilidad de vuelo en espacio F y G, inf"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-33",
+      "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-47",
+      "Artículo 47. Exenciones para operaciones especiales."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-55",
+      "Artículo 55. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "aeronaves": [
@@ -3731,6 +3827,114 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-127",
       "Artículo 127."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title5",
+      "art-19",
+      "Artículo 19. Prestaciones públicas por salida de pasaje"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-12",
+      "Artículo 12. Coordinación operativa del proveedor de se"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title5",
+      "art-25",
+      "Artículo 25. Separación mínima entre vehículos y aerona"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-31",
+      "Artículo 31. Vuelo nocturno con reglas de vuelo visual."
     ]
   ],
   "aeroportuarios": [
@@ -5849,6 +6053,348 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-13",
       "Artículo 13. Rentas obtenidas en territorio español."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-7",
+      "Artículo 7. Lanzamiento de objetos o rociado, remolque,"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-8",
+      "Artículo 8. Vaciado de combustible en vuelo."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-19",
+      "Artículo 19. Zonas restringidas para la protección medi"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligación de las aeronaves en el agua de "
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-28",
+      "Artículo 28. Aviso de llegada a efectos de expiración d"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-32",
+      "Artículo 32. Acceso de vuelos VFR por encima del nivel "
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-39",
+      "Artículo 39. Servicio automático de información termina"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title9",
+      "art-41",
+      "Artículo 41. Indicación por parte de la aeronave de la "
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title10",
+      "art-42",
+      "Artículo 42. Idioma de las comunicaciones tierra-aire."
     ]
   ],
   "aereos": [
@@ -6187,6 +6733,54 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-12",
       "Artículo 12. Puertos y aeropuertos."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-quinto-tasa-por-prestacion-de-servicios-y-realizaci",
+      "Artículo quinto. Tasa por prestación de servicios y rea"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-7",
+      "Artículo 7. Lanzamiento de objetos o rociado, remolque,"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-30",
+      "Artículo 30. Visibilidad de vuelo en espacio F y G, inf"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-37",
+      "Artículo 37. Procedimientos operativos del proveedor de"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title10",
+      "art-42",
+      "Artículo 42. Idioma de las comunicaciones tierra-aire."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-47",
+      "Artículo 47. Exenciones para operaciones especiales."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-52",
+      "Artículo 52. Procedimiento."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "aeronautica": [
@@ -6435,6 +7029,108 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Integración en el Instituto Nacional de Téc"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title2",
+      "art-3",
+      "Artículo 3. Potestades administrativas y relaciones con"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias y procedimiento."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-9",
+      "Artículo 9. Vuelos en formación."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-11",
+      "Artículo 11. Lanzamiento en el entorno de las infraestr"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructuras de espacio aéreo asociadas a l"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-18",
+      "Artículo 18. Zonas prohibidas y restringidas para la De"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-19",
+      "Artículo 19. Zonas restringidas para la protección medi"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-24",
+      "Artículo 24. Eficacia."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligación de las aeronaves en el agua de "
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-27",
+      "Artículo 27. Planes de vuelo."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-28",
+      "Artículo 28. Aviso de llegada a efectos de expiración d"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-31",
+      "Artículo 31. Vuelo nocturno con reglas de vuelo visual."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-36",
+      "Artículo 36. Determinación de las clases de espacio aér"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-37",
+      "Artículo 37. Procedimientos operativos del proveedor de"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-53",
+      "Artículo 53. Fin del procedimiento."
     ]
   ],
   "aerodromo": [
@@ -6503,6 +7199,72 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-11",
+      "Artículo 11. Lanzamiento en el entorno de las infraestr"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-12",
+      "Artículo 12. Coordinación operativa del proveedor de se"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-13",
+      "Artículo 13. Aplicación del régimen de servidumbres aer"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title5",
+      "art-25",
+      "Artículo 25. Separación mínima entre vehículos y aerona"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-31",
+      "Artículo 31. Vuelo nocturno con reglas de vuelo visual."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-36",
+      "Artículo 36. Determinación de las clases de espacio aér"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title9",
+      "art-40",
+      "Artículo 40. Programa Nacional de Seguridad para la Avi"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title10",
+      "art-42",
+      "Artículo 42. Idioma de las comunicaciones tierra-aire."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-48",
+      "Artículo 48. Informes."
     ]
   ],
   "aerodromos": [
@@ -6631,6 +7393,36 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title5",
+      "art-25",
+      "Artículo 25. Separación mínima entre vehículos y aerona"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-31",
+      "Artículo 31. Vuelo nocturno con reglas de vuelo visual."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-36",
+      "Artículo 36. Determinación de las clases de espacio aér"
     ]
   ],
   "aesa": [
@@ -6815,6 +7607,54 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-82",
       "Artículo 82. Modificación de la Ley 4/1990, de 29 de ju"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-5",
+      "Artículo 5. Alturas mínimas sobre aglomeraciones."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-11",
+      "Artículo 11. Lanzamiento en el entorno de las infraestr"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-13",
+      "Artículo 13. Aplicación del régimen de servidumbres aer"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-18",
+      "Artículo 18. Zonas prohibidas y restringidas para la De"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-33",
+      "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-35",
+      "Artículo 35. Autorización de vuelos a niveles inferiore"
     ]
   ],
   "aeroespaciales": [
@@ -7097,6 +7937,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-5",
       "Artículo 5. Secretaría de Estado de Medio Ambiente."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, adscripción y fines de la Agenc"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias y funciones."
     ]
   ],
   "aerotransportados": [
@@ -8379,6 +9231,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-67",
       "Artículo 67. Régimen Jurídico de la Sociedad Estatal pa"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-24",
+      "Artículo 24. Eficacia."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title10",
+      "art-42",
+      "Artículo 42. Idioma de las comunicaciones tierra-aire."
     ]
   ],
   "aeronautico": [
@@ -8513,6 +9389,120 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-32",
+      "Artículo 32. Acceso de vuelos VFR por encima del nivel "
     ]
   ],
   "aeronavegabilidad": [
@@ -8613,6 +9603,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "aei": [
@@ -8621,6 +9617,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Estrategia Industrial "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "aerotransportado": [
@@ -9525,6 +10533,34 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
+    ]
+  ],
+  "aeeu": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
+    ]
+  ],
+  "aeroterrestres": [
+    [
+      "BOE-A-2018-15406",
+      "title10",
+      "art-42",
+      "Artículo 42. Idioma de las comunicaciones tierra-aire."
     ]
   ]
 };

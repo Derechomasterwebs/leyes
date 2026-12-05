@@ -580,5 +580,13 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "art-263-bis",
       "Artículo 263 bis. Normas de actuación para vertidos que"
     ]
+  ],
+  "ip05": [
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-duodecimo-modificacion-de-la-instruccion-tecnica-co",
+      "Artículo duodécimo. Modificación de la instrucción técn"
+    ]
   ]
 };

@@ -615,6 +615,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-30",
       "Artículo 30. Incumplimiento formal."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "vulneracion": [
@@ -2321,6 +2327,114 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title11",
       "art-75",
       "Artículo 75. Medidas de apoyo del Instituto Geográfico "
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
+      "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-5",
+      "Artículo 5. Alturas mínimas sobre aglomeraciones."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-7",
+      "Artículo 7. Lanzamiento de objetos o rociado, remolque,"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-9",
+      "Artículo 9. Vuelos en formación."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructuras de espacio aéreo asociadas a l"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-18",
+      "Artículo 18. Zonas prohibidas y restringidas para la De"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-19",
+      "Artículo 19. Zonas restringidas para la protección medi"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-20",
+      "Artículo 20. Zonas restringidas al vuelo fotográfico."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-30",
+      "Artículo 30. Visibilidad de vuelo en espacio F y G, inf"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-31",
+      "Artículo 31. Vuelo nocturno con reglas de vuelo visual."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-32",
+      "Artículo 32. Acceso de vuelos VFR por encima del nivel "
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-33",
+      "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-35",
+      "Artículo 35. Autorización de vuelos a niveles inferiore"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-37",
+      "Artículo 37. Procedimientos operativos del proveedor de"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-38",
+      "Artículo 38. Mínimas de separación entre vuelos."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title10",
+      "art-42",
+      "Artículo 42. Idioma de las comunicaciones tierra-aire."
     ]
   ],
   "vuelo": [
@@ -2779,6 +2893,174 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinación de la legislación aplicable e"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-5",
+      "Artículo 5. Alturas mínimas sobre aglomeraciones."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-7",
+      "Artículo 7. Lanzamiento de objetos o rociado, remolque,"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-8",
+      "Artículo 8. Vaciado de combustible en vuelo."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-9",
+      "Artículo 9. Vuelos en formación."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructuras de espacio aéreo asociadas a l"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-20",
+      "Artículo 20. Zonas restringidas al vuelo fotográfico."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-23",
+      "Artículo 23. Competencias sobre volúmenes de espacio aé"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-27",
+      "Artículo 27. Planes de vuelo."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-28",
+      "Artículo 28. Aviso de llegada a efectos de expiración d"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-30",
+      "Artículo 30. Visibilidad de vuelo en espacio F y G, inf"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-31",
+      "Artículo 31. Vuelo nocturno con reglas de vuelo visual."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-32",
+      "Artículo 32. Acceso de vuelos VFR por encima del nivel "
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-33",
+      "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-34",
+      "Artículo 34. Altura mínima de vuelo."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-35",
+      "Artículo 35. Autorización de vuelos a niveles inferiore"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-37",
+      "Artículo 37. Procedimientos operativos del proveedor de"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title10",
+      "art-42",
+      "Artículo 42. Idioma de las comunicaciones tierra-aire."
     ]
   ],
   "vulneran": [
@@ -3017,6 +3299,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-128",
       "Artículo 128."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimoseptimo-beneficios-fiscales-aplicables-a-gali",
+      "Artículo decimoséptimo. Beneficios fiscales aplicables "
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinación de la legislación aplicable e"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title3",
+      "art-11",
+      "Artículo 11. Concesión directa de subvenciones para tit"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "vulnerabilidad": [
@@ -3989,6 +4295,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-primero-regimen-local",
       "Artículo primero. Régimen Local."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-215",
+      "Artículo 215."
     ]
   ],
   "vulneradas": [
@@ -4201,6 +4513,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-98",
       "Artículo 98. Catálogos electrónicos."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
     ]
   ],
   "vuelen": [
@@ -4209,6 +4527,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-20",
       "Artículo 20. Hecho imponible."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "vulnerable": [
@@ -4607,6 +4931,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "articulo-setenta-y-tres",
       "Artículo setenta y tres"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-29",
+      "Artículo 29. Confidencialidad y protección de datos de "
     ]
   ],
   "vulnerabilidades": [
@@ -4651,6 +4981,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-67",
       "Artículo 67. Servicio Ejecutivo de la Comisión."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-74",
+      "Artículo 74. Principios básicos de conducta."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-77",
+      "Artículo 77. Bienes y derechos patrimoniales."
     ]
   ],
   "vuelven": [
@@ -4771,6 +5113,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-7",
       "Artículo 7. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-4",
+      "Artículo 4. Juramento o promesa ante la Bandera de Espa"
     ]
   ],
   "vuestros": [
@@ -4779,6 +5127,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-7",
       "Artículo 7. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-4",
+      "Artículo 4. Juramento o promesa ante la Bandera de Espa"
     ]
   ],
   "vuestro": [
@@ -4787,6 +5141,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-7",
       "Artículo 7. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-4",
+      "Artículo 4. Juramento o promesa ante la Bandera de Espa"
     ]
   ],
   "vuestras": [
@@ -4795,6 +5155,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-7",
       "Artículo 7. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-4",
+      "Artículo 4. Juramento o promesa ante la Bandera de Espa"
     ]
   ],
   "vulneradora": [
@@ -4853,6 +5219,14 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-136",
       "Artículo 136."
+    ]
+  ],
+  "vuela": [
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-8",
+      "Artículo 8. Vaciado de combustible en vuelo."
     ]
   ]
 };

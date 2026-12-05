@@ -2561,6 +2561,48 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-4",
       "Artículo 4. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title4",
+      "art-16",
+      "Artículo 16. Las Direcciones Funcionales."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Agenda 2030."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-5",
+      "Artículo 5. La Presidencia y las vicepresidencias."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-6",
+      "Artículo 6. El Pleno."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-17",
+      "Artículo 17. Coordinación con el Grupo Interministerial"
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-19",
+      "Artículo 19. Observatorio de Gobierno Abierto."
     ]
   ],
   "gozando": [
@@ -2835,6 +2877,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "gobiernos": [
@@ -3179,6 +3239,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-4",
       "Artículo 4. Exigencia de autorización."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-89",
+      "Artículo 89. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "goce": [
@@ -3577,6 +3655,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-97",
       "Artículo 97. Régimen económico."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-220",
+      "Artículo 220."
     ]
   ],
   "gozara": [
@@ -4023,6 +4107,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title8",
       "art-255",
       "Artículo 255. Beneficios."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title6",
+      "art-63",
+      "Artículo 63. Conceptos generales."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "gozan": [
@@ -4475,6 +4577,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "goza": [
@@ -4639,6 +4759,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-6",
       "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y ámbito."
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, adscripción y denominación."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gocen": [
@@ -5049,6 +5187,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-61",
       "Artículo 61. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-17-ter",
+      "Artículo 17 ter. Capacidad."
     ]
   ],
   "gob": [
@@ -5243,6 +5387,90 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-15",
       "Artículo 15. Protección de datos de carácter personal y"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-11",
+      "Artículo 11. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-13",
+      "Artículo 13. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-17",
+      "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-21",
+      "Artículo 21. Justificación de los gastos y solicitud de"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-29",
+      "Artículo 29. Confidencialidad y protección de datos de "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-30",
+      "Artículo 30. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-7",
+      "Artículo 7. Convocatoria y presentación de solicitudes "
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-10",
+      "Artículo 10. Presentación y priorización de las solicit"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisión de valoración, criterios de valor"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-9",
+      "Artículo 9. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-15",
+      "Artículo 15. Resolución."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-22",
+      "Artículo 22. Lucha contra el fraude."
     ]
   ],
   "goya": [
@@ -5691,6 +5919,36 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-346",
       "Artículo 346."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-196",
+      "Artículo 196."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-131",
+      "Artículo 131."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-166",
+      "Artículo 166."
     ]
   ],
   "goma": [
@@ -5899,6 +6157,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
+      "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
     ]
   ],
   "gondola": [
@@ -6065,6 +6329,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-17",
       "Artículo 17. Ayuda extraordinaria para compensar la pér"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de cuotas."
     ]
   ],
   "gobernacion": [
@@ -6169,6 +6439,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-143",
+      "Artículo 143."
     ]
   ],
   "gobernadores": [
@@ -6795,6 +7071,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "gozado": [

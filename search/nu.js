@@ -6213,6 +6213,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-291",
       "Artículo 291."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "numericos": [
@@ -7891,6 +7897,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-21",
+      "Artículo 21. Elección de la Presidencia: votación, escr"
     ]
   ],
   "nulos": [
@@ -8439,6 +8451,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-5",
       "Artículo 5. Eficacia del Registro."
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title4",
+      "art-15",
+      "Artículo 15. Adopción excepcional de acuerdos."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "numerosa": [
@@ -8663,6 +8687,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "nuclear": [
@@ -10239,6 +10287,60 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-64",
       "Artículo 64. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-36",
+      "Artículo 36. Consejeros electivos."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-45",
+      "Artículo 45. Bajas."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-52",
+      "Artículo 52. Renuncias a los cursos de capacitación."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-74",
+      "Artículo 74. Declaración de no aptitud para el ascenso."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title7",
+      "art-101",
+      "Artículo 101. Insuficiencia temporal de condiciones psi"
+    ],
+    [
+      "BOE-A-2020-11416",
+      "title1",
+      "art-9",
+      "Artículo 9. Prestación extraordinaria para personas con"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "numerosas": [
@@ -10487,6 +10589,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "nucleo": [
@@ -10933,6 +11059,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title6",
+      "art-122",
+      "Artículo 122."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "numerados": [
@@ -11889,6 +12033,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title11",
       "art-39",
       "Artículo 39. Patrimonio."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-6",
+      "Artículo 6. Secretaría General de Consumo y Juego."
     ]
   ],
   "numerador": [
@@ -12613,6 +12763,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del artículo 32 de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-15",
+      "Artículo 15. Permisos de conducción."
     ]
   ],
   "nucleares": [
@@ -13157,6 +13313,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-6",
       "Artículo 6. Amortización según números dígitos."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "num": [
@@ -13307,6 +13469,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-43",
       "Artículo 43. Uso obligatorio."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-31",
+      "Artículo 31. Vuelo nocturno con reglas de vuelo visual."
     ]
   ],
   "nutricional": [
@@ -13925,6 +14093,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title10",
       "art-219",
       "Artículo 219."
+    ],
+    [
+      "BOE-A-2026-7966",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo segundo. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "numerales": [
@@ -13963,6 +14137,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-47",
       "Artículo 47. Condiciones fiscales de las Entidades Loca"
+    ],
+    [
+      "BOE-A-2026-7966",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo segundo. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "nudos": [
@@ -14213,6 +14393,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title25",
       "art-983",
       "Artículo 983."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-27",
+      "Artículo 27. Sustitución."
     ]
   ],
   "nuestra": [
@@ -14355,6 +14541,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
     ]
   ],
   "nutritiva": [
@@ -14527,6 +14719,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-45",
       "Artículo 45. Agroecología: Ecorrégimen de espacios de b"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "numera": [
@@ -14925,6 +15123,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "numerado": [
@@ -15017,6 +15221,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-353",
       "Artículo 353. Tramitación de la solicitud."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-123",
+      "Artículo 123. Remisión de las consultas."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "numeraran": [
@@ -15521,6 +15737,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-31",
       "Artículo 31. Tratamiento de llamadas telefónicas."
+    ]
+  ],
+  "nutritivos": [
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ]
 };

@@ -4055,6 +4055,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-78-bis",
       "Artículo 78 bis. Declaración Responsable para actividad"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Granjas o instalaciones de cría de atún"
     ]
   ],
   "biologica": [
@@ -4351,6 +4357,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-20",
+      "Artículo 20. Otros requisitos generales de los aspirant"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-44",
+      "Artículo 44. Aplazamientos."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-45",
+      "Artículo 45. Bajas."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title6",
+      "art-63",
+      "Artículo 63. Conceptos generales."
     ]
   ],
   "bilaterales": [
@@ -4815,6 +4845,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2006-18375",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividades objeto de compensación por el F"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title3",
+      "art-33",
+      "Artículo 33. Objeto y régimen jurídico."
     ]
   ],
   "biologicas": [
@@ -5305,6 +5347,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-128",
       "Artículo 128."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "billetes": [
@@ -5903,6 +5951,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-206",
       "Artículo 206. Órganos de negociación."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title3",
+      "art-9",
+      "Artículo 9. Comisión Permanente."
     ]
   ],
   "biblioteca": [
@@ -6457,6 +6511,54 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-61",
+      "Artículo 61. Atribuciones de régimen interior."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-82",
+      "Artículo 82. Sus funciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-83",
+      "Artículo 83. Funcionarios de la Biblioteca."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-85",
+      "Artículo 85. Servicio de Biblioteca."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-86",
+      "Artículo 86. Servicio de Publicaciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-120",
+      "Artículo 120. Ponencias especiales."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title4",
+      "art-144",
+      "Artículo 144. Memoria."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
     ]
   ],
   "bibliotecas": [
@@ -7107,6 +7209,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-81",
+      "Artículo 81. Archivero-Bibliotecario."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-82",
+      "Artículo 82. Sus funciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-83",
+      "Artículo 83. Funcionarios de la Biblioteca."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title4",
+      "art-12",
+      "Artículo 12. Sistema de ayudas extraordinarias al secto"
     ]
   ],
   "biotica": [
@@ -8087,6 +8213,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-10",
       "Artículo 10. Dirección de la Biblioteca Nacional de Esp"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-81",
+      "Artículo 81. Archivero-Bibliotecario."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-82",
+      "Artículo 82. Sus funciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-83",
+      "Artículo 83. Funcionarios de la Biblioteca."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-86",
+      "Artículo 86. Servicio de Publicaciones."
     ]
   ],
   "bibliografico": [
@@ -8313,6 +8463,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-2",
       "Artículo 2. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title4",
+      "art-12",
+      "Artículo 12. Sistema de ayudas extraordinarias al secto"
     ]
   ],
   "biometricos": [
@@ -8857,6 +9013,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "bic": [
@@ -9603,6 +9765,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-239",
       "Artículo 239."
+    ],
+    [
+      "BOE-A-2024-18182",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de la actividad preventiva."
     ]
   ],
   "bibliografia": [
@@ -10569,6 +10737,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "biocombustible": [
@@ -11445,6 +11619,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-7",
       "Artículo 7. Otras obligaciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "biomedica": [
@@ -11563,6 +11743,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-17",
       "Artículo 17. Lenguas de los documentos básicos."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-201",
+      "Artículo 201."
     ]
   ],
   "bilingues": [
@@ -11795,6 +11981,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-26",
       "Artículo 26. Fomento de la capacidad de absorción de lo"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "bicicleta": [
@@ -12455,6 +12653,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
       "Artículo segundo. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "biosfera": [
@@ -12657,6 +12861,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-50",
       "Artículo 50. Requisitos para la modificación de retribu"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
+      "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
     ]
   ],
   "bibliometricos": [
@@ -13399,6 +13609,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-18-bis",
       "Artículo 18 bis. La Dirección de Tecnologías Disruptiva"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "bia": [
@@ -13853,6 +14069,22 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "bioproductos": [
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ]
+  ],
+  "bienio": [
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ]
 };

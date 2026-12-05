@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["ao"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-quinto-tasa-por-prestacion-de-servicios-y-realizaci",
+      "Artículo quinto. Tasa por prestación de servicios y rea"
     ]
   ],
   "aot": [

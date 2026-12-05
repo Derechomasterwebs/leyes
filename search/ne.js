@@ -4913,6 +4913,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-33",
       "Artículo 33. Solicitud y autorización de proyectos."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-19",
+      "Artículo 19. Zonas restringidas para la protección medi"
     ]
   ],
   "necesario": [
@@ -10803,6 +10809,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-98",
       "Artículo 98. Catálogos electrónicos."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "negra": [
@@ -11805,6 +11817,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-22",
       "Artículo 22. Principios generales."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title4",
+      "art-26",
+      "Artículo 26. Adquisición, conservación y disposición de"
     ]
   ],
   "negociados": [
@@ -12431,6 +12455,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-61",
       "Artículo 61. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen jurídico aplicable a los procedimi"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-segundo-modificacion-del-plan-general-de-contabilid",
+      "Artículo segundo. Modificación del Plan General de Cont"
     ]
   ],
   "negociadora": [
@@ -14883,6 +14925,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-8",
+      "Artículo 8. Vaciado de combustible en vuelo."
     ]
   ],
   "negociar": [
@@ -15467,6 +15515,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-42",
       "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "neonato": [
@@ -16907,6 +16961,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-73",
+      "Artículo 73. Deberes generales."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-94",
+      "Artículo 94. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title3",
+      "art-34",
+      "Artículo 34. Beneficiarios."
     ]
   ],
   "negociarse": [
@@ -18407,6 +18479,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley 47/2003, de 26 de n"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-161",
+      "Artículo 161."
     ]
   ],
   "negociaran": [
@@ -18701,6 +18785,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-10",
       "Artículo 10. Contratación en el ámbito de la Seguridad "
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "negociadores": [
@@ -19075,6 +19165,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "negociara": [
@@ -20203,6 +20299,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "necesiten": [
@@ -20601,6 +20709,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-42",
       "Artículo 42. Controles de la Comisión Europea."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-48",
+      "Artículo 48. Derechos."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title4",
+      "art-23",
+      "Artículo 23. Adquisición de los bienes inmuebles para l"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title4",
+      "art-26",
+      "Artículo 26. Adquisición, conservación y disposición de"
     ]
   ],
   "netos": [
@@ -21191,6 +21317,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-46",
       "Artículo 46. Obligaciones de las agrupaciones de interé"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-2006-18375",
+      "title1",
+      "art-8",
+      "Artículo 8. Criterios de distribución de la compensació"
     ]
   ],
   "negativos": [
@@ -21889,6 +22033,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-30",
       "Artículo 30. Obligación de información de los organismo"
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-8",
+      "Artículo 8. Toma de acuerdos."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "necesitadas": [
@@ -22685,6 +22865,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-11",
       "Artículo 11. Evaluación."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-26",
+      "Artículo 26. Evaluaciones para determinar la insuficien"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "negare": [
@@ -23021,6 +23213,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-64",
       "Artículo 64. Procedimiento de notificación para las mod"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title4",
+      "art-24",
+      "Artículo 24. Arrendamientos."
     ]
   ],
   "negar": [
@@ -23155,6 +23353,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-16-bis",
       "Artículo 16 bis. Derechos de información y participació"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-18",
+      "Artículo 18. Atribuciones en la presidencia de las sesi"
     ]
   ],
   "negociable": [
@@ -23397,6 +23601,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-26",
       "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "new": [
@@ -24527,6 +24737,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-16",
       "Artículo 16. Mensajes específicos de autoevaluación."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "necesitase": [
@@ -24745,6 +24967,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-7",
       "Artículo 7. Fase 1. Distribución de los múltiples digit"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Consumo."
     ]
   ],
   "nece": [
@@ -24753,6 +24981,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-28",
       "Artículo 28. Traspaso de participaciones o acciones."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "nematodo": [
@@ -24921,6 +25155,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
     ]
   ],
   "network": [
@@ -25019,6 +25259,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-61",
       "Artículo 61. Responsables de la infracción."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "neea": [
@@ -25249,6 +25495,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-20",
       "Artículo 20. Entorno profesional, laboral y deportivo d"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "neumaticas": [
@@ -25351,6 +25603,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-89",
       "Artículo 89. Modificación de la Ley 87/1978, de 28 de d"
+    ],
+    [
+      "BOE-A-1979-870",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "neae": [
@@ -25383,6 +25641,38 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-80",
       "Artículo 80. Objeto y normas generales."
+    ]
+  ],
+  "nerales": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-undecimo-modificacion-de-los-puntos-3-y-5-del-apart",
+      "Artículo undécimo. Modificación de los puntos 3 y 5 del"
+    ]
+  ],
+  "netamente": [
+    [
+      "BOE-A-2024-21709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "necesitaria": [
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ]
+  ],
+  "necesitarlo": [
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-12",
+      "Artículo 12. Adscripción de bienes inmuebles a las enti"
     ]
   ]
 };

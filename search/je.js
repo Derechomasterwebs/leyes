@@ -1347,6 +1347,60 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-5",
       "Artículo 5. El Real Patronato de la Biblioteca Nacional"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-81",
+      "Artículo 81. Estructura jerárquica."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-97",
+      "Artículo 97. Sanciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-51",
+      "Artículo 51. Funcionamiento del Tribunal."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title4",
+      "art-13",
+      "Artículo 13. Régimen de funcionamiento del Consejo Rect"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title1",
+      "art-5",
+      "Artículo 5. Instrumentos económicos."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones del productor inicial de los r"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones del productor del producto."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "jerarquica": [
@@ -1661,6 +1715,48 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-10",
       "Artículo 10. Naturaleza."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-17",
+      "Artículo 17. Informes personales."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-48",
+      "Artículo 48. Derechos."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-54",
+      "Artículo 54. Prevención de riesgos laborales."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-57",
+      "Artículo 57. Clases."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-81",
+      "Artículo 81. Estructura jerárquica."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-105",
+      "Artículo 105. Procedimiento."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-168",
+      "Artículo 168."
     ]
   ],
   "jerarquicamente": [
@@ -2283,6 +2379,42 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "articulo-veintinueve",
       "Artículo veintinueve."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-17",
+      "Artículo 17. Informes personales."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-22",
+      "Artículo 22. Órganos de evaluación."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-30",
+      "Artículo 30. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-7",
+      "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title3",
+      "art-18",
+      "Artículo 18. Empleos del Cuerpo de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-55",
+      "Artículo 55. Informes personales."
     ]
   ],
   "jefatura": [
@@ -4317,6 +4449,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-83-bis",
       "Artículo 83 bis. Planes de igualdad cooperativos."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-74",
+      "Artículo 74. Principios básicos de conducta."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-83",
+      "Artículo 83. Normas generales sobre provisión de puesto"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
     ]
   ],
   "jefa": [
@@ -4395,6 +4545,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-53",
       "Artículo 53. Contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title3",
+      "art-18",
+      "Artículo 18. Empleos del Cuerpo de la Guardia Civil."
     ]
   ],
   "jeep": [
@@ -4773,6 +4929,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
+      "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
     ]
   ],
   "jerarquizados": [

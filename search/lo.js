@@ -1185,6 +1185,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-30",
       "Artículo 30. Medidas para facilitar el apoyo logístico "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones subvencionables. Requisitos y p"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-13",
+      "Artículo 13. Gastos subvencionables."
     ]
   ],
   "lograr": [
@@ -4185,6 +4203,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title9",
       "art-46",
       "Artículo 46. Restricciones a la navegación en las aguas"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligación de las aeronaves en el agua de "
     ]
   ],
   "lomo": [
@@ -4855,6 +4879,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los fabricantes."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
+      "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligación de etiquetar."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-11",
+      "Artículo 11. Identificación del contenido de los recipi"
     ]
   ],
   "longitudinalmente": [
@@ -5481,6 +5529,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title9",
       "art-80",
       "Artículo 80. Verificaciones adicionales de los disposit"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
     ]
   ],
   "lonchas": [
@@ -5605,6 +5659,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-16",
       "Artículo 16. Marcado CE."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-13",
+      "Artículo 13. El Sello de gestión transparente del agua."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento para la obtención del Sello "
     ]
   ],
   "localizara": [
@@ -5687,6 +5753,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas específicas sobre inversiones en ac"
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-5",
+      "Artículo 5. La Presidencia y las vicepresidencias."
     ]
   ],
   "logicos": [
@@ -6821,6 +6893,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-23",
       "Artículo 23. Pruebas para la obtención directa del títu"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-27",
+      "Artículo 27. Pago de impuestos en intervenciones de coo"
     ]
   ],
   "lograrlos": [
@@ -7491,6 +7569,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-24",
       "Artículo 24. Pruebas para la obtención directa del títu"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Agenda 2030."
     ]
   ],
   "logistico": [
@@ -7727,6 +7811,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-26",
       "Artículo 26. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-18",
+      "Artículo 18. HazLab."
     ]
   ],
   "localizarse": [
@@ -8261,6 +8351,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-29",
       "Artículo 29. Interrupción del programa operativo y efec"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "logisticas": [
@@ -8383,6 +8479,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-18",
+      "Artículo 18. Constitución, autorización y funcionamient"
     ]
   ],
   "logren": [
@@ -8415,6 +8523,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-26",
       "Artículo 26. Convenios."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance de la contribución financiera de l"
     ]
   ],
   "loterias": [
@@ -8609,6 +8723,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-66",
       "Artículo 66. Porcentaje de retención e ingreso a cuenta"
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de importes."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Ordenación del Juego."
     ]
   ],
   "logopedas": [
@@ -9259,6 +9385,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title10",
       "art-71",
       "Artículo 71. Concesión directa de subvenciones para tit"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-87",
+      "Artículo 87. Movilidad por razón de la violencia de gén"
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
     ]
   ],
   "localicen": [
@@ -9639,6 +9777,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "logros": [
@@ -9793,6 +9937,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones subvencionables. Requisitos y p"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-13",
+      "Artículo 13. Gastos subvencionables."
     ]
   ],
   "localizado": [
@@ -9897,6 +10053,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-24",
       "Artículo 24. Licencia Global de Proyecto de Transferenc"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-96",
+      "Artículo 96. Faltas leves."
     ]
   ],
   "longitud": [
@@ -10373,6 +10541,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación de las características, diseñ"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-duodecimo-tasa-por-replanteo-de-lineas-limite-juris",
+      "Artículo duodécimo. Tasa por replanteo de líneas límite"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "logrados": [
@@ -10493,6 +10685,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-10",
       "Artículo 10. Excepciones a los requisitos para la comer"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-78",
+      "Artículo 78. Deber de residencia."
     ]
   ],
   "losas": [
@@ -10805,6 +11003,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-72",
       "Artículo 72. Módulo de riesgo de suscripción del seguro"
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
     ]
   ],
   "lon": [
@@ -10923,6 +11127,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Patrimonio Cultural y "
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-102",
+      "Artículo 102. Procedimiento disciplinario."
     ]
   ],
   "logo": [
@@ -11027,6 +11237,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-12",
       "Artículo 12. Pago de la ayuda."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-17",
+      "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-12",
+      "Artículo 12. Financiación, cuantía de las ayudas y crit"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-15",
+      "Artículo 15. Obligaciones de las beneficiarias y subcon"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-20",
+      "Artículo 20. Graduación de incumplimientos, penalizacio"
     ]
   ],
   "logos": [
@@ -11207,6 +11441,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "articulo-doce",
       "Artículo doce."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
+      "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
+    ],
+    [
+      "BOE-A-1997-5634",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "longitudes": [
@@ -11251,6 +11497,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-15",
       "Artículo 15. Selección de operador llamada a llamada."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "localmente": [
@@ -11659,6 +11917,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-15",
       "Artículo 15. Configuración previa de la sesión de juego"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Ordenación del Juego."
     ]
   ],
   "locuciones": [
@@ -11929,6 +12193,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title20",
       "art-181",
       "Artículo 181. Información facilitada a los titulares de"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "localizan": [
@@ -12485,6 +12755,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-70",
       "Artículo 70. Disolución."
+    ]
+  ],
+  "loe": [
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-46",
+      "Artículo 46. Convocatoria."
+    ]
+  ],
+  "login": [
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución de concesión"
+    ]
+  ],
+  "loa": [
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ]
 };

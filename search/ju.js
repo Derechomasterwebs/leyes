@@ -15803,6 +15803,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-51",
       "Artículo 51. Disponibilidad excepcional de derechos con"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-18",
+      "Artículo 18. Justificación de los gastos y pagos."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-13",
+      "Artículo 13. Socio local y contraparte extranjera."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-48",
+      "Artículo 48. Cuenta justificativa con informe de audito"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "jurisdiccional": [
@@ -23329,6 +23359,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-35",
       "Artículo 35. Procedimientos de seguimiento y detección "
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-3",
+      "Artículo 3. Destino del importe a percibir por la Liga "
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Ordenación del Juego."
     ]
   ],
   "jugada": [
@@ -23833,6 +23875,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-18",
       "Artículo 18. Sistemas de información, uso de datos y da"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
     ]
   ],
   "justifican": [
@@ -24465,6 +24513,54 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-11",
       "Artículo 11. Planes especiales de inversiones y gastos "
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title3",
+      "art-20",
+      "Artículo 20. Empleos honoríficos."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-18",
+      "Artículo 18. Actuaciones de comprobación, control e ins"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-5",
+      "Artículo 5. Alturas mínimas sobre aglomeraciones."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-33",
+      "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-35",
+      "Artículo 35. Autorización de vuelos a niveles inferiore"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-55",
+      "Artículo 55. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-60",
+      "Artículo 60. Exenciones para operaciones especiales en "
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Adscripción de bienes inmuebles a otra"
     ]
   ],
   "jubilacion": [
@@ -25537,6 +25633,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-178",
       "Artículo 178. Profesorado emérito."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "justifique": [
@@ -27035,6 +27137,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-63",
       "Artículo 63. Calificación de los activos financieros y "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-23",
+      "Artículo 23. Comprobación y control."
     ]
   ],
   "justificaron": [
@@ -27307,6 +27415,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-55",
       "Artículo 55. Explotaciones económicas propias de los Pa"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-23",
+      "Artículo 23. Comprobación y control."
     ]
   ],
   "justificado": [
@@ -28361,6 +28475,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title12",
       "art-81",
       "Artículo 81. Subvenciones de concesión directa para ent"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-21",
+      "Artículo 21. Justificación de los gastos y solicitud de"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-23",
+      "Artículo 23. Comprobación y control."
     ]
   ],
   "juntas": [
@@ -29913,6 +30039,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7. Limitaciones temporales y territoriales."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-50",
+      "Artículo 50. Certificación de ejecución de actividades."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-quater",
+      "Artículo 16 quater. Procedimiento para formalizar las c"
     ]
   ],
   "justificandolo": [
@@ -31741,6 +31891,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-157",
       "Artículo 157. Requisitos de los corredores de seguros."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-21",
+      "Artículo 21. Justificación de los gastos y solicitud de"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-12",
+      "Artículo 12. Ejecución y modificación de la resolución "
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "justificados": [
@@ -35093,6 +35279,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-122",
       "Artículo 122."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title4",
+      "art-143",
+      "Artículo 143. Mociones."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title6",
+      "art-122",
+      "Artículo 122."
     ]
   ],
   "juvenil": [
@@ -36641,6 +36845,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-veintiuno",
       "Artículo veintiuno"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-15",
+      "Artículo 15. Posesión."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-19",
+      "Artículo 19. Atribuciones en la dirección del Consejo."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-29",
+      "Artículo 29. Posesión."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-37",
+      "Artículo 37. Posesión."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-55",
+      "Artículo 55. Posesión."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-4",
+      "Artículo 4. Juramento o promesa ante la Bandera de Espa"
     ]
   ],
   "juventud": [
@@ -37213,6 +37453,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-30",
       "Artículo 30. Relación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title4",
+      "art-12",
+      "Artículo 12. Sistema de ayudas extraordinarias al secto"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-4",
+      "Artículo 4. La Dirección General de Diversidad Familiar"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Consumo."
     ]
   ],
   "juristas": [
@@ -37413,6 +37671,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-dieciocho",
       "Artículo dieciocho"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-14",
+      "Artículo 14. Designación, sustitución y tratamiento."
     ]
   ],
   "jurisdiccionalmente": [
@@ -37711,6 +37975,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-17",
       "Artículo 17. Estructura orgánica del INVIED O.A."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "judicialmente": [
@@ -38981,6 +39257,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-46",
       "Artículo 46. Prohibición del despido y otras medidas de"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-46",
+      "Artículo 46. Modalidades de justificación de las subven"
     ]
   ],
   "justificandose": [
@@ -39215,6 +39497,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-36",
       "Artículo 36. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "justificante": [
@@ -40027,6 +40315,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-179",
       "Artículo 179."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-50",
+      "Artículo 50. Certificación de ejecución de actividades."
     ]
   ],
   "justificandolas": [
@@ -40523,6 +40823,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-19",
       "Artículo 19. Comprobación de las operaciones vinculadas"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-7",
+      "Artículo 7. Convocatoria y presentación de solicitudes "
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title3",
+      "art-35",
+      "Artículo 35. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "justificables": [
@@ -40567,6 +40891,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-69",
       "Artículo 69. Ofertas anormalmente bajas."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-50",
+      "Artículo 50. Certificación de ejecución de actividades."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "justificadamente": [
@@ -40955,6 +41297,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-104",
       "Artículo 104. Jurado del concurso de proyectos."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "justifica": [
@@ -41311,6 +41659,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-34",
       "Artículo 34. Evaluación de proyectos."
+    ],
+    [
+      "BOE-A-2025-24011",
+      "title2",
+      "art-5",
+      "Artículo 5. Objeto del contrato de formación en alterna"
     ]
   ],
   "justificaciones": [
@@ -41661,6 +42015,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-53",
       "Artículo 53. Procedimiento de solicitud del régimen."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-21",
+      "Artículo 21. Justificación de los gastos y solicitud de"
     ]
   ],
   "justificase": [
@@ -41687,6 +42047,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "justificadores": [
@@ -41889,6 +42255,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-264",
       "Artículo 264."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de los miembros de la Junta de G"
     ]
   ],
   "juveniles": [
@@ -41957,6 +42329,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-22",
       "Artículo 22. El Centro Eurolatinoamericano de Juventud."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title9",
+      "art-236",
+      "Artículo 236."
     ]
   ],
   "juridic": [
@@ -42561,6 +42939,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-134",
+      "Artículo 134. Elaboración y formulación."
     ]
   ],
   "juicios": [
@@ -43103,6 +43487,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias de los Delegados del Gobierno."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de los miembros de la Junta de G"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "jubilados": [
@@ -43273,6 +43675,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "articulo-cincuenta-y-dos",
       "Artículo cincuenta y dos."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "jurista": [
@@ -43337,6 +43745,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-veintiuno",
       "Artículo veintiuno"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-15",
+      "Artículo 15. Posesión."
     ]
   ],
   "jurar": [
@@ -43429,6 +43843,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-11",
+      "Artículo 11. Identificación del contenido de los recipi"
     ]
   ],
   "juzgar": [
@@ -43503,6 +43923,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "jurisprudencial": [
@@ -43771,6 +44197,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-80",
       "Artículo 80. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-109",
+      "Artículo 109. Archivo."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "juzguen": [
@@ -43911,6 +44349,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-10",
       "Artículo 10. Escritura de constitución."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-101",
+      "Artículo 101. Forma de despachar."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "jurados": [
@@ -44075,6 +44525,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-363",
       "Artículo 363."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de los miembros de la Junta de G"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "juan": [
@@ -44175,6 +44637,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7. Excepciones a las obligaciones de agriculto"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-16",
+      "Artículo 16. Expediente personal."
     ]
   ],
   "juzgada": [
@@ -44695,6 +45163,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-44",
       "Artículo 44. Presentación de informes."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "justos": [
@@ -44779,6 +45253,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-101",
       "Artículo 101. Acta notarial de la Junta."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "juegan": [
@@ -45577,6 +46063,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-35",
       "Artículo 35. Procedimientos de seguimiento y detección "
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-4",
+      "Artículo 4. Destino del importe previsto para la Liga P"
     ]
   ],
   "judo": [
@@ -46257,6 +46749,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-7",
       "Artículo 7. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-4",
+      "Artículo 4. Juramento o promesa ante la Bandera de Espa"
     ]
   ],
   "jubiladas": [

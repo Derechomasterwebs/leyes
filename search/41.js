@@ -119,6 +119,12 @@ window.BOE_SEARCH_SHARDS["41"] = {
       "title3",
       "art-20",
       "Artículo 20. Ampliación temporal de la ayuda compensato"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación."
     ]
   ],
   "412m": [

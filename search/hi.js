@@ -217,6 +217,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-22",
       "Artículo 22. Gestión del Patrimonio de la Vivienda."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title9",
+      "art-172",
+      "Artículo 172."
     ]
   ],
   "historico": [
@@ -2103,6 +2115,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-25",
       "Artículo 25. Comisión Nacional de Zootecnia."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "hibrida": [
@@ -2279,6 +2297,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-18",
       "Artículo 18. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-14",
+      "Artículo 14. Comisión Permanente."
     ]
   ],
   "higher": [
@@ -2937,6 +2967,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title12",
       "art-81",
       "Artículo 81. Subvenciones de concesión directa para ent"
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de concesión de las subvencio"
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title4",
+      "art-15",
+      "Artículo 15. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-17-quater",
+      "Artículo 17 quater. Formas de adjudicación."
     ]
   ],
   "hipoteca": [
@@ -6507,6 +6555,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de cuotas."
     ]
   ],
   "historicos": [
@@ -7615,6 +7669,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-197",
+      "Artículo 197."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de cuotas."
     ]
   ],
   "hidraulicos": [
@@ -7983,6 +8049,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "hierbas": [
@@ -8129,6 +8201,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
     ]
   ],
   "higiene": [
@@ -9677,6 +9755,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-7",
       "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-48",
+      "Artículo 48. Ejercicios."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-187",
+      "Artículo 187."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-188",
+      "Artículo 188."
     ]
   ],
   "hidraulica": [
@@ -10537,6 +10633,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-57",
       "Artículo 57. Exención del canon de control de vertidos "
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "hidraulicas": [
@@ -11133,6 +11253,72 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-58",
       "Artículo 58. Exención del canon de regulación y de la t"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-39",
+      "Artículo 39. Competencias de las Juntas de explotación "
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "hidricos": [
@@ -11483,6 +11669,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-173",
       "Artículo 173. Perímetros de protección para limitación "
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-12",
+      "Artículo 12. Funcionalidades del Observatorio de la ges"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento para la obtención del Sello "
     ]
   ],
   "hidraulico": [
@@ -13733,6 +13931,54 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-360",
       "Artículo 360. Competencias en materia de seguridad."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-11",
+      "Artículo 11. Observatorio de la gestión del agua en Esp"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-13",
+      "Artículo 13. El Sello de gestión transparente del agua."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento para la obtención del Sello "
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "hipotecarios": [
@@ -14215,6 +14461,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-116",
       "Artículo 116. Providencia de subasta."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "hidrologicos": [
@@ -14733,6 +14991,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-355",
       "Artículo 355. La oferta pública de adquisición de derec"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "hicieron": [
@@ -16209,6 +16473,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-80",
       "Artículo 80. Remisión al Reglamento Hipotecario."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-130",
+      "Artículo 130."
     ]
   ],
   "hipotesis": [
@@ -16673,6 +16955,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-16",
       "Artículo 16. Documentación específica del contribuyente"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-segundo-modificacion-del-plan-general-de-contabilid",
+      "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "hipotecados": [
@@ -17337,6 +17637,66 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-40",
       "Artículo 40. Inspecciones o controles."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-15",
+      "Artículo 15. Historial profesional."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-21",
+      "Artículo 21. Normas generales de evaluación."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-97",
+      "Artículo 97. Sanciones."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistemas de selección para ingreso en los "
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-53",
+      "Artículo 53. Historial profesional."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-58",
+      "Artículo 58. Registro de personal."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-60",
+      "Artículo 60. Normas generales."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-61",
+      "Artículo 61. Órganos de evaluación."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "hipotecar": [
@@ -17771,6 +18131,54 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-41",
       "Artículo 41. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-10",
+      "Artículo 10. Presentación y priorización de las solicit"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-93",
+      "Artículo 93. Situación de reserva."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-9",
+      "Artículo 9. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "hipotecarias": [
@@ -17989,6 +18397,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-61",
       "Artículo 61. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "hipotecado": [
@@ -18915,6 +19335,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen presupuestario, contabilidad y con"
+    ],
+    [
+      "BOE-A-2025-24011",
+      "title2",
+      "art-17",
+      "Artículo 17. Particularidades de los convenios de coope"
     ]
   ],
   "hidroelectricos": [
@@ -19181,6 +19607,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "hiciese": [
@@ -19693,6 +20125,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Página web corporativa y publicaciones."
+    ],
+    [
+      "BOE-A-1968-444",
+      "title1",
+      "articulo-septimo",
+      "Artículo séptimo."
     ]
   ],
   "higienicas": [
@@ -21663,6 +22101,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title31",
       "art-51-3",
       "Artículo 51. Medidas relativas a las concesiones de agu"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "hidrogeologica": [
@@ -21743,6 +22187,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-273-quater",
       "Artículo 273 quater. Recarga artificial de acuíferos."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-39",
+      "Artículo 39. Competencias de las Juntas de explotación "
     ]
   ],
   "hidro": [
@@ -22001,6 +22451,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-259-bis",
       "Artículo 259 bis. Vertidos en cauces con régimen interm"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-44-bis",
+      "Artículo 44 bis. Composición de la Junta de explotación"
     ]
   ],
   "hidrogeologico": [
@@ -22365,6 +22821,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-345",
       "Artículo 345. Objeto del contrato de cesión y compensac"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-11",
+      "Artículo 11. Observatorio de la gestión del agua en Esp"
     ]
   ],
   "hidroelectricas": [
@@ -22635,6 +23097,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-9",
       "Artículo 9. Titulares iniciales."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "hilos": [
@@ -22723,6 +23197,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title7",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "hilado": [
@@ -22813,6 +23299,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-42",
+      "Artículo 42. Secreto."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "hibridadas": [
@@ -23481,6 +23979,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-12",
       "Artículo 12. Instrumentos."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "hibridaciones": [
@@ -23835,6 +24339,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
+      "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
     ]
   ],
   "higienica": [
@@ -23903,6 +24413,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "hidrogeno": [
@@ -24025,6 +24541,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-181",
       "Artículo 181."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "historias": [
@@ -24151,6 +24673,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "hidrica": [
@@ -24303,6 +24831,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-37",
       "Artículo 37. Inscripción en el registro administrativo "
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-19",
+      "Artículo 19. Zonas restringidas para la protección medi"
     ]
   ],
   "hidrogeologicos": [
@@ -24713,6 +25247,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-34",
       "Artículo 34. Condiciones de utilización del pincho-caña"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de cuotas."
     ]
   ],
   "hidrodinamica": [
@@ -24943,6 +25483,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-101",
       "Artículo 101. Provisión de destinos."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-78",
+      "Artículo 78. Provisión de destinos."
     ]
   ],
   "hipodermicas": [
@@ -26739,6 +27285,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title16",
       "art-399",
       "Artículo 399."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "hipotecando": [

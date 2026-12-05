@@ -747,6 +747,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-6",
       "Artículo 6. Incremento retributivo del personal al serv"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title3",
+      "art-33",
+      "Artículo 33. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title3",
+      "art-37",
+      "Artículo 37. Justificación."
     ]
   ],
   "global": [
@@ -1723,6 +1735,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title6",
       "art-35",
       "Artículo 35. Actuación coordinada y homogénea por el Se"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-57",
+      "Artículo 57. Sistema de formación continua."
     ]
   ],
   "glp": [
@@ -1953,6 +1971,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "globos": [
@@ -1973,6 +1997,42 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title7",
       "art-137",
       "Artículo 137."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-7",
+      "Artículo 7. Lanzamiento de objetos o rociado, remolque,"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen general."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-11",
+      "Artículo 11. Lanzamiento en el entorno de las infraestr"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-12",
+      "Artículo 12. Coordinación operativa del proveedor de se"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-13",
+      "Artículo 13. Aplicación del régimen de servidumbres aer"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-14",
+      "Artículo 14. Lanzamiento de globos meteorológicos."
     ]
   ],
   "globalizador": [
@@ -2239,6 +2299,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-20",
       "Artículo 20. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-33",
+      "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
     ]
   ],
   "glacial": [

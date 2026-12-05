@@ -58,5 +58,13 @@ window.BOE_SEARCH_SHARDS["rn"] = {
       "art-20",
       "Artículo 20. Tasa por prestación de servicios y realiza"
     ]
+  ],
+  "rnp": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-quinto-tasa-por-prestacion-de-servicios-y-realizaci",
+      "Artículo quinto. Tasa por prestación de servicios y rea"
+    ]
   ]
 };

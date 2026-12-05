@@ -1103,6 +1103,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-28",
       "Artículo 28. Subvenciones destinadas a la obtención de "
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones de la entidad pública empresarial"
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title4",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión directa de subvenciones a Socieda"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "aval": [
@@ -2397,6 +2421,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-24",
       "Artículo 24. Modificación de la Ley 11/2007, de 22 de j"
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
     ]
   ],
   "aviso": [
@@ -3173,6 +3203,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-14",
       "Artículo 14. Evaluación de la conformidad."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-8",
+      "Artículo 8. Vaciado de combustible en vuelo."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-28",
+      "Artículo 28. Aviso de llegada a efectos de expiración d"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "avalen": [
@@ -3349,6 +3403,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-25",
       "Artículo 25. Funciones del Director de la Agencia."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-116",
+      "Artículo 116."
     ]
   ],
   "avalada": [
@@ -3489,6 +3549,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-9",
       "Artículo 9. Estructura, medios técnicos y humanos, y ac"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "avalados": [
@@ -3577,6 +3643,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-15",
       "Artículo 15. La responsabilidad progresiva del resident"
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones de la entidad pública empresarial"
     ]
   ],
   "avaladas": [
@@ -4023,6 +4095,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-45",
       "Artículo 45. Vigencia, cancelación, retención y ejecuci"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-163",
+      "Artículo 163."
     ]
   ],
   "avances": [
@@ -4499,6 +4577,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligaciones en materia de transparencia."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Agenda 2030."
     ]
   ],
   "averias": [
@@ -4735,6 +4825,48 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-22",
       "Artículo 22. Conservación, reparaciones y gastos reperc"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
+      "Artículo décimo. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "aviones": [
@@ -4845,6 +4977,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-30",
+      "Artículo 30. Visibilidad de vuelo en espacio F y G, inf"
     ]
   ],
   "avion": [
@@ -5701,6 +5839,126 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title2",
+      "art-3",
+      "Artículo 3. Potestades administrativas y relaciones con"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-5",
+      "Artículo 5. Alturas mínimas sobre aglomeraciones."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-7",
+      "Artículo 7. Lanzamiento de objetos o rociado, remolque,"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructuras de espacio aéreo asociadas a l"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-31",
+      "Artículo 31. Vuelo nocturno con reglas de vuelo visual."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-37",
+      "Artículo 37. Procedimientos operativos del proveedor de"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title9",
+      "art-40",
+      "Artículo 40. Programa Nacional de Seguridad para la Avi"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-47",
+      "Artículo 47. Exenciones para operaciones especiales."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-51",
+      "Artículo 51. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-52",
+      "Artículo 52. Procedimiento."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-53",
+      "Artículo 53. Fin del procedimiento."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-54",
+      "Artículo 54. Declaración responsable."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-55",
+      "Artículo 55. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-56",
+      "Artículo 56. Procedimiento."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-57",
+      "Artículo 57. Fin del procedimiento."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-58",
+      "Artículo 58. Contenido mínimo de la resolución que acue"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-59",
+      "Artículo 59. Modificaciones y prórroga de la vigencia d"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-60",
+      "Artículo 60. Exenciones para operaciones especiales en "
     ]
   ],
   "avanzado": [
@@ -5973,6 +6231,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-8",
       "Artículo 8. Documentos de evaluación."
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
     ]
   ],
   "avanzar": [
@@ -6101,6 +6365,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-10",
       "Artículo 10. La Subdirección General de Estudios, Estad"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos y medidas de prevención."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-12",
+      "Artículo 12. Evaluación de las medidas."
     ]
   ],
   "averiguacion": [
@@ -6349,6 +6625,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-13",
       "Artículo 13. La Dirección de la Agencia Estatal Comisió"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-207",
+      "Artículo 207."
     ]
   ],
   "avenidas": [
@@ -6645,6 +6927,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-127",
       "Artículo 127."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "avance": [
@@ -7019,6 +7307,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-21",
+      "Artículo 21. Justificación de los gastos y solicitud de"
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, adscripción y denominación."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Agenda 2030."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "avanzados": [
@@ -8167,6 +8491,42 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-23",
       "Artículo 23. Publicación de las evaluaciones anuales y "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-12",
+      "Artículo 12. Comunicaciones electrónicas."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-7",
+      "Artículo 7. Convocatoria y presentación de solicitudes "
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunicaciones electrónicas de las entidade"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title4",
+      "art-16",
+      "Artículo 16. Las Direcciones Funcionales."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title6",
+      "art-24",
+      "Artículo 24. Cobertura y ordenación de los puestos de t"
     ]
   ],
   "avisado": [
@@ -8495,6 +8855,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "avanzaran": [
@@ -9051,6 +9417,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-378",
       "Artículo 378."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-19",
+      "Artículo 19. Zonas restringidas para la protección medi"
     ]
   ],
   "avocarlas": [
@@ -9373,6 +9757,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-14",
+      "Artículo 14. Personal encargado del aparato."
     ]
   ],
   "avenida": [
@@ -9595,6 +9985,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-129",
       "Artículo 129. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "averiada": [
@@ -9813,6 +10209,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-31",
       "Artículo 31. Ámbito subjetivo de aplicación de la Zona "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-163",
+      "Artículo 163."
     ]
   ],
   "avd": [
@@ -10167,6 +10575,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-44",
       "Artículo 44. Ecorrégimen de Agroecología: espacios de b"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
     ]
   ],
   "aviar": [
@@ -10207,6 +10621,14 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-339",
       "Artículo 339."
+    ]
+  ],
+  "avecindado": [
+    [
+      "BOE-A-1986-33252",
+      "title6",
+      "art-122",
+      "Artículo 122."
     ]
   ]
 };

@@ -573,6 +573,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-30",
+      "Artículo 30. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "artefacto": [
@@ -957,6 +969,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-108",
       "Artículo 108. Fomento del cooperativismo."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligaciones en materia de transparencia."
     ]
   ],
   "areas": [
@@ -5267,6 +5285,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-7",
+      "Artículo 7. Cálculo del importe de la ayuda."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "armador": [
@@ -5581,6 +5617,66 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-10",
       "Artículo 10. Concepto de empresario en la Seguridad Soc"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la obtención de las ayudas."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-5",
+      "Artículo 5. Incompatibilidad con otras ayudas."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-7",
+      "Artículo 7. Cálculo del importe de la ayuda."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-9",
+      "Artículo 9. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-15",
+      "Artículo 15. Resolución."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-16",
+      "Artículo 16. Justificación y pago de la ayuda destinada"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis. Gestión conjunta de posibilidades de pe"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4-septies",
+      "Artículo 4 septies. Gestión de posibilidades de pesca n"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-5",
+      "Artículo 5. Transmisión de posibilidades."
     ]
   ],
   "armadores": [
@@ -5745,6 +5841,66 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-99",
       "Artículo 99. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la obtención de las ayudas."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-5",
+      "Artículo 5. Incompatibilidad con otras ayudas."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-7",
+      "Artículo 7. Cálculo del importe de la ayuda."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-9",
+      "Artículo 9. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-5",
+      "Artículo 5. Transmisión de posibilidades."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas de control."
     ]
   ],
   "armas": [
@@ -6215,6 +6371,66 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos generales de los aspirantes."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-7",
+      "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-91",
+      "Artículo 91. Situación de suspensión de empleo."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-17",
+      "Artículo 17. Autorizaciones sobre armas, explosivos, ar"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "arbitrariamente": [
@@ -6229,6 +6445,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title17",
       "art-308",
       "Artículo 308. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "articulacion": [
@@ -6591,6 +6819,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-34",
       "Artículo 34. Disposiciones generales y trámites previos"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title6",
+      "art-26",
+      "Artículo 26. Carrera profesional."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Derechos Sociales."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Agenda 2030."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-17",
+      "Artículo 17. Coordinación con el Grupo Interministerial"
     ]
   ],
   "articulara": [
@@ -6941,6 +7193,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-74",
       "Artículo 74. Medidas de apoyo y cooperación para el res"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-60",
+      "Artículo 60. Promoción interna."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title6",
+      "art-26",
+      "Artículo 26. Carrera profesional."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-18",
+      "Artículo 18. HazLab."
     ]
   ],
   "articula": [
@@ -7411,6 +7681,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
     ]
   ],
   "arbolado": [
@@ -9429,6 +9705,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
     ]
   ],
   "articularan": [
@@ -9581,6 +9863,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Disponibilidad de datos e implantación de l"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title2",
+      "art-3",
+      "Artículo 3. Sistema de ayudas extraordinarias a las art"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title4",
+      "art-13",
+      "Artículo 13. Sistema de ayudas extraordinarias al arte "
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title5",
+      "art-16",
+      "Artículo 16. Sistema de ayudas extraordinarias en el ám"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title5",
+      "art-17",
+      "Artículo 17. Sistema de ayudas extraordinarias al tejid"
     ]
   ],
   "arbitral": [
@@ -10117,6 +10423,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-19",
       "Artículo 19. Comprobación de las operaciones vinculadas"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-21",
+      "Artículo 21. Convenios de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Consumo."
     ]
   ],
   "arbitraje": [
@@ -10977,6 +11295,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-14",
       "Artículo 14. Inscripciones de oficio."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-21",
+      "Artículo 21. Convenios de las administraciones públicas"
     ]
   ],
   "arbitrales": [
@@ -11563,6 +11887,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-decimoquinto",
       "Artículo decimoquinto."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-109",
+      "Artículo 109. Archivo."
     ]
   ],
   "artistas": [
@@ -12087,6 +12417,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-98",
       "Artículo 98. Objeto."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title1",
+      "art-2",
+      "Artículo 2. Acceso extraordinario a la prestación por d"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title4",
+      "art-13",
+      "Artículo 13. Sistema de ayudas extraordinarias al arte "
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title5",
+      "art-16",
+      "Artículo 16. Sistema de ayudas extraordinarias en el ám"
+    ],
+    [
+      "BOE-A-2025-24011",
+      "title2",
+      "art-11",
+      "Artículo 11. Financiación de las obligaciones de tutori"
     ]
   ],
   "artes": [
@@ -14603,6 +14957,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-373",
       "Artículo 373."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción del procedimiento y comisión d"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-33",
+      "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
     ]
   ],
   "arbitros": [
@@ -15331,6 +15697,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios de actuación."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-46",
+      "Artículo 46. Modalidades de justificación de las subven"
     ]
   ],
   "arancel": [
@@ -19147,6 +19519,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-76",
+      "Artículo 76. Incompatibilidades y deber de abstención."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title2",
+      "art-4",
+      "Artículo 4. Contratos del Sector Público de interpretac"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title4",
+      "art-13",
+      "Artículo 13. Sistema de ayudas extraordinarias al arte "
     ]
   ],
   "articulado": [
@@ -21267,6 +21663,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-24",
       "Artículo 24. Conciliación de los distintos planes de ca"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-60",
+      "Artículo 60. Exenciones para operaciones especiales en "
     ]
   ],
   "arbitrara": [
@@ -21353,6 +21755,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-196",
       "Artículo 196. Selección, provisión y promoción."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-61",
+      "Artículo 61. Cambio de especialidad."
     ]
   ],
   "armonizadas": [
@@ -21865,6 +22273,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-14",
       "Artículo 14. Organismos notificados."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de marcado."
     ]
   ],
   "arbitrar": [
@@ -24359,6 +24773,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Cuantías de las becas y ayudas al estudio d"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "art": [
@@ -26165,6 +26609,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-67",
       "Artículo 67. Medidas en materia de enseñanzas artística"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title4",
+      "art-13",
+      "Artículo 13. Sistema de ayudas extraordinarias al arte "
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title5",
+      "art-16",
+      "Artículo 16. Sistema de ayudas extraordinarias en el ám"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title5",
+      "art-17",
+      "Artículo 17. Sistema de ayudas extraordinarias al tejid"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-3",
+      "Artículo 3. Censo específico de la flota autorizada par"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Reserva de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de cuotas."
     ]
   ],
   "arquitectonicos": [
@@ -26629,6 +27115,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-60",
       "Artículo 60. Rentas sujetas a retención o ingreso a cue"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "arrendador": [
@@ -27219,6 +27711,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-64",
       "Artículo 64. Base para el cálculo de la obligación de r"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-1",
+      "Artículo 1. Arrendamientos para uso distinto del de viv"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-2",
+      "Artículo 2. Otros arrendamientos para uso distinto del "
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de los requisitos."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-6",
+      "Artículo 6. Exclusión de la aplicación de la medida a a"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-13",
+      "Artículo 13. Incentivo fiscal para fomentar la rebaja d"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas específicas."
     ]
   ],
   "arquitecto": [
@@ -27593,6 +28121,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-38",
       "Artículo 38. Requisitos de los participantes."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos específicos de titulación."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-34",
+      "Artículo 34. Requisitos de titulación."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-97",
+      "Artículo 97."
     ]
   ],
   "arrendamientos": [
@@ -28435,6 +28999,66 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-61",
       "Artículo 61. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-1",
+      "Artículo 1. Arrendamientos para uso distinto del de viv"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-2",
+      "Artículo 2. Otros arrendamientos para uso distinto del "
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-13",
+      "Artículo 13. Incentivo fiscal para fomentar la rebaja d"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-131",
+      "Artículo 131."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-152",
+      "Artículo 152."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-166",
+      "Artículo 166."
     ]
   ],
   "arrendadores": [
@@ -28491,6 +29115,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-6",
+      "Artículo 6. Exclusión de la aplicación de la medida a a"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-13",
+      "Artículo 13. Incentivo fiscal para fomentar la rebaja d"
     ]
   ],
   "arrendados": [
@@ -29681,6 +30317,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-10",
       "Artículo 10. La Subcomisión Sectorial para la Calidad d"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "arrendatarios": [
@@ -29923,6 +30565,84 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-31",
       "Artículo 31. Ámbito subjetivo de aplicación de la Zona "
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de los trabajadores autónomos y "
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-13",
+      "Artículo 13. Incentivo fiscal para fomentar la rebaja d"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-15",
+      "Artículo 15. Reducción del plazo para que las cantidade"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-122",
+      "Artículo 122."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-126",
+      "Artículo 126."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-131",
+      "Artículo 131."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-157",
+      "Artículo 157."
     ]
   ],
   "armarios": [
@@ -30533,6 +31253,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-5",
       "Artículo 5. Determinación de la base imponible correspo"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "archivada": [
@@ -30613,6 +31351,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-48",
+      "Artículo 48. Cuenta justificativa con informe de audito"
     ]
   ],
   "armonia": [
@@ -30893,6 +31637,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-141",
       "Artículo 141. Secretaría de Escuela de Doctorado."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-82",
+      "Artículo 82. Sus funciones."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title3",
+      "art-8",
+      "Artículo 8. Secretaría."
     ]
   ],
   "archivarse": [
@@ -31289,6 +32045,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-93",
       "Artículo 93. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-3",
+      "Artículo 3. Censo específico de la flota autorizada par"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de cuotas."
     ]
   ],
   "artesanas": [
@@ -31323,6 +32091,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-141",
       "Artículo 141"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "archipielago": [
@@ -31703,6 +32477,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-75",
+      "Artículo 75."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "armonizar": [
@@ -32783,6 +33575,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Actualización de entregas a cuenta de comun"
+    ],
+    [
+      "BOE-A-1997-5634",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "aragoneses": [
@@ -33443,6 +34241,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Procesos de estabilización de empleo tempor"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación en la Administración General del"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title3",
+      "art-33",
+      "Artículo 33. Objeto y régimen jurídico."
     ]
   ],
   "armonico": [
@@ -33529,6 +34339,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Red Nacional de la PAC."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "arroje": [
@@ -33753,6 +34569,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-64",
       "Artículo 64. Base para el cálculo de la obligación de r"
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title7",
+      "art-38",
+      "Artículo 38. Aplicación de resultados."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title8",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "arroyos": [
@@ -35165,6 +35999,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-36",
       "Artículo 36. Requisitos que han de acreditar los damnif"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-1",
+      "Artículo 1. Arrendamientos para uso distinto del de viv"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-2",
+      "Artículo 2. Otros arrendamientos para uso distinto del "
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de los requisitos."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento general para la adquisición."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas específicas."
     ]
   ],
   "arena": [
@@ -35245,6 +36109,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligación de las aeronaves en el agua de "
     ]
   ],
   "arrastre": [
@@ -35485,6 +36355,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "articulo-setenta-y-seis",
       "Artículo setenta y seis"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title5",
+      "art-17",
+      "Artículo 17. Sistema de ayudas extraordinarias al tejid"
     ]
   ],
   "arrastrados": [
@@ -35591,6 +36467,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-30",
       "Artículo 30. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "arc": [
@@ -36111,6 +36999,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-39",
       "Artículo 39. Documentación del Registro."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-95",
+      "Artículo 95."
     ]
   ],
   "argumentar": [
@@ -36335,6 +37241,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-179",
       "Artículo 179."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-12",
+      "Artículo 12. Adscripción de bienes inmuebles a las enti"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas específicas."
     ]
   ],
   "arrendaticia": [
@@ -36415,6 +37333,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Otros arrendamientos para uso distinto del "
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-1",
+      "Artículo 1. Arrendamientos para uso distinto del de viv"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-2",
+      "Artículo 2. Otros arrendamientos para uso distinto del "
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-13",
+      "Artículo 13. Incentivo fiscal para fomentar la rebaja d"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-138",
+      "Artículo 138."
     ]
   ],
   "arbol": [
@@ -36593,6 +37535,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-178",
       "Artículo 178."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-1",
+      "Artículo 1. Arrendamientos para uso distinto del de viv"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-2",
+      "Artículo 2. Otros arrendamientos para uso distinto del "
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de los requisitos."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-6",
+      "Artículo 6. Exclusión de la aplicación de la medida a a"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-12",
+      "Artículo 12. Adscripción de bienes inmuebles a las enti"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-17-bis",
+      "Artículo 17 bis. Aprovechamiento y explotación de los b"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-17-quater",
+      "Artículo 17 quater. Formas de adjudicación."
     ]
   ],
   "arrojan": [
@@ -36801,6 +37785,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "articulo-treinta",
       "Artículo treinta."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title6",
+      "art-135",
+      "Artículo 135."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "arrojaren": [
@@ -37645,6 +38665,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-20",
       "Artículo 20. Dirección de Alianzas para el Desarrollo S"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "arqueologica": [
@@ -38255,6 +39281,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-46",
       "Artículo 46. Suministro de información a la Mutualidad "
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-10",
+      "Artículo 10. Subvenciones y ayudas con cargo a fondos p"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "arrendar": [
@@ -38335,6 +39373,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-89",
       "Artículo 89. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title9",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title4",
+      "art-24",
+      "Artículo 24. Arrendamientos."
     ]
   ],
   "arrendando": [
@@ -38387,6 +39443,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
     ]
   ],
   "arada": [
@@ -38539,6 +39601,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-16",
       "Artículo 16. Registro Nacional de Bancos de Germoplasma"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "arancelario": [
@@ -38671,6 +39745,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-138",
       "Artículo 138."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
     ]
   ],
   "armino": [
@@ -38815,6 +39895,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-46",
       "Artículo 46. Deducciones por inversiones."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "armadoras": [
@@ -38873,6 +39959,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title19",
       "art-205",
       "Artículo 205. Ayudas de Estado complementarias por cons"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la obtención de las ayudas."
     ]
   ],
   "armonizarse": [
@@ -39009,6 +40101,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "articulo-dieciseis",
       "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-9",
+      "Artículo 9. Iniciación del procedimiento."
     ]
   ],
   "argelia": [
@@ -39119,6 +40217,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-194",
       "Artículo 194."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-132",
+      "Artículo 132."
     ]
   ],
   "arrastraran": [
@@ -39165,6 +40281,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-28",
       "Artículo 28. Sustitución de buques en censos específico"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-9",
+      "Artículo 9. Iniciación del procedimiento."
     ]
   ],
   "aritmeticamente": [
@@ -39295,6 +40417,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-99",
       "Artículo 99. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-16",
+      "Artículo 16. Incompatibilidades e inhibiciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-28",
+      "Artículo 28. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-5",
+      "Artículo 5. Consecuencias de la aplicación indebida de "
     ]
   ],
   "archivistas": [
@@ -39325,6 +40465,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-10",
       "Artículo 10. Definiciones."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-20",
+      "Artículo 20. Otros requisitos generales de los aspirant"
     ]
   ],
   "aristeus": [
@@ -39507,6 +40653,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-24",
+      "Artículo 24. Justificación en situaciones excepcionales"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-30",
+      "Artículo 30. Reintegro y graduación de incumplimientos."
     ]
   ],
   "armazon": [
@@ -40217,6 +41387,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title31",
       "art-1587",
       "Artículo 1587."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "arreglistas": [
@@ -40977,6 +42153,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-207",
       "Artículo 207."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
     ]
   ],
   "artificieros": [
@@ -41017,6 +42199,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "arriar": [
@@ -41605,6 +42793,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-67",
       "Artículo 67. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
     ]
   ],
   "arpsis": [
@@ -41689,6 +42883,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-20",
       "Articulo 20. Grasa de palmiste."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "arts": [
@@ -41705,6 +42905,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "argumentativos": [
@@ -41793,6 +42999,204 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-145",
       "Artículo 145."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "arrestado": [
@@ -41957,6 +43361,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-1957-11398",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "arrastran": [
@@ -42249,6 +43659,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-67",
       "Artículo 67. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
     ]
   ],
   "arpcc": [
@@ -42935,6 +44351,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-72",
       "Artículo 72. Concesión directa de subvenciones a entida"
+    ]
+  ],
+  "archivero": [
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-81",
+      "Artículo 81. Archivero-Bibliotecario."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-82",
+      "Artículo 82. Sus funciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-83",
+      "Artículo 83. Funcionarios de la Biblioteca."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-86",
+      "Artículo 86. Servicio de Publicaciones."
+    ]
+  ],
+  "arriesgados": [
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ]
+  ],
+  "arrendarlas": [
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ]
 };

@@ -157,6 +157,90 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title8",
       "art-56",
       "Artículo 56. Ayudas directas a las entidades gestoras d"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-11",
+      "Artículo 11. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-13",
+      "Artículo 13. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-17",
+      "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-21",
+      "Artículo 21. Justificación de los gastos y solicitud de"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-29",
+      "Artículo 29. Confidencialidad y protección de datos de "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-30",
+      "Artículo 30. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-7",
+      "Artículo 7. Convocatoria y presentación de solicitudes "
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-10",
+      "Artículo 10. Presentación y priorización de las solicit"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisión de valoración, criterios de valor"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-9",
+      "Artículo 9. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-15",
+      "Artículo 15. Resolución."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-22",
+      "Artículo 22. Lucha contra el fraude."
     ]
   ],
   "http": [
@@ -219,6 +303,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title3",
       "art-12",
       "Artículo 12. Procedimiento de concesión, notificaciones"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-9",
+      "Artículo 9. Iniciación del procedimiento."
     ]
   ],
   "htm": [

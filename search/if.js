@@ -88,5 +88,19 @@ window.BOE_SEARCH_SHARDS["if"] = {
       "art-21",
       "Artículo 21. Comunicación de instalaciones"
     ]
+  ],
+  "ifr": [
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-35",
+      "Artículo 35. Autorización de vuelos a niveles inferiore"
+    ]
   ]
 };

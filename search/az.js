@@ -153,6 +153,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-56",
       "Artículo 56. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title4",
+      "art-20",
+      "Artículo 20. Indicación del contenido en azúcar en los "
     ]
   ],
   "azar": [
@@ -431,6 +437,24 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title7",
       "art-61",
       "Artículo 61. Prueba de la fase de oposición."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-48",
+      "Artículo 48. Ejercicios."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas extraordinarias en materia de cotiz"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-6",
+      "Artículo 6. Secretaría General de Consumo y Juego."
     ]
   ],
   "azucares": [

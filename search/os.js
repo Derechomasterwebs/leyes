@@ -3431,6 +3431,36 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-15",
       "Artículo 15. Composición."
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title4",
+      "art-18",
+      "Artículo 18. Creación, objeto y órganos de apoyo."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-44-bis",
+      "Artículo 44 bis. Composición de la Junta de explotación"
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-5",
+      "Artículo 5. La Presidencia y las vicepresidencias."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title9",
+      "art-171",
+      "Artículo 171."
     ]
   ],
   "oscilaciones": [
@@ -3717,6 +3747,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-32",
       "Artículo 32. Naturaleza, competencia y representación."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "ostentada": [
@@ -4591,6 +4633,54 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-11",
       "Artículo 11. El director o la directora del Organismo A"
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de los miembros de la Junta de G"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-39",
+      "Artículo 39. Centros docentes."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title2",
+      "art-3",
+      "Artículo 3. Potestades administrativas y relaciones con"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title5",
+      "art-19",
+      "Artículo 19. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "ostentan": [
@@ -4977,6 +5067,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Consumo."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title6",
+      "art-120",
+      "Artículo 120."
     ]
   ],
   "ostentando": [
@@ -5343,6 +5445,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-107",
       "Artículo 107. Hechos probados."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas de selección."
     ]
   ],
   "oscilara": [
@@ -5479,6 +5587,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title12",
       "art-115",
       "Artículo 115. Órganos de selección."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistemas de selección para ingreso en los "
     ]
   ],
   "ostentaban": [
@@ -5725,6 +5839,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title27",
       "art-1288",
       "Artículo 1288."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-167",
+      "Artículo 167."
     ]
   ],
   "osuna": [
@@ -5849,6 +5969,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-5",
       "Artículo 5. El Pleno."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
     ]
   ],
   "osce": [

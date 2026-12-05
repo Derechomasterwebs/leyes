@@ -3767,6 +3767,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-59",
       "Artículo 59. Autorización de comercialización de los ga"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "ajena": [
@@ -5289,6 +5295,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-63",
       "Artículo 63. Calificación de los activos financieros y "
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "ajustan": [
@@ -6193,6 +6223,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-1",
       "Art. 1."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title6",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "ajustes": [
@@ -8635,6 +8671,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title8",
       "art-72",
       "Artículo 72. Iniciativa y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title4",
+      "art-36",
+      "Artículo 36. Normas de progreso y de permanencia."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-segundo-modificacion-del-plan-general-de-contabilid",
+      "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "ajustados": [
@@ -8943,6 +9009,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title9",
       "articulo-ciento-dos",
       "Artículo ciento dos"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "ajustandose": [
@@ -9299,6 +9371,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-64",
       "Artículo 64. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación de la resolución."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title4",
+      "art-26",
+      "Artículo 26. Provisión de plazas en el Cuerpo de la Gua"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "ajusten": [
@@ -11501,6 +11591,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-20",
       "Artículo 20. Resolución registral."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "ajeno": [
@@ -11809,6 +11911,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-99",
       "Artículo 99."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title6",
+      "art-35",
+      "Artículo 35. El órgano de formación."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title8",
+      "art-73",
+      "Artículo 73. Evaluación de los centros docentes."
+    ],
+    [
+      "BOE-A-2024-18182",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de la actividad preventiva."
     ]
   ],
   "ajuar": [
@@ -12081,6 +12201,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-7",
       "Artículo 7. Dimensión autonómica y local de la política"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción del procedimiento y comisión d"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-7-ter",
+      "Artículo 7 ter. Planes de ordenación de las granjas."
     ]
   ],
   "ajustandolo": [

@@ -5267,6 +5267,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-61",
       "Artículo 61. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-39",
+      "Artículo 39. Centros docentes."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-8",
+      "Artículo 8. Empresas instaladoras."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "eficiente": [
@@ -11805,6 +11823,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos generales."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title1",
+      "art-1",
+      "Artículo 1. Regulación general."
     ]
   ],
   "efectuara": [
@@ -15335,6 +15359,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-9",
       "Artículo 9. Cobertura del riesgo de crédito."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-54",
+      "Artículo 54. Prevención de riesgos laborales."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Consumo."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "efectuada": [
@@ -17267,6 +17309,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-20",
       "Artículo 20. Cambio de domicilio al extranjero."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title10",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "efectue": [
@@ -18309,6 +18357,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-126",
       "Artículo 126."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-163",
+      "Artículo 163."
     ]
   ],
   "efectuadas": [
@@ -22021,6 +22075,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-71",
       "Artículo 71. Liquidación."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "efectuarla": [
@@ -22311,6 +22371,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-48",
       "Artículo 48. Comunicación del régimen especial."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-73",
+      "Artículo 73. Concesión de los ascensos."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title10",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "eficazmente": [
@@ -22535,6 +22607,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-242",
       "Artículo 242."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "eficientes": [
@@ -23121,6 +23199,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-17",
       "Artículo 17. Determinación del valor de mercado de las "
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-51",
+      "Artículo 51. Protección por desempleo."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title3",
+      "art-17",
+      "Artículo 17. Categorías."
     ]
   ],
   "efectuarlas": [
@@ -23409,6 +23499,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-41",
       "Artículo 41. Procedimientos y calendarios de ventas"
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligación de etiquetar."
     ]
   ],
   "efluente": [
@@ -23837,6 +23933,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-32",
       "Artículo 32. Régimen de las tarifas aeroportuarias."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "efm": [
@@ -23973,6 +24075,26 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-41",
       "Artículo 41. Pago."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-undecimo-modificacion-de-los-puntos-3-y-5-del-apart",
+      "Artículo undécimo. Modificación de los puntos 3 y 5 del"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimoseptimo-beneficios-fiscales-aplicables-a-gali",
+      "Artículo decimoséptimo. Beneficios fiscales aplicables "
+    ]
+  ],
+  "efigie": [
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-85",
+      "Artículo 85."
     ]
   ]
 };

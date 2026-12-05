@@ -687,6 +687,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title6",
       "art-69",
       "Artículo 69. Deducción por inversiones en producciones "
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title3",
+      "art-11",
+      "Artículo 11. Concesión directa de subvenciones para tit"
     ]
   ],
   "icar": [
@@ -1135,6 +1141,38 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-23",
       "Artículo 23. Licencia Global de Transferencia de Materi"
+    ]
+  ],
+  "ic1": [
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ]
+  ],
+  "ic2": [
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ]
+  ],
+  "icann": [
+    [
+      "BOE-A-2002-3138",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones de la entidad pública empresarial"
+    ]
+  ],
+  "icg": [
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ]
 };

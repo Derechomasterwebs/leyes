@@ -601,6 +601,60 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-203",
       "Artículo 203."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-10",
+      "Artículo 10. Subvenciones y ayudas con cargo a fondos p"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-114",
+      "Artículo 114."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-131",
+      "Artículo 131."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "otorgado": [
@@ -6229,6 +6283,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Coordinación y Estudio"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "otorgue": [
@@ -7985,6 +8063,54 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-125",
+      "Artículo 125. Audiencias."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-78",
+      "Artículo 78. Provisión de destinos."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-86",
+      "Artículo 86. Comisiones de servicio."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title1",
+      "art-7",
+      "Artículo 7. Financiación de las subvenciones y ayudas c"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "otorgase": [
@@ -8023,6 +8149,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title9",
       "art-36-5",
       "Artículo 36. Medidas de protección contra la contaminac"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "otorgara": [
@@ -9155,6 +9293,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-16",
       "Artículo 16. Organismos notificados. Control de las act"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-69",
+      "Artículo 69. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-18",
+      "Artículo 18. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-30",
+      "Artículo 30. Reintegro y graduación de incumplimientos."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-52",
+      "Artículo 52. Vinculación y transferencia final de los b"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "otorgaron": [
@@ -9387,6 +9555,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-174",
       "Artículo 174. Inscripción de la unipersonalidad sobreve"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-20",
+      "Artículo 20. Disposiciones adicionales relativas a la o"
     ]
   ],
   "otorgandole": [
@@ -9443,6 +9617,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-22",
       "Artículo 22. Propuesta y comunicación de candidaturas."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title9",
+      "art-78",
+      "Artículo 78. Homologaciones en el ámbito de la enseñanz"
     ]
   ],
   "otorgantes": [
@@ -10287,6 +10467,78 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-76",
       "Artículo 76. Extinción."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title2",
+      "art-3",
+      "Artículo 3. Sistema de ayudas extraordinarias a las art"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title4",
+      "art-12",
+      "Artículo 12. Sistema de ayudas extraordinarias al secto"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title4",
+      "art-13",
+      "Artículo 13. Sistema de ayudas extraordinarias al arte "
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title5",
+      "art-16",
+      "Artículo 16. Sistema de ayudas extraordinarias en el ám"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title5",
+      "art-17",
+      "Artículo 17. Sistema de ayudas extraordinarias al tejid"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación en la Administración General del"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-190",
+      "Artículo 190."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "otorgarlos": [
@@ -10945,6 +11197,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title4",
+      "art-5",
+      "Artículo 5. Del Secretario General."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title9",
+      "art-79",
+      "Artículo 79. Convalidaciones en el ámbito de la enseñan"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title3",
+      "art-18",
+      "Artículo 18. Empleos del Cuerpo de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "otorgable": [
@@ -10965,6 +11247,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-20",
       "Artículo 20. Procedimiento para la celebración de concu"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción del procedimiento y comisión d"
     ]
   ],
   "otan": [
@@ -11387,6 +11675,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title8",
       "articulo-ochenta-y-nueve",
       "Artículo ochenta y nueve"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title6",
+      "art-120",
+      "Artículo 120."
     ]
   ],
   "otorgandose": [
@@ -11449,6 +11749,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title10",
       "art-108",
       "Artículo 108. Constitución de limitaciones y servidumbr"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-13",
+      "Artículo 13. Criterios de valoración."
     ]
   ],
   "otc": [
@@ -11559,6 +11865,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-30",
       "Artículo 30. Principios generales."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "otorgandoles": [
@@ -11589,6 +11901,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-95",
       "Artículo 95. Competencia para el otorgamiento de autori"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-undecimo-modificacion-de-los-puntos-3-y-5-del-apart",
+      "Artículo undécimo. Modificación de los puntos 3 y 5 del"
     ]
   ],
   "otherwise": [

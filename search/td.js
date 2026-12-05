@@ -57,6 +57,12 @@ window.BOE_SEARCH_SHARDS["td"] = {
       "title14",
       "art-43",
       "Artículo 43. Personal directivo."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title6",
+      "art-28",
+      "Artículo 28. Personal directivo."
     ]
   ]
 };

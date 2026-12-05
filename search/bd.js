@@ -79,6 +79,36 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title4",
       "art-30",
       "Artículo 30. Modificación de la Ley 38/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicación de las subvenciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-13",
+      "Artículo 13. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-17",
+      "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-9",
+      "Artículo 9. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-31",
+      "Artículo 31. Publicidad y difusión de las subvenciones "
     ]
   ],
   "bda": [
@@ -87,6 +117,14 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title2",
       "art-12",
       "Artículo 12. Sistema de identificación de beneficiarios"
+    ]
+  ],
+  "bdnstrans": [
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-13",
+      "Artículo 13. Presentación de solicitudes de ayuda."
     ]
   ]
 };

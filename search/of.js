@@ -3801,6 +3801,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-9",
+      "Artículo 9. Enseñanzas y plazas en el Centro Universita"
     ]
   ],
   "ofrecer": [
@@ -5897,6 +5903,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-92",
       "Artículo 92. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-13",
+      "Artículo 13. Adquisición de la condición de personal es"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-28",
+      "Artículo 28. Causas de pérdida de la condición de perso"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-48",
+      "Artículo 48. Derechos."
     ]
   ],
   "oficiales": [
@@ -9115,6 +9139,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-9",
       "Artículo 9. Procedimiento de conformidad de la producci"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-29",
+      "Artículo 29. Confidencialidad y protección de datos de "
     ]
   ],
   "ofertados": [
@@ -10789,6 +10819,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad de las ayudas."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ofertan": [
@@ -11365,6 +11401,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido de las convocatorias."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-7",
+      "Artículo 7. Convocatoria y presentación de solicitudes "
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-15",
+      "Artículo 15. Convocatorias extraordinarias."
     ]
   ],
   "ofertada": [
@@ -11681,6 +11729,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-20",
       "Artículo 20. Personas con discapacidad."
+    ],
+    [
+      "BOE-A-2025-24011",
+      "title2",
+      "art-16",
+      "Artículo 16. Modalidades de impartición."
     ]
   ],
   "ofrecido": [
@@ -12965,6 +13019,54 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-13",
+      "Artículo 13. Propietarios."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-15",
+      "Artículo 15. Enajenación. Requisitos y formas."
     ]
   ],
   "ofrecida": [
@@ -13737,6 +13839,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title9",
       "art-181",
       "Artículo 181. Análisis de idoneidad y adecuación e info"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "oferentes": [
@@ -15041,6 +15149,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-51",
       "Artículo 51. Sistema selectivo."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "oficinales": [
@@ -15301,6 +15421,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-29",
       "Artículo 29. Oferta."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title4",
+      "art-5",
+      "Artículo 5. Del Secretario General."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-54",
+      "Artículo 54. Curso de capacitación para el ascenso al e"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-71",
+      "Artículo 71. Ascenso al empleo de Cabo."
     ]
   ],
   "ofendido": [
@@ -15651,6 +15789,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "articulo-treinta-y-cuatro",
       "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-154",
+      "Artículo 154."
     ]
   ],
   "ofimaticos": [
@@ -15757,6 +15907,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Política Interior."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría de Derechos Sociales, Consumo"
     ]
   ],
   "oferente": [
@@ -16155,6 +16311,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-38",
       "Artículo 38. Abono de los premios."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-6",
+      "Artículo 6. Secretaría General de Consumo y Juego."
     ]
   ],
   "ofrecerla": [
@@ -16319,6 +16481,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-36",
       "Artículo 36. Pérdida de la condición de miembro."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "oficialyasu": [
@@ -16407,6 +16581,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-9",
       "Artículo 9. Modalidades de pago de la ayuda."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
     ]
   ],
   "ofrecieran": [
@@ -16635,6 +16815,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-4",
       "Artículo 4. Especializaciones del título de Técnico Dep"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-95",
+      "Artículo 95."
     ]
   ],
   "ofreciesen": [

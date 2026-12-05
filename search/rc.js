@@ -290,5 +290,13 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "rca": [
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructuras de espacio aéreo asociadas a l"
+    ]
   ]
 };

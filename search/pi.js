@@ -661,6 +661,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Art. 3."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "pieza": [
@@ -1403,6 +1409,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-93",
       "Artículo 93. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "pienso": [
@@ -1689,6 +1701,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "articulo-cincuenta-y-seis",
       "Artículo cincuenta y seis"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title3",
+      "art-10",
+      "Artículo 10. Estreno comercial de una película a través"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "pierdan": [
@@ -1841,6 +1865,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-17",
       "Artículo 17. Baja del socio."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-18",
+      "Artículo 18. Principio general."
     ]
   ],
   "piden": [
@@ -2351,6 +2381,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title6",
+      "art-120",
+      "Artículo 120."
     ]
   ],
   "pignoracion": [
@@ -2497,6 +2545,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-19",
+      "Artículo 19. Observatorio de Gobierno Abierto."
     ]
   ],
   "pinacotecas": [
@@ -2647,6 +2701,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-35",
       "Artículo 35. Utilización de las obras con ocasión de in"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "pintados": [
@@ -2765,6 +2825,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-20",
       "Artículo 20. Tasa por prestación de servicios y realiza"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title10",
+      "art-42",
+      "Artículo 42. Idioma de las comunicaciones tierra-aire."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-52",
+      "Artículo 52. Procedimiento."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-54",
+      "Artículo 54. Declaración responsable."
     ]
   ],
   "piedras": [
@@ -3193,6 +3271,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "articulo-ochenta-y-cinco",
       "Artículo ochenta y cinco"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-18",
+      "Artículo 18. Atribuciones en la presidencia de las sesi"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "pidieren": [
@@ -4357,6 +4447,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-17",
       "Artículo 17. Actualización y revisión de las evaluacion"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-7",
+      "Artículo 7. Lanzamiento de objetos o rociado, remolque,"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligación de las aeronaves en el agua de "
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-31",
+      "Artículo 31. Vuelo nocturno con reglas de vuelo visual."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title9",
+      "art-41",
+      "Artículo 41. Indicación por parte de la aeronave de la "
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title10",
+      "art-42",
+      "Artículo 42. Idioma de las comunicaciones tierra-aire."
     ]
   ],
   "pie": [
@@ -4725,6 +4845,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-63",
+      "Artículo 63."
     ]
   ],
   "pilas": [
@@ -4933,6 +5059,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-17",
       "Artículo 17. Lenguas de los documentos básicos."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "pide": [
@@ -5505,6 +5637,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-1957-11398",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "pii": [
@@ -5603,6 +5747,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-107",
       "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-4",
+      "Artículo 4. Compromisos y obligaciones de las personas "
     ]
   ],
   "pipa": [
@@ -5791,6 +5941,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Política Energética y "
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "pistas": [
@@ -6073,6 +6229,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-333",
       "Artículo 333."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "pintado": [
@@ -6535,6 +6697,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-352",
       "Artículo 352."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "picadas": [
@@ -6821,6 +6989,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-17",
+      "Artículo 17. Autorizaciones sobre armas, explosivos, ar"
     ]
   ],
   "piscicidas": [
@@ -8699,6 +8873,60 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-13",
       "Artículo 13. Clasificación de los equipos a presión."
+    ]
+  ],
+  "pistones": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
+    ]
+  ],
+  "piii": [
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos del beneficiario."
+    ]
+  ],
+  "pioneros": [
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ]
+  ],
+  "pirotecnico": [
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-17",
+      "Artículo 17. Autorizaciones sobre armas, explosivos, ar"
+    ]
+  ],
+  "pilotaje": [
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-70",
+      "Artículo 70."
+    ]
+  ],
+  "pizarras": [
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ]
 };

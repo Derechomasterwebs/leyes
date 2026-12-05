@@ -2081,6 +2081,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-27",
       "Artículo 27. Criterios de valoración de las operaciones"
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title7",
+      "art-30",
+      "Artículo 30. Régimen de contratación y actuaciones como"
     ]
   ],
   "uniformes": [
@@ -2257,6 +2263,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
+      "Artículo décimo. Modificación del Reglamento sobre cond"
     ]
   ],
   "unicamente": [
@@ -6499,6 +6511,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-9",
       "Artículo 9. Procedimiento de conformidad de la producci"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "unidades": [
@@ -13177,6 +13195,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-81",
       "Artículo 81. Socios en situación de prueba."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-quater",
+      "Artículo 16 quater. Procedimiento para formalizar las c"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-quinquies",
+      "Artículo 16 quinquies. Extinción y revocación de la ces"
     ]
   ],
   "unilaterales": [
@@ -13351,6 +13387,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-269",
       "Artículo 269. Cambio de domicilio."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-52",
+      "Artículo 52. Plazos y trámites."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "uniendose": [
@@ -13817,6 +13865,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-61",
       "Artículo 61. Excepciones a la obligación de retener y d"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones subvencionables. Requisitos y p"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-13",
+      "Artículo 13. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2020-13491",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "unanimemente": [
@@ -14377,6 +14449,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-26",
       "Artículo 26. Derecho de voto."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-103",
+      "Artículo 103. Enmiendas."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-108",
+      "Artículo 108. Remisión de las decisiones."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-5",
+      "Artículo 5. Transmisión de posibilidades."
     ]
   ],
   "unidas": [
@@ -15063,6 +15153,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-17",
       "Artículo 17. Otras medidas de transparencia."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-10",
+      "Artículo 10. Subcontratación de las actividades para la"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Agenda 2030."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-25",
+      "Artículo 25. Cambios de moneda."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-42",
+      "Artículo 42. Beneficiarios."
     ]
   ],
   "undecima": [
@@ -15359,6 +15485,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
     ]
   ],
   "universalidad": [
@@ -16493,6 +16625,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-36",
       "Artículo 36. Del Registro de Sociedades Cooperativas."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title6",
+      "art-34",
+      "Artículo 34. Enseñanza en el CNI. Finalidad y clases."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-18",
+      "Artículo 18. Justificación de los gastos y pagos."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-28",
+      "Artículo 28. Enseñanza en la Guardia Civil."
     ]
   ],
   "unesco": [
@@ -17249,6 +17399,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-27",
+      "Artículo 27. Nombramiento de alumnos de los centros doc"
     ]
   ],
   "unitaria": [
@@ -17611,6 +17767,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-5",
       "Artículo 5. Aplicaciones particulares."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-14",
+      "Artículo 14. Bases específicas."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría de Derechos Sociales, Consumo"
     ]
   ],
   "unida": [
@@ -17793,6 +17961,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Etiquetado de los zumos de frutas concentra"
+    ],
+    [
+      "BOE-A-1957-11398",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
     ]
   ],
   "unido": [
@@ -18023,6 +18197,120 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-105",
       "Artículo 105."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title1",
+      "art-2",
+      "Artículo 2. Normativa aplicable y temporalidad de las m"
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title1",
+      "art-3",
+      "Artículo 3. Reciprocidad."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso y ejercicio de profesión."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-5",
+      "Artículo 5. Normas aplicables al acceso y mantenimiento"
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen transitorio aplicable en relación c"
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-7",
+      "Artículo 7. Mantenimiento de los comités de empresa eur"
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio de actividades de investigación, "
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinación de la legislación aplicable e"
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-10",
+      "Artículo 10. Acceso a las prestaciones por desempleo."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a la asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title3",
+      "art-12",
+      "Artículo 12. Acceso a la Universidad."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-13",
+      "Artículo 13. Continuidad de los contratos."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen jurídico aplicable a los procedimi"
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-16",
+      "Artículo 16. Importación y exportación de material de d"
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-17",
+      "Artículo 17. Autorizaciones sobre armas, explosivos, ar"
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-18",
+      "Artículo 18. Autorizaciones de traslados de residuos."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title5",
+      "art-19",
+      "Artículo 19. Prestaciones públicas por salida de pasaje"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "unipersonales": [
@@ -18379,6 +18667,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-37",
       "Artículo 37. Creación de los órganos encargados del bie"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-53",
+      "Artículo 53. Propuestas y nombramiento."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-202",
+      "Artículo 202."
     ]
   ],
   "unspsc": [
@@ -19241,6 +19541,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-200",
       "Artículo 200. Movilidad del personal técnico, de gestió"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-1979-870",
+      "title4",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "uniformidad": [
@@ -19357,6 +19669,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de información en portales web"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-96",
+      "Artículo 96. Faltas leves."
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-quinto-modificacion-del-reglamento-electrotecnico-p",
+      "Artículo quinto. Modificación del Reglamento electrotéc"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
+      "Artículo décimo. Modificación del Reglamento sobre cond"
     ]
   ],
   "univoca": [
@@ -19535,6 +19877,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-undecimo-regimen-de-personal-economico-y-financiero",
       "Artículo undécimo. Régimen de personal, económico y fin"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-undecimo-modificacion-de-los-puntos-3-y-5-del-apart",
+      "Artículo undécimo. Modificación de los puntos 3 y 5 del"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
+      "Artículo undécimo. Modificación de la instrucción técni"
     ]
   ],
   "unifamiliares": [
@@ -19701,6 +20055,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
     ]
   ],
   "undecies": [
@@ -21007,6 +21367,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-134",
       "Artículo 134. Tramitación de la tercería."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-17",
+      "Artículo 17. Informes personales."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-160",
+      "Artículo 160."
     ]
   ],
   "uniforme": [
@@ -21393,6 +21765,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-20",
+      "Artículo 20. Otros requisitos generales de los aspirant"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title7",
+      "art-94",
+      "Artículo 94. Pase a retiro."
     ]
   ],
   "unan": [
@@ -21787,6 +22171,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-30",
       "Artículo 30. Asamblea General de Delegados."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-quinto-modificacion-del-reglamento-electrotecnico-p",
+      "Artículo quinto. Modificación del Reglamento electrotéc"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
+      "Artículo décimo. Modificación del Reglamento sobre cond"
     ]
   ],
   "unificar": [
@@ -22175,6 +22577,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-193",
+      "Artículo 193."
     ]
   ],
   "unidos": [
@@ -22447,6 +22855,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-13",
+      "Artículo 13. Incentivo fiscal para fomentar la rebaja d"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "unificadas": [
@@ -23129,6 +23549,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
+      "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
     ]
   ],
   "unifilar": [

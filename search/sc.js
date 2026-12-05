@@ -451,6 +451,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title2",
       "art-7",
       "Artículo 7. Órgano de coordinación del Sistema de Conoc"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "scop": [

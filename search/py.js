@@ -307,6 +307,30 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title7",
       "art-26",
       "Artículo 26. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de las personas interesadas que "
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-10",
+      "Artículo 10. Presentación y priorización de las solicit"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title5",
+      "art-16",
+      "Artículo 16. Sistema de ayudas extraordinarias en el ám"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de los trabajadores autónomos y "
     ]
   ],
   "pymes": [
@@ -501,6 +525,24 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-2",
       "Artículo 2. Obligatoriedad del Plan."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-31",
+      "Artículo 31. Ayudas de Estado."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de los trabajadores autónomos y "
     ]
   ],
   "pygmaeus": [

@@ -1907,6 +1907,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title15",
       "art-15-4",
       "Artículo 15. Dotaciones objetivo para los distintos uso"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas extraordinarias en materia de cotiz"
     ]
   ],
   "zoologia": [

@@ -4169,6 +4169,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-35",
       "Artículo 35. Destino de las viviendas."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-96",
+      "Artículo 96. Faltas leves."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "datos": [
@@ -7829,6 +7847,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-48",
       "Artículo 48. Remuneración de las aportaciones."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-67",
+      "Artículo 67. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2025-24011",
+      "title3",
+      "art-21",
+      "Artículo 21. Títulos profesionales habilitantes y requi"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "darse": [
@@ -8707,6 +8743,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-24",
+      "Artículo 24. Inhibiciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-103",
+      "Artículo 103. Enmiendas."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-15",
+      "Artículo 15. Obligaciones de las beneficiarias y subcon"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-15",
+      "Artículo 15. Ampliación del plazo de ejecución de la in"
     ]
   ],
   "dado": [
@@ -9929,6 +9989,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-34",
       "Artículo 34. Resolución."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-116",
+      "Artículo 116. Turnos de reparto."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "dada": [
@@ -10995,6 +11067,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-98",
       "Artículo 98. Catálogos electrónicos."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-97",
+      "Artículo 97."
     ]
   ],
   "danoso": [
@@ -11407,6 +11485,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title9",
       "art-67",
       "Artículo 67. Medidas en materia de enseñanzas artística"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title2",
+      "art-3",
+      "Artículo 3. Sistema de ayudas extraordinarias a las art"
     ]
   ],
   "darsele": [
@@ -12061,6 +12145,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-6",
       "Artículo 6. Recursos humanos, materiales y presupuestar"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la obtención de las ayudas."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "darles": [
@@ -12135,6 +12237,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title9",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "dacion": [
@@ -12359,6 +12467,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-44",
       "Artículo 44. Modificación de proyectos seleccionados de"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación de la resolución."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-12",
+      "Artículo 12. Ejecución y modificación de la resolución "
     ]
   ],
   "danar": [
@@ -12445,6 +12565,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-17",
       "Artículo 17. Objetivos del plan de gestión de residuos "
+    ],
+    [
+      "BOE-A-1968-444",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-224",
+      "Artículo 224."
     ]
   ],
   "danando": [
@@ -13187,6 +13319,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title12",
       "art-89",
       "Artículo 89. Garantía de acceso a bienes o servicios es"
+    ],
+    [
+      "BOE-A-2026-9286",
+      "title1",
+      "art-1",
+      "Artículo 1. No integración en la base imponible del Imp"
+    ],
+    [
+      "BOE-A-2026-9286",
+      "title1",
+      "art-3",
+      "Artículo 3. Exención de las ayudas satisfechas por enti"
+    ],
+    [
+      "BOE-A-2026-9286",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de endeudamiento autonómico."
+    ],
+    [
+      "BOE-A-2026-9286",
+      "title2",
+      "art-5",
+      "Artículo 5. Gastos extraordinarios de las entidades loc"
     ]
   ],
   "dandoseles": [
@@ -13353,6 +13509,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-47",
       "Artículo 47. Operaciones del Registro de origen."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-105",
+      "Artículo 105. Procedimiento."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-160",
+      "Artículo 160."
     ]
   ],
   "danen": [
@@ -13361,6 +13529,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución de concesión"
     ]
   ],
   "danada": [
@@ -13413,6 +13587,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-326-bis",
       "Artículo 326 bis. Valoración de daños al dominio públic"
+    ],
+    [
+      "BOE-A-2026-9286",
+      "title1",
+      "art-3",
+      "Artículo 3. Exención de las ayudas satisfechas por enti"
     ]
   ],
   "damasquinados": [
@@ -13795,6 +13975,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-130",
       "Artículo 130. Efectos."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "daten": [
@@ -14257,6 +14443,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-25",
       "Artículo 25. Lucha contra el fraude y conflicto de inte"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-30",
+      "Artículo 30. Mecanismos para reducir el riesgo de fraud"
     ]
   ],
   "danubio": [
@@ -14363,6 +14555,14 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "darsela": [
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-73",
+      "Artículo 73."
     ]
   ]
 };

@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title5",
       "art-71",
       "Artículo 71. Observatorio Español del Racismo y la Xeno"
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-3",
+      "Artículo 3. Destino del importe a percibir por la Liga "
     ]
   ],
   "xenofobos": [

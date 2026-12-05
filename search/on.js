@@ -1673,6 +1673,48 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-8",
+      "Artículo 8. Modos de adquisición."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento general para la adquisición."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de adquisición en el ámbito "
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-2",
+      "Artículo 16. bis. Cesión de uso de bienes inmuebles. Di"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title3",
+      "art-19",
+      "Artículo 19. Régimen de las adquisiciones."
     ]
   ],
   "onerosas": [
@@ -2099,6 +2141,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-55",
       "Artículo 55. Adquisición de bienes muebles, armamento y"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-2",
+      "Artículo 16. bis. Cesión de uso de bienes inmuebles. Di"
     ]
   ],
   "onomastica": [
@@ -2303,6 +2351,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-27",
       "Artículo 27. Derecho de acceso y consulta de los docume"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-15",
+      "Artículo 15. Obligaciones de las beneficiarias y subcon"
     ]
   ],
   "ondas": [
@@ -2681,6 +2747,24 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-22",
       "Artículo 22. Dirección de Acción Humanitaria."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarios."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-9",
+      "Artículo 9. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title3",
+      "art-34",
+      "Artículo 34. Beneficiarios."
     ]
   ],
   "ona2": [

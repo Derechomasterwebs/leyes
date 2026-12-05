@@ -827,6 +827,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-17",
       "Artículo 17. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos del beneficiario."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Ordenación del Juego."
     ]
   ],
   "ilegibilidad": [
@@ -1167,6 +1179,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "art-121",
       "Artículo 121. Inmovilización de ficheros."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title9",
+      "art-40",
+      "Artículo 40. Programa Nacional de Seguridad para la Avi"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title9",
+      "art-41",
+      "Artículo 41. Indicación por parte de la aeronave de la "
     ]
   ],
   "ilicito": [
@@ -1737,6 +1761,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-27",
       "Artículo 27. Plazo de validez y renovación de la autori"
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinación de la legislación aplicable e"
     ]
   ],
   "ilegalidades": [
@@ -2013,6 +2043,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Consumo."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-224",
+      "Artículo 224."
     ]
   ],
   "ilustrisima": [
@@ -2039,6 +2081,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "illes": [
@@ -2929,6 +2983,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-6",
       "Artículo 6. Cuantías adicionales."
+    ],
+    [
+      "BOE-A-2006-18375",
+      "title1",
+      "art-6",
+      "Artículo 6. Asistencia sanitaria en centros, servicios "
     ]
   ],
   "ilegales": [
@@ -3243,6 +3303,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-24",
       "Artículo 24. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-94",
+      "Artículo 94. Faltas muy graves."
     ]
   ],
   "ilegitimamente": [
@@ -3281,6 +3347,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-37",
       "Artículo 37. Impugnación de los acuerdos del Consejo Re"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "ilicitud": [

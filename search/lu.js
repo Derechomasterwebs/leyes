@@ -4509,6 +4509,42 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Naturaleza y Régimen Jurídico de la Obra Pí"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimoquinto-beneficios-fiscales-aplicables-a-salam",
+      "Artículo decimoquinto. Beneficios fiscales apli­cables "
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimoseptimo-beneficios-fiscales-aplicables-a-gali",
+      "Artículo decimoséptimo. Beneficios fiscales aplicables "
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimonoveno-beneficios-fiscales-aplicables-al-prog",
+      "Artículo decimonoveno. Beneficios fiscales apli­cables "
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-vigesimo-modificacion-de-la-ley-49-2002-de-23-de-di",
+      "Artículo vigésimo. Modificación de la Ley 49/2002, de 2"
+    ],
+    [
+      "BOE-A-2026-9286",
+      "title1",
+      "art-3",
+      "Artículo 3. Exención de las ayudas satisfechas por enti"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-cuarto-modificacion-de-las-normas-de-adaptacion-del",
+      "Artículo cuarto. Modificación de las Normas de adaptaci"
     ]
   ],
   "luchar": [
@@ -4649,6 +4685,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-29",
       "Artículo 29. Conflictos de intereses."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Consumo."
     ]
   ],
   "lugano": [
@@ -5881,6 +5929,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligación de las aeronaves en el agua de "
     ]
   ],
   "lucernarios": [

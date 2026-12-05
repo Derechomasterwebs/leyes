@@ -84,5 +84,37 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "art-5",
       "Artículo 5. Principios de la investigación empírica apl"
     ]
+  ],
+  "egreso": [
+    [
+      "BOE-A-2018-3764",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-39",
+      "Artículo 39. Principios generales."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-55",
+      "Artículo 55. Cursos de especialización."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-58",
+      "Artículo 58. Cursos de actualización o ampliación de co"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-62",
+      "Artículo 62. Curso de capacitación para el ascenso a ge"
+    ]
   ]
 };

@@ -171,6 +171,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title6",
       "art-85",
       "Artículo 85. Tipo Impositivo."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructuras de espacio aéreo asociadas a l"
     ]
   ],
   "pcf": [

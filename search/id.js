@@ -2327,6 +2327,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title5",
+      "art-19",
+      "Artículo 19. Prestaciones públicas por salida de pasaje"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "identicas": [
@@ -2767,6 +2785,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Planes de amortización."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-202",
+      "Artículo 202."
     ]
   ],
   "identificara": [
@@ -3351,6 +3375,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-19",
       "Artículo 19. Instalaciones fijas."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-32",
+      "Artículo 32. Acceso de vuelos VFR por encima del nivel "
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Adscripción de bienes inmuebles a otra"
     ]
   ],
   "identificados": [
@@ -4849,6 +4885,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-13",
       "Artículo 13. Identificación de los agentes económicos."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-22",
+      "Artículo 22. Pagos."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-21",
+      "Artículo 21. Convenios de las administraciones públicas"
     ]
   ],
   "identificar": [
@@ -6467,6 +6515,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-14",
       "Artículo 14. Objetivos del procedimiento de autorizació"
+    ],
+    [
+      "BOE-A-2024-18182",
+      "title1",
+      "art-8",
+      "Artículo 8. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-11",
+      "Artículo 11. Identificación del contenido de los recipi"
     ]
   ],
   "identificadas": [
@@ -7243,6 +7309,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-15",
       "Artículo 15. Efectos de las evaluaciones."
+    ],
+    [
+      "BOE-A-2025-24011",
+      "title2",
+      "art-15",
+      "Artículo 15. Contenidos formativos."
     ]
   ],
   "identidad": [
@@ -8507,6 +8579,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-56",
       "Artículo 56. Ayudas directas a las entidades gestoras d"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "idioma": [
@@ -9097,6 +9175,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-5",
       "Artículo 5. Representantes autorizados."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-48",
+      "Artículo 48. Ejercicios."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title10",
+      "art-42",
+      "Artículo 42. Idioma de las comunicaciones tierra-aire."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-22",
+      "Artículo 22. Documentación justificativa de los gastos "
     ]
   ],
   "identico": [
@@ -9729,6 +9831,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-57",
       "Artículo 57. Ejercicio económico y determinación de res"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-63",
+      "Artículo 63. Retribuciones básicas."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-segundo-modificacion-del-plan-general-de-contabilid",
+      "Artículo segundo. Modificación del Plan General de Cont"
     ]
   ],
   "identificativos": [
@@ -11339,6 +11459,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-90",
       "Artículo 90. Construcciones por fases o promociones."
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
     ]
   ],
   "idoneos": [
@@ -11719,6 +11845,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-26",
       "Artículo 26. Anestesia y analgesia durante el procedimi"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-13",
+      "Artículo 13. Adquisición de la condición de personal es"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-63",
+      "Artículo 63. Sistemas de ascenso."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "identica": [
@@ -12597,6 +12741,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-14",
       "Artículo 14. Información país por país."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-86",
+      "Artículo 86. Permuta."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title4",
+      "art-38",
+      "Artículo 38. Sistema de integración en una única clasif"
+    ],
+    [
+      "BOE-A-2020-11416",
+      "title1",
+      "art-9",
+      "Artículo 9. Prestación extraordinaria para personas con"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "identificada": [
@@ -12917,6 +13085,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-7",
       "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-13",
+      "Artículo 13. Socio local y contraparte extranjera."
     ]
   ],
   "identificativa": [
@@ -13147,6 +13321,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos adicionales para perros, gatos "
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-quater",
+      "Artículo 16 quater. Procedimiento para formalizar las c"
     ]
   ],
   "idoneo": [
@@ -13395,6 +13575,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title12",
       "art-78",
       "Artículo 78. Línea integral de subvenciones para financ"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-28",
+      "Artículo 28. Causas de pérdida de la condición de perso"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "ideologicas": [
@@ -13875,6 +14067,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-13",
       "Artículo 13. La Dirección General."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "identifique": [
@@ -14381,6 +14579,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-5",
       "Artículo 5. Aplicaciones particulares."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-8",
+      "Artículo 8. Empresas instaladoras."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligación de etiquetar."
     ]
   ],
   "identificable": [
@@ -14545,6 +14755,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de información en portales web"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "idiomas": [
@@ -14967,6 +15183,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title12",
       "art-78",
       "Artículo 78. Línea integral de subvenciones para financ"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title6",
+      "art-38",
+      "Artículo 38. Enseñanza de perfeccionamiento."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-48",
+      "Artículo 48. Ejercicios."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-56",
+      "Artículo 56. Acceso a los cursos de especialización."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "idea": [
@@ -14999,6 +15245,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-134",
       "Artículo 134. Procedimiento para tramitar los aprovecha"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "identidades": [
@@ -15073,6 +15325,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2-ter",
       "Artículo 2 ter. Integración de los inmigrantes."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-75",
+      "Artículo 75. Deber de secreto y reserva profesional."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-94",
+      "Artículo 94. Faltas muy graves."
     ]
   ],
   "identificadores": [
@@ -15643,6 +15907,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-19",
       "Artículo 19. Obligaciones sobre control de precios."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-50",
+      "Artículo 50. Certificación de ejecución de actividades."
     ]
   ],
   "ida": [
@@ -16809,6 +17085,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title4",
+      "art-11",
+      "Artículo 11. La Dirección de la Agencia Estatal de Mete"
     ]
   ],
   "ideales": [
@@ -16999,6 +17281,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-73",
       "Artículo 73. Proyectos de inversión."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-61",
+      "Artículo 61. Órganos de evaluación."
     ]
   ],
   "identification": [
@@ -17235,6 +17529,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-17",
       "Artículo 17. Modificación de la Ley 16/1983, de 24 de o"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-7",
+      "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-44",
+      "Artículo 44. Planes de estudios en la enseñanza de form"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-53",
+      "Artículo 53. Historial profesional."
     ]
   ],
   "identificarlas": [

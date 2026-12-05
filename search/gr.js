@@ -1671,6 +1671,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-34",
       "Artículo 34. Disposiciones generales y trámites previos"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-114",
+      "Artículo 114."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-15",
+      "Artículo 15. Enajenación. Requisitos y formas."
     ]
   ],
   "grave": [
@@ -7043,6 +7067,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-75",
       "Artículo 75. Garantías del cumplimiento de los códigos "
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-97",
+      "Artículo 97. Sanciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-28",
+      "Artículo 28. Graduación de incumplimientos."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-20",
+      "Artículo 20. Graduación de incumplimientos, penalizacio"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-17",
+      "Artículo 17. Reintegro y graduación de incumplimientos."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-30",
+      "Artículo 30. Reintegro y graduación de incumplimientos."
     ]
   ],
   "gratuito": [
@@ -8223,6 +8277,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-quater",
+      "Artículo 16 quater. Procedimiento para formalizar las c"
     ]
   ],
   "gratuita": [
@@ -9537,6 +9597,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2026-9286",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de endeudamiento autonómico."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-7",
+      "Artículo 7. Reglas de comportamiento del guardia civil."
     ]
   ],
   "grafica": [
@@ -9977,6 +10049,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
     ]
   ],
   "grosor": [
@@ -10421,6 +10505,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-9",
       "Artículo 9. Datos de carácter electoral y político."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title5",
+      "art-18",
+      "Artículo 18. Actas de las sesiones."
     ]
   ],
   "graduado": [
@@ -11167,6 +11257,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-14",
       "Artículo 14. Reglas y condiciones para la colocación de"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-82",
+      "Artículo 82. Grupos de clasificación."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title4",
+      "art-31",
+      "Artículo 31. Enseñanza de formación para el acceso a la"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title4",
+      "art-37",
+      "Artículo 37. Consecuencias de la superación de los plan"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-4",
+      "Artículo 4. La Dirección General de Diversidad Familiar"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
     ]
   ],
   "graduada": [
@@ -12579,6 +12699,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-36",
       "Artículo 36. Otras disposiciones sobre el régimen retri"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title4",
+      "art-5",
+      "Artículo 5. Del Secretario General."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-64",
+      "Artículo 64. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-19",
+      "Artículo 19. Atribuciones en la dirección del Consejo."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-119",
+      "Artículo 119. De los grupos de trabajo."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "gran": [
@@ -14709,6 +14865,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-15",
       "Artículo 15. La responsabilidad progresiva del resident"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
     ]
   ],
   "graduaran": [
@@ -16717,6 +16879,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-18",
       "Artículo 18. Derechos y obligaciones de los solicitante"
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title5",
+      "art-18",
+      "Artículo 18. Actas de las sesiones."
     ]
   ],
   "gracias": [
@@ -17297,6 +17465,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
+      "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "gracia": [
@@ -17505,6 +17691,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-25",
       "Artículo 25. Medidas de recuperación del potencial prod"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "gratuitas": [
@@ -17789,6 +17981,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-19",
+      "Artículo 19. Obligaciones comunes a todas las entidades"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones subvencionables. Requisitos y p"
     ]
   ],
   "graficos": [
@@ -18401,6 +18605,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-106",
       "Artículo 106. Modificación de la Ley 24/1998, de 13 de "
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
     ]
   ],
   "gratuitamente": [
@@ -19165,6 +19375,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-34",
       "Artículo 34. Obligaciones de SEPES y régimen de justifi"
+    ],
+    [
+      "BOE-A-2024-18182",
+      "title1",
+      "art-4",
+      "Artículo 4. Equipos de trabajo y equipos de protección "
+    ],
+    [
+      "BOE-A-1978-28739",
+      "title1",
+      "articulo-quinto-funciones-y-organismos-del-estado",
+      "Artículo quinto. Funciones y Organismos del Estado."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title9",
+      "art-172",
+      "Artículo 172."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-2",
+      "Artículo 16. bis. Cesión de uso de bienes inmuebles. Di"
     ]
   ],
   "grabados": [
@@ -19577,6 +19817,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-106",
       "Artículo 106. Tipos impositivos de los Impuestos Especi"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-13-1996-de-30-de-dic",
+      "Artículo segundo. Modificación de la Ley 13/1996, de 30"
     ]
   ],
   "grasas": [
@@ -20309,6 +20555,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-25",
       "Artículo 25. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "gravado": [
@@ -20721,6 +20973,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-22",
       "Artículo 22. Conservación, reparaciones y gastos reperc"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-12",
+      "Artículo 12. Adscripción de bienes inmuebles a las enti"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Adscripción de bienes inmuebles a otra"
     ]
   ],
   "granalla": [
@@ -21725,6 +22001,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10. Extinción del Organismo «Obra Asistencial "
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "gravimetrica": [
@@ -22085,6 +22367,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-378",
       "Artículo 378."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4-septies",
+      "Artículo 4 septies. Gestión de posibilidades de pesca n"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Granjas o instalaciones de cría de atún"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-7-ter",
+      "Artículo 7 ter. Planes de ordenación de las granjas."
     ]
   ],
   "gravan": [
@@ -22111,6 +22417,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-14",
       "Artículo 14. Rentas exentas."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "grad": [
@@ -22415,6 +22733,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-24",
       "Artículo 24. Derecho de participación."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-17",
+      "Artículo 17. Resolución."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-12",
+      "Artículo 12. Financiación, cuantía de las ayudas y crit"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "grande": [
@@ -22643,6 +22985,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-15",
+      "Artículo 15. Obligaciones de las beneficiarias y subcon"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-20",
+      "Artículo 20. Graduación de incumplimientos, penalizacio"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "granada": [
@@ -22783,6 +23149,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
+      "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
     ]
   ],
   "graciable": [
@@ -22983,6 +23355,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
     ]
   ],
   "grua": [
@@ -22991,6 +23375,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-130",
       "Artículo 130. Definición y ámbito del servicio portuari"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
     ]
   ],
   "grada": [
@@ -23049,6 +23445,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "granja": [
@@ -23111,6 +23519,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title12",
       "art-82",
       "Artículo 82. Subvenciones de concesión directa a las en"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Granjas o instalaciones de cría de atún"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-7-ter",
+      "Artículo 7 ter. Planes de ordenación de las granjas."
     ]
   ],
   "graciosa": [
@@ -24249,6 +24681,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "gravimetricas": [
+    [
+      "BOE-A-1976-19786",
+      "title9",
+      "art-73",
+      "Artículo 73."
     ]
   ]
 };

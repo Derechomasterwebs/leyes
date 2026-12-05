@@ -1251,6 +1251,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-328",
       "Artículo 328."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-11",
+      "Artículo 11. Sistema selectivo."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-2",
+      "Artículo 16. bis. Cesión de uso de bienes inmuebles. Di"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas específicas."
     ]
   ],
   "oceanografia": [
@@ -2643,6 +2667,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-9",
       "Artículo 9. Oponibilidad."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-20",
+      "Artículo 20. Graduación de incumplimientos, penalizacio"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "octubre": [
@@ -3847,6 +3883,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-52",
       "Artículo 52. Ámbito de aplicación: explotación de buque"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-74",
+      "Artículo 74. Principios básicos de conducta."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-13",
+      "Artículo 13. Conservación, mejora y defensa."
     ]
   ],
   "ocasion": [
@@ -5431,6 +5485,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-12",
+      "Artículo 12. Adscripción de bienes inmuebles a las enti"
     ]
   ],
   "ocasione": [
@@ -5907,6 +5979,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
     ]
   ],
   "ocupabilidad": [
@@ -6765,6 +6855,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la Ley 56/2003, de 16 de d"
+    ],
+    [
+      "BOE-A-2025-24011",
+      "title2",
+      "art-17",
+      "Artículo 17. Particularidades de los convenios de coope"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "ocupadas": [
@@ -7163,6 +7271,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-33",
       "Artículo 33. Actuaciones financiables, compatibilidad, "
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-9",
+      "Artículo 9. Convocatoria para la selección de las vocal"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-105",
+      "Artículo 105."
     ]
   ],
   "octies": [
@@ -7953,6 +8085,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-356",
       "Artículo 356."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title11",
+      "art-109",
+      "Artículo 109. Relaciones con otras Administraciones Púb"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title6",
+      "art-28",
+      "Artículo 28. Personal directivo."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "ocasional": [
@@ -9085,6 +9235,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-232",
       "Artículo 232. Servicio de Inspección."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title4",
+      "art-25",
+      "Artículo 25. Plantilla de efectivos."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-90",
+      "Artículo 90. Situación de excedencia."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-93",
+      "Artículo 93. Situación de reserva."
     ]
   ],
   "ocupe": [
@@ -9873,6 +10041,90 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-12",
       "Artículo 12. La Secretaría General de la Mutualidad."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-11",
+      "Artículo 11. Sistema selectivo."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title6",
+      "art-35",
+      "Artículo 35. El órgano de formación."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title7",
+      "art-42",
+      "Artículo 42. Servicio activo."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-76",
+      "Artículo 76. Incompatibilidades y deber de abstención."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-83",
+      "Artículo 83. Normas generales sobre provisión de puesto"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-101",
+      "Artículo 101. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisión de valoración, criterios de valor"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title3",
+      "art-21",
+      "Artículo 21. Escalafón, antigüedad y precedencia."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-83",
+      "Artículo 83. Cese en los destinos."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-92",
+      "Artículo 92. Situación de suspensión de funciones."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-44-bis",
+      "Artículo 44 bis. Composición de la Junta de explotación"
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-9",
+      "Artículo 9. Convocatoria para la selección de las vocal"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-12",
+      "Artículo 12. Adscripción de bienes inmuebles a las enti"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Adscripción de bienes inmuebles a otra"
     ]
   ],
   "ocasionales": [
@@ -10157,6 +10409,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Ordenación del Juego."
     ]
   ],
   "ochenta": [
@@ -11217,6 +11475,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-42",
       "Artículo 42. Enajenación de viviendas ocupadas."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-88",
+      "Artículo 88. Situación de servicio activo."
     ]
   ],
   "ocurra": [
@@ -11327,6 +11591,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-14",
       "Artículo 14. Plazos de las evaluaciones."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "octavo": [
@@ -11779,6 +12049,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-24",
       "Artículo 24. Forma y contenido de la convocatoria."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
+      "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
+    ],
+    [
+      "BOE-A-1979-870",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1968-444",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "ocupen": [
@@ -12603,6 +12903,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-15",
       "Articulo 15. Igualdad de trato y no discriminación."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-89",
+      "Artículo 89. Situación de servicios especiales."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title9",
+      "art-236",
+      "Artículo 236."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "ocupar": [
@@ -13499,6 +13823,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-84",
       "Artículo 84. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-7",
+      "Artículo 7. Selección. Requisitos generales."
     ]
   ],
   "ocupaban": [
@@ -14007,6 +14337,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-31",
       "Artículo 31. Mecanismo de alerta."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title10",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "ocurridas": [
@@ -14131,6 +14473,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title29",
       "art-1497",
       "Artículo 1497."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-72",
+      "Artículo 72. Vacantes para el ascenso."
     ]
   ],
   "ocasionaron": [
@@ -14145,6 +14493,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-138",
       "Artículo 138. Suspensión y revocación de la autorizació"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "ocupa": [
@@ -14327,6 +14681,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-38",
       "Artículo 38. Funciones del OEBA."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinación de la legislación aplicable e"
     ]
   ],
   "ocupando": [
@@ -14563,6 +14929,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-36",
       "Artículo 36. Sistema selectivo."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-96",
+      "Artículo 96. Colocación."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-81",
+      "Artículo 81. Atención a la familia."
     ]
   ],
   "oculten": [
@@ -15295,6 +15673,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los propietarios."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title8",
+      "art-104",
+      "Artículo 104. Acción social."
     ]
   ],
   "octava": [
@@ -15861,6 +16245,48 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-13",
+      "Artículo 13. Presentación de solicitudes de ayuda."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-7",
+      "Artículo 7. Convocatoria y presentación de solicitudes "
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-10",
+      "Artículo 10. Presentación y priorización de las solicit"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-10",
+      "Artículo 10. Ordenación e instrucción y actividades de "
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-116",
+      "Artículo 116."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "ochocientos": [
@@ -16129,6 +16555,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-10",
       "Artículo 10. Extinción del Organismo «Obra Asistencial "
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas específicas."
     ]
   ],
   "ocde": [
@@ -16961,6 +17405,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-100",
       "Artículo 100."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-56",
+      "Artículo 56. Acceso a los cursos de especialización."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-48",
+      "Artículo 48. Pérdida de la condición de alumno."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-66",
+      "Artículo 66. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-70",
+      "Artículo 70. Evaluaciones para asistir a determinados c"
     ]
   ],
   "ocasionan": [
@@ -17063,6 +17531,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-10",
       "Artículo 10. Extinción del Organismo «Obra Asistencial "
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
     ]
   ],
   "ocuparan": [
@@ -17185,6 +17659,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-39",
       "Artículo 39. Sistema selectivo."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-96",
+      "Artículo 96. Colocación."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-91",
+      "Artículo 91. Situación de suspensión de empleo."
     ]
   ],
   "ocuparen": [
@@ -17513,6 +17999,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-20",
       "Artículo 20. Derecho de uso de vivienda militar."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-34",
+      "Art. 34."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-140",
+      "Artículo 140."
     ]
   ],
   "ocasionadas": [
@@ -17733,6 +18249,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title5",
+      "art-14",
+      "Artículo 14. Actividades culturales subvencionadas que "
     ]
   ],
   "ocultando": [
@@ -18053,6 +18575,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1979-870",
+      "title5",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "ocean": [
@@ -18397,6 +18925,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-263",
       "Artículo 263."
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "octanaje": [
@@ -18889,6 +19429,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-220",
       "Artículo 220."
+    ],
+    [
+      "BOE-A-2024-18182",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de la actividad preventiva."
     ]
   ],
   "ocvv": [
@@ -19059,6 +19605,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-7",
       "Artículo 7. Símbolos."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la obtención de las ayudas."
     ]
   ],
   "oceanica": [
@@ -19205,6 +19757,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la obtención de las ayudas."
     ]
   ],
   "ocurran": [
@@ -19297,6 +19855,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title25",
       "art-749",
       "Artículo 749."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-19",
+      "Artículo 19. Atribuciones en la dirección del Consejo."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "ocupandose": [
@@ -19863,6 +20439,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-cuarto-modificaciones-de-la-ley-organica-2-1989-de-",
       "Artículo cuarto. Modificaciones de la Ley Orgánica 2/19"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "ocm": [
@@ -20041,6 +20629,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-260",
       "Artículo 260."
+    ]
+  ],
+  "ocuparlas": [
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-117",
+      "Artículo 117."
     ]
   ]
 };

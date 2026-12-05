@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["mv"] = {
       "title2",
       "art-7",
       "Artículo 7. Clasificación de los puntos de medida y fro"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-8",
+      "Artículo 8. Vaciado de combustible en vuelo."
     ]
   ],
   "mvdi": [

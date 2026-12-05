@@ -327,6 +327,24 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title6",
       "art-372",
       "Artículo 372."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-96",
+      "Artículo 96. Colocación."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-99",
+      "Artículo 99. Quórum funcional."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1457-1986-de-",
+      "Artículo primero. Modificación del Real Decreto 1457/19"
     ]
   ],
   "izado": [
@@ -389,6 +407,20 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title12",
       "art-82",
       "Artículo 82. Subvenciones de concesión directa a las en"
+    ]
+  ],
+  "izana": [
+    [
+      "BOE-A-2026-7968",
+      "title2",
+      "art-5",
+      "Artículo 5. Sede, estructura territorial y marco de pre"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title4",
+      "art-16",
+      "Artículo 16. Las Direcciones Funcionales."
     ]
   ]
 };

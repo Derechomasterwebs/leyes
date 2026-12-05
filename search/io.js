@@ -347,6 +347,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title6",
       "articulo-cuarenta-y-seis",
       "Artículo cuarenta y seis."
+    ],
+    [
+      "BOE-A-1978-28739",
+      "title1",
+      "articulo-primero-organismos-gestores-simplificacion-y-racion",
+      "Artículo primero. Organismos gestores. Simplificación y"
     ]
   ],
   "ionizante": [

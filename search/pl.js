@@ -9555,6 +9555,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-11",
       "Artículo 11. El tutor. Concepto, funciones y nombramien"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-39",
+      "Artículo 39. Principios generales."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructuras de espacio aéreo asociadas a l"
     ]
   ],
   "planeamiento": [
@@ -11505,6 +11517,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-185",
       "Artículo 185."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos y medidas de prevención."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las administraciones públic"
     ]
   ],
   "pleno": [
@@ -16169,6 +16193,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-55",
+      "Artículo 55. El Consejo Asesor de Personal."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title3",
+      "art-6",
+      "Artículo 6. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-97",
+      "Artículo 97."
     ]
   ],
   "plurianuales": [
@@ -16789,6 +16831,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-30",
       "Artículo 30. Modificación de la Ley 38/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-21",
+      "Artículo 21. Justificación de los gastos y solicitud de"
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title7",
+      "art-32",
+      "Artículo 32. Programa de actuación plurianual."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-17",
+      "Artículo 17. Pago de las subvenciones."
     ]
   ],
   "plantillas": [
@@ -17145,6 +17211,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-29",
       "Artículo 29. Modificación de la Ley 39/2007, de 19 de n"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-40",
+      "Artículo 40. Plantillas."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-72",
+      "Artículo 72. Plantillas."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-79",
+      "Artículo 79. Encargado del Registro."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-87",
+      "Artículo 87. Plantilla."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title2",
+      "art-8",
+      "Artículo 8. Del Consejo de Ministros."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title4",
+      "art-24",
+      "Artículo 24. Objetivo e instrumentos de planificación."
     ]
   ],
   "plantee": [
@@ -17515,6 +17617,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "articulo-setenta-y-tres",
       "Artículo setenta y tres"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "planteados": [
@@ -17679,6 +17787,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-222",
+      "Artículo 222."
     ]
   ],
   "plantearse": [
@@ -17951,6 +18065,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "articulo-setenta-y-cinco-quinquies",
       "Artículo setenta y cinco quinquies"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-20",
+      "Artículo 20. Obligaciones de las entidades o agrupacion"
     ]
   ],
   "planteamiento": [
@@ -18289,6 +18409,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-87",
       "Artículo 87. Cuestiones contenciosas."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "planteada": [
@@ -18537,6 +18675,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "articulo-treinta-y-siete",
       "Artículo treinta y siete"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-97",
+      "Artículo 97."
     ]
   ],
   "pluralidad": [
@@ -19121,6 +19271,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-7",
       "Artículo 7. Entidades adheridas."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-113",
+      "Artículo 113. De la Comisión de Estudios."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-134",
+      "Artículo 134. Elaboración y formulación."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-44",
+      "Artículo 44. Planes de estudios en la enseñanza de form"
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-6",
+      "Artículo 6. El Pleno."
     ]
   ],
   "plantear": [
@@ -19699,6 +19873,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-61",
       "Artículo 61. Prueba de la fase de oposición."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-97",
+      "Artículo 97."
     ]
   ],
   "pluriprovinciales": [
@@ -19883,6 +20069,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-102",
+      "Artículo 102. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "plenitud": [
@@ -20349,6 +20547,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "plenas": [
@@ -23141,6 +23363,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones de los distribuidores."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
     ]
   ],
   "plurales": [
@@ -23427,6 +23661,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-35",
       "Artículo 35. Ascensores, o componentes de seguridad par"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-94",
+      "Artículo 94."
     ]
   ],
   "planos": [
@@ -24191,6 +24431,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "plata": [
@@ -24631,6 +24895,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "plasma": [
@@ -25129,6 +25399,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-8",
       "Artículo 8. Vehículos destinados a la realización de lo"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-93",
+      "Artículo 93. Insignias."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-31",
+      "Artículo 31. Publicidad y difusión de las subvenciones "
     ]
   ],
   "plastico": [
@@ -25407,6 +25689,54 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-9",
       "Artículo 9. Arbitrio sobre Importaciones y Entregas de "
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos y medidas de prevención."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos de marcado."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-11",
+      "Artículo 11. Recogida separada."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-13",
+      "Artículo 13. Creación de la sección de productores de p"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance de la contribución financiera de l"
     ]
   ],
   "plaguicidas": [
@@ -25595,6 +25925,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-253-ter",
       "Artículo 253 ter. Control y vigilancia de los retornos "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "plantacion": [
@@ -25999,6 +26335,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-24",
       "Artículo 24. Ayuda extraordinaria para compensar la pér"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
     ]
   ],
   "plantaciones": [
@@ -26547,6 +26889,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-68",
       "Artículo 68. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "plantas": [
@@ -27589,6 +27943,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-57",
       "Artículo 57. Ejercicio económico y determinación de res"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "planchas": [
@@ -28411,6 +28771,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de los miembros de la Junta de G"
     ]
   ],
   "placa": [
@@ -28593,6 +28959,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-10",
       "Artículo 10. Número de homologación."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-93",
+      "Artículo 93. Insignias."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1457-1986-de-",
+      "Artículo primero. Modificación del Real Decreto 1457/19"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-104",
+      "Artículo 104."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "pleito": [
@@ -29509,6 +29899,60 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title9",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "planificara": [
@@ -29645,6 +30089,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "articulo-setenta-y-cinco-ter",
       "Artículo setenta y cinco ter"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title6",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title6",
+      "art-131",
+      "Artículo 131."
     ]
   ],
   "plural": [
@@ -29847,6 +30315,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-14",
       "Artículo 14. Pleno."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title9",
+      "art-229",
+      "Artículo 229."
     ]
   ],
   "plenarios": [
@@ -29873,6 +30365,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title6",
+      "art-135",
+      "Artículo 135."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title6",
+      "art-139",
+      "Artículo 139."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title9",
+      "art-227",
+      "Artículo 227."
     ]
   ],
   "plurianualidad": [
@@ -30303,6 +30813,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-89",
       "Artículo 89. Modificación de la Ley 87/1978, de 28 de d"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-1979-870",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "plasmara": [
@@ -31505,6 +32027,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-97",
       "Artículo 97. Prerrogativas, tratamiento y distinciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-93",
+      "Artículo 93. Insignias."
     ]
   ],
   "plateado": [
@@ -31519,6 +32047,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-93",
+      "Artículo 93. Insignias."
     ]
   ],
   "pluridisciplinar": [
@@ -31849,6 +32383,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
     ]
   ],
   "platipus": [
@@ -31891,6 +32431,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-63",
       "Artículo 63. Calificación de los activos financieros y "
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "platts": [
@@ -32763,6 +33309,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-12",
       "Artículo 12. De los Jefes de Estado Mayor del Ejército "
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title2",
+      "art-12",
+      "Artículo 12. Del Director General de la Guardia Civil."
     ]
   ],
   "plasmacion": [
@@ -33241,6 +33793,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "pluviometrica": [
@@ -33563,6 +34121,38 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-7",
       "Artículo 7. Certificación de los niveles Intermedio y A"
+    ]
+  ],
+  "plateada": [
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-93",
+      "Artículo 93. Insignias."
+    ]
+  ],
+  "plurifuncionalidad": [
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones subvencionables. Requisitos y p"
+    ]
+  ],
+  "planchado": [
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ]
+  ],
+  "planeadores": [
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-33",
+      "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
     ]
   ]
 };

@@ -19297,6 +19297,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "articulo-sesenta-y-ocho",
       "Artículo sesenta y ocho."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "autonomo": [
@@ -21211,6 +21223,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "autoempleo": [
@@ -22411,6 +22429,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos específicos de las enseñanzas pro"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-19",
+      "Artículo 19. Obligaciones generales de los sistemas ind"
     ]
   ],
   "automatico": [
@@ -22905,6 +22929,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Información y documentación sobre entidade"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title7",
+      "art-47",
+      "Artículo 47. Reserva."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-93",
+      "Artículo 93. Situación de reserva."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso y ejercicio de profesión."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-39",
+      "Artículo 39. Servicio automático de información termina"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
+      "Artículo undécimo. Modificación de la instrucción técni"
     ]
   ],
   "auditoria": [
@@ -25829,6 +25889,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-205",
+      "Artículo 205."
     ]
   ],
   "autos": [
@@ -30577,6 +30643,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-11",
       "Artículo 11. Servicios de transporte."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
+      "Artículo undécimo. Modificación de la instrucción técni"
     ]
   ],
   "audiovisual": [
@@ -31727,6 +31805,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-7",
+      "Artículo 7. Convocatoria y presentación de solicitudes "
     ]
   ],
   "aulas": [
@@ -32987,6 +33071,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-61",
       "Artículo 61. Prueba de la fase de oposición."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
     ]
   ],
   "automaticas": [
@@ -34139,6 +34229,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-42",
       "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-14",
+      "Artículo 14. Designación, sustitución y tratamiento."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "ausentarse": [
@@ -34243,6 +34345,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-83",
       "Artículo 83. Jornada, descanso semanal, fiestas, vacaci"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-69",
+      "Artículo 69. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-94",
+      "Artículo 94. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
     ]
   ],
   "automatizados": [
@@ -35583,6 +35703,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-20",
       "Artículo 20. Comisión de Coordinación de Lucha contra e"
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title5",
+      "art-16",
+      "Artículo 16. Sesiones."
     ]
   ],
   "autenticidad": [
@@ -37311,6 +37437,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-47",
       "Artículo 47. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title8",
+      "art-38",
+      "Artículo 38. Contabilidad."
     ]
   ],
   "autoricen": [
@@ -37901,6 +38033,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-5",
       "Artículo 5. Comercialización y puesta en servicio."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-93",
+      "Artículo 93. Situación de reserva."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-5",
+      "Artículo 5. Alturas mínimas sobre aglomeraciones."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-49",
+      "Artículo 49. Comunicación de las resoluciones que autor"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "autorice": [
@@ -39181,6 +39337,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-82",
       "Artículo 82. Notificación y medidas a adoptar en caso d"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "autentican": [
@@ -40011,6 +40173,48 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-295",
       "Artículo 295."
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-10",
+      "Artículo 10. Subcontratación de las actividades para la"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-12",
+      "Artículo 12. Ejecución y modificación de la resolución "
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "autogobierno": [
@@ -40803,6 +41007,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Información y participación de interesados."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-19",
+      "Artículo 19. Atribuciones en la dirección del Consejo."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-125",
+      "Artículo 125. Audiencias."
     ]
   ],
   "autorizante": [
@@ -41129,6 +41345,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-147",
       "Artículo 147. Inscripción y registro interno de agentes"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "auditados": [
@@ -42183,6 +42405,54 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-23",
       "Artículo 23. Priorización de la evaluación de la confor"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones del Observatorio."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title3",
+      "art-11",
+      "Artículo 11. Concesión directa de subvenciones para tit"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-6",
+      "Artículo 6. Secretaría General de Consumo y Juego."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title6",
+      "art-132",
+      "Artículo 132."
     ]
   ],
   "auditor": [
@@ -43767,6 +44037,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Art. 3."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1457-1986-de-",
+      "Artículo primero. Modificación del Real Decreto 1457/19"
     ]
   ],
   "aumentos": [
@@ -43955,6 +44237,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "auditores": [
@@ -45467,6 +45761,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-82",
+      "Artículo 82. Sus funciones."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title4",
+      "art-13",
+      "Artículo 13. Sistema de ayudas extraordinarias al arte "
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-155",
+      "Artículo 155."
     ]
   ],
   "auxilie": [
@@ -47727,6 +48045,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "auditorios": [
@@ -47925,6 +48249,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-30",
       "Artículo 30. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "autoabastecimiento": [
@@ -48467,6 +48797,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-30",
       "Artículo 30. Estancias formativas en centros y unidades"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Mecanismo de optimización."
     ]
   ],
   "autorizo": [
@@ -48663,6 +49011,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-159",
       "Artículo 159. Residencia temporal del menor extranjero "
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-100",
+      "Artículo 100."
     ]
   ],
   "autenticados": [
@@ -49343,6 +49697,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Número de canales de televisión en cada múl"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-88",
+      "Artículo 88."
     ]
   ],
   "aumentandose": [
@@ -49637,6 +50003,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-45",
       "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "autorizare": [
@@ -50125,6 +50503,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-59",
       "Artículo 59. Autorización de comercialización de los ga"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "auditada": [
@@ -50717,6 +51101,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-32",
       "Artículo 32. Objeto y requisitos generales."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "autoliquidaran": [
@@ -50909,6 +51299,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-17",
       "Artículo 17. La evaluación formativa."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title8",
+      "art-72",
+      "Artículo 72. Conceptos generales de la evaluación."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title8",
+      "art-73",
+      "Artículo 73. Evaluación de los centros docentes."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
     ]
   ],
   "autosuficiencia": [
@@ -51509,6 +51917,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones ante el tráfico no permitido qu"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-16",
+      "Artículo 16. Finalización anticipada de las actuaciones"
     ]
   ],
   "autocartera": [
@@ -52011,6 +52425,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-9",
       "Artículo 9. Zona de policía."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "automaticidad": [
@@ -52331,6 +52757,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-99",
       "Artículo 99. Finalización de las actuaciones de investi"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title4",
+      "art-25",
+      "Artículo 25. Información a suministrar por los sistemas"
     ]
   ],
   "autoconsumidos": [
@@ -52881,6 +53313,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-37",
       "Artículo 37. Impugnación de los acuerdos del Consejo Re"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "autoproductores": [
@@ -52939,6 +53377,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-31",
       "Artículo 31. Reproducciones provisionales y copia priva"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-77",
+      "Artículo 77."
     ]
   ],
   "auditable": [
@@ -53265,6 +53709,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-25",
       "Art. 25."
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
     ]
   ],
   "austria": [
@@ -53443,6 +53893,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones subvencionables. Requisitos y p"
     ]
   ],
   "aularios": [
@@ -54173,6 +54635,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-34",
       "Artículo 34. Elección."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-7",
+      "Artículo 7. Dirección General de Consumo."
     ]
   ],
   "autoctonos": [
@@ -54569,6 +55037,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Tráfico."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-29",
+      "Artículo 29. Confidencialidad y protección de datos de "
     ]
   ],
   "autolesion": [
@@ -54611,6 +55085,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
     ]
   ],
   "autenticadas": [
@@ -55201,6 +55681,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-391",
       "Artículo 391."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "autentificado": [
@@ -57457,6 +57943,94 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "auxiliarle": [
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-62",
+      "Artículo 62. Letrado de Secretaría."
+    ]
+  ],
+  "autorizandolas": [
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de los miembros de la Junta de G"
+    ]
+  ],
+  "audios": [
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "automutilaciones": [
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-20",
+      "Artículo 20. Otros requisitos generales de los aspirant"
+    ]
+  ],
+  "autoevaluaciones": [
+    [
+      "BOE-A-2018-3764",
+      "title8",
+      "art-73",
+      "Artículo 73. Evaluación de los centros docentes."
+    ]
+  ],
+  "auspiciados": [
+    [
+      "BOE-A-2026-7968",
+      "title8",
+      "art-35",
+      "Artículo 35. Financiación."
+    ]
+  ],
+  "autoservicio": [
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ]
+  ],
+  "autodesplegables": [
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ]
+  ],
+  "autopropulsada": [
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
+    ]
+  ],
+  "autorizandola": [
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-110",
+      "Artículo 110."
+    ]
+  ],
+  "autorizasen": [
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ]
 };

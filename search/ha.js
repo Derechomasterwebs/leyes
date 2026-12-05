@@ -12791,6 +12791,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-363",
       "Artículo 363."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "halle": [
@@ -14771,6 +14777,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-11",
       "Artículo 11. Cláusula de salvaguardia."
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
     ]
   ],
   "hacerlo": [
@@ -16215,6 +16227,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-180",
       "Artículo 180."
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
     ]
   ],
   "halla": [
@@ -18081,6 +18099,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-357",
       "Artículo 357."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen transitorio aplicable en relación c"
     ]
   ],
   "habilitante": [
@@ -22203,6 +22227,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-150",
       "Artículo 150."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-48",
+      "Artículo 48. Derechos."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-118",
+      "Artículo 118. Despacho."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-164",
+      "Artículo 164."
     ]
   ],
   "habilitadas": [
@@ -22895,6 +22937,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-9",
+      "Artículo 9. Financiación."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-duodecimo-modificacion-de-la-instruccion-tecnica-co",
+      "Artículo duodécimo. Modificación de la instrucción técn"
     ]
   ],
   "habiles": [
@@ -24153,6 +24225,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-31",
       "Artículo 31. Beneficiarios y descripción de la práctica"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "habitadas": [
@@ -24919,6 +25003,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-215",
       "Artículo 215."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-8",
+      "Artículo 8. Dirección General de Ordenación del Juego."
+    ],
+    [
+      "BOE-A-2025-24011",
+      "title3",
+      "art-21",
+      "Artículo 21. Títulos profesionales habilitantes y requi"
     ]
   ],
   "habilitar": [
@@ -25377,6 +25479,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-16-bis",
       "Artículo 16 bis. Derechos de información y participació"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title2",
+      "art-3",
+      "Artículo 3. Sistema de ayudas extraordinarias a las art"
     ]
   ],
   "hardware": [
@@ -26559,6 +26667,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-23",
       "Artículo 23. Modificación de la Ley 10/1990, de 15 de o"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-220",
+      "Artículo 220."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "habilidades": [
@@ -27649,6 +27787,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-155",
       "Artículo 155."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title3",
+      "art-23",
+      "Artículo 23. Especialidades."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-50",
+      "Artículo 50. Alcance de las exenciones y responsabilida"
     ]
   ],
   "habilita": [
@@ -28485,6 +28635,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-13",
       "Artículo 13. Devolución de gastos y concesión de ayudas"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title3",
+      "art-22",
+      "Artículo 22. Capacidades para el ejercicio profesional."
+    ],
+    [
+      "BOE-A-2025-24011",
+      "title3",
+      "art-21",
+      "Artículo 21. Títulos profesionales habilitantes y requi"
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-8",
+      "Artículo 8. Empresas instaladoras."
     ]
   ],
   "habiendolo": [
@@ -30047,6 +30215,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-33",
       "Artículo 33. Actuaciones financiables, compatibilidad, "
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-61",
+      "Artículo 61. Cambio de especialidad."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-39-2003-de-17-de-nov",
+      "Artículo primero. Modificación de la Ley 39/2003, de 17"
+    ],
+    [
+      "BOE-A-2025-24011",
+      "title3",
+      "art-21",
+      "Artículo 21. Títulos profesionales habilitantes y requi"
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-19",
+      "Artículo 19. Observatorio de Gobierno Abierto."
     ]
   ],
   "hacersele": [
@@ -30255,6 +30447,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "articulo-diecisiete",
       "Artículo diecisiete."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "habituales": [
@@ -30731,6 +30929,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de tráfico irregular con fines fra"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-74",
+      "Artículo 74. Principios básicos de conducta."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-105",
+      "Artículo 105. Procedimiento."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-48",
+      "Artículo 48. Cuenta justificativa con informe de audito"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-50",
+      "Artículo 50. Certificación de ejecución de actividades."
     ]
   ],
   "habiendo": [
@@ -32343,6 +32565,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-33",
       "Artículo 33. Procedimiento que debe seguirse cuando un "
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-112",
+      "Artículo 112. De la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligación de las aeronaves en el agua de "
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "haciendolo": [
@@ -32555,6 +32801,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-42",
       "Artículo 42. Ausencias justificadas y Plan Mecuida extr"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-169",
+      "Artículo 169."
     ]
   ],
   "habidas": [
@@ -32731,6 +32995,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-61",
       "Artículo 61. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title2",
+      "art-8",
+      "Artículo 8. Reglas comunes a los miembros y funcionario"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "haberle": [
@@ -35511,6 +35787,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-34",
       "Artículo 34. Obligaciones de SEPES y régimen de justifi"
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de concesión de las subvencio"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-8",
+      "Artículo 8. Empresas instaladoras."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "habitacion": [
@@ -35899,6 +36217,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-20",
       "Artículo 20. Sistemas de firma admitidos por la Adminis"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title4",
+      "art-12",
+      "Artículo 12. Sistema de ayudas extraordinarias al secto"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "habitaciones": [
@@ -35979,6 +36309,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-7",
       "Artículo 7. Clasificación de los locales según su acces"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "haciendas": [
@@ -37261,6 +37597,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-18",
       "Artículo 18. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title6",
+      "art-64",
+      "Artículo 64. Medidas relativas a los procesos de selecc"
     ]
   ],
   "hallarse": [
@@ -38495,6 +38837,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-33",
       "Artículo 33. Actuaciones financiables, compatibilidad, "
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-136",
+      "Artículo 136."
     ]
   ],
   "habilitara": [
@@ -38971,6 +39331,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3-ter",
       "Artículo 3 ter. Comunicaciones electrónicas con las per"
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-8",
+      "Artículo 8. Empresas instaladoras."
     ]
   ],
   "habido": [
@@ -39377,6 +39743,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-228",
       "Artículo 228."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-136",
+      "Artículo 136."
     ]
   ],
   "habersela": [
@@ -39771,6 +40143,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-12",
       "Artículo 12. La Secretaría General de la Mutualidad."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-33",
+      "Artículo 33. Rehabilitación de la condición de personal"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-56",
+      "Artículo 56. Acceso a los cursos de especialización."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-55",
+      "Artículo 55. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "haberlos": [
@@ -39893,6 +40295,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-158",
       "Artículo 158."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-21",
+      "Artículo 21. Justificación de las subvenciones y ayudas"
     ]
   ],
   "habrian": [
@@ -40563,6 +40971,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-30",
       "Artículo 30. Adjudicación."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "hallan": [
@@ -40727,6 +41141,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-114",
+      "Artículo 114."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "hayanse": [
@@ -40857,6 +41283,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-6",
       "Artículo 6. Certificación de la eficiencia energética d"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "harinas": [
@@ -41065,6 +41497,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las administraciones públic"
     ]
   ],
   "habiendolos": [
@@ -41243,6 +41681,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-41",
       "Artículo 41. Terminación y efectos del acuerdo."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "habria": [
@@ -41593,6 +42043,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-210",
       "Artículo 210."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "habitante": [
@@ -41753,6 +42233,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-21",
       "Artículo 21. Forma de efectuar la salida."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-143",
+      "Artículo 143."
     ]
   ],
   "hallase": [
@@ -42003,6 +42489,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-63",
       "Artículo 63. Procedimiento preferente."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title10",
+      "art-42",
+      "Artículo 42. Idioma de las comunicaciones tierra-aire."
     ]
   ],
   "hallaran": [
@@ -42155,6 +42647,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-29",
       "Artículo 29. Modificación de la Ley 39/2007, de 19 de n"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-87",
+      "Artículo 87. Situaciones administrativas."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-88",
+      "Artículo 88. Situación de servicio activo."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "habitan": [
@@ -42533,6 +43043,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-136",
       "Artículo 136."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-15",
+      "Artículo 15. Permisos de conducción."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-190",
+      "Artículo 190."
     ]
   ],
   "habilitaba": [
@@ -42921,6 +43449,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-22",
       "Artículo 22. Título de Bachiller."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title7",
+      "art-42",
+      "Artículo 42. Servicio activo."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title8",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "habilitarlos": [
@@ -43465,6 +44005,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-85",
       "Artículo 85. Tipos de gravamen para personas físicas no"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-75",
+      "Artículo 75. Jefe de los Servicios Económicos."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title8",
+      "art-105",
+      "Artículo 105. Sistema retributivo."
     ]
   ],
   "hallar": [
@@ -43527,6 +44079,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-42",
       "Artículo 42. Enajenación de viviendas ocupadas."
+    ],
+    [
+      "BOE-A-2021-6944",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 6/198"
     ]
   ],
   "habite": [
@@ -44157,6 +44715,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "habilito": [
@@ -44385,6 +44949,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-28",
       "Artículo 28. Objeto."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "habitacional": [
@@ -44619,6 +45189,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-42",
       "Artículo 42. Situaciones administrativas en la condició"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-143",
+      "Artículo 143."
     ]
   ],
   "hallarsele": [
@@ -44683,6 +45259,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-42",
       "Artículo 42. Cese del estatuto de refugiado."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-50",
+      "Artículo 50. Certificación de ejecución de actividades."
     ]
   ],
   "habitando": [
@@ -44825,6 +45407,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title4",
+      "art-12",
+      "Artículo 12. Sistema de ayudas extraordinarias al secto"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hacerle": [
@@ -44925,6 +45519,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-42",
       "Artículo 42. Situaciones administrativas en la condició"
+    ],
+    [
+      "BOE-A-1968-444",
+      "title1",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "hablen": [
@@ -45027,6 +45639,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-7",
+      "Artículo 7. Lanzamiento de objetos o rociado, remolque,"
     ]
   ],
   "hallaba": [
@@ -45119,6 +45737,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-11",
       "Artículo 11. Cálculo de los pagos fraccionados en el mé"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-11",
+      "Artículo 11. Incidencia de los estados de alarma decret"
     ]
   ],
   "habitacionales": [
@@ -46249,6 +46879,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-4",
+      "Artículo 4. Juramento o promesa ante la Bandera de Espa"
     ]
   ],
   "hablan": [
@@ -46311,6 +46947,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-116",
+      "Artículo 116. Turnos de reparto."
     ]
   ],
   "habituadas": [
@@ -46353,6 +46995,38 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos específicos de las enseñanzas pro"
+    ]
+  ],
+  "haberme": [
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-15",
+      "Artículo 15. Posesión."
+    ]
+  ],
+  "hackathons": [
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "hazlab": [
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-18",
+      "Artículo 18. HazLab."
+    ]
+  ],
+  "hallese": [
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-32",
+      "Artículo 32."
     ]
   ]
 };

@@ -883,6 +883,24 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-11",
+      "Artículo 11. Incidencia de los estados de alarma decret"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "kilogramo": [
@@ -1057,6 +1075,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title5",
       "art-143",
       "Artículo 143. Procedimiento para la aplicación de deter"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-11",
+      "Artículo 11. Incidencia de los estados de alarma decret"
     ]
   ],
   "kilometro": [

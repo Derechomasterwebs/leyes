@@ -55,6 +55,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title3",
       "art-42",
       "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
     ]
   ],
   "stability": [
@@ -241,6 +247,18 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title2",
       "art-42",
       "Artículo 42. Abastecimiento de labores y efectos."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4-quinquies",
+      "Artículo 4 quinquies. Reactivación de buques en situaci"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Mecanismo de optimización."
     ]
   ],
   "statu": [
@@ -667,6 +685,20 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title2",
       "art-5",
       "Artículo 5. Oficinas para la evaluación de las tecnolog"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
+    ]
+  ],
+  "stations": [
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ]
 };

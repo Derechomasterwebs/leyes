@@ -217,6 +217,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-3",
+      "Artículo 3. La Dirección General de Derechos de las Per"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4-septies",
+      "Artículo 4 septies. Gestión de posibilidades de pesca n"
     ]
   ],
   "rol": [
@@ -411,6 +423,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-51",
       "Artículo 51. Libro de Matrícula."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la obtención de las ayudas."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-9",
+      "Artículo 9. Iniciación del procedimiento."
     ]
   ],
   "rojo": [
@@ -533,6 +557,84 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-245",
       "Artículo 245."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-3",
+      "Artículo 3. Censo específico de la flota autorizada par"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Reserva de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4-sexies",
+      "Artículo 4 sexies. Sustituciones."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4-septies",
+      "Artículo 4 septies. Gestión de posibilidades de pesca n"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-5",
+      "Artículo 5. Transmisión de posibilidades."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Mecanismo de optimización."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-7",
+      "Artículo 7. Pesca deportiva y recreativa."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Granjas o instalaciones de cría de atún"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-7-ter",
+      "Artículo 7 ter. Planes de ordenación de las granjas."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas de control."
     ]
   ],
   "rotacion": [
@@ -751,6 +853,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-30",
+      "Artículo 30. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title3",
+      "art-9",
+      "Artículo 9. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-5",
+      "Artículo 5. La Presidencia y las vicepresidencias."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-7",
+      "Artículo 7. Selección y designación de las vocalías en "
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "roles": [
@@ -901,6 +1033,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-25",
       "Artículo 25. Lucha contra el fraude y conflicto de inte"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-30",
+      "Artículo 30. Mecanismos para reducir el riesgo de fraud"
     ]
   ],
   "rotatoria": [
@@ -1163,6 +1301,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title12",
       "art-216",
       "Artículo 216. Modificación del Reglamento del Impuesto "
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "rodio": [
@@ -1415,6 +1559,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-333",
       "Artículo 333."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "ronda": [
@@ -1815,6 +1965,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "rodaje": [
@@ -1883,6 +2039,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title10",
       "art-69",
       "Artículo 69. Ampliación de plazos para películas benefi"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión directa de subvenciones a Socieda"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title3",
+      "art-5",
+      "Artículo 5. Ampliación de plazos para el cumplimiento d"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title3",
+      "art-7",
+      "Artículo 7. Exigibilidad de la obligación de inicio y c"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title3",
+      "art-8",
+      "Artículo 8. Pago de las ayudas generales para la produc"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title5",
+      "art-25",
+      "Artículo 25. Separación mínima entre vehículos y aerona"
     ]
   ],
   "rogado": [
@@ -2827,6 +3013,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación de los títulos de Técnico De"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "roj": [
@@ -3177,6 +3375,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title25",
       "art-742",
       "Artículo 742."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-21",
+      "Artículo 21. Elección de la Presidencia: votación, escr"
     ]
   ],
   "rotos": [
@@ -3235,6 +3439,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-5",
       "Artículo 5. Acceso a las Oficinas."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "robotizacion": [
@@ -3881,6 +4091,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-9",
       "Artículo 9. Descansos y vacaciones."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión directa de subvenciones a Socieda"
     ]
   ],
   "roce": [
@@ -3917,6 +4133,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-5",
+      "Artículo 5. La Presidencia y las vicepresidencias."
     ]
   ],
   "romanas": [
@@ -4081,6 +4303,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos que han de cumplir las instalaci"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
     ]
   ],
   "ros": [
@@ -4153,6 +4381,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "rociado": [
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-7",
+      "Artículo 7. Lanzamiento de objetos o rociado, remolque,"
+    ]
+  ],
+  "rodamientos": [
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ]
+  ],
+  "roble": [
+    [
+      "BOE-A-2011-17174",
+      "title4",
+      "art-18",
+      "Artículo 18. Menciones relativas a la fermentación o en"
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title5",
+      "art-24",
+      "Artículo 24. Menciones relativas al envejecimiento del "
     ]
   ]
 };

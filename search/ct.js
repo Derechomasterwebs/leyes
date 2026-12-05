@@ -72,5 +72,13 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "art-326-ter",
       "Artículo 326 ter. Valoración de daños al dominio públic"
     ]
+  ],
+  "ctr": [
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-12",
+      "Artículo 12. Coordinación operativa del proveedor de se"
+    ]
   ]
 };

@@ -2851,6 +2851,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-32",
       "Artículo 32. Códigos tipo."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructuras de espacio aéreo asociadas a l"
     ]
   ],
   "optimas": [
@@ -2913,6 +2919,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-11",
       "Artículo 11. Requisitos higiénico-sanitarios."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "optimizacion": [
@@ -3293,6 +3305,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Instituto Nacional de las Artes Escénicas y"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Mecanismo de optimización."
     ]
   ],
   "operen": [
@@ -9151,6 +9169,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-28",
       "Artículo 28. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title10",
+      "art-42",
+      "Artículo 42. Idioma de las comunicaciones tierra-aire."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-25",
+      "Artículo 25. Cambios de moneda."
     ]
   ],
   "operador": [
@@ -15833,6 +15863,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-45",
       "Artículo 45. Infracciones en relación con el transporte"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias y funciones."
     ]
   ],
   "operara": [
@@ -16033,6 +16069,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-30",
       "Artículo 30. Modificación de la Ley 38/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-32",
+      "Artículo 32. Acceso de vuelos VFR por encima del nivel "
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-202",
+      "Artículo 202."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Mecanismo de optimización."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-17",
+      "Artículo 17. Normas específicas."
     ]
   ],
   "optara": [
@@ -17827,6 +17893,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-47",
       "Artículo 47. Aplicación y obligaciones de información d"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title1",
+      "art-2",
+      "Artículo 2. Acceso extraordinario a la prestación por d"
     ]
   ],
   "opten": [
@@ -18321,6 +18393,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-64",
       "Artículo 64. Criterios de evaluación, promoción y titul"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title6",
+      "art-63",
+      "Artículo 63. Conceptos generales."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-17",
+      "Artículo 17. Constitución y funcionamiento de los siste"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-18",
+      "Artículo 18. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-24",
+      "Artículo 24. Garantías financieras."
     ]
   ],
   "opta": [
@@ -18599,6 +18701,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-20",
       "Artículo 20. Adquisición, administración y disposición "
+    ],
+    [
+      "BOE-A-2020-11416",
+      "title1",
+      "art-9",
+      "Artículo 9. Prestación extraordinaria para personas con"
     ]
   ],
   "opte": [
@@ -19195,6 +19303,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-64",
       "Artículo 64. Criterios de evaluación, promoción y titul"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-7",
+      "Artículo 7. Selección. Requisitos generales."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-21",
+      "Artículo 21. Justificación de los gastos y solicitud de"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitudes."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-24",
+      "Artículo 24. Garantías financieras."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "opiniones": [
@@ -19653,6 +19791,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos generales."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "oportunidad": [
@@ -20489,6 +20633,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-8",
       "Artículo 8. Información y participación de interesados."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title2",
+      "art-3",
+      "Artículo 3. Constitucionalidad, legalidad y oportunidad"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos generales de los aspirantes."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title6",
+      "art-65",
+      "Artículo 65. Medidas relativas a la enseñanza de formac"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-7",
+      "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "operativos": [
@@ -22595,6 +22775,60 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-119",
       "Artículo 119. Competencias."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-20",
+      "Artículo 20. Atribuciones como Jefe de Personal."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-46",
+      "Artículo 46. Convocatoria."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-50",
+      "Artículo 50. Tribunal."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-121",
+      "Artículo 121. Ponencias especiales singulares."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-17",
+      "Artículo 17. Tribunales y Comisiones Permanentes de Sel"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "operaran": [
@@ -23193,6 +23427,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-14",
       "Artículo 14. Gestión y funcionamiento del Fondo."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-31",
+      "Artículo 31. Vuelo nocturno con reglas de vuelo visual."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "operar": [
@@ -24667,6 +24913,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-5",
+      "Artículo 5. Alturas mínimas sobre aglomeraciones."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligación de las aeronaves en el agua de "
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-33",
+      "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-34",
+      "Artículo 34. Altura mínima de vuelo."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-35",
+      "Artículo 35. Autorización de vuelos a niveles inferiore"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-39",
+      "Artículo 39. Servicio automático de información termina"
     ]
   ],
   "operativas": [
@@ -25335,6 +25617,66 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-28",
       "Artículo 28. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title6",
+      "art-37",
+      "Artículo 37. Enseñanza de especialización."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-94",
+      "Artículo 94. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-18",
+      "Artículo 18. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-18",
+      "Artículo 18. Zonas prohibidas y restringidas para la De"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-22",
+      "Artículo 22. Competencias sobre zonas prohibidas y rest"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-34",
+      "Artículo 34. Altura mínima de vuelo."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-39",
+      "Artículo 39. Servicio automático de información termina"
     ]
   ],
   "optimizando": [
@@ -25367,6 +25709,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Las Comisiones Ministeriales de Administrac"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title8",
+      "art-73",
+      "Artículo 73. Evaluación de los centros docentes."
     ]
   ],
   "optarse": [
@@ -25813,6 +26161,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-17",
+      "Artículo 17. Electorado."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-4",
+      "Artículo 4. Acceso y ejercicio de profesión."
     ]
   ],
   "opcionalmente": [
@@ -25857,6 +26217,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-25",
       "Artículo 25. Condiciones que debe cumplir la prueba de "
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "oponer": [
@@ -26371,6 +26737,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-62",
       "Artículo 62. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title3",
+      "art-34",
+      "Artículo 34. Beneficiarios."
     ]
   ],
   "optase": [
@@ -26409,6 +26781,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-109",
       "Artículo 109. Daños a la carretera."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "opticos": [
@@ -26561,6 +26939,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "optico": [
@@ -26687,6 +27071,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-97",
       "Artículo 97. Acceso a las instalaciones de telecomunica"
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-9",
+      "Artículo 9. Convocatoria para la selección de las vocal"
     ]
   ],
   "opongan": [
@@ -27025,6 +27415,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-13",
       "Artículo 13. Presunción de conformidad en virtud de nor"
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-13",
+      "Artículo 13. Continuidad de los contratos."
     ]
   ],
   "oponga": [
@@ -27631,6 +28033,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title21",
       "art-741",
       "Artículo 741. Traslado de la oposición al solicitante, "
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-48",
+      "Artículo 48. Ejercicios."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-52",
+      "Artículo 52. Plazos y trámites."
     ]
   ],
   "opusieren": [
@@ -28225,6 +28639,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-8-bis",
       "Artículo 8 bis. Secretaría General de Protección Civil "
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-16",
+      "Artículo 16. Grupos de trabajo."
     ]
   ],
   "optimicen": [
@@ -28537,6 +28957,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-33",
       "Artículo 33. Aplicación de resultados."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "optima": [
@@ -28677,6 +29103,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-7",
       "Artículo 7. Planes técnicos nacionales de radiodifusión"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-41",
+      "Artículo 41. Planificación de la enseñanza de perfeccio"
     ]
   ],
   "oponible": [
@@ -29527,6 +29959,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-13",
       "Artículo 13. Presunción de conformidad en virtud de nor"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-10",
+      "Artículo 10. Subcontratación de las actividades para la"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-25",
+      "Artículo 25. Aportación de documentación."
     ]
   ],
   "opuestas": [
@@ -30179,6 +30623,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "articulo-veinte-normas-especiales",
       "Artículo veinte. Normas especiales."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-7",
+      "Artículo 7. Lanzamiento de objetos o rociado, remolque,"
     ]
   ],
   "operantes": [
@@ -30565,6 +31015,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-48",
+      "Artículo 48. Ejercicios."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-52",
+      "Artículo 52. Plazos y trámites."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas de selección."
     ]
   ],
   "operaba": [
@@ -30863,6 +31331,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-21",
       "Artículo 21. Tasas por Inscripción y de Acreditación Ca"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
     ]
   ],
   "opinables": [
@@ -30919,6 +31393,14 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Dirección General de Coordinación y Estudio"
+    ]
+  ],
+  "opacimetro": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
     ]
   ]
 };

@@ -114,5 +114,13 @@ window.BOE_SEARCH_SHARDS["ss"] = {
       "art-10",
       "Artículo 10. La Subcomisión Sectorial para la Calidad d"
     ]
+  ],
+  "ssr": [
+    [
+      "BOE-A-2018-15406",
+      "title9",
+      "art-41",
+      "Artículo 41. Indicación por parte de la aeronave de la "
+    ]
   ]
 };

@@ -5727,6 +5727,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-6",
       "Artículo 6. Composición del Real Patronato."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión directa de subvenciones a Socieda"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title4",
+      "art-13",
+      "Artículo 13. Sistema de ayudas extraordinarias al arte "
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title5",
+      "art-16",
+      "Artículo 16. Sistema de ayudas extraordinarias en el ám"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title5",
+      "art-17",
+      "Artículo 17. Sistema de ayudas extraordinarias al tejid"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "beneficas": [
@@ -5897,6 +5927,54 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-44",
       "Artículo 44. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2026-9959",
+      "title1",
+      "art-5",
+      "Artículo 5. Distribución de importes."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-155",
+      "Artículo 155."
     ]
   ],
   "benefico": [
@@ -6621,6 +6699,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-12",
       "Artículo 12. Compatibilidad con otras ayudas."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title5",
+      "art-15",
+      "Artículo 15. Ayudas convocadas por el Consejo Superior "
     ]
   ],
   "beneficien": [
@@ -8711,6 +8795,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-203",
       "Artículo 203. Derechos."
+    ],
+    [
+      "BOE-A-2020-11416",
+      "title1",
+      "art-2",
+      "Artículo 2. Expedientes de regulación temporal de emple"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Mecanismo de optimización."
     ]
   ],
   "beneficiado": [
@@ -8965,6 +9061,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-27",
       "Artículo 27. Reserva para inversiones en Canarias."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-4",
+      "Artículo 4. Compromisos y obligaciones de las personas "
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-5",
+      "Artículo 5. Consecuencias de la aplicación indebida de "
     ]
   ],
   "beneficencia": [
@@ -9259,6 +9367,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-27",
       "Artículo 27. Línea de ayudas DANA/ICO-MAPA-SAECA destin"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-52",
+      "Artículo 52. Vinculación y transferencia final de los b"
     ]
   ],
   "beneficia": [
@@ -9285,6 +9399,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimosexto-modificacion-de-la-ley-62-2003-de-30-de",
+      "Artículo decimosexto. Modificación de la Ley 62/2003, d"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-1",
+      "Artículo 1. Arrendamientos para uso distinto del de viv"
     ]
   ],
   "becada": [
@@ -9555,6 +9681,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de acceso a recursos específi"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "beneficiara": [
@@ -9759,6 +9891,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-297",
       "Artículo 297."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-39",
+      "Artículo 39. Competencias de las Juntas de explotación "
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-13",
+      "Artículo 13. Conservación, mejora y defensa."
     ]
   ],
   "beneficiadas": [
@@ -10213,6 +10363,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-4",
       "Artículo 4. Caracterización."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "becario": [
@@ -10859,6 +11015,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-23",
       "Artículo 23. Régimen de supervisión y sanción."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title3",
+      "art-36",
+      "Artículo 36. Resolución de concesión y aceptación del b"
     ]
   ],
   "besaran": [
@@ -10867,6 +11029,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-7",
       "Artículo 7. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-4",
+      "Artículo 4. Juramento o promesa ante la Bandera de Espa"
     ]
   ],
   "bencenico": [
@@ -11045,6 +11213,22 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-322",
       "Artículo 322."
+    ]
+  ],
+  "beneficiarlos": [
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ]
+  ],
+  "beneficiarlo": [
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-142",
+      "Artículo 142."
     ]
   ]
 };

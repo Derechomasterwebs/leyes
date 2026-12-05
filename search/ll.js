@@ -673,6 +673,60 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-53",
       "Artículo 53. Procedimiento de solicitud del régimen."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-92",
+      "Artículo 92. Situación de suspensión de funciones."
+    ],
+    [
+      "BOE-A-2025-24011",
+      "title2",
+      "art-14",
+      "Artículo 14. Tutorización del contrato."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-segundo-modificacion-del-plan-general-de-contabilid",
+      "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-quater",
+      "Artículo 16 quater. Procedimiento para formalizar las c"
     ]
   ],
   "llevara": [
@@ -3331,6 +3385,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-28",
+      "Artículo 28. Aviso de llegada a efectos de expiración d"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-31",
+      "Artículo 31. Vuelo nocturno con reglas de vuelo visual."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas de control."
     ]
   ],
   "llevaran": [
@@ -4685,6 +4763,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-19",
       "Artículo 19. Comprobación de las operaciones vinculadas"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-46",
+      "Artículo 46. Colaboración con instituciones y centros e"
     ]
   ],
   "llevarse": [
@@ -6959,6 +7043,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-45",
       "Artículo 45. Contraprestaciones económicas."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-95",
+      "Artículo 95."
     ]
   ],
   "llevando": [
@@ -7243,6 +7333,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-13",
+      "Artículo 13. Continuidad de los contratos."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title9",
+      "art-171",
+      "Artículo 171."
     ]
   ],
   "llevan": [
@@ -7635,6 +7737,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-9",
       "Artículo 9. Procedimiento de conformidad de la producci"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "llamamiento": [
@@ -7919,6 +8027,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-46",
       "Artículo 46. Prohibición del despido y otras medidas de"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-96",
+      "Artículo 96. Faltas leves."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-52",
+      "Artículo 52. Plazos y trámites."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-101",
+      "Artículo 101."
     ]
   ],
   "llegue": [
@@ -8359,6 +8485,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-68",
       "Artículo 68. Causas de suspensión y revocación."
+    ],
+    [
+      "BOE-A-1968-444",
+      "title1",
+      "articulo-noveno",
+      "Artículo noveno."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de cuotas."
     ]
   ],
   "llevadas": [
@@ -9159,6 +9297,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-54",
+      "Artículo 54. Prevención de riesgos laborales."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "llevado": [
@@ -10043,6 +10193,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligaciones de los importadores."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-12",
+      "Artículo 12. Comunicaciones electrónicas."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-18",
+      "Artículo 18. Justificación de los gastos y pagos."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title8",
+      "art-73",
+      "Artículo 73. Evaluación de los centros docentes."
     ]
   ],
   "llevarla": [
@@ -10273,6 +10441,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-23",
       "Artículo 23. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-116",
+      "Artículo 116."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-169",
+      "Artículo 169."
     ]
   ],
   "llegasen": [
@@ -10317,6 +10497,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-25",
       "Artículo 25. Altas, bajas y variaciones."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "llevanza": [
@@ -11165,6 +11351,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2021-6944",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
+      "Artículo primero. Modificación de la Ley Orgánica 6/198"
     ]
   ],
   "llega": [
@@ -11275,6 +11467,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-125",
       "Artículo 125. Modificaciones de la Ley 25/1990, de 20 d"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title9",
+      "art-231",
+      "Artículo 231."
     ]
   ],
   "llegado": [
@@ -11703,6 +11901,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-1",
+      "Artículo 1. Arrendamientos para uso distinto del de viv"
     ]
   ],
   "llevaron": [
@@ -12127,6 +12331,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-44-bis",
       "Artículo 44 bis. La Comisión de Igualdad."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "llegaren": [
@@ -12351,6 +12567,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-144",
+      "Artículo 144."
     ]
   ],
   "llamada": [
@@ -12737,6 +12959,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-43",
       "Artículo 43. Soluciones técnicas y administrativas."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinación de la legislación aplicable e"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-95",
+      "Artículo 95."
     ]
   ],
   "llamamientos": [
@@ -12805,6 +13039,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title25",
       "art-783",
       "Artículo 783."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-197",
+      "Artículo 197."
     ]
   ],
   "llevados": [
@@ -13119,6 +13359,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-43",
       "Artículo 43. Órganos habilitados."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-102",
+      "Artículo 102. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-22",
+      "Artículo 22. Documentación justificativa de los gastos "
     ]
   ],
   "llamados": [
@@ -13461,6 +13713,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-39",
+      "Artículo 39. Competencias de las Juntas de explotación "
     ]
   ],
   "llamado": [
@@ -13679,6 +13937,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-101",
+      "Artículo 101."
     ]
   ],
   "llamaran": [
@@ -13841,6 +14105,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "llevare": [
@@ -13929,6 +14205,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-3",
       "Artículo 3. El Sistema para la evaluación de las tecnol"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
+      "Artículo undécimo. Modificación de la instrucción técni"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "llevarlos": [
@@ -14131,6 +14419,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "llull": [
@@ -14497,6 +14797,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-111",
       "Artículo 111. Almacenamiento de la información."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "llaves": [
@@ -14619,6 +14925,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-102",
       "Artículo 102. Embargo de los restantes bienes muebles y"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "llevo": [
@@ -14817,6 +15141,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "llegarse": [
@@ -14881,6 +15211,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-74",
       "Artículo 74. Discrepancia en las decisiones y procedimi"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "llubi": [
@@ -15013,6 +15349,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-65",
       "Artículo 65. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2026-9286",
+      "title1",
+      "art-1",
+      "Artículo 1. No integración en la base imponible del Imp"
     ]
   ],
   "llego": [
@@ -15579,6 +15921,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-87",
       "Artículo 87."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-39",
+      "Artículo 39. Servicio automático de información termina"
     ]
   ],
   "llevaba": [
@@ -15713,6 +16061,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-32-5",
       "Artículo 32. Otros usos."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-11",
+      "Artículo 11. Identificación del contenido de los recipi"
     ]
   ],
   "llapices": [

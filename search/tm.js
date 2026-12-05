@@ -30,5 +30,21 @@ window.BOE_SEARCH_SHARDS["tm"] = {
       "art-80",
       "Artículo 80. Participación de los municipios en los tri"
     ]
+  ],
+  "tms": [
+    [
+      "BOE-A-2025-24011",
+      "title2",
+      "art-15",
+      "Artículo 15. Contenidos formativos."
+    ]
+  ],
+  "tmz": [
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-36",
+      "Artículo 36. Determinación de las clases de espacio aér"
+    ]
   ]
 };

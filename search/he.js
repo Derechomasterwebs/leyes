@@ -415,6 +415,54 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-10",
       "Artículo 10. Bases y tipos."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
+      "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "hecha": [
@@ -4525,6 +4573,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-24",
       "Artículo 24. Recursos económicos."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title8",
+      "art-35",
+      "Artículo 35. Financiación."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-4",
+      "Artículo 4. La Dirección General de Diversidad Familiar"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-8",
+      "Artículo 8. Modos de adquisición."
     ]
   ],
   "helipuertos": [
@@ -6533,6 +6599,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5. Secciones."
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1968-444",
+      "title1",
+      "articulo-octavo",
+      "Artículo octavo."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-165",
+      "Artículo 165"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title1",
+      "art-1",
+      "Artículo 1. Regulación general."
     ]
   ],
   "herramienta": [
@@ -6835,6 +6931,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-20",
+      "Artículo 20. Obligaciones de las entidades o agrupacion"
+    ],
+    [
+      "BOE-A-2024-18182",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de la actividad preventiva."
     ]
   ],
   "herencia": [
@@ -7917,6 +8043,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General de Personal."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "herbicidas": [
@@ -9821,6 +9953,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "hereditarios": [
@@ -10429,6 +10567,48 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-8",
       "Artículo 8. Cálculo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "hermosura": [
@@ -10521,6 +10701,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Dirección General de la Guardia Civil."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-30",
+      "Artículo 30. Visibilidad de vuelo en espacio F y G, inf"
     ]
   ],
   "hemoterapia": [
@@ -10605,6 +10791,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-89",
       "Artículo 89. Modificación de la Ley 87/1978, de 28 de d"
+    ],
+    [
+      "BOE-A-1979-870",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "hectogrado": [
@@ -11137,6 +11329,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-22",
       "Artículo 22. Animales capturados en la naturaleza."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "helio": [
@@ -11145,6 +11343,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-37",
       "Artículo 37. Operación de carga o descarga."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen general."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-11",
+      "Artículo 11. Lanzamiento en el entorno de las infraestr"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-12",
+      "Artículo 12. Coordinación operativa del proveedor de se"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-13",
+      "Artículo 13. Aplicación del régimen de servidumbres aer"
     ]
   ],
   "herbaceos": [
@@ -11401,6 +11623,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-42",
       "Artículo 42. Comercio exterior de los medicamentos hemo"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
+      "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
     ]
   ],
   "helsinki": [
@@ -11931,6 +12159,38 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title12",
       "art-82",
       "Artículo 82. Subvenciones de concesión directa a las en"
+    ]
+  ],
+  "heladerias": [
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ]
+  ],
+  "head": [
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
+    ]
+  ],
+  "heraldicos": [
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-187",
+      "Artículo 187."
+    ]
+  ],
+  "hebran": [
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-79",
+      "Artículo 79."
     ]
   ]
 };

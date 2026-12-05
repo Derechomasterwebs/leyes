@@ -3491,6 +3491,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-63",
       "Artículo 63. Calificación de los activos financieros y "
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title4",
+      "art-12",
+      "Artículo 12. Sistema de ayudas extraordinarias al secto"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title3",
+      "art-22",
+      "Artículo 22. Adquisiciones y enajenaciones."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title4",
+      "art-27",
+      "Artículo 27. Adquisición y enajenación de valores mobil"
     ]
   ],
   "boletines": [
@@ -3835,6 +3871,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-9",
       "Artículo 9. Convocatorias."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-21",
+      "Artículo 21. Convenios de las administraciones públicas"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "bolsa": [
@@ -4119,6 +4167,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-62",
       "Artículo 62. Sujetos obligados a retener o a efectuar u"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-101",
+      "Artículo 101."
     ]
   ],
   "bolsas": [
@@ -4667,6 +4721,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-179",
       "Artículo 179. Profesorado sustituto."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-13",
+      "Artículo 13. Creación de la sección de productores de p"
     ]
   ],
   "bonificacion": [
@@ -5973,6 +6033,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-16",
       "Artículo 16. Colaboración institucional y participación"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title4",
+      "art-12",
+      "Artículo 12. Sistema de ayudas extraordinarias al secto"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "botanicos": [
@@ -6011,6 +6083,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title12",
       "articulo-noventa",
       "Artículo noventa."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas extraordinarias en materia de cotiz"
     ]
   ],
   "botella": [
@@ -6189,6 +6267,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-93",
       "Artículo 93. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción del procedimiento y comisión d"
     ]
   ],
   "botanica": [
@@ -6349,6 +6433,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos técnicos."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligación de etiquetar."
     ]
   ],
   "borja": [
@@ -6439,6 +6529,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-28-bis",
       "Artículo 28 bis. Borrador de declaración."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "borrara": [
@@ -6671,6 +6773,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-28-bis",
       "Artículo 28 bis. Borrador de declaración."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title5",
+      "art-19",
+      "Artículo 19. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title5",
+      "art-18",
+      "Artículo 18. Actas de las sesiones."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-quater",
+      "Artículo 16 quater. Procedimiento para formalizar las c"
     ]
   ],
   "bonificara": [
@@ -6697,6 +6817,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-76",
       "Artículo 76. Impuesto sobre Sociedades."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "bombeo": [
@@ -6969,6 +7095,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "bonald": [
@@ -7813,6 +7945,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bonificadas": [
@@ -8401,6 +8539,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-93",
+      "Artículo 93. Insignias."
     ]
   ],
   "bodegas": [
@@ -8463,6 +8607,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-66",
       "Artículo 66. Obligaciones específicas de los fabricante"
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligación de etiquetar."
     ]
   ],
   "bolsos": [
@@ -8471,6 +8621,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "bombilla": [
@@ -8553,6 +8709,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-71",
       "Artículo 71. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligación de etiquetar."
     ]
   ],
   "boyas": [
@@ -8733,6 +8901,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-37",
       "Artículo 37. Subvenciones públicas y contratación."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "bomba": [
@@ -8857,6 +9031,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y contenido."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de cuotas."
     ]
   ],
   "bolos": [
@@ -9781,6 +9961,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-9",
       "Artículo 9. Declaraciones especiales."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "boqueron": [
@@ -10121,6 +10307,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-9",
       "Artículo 9. Sistemas interactivos de información."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-93",
+      "Artículo 93. Insignias."
     ]
   ],
   "bobinas": [
@@ -10357,6 +10549,22 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "bolleria": [
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ]
+  ],
+  "bona": [
+    [
+      "BOE-A-1976-19786",
+      "title7",
+      "art-59",
+      "Artículo 59."
     ]
   ]
 };

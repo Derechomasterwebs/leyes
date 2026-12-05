@@ -624,5 +624,21 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "art-36",
       "Artículo 36. Notificación y publicidad de la informació"
     ]
+  ],
+  "sgid": [
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-29",
+      "Artículo 29. Confidencialidad y protección de datos de "
+    ]
+  ],
+  "sgr": [
+    [
+      "BOE-A-2020-4832",
+      "title1",
+      "art-1",
+      "Artículo 1. Concesión directa de subvenciones a Socieda"
+    ]
   ]
 };

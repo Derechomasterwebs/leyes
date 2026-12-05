@@ -97,6 +97,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a la igualdad de trato y no discri"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-4",
+      "Artículo 4. La Dirección General de Diversidad Familiar"
     ]
   ],
   "giro": [
@@ -1351,6 +1357,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
+      "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
     ]
   ],
   "giran": [
@@ -1521,6 +1533,36 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-10",
       "Artículo 10. Tránsitos."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title1",
+      "art-3",
+      "Artículo 3. Reciprocidad."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen transitorio aplicable en relación c"
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio de actividades de investigación, "
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-10",
+      "Artículo 10. Acceso a las prestaciones por desempleo."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a la asistencia sanitaria."
     ]
   ],
   "gitanas": [

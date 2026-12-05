@@ -28,5 +28,13 @@ window.BOE_SEARCH_SHARDS["ms"] = {
       "art-106",
       "Artículo 106. Implantación por las compañías aéreas de "
     ]
+  ],
+  "msa": [
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-8",
+      "Artículo 8. Vaciado de combustible en vuelo."
+    ]
   ]
 };

@@ -97,6 +97,12 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title2",
       "art-3",
       "Artículo 3. Flexibilización de los contratos de suminis"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "gnc": [
@@ -135,6 +141,12 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "title4",
       "art-25",
       "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "gnss": [

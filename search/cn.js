@@ -235,6 +235,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title10",
       "art-71",
       "Artículo 71. Concesión directa de subvenciones para tit"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas extraordinarias en materia de cotiz"
     ]
   ],
   "cnig": [
@@ -1439,6 +1445,504 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title3",
       "art-8",
       "Artículo 8. Registro Nacional de Frecuencias"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title3",
+      "art-2",
+      "Artículo 2. Personal estatutario."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title4",
+      "art-4",
+      "Artículo 4. Del Secretario de Estado Director."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title4",
+      "art-5",
+      "Artículo 5. Del Secretario General."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-6",
+      "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-8",
+      "Artículo 8. Acceso de nacionales de otros Estados."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-10",
+      "Artículo 10. Tribunal de selección."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-11",
+      "Artículo 11. Sistema selectivo."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-12",
+      "Artículo 12. Adquisición de la condición de personal es"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-13",
+      "Artículo 13. Adquisición de la condición de personal es"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-14",
+      "Artículo 14. Efectos de la adquisición de la condición "
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-15",
+      "Artículo 15. Historial profesional."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-16",
+      "Artículo 16. Expediente personal."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-17",
+      "Artículo 17. Informes personales."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-18",
+      "Artículo 18. Expediente académico."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-20",
+      "Artículo 20. Finalidad de las evaluaciones."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-21",
+      "Artículo 21. Normas generales de evaluación."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-23",
+      "Artículo 23. Evaluaciones para determinar la idoneidad "
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-26",
+      "Artículo 26. Evaluaciones para determinar la insuficien"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-29",
+      "Artículo 29. Renuncia."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-30",
+      "Artículo 30. Jubilación."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-31",
+      "Artículo 31. Incapacidad permanente para el servicio."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-33",
+      "Artículo 33. Rehabilitación de la condición de personal"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title6",
+      "art-34",
+      "Artículo 34. Enseñanza en el CNI. Finalidad y clases."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title6",
+      "art-35",
+      "Artículo 35. El órgano de formación."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title6",
+      "art-36",
+      "Artículo 36. Enseñanza general de inteligencia."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title6",
+      "art-38",
+      "Artículo 38. Enseñanza de perfeccionamiento."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title6",
+      "art-39",
+      "Artículo 39. Obligaciones derivadas de la realización d"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title6",
+      "art-40",
+      "Artículo 40. Colaboración con instituciones y centros e"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title7",
+      "art-41",
+      "Artículo 41. Situaciones administrativas."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title7",
+      "art-42",
+      "Artículo 42. Servicio activo."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title7",
+      "art-44",
+      "Artículo 44. Servicios especiales."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title7",
+      "art-45",
+      "Artículo 45. Excedencia."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title7",
+      "art-46",
+      "Artículo 46. Suspenso de funciones."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title7",
+      "art-47",
+      "Artículo 47. Reserva."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-48",
+      "Artículo 48. Derechos."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-49",
+      "Artículo 49. Régimen de Seguridad Social."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-50",
+      "Artículo 50. Acción social."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-51",
+      "Artículo 51. Protección por desempleo."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-52",
+      "Artículo 52. Recompensas."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-53",
+      "Artículo 53. Igualdad de género y conciliación de la vi"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-54",
+      "Artículo 54. Prevención de riesgos laborales."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-55",
+      "Artículo 55. El Consejo Asesor de Personal."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-56",
+      "Artículo 56. Carrera profesional. Concepto y principios"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-57",
+      "Artículo 57. Clases."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-58",
+      "Artículo 58. Progresión horizontal."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-59",
+      "Artículo 59. Progresión vertical."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-60",
+      "Artículo 60. Promoción interna."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-61",
+      "Artículo 61. Cambio de especialidad."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-62",
+      "Artículo 62. Retribuciones del personal del CNI."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-63",
+      "Artículo 63. Retribuciones básicas."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-65",
+      "Artículo 65. Retribuciones del personal estatutario en "
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-66",
+      "Artículo 66. Determinación de la cuantía."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-67",
+      "Artículo 67. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-68",
+      "Artículo 68. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-69",
+      "Artículo 69. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-70",
+      "Artículo 70. Permisos por motivos de conciliación de la"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-71",
+      "Artículo 71. Licencias por enfermedad. Situaciones de i"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-72",
+      "Artículo 72. Vacaciones."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-73",
+      "Artículo 73. Deberes generales."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-74",
+      "Artículo 74. Principios básicos de conducta."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-75",
+      "Artículo 75. Deber de secreto y reserva profesional."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-76",
+      "Artículo 76. Incompatibilidades y deber de abstención."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-77",
+      "Artículo 77. Bienes y derechos patrimoniales."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-78",
+      "Artículo 78. Deber de residencia."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-79",
+      "Artículo 79. Objetivos e instrumentos de gestión de per"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-80",
+      "Artículo 80. Ordenación de puestos de trabajo. Relación"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-81",
+      "Artículo 81. Estructura jerárquica."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-82",
+      "Artículo 82. Grupos de clasificación."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-83",
+      "Artículo 83. Normas generales sobre provisión de puesto"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-84",
+      "Artículo 84. Libre designación."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-85",
+      "Artículo 85. Concurso de méritos."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-88",
+      "Artículo 88. Movilidad por razones de salud o de rehabi"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-89",
+      "Artículo 89. Movilidad interadministrativa."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-91",
+      "Artículo 91. Finalidad del régimen disciplinario y ámbi"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-93",
+      "Artículo 93. Tramitación de procedimiento penal por los"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-94",
+      "Artículo 94. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-97",
+      "Artículo 97. Sanciones."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-101",
+      "Artículo 101. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-102",
+      "Artículo 102. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-105",
+      "Artículo 105. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title11",
+      "art-109",
+      "Artículo 109. Relaciones con otras Administraciones Púb"
     ]
   ],
   "cnpa": [

@@ -3639,6 +3639,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-27",
       "Artículo 27. Procedimiento de aprobación y revisión de "
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title9",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "ultimada": [
@@ -5099,6 +5105,36 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-133",
       "Artículo 133. Definición, elección y mandato."
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones de la entidad pública empresarial"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-quater",
+      "Artículo 16 quater. Procedimiento para formalizar las c"
     ]
   ],
   "ultimaran": [
@@ -5253,6 +5289,24 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-101",
       "Artículo 101. Ámbito de aplicación del concurso de proy"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-128",
+      "Artículo 128. Plazo."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "ultimacion": [
@@ -6115,6 +6169,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-137",
       "Artículo 137."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title9",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "ultramar": [
@@ -6507,6 +6567,14 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-11",
       "Artículo 11. Especificaciones técnicas de las emisiones"
+    ]
+  ],
+  "ultraligeros": [
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-33",
+      "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
     ]
   ]
 };

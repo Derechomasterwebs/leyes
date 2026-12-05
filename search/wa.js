@@ -33,6 +33,12 @@ window.BOE_SEARCH_SHARDS["wa"] = {
       "title3",
       "art-66",
       "Artículo 66. Requisitos de idoneidad relativos a los va"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "walp": [

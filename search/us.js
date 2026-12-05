@@ -4349,6 +4349,66 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title9",
       "articulo-setenta",
       "Artículo setenta."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-66",
+      "Artículo 66. Funciones de los Mayores."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-68",
+      "Artículo 68. Funciones generales de los Letrados."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-101",
+      "Artículo 101. Forma de despachar."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-102",
+      "Artículo 102. Deliberaciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-20",
+      "Artículo 20. Obligaciones de las entidades o agrupacion"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title7",
+      "art-94",
+      "Artículo 94. Pase a retiro."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-segundo-modificacion-del-plan-general-de-contabilid",
+      "Artículo segundo. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-188",
+      "Artículo 188."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title4",
+      "art-20",
+      "Artículo 20. Indicación del contenido en azúcar en los "
     ]
   ],
   "usadas": [
@@ -4447,6 +4507,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title10",
+      "art-42",
+      "Artículo 42. Idioma de las comunicaciones tierra-aire."
     ]
   ],
   "usados": [
@@ -4947,6 +5019,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-6",
       "Artículo 6. Amortización según números dígitos."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "usuario": [
@@ -5977,6 +6061,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-54",
+      "Artículo 54. Declaración responsable."
     ]
   ],
   "usando": [
@@ -6653,6 +6749,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-96",
       "Artículo 96. Cesión del uso y aprovechamiento de bienes"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-sexies",
+      "Artículo 16 sexies. Cesión de inmuebles para el uso de "
     ]
   ],
   "usualmente": [
@@ -6949,6 +7051,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-8",
       "Artículo 8. Aspectos generales de la evaluación clínica"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-20",
+      "Artículo 20. Obligaciones de las entidades o agrupacion"
     ]
   ],
   "usen": [
@@ -7083,6 +7197,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title3",
+      "art-20",
+      "Artículo 20. Conservación y disposición."
     ]
   ],
   "usufructuario": [
@@ -7581,6 +7707,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-49-bis",
       "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usado": [
@@ -7927,6 +8059,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title35",
       "art-1740",
       "Artículo 1740."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title1",
+      "art-5",
+      "Artículo 5. Inventario general de bienes y derechos de "
     ]
   ],
   "usa": [
@@ -8051,6 +8189,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-13",
       "Artículo 13. Evaluación de la conformidad."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title2",
+      "art-7",
+      "Artículo 7. Resolución o disposición adoptada, notifica"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-7",
+      "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title10",
+      "art-42",
+      "Artículo 42. Idioma de las comunicaciones tierra-aire."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-188",
+      "Artículo 188."
     ]
   ],
   "usurarios": [
@@ -8161,6 +8323,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-59-bis",
       "Artículo 59 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
     ]
   ],
   "usd": [
@@ -8515,6 +8683,34 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title31",
       "art-1571",
       "Artículo 1571."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-60",
+      "Artículo 60."
+    ]
+  ],
+  "usurpado": [
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-55",
+      "Artículo 55."
+    ]
+  ],
+  "usucapir": [
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-8",
+      "Artículo 8. Modos de adquisición."
     ]
   ]
 };

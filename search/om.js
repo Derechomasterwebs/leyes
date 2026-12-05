@@ -2175,6 +2175,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
     ]
   ],
   "omitido": [
@@ -2405,6 +2411,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-44",
       "Artículo 44. Revocación."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title2",
+      "art-7",
+      "Artículo 7. Resolución o disposición adoptada, notifica"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-30",
+      "Artículo 30. Reintegro y graduación de incumplimientos."
     ]
   ],
   "omitida": [
@@ -2507,6 +2525,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "articulo-ciento-cuarenta-y-nueve",
       "Artículo ciento cuarenta y nueve"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-132",
+      "Artículo 132. Doctrina legal."
     ]
   ],
   "omita": [
@@ -2735,6 +2759,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "omfn": [
@@ -2929,6 +2959,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-57",
       "Artículo 57.Índice de entidades."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-105",
+      "Artículo 105. Procedimiento."
     ]
   ],
   "omnivoros": [
@@ -2983,6 +3019,14 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-211",
       "Artículo 211."
+    ]
+  ],
+  "omm": [
+    [
+      "BOE-A-2026-7968",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias y funciones."
     ]
   ]
 };

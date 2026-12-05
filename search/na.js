@@ -4865,6 +4865,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-53",
       "Artículo 53. Procedimiento de solicitud del régimen."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios de las ayudas."
     ]
   ],
   "naviera": [
@@ -6163,6 +6169,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-5",
       "Artículo 5. El Real Patronato de la Biblioteca Nacional"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title6",
+      "art-125",
+      "Artículo 125."
     ]
   ],
   "naviero": [
@@ -8187,6 +8199,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-septimo-tasa-por-los-servicios-de-inspeccion-y-cont",
+      "Artículo séptimo. Tasa por los servicios de inspección "
     ]
   ],
   "nacimiento": [
@@ -10233,6 +10251,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-2",
       "Artículo 2. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-19",
+      "Artículo 19. Zonas restringidas para la protección medi"
     ]
   ],
   "nacera": [
@@ -10469,6 +10493,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-65",
       "Artículo 65. Nacimiento de la obligación de retener y d"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-13-1996-de-30-de-dic",
+      "Artículo segundo. Modificación de la Ley 13/1996, de 30"
     ]
   ],
   "navidad": [
@@ -10489,6 +10519,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
     ]
   ],
   "natividad": [
@@ -10595,6 +10631,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "nacido": [
@@ -11709,6 +11751,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title5",
+      "art-25",
+      "Artículo 25. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-7",
+      "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "natos": [
@@ -11945,6 +12005,78 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-11",
       "Artículo 11. El Comité Científico."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-10",
+      "Artículo 10. Del Pleno."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-13",
+      "Artículo 13. De la Comisión de Estudios y de los grupos"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-21",
+      "Artículo 21. Clases."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-35",
+      "Artículo 35. Consejeros natos."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-37",
+      "Artículo 37. Posesión."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-38",
+      "Artículo 38. Funciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-39",
+      "Artículo 39. Dietas."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-59",
+      "Artículo 59. Atribuciones en las sesiones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-93",
+      "Artículo 93. Insignias."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-96",
+      "Artículo 96. Colocación."
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title4",
+      "art-9",
+      "Artículo 9. Nombramiento y cese de vocales."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "nauticos": [
@@ -12067,6 +12199,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo cuarto. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimosexto-modificacion-de-la-ley-62-2003-de-30-de",
+      "Artículo decimosexto. Modificación de la Ley 62/2003, d"
     ]
   ],
   "naciones": [
@@ -12633,6 +12771,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-17",
       "Artículo 17. Otras medidas de transparencia."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Agenda 2030."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-25",
+      "Artículo 25. Cambios de moneda."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-42",
+      "Artículo 42. Beneficiarios."
     ]
   ],
   "navarra": [
@@ -13505,6 +13667,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2026-9286",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de endeudamiento autonómico."
+    ],
+    [
+      "BOE-A-1997-5634",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "navarros": [
@@ -13649,6 +13823,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-18",
       "Artículo 18. Derechos y obligaciones de los solicitante"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "nacientes": [
@@ -14085,6 +14265,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Libre circulación."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-10",
+      "Artículo 10. Tribunal de selección."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistemas de selección para ingreso en los "
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "nace": [
@@ -14933,6 +15137,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "nacimientos": [
@@ -15001,6 +15211,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "articulo-cincuenta-y-cinco",
       "Artículo cincuenta y cinco."
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
     ]
   ],
   "naturalmente": [
@@ -15321,6 +15537,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-42",
+      "Artículo 42. Secreto."
     ]
   ],
   "narraran": [
@@ -15791,6 +16013,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title19",
       "art-205",
       "Artículo 205. Ayudas de Estado complementarias por cons"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la obtención de las ayudas."
     ]
   ],
   "naturalizacion": [
@@ -16547,6 +16775,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-6",
       "Artículo 6. Documentación técnica."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "nalon": [
@@ -16885,6 +17125,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-27",
       "Artículo 27. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "nales": [
@@ -16917,6 +17163,44 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-15",
       "Artículo 15. Servicios periféricos del Instituto Social"
+    ]
+  ],
+  "nasciturus": [
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-88",
+      "Artículo 88. Movilidad por razones de salud o de rehabi"
+    ]
+  ],
+  "navtablonanuncios": [
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisión de valoración, criterios de valor"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ]
+  ],
+  "nados": [
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ]
+  ],
+  "nal": [
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-12",
+      "Artículo 12."
     ]
   ]
 };

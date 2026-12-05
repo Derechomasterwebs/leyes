@@ -6921,6 +6921,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-73",
       "Artículo 73. Funciones de los liquidadores."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title4",
+      "art-27",
+      "Artículo 27. Adquisición y enajenación de valores mobil"
     ]
   ],
   "atribuciones": [
@@ -7873,6 +7885,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-135",
       "Artículo 135. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-97",
+      "Artículo 97. Sanciones."
     ]
   ],
   "atender": [
@@ -10117,6 +10135,42 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-11",
       "Artículo 11. Objetivo."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2006-18375",
+      "title1",
+      "art-4",
+      "Artículo 4. Asistencia sanitaria a pacientes residentes"
+    ],
+    [
+      "BOE-A-2006-18375",
+      "title1",
+      "art-6",
+      "Artículo 6. Asistencia sanitaria en centros, servicios "
+    ],
+    [
+      "BOE-A-2006-18375",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis. Asistencia sanitaria derivada de usos t"
+    ],
+    [
+      "BOE-A-2006-18375",
+      "title1",
+      "art-9",
+      "Artículo 9. Criterios de distribución de la compensació"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-190",
+      "Artículo 190."
     ]
   ],
   "atienden": [
@@ -11907,6 +11961,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-26",
       "Artículo 26. Priorización de las actividades de vigilan"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "atenuar": [
@@ -12011,6 +12071,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-124",
       "Artículo 124. Gestión de los conflictos de interés en l"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "atribuir": [
@@ -12457,6 +12523,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-90",
+      "Artículo 90. Comisiones de servicio."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones de la Oficina de Integridad Cien"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de cuotas."
     ]
   ],
   "atribuyendose": [
@@ -12907,6 +12991,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-39",
       "Artículo 39. Documentación del Registro."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "atribuyen": [
@@ -14015,6 +14111,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-118",
       "Artículo 118. Uniones de cooperativas."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "atendera": [
@@ -16181,6 +16283,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title8",
+      "art-37",
+      "Artículo 37. Régimen presupuestario."
     ]
   ],
   "atribuirle": [
@@ -16219,6 +16327,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-83-bis",
       "Artículo 83 bis. Planes de igualdad cooperativos."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "atendidas": [
@@ -16959,6 +17073,54 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-106",
       "Artículo 106. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-73",
+      "Artículo 73. Deberes generales."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-90",
+      "Artículo 90. Comisiones de servicio."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-130",
+      "Artículo 130. Forma de los dictámenes."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los planes de estancias de la"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-15",
+      "Artículo 15. Resolución."
+    ],
+    [
+      "BOE-A-1979-870",
+      "title4",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-12",
+      "Artículo 12. Ejecución y modificación de la resolución "
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-120",
+      "Artículo 120."
     ]
   ],
   "atente": [
@@ -17051,6 +17213,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-121",
       "Artículo 121. Inmovilización de ficheros."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "atmosferico": [
@@ -17101,6 +17269,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-46",
       "Artículo 46. Prohibición del despido y otras medidas de"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "atestigua": [
@@ -17593,6 +17767,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias y funciones."
     ]
   ],
   "atendido": [
@@ -18147,6 +18333,42 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-20",
       "Artículo 20. Resolución registral."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title2",
+      "art-5",
+      "Artículo 5. Registro de Centros, Cursos y Títulos de la"
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-13",
+      "Artículo 13. Continuidad de los contratos."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-12",
+      "Artículo 12. Comisión de valoración."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-13",
+      "Artículo 13. Propietarios."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-217",
+      "Artículo 217."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title9",
+      "art-234",
+      "Artículo 234."
     ]
   ],
   "atengan": [
@@ -18325,6 +18547,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
+      "Artículo undécimo. Modificación de la instrucción técni"
     ]
   ],
   "atribuibles": [
@@ -18531,6 +18765,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-40",
       "Artículo 40. Condición de prisionero o desaparecido."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "atenuantes": [
@@ -18587,6 +18833,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-196",
       "Artículo 196. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "atribuible": [
@@ -18883,6 +19135,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-39",
       "Artículo 39. Entidades sin presencia en territorio espa"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "atribuyera": [
@@ -19407,6 +19671,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-2",
       "Artículo 2. Flexibilización de los contratos de suminis"
+    ],
+    [
+      "BOE-A-1979-870",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "atribuyendola": [
@@ -19705,6 +19975,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos técnicos."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-septimo-tasa-por-los-servicios-de-inspeccion-y-cont",
+      "Artículo séptimo. Tasa por los servicios de inspección "
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title2",
+      "art-5",
+      "Artículo 5. Sede, estructura territorial y marco de pre"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title4",
+      "art-16",
+      "Artículo 16. Las Direcciones Funcionales."
     ]
   ],
   "athos": [
@@ -19853,6 +20147,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la obtención de las ayudas."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Mecanismo de optimización."
     ]
   ],
   "atomica": [
@@ -19885,6 +20209,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-79",
       "Art. 79. Admisión."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen jurídico aplicable a los procedimi"
     ]
   ],
   "aterrizar": [
@@ -19893,6 +20229,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-35",
       "Artículo 35. Importaciones de bienes en régimen de viaj"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title9",
+      "art-40",
+      "Artículo 40. Programa Nacional de Seguridad para la Avi"
     ]
   ],
   "ataudes": [
@@ -19973,6 +20315,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ateniendo": [
@@ -20681,6 +21029,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-2",
       "Artículo 2. Flexibilización de los contratos de suminis"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-13",
+      "Artículo 13. Adquisición de la condición de personal es"
+    ],
+    [
+      "BOE-A-1979-870",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1968-444",
+      "title1",
+      "articulo-doce",
+      "Artículo doce."
     ]
   ],
   "atribuyendoles": [
@@ -20819,6 +21185,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-120",
       "Artículo 120. Modificación de la Ley 22/1988, de 28 de "
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-217",
+      "Artículo 217."
     ]
   ],
   "atendran": [
@@ -20947,6 +21319,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-243-ter",
       "Artículo 243 ter. Perímetros de protección de captacion"
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title4",
+      "art-20",
+      "Artículo 20. Indicación del contenido en azúcar en los "
     ]
   ],
   "atenuando": [
@@ -21783,6 +22161,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-48",
+      "Artículo 48. Derechos."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "atentar": [
@@ -21863,6 +22253,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-20",
+      "Artículo 20. Otros requisitos generales de los aspirant"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title10",
+      "art-81",
+      "Artículo 81."
     ]
   ],
   "atane": [
@@ -22027,6 +22435,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-207",
       "Artículo 207. Reparto de competencias entre Estados mie"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos del beneficiario."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-19",
+      "Artículo 19. Obligaciones comunes a todas las entidades"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-27",
+      "Artículo 27. Publicidad."
     ]
   ],
   "atraviesen": [
@@ -22575,6 +23001,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-83",
       "Artículo 83. Deberes."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-15",
+      "Artículo 15. Enajenación. Requisitos y formas."
     ]
   ],
   "atribuirseles": [
@@ -22831,6 +23263,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-66",
       "Artículo 66. Criterios de adjudicación del contrato."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "atenderlo": [
@@ -23011,6 +23449,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-11",
       "Artículo 11. Objetivo."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "atenuacion": [
@@ -23575,6 +24019,48 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-107",
       "Artículo 107. Tasas y Tributos Parafiscales."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
+      "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-8",
+      "Artículo 8. Vaciado de combustible en vuelo."
     ]
   ],
   "atacar": [
@@ -23647,6 +24133,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title19",
       "art-205",
       "Artículo 205. Ayudas de Estado complementarias por cons"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la obtención de las ayudas."
     ]
   ],
   "atpu": [
@@ -23957,6 +24449,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-37",
       "Artículo 37. Funciones de nivel superior."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructuras de espacio aéreo asociadas a l"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
     ]
   ],
   "atfm": [
@@ -23977,6 +24481,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
     ]
   ],
   "atc": [
@@ -24003,6 +24519,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-102",
       "Artículo 102. Aportación de los usuarios y sus benefici"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructuras de espacio aéreo asociadas a l"
     ]
   ],
   "aterrizajes": [
@@ -24017,6 +24539,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "articulo-cincuenta-y-cuatro-tasas-y-tributos-parafiscales",
       "Artículo cincuenta y cuatro. Tasas y Tributos Parafisca"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-33",
+      "Artículo 33. Alturas mínimas en vuelos con reglas de vu"
     ]
   ],
   "aterrice": [
@@ -24025,6 +24553,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-82",
       "Artículo 82. Obligados al pago."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "aterricen": [
@@ -24127,6 +24661,84 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y contenido."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-3",
+      "Artículo 3. Censo específico de la flota autorizada par"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Reserva de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4",
+      "Artículo 4. Asignación de cuotas."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4-sexies",
+      "Artículo 4 sexies. Sustituciones."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4-septies",
+      "Artículo 4 septies. Gestión de posibilidades de pesca n"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-5",
+      "Artículo 5. Transmisión de posibilidades."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Mecanismo de optimización."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-7",
+      "Artículo 7. Pesca deportiva y recreativa."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Granjas o instalaciones de cría de atún"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-7-ter",
+      "Artículo 7 ter. Planes de ordenación de las granjas."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas de control."
     ]
   ],
   "atocha": [
@@ -24583,6 +25195,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "atractivos": [
@@ -25013,6 +25637,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-96",
       "Artículo 96. Barreras, semibarreras y semáforos."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "atravesada": [
@@ -25039,6 +25675,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title31",
       "art-44-4",
       "Artículo 44. Condicionantes a los aprovechamientos subt"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "atinente": [
@@ -25145,6 +25799,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-132",
       "Artículo 132. Negocios jurídicos de enajenación."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-17-bis",
+      "Artículo 17 bis. Aprovechamiento y explotación de los b"
     ]
   ],
   "atado": [
@@ -25427,6 +26087,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias y funciones."
     ]
   ],
   "atomos": [
@@ -25799,6 +26465,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-121",
       "Artículo 121. Modificación de la Ley 15/2002, de 1 de j"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "atada": [
@@ -25899,6 +26571,60 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-87",
       "Artículo 87. Cuestiones contenciosas."
+    ]
+  ],
+  "atar": [
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen general."
+    ]
+  ],
+  "atz": [
+    [
+      "BOE-A-2018-15406",
+      "title3",
+      "art-12",
+      "Artículo 12. Coordinación operativa del proveedor de se"
+    ]
+  ],
+  "atfmx": [
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
+    ]
+  ],
+  "atis": [
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-39",
+      "Artículo 39. Servicio automático de información termina"
+    ]
+  ],
+  "atenuan": [
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
+    ]
+  ],
+  "atunes": [
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-7",
+      "Artículo 7. Pesca deportiva y recreativa."
     ]
   ]
 };

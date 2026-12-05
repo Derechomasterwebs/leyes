@@ -38,5 +38,13 @@ window.BOE_SEARCH_SHARDS["cb"] = {
       "art-8",
       "Artículo 8. Vigilancia epizootiológica de la enfermedad"
     ]
+  ],
+  "cba": [
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructuras de espacio aéreo asociadas a l"
+    ]
   ]
 };

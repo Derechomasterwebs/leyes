@@ -169,6 +169,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
+      "Artículo décimo. Modificación del Reglamento sobre cond"
     ]
   ],
   "horizonte": [
@@ -767,6 +773,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Art. 7."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title7",
+      "art-67",
+      "Artículo 67. Generalidades sobre los centros docentes."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title9",
+      "art-78",
+      "Artículo 78. Homologaciones en el ámbito de la enseñanz"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-46",
+      "Artículo 46. Titulaciones, reconocimientos y convalidac"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-2200-1995-de-",
+      "Artículo tercero. Modificación del Real Decreto 2200/19"
     ]
   ],
   "homologacion": [
@@ -2145,6 +2175,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-8",
       "Art. 8."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title9",
+      "art-78",
+      "Artículo 78. Homologaciones en el ámbito de la enseñanz"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title9",
+      "art-80",
+      "Artículo 80. Exclusiones."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-56",
+      "Artículo 56. Expediente académico."
     ]
   ],
   "hospital": [
@@ -4589,6 +4637,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-segundo-modificacion-del-plan-general-de-contabilid",
+      "Artículo segundo. Modificación del Plan General de Cont"
     ]
   ],
   "homogeneo": [
@@ -5169,6 +5229,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación de las características, diseñ"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title6",
+      "art-26",
+      "Artículo 26. Carrera profesional."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-9",
+      "Artículo 9. Subsecretaría de Derechos Sociales, Consumo"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-quinto-modificacion-del-reglamento-electrotecnico-p",
+      "Artículo quinto. Modificación del Reglamento electrotéc"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
+      "Artículo décimo. Modificación del Reglamento sobre cond"
     ]
   ],
   "hombre": [
@@ -5441,6 +5531,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-35",
+      "Artículo 35. Sistemas de selección para ingreso en los "
     ]
   ],
   "homologado": [
@@ -5881,6 +5983,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-12",
       "Artículo 12. Tarjetas de inspección técnica de vehículo"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title9",
+      "art-80",
+      "Artículo 80. Exclusiones."
     ]
   ],
   "homologara": [
@@ -6521,6 +6629,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Currículo."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title4",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-2025-24011",
+      "title2",
+      "art-17",
+      "Artículo 17. Particularidades de los convenios de coope"
     ]
   ],
   "hoja": [
@@ -8813,6 +8933,96 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2024-18182",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-18182",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho a la protección de los riesgos labo"
+    ],
+    [
+      "BOE-A-2024-18182",
+      "title1",
+      "art-3",
+      "Artículo 3. Evaluación de riesgos y adopción de medidas"
+    ],
+    [
+      "BOE-A-2024-18182",
+      "title1",
+      "art-4",
+      "Artículo 4. Equipos de trabajo y equipos de protección "
+    ],
+    [
+      "BOE-A-2024-18182",
+      "title1",
+      "art-5",
+      "Artículo 5. Información, participación y formación de l"
+    ],
+    [
+      "BOE-A-2024-18182",
+      "title1",
+      "art-6",
+      "Artículo 6. Riesgo grave e inminente."
+    ],
+    [
+      "BOE-A-2024-18182",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de la actividad preventiva."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-4",
+      "Artículo 4. La Dirección General de Diversidad Familiar"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-119",
+      "Artículo 119."
     ]
   ],
   "honor": [
@@ -9157,6 +9367,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-30",
       "Artículo 30. Modificación de la Ley 38/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-4",
+      "Artículo 4. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-7",
+      "Artículo 7. Reglas de comportamiento del guardia civil."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "horario": [
@@ -10751,6 +10979,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-75",
       "Artículo 75. Medidas de apoyo del Instituto Geográfico "
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-68",
+      "Artículo 68. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
     ]
   ],
   "hospitalizacion": [
@@ -10945,6 +11185,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-69",
+      "Artículo 69. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-71",
+      "Artículo 71. Licencias por enfermedad. Situaciones de i"
+    ],
+    [
+      "BOE-A-2006-18375",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios de distribución a las comunidades"
     ]
   ],
   "hospitalizados": [
@@ -10989,6 +11247,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-3",
       "Artículo 3. Garantías de abastecimiento y dispensación."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-69",
+      "Artículo 69. Permisos y licencias."
     ]
   ],
   "hospitalaria": [
@@ -12033,6 +12297,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-176",
       "Artículo 176."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "hostales": [
@@ -12059,6 +12329,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "hosteleria": [
@@ -12271,6 +12547,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title2",
+      "art-7",
+      "Artículo 7. Medidas extraordinarias en materia de cotiz"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-13",
+      "Artículo 13. Incentivo fiscal para fomentar la rebaja d"
     ]
   ],
   "homofobia": [
@@ -12539,6 +12827,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "articulo-treinta-y-cuatro",
       "Artículo treinta y cuatro."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance de la contribución financiera de l"
+    ],
+    [
+      "BOE-A-2006-18375",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios de distribución a las comunidades"
     ]
   ],
   "honorabilidad": [
@@ -13249,6 +13549,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-32",
       "Artículo 32. Información sobre la honorabilidad del pre"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title4",
+      "art-11",
+      "Artículo 11. La Dirección de la Agencia Estatal de Mete"
     ]
   ],
   "hospitalario": [
@@ -13503,6 +13809,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-26",
       "Artículo 26. Autorizaciones sometidas a condiciones esp"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-69",
+      "Artículo 69. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2020-11415",
+      "title1",
+      "art-3",
+      "Artículo 3. Prestación excepcional de servicios del per"
+    ],
+    [
+      "BOE-A-2006-18375",
+      "title1",
+      "art-4",
+      "Artículo 4. Asistencia sanitaria a pacientes residentes"
     ]
   ],
   "honorables": [
@@ -14173,6 +14497,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-7",
       "Artículo 7. Actas de ensayo."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-164",
+      "Artículo 164."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-199",
+      "Artículo 199."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "hospitales": [
@@ -14571,6 +14919,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title12",
       "art-84",
       "Artículo 84. Medidas aplicables en el ámbito del régime"
+    ],
+    [
+      "BOE-A-2020-11415",
+      "title1",
+      "art-3",
+      "Artículo 3. Prestación excepcional de servicios del per"
     ]
   ],
   "horizontal": [
@@ -15179,6 +15533,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-57",
+      "Artículo 57. Clases."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-58",
+      "Artículo 58. Progresión horizontal."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-8",
+      "Artículo 8. Vaciado de combustible en vuelo."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
+      "Artículo undécimo. Modificación de la instrucción técni"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-130",
+      "Artículo 130."
     ]
   ],
   "honorarios": [
@@ -16069,6 +16465,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ],
   "homologadas": [
@@ -16913,6 +17321,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Tipo impositivo aplicable temporalmente del"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "hospedaje": [
@@ -16981,6 +17401,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title42",
       "art-1922",
       "Artículo 1922."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "homologables": [
@@ -17213,6 +17639,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-14",
+      "Artículo 14. Designación, sustitución y tratamiento."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-31",
+      "Artículo 31. Cese."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-186",
+      "Artículo 186."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-191",
+      "Artículo 191."
     ]
   ],
   "horarias": [
@@ -17505,6 +17961,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-185",
       "Artículo 185. Administración y representación de la soc"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title7",
+      "art-97",
+      "Artículo 97. Vinculación honorífica."
     ]
   ],
   "honradez": [
@@ -17531,6 +17993,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-101",
       "Artículo 101. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title1",
+      "art-7",
+      "Artículo 7. Reglas de comportamiento del guardia civil."
     ]
   ],
   "horizontales": [
@@ -17737,6 +18205,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-12",
       "Artículo 12. Otros órganos."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-8",
+      "Artículo 8. Vaciado de combustible en vuelo."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "honorario": [
@@ -18245,6 +18725,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-61",
       "Artículo 61. Suministro, entrega o dispensación."
+    ],
+    [
+      "BOE-A-2020-11415",
+      "title1",
+      "art-3",
+      "Artículo 3. Prestación excepcional de servicios del per"
     ]
   ],
   "hospederia": [
@@ -18457,6 +18943,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-178",
       "Artículo 178. Profesorado emérito."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title3",
+      "art-20",
+      "Artículo 20. Empleos honoríficos."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-189",
+      "Artículo 189."
     ]
   ],
   "homologo": [
@@ -18607,6 +19117,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-20",
       "Artículo 20. Resolución de autorización de la red de di"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "how": [
@@ -18647,6 +19163,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Efectos de la homologación, de la declaraci"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción del procedimiento y comisión d"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title9",
+      "art-78",
+      "Artículo 78. Homologaciones en el ámbito de la enseñanz"
     ]
   ],
   "homologar": [
@@ -18757,6 +19285,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-4",
       "Artículo 4. Procedimiento de obtención de la homologaci"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title9",
+      "art-78",
+      "Artículo 78. Homologaciones en el ámbito de la enseñanz"
     ]
   ],
   "homologarse": [
@@ -18977,6 +19511,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias y funciones del Pleno del Real"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-52",
+      "Artículo 52. Recompensas."
     ]
   ],
   "honorifico": [
@@ -19015,6 +19555,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-129",
       "Artículo 129. Derechos de los reservistas voluntarios."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title3",
+      "art-20",
+      "Artículo 20. Empleos honoríficos."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title7",
+      "art-97",
+      "Artículo 97. Vinculación honorífica."
     ]
   ],
   "horquillas": [
@@ -19319,6 +19871,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Real Decreto 2402/1985, de"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "homologable": [
@@ -19499,6 +20057,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-34",
       "Artículo 34. Obligaciones del participante."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-74",
+      "Artículo 74. Principios básicos de conducta."
     ]
   ],
   "hollin": [
@@ -19831,6 +20395,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-33",
       "Artículo 33. Promoción del derecho a la igualdad de tra"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-94",
+      "Artículo 94. Faltas muy graves."
     ]
   ],
   "hormona": [
@@ -20189,6 +20759,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-58",
       "Artículo 58. Etiquetado de los medicamentos homeopático"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
+      "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
     ]
   ],
   "homeopatico": [
@@ -20227,6 +20803,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-58",
       "Artículo 58. Etiquetado de los medicamentos homeopático"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
+      "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
     ]
   ],
   "hotelero": [
@@ -20313,6 +20895,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-23",
       "Artículo 23. Tasas exigibles por los servicios y activi"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
+      "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
     ]
   ],
   "hodrologico": [
@@ -20431,6 +21019,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-119",
       "Artículo 119. Competencias."
+    ]
+  ],
+  "horeca": [
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones adicionales para otros agente"
+    ]
+  ],
+  "hosp": [
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
+    ]
+  ],
+  "hoyos": [
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ]
 };

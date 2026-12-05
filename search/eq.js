@@ -5203,6 +5203,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-37",
       "Artículo 37. Documentación de las operaciones con perso"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-27",
+      "Artículo 27. Planes de vuelo."
     ]
   ],
   "equidad": [
@@ -7401,6 +7407,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-62",
+      "Artículo 62. Retribuciones del personal del CNI."
     ]
   ],
   "equivalentes": [
@@ -8461,6 +8473,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-16",
       "Artículo 16. Preselección de operador."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "equipajes": [
@@ -9925,6 +9943,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title8",
+      "art-37",
+      "Artículo 37. Régimen presupuestario."
     ]
   ],
   "equilibrio": [
@@ -11331,6 +11355,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
     ]
   ],
   "equiparada": [
@@ -11445,6 +11475,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-15",
       "Artículo 15. Responsabilidad de la empresa frigorista."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "equivalent": [
@@ -11811,6 +11847,48 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-61",
       "Artículo 61. Ámbito y vigencia de las medidas previstas"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-63",
+      "Artículo 63. Retribuciones básicas."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-82",
+      "Artículo 82. Grupos de clasificación."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title4",
+      "art-34",
+      "Artículo 34. Planes de estudios."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title4",
+      "art-35",
+      "Artículo 35. Distribución de la carga lectiva."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-45",
+      "Artículo 45. Aprobación de los planes de estudios."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title5",
+      "art-46",
+      "Artículo 46. Titulaciones, reconocimientos y convalidac"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title8",
+      "art-105",
+      "Artículo 105. Sistema retributivo."
     ]
   ],
   "equiparable": [
@@ -13299,6 +13377,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
       "Artículo segundo. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-52",
+      "Artículo 52. Vinculación y transferencia final de los b"
     ]
   ],
   "equipar": [
@@ -13395,6 +13479,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-10",
       "Artículo 10. Telecomunicaciones: precios."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-67",
+      "Artículo 67. Indemnizaciones."
     ]
   ],
   "eqf": [
@@ -13959,6 +14049,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-81",
       "Artículo 81. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-12",
+      "Artículo 12. Comunicaciones electrónicas."
     ]
   ],
   "equinoccial": [
@@ -14005,6 +14101,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Paneles de catadores."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title9",
+      "art-41",
+      "Artículo 41. Indicación por parte de la aeronave de la "
     ]
   ],
   "equiparando": [
@@ -14451,6 +14553,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-9",
       "Articulo 9."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "equitacion": [
@@ -14785,6 +14893,38 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-372",
       "Artículo 372."
+    ]
+  ],
+  "equivocadamente": [
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-102",
+      "Artículo 102. Deliberaciones."
+    ]
+  ],
+  "equi": [
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimosexto-modificacion-de-la-ley-62-2003-de-30-de",
+      "Artículo decimosexto. Modificación de la Ley 62/2003, d"
+    ]
+  ],
+  "equivocados": [
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ]
+  ],
+  "equipotenciales": [
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
     ]
   ]
 };

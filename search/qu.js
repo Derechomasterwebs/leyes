@@ -6405,6 +6405,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "quedara": [
@@ -8477,6 +8483,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-71",
+      "Artículo 71. Licencias por enfermedad. Situaciones de i"
     ]
   ],
   "quinientos": [
@@ -8635,6 +8647,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-48",
+      "Artículo 48. Ejercicios."
     ]
   ],
   "quorum": [
@@ -8961,6 +8979,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-29",
       "Artículo 29. Acta de la Asamblea."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-98",
+      "Artículo 98. Quórum de constitución."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-99",
+      "Artículo 99. Quórum funcional."
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title4",
+      "art-15",
+      "Artículo 15. Adopción excepcional de acuerdos."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-113",
+      "Artículo 113."
     ]
   ],
   "quejas": [
@@ -11523,6 +11577,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-24",
       "Artículo 24. Excepción a los procedimientos de evaluaci"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-4-quinquies",
+      "Artículo 4 quinquies. Reactivación de buques en situaci"
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-16-quinquies",
+      "Artículo 16 quinquies. Extinción y revocación de la ces"
     ]
   ],
   "quimicas": [
@@ -12029,6 +12095,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "quioscos": [
@@ -12049,6 +12127,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-25",
       "Artículo 25. Autorizaciones de venta con recargo."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "quintas": [
@@ -12521,6 +12605,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-12",
       "Articulo 12. Servicio de atención a los colegiados y a "
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-96",
+      "Artículo 96. Faltas leves."
     ]
   ],
   "quinto": [
@@ -13553,6 +13643,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. Programación."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-noveno-tasas-del-ministerio-de-sanidad-y-consumo-y-",
+      "Artículo noveno. Tasas del Ministerio de Sanidad y Cons"
     ]
   ],
   "quintos": [
@@ -14109,6 +14205,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-13",
       "Artículo 13. Agentes de persecución o causantes de daño"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-quinto-modificacion-del-reglamento-electrotecnico-p",
+      "Artículo quinto. Modificación del Reglamento electrotéc"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
+      "Artículo décimo. Modificación del Reglamento sobre cond"
     ]
   ],
   "quebrantos": [
@@ -14373,6 +14487,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-35",
       "Artículo 35. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-126",
+      "Artículo 126."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-165",
+      "Artículo 165"
     ]
   ],
   "quedado": [
@@ -15631,6 +15757,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "quimicos": [
@@ -16215,6 +16347,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones de los propietarios."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "quesos": [
@@ -16715,6 +16853,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-13",
+      "Artículo 13. Reuniones."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title6",
+      "art-28",
+      "Artículo 28. Personal directivo."
     ]
   ],
   "quaterdecies": [
@@ -17133,6 +17283,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-17",
       "Artículo 17. Baja del socio."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen transitorio aplicable en relación c"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Granjas o instalaciones de cría de atún"
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-10",
+      "Artículo 10. Indicación de la razón social mediante un "
     ]
   ],
   "quisiera": [
@@ -17687,6 +17867,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title25",
       "art-934",
       "Artículo 934."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-83",
+      "Artículo 83. Funcionarios de la Biblioteca."
     ]
   ],
   "quorums": [
@@ -17805,6 +17991,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "quimica": [
@@ -18173,6 +18371,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-12",
       "Artículo 12. Objeto."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias y funciones."
     ]
   ],
   "quimico": [
@@ -19555,6 +19765,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-15",
       "Artículo 15. Limitaciones al ejercicio de actividades p"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-143",
+      "Artículo 143."
     ]
   ],
   "quisiere": [
@@ -19711,6 +19927,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-43",
       "Artículo 43. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-81",
+      "Artículo 81. Archivero-Bibliotecario."
     ]
   ],
   "quita": [
@@ -20159,6 +20381,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "quisieren": [
@@ -20179,6 +20407,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title25",
       "art-922",
       "Artículo 922."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-18",
+      "Artículo 18. Presentación de candidaturas para la elecc"
     ]
   ],
   "querellante": [
@@ -20415,6 +20649,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-59",
       "Artículo 59. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "queso": [
@@ -20523,6 +20763,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title18",
       "art-455",
       "Artículo 455."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-quinto-modificacion-del-reglamento-electrotecnico-p",
+      "Artículo quinto. Modificación del Reglamento electrotéc"
     ]
   ],
   "quincenales": [
@@ -20571,6 +20817,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-59-bis",
       "Artículo 59 bis. Víctimas de la trata de seres humanos."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-17",
+      "Artículo 17. Anticipos de pago."
     ]
   ],
   "quo": [
@@ -20963,6 +21215,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-7",
       "Artículo 7. Emisión de perturbaciones y contaminantes."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "quitanieves": [
@@ -21173,6 +21431,22 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-26",
       "Artículo 26. Derecho de voto."
+    ]
+  ],
+  "quijote": [
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimoctavo-beneficios-fiscales-aplicables-al-iv-ce",
+      "Artículo decimoctavo. Beneficios fiscales aplica­bles a"
+    ]
+  ],
+  "quintuplicado": [
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-quinto-modificacion-del-reglamento-electrotecnico-p",
+      "Artículo quinto. Modificación del Reglamento electrotéc"
     ]
   ]
 };

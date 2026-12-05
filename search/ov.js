@@ -467,6 +467,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title3",
       "articulo-doce",
       "Artículo doce."
+    ],
+    [
+      "BOE-A-1997-5634",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "overa": [

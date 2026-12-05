@@ -944,5 +944,13 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "art-51-2",
       "Artículo 51. Organización y procedimiento para hacer ef"
     ]
+  ],
+  "webinarios": [
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

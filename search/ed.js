@@ -2099,6 +2099,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-25",
       "Artículo 25. Modificación de la Ley 30/1992, de 26 de n"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-81",
+      "Artículo 81."
     ]
   ],
   "edicto": [
@@ -7903,6 +7909,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-7",
       "Artículo 7. Otros efectos."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos específicos de edad."
     ]
   ],
   "edificio": [
@@ -8757,6 +8769,54 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-61",
+      "Artículo 61. Atribuciones de régimen interior."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
+      "Artículo undécimo. Modificación de la instrucción técni"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "edificados": [
@@ -9073,6 +9133,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "articulo-cuarenta-y-nueve-contribucion-territorial-urbana",
       "Artículo cuarenta y nueve. Contribución Territorial Urb"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "edificaciones": [
@@ -10491,6 +10563,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-17",
       "Artículo 17. La División Cultural."
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title4",
+      "art-12",
+      "Artículo 12. Sistema de ayudas extraordinarias al secto"
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
     ]
   ],
   "editor": [
@@ -11073,6 +11157,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-61",
       "Artículo 61. Reconocimiento del derecho."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2024-3795",
+      "title1",
+      "art-10",
+      "Artículo 10. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title9",
+      "art-229",
+      "Artículo 229."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-113",
+      "Artículo 113."
     ]
   ],
   "ediciones": [
@@ -11147,6 +11255,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "articulo-cuarenta-y-siete",
       "Artículo cuarenta y siete."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-45",
+      "Artículo 45. Bajas."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-52",
+      "Artículo 52. Renuncias a los cursos de capacitación."
     ]
   ],
   "edictal": [
@@ -11515,6 +11635,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-16-bis",
       "Artículo 16 bis. Procedimiento aplicable a las cuestion"
+    ],
+    [
+      "BOE-A-2020-4832",
+      "title4",
+      "art-12",
+      "Artículo 12. Sistema de ayudas extraordinarias al secto"
     ]
   ],
   "editara": [
@@ -11653,6 +11779,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-24",
       "Artículo 24. Reglas específicas de las actuaciones sobr"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "editando": [
@@ -11975,6 +12113,54 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "articulo-sesenta-y-nueve",
       "Artículo sesenta y nueve"
+    ],
+    [
+      "BOE-A-2006-22689",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2006-22689",
+      "title1",
+      "art-2",
+      "Artículo 2. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos-del-consejo-gener",
+      "Artículo único. Aprobación de los Estatutos del Consejo"
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y ámbito."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-8",
+      "Artículo 8. Toma de acuerdos."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-17",
+      "Artículo 17. Electorado."
     ]
   ],
   "ede": [
@@ -12239,6 +12425,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-28",
       "Artículo 28. Criterios orientadores en la gestión de lo"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "edificaren": [
@@ -12345,6 +12537,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-17",
       "Artículo 17. Responsabilidad civil de los agentes que i"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "edifica": [
@@ -12457,6 +12655,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes vinculados a la promoción de las a"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "edifico": [
@@ -12903,6 +13107,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-424",
       "Artículo 424. Periodicidad."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title9",
+      "art-234",
+      "Artículo 234."
     ]
   ],
   "editada": [
@@ -12919,6 +13129,80 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-74",
       "Artículo 74. Beneficiarios y requisitos."
+    ]
+  ],
+  "editare": [
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-86",
+      "Artículo 86. Servicio de Publicaciones."
+    ]
+  ],
+  "educadoras": [
+    [
+      "BOE-A-2006-22689",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2006-22689",
+      "title1",
+      "art-2",
+      "Artículo 2. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos-del-consejo-gener",
+      "Artículo único. Aprobación de los Estatutos del Consejo"
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza y ámbito."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title2",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-4",
+      "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-8",
+      "Artículo 8. Toma de acuerdos."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-17",
+      "Artículo 17. Electorado."
+    ]
+  ],
+  "edic": [
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ]
+  ],
+  "edilicios": [
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ]
 };

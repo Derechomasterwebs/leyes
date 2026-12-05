@@ -175,6 +175,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Estrategia Industrial "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-14",
+      "Artículo 14. Entidad colaboradora."
     ]
   ],
   "eori": [

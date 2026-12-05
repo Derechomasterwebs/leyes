@@ -6515,6 +6515,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-17",
       "Artículo 17. Estructura orgánica del INVIED O.A."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
     ]
   ],
   "elaboracion": [
@@ -8259,6 +8265,66 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title4",
+      "art-11",
+      "Artículo 11. La Dirección de la Agencia Estatal de Mete"
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-8",
+      "Artículo 8. Empresas instaladoras."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-13",
+      "Artículo 13. Propietarios."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-14",
+      "Artículo 14. Personal encargado del aparato."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title5",
+      "art-17",
+      "Artículo 17. Puesta en servicio."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
+      "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "ellas": [
@@ -10113,6 +10179,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title4",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones de la Oficina de Integridad Cien"
     ]
   ],
   "elaboraran": [
@@ -18775,6 +18853,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-20",
       "Artículo 20. Fomento de la calidad de los servicios."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title2",
+      "art-7",
+      "Artículo 7. Resolución o disposición adoptada, notifica"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "elaborada": [
@@ -19269,6 +19359,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-16",
       "Artículo 16. Documentación específica del contribuyente"
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title4",
+      "art-14",
+      "Artículo 14. Funciones del Consejo Rector."
     ]
   ],
   "electronicas": [
@@ -21825,6 +21921,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-33",
       "Artículo 33. Composición."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-21",
+      "Artículo 21. Elección de la Presidencia: votación, escr"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title3",
+      "art-6",
+      "Artículo 6. Presidencia y Vicepresidencia."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title1",
+      "art-1",
+      "Artículo 1. Arrendamientos para uso distinto del de viv"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligaciones en materia de transparencia."
     ]
   ],
   "elegido": [
@@ -25177,6 +25303,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-111",
       "Artículo 111. Modificaciones no previstas en el pliego "
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-10",
+      "Artículo 10. Subcontratación de las actividades para la"
     ]
   ],
   "elegiran": [
@@ -25437,6 +25581,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-33",
       "Artículo 33. Pabellones de cargo."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title4",
+      "art-31",
+      "Artículo 31. Enseñanza de formación para el acceso a la"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "electorales": [
@@ -26575,6 +26731,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-13",
       "Artículo 13. Información y documentación sobre entidade"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos y medidas de prevención."
     ]
   ],
   "electoral": [
@@ -28247,6 +28409,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "elecciones": [
@@ -29907,6 +30081,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-13",
       "Artículo 13. Devolución de gastos y concesión de ayudas"
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-18",
+      "Artículo 18. Presentación de candidaturas para la elecc"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción del procedimiento y comisión d"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-22",
+      "Artículo 22. Pagos."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-27",
+      "Artículo 27. Pago de impuestos en intervenciones de coo"
     ]
   ],
   "elector": [
@@ -30227,6 +30431,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-16",
       "Artículo 16. Derechos de las personas socias."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-20",
+      "Artículo 20. Votación y escrutinio de la Vicepresidenci"
     ]
   ],
   "elige": [
@@ -30711,6 +30921,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "electronicamente": [
@@ -31505,6 +31727,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-18",
       "Artículo 18. Ventanilla única."
+    ],
+    [
+      "BOE-A-2021-6945",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-20-2011-de-21-de-julio",
+      "Artículo único. Modificación de la Ley 20/2011, de 21 d"
     ]
   ],
   "eleve": [
@@ -31687,6 +31915,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-70",
       "Artículo 70. Disolución."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-11",
+      "Artículo 11. Sistema selectivo."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-97",
+      "Artículo 97. Sesiones públicas."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-131",
+      "Artículo 131. Mociones."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title8",
+      "art-162",
+      "Artículo 162."
     ]
   ],
   "eluda": [
@@ -31747,6 +31999,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-37",
       "Artículo 37. Grupos y subgrupos de clasificación en los"
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title7",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "elabora": [
@@ -31947,6 +32205,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-23",
       "Artículo 23. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title5",
+      "art-19",
+      "Artículo 19. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "elevada": [
@@ -32459,6 +32729,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-27",
       "Artículo 27. Financiación del Sistema para la evaluació"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-68",
+      "Artículo 68. Evaluaciones para el ascenso por clasifica"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-69",
+      "Artículo 69. Evaluaciones para el ascenso por antigüeda"
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-9",
+      "Artículo 9. Convocatoria para la selección de las vocal"
     ]
   ],
   "elegira": [
@@ -32887,6 +33175,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-61",
       "Artículo 61. Prueba de la fase de oposición."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-23",
+      "Artículo 23. Cese."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title7",
+      "art-140",
+      "Artículo 140."
     ]
   ],
   "els": [
@@ -34265,6 +34565,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-13",
       "Artículo 13. Procedimiento para las cuasi máquinas."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title2",
+      "art-7",
+      "Artículo 7. Resolución o disposición adoptada, notifica"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-132",
+      "Artículo 132. Doctrina legal."
     ]
   ],
   "eleven": [
@@ -34647,6 +34959,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-16",
       "Artículo 16. Derechos de las personas socias."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
     ]
   ],
   "elevaran": [
@@ -34997,6 +35315,54 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-28",
       "Artículo 28. Publicación de las listas de aspirantes se"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title5",
+      "art-22",
+      "Artículo 22. Órganos de evaluación."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-113",
+      "Artículo 113. De la Comisión de Estudios."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-octavo-tasas-de-aeropuertos-espanoles-y-navegacion-",
+      "Artículo octavo. Tasas de Aeropuertos Españoles y Naveg"
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title5",
+      "art-20",
+      "Artículo 20. Grupos de trabajo y expertos."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "elevado": [
@@ -35773,6 +36139,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-9",
       "Artículo 9. Medidas particulares destinadas a las máqui"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-23",
+      "Artículo 23. Comprobación y control."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-17",
+      "Artículo 17. Tribunales y Comisiones Permanentes de Sel"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title7",
+      "art-100",
+      "Artículo 100. Evaluaciones para determinar si existe in"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "elegirse": [
@@ -36059,6 +36449,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-25",
       "Artículo 25. Constitución de la Asamblea."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title7",
+      "art-97",
+      "Artículo 97. Vinculación honorífica."
     ]
   ],
   "electivos": [
@@ -36289,6 +36685,66 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-9",
       "Articulo 9."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-10",
+      "Artículo 10. Del Pleno."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-13",
+      "Artículo 13. De la Comisión de Estudios y de los grupos"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-21",
+      "Artículo 21. Clases."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-36",
+      "Artículo 36. Consejeros electivos."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-37",
+      "Artículo 37. Posesión."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-38",
+      "Artículo 38. Funciones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-39",
+      "Artículo 39. Dietas."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-59",
+      "Artículo 59. Atribuciones en las sesiones."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-93",
+      "Artículo 93. Insignias."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-96",
+      "Artículo 96. Colocación."
     ]
   ],
   "elaborarlo": [
@@ -38057,6 +38513,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-25",
       "Artículo 25. Medidas de recuperación del potencial prod"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-decimo-modificacion-del-reglamento-sobre-condicione",
+      "Artículo décimo. Modificación del Reglamento sobre cond"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
+      "Artículo undécimo. Modificación de la instrucción técni"
     ]
   ],
   "electromagneticos": [
@@ -38339,6 +38819,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-78",
       "Artículo 78. Grupo cooperativo."
+    ],
+    [
+      "BOE-A-1964-21509",
+      "title3",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title10",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "elegidas": [
@@ -38969,6 +39461,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-decimo-comision-de-coordinacion-con-las-administrac",
       "Artículo décimo. Comisión de Coordinación con las Admin"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title9",
+      "art-83",
+      "Artículo 83. Normas generales sobre provisión de puesto"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-118",
+      "Artículo 118. Despacho."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de los miembros de la Junta de G"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-17",
+      "Artículo 17. Tribunales y Comisiones Permanentes de Sel"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-26",
+      "Artículo 26. Relaciones de aspirantes propuestos para i"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-83",
+      "Artículo 83. Cese en los destinos."
     ]
   ],
   "electas": [
@@ -39001,6 +39529,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "articulo-sexto",
       "Artículo sexto"
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-5",
+      "Artículo 5. La Presidencia y las vicepresidencias."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-6",
+      "Artículo 6. El Pleno."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-9",
+      "Artículo 9. Convocatoria para la selección de las vocal"
     ]
   ],
   "electo": [
@@ -39123,6 +39675,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-285",
       "Artículo 285. Suplentes."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "eliminatorias": [
@@ -41045,6 +41603,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
+      "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
+      "Artículo undécimo. Modificación de la instrucción técni"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "eliminaran": [
@@ -41249,6 +41831,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-41",
       "Artículo 41. Aplicación de medidas de salvaguarda."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-8",
+      "Artículo 8. Condicionantes para la utilización de códig"
     ]
   ],
   "eliminando": [
@@ -41613,6 +42201,48 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-11",
       "Artículo 11. Objetivo."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-23",
+      "Artículo 23. Cese."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación de la resolución de concesión"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-21",
+      "Artículo 21. Justificación de los gastos y solicitud de"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-10",
+      "Artículo 10. Subvenciones y ayudas con cargo a fondos p"
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-26",
+      "Artículo 26. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-27",
+      "Artículo 27. Pago de impuestos en intervenciones de coo"
     ]
   ],
   "elusion": [
@@ -41959,6 +42589,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-27",
       "Artículo 27. Línea de ayudas DANA/ICO-MAPA-SAECA destin"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-67",
+      "Artículo 67. Evaluaciones para el ascenso por elección."
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title7",
+      "art-99",
+      "Artículo 99. Evaluaciones para determinar si existe ins"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-130",
+      "Artículo 130."
     ]
   ],
   "eliminarse": [
@@ -42093,6 +42741,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-69",
       "Artículo 69. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-5",
+      "Artículo 5. Utilización del término elaborador como exp"
     ]
   ],
   "electroliticos": [
@@ -42261,6 +42915,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-19",
       "Art. 19."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-quinto-modificacion-del-reglamento-electrotecnico-p",
+      "Artículo quinto. Modificación del Reglamento electrotéc"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-undecimo-modificacion-de-la-instruccion-tecnica-com",
+      "Artículo undécimo. Modificación de la instrucción técni"
     ]
   ],
   "electrodependencia": [
@@ -42563,6 +43229,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-332",
       "Artículo 332."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-8",
+      "Artículo 8. Sistemas de selección."
     ]
   ],
   "eliminado": [
@@ -42637,6 +43309,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-42",
       "Artículo 42. Documentación."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "elor": [
@@ -42887,6 +43565,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-61",
       "Artículo 61. Prueba de la fase de oposición."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-48",
+      "Artículo 48. Ejercicios."
     ]
   ],
   "elaborandose": [
@@ -42939,6 +43623,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-37",
       "Artículo 37. Publicidad de incidentes y situaciones de "
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "electrodomesticos": [
@@ -42959,6 +43649,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "elevan": [
@@ -43529,6 +44225,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-7",
       "Artículo 7. Reactivación del mecanismo de apoyo para ga"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "electrointensivos": [
@@ -43911,6 +44613,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-90",
       "Artículo 90. Derecho a la educación."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-131",
+      "Artículo 131."
     ]
   ],
   "electrotecnica": [
@@ -43995,6 +44703,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-48",
       "Artículo 48. Candidaturas. Presentación y proclamación."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-21",
+      "Artículo 21. Elección de la Presidencia: votación, escr"
     ]
   ],
   "elche": [
@@ -44021,6 +44735,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title10",
+      "art-42",
+      "Artículo 42. Idioma de las comunicaciones tierra-aire."
     ]
   ],
   "elx": [
@@ -44135,6 +44855,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-287",
       "Artículo 287. Garantías."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-20",
+      "Artículo 20. Votación y escrutinio de la Vicepresidenci"
     ]
   ],
   "elisa": [
@@ -44177,6 +44903,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-11",
       "Artículo 11. Dirección General de Política Interior."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-17",
+      "Artículo 17. Electorado."
     ]
   ],
   "elimina": [
@@ -44221,6 +44953,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-segundo-modificacion-del-reglamento-general-de-vehi",
       "Artículo segundo. Modificación del Reglamento General d"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "eligio": [
@@ -44409,6 +45147,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-9",
       "Artículo 9. Objeto de la seguridad."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-noveno-modificacion-del-reglamento-sobre-condicione",
+      "Artículo noveno. Modificación del Reglamento sobre cond"
     ]
   ],
   "eleva": [
@@ -44503,6 +45247,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-35-5",
       "Artículo 35. Masas de agua subterránea en riesgo de no "
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title4",
+      "art-13",
+      "Artículo 13. Propietarios."
     ]
   ],
   "eligiendose": [
@@ -44621,6 +45371,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-49-1960-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 49/1960, de 21"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "ela": [
@@ -44801,6 +45563,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "electora": [
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-20",
+      "Artículo 20. Votación y escrutinio de la Vicepresidenci"
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-21",
+      "Artículo 21. Elección de la Presidencia: votación, escr"
+    ]
+  ],
+  "elaboraren": [
+    [
+      "BOE-A-2002-3138",
+      "title7",
+      "art-32",
+      "Artículo 32. Programa de actuación plurianual."
+    ]
+  ],
+  "elaborase": [
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
     ]
   ]
 };

@@ -4597,6 +4597,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-44",
       "Artículo 44. Previsiones relativas a la actualización d"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
     ]
   ],
   "eutanasia": [
@@ -5515,6 +5521,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-17",
       "Artículo 17. Otras medidas de transparencia."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimoquinto-beneficios-fiscales-aplicables-a-salam",
+      "Artículo decimoquinto. Beneficios fiscales apli­cables "
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias y funciones."
     ]
   ],
   "euromediterranea": [
@@ -5537,6 +5561,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-22",
       "Artículo 22. Tasa de aproximación."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructuras de espacio aéreo asociadas a l"
     ]
   ],
   "eurorregion": [
@@ -6107,6 +6137,30 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-22",
       "Artículo 22. El Centro Eurolatinoamericano de Juventud."
+    ]
+  ],
+  "eumetsat": [
+    [
+      "BOE-A-2026-7968",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias y funciones."
+    ]
+  ],
+  "eumetnet": [
+    [
+      "BOE-A-2026-7968",
+      "title3",
+      "art-8",
+      "Artículo 8. Competencias y funciones."
+    ]
+  ],
+  "eu001": [
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-16",
+      "Artículo 16. Importación y exportación de material de d"
     ]
   ]
 };

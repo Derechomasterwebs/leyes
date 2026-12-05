@@ -5963,6 +5963,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-42",
       "Artículo 42. Enajenación de viviendas ocupadas."
+    ],
+    [
+      "BOE-A-2025-24011",
+      "title4",
+      "art-29",
+      "Artículo 29. Extinción."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "tareas": [
@@ -7167,6 +7179,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-108",
       "Artículo 108. Fomento del cooperativismo."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title6",
+      "art-35",
+      "Artículo 35. El órgano de formación."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-119",
+      "Artículo 119. De los grupos de trabajo."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-20",
+      "Artículo 20. Obligaciones de las entidades o agrupacion"
     ]
   ],
   "taquillas": [
@@ -7561,6 +7591,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-5",
       "Artículo 5. Regímenes de autorización."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title6",
+      "art-135",
+      "Artículo 135."
     ]
   ],
   "tacita": [
@@ -7881,6 +7923,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido de las convocatorias."
+    ],
+    [
+      "BOE-A-2020-11416",
+      "title1",
+      "art-2",
+      "Artículo 2. Expedientes de regulación temporal de emple"
     ]
   ],
   "tablon": [
@@ -8237,6 +8285,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-25",
       "Artículo 25. Modificación de la Ley 30/1992, de 26 de n"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-11",
+      "Artículo 11. Comisión de valoración, criterios de valor"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title9",
+      "art-229",
+      "Artículo 229."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "tablones": [
@@ -10231,6 +10309,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-19",
       "Artículo 19. Modificación de la Ley 16/2003, de 28 de m"
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las administraciones públic"
     ]
   ],
   "taxis": [
@@ -10807,6 +10891,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title5",
+      "art-30",
+      "Artículo 30. Inspección y control."
     ]
   ],
   "tarifaria": [
@@ -11891,6 +11981,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-43",
       "Artículo 43. Órganos habilitados."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2024-21709",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos y medidas de prevención."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-49",
+      "Artículo 49. Comunicación de las resoluciones que autor"
     ]
   ],
   "tablas": [
@@ -13617,6 +13731,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-110",
       "Artículo 110. Valoración de bienes."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-51",
+      "Artículo 51. Acreditación del valor de los bienes adqui"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "talonarios": [
@@ -13987,6 +14113,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-58",
       "Artículo 58. Instalación de fábricas y control de opera"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "tarjetas": [
@@ -14493,6 +14631,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-12",
       "Artículo 12. Tarjetas de inspección técnica de vehículo"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-13-1996-de-30-de-dic",
+      "Artículo segundo. Modificación de la Ley 13/1996, de 30"
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title3",
+      "art-11",
+      "Artículo 11. Acceso a la asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2020-17266",
+      "title4",
+      "art-17",
+      "Artículo 17. Autorizaciones sobre armas, explosivos, ar"
     ]
   ],
   "talones": [
@@ -15057,6 +15213,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "articulo-once",
       "Artículo once."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-13-1996-de-30-de-dic",
+      "Artículo segundo. Modificación de la Ley 13/1996, de 30"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1457-1986-de-",
+      "Artículo primero. Modificación del Real Decreto 1457/19"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "tabletas": [
@@ -16463,6 +16649,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-54",
       "Artículo 54. Adquisición de nuevas especialidades por e"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1457-1986-de-",
+      "Artículo primero. Modificación del Real Decreto 1457/19"
     ]
   ],
   "tableros": [
@@ -16521,6 +16713,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-57",
       "Artículo 57. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimosexto-modificacion-de-la-ley-62-2003-de-30-de",
+      "Artículo decimosexto. Modificación de la Ley 62/2003, d"
     ]
   ],
   "taric": [
@@ -17303,6 +17501,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-6",
       "Artículo 6. Amortización según números dígitos."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-7",
+      "Artículo 7. Cálculo del importe de la ayuda."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title2",
+      "art-6",
+      "Artículo 6. Tabla de niveles de crucero."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-30",
+      "Artículo 30. Visibilidad de vuelo en espacio F y G, inf"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "talento": [
@@ -17967,6 +18195,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios para la implantación de los sist"
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "tablados": [
@@ -18189,6 +18423,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo cuarto. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
     ]
   ],
   "taxi": [
@@ -18505,6 +18745,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias profesionales, personales y s"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-15",
+      "Artículo 15. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructuras de espacio aéreo asociadas a l"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-21",
+      "Artículo 21. Competencias sobre reservas y restriccione"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-23",
+      "Artículo 23. Competencias sobre volúmenes de espacio aé"
     ]
   ],
   "tachas": [
@@ -19291,6 +19555,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-11",
       "Artículo 11. Generalidades. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligación de etiquetar."
     ]
   ],
   "tapadas": [
@@ -19375,6 +19645,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-80",
       "Artículo 80. Reintegro de prestaciones indebidamente pe"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimonoveno-beneficios-fiscales-aplicables-al-prog",
+      "Artículo decimonoveno. Beneficios fiscales apli­cables "
     ]
   ],
   "tallo": [
@@ -19701,6 +19977,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-99",
       "Artículo 99. Amortización de inversiones intangibles y "
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title6",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "tacitos": [
@@ -19871,6 +20171,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-114",
       "Artículo 114. Capacidad para licitar."
+    ],
+    [
+      "BOE-A-1979-870",
+      "title5",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title2",
+      "art-24",
+      "Artículo 24. Justificación en situaciones excepcionales"
     ]
   ],
   "tantalio": [
@@ -19907,6 +20219,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-29",
       "Artículo 29. Subsanación."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-undecimo-modificacion-de-los-puntos-3-y-5-del-apart",
+      "Artículo undécimo. Modificación de los puntos 3 y 5 del"
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimoquinto-beneficios-fiscales-aplicables-a-salam",
+      "Artículo decimoquinto. Beneficios fiscales apli­cables "
     ]
   ],
   "tachaduras": [
@@ -19945,6 +20269,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "articulo-dieciseis",
       "Artículo dieciséis."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "talon": [
@@ -20079,6 +20409,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "tarifacion": [
@@ -20321,6 +20657,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-14",
       "Artículo 14. Provisiones y otros gastos."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "tangones": [
@@ -20441,6 +20783,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2019-1789",
+      "title1",
+      "art-7",
+      "Artículo 7. Pesca deportiva y recreativa."
     ]
   ],
   "tallas": [
@@ -20713,6 +21061,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-124",
       "Artículo 124 (1)."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-11",
+      "Artículo 11. Generalidades."
     ]
   ],
   "talegas": [
@@ -20759,6 +21113,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-45",
       "Artículo 45. Boletines de circulación."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "tanque": [
@@ -20905,6 +21265,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-116-bis",
       "Artículo 116 bis. Productos comprendidos en la tarifa 2"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-duodecimo-modificacion-de-la-instruccion-tecnica-co",
+      "Artículo duodécimo. Modificación de la instrucción técn"
     ]
   ],
   "tachadura": [
@@ -21301,6 +21667,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-222",
       "Artículo 222."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-13-1996-de-30-de-dic",
+      "Artículo segundo. Modificación de la Ley 13/1996, de 30"
     ]
   ],
   "taludes": [
@@ -21707,6 +22079,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-72",
       "Art. 72. Emergencias."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "taponamiento": [
@@ -21727,6 +22105,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-91",
       "Art. 91. Emergencias."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "tapar": [
@@ -22023,6 +22407,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "tasara": [
@@ -22181,6 +22571,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "tallarines": [
@@ -22277,6 +22673,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-8",
       "Artículo 8. Hecho imponible."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-duodecimo-tasa-por-replanteo-de-lineas-limite-juris",
+      "Artículo duodécimo. Tasa por replanteo de líneas límite"
     ]
   ],
   "tanatologicas": [
@@ -22329,6 +22731,78 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-6",
       "Artículo 6. Asignaturas que constituyen el currículo."
+    ]
+  ],
+  "taria": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-undecimo-modificacion-de-los-puntos-3-y-5-del-apart",
+      "Artículo undécimo. Modificación de los puntos 3 y 5 del"
+    ]
+  ],
+  "tablecen": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-duodecimo-tasa-por-replanteo-de-lineas-limite-juris",
+      "Artículo duodécimo. Tasa por replanteo de líneas límite"
+    ]
+  ],
+  "tanda": [
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-11",
+      "Artículo 11. Generalidades."
+    ]
+  ],
+  "tatuajes": [
+    [
+      "BOE-A-2018-3764",
+      "title3",
+      "art-20",
+      "Artículo 20. Otros requisitos generales de los aspirant"
+    ]
+  ],
+  "taladros": [
+    [
+      "BOE-A-1957-11398",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ]
+  ],
+  "tabiques": [
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "talaciones": [
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-9",
+      "Artículo 9."
+    ]
+  ],
+  "taponado": [
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ]
+  ],
+  "taponarlo": [
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ]
 };

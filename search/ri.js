@@ -991,6 +991,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-216",
       "Artículo 216."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimosexto-modificacion-de-la-ley-62-2003-de-30-de",
+      "Artículo decimosexto. Modificación de la Ley 62/2003, d"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-39",
+      "Artículo 39. Competencias de las Juntas de explotación "
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title10",
+      "art-81",
+      "Artículo 81."
     ]
   ],
   "riesgo": [
@@ -2137,6 +2155,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title7",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "rinones": [
@@ -3289,6 +3319,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-28",
       "Artículo 28. Obligaciones operativas de los organismos "
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-190",
+      "Artículo 190."
     ]
   ],
   "ritmo": [
@@ -3429,6 +3465,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de acceso a recursos específi"
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "rigen": [
@@ -4307,6 +4361,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title6",
+      "art-135",
+      "Artículo 135."
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title2",
+      "art-13",
+      "Artículo 13. Conservación, mejora y defensa."
     ]
   ],
   "rige": [
@@ -5179,6 +5245,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-3138",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title6",
+      "art-23",
+      "Artículo 23. Régimen jurídico del personal."
+    ],
+    [
+      "BOE-A-2026-7968",
+      "title7",
+      "art-34",
+      "Artículo 34. Contratación."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title4",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "rijan": [
@@ -5535,6 +5631,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-10",
       "Artículo 10. Suspensión de los plazos para los obligado"
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-102",
+      "Artículo 102. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-1968-444",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title9",
+      "art-227",
+      "Artículo 227."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title9",
+      "art-235",
+      "Artículo 235."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title6",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "riego": [
@@ -6609,6 +6741,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio",
       "Artículo primero. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "rite": [
@@ -7513,6 +7651,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-169",
       "Artículo 169."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-11",
+      "Artículo 11. Observatorio de la gestión del agua en Esp"
     ]
   ],
   "riberas": [
@@ -8273,6 +8417,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-39",
+      "Artículo 39. Competencias de las Juntas de explotación "
     ]
   ],
   "riberenos": [
@@ -8659,6 +8809,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-38",
       "Artículo 38. Valoración previa de gastos correspondient"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-66",
+      "Artículo 66. Funciones de los Mayores."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-69",
+      "Artículo 69. Ascensos."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-116",
+      "Artículo 116. Turnos de reparto."
     ]
   ],
   "ritmos": [
@@ -8987,6 +9155,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title12",
       "art-265",
       "Artículo 265."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-49",
+      "Artículo 49. Justificación de proyectos con varias admi"
     ]
   ],
   "ribadeo": [
@@ -9083,6 +9257,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-322",
       "Artículo 322."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-199",
+      "Artículo 199."
     ]
   ],
   "rina": [
@@ -9097,6 +9277,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-41",
       "Artículo 41. Protección contra las vejaciones leves."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title10",
+      "art-95",
+      "Artículo 95. Faltas graves."
     ]
   ],
   "rioja": [
@@ -9537,6 +9723,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-7",
       "Artículo 7. Actualización de entregas a cuenta de comun"
+    ],
+    [
+      "BOE-A-1997-5634",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "rico": [
@@ -9963,6 +10155,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-81",
       "Artículo 81. Instalación de fábricas."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
     ]
   ],
   "rigidas": [
@@ -10159,6 +10357,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-67",
       "Artículo 67. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
     ]
   ],
   "rito": [
@@ -10349,6 +10553,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-38",
       "Artículo 38. Bases y tipos."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-undecimo-modificacion-de-los-puntos-3-y-5-del-apart",
+      "Artículo undécimo. Modificación de los puntos 3 y 5 del"
     ]
   ],
   "rianxo": [
@@ -10373,6 +10583,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ]
+  ],
+  "risdiccionales": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-duodecimo-tasa-por-replanteo-de-lineas-limite-juris",
+      "Artículo duodécimo. Tasa por replanteo de líneas límite"
     ]
   ]
 };

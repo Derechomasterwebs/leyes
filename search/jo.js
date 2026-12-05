@@ -2387,6 +2387,66 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title7",
       "art-24",
       "Artículo 24. Recursos económicos."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-69",
+      "Artículo 69. Permisos y licencias."
+    ],
+    [
+      "BOE-A-2026-10886",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title2",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title2",
+      "art-4",
+      "Artículo 4. Unidades de medida en las distintas modalid"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-49",
+      "Artículo 49. Estructura."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-59",
+      "Artículo 59. Seminarios, jornadas y otras actividades."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento para la obtención del Sello "
     ]
   ],
   "joven": [
@@ -2665,6 +2725,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title3",
       "art-4",
       "Artículo 4. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-10",
+      "Artículo 10. Presentación y priorización de las solicit"
     ]
   ],
   "joyas": [

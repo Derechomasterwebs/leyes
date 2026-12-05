@@ -360,5 +360,21 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "art-8",
       "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
     ]
+  ],
+  "iegitimo": [
+    [
+      "BOE-A-1968-1060",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ]
+  ],
+  "ies": [
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ]
   ]
 };

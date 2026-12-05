@@ -3355,6 +3355,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-198",
       "Artículo 198."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-8",
+      "Artículo 8. Gastos subvencionables."
+    ],
+    [
+      "BOE-A-2026-9880",
+      "title1",
+      "art-19",
+      "Artículo 19. Observatorio de Gobierno Abierto."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
     ]
   ],
   "buscan": [
@@ -5505,6 +5523,54 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-8",
       "Artículo 8. Documentos de evaluación."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-59",
+      "Artículo 59. Atribuciones en las sesiones."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title3",
+      "art-8",
+      "Artículo 8. Secretaría."
+    ],
+    [
+      "BOE-A-2023-2632",
+      "title5",
+      "art-20",
+      "Artículo 20. Grupos de trabajo y expertos."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la obtención de las ayudas."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-9",
+      "Artículo 9. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-1985-25787",
+      "title5",
+      "art-17",
+      "Artículo 17. Puesta en servicio."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-199",
+      "Artículo 199."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-205",
+      "Artículo 205."
     ]
   ],
   "bulto": [
@@ -6093,6 +6159,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "busquen": [
@@ -6209,6 +6281,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
     ]
   ],
   "bulbos": [
@@ -6223,6 +6301,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-67",
       "Artículo 67. Hecho imponible y cuantías."
+    ],
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimo-modificacion-de-la-ley-43-2002-de-20-de-novi",
+      "Artículo décimo. Modificación de la Ley 43/2002, de 20 "
     ]
   ],
   "bultos": [
@@ -7619,6 +7703,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-182",
       "Artículo 182."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-30",
+      "Artículo 30. Mecanismos para reducir el riesgo de fraud"
     ]
   ],
   "burgos": [
@@ -7897,6 +7987,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-60",
       "Artículo 60. Modificación del texto refundido de las di"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title8",
+      "art-147",
+      "Artículo 147."
     ]
   ],
   "burocraticas": [
@@ -7997,6 +8093,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title4",
+      "art-32",
+      "Artículo 32. Enseñanza de formación para el acceso a la"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title4",
+      "art-33",
+      "Artículo 33. Enseñanza de formación para el acceso a la"
+    ],
+    [
+      "BOE-A-1979-870",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "buzon": [
@@ -8005,6 +8119,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-64",
       "Artículo 64. Evaluación de los servicios prestados."
+    ],
+    [
+      "BOE-A-2025-4821",
+      "title4",
+      "art-43",
+      "Artículo 43. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "buscadores": [

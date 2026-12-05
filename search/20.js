@@ -46,5 +46,21 @@ window.BOE_SEARCH_SHARDS["20"] = {
       "art-8",
       "Artículo 8. Revisión cuatrienal del ámbito subjetivo de"
     ]
+  ],
+  "20m3": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
+    ]
+  ],
+  "20xx": [
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-tercero-modificacion-de-las-normas-para-la-formulac",
+      "Artículo tercero. Modificación de las Normas para la Fo"
+    ]
   ]
 };

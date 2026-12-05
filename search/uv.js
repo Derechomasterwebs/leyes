@@ -61,6 +61,12 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "uva": [
@@ -285,6 +291,24 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title3",
       "art-71",
       "Artículo 71. Contenido mínimo de los contratos o, en el"
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title3",
+      "art-13",
+      "Artículo 13. Definición de vinos varietales."
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title3",
+      "art-14",
+      "Articulo 14. Procedimiento de control de la veracidad d"
     ]
   ]
 };

@@ -152,5 +152,13 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "art-44",
       "Artículo 44. Ejecución de los créditos que hayan de dis"
     ]
+  ],
+  "cceguci": [
+    [
+      "BOE-A-2018-3764",
+      "title5",
+      "art-48",
+      "Artículo 48. Catálogo de Cualificaciones Específicas de"
+    ]
   ]
 };

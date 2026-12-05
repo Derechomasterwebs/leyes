@@ -343,6 +343,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-12",
       "Artículo 12. Tarjetas de inspección técnica de vehículo"
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title7",
+      "art-30",
+      "Artículo 30. Visibilidad de vuelo en espacio F y G, inf"
     ]
   ],
   "xiv": [
@@ -579,6 +585,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title6",
       "art-296",
       "Artículo 296."
+    ],
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-duodecimo-modificacion-de-la-instruccion-tecnica-co",
+      "Artículo duodécimo. Modificación de la instrucción técn"
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title4",
+      "art-20",
+      "Artículo 20. Indicación del contenido en azúcar en los "
     ]
   ],
   "xiii": [
@@ -809,6 +827,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2021-6944",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo segundo. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2011-17174",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones de utilización de términos que"
     ]
   ],
   "xiphias": [
@@ -909,6 +939,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title6",
       "art-123",
       "Artículo 123. Límites a respetar para el movimiento de "
+    ],
+    [
+      "BOE-A-2021-6944",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo segundo. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "xinzo": [

@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "olite": [
@@ -801,6 +807,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-103",
       "Artículo 103. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "olfato": [

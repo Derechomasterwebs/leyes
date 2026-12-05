@@ -3849,6 +3849,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-7",
       "Artículo 7. Datos especialmente protegidos."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "iguale": [
@@ -3917,6 +3923,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-4",
       "Artículo 4. Métodos para calcular el valor estimado de "
+    ],
+    [
+      "BOE-A-2021-1350",
+      "title1",
+      "articulo-primero-modificacion-del-plan-general-de-contabilid",
+      "Artículo primero. Modificación del Plan General de Cont"
     ]
   ],
   "igualitario": [
@@ -4269,6 +4281,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "articulo-treinta-y-dos",
       "Artículo treinta y dos."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "ignorancia": [
@@ -4325,6 +4343,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "igualitaria": [
@@ -4917,6 +4941,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title9",
       "art-160",
       "Artículo 160. Vínculos estrechos y régimen de participa"
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "igd": [
@@ -5277,6 +5307,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-28",
       "Artículo 28. Análisis, ensayo o diagnóstico."
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
     ]
   ],
   "igualase": [
@@ -5379,6 +5415,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-21",
       "Artículo 21. Autoridad de control del Mecanismo para la"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-30",
+      "Artículo 30. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-9",
+      "Artículo 9. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-22",
+      "Artículo 22. Lucha contra el fraude."
     ]
   ],
   "ignora": [
@@ -5465,6 +5519,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-36",
       "Artículo 36. Prórroga de las medidas extraordinarias de"
+    ],
+    [
+      "BOE-A-2021-10964",
+      "title1",
+      "art-7",
+      "Artículo 7. Convocatoria y presentación de solicitudes "
     ]
   ],
   "igea": [
@@ -5487,6 +5547,20 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-52",
       "Artículo 52. Convocatoria extraordinaria para la integr"
+    ]
+  ],
+  "igualarlo": [
+    [
+      "BOE-A-2013-3907",
+      "title4",
+      "art-5",
+      "Artículo 5. Del Secretario General."
+    ],
+    [
+      "BOE-A-2013-3907",
+      "title8",
+      "art-58",
+      "Artículo 58. Progresión horizontal."
     ]
   ]
 };

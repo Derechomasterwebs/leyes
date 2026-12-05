@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "art-24",
       "Artículo 24. Modificación de la Ley 11/2007, de 22 de j"
     ]
+  ],
+  "tsa": [
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-17",
+      "Artículo 17. Estructuras de espacio aéreo asociadas a l"
+    ]
   ]
 };

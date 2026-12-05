@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["ak"] = {
       "art-3",
       "Artículo 3. Territorialidad."
     ]
+  ],
+  "akis": [
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

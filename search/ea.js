@@ -24,5 +24,29 @@ window.BOE_SEARCH_SHARDS["ea"] = {
       "art-2",
       "Artículo 2. Registros oficiales."
     ]
+  ],
+  "early": [
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitudes con una o varias propuestas de "
+    ]
+  ],
+  "eatm": [
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
+    ]
+  ],
+  "eatmn": [
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-29",
+      "Artículo 29. Exenciones ATFM"
+    ]
   ]
 };

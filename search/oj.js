@@ -78,5 +78,13 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
     ]
+  ],
+  "ojo": [
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-91",
+      "Artículo 91. Emblema."
+    ]
   ]
 };

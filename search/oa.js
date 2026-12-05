@@ -33,6 +33,12 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title8",
+      "art-37",
+      "Artículo 37. Procedimientos operativos del proveedor de"
     ]
   ],
   "oamr": [

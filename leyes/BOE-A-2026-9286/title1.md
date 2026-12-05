@@ -1,0 +1,16 @@
+<!-- ART:art-1 -->
+# Artículo 1. No integración en la base imponible del Impuesto sobre la Renta de las Personas Físicas y del Impuesto sobre Sociedades de determinadas ayudas concedidas por la Comunitat Valenciana.
+
+Con efectos desde el día 29 de octubre de 2024 resultará de aplicación lo dispuesto en la disposición adicional quinta de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio y en la disposición adicional tercera de la Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades a las ayudas concedidas en virtud de lo dispuesto en el Decreto 172/2024, de 26 de noviembre, del Consell, por el que se aprueban las bases reguladoras y el procedimiento de concesión directa de ayudas urgentes dirigidas a facilitar el mantenimiento del empleo y la reactivación económica de las empresas que hayan sufrido daños por el temporal de viento y lluvias iniciado el 29 de octubre de 2024 en la Comunitat Valenciana y en el Decreto 176/2024, de 3 de diciembre, del Consell, por el que se aprueban las bases reguladoras de las ayudas urgentes dirigidas a las personas trabajadoras autónomas de las zonas de la Comunitat Valenciana afectadas por la Depresión Aislada en Niveles Altos (DANA) acaecida entre el 28 de octubre y el 4 de noviembre de 2024.
+
+<!-- ART:art-2 -->
+# Artículo 2. Exención en el Impuesto sobre la Renta de las Personas Físicas de las ayudas por daños personales a las que se refiere el Acuerdo del Consejo de Ministros, de 26 de agosto de 2025, por el que se declara «Zona afectada gravemente por una Emergencia de Protección Civil».
+
+Desde el 26 de agosto de 2025 estarán exentas del Impuesto sobre la Renta de las Personas Físicas las ayudas por daños personales a las que se refiere el Acuerdo del Consejo de Ministros, de 26 de agosto de 2025, por el que se declara «Zona afectada gravemente por una Emergencia de Protección Civil» el territorio afectado como consecuencia de los incendios forestales y otras emergencias de protección civil acaecidas entre el 23 de junio y el 25 de agosto de 2025.
+
+<!-- ART:art-3 -->
+# Artículo 3. Exención de las ayudas satisfechas por entidades privadas sin ánimo de lucro a personas físicas afectadas por la Depresión Aislada en Niveles Altos (DANA) acaecida entre el 28 de octubre y el 4 de noviembre de 2024, en el Impuesto sobre la Renta de las Personas Físicas.
+
+Con efectos desde el 29 de octubre de 2024 estarán exentas del Impuesto sobre la Renta de las Personas Físicas las cantidades satisfechas entre el 29 de octubre de 2024 y el 31 de diciembre de 2025 por las entidades privadas sin ánimo de lucro previstas en la Ley 49/2002, de 23 de diciembre, de régimen fiscal de las entidades sin fines lucrativos y de los incentivos fiscales al mecenazgo, destinadas a compensar los daños personales y materiales en las viviendas, enseres y vehículos de las personas físicas afectadas por la Depresión Aislada en Niveles Altos (DANA) acaecida entre el 28 de octubre y el 4 de noviembre de 2024.
+
+La cuantía exenta tendrá como límite el importe del daño material sufrido o del coste de la reparación o reposición del elemento patrimonial dañado.

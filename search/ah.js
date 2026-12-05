@@ -1281,6 +1281,24 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title2",
       "art-17",
       "Artículo 17. Determinación del valor de mercado de las "
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title4",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title5",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1968-1060",
+      "title7",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "ahorradores": [
@@ -1399,6 +1417,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2018-3764",
+      "title7",
+      "art-68",
+      "Artículo 68. Centros docentes de formación."
     ]
   ]
 };

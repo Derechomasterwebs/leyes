@@ -344,5 +344,13 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "art-24",
       "Artículo 24. Designación del órgano de evaluación y cer"
     ]
+  ],
+  "xxxii": [
+    [
+      "BOE-A-2004-21831",
+      "title2",
+      "articulo-decimosexto-modificacion-de-la-ley-62-2003-de-30-de",
+      "Artículo decimosexto. Modificación de la Ley 62/2003, d"
+    ]
   ]
 };

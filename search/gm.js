@@ -14,5 +14,21 @@ window.BOE_SEARCH_SHARDS["gm"] = {
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
+  ],
+  "gmdss": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-cuarto-tasa-por-los-servicios-de-expedicion-de-cert",
+      "Artículo cuarto. Tasa por los servicios de expedición d"
+    ]
+  ],
+  "gmds": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-cuarto-tasa-por-los-servicios-de-expedicion-de-cert",
+      "Artículo cuarto. Tasa por los servicios de expedición d"
+    ]
   ]
 };

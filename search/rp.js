@@ -964,5 +964,13 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "art-31",
       "Artículo 31. Ordenación de puestos de trabajo."
     ]
+  ],
+  "rpl": [
+    [
+      "BOE-A-2018-15406",
+      "title6",
+      "art-27",
+      "Artículo 27. Planes de vuelo."
+    ]
   ]
 };

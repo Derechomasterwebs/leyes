@@ -721,6 +721,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title1",
       "art-12",
       "Artículo 12. Compatibilidad con otras ayudas."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento para la obtención del Sello "
     ]
   ],
   "umbral": [
@@ -1449,6 +1455,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title2",
       "art-2",
       "Artículo 2. Flexibilización de los contratos de suminis"
+    ],
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-15",
+      "Artículo 15. Instrucción del procedimiento y comisión d"
     ]
   ],
   "umts": [

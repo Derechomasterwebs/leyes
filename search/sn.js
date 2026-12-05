@@ -160,5 +160,19 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "art-87",
       "Artículo 87. Funciones de seguimiento del Nodo SNSFarma"
     ]
+  ],
+  "snca": [
+    [
+      "BOE-A-2024-7035",
+      "title1",
+      "art-30",
+      "Artículo 30. Mecanismos para reducir el riesgo de fraud"
+    ],
+    [
+      "BOE-A-2020-9021",
+      "title1",
+      "art-22",
+      "Artículo 22. Lucha contra el fraude."
+    ]
   ]
 };

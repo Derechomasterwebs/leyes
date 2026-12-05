@@ -230,5 +230,13 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "art-232",
       "Artículo 232. Servicio de Inspección."
     ]
+  ],
+  "cpdlc": [
+    [
+      "BOE-A-2018-15406",
+      "title9",
+      "art-41",
+      "Artículo 41. Indicación por parte de la aeronave de la "
+    ]
   ]
 };

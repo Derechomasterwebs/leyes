@@ -1383,6 +1383,78 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-17",
       "Artículo 17. Convocatoria y régimen jurídico."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-12",
+      "Artículo 12. De las Secciones y de las Ponencias especi"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-13",
+      "Artículo 13. De la Comisión de Estudios y de los grupos"
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-19",
+      "Artículo 19. Atribuciones en la dirección del Consejo."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-20",
+      "Artículo 20. Atribuciones como Jefe de Personal."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-41",
+      "Artículo 41. Relaciones de funcionarios."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-112",
+      "Artículo 112. De la Comisión Permanente."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-119",
+      "Artículo 119. De los grupos de trabajo."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-120",
+      "Artículo 120. Ponencias especiales."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-125",
+      "Artículo 125. Audiencias."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title4",
+      "art-138",
+      "Artículo 138. Competencia de la Comisión Permanente y d"
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-39",
+      "Artículo 39. Competencias de las Juntas de explotación "
+    ],
+    [
+      "BOE-A-1992-24743",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulación e inscripción."
     ]
   ],
   "oidos": [
@@ -1847,6 +1919,36 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-1980-18703",
+      "title3",
+      "art-125",
+      "Artículo 125. Audiencias."
+    ],
+    [
+      "BOE-A-1986-33252",
+      "title5",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1976-19786",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "oidas": [
@@ -2383,6 +2485,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-15",
       "Artículo 15. Composición."
+    ],
+    [
+      "BOE-A-1979-870",
+      "title4",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "oicvm": [
@@ -2707,6 +2815,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-11",
       "Artículo 11. El director o la directora del Organismo A"
+    ],
+    [
+      "BOE-A-2014-12408",
+      "title6",
+      "art-73",
+      "Artículo 73. Concesión de los ascensos."
     ]
   ],
   "oiran": [

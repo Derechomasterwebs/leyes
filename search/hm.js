@@ -169,6 +169,12 @@ window.BOE_SEARCH_SHARDS["hm"] = {
       "title28",
       "art-11-10",
       "Artículo 11. Requerimientos hídricos de zonas húmedas."
+    ],
+    [
+      "BOE-A-1988-20883",
+      "title2",
+      "art-41",
+      "Artículo 41."
     ]
   ]
 };

@@ -204,5 +204,13 @@ window.BOE_SEARCH_SHARDS["mp"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "mpas": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
+      "Artículo decimotercero. Tasa por la prestación de Servi"
+    ]
   ]
 };

@@ -45,6 +45,12 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title2",
       "art-6",
       "Artículo 6. Actividades excluidas."
+    ],
+    [
+      "BOE-A-2020-16823",
+      "title3",
+      "art-9",
+      "Artículo 9. Reducción en 2020 del rendimiento neto calc"
     ]
   ],
   "ia2023": [
@@ -111,6 +117,28 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title6",
       "art-64",
       "Artículo 64. Procedimiento de notificación para las mod"
+    ]
+  ],
+  "iapp": [
+    [
+      "BOE-A-2004-21831",
+      "title1",
+      "articulo-septimo-tasa-por-los-servicios-de-inspeccion-y-cont",
+      "Artículo séptimo. Tasa por los servicios de inspección "
+    ]
+  ],
+  "iaip": [
+    [
+      "BOE-A-2018-15406",
+      "title4",
+      "art-24",
+      "Artículo 24. Eficacia."
+    ],
+    [
+      "BOE-A-2018-15406",
+      "title12",
+      "art-53",
+      "Artículo 53. Fin del procedimiento."
     ]
   ]
 };

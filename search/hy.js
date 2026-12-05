@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["hy"] = {
       "art-48",
       "Artículo 48. Objeto, ámbito de aplicación y dotación."
     ]
+  ],
+  "hydrogen": [
+    [
+      "BOE-A-2020-6472",
+      "title1",
+      "articulo-octavo-modificacion-del-reglamento-tecnico-de-distr",
+      "Artículo octavo. Modificación del Reglamento técnico de"
+    ]
   ]
 };
