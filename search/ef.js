@@ -12261,6 +12261,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-98",
       "Artículo 98. Transferencias a Comunidades Autónomas cor"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-95",
+      "Artículo 95. Transferencias a comunidades autónomas cor"
     ]
   ],
   "efectuara": [
@@ -23157,6 +23163,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-50",
       "Artículo 50. Notificaciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 40/1998, de 9 de di"
     ]
   ],
   "eficazmente": [
@@ -23669,6 +23687,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-6-bis",
       "Artículo 6 bis. Procedimiento para la asistencia mutua "
+    ],
+    [
+      "BOE-A-2004-511",
+      "title2",
+      "art-5",
+      "Artículo 5. Deberes de los distribuidores."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-63",
+      "Artículo 63. Disposiciones generales."
     ]
   ],
   "eficientes": [
@@ -24831,6 +24861,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-4",
       "Artículo 4. Actuación del equipo técnico."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones."
     ]
   ],
   "efectuarlas": [
@@ -24965,6 +25001,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title9",
       "art-300",
       "Artículo 300. Aumento con cargo a aportaciones no diner"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "efectuaron": [
@@ -25431,6 +25473,42 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-94",
       "Artículo 94. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-91",
+      "Artículo 91. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-69",
+      "Artículo 69. Modificación de la Ley 26/1999, de 9 de ju"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 40/1998, de 9 de di"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 43/1995, de 27 de d"
     ]
   ],
   "efluente": [
@@ -25813,6 +25891,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimotercero-fomento-de-energias-renovables",
+      "Artículo decimotercero. Fomento de energías renovables."
     ]
   ],
   "efectuarle": [
@@ -25971,6 +26055,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-8",
       "Artículo 8. Comisión de control y seguimiento del cumpl"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "efc": [
@@ -26227,6 +26317,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-93",
       "Artículo 93. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-72",
+      "Artículo 72. Participación de los municipios en los tri"
     ]
   ],
   "efp": [

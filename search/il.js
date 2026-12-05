@@ -2409,6 +2409,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-54",
       "Artículo 54. Vigilancia y seguridad."
+    ],
+    [
+      "BOE-A-2003-15893",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1449-2000-de-",
+      "Artículo primero. Modificación del Real Decreto 1449/20"
     ]
   ],
   "ilicito": [
@@ -3233,6 +3239,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-49",
       "Artículo 49. Clases de faltas."
+    ],
+    [
+      "BOE-A-2003-15893",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1449-2000-de-",
+      "Artículo primero. Modificación del Real Decreto 1449/20"
+    ],
+    [
+      "BOE-A-2003-15893",
+      "title1",
+      "articulo-segundo-actuaciones-del-observatorio-de-seguimiento",
+      "Artículo segundo. Actuaciones del Observatorio de segui"
     ]
   ],
   "ilegalidad": [
@@ -3769,6 +3787,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-37",
       "Artículo 37. Uso o tenencia de sustancias prohibidas."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-79",
+      "Artículo 79. Decomiso."
     ]
   ],
   "ilicitos": [
@@ -4179,6 +4203,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-56",
       "Artículo 56. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2003-15893",
+      "title1",
+      "articulo-segundo-actuaciones-del-observatorio-de-seguimiento",
+      "Artículo segundo. Actuaciones del Observatorio de segui"
     ]
   ],
   "ilustrisima": [
@@ -5691,6 +5721,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-37",
       "Artículo 37. Obras y actividades ilegales."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-12",
+      "Artículo 12. Puesta en práctica de estas medidas."
+    ],
+    [
+      "BOE-A-2003-15893",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1449-2000-de-",
+      "Artículo primero. Modificación del Real Decreto 1449/20"
+    ],
+    [
+      "BOE-A-2003-15893",
+      "title1",
+      "articulo-segundo-actuaciones-del-observatorio-de-seguimiento",
+      "Artículo segundo. Actuaciones del Observatorio de segui"
     ]
   ],
   "ilegitimamente": [
@@ -5919,6 +5967,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-6",
       "Artículo 6. Ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title5",
+      "art-11",
+      "Artículo 11. Requisitos para el ejercicio de la profesi"
     ]
   ],
   "ilustrado": [
@@ -7399,6 +7453,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-7",
       "Artículo 7. Niveles de iluminación."
+    ]
+  ],
+  "illana": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

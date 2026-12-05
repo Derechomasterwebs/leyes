@@ -6085,6 +6085,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Revisión de los costes y tarifas a partir d"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "gestores": [
@@ -9633,6 +9639,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-12",
       "Artículo 12. La gestión de un registro telemático por e"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-54",
+      "Artículo 54. Recursos genéticos forestales."
     ]
   ],
   "genere": [
@@ -16761,6 +16773,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-12",
+      "Artículo 12. Responsabilidad por cotizaciones y otros r"
     ]
   ],
   "geografico": [
@@ -18417,6 +18435,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-cuarto-sujetos",
       "Artículo cuarto. Sujetos."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-23",
+      "Artículo 23. Gestión de los montes privados."
     ]
   ],
   "genitales": [
@@ -18961,6 +18985,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-3",
+      "Artículo 3. Técnicas que dan lugar a una modificación g"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto y delimitación."
     ]
   ],
   "genetica": [
@@ -19755,6 +19797,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-3",
+      "Artículo 3. Técnicas que dan lugar a una modificación g"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-13",
+      "Artículo 13. Montes catalogados de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-54",
+      "Artículo 54. Recursos genéticos forestales."
     ]
   ],
   "genealogico": [
@@ -21273,6 +21351,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para la obtención de ayudas."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 43/1995, de 27 de d"
     ]
   ],
   "generador": [
@@ -25687,6 +25771,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-10",
       "Artículo 10. Elaboración y gestión de la carta de servi"
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición de desplazado."
     ]
   ],
   "generalizado": [
@@ -28893,6 +28983,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title2",
+      "art-16",
+      "Artículo 16. Generaciones de créditos en los Presupuest"
     ]
   ],
   "generaus": [
@@ -29269,6 +29371,312 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-56",
       "Artículo 56. Ensayos de variedades modificadas genética"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento",
+      "Artículo único. Aprobación del Reglamento."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de las Administraciones públic"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-10",
+      "Artículo 10. Funcionamiento de la Comisión."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-12",
+      "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos para la realización de activida"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-14",
+      "Artículo 14. Comunicación previa a la Administración."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-15",
+      "Artículo 15. Presentación de las comunicaciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-16",
+      "Artículo 16. Comprobación por el órgano competente."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-20",
+      "Artículo 20. Planes de emergencia."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-21",
+      "Artículo 21. Información y actuaciones en caso de accid"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-22",
+      "Artículo 22. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-24",
+      "Artículo 24. Presentación de la solicitud de autorizaci"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-26",
+      "Artículo 26. Resolución."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligación de informar sobre las liberacio"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-28",
+      "Artículo 28. Procedimientos diferenciados."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimientos simplificado."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-30",
+      "Artículo 30. Concepto."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-31",
+      "Artículo 31. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-32",
+      "Artículo 32. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-33",
+      "Artículo 33. Presentación de la solicitud de autorizaci"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-34",
+      "Artículo 34. Procedimiento."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-35",
+      "Artículo 35. Intervención del Consejo interministerial "
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-36",
+      "Artículo 36. Régimen de autorización."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-37",
+      "Artículo 37. Contenido de la autorización."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-38",
+      "Artículo 38. Plazo de validez."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-39",
+      "Artículo 39. Renovación de la autorización."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-40",
+      "Artículo 40. Presentación de la solicitud de renovación"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-41",
+      "Artículo 41. Procedimiento de renovación de la autoriza"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-42",
+      "Artículo 42. Seguimiento."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-43",
+      "Artículo 43. Libre circulación y cláusula de salvaguard"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-44",
+      "Artículo 44. Modificación de las condiciones de la come"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-45",
+      "Artículo 45. Trazabilidad."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-46",
+      "Artículo 46. Informaciones adicionales."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-47",
+      "Artículo 47. Modificaciones en la actividad."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-48",
+      "Artículo 48. Confidencialidad."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-49",
+      "Artículo 49. Información al público."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-50",
+      "Artículo 50. Etiquetado."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-51",
+      "Artículo 51. Obligación de información."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title4",
+      "art-58",
+      "Artículo 58. Responsabilidad."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title4",
+      "art-62",
+      "Artículo 62. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title4",
+      "art-63",
+      "Artículo 63. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title4",
+      "art-65",
+      "Artículo 65. Normas de procedimiento y prescripción."
     ]
   ],
   "gestoras": [
@@ -32317,6 +32725,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Cumplimiento alternativo de la obligación d"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-11",
+      "Artículo 11. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2003-15893",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1449-2000-de-",
+      "Artículo primero. Modificación del Real Decreto 1449/20"
     ]
   ],
   "generica": [
@@ -35496,6 +35922,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2003-23935",
       "title3",
       "art-20",
       "Artículo 20. Oferta de empleo público."
@@ -39113,6 +39545,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title1",
+      "art-2",
+      "Artículo 2. Centro de Información y Red de Creación de "
     ]
   ],
   "gestiona": [
@@ -39595,6 +40033,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
       "Artículo tercero. Modificación de la Ley 41/1995, de 22"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 19/1991, de 6 de jun"
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencia para emitir informes."
     ]
   ],
   "geograficamente": [
@@ -39869,6 +40319,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-6-1985-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 6/198"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "genocidio": [
@@ -40975,6 +41431,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Autoridad competente."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión de montes catalogados de utilidad "
     ]
   ],
   "gestoria": [
@@ -43073,6 +43535,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General de Política Energética y"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "geologico": [
@@ -43549,6 +44017,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-9",
       "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-13",
+      "Artículo 13. Montes catalogados de utilidad pública."
     ]
   ],
   "generaran": [
@@ -43863,6 +44337,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-23",
       "Artículo 23. Cuantía y ejecución de la garantía."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 40/1998, de 9 de di"
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-4",
+      "Artículo 4. Destino de los recursos del fondo."
     ]
   ],
   "generarse": [
@@ -46405,6 +46891,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-22",
+      "Artículo 22. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-32",
+      "Artículo 32. Solicitud de autorización."
     ]
   ],
   "gerontologica": [
@@ -47301,6 +47811,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-72",
       "Artículo 72. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-7",
+      "Artículo 7. Administración General del Estado."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-54",
+      "Artículo 54. Recursos genéticos forestales."
     ]
   ],
   "geoespaciales": [
@@ -47609,6 +48131,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-33",
       "Artículo 33. Inmatriculación e inscripción de los exces"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48-bis",
+      "Artículo 48 bis. Actuaciones estatales de apoyo a los s"
     ]
   ],
   "gespro": [
@@ -47983,6 +48511,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-21",
+      "Artículo 21. Deslinde de montes de titularidad pública."
     ]
   ],
   "geologica": [
@@ -48447,6 +48981,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-26",
       "Artículo 26. Infraestructura Nacional de Información Ge"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-18",
+      "Artículo 18. Efectos jurídicos de la inclusión de los m"
     ]
   ],
   "geltru": [
@@ -48633,6 +49173,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-10",
       "Artículo 10. Secretaría General de Sanidad y Consumo."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "generalhasta": [
@@ -49529,6 +50075,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "geometrias": [
@@ -50187,6 +50739,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-74",
       "Artículo 74. Infracciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimientos simplificado."
     ]
   ],
   "genealogia": [
@@ -50477,6 +51035,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title13",
       "art-159",
       "Artículo 159."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-32",
+      "Artículo 32. Solicitud de autorización."
     ]
   ],
   "gestacional": [
@@ -51061,6 +51631,22 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "generalife": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "gerb": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

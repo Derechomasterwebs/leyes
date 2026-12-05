@@ -249,6 +249,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2003-10185",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 27/1992, de 24 de no"
     ]
   ],
   "avales": [
@@ -4461,6 +4467,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-21",
       "Artículo 21. Requisitos."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "avalados": [
@@ -4691,6 +4703,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-145",
       "Artículo 145. Régimen específico de los conflictos de i"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title5",
+      "art-52",
+      "Artículo 52. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "avanza": [
@@ -7291,6 +7315,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-17",
       "Artículo 17. Notificación de incidentes y accidentes en"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "aviones": [
@@ -7527,6 +7557,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-21",
       "Artículo 21. Emisión de ruido de las aeronaves subsónic"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "avion": [
@@ -9093,6 +9129,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimoquinto-acceso-de-las-personas-discapacitadas-",
+      "Artículo decimoquinto. Acceso de las personas discapaci"
     ]
   ],
   "avanzar": [
@@ -9365,6 +9407,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-3",
       "Artículo 3. Convocatorias ordinarias con reserva de pla"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "averiguacion": [
@@ -10329,6 +10377,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-42",
       "Artículo 42. Recuperación del coste de los servicios de"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "avance": [
@@ -11535,6 +11589,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas complementarias de protección."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-45",
+      "Artículo 45. Obligación de aviso."
     ]
   ],
   "avenencia": [
@@ -11735,6 +11795,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
       "Artículo octavo. Modificación de la Ley 38/1992, de 28 "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "averiguaciones": [
@@ -12213,6 +12279,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-4",
       "Artículo 4. Prospecciones."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title2",
+      "art-5",
+      "Artículo 5. Deberes de los distribuidores."
     ]
   ],
   "avalistas": [
@@ -13123,6 +13195,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-25-bis",
       "Artículo 25 bis. Información a las partes interesadas."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title2",
+      "art-4",
+      "Artículo 4. Deberes de los productores."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-12",
+      "Artículo 12. Puesta en práctica de estas medidas."
     ]
   ],
   "avisado": [
@@ -15027,6 +15117,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-13",
+      "Artículo 13. Montes catalogados de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-126",
+      "Artículo 126. Modificación de la Ley 4/1989, de 27 de m"
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-6",
+      "Artículo 6. Restricciones a las medidas obligatorias."
     ]
   ],
   "avocarlas": [
@@ -15326,6 +15434,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2003-23935",
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
@@ -17441,6 +17555,44 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "aviac": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "avistamiento": [
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los particulares y entes pú"
+    ]
+  ],
+  "avive": [
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los particulares y entes pú"
+    ]
+  ],
+  "avivamiento": [
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones."
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ]
 };

@@ -10407,6 +10407,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Base de datos de población protegida del Si"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "cria": [
@@ -11803,6 +11809,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "criticos": [
@@ -12357,6 +12369,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "creadas": [
@@ -15413,6 +15431,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Contaminación de las aguas subterráneas."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-24",
+      "Artículo 24. Declaración de montes protectores."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-61",
+      "Artículo 61. Cooperativas, empresas e industrias forest"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "crearse": [
@@ -16213,6 +16249,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-2003-10288",
+      "title3",
+      "art-12",
+      "Artículo 12. Acuerdo de constitución."
     ]
   ],
   "creen": [
@@ -17001,6 +17043,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-87",
       "Artículo 87. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-10",
+      "Artículo 10. Funcionamiento de la Comisión."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-53",
+      "Artículo 53. Integración del personal del Instituto de "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-54",
+      "Artículo 54. Integración del personal del Instituto de "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "cree": [
@@ -17519,6 +17585,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-10",
       "Artículo 10. De las comisiones técnicas de cooperación."
+    ],
+    [
+      "BOE-A-2003-21539",
+      "title5",
+      "art-23",
+      "Artículo 23. Control económico-financiero."
     ]
   ],
   "creados": [
@@ -19355,6 +19427,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-20",
       "Artículo 20. No admisión de solicitudes presentadas den"
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title4",
+      "art-12",
+      "Artículo 12. Denegación."
     ]
   ],
   "criminalmente": [
@@ -20595,6 +20673,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-5",
+      "Artículo 5. Áreas."
     ]
   ],
   "crimen": [
@@ -20675,6 +20759,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title4",
+      "art-12",
+      "Artículo 12. Denegación."
     ]
   ],
   "crecimiento": [
@@ -21819,6 +21909,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-99",
+      "Artículo 99. Modificación de la Ley 26/2003, de 17 de j"
     ]
   ],
   "criticas": [
@@ -24557,6 +24653,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-36",
       "Artículo 36. Tratamiento de los resultados de los análi"
+    ],
+    [
+      "BOE-A-2003-15893",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1449-2000-de-",
+      "Artículo primero. Modificación del Real Decreto 1449/20"
+    ],
+    [
+      "BOE-A-2003-15893",
+      "title1",
+      "articulo-segundo-actuaciones-del-observatorio-de-seguimiento",
+      "Artículo segundo. Actuaciones del Observatorio de segui"
     ]
   ],
   "crucen": [
@@ -27825,6 +27933,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-4",
       "Artículo 4. Pólizas con recargo obligatorio a favor del"
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de expedición."
     ]
   ],
   "criar": [
@@ -28370,6 +28484,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2003-23935",
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
@@ -29487,6 +29619,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-30",
       "Artículo 30. Instalaciones y equipos."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
     ]
   ],
   "cronologica": [
@@ -29897,6 +30035,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-83",
       "Artículo 83. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación de la Tasa por Inspecciones y"
     ]
   ],
   "criadores": [
@@ -30755,6 +30899,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-20",
       "Artículo 20. Condiciones para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2003-10288",
+      "title2",
+      "art-9",
+      "Artículo 9. Ampliación del ámbito de actuación."
     ]
   ],
   "cronico": [
@@ -32491,6 +32641,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-29",
       "Artículo 29. Crímenes internacionales."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title4",
+      "art-12",
+      "Artículo 12. Denegación."
     ]
   ],
   "crearla": [
@@ -33799,6 +33955,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "criogenico": [
@@ -34677,6 +34839,14 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ]
+  ],
+  "crearon": [
+    [
+      "BOE-A-2003-10288",
+      "title2",
+      "art-8",
+      "Artículo 8. Fines de la información obtenida."
     ]
   ]
 };

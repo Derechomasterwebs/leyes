@@ -1015,6 +1015,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-6",
       "Artículo 6. Control de las ayudas."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-135",
+      "Artículo 135. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "vulnera": [
@@ -5249,6 +5261,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-77",
+      "Artículo 77. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title14",
+      "art-60",
+      "Artículo 60. Elecciones de los órganos colegiales."
     ]
   ],
   "vulnerabilidad": [
@@ -6473,6 +6497,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-14",
       "Artículo 14. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title3",
+      "art-15",
+      "Artículo 15. Nombramiento de los árbitros."
     ]
   ],
   "vuelvan": [

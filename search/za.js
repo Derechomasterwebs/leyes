@@ -303,6 +303,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "zanjas": [
@@ -529,6 +535,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "zafra": [
@@ -579,6 +591,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title18",
       "art-48-4",
       "Artículo 48. Principales determinaciones de los program"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "zanahorias": [
@@ -823,6 +841,14 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "zabala": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

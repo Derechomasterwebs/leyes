@@ -17131,6 +17131,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-18",
       "Artículo 18. Infracción tributaria por resistencia, obs"
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-8",
+      "Artículo 8. Principios generales."
     ]
   ],
   "obstaculizacion": [
@@ -17819,6 +17825,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-8",
       "Artículo 8. Vínculos estrechos."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 55/1999, de 29 de d"
     ]
   ],
   "obligacion": [
@@ -27587,6 +27599,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-3",
+      "Artículo 3. Listas de votación."
     ]
   ],
   "obran": [
@@ -30471,6 +30489,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Articulo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-4",
+      "Artículo 4. Multifuncionalidad de los montes."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title2",
+      "art-11",
+      "Artículo 11. Convenio arbitral y demanda en cuanto al f"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title3",
+      "art-21",
+      "Artículo 21. Responsabilidad de los árbitros y de las i"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación del Código Civil en materia d"
     ]
   ],
   "observados": [
@@ -34303,6 +34345,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-41",
       "Artículo 41. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title4",
+      "art-56",
+      "Artículo 56. Obligaciones de los inspectores."
     ]
   ],
   "obedezca": [
@@ -34563,6 +34611,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-36",
       "Artículo 36. Tratamiento de los resultados de los análi"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificaciones de la Ley sobre Infraccione"
     ]
   ],
   "objetividad": [
@@ -42823,6 +42877,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-12",
+      "Artículo 12. Junta General."
     ]
   ],
   "observado": [
@@ -44635,6 +44701,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-70",
       "Artículo 70. Aprobación."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-44",
+      "Artículo 44. Modificación de las condiciones de la come"
     ]
   ],
   "obligarse": [
@@ -45587,6 +45659,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-22-ter",
       "Artículo 22 ter. Evaluación de la adquisición de partic"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-35",
+      "Artículo 35. Intervención del Consejo interministerial "
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-36",
+      "Artículo 36. Régimen de autorización."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-41",
+      "Artículo 41. Procedimiento de renovación de la autoriza"
     ]
   ],
   "observaciones": [
@@ -47323,6 +47413,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento de cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "obtiene": [
@@ -48069,6 +48171,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-66",
       "Artículo 66. Ampliación de prestaciones."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "observara": [
@@ -49607,6 +49715,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-64",
       "Artículo 64. Exenciones en los arrendamientos de vivien"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-134",
+      "Artículo 134. Modificación de la Ley 7/1995, de 23 de m"
     ]
   ],
   "observen": [
@@ -50715,6 +50829,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-23",
       "Artículo 23. Instrucción del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title2",
+      "art-7",
+      "Artículo 7. Confidencialidad y protección de la informa"
     ]
   ],
   "obstara": [
@@ -52275,6 +52395,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-80",
       "Artículo 80. Criterios para la formulación de la propue"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-28",
+      "Artículo 28. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-38",
+      "Artículo 38. Modificaciones de la Ley 13/1982, de 7 de "
     ]
   ],
   "obtenerlos": [
@@ -52801,6 +52939,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Acceso a la formación en especialidades de "
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-27",
+      "Artículo 27. Miembros y régimen de funcionamiento de la"
     ]
   ],
   "obligara": [
@@ -56313,6 +56457,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-5",
       "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title4",
+      "art-9",
+      "Artículo 9. Derechos."
     ]
   ],
   "obsoletas": [
@@ -58199,6 +58349,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-11",
       "Artículo 11. Objeto social."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "obrante": [
@@ -59187,6 +59343,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-8",
       "Artículo 8. Condiciones del edificio."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-8",
+      "Artículo 8. Principios generales."
     ]
   ],
   "obtendria": [
@@ -59441,6 +59603,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-75",
       "Artículo 75. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-72",
+      "Artículo 72. Participación de los municipios en los tri"
     ]
   ],
   "obedeciere": [
@@ -61151,6 +61319,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-172",
       "Artículo 172. Disposición de los bienes decomisados."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-25",
+      "Artículo 25. Zonas de Protección Acústica Especial."
     ]
   ],
   "obtenerlo": [

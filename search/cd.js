@@ -147,6 +147,24 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title1",
       "art-12",
       "Artículo 12. Secretaría General de Industria."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-83",
+      "Artículo 83. Modificación de la Ley 13/1986, de 14 de a"
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencia para emitir informes."
     ]
   ],
   "cdgae": [

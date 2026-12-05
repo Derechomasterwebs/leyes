@@ -10451,6 +10451,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-41",
       "Artículo 41. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de rendición de cuentas de la"
     ]
   ],
   "otorgantes": [
@@ -12974,6 +12980,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2003-23935",
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"

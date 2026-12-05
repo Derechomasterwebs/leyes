@@ -1903,6 +1903,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "italiana": [
@@ -2129,6 +2135,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title7",
       "art-97",
       "Artículo 97. Aplicación de la garantía de financiación "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-94",
+      "Artículo 94. Aplicación de las garantías de financiació"
     ]
   ],
   "itc": [

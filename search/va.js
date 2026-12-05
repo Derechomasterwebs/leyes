@@ -19183,6 +19183,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-60",
       "Artículo 60. Principios de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "variables": [
@@ -23429,6 +23435,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-79",
       "Artículo 79. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title7",
+      "art-42",
+      "Artículo 42. Procedimiento."
     ]
   ],
   "valoraciones": [
@@ -25799,6 +25817,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasas."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-62",
+      "Artículo 62. Tasas."
     ]
   ],
   "valorando": [
@@ -26677,6 +26701,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-7",
       "Artículo 7. Comunicación al Ministerio de Agricultura, "
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-41",
+      "Artículo 41. Plan Nacional de Actuaciones Prioritarias "
     ]
   ],
   "vagones": [
@@ -29115,6 +29145,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación del Código de Comercio, publ"
     ]
   ],
   "valoren": [
@@ -30979,6 +31015,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-54",
       "Artículo 54. Límites a la consulta pública de expedient"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title3",
+      "art-18",
+      "Artículo 18. Procedimiento de recusación."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title5",
+      "art-24",
+      "Artículo 24. Principios de igualdad, audiencia y contra"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title7",
+      "art-41",
+      "Artículo 41. Motivos."
     ]
   ],
   "varien": [
@@ -31173,6 +31227,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-49",
       "Artículo 49. Entidades aseguradoras autorizadas."
+    ],
+    [
+      "BOE-A-2003-10288",
+      "title2",
+      "art-9",
+      "Artículo 9. Ampliación del ámbito de actuación."
     ]
   ],
   "validas": [
@@ -33577,6 +33637,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-63",
       "Artículo 63. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-60",
+      "Artículo 60. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "valorizacion": [
@@ -35619,6 +35685,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-96",
+      "Artículo 96. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "valenciana": [
@@ -36335,6 +36413,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial de los colegios."
     ]
   ],
   "valenciano": [
@@ -37347,6 +37443,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "vacacional": [
@@ -41117,6 +41219,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "vallado": [
@@ -45517,6 +45625,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-22",
       "Artículo 22. Constitución de la garantía."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-6",
+      "Artículo 6. Zonas y períodos de navegación."
     ]
   ],
   "validen": [
@@ -45949,6 +46063,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-12",
       "Artículo 12. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "varilla": [
@@ -47329,6 +47449,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación de venta."
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado obligatorio."
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-5",
+      "Artículo 5. Trazabilidad."
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "valorizara": [
@@ -47479,6 +47635,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "vano": [
@@ -47595,6 +47757,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "varones": [
@@ -48665,6 +48833,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Excepciones por tratamientos terapéuticos."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
     ]
   ],
   "vaciar": [
@@ -49729,6 +49903,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "valls": [
@@ -49743,6 +49923,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "valgan": [
@@ -50295,6 +50481,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-10",
       "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-6",
+      "Artículo 6. Zonas y períodos de navegación."
     ]
   ],
   "vamente": [
@@ -50895,6 +51087,38 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "valderredible": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "valcarca": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "valira": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "valfermoso": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

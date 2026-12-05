@@ -2929,6 +2929,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8",
       "Artículo 8. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "media": [
@@ -35687,6 +35693,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-86-bis",
       "Artículo 86 bis. Agencias de suscripción."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title3",
+      "art-17",
+      "Artículo 17. Motivos de abstención y recusación."
     ]
   ],
   "mejorara": [
@@ -36453,6 +36465,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-47",
       "Artículo 47. Solicitud y procedimiento."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-72",
+      "Artículo 72. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title4",
+      "art-13",
+      "Artículo 13. Registro."
     ]
   ],
   "metodos": [
@@ -43105,6 +43129,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-8",
+      "Artículo 8. Emisión de informes."
     ]
   ],
   "mediacion": [
@@ -44585,6 +44615,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Devengo de intereses de demora."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-19",
+      "Artículo 19. Prestaciones familiares de la Seguridad So"
     ]
   ],
   "mensuales": [
@@ -49285,6 +49321,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-24",
       "Artículo 24. Procedimiento de actuación."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48-bis",
+      "Artículo 48 bis. Actuaciones estatales de apoyo a los s"
     ]
   ],
   "mecanismo": [
@@ -50339,6 +50381,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-13",
       "Artículo 13. Técnicas terapéuticas en el preembrión."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-15",
+      "Artículo 15. Revisión de las pensiones de incapacidad p"
     ]
   ],
   "medie": [
@@ -51963,6 +52011,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-36",
       "Artículo 36. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-36",
+      "Artículo 36. Competencias de las Juntas Rectoras."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-112",
+      "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "meteorologicos": [
@@ -53095,6 +53161,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title14",
+      "art-60",
+      "Artículo 60. Elecciones de los órganos colegiales."
     ]
   ],
   "mediara": [
@@ -53889,6 +53961,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Recepción material y ocupación de dinero."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación de la Ley 42/1994, de 30 de "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-103",
+      "Artículo 103. Modificación de la Ley 10/1975, de 10 de "
     ]
   ],
   "medicion": [
@@ -55527,6 +55611,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación de la Ley 42/1994, de 30 de "
     ]
   ],
   "medicos": [
@@ -60199,6 +60301,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-12",
       "Artículo 12. Obligaciones del coordinador de seguridad "
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48",
+      "Artículo 48. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los particulares y entes pú"
     ]
   ],
   "meteorologicas": [
@@ -60741,6 +60855,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-18",
       "Artículo 18. Medidas en casos de condiciones meteorológ"
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-6",
+      "Artículo 6. Zonas y períodos de navegación."
     ]
   ],
   "meteorologia": [
@@ -61067,6 +61187,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-18",
       "Artículo 18. Medidas en casos de condiciones meteorológ"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48",
+      "Artículo 48. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48-bis",
+      "Artículo 48 bis. Actuaciones estatales de apoyo a los s"
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los particulares y entes pú"
     ]
   ],
   "medido": [
@@ -61507,6 +61645,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title2",
+      "art-10",
+      "Artículo 10. Zonas de servidumbre acústica."
     ]
   ],
   "metodologias": [
@@ -64961,6 +65111,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de riesgos y control interno."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "menoscabar": [
@@ -65245,6 +65407,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-46",
       "Artículo 46. Eficacia jurídica en España de las disposi"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación del Código Civil en materia d"
     ]
   ],
   "meramente": [
@@ -70249,6 +70417,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Duración del mandato de los representantes "
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "mencionar": [
@@ -71310,6 +71484,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-23935",
       "title4",
       "art-39",
       "Artículo 39. Limitación del señalamiento inicial de las"
@@ -73451,6 +73637,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
       "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-38",
+      "Artículo 38. Modificaciones de la Ley 13/1982, de 7 de "
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido."
     ]
   ],
   "medicamentos": [
@@ -74805,6 +75003,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "mentalmente": [
@@ -75175,6 +75379,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-6",
       "Artículo 6. Miembros de la Academia."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "mecenazgo": [
@@ -75753,6 +75963,60 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-8",
       "Artículo 8. Académicos de Número por sección."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 49/2002, de 23 de di"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 40/1998, de 9 de di"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 43/1995, de 27 de d"
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-para-la-aplicacion-",
+      "Artículo único. Aprobación del Reglamento para la aplic"
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-1",
+      "Artículo 1. Opción por la aplicación del régimen fiscal"
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-3",
+      "Artículo 3. Memoria económica."
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-6",
+      "Artículo 6. Certificación y declaración informativa de "
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-12",
+      "Artículo 12. Aplicación del régimen de mecenazgo priori"
     ]
   ],
   "mediado": [
@@ -76193,6 +76457,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-14",
       "Artículo 14. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "mentales": [
@@ -76961,6 +77231,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-22",
+      "Artículo 22. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "metodologica": [
@@ -77649,6 +77931,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-16",
       "Artículo 16. Presiones sobre las masas de agua subterrá"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado obligatorio."
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-5",
+      "Artículo 5. Trazabilidad."
     ]
   ],
   "menguadas": [
@@ -79139,6 +79445,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-6",
       "Artículo 6. Miembros de la Academia."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title12",
+      "art-55",
+      "Artículo 55. Distinciones y premios colegiales."
     ]
   ],
   "merecer": [
@@ -81223,6 +81541,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-88",
       "Artículo 88. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-85",
+      "Artículo 85. Subvenciones a las Entidades locales por s"
     ]
   ],
   "menosprecien": [
@@ -81925,6 +82249,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Desarrollo Industrial"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-48",
+      "Artículo 48. Confidencialidad."
     ]
   ],
   "medibles": [
@@ -83143,6 +83473,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-13",
+      "Artículo 13. Montes catalogados de utilidad pública."
     ]
   ],
   "mejoraran": [
@@ -83683,6 +84019,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Integración de la actividad preventiva. Pla"
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-8",
+      "Artículo 8. Órgano gestor del Fondo."
     ]
   ],
   "mediatica": [
@@ -84311,6 +84653,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-45",
       "Artículo 45. Desistimiento y modificación de las oferta"
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-26",
+      "Artículo 26. Zonas de Situación Acústica Especial."
     ]
   ],
   "medien": [
@@ -87417,6 +87765,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-132",
+      "Artículo 132. Modificación de la Ley 25/1990, de 20 de "
     ]
   ],
   "mezcla": [
@@ -88979,6 +89333,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-73",
       "Artículo 73. Tasas y precios públicos por servicios pre"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "megavatio": [
@@ -89585,6 +89957,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-57",
       "Artículo 57. Pruebas e informes."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
     ]
   ],
   "menoscabara": [
@@ -90061,6 +90439,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-34",
       "Artículo 34. La línea límite de edificación."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-20",
+      "Artículo 20. Edificaciones."
     ]
   ],
   "metodologico": [
@@ -90809,6 +91193,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-66",
       "Artículo 66. Marco común de formación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "mecd": [
@@ -94169,6 +94559,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-33",
       "Artículo 33. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos."
     ]
   ],
   "metropolitanos": [
@@ -95563,6 +95959,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-42",
       "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "mecanizado": [
@@ -95619,6 +96033,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "mercadillos": [
@@ -97085,6 +97511,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2004-1303",
+      "title1",
+      "art-6",
+      "Artículo 6. Homologación en el supuesto de modificación"
     ]
   ],
   "meteoritos": [
@@ -97969,6 +98401,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-6",
+      "Artículo 6. Mesa de coordinación de adjudicaciones."
     ]
   ],
   "metatarso": [
@@ -98987,6 +99425,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title20",
       "art-208",
       "Artículo 208."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "mercalicante": [
@@ -99083,6 +99527,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Comisión de coordinación de políticas de ca"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "membresia": [
@@ -100615,6 +101065,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "meruelo": [
@@ -100631,6 +101087,70 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "mecanografico": [
+    [
+      "BOE-A-2003-19457",
+      "title13",
+      "art-56",
+      "Artículo 56. Disposiciones colegiales y actas de las se"
+    ]
+  ],
+  "mediterr": [
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 49/2002, de 23 de di"
+    ]
+  ],
+  "meteorolog": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "melo": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "mesquida": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "membrillera": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "mengabril": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "medellin": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

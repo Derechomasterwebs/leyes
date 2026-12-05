@@ -3807,6 +3807,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioelectronico": [
@@ -10871,6 +10877,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-10",
       "Artículo 10. Entidades y talleres que pueden ser autori"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-119",
+      "Artículo 119. Modificación de la Ley 38/1994, de 30 de "
     ]
   ],
   "razonable": [
@@ -15397,6 +15415,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos de los menores durante la ejecució"
+    ],
+    [
+      "BOE-A-2003-19626",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-6",
+      "Artículo 6. Mesa de coordinación de adjudicaciones."
     ]
   ],
   "razonablemente": [
@@ -17925,6 +17961,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-3",
       "Artículo 3. Representación."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-69",
+      "Artículo 69. Medidas cautelares."
     ]
   ],
   "rastrojeras": [
@@ -20399,6 +20441,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-8",
       "Artículo 8. Instalación y comprobación del funcionamien"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
     ]
   ],
   "racismo": [
@@ -22013,6 +22061,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-39",
       "Artículo 39. Medidas de control especial."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title20",
+      "art-68",
+      "Artículo 68. Procedimiento."
     ]
   ],
   "ratifican": [
@@ -23385,6 +23439,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radiofonica": [
@@ -24893,6 +24953,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "ratios": [
@@ -29315,6 +29381,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-8",
       "Artículo 8. Aprobación de contenedores existentes que n"
+    ],
+    [
+      "BOE-A-2004-511",
+      "title4",
+      "art-19",
+      "Artículo 19. Red de alerta."
     ]
   ],
   "racionales": [
@@ -29959,6 +30031,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-73",
       "Artículo 73. Tramitación."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
     ]
   ],
   "razonar": [
@@ -30830,6 +30908,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2003-23935",
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
@@ -33851,6 +33959,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-47",
       "Artículo 47. Normas complementarias para el ejercicio d"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "ratificando": [
@@ -34255,6 +34369,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-1",
       "Artículo 1. Objetivos y criterios de la planificación h"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "ramon": [
@@ -34317,6 +34437,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de Empleo Público u otro instrument"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "race": [
@@ -37489,6 +37615,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Potencia radiada aparente."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-14",
+      "Artículo 14. Actividades a realizar durante los accesos"
     ]
   ],
   "rastreo": [
@@ -37661,6 +37799,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-35",
       "Artículo 35. Procedimiento de determinación de la línea"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "railes": [
@@ -37785,6 +37929,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-26",
       "Artículo 26. Normas particulares de la zona de protecci"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48",
+      "Artículo 48. Planificación para la prevención y defensa"
     ]
   ],
   "rampas": [
@@ -38815,6 +38965,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-85",
       "Artículo 85. Forma de llevar los libros."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "radiofonico": [
@@ -39031,6 +39199,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-12",
       "Artículo 12. Comercialización de la producción fuera de"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "radican": [
@@ -39943,6 +40117,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Potencia radiada aparente."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "rasantes": [
@@ -41169,6 +41349,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3-2",
       "Artículo 3. Polarización de las emisiones."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radiocomunicaciones": [
@@ -41891,6 +42077,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5-2",
       "Artículo 5. Emplazamiento de las estaciones transmisora"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "ralentizaran": [
@@ -42251,6 +42443,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radiolocalizacion": [
@@ -42361,6 +42559,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioenlace": [
@@ -42465,6 +42669,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioelectricamente": [
@@ -42727,6 +42937,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radioenlaces": [
@@ -42831,6 +43047,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "radiobusqueda": [
@@ -42947,6 +43169,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "ram": [
@@ -44379,6 +44607,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de buenas prácticas para el sector"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
     ]
   ],
   "racion": [
@@ -45223,6 +45457,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "radicular": [
@@ -46191,6 +46431,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "radiofarmacos": [
@@ -48351,6 +48597,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-8",
       "Artículo 8. Comunicación y transmisión de información e"
+    ],
+    [
+      "BOE-A-2004-511",
+      "title4",
+      "art-19",
+      "Artículo 19. Red de alerta."
     ]
   ],
   "radioinmunoanalisis": [
@@ -49129,6 +49381,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-8",
       "Artículo 8. Documento de trazabilidad."
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rabino": [
@@ -49443,6 +49701,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "raseles": [
@@ -49735,6 +49999,38 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "rastros": [
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-50",
+      "Artículo 50. Etiquetado."
+    ]
+  ],
+  "radiot": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "ramis": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "ramblilla": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ]
 };

@@ -28871,6 +28871,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-18",
       "Artículo 18. Agencia Estatal de Administración Tributar"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title2",
+      "art-18",
+      "Artículo 18. Agencia Estatal de Administración Tributar"
     ]
   ],
   "interferencia": [
@@ -52557,6 +52563,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-15",
       "Artículo 15. Dirección efectiva de las entidades asegur"
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-16",
+      "Artículo 16. Asesoramiento científico y Comisión Técnic"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-16",
+      "Artículo 16. Funcionamiento."
     ]
   ],
   "iniciativa": [
@@ -63153,6 +63177,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-29",
       "Artículo 29. Internamiento cautelar."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title5",
+      "art-53",
+      "Artículo 53. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
     ]
   ],
   "integrada": [
@@ -67425,6 +67461,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-1-2",
       "Artículo 1. Banda de frecuencias y canalización."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-121",
+      "Artículo 121. Fondo de apoyo a la acuicultura en Galici"
     ]
   ],
   "instrucciones": [
@@ -72627,6 +72669,30 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-16",
       "Artículo 16. Ingresos por acceso a las colecciones y ce"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-77",
+      "Artículo 77. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-121",
+      "Artículo 121. Fondo de apoyo a la acuicultura en Galici"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-12",
+      "Artículo 12. Responsabilidad por cotizaciones y otros r"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 43/1995, de 27 de d"
     ]
   ],
   "incrementen": [
@@ -86053,6 +86119,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-9",
       "Artículo 9. Cesión de especímenes CITES."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "indemnizacion": [
@@ -93505,6 +93577,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-8",
+      "Artículo 8. Principios generales."
     ]
   ],
   "inadecuada": [
@@ -93999,6 +94077,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-38",
       "Artículo 38. Medidas de garantía de la solvencia futura"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-46",
+      "Artículo 46. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen sancionador."
     ]
   ],
   "incorrecta": [
@@ -94817,6 +94907,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-27",
       "Artículo 27. Medidas de policía administrativa."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "infraccion": [
@@ -104345,6 +104441,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-63",
       "Artículo 63. Faltas graves."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-46",
+      "Artículo 46. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
     ]
   ],
   "informaciones": [
@@ -110453,6 +110561,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-53",
       "Artículo 53. Trabajo."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-78",
+      "Artículo 78. Multas coercitivas y ejecución subsidiaria"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-71",
+      "Artículo 71. Modificación del texto articulado de la Le"
     ]
   ],
   "infraccions": [
@@ -114063,6 +114183,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-67",
       "Artículo 67. Graduación de las sanciones"
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title4",
+      "art-29",
+      "Artículo 29. Sanciones."
     ]
   ],
   "incidir": [
@@ -115803,6 +115929,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-100",
       "Artículo 100. Formalidades."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title4",
+      "art-55",
+      "Artículo 55. Agentes de la autoridad."
     ]
   ],
   "individualizados": [
@@ -116237,6 +116369,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-12",
       "Artículo 12. Expediente personal del menor en la ejecuc"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "insercion": [
@@ -123629,6 +123767,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-1",
       "Artículo 1. Revisión de los costes y tarifas a partir d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-65",
+      "Artículo 65. Incentivos por las externalidades ambienta"
     ]
   ],
   "indicadores": [
@@ -127773,6 +127917,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-100",
       "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-97",
+      "Artículo 97. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "inmigrantes": [
@@ -149599,6 +149749,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-3",
       "Artículo 3. Excepciones por tratamientos terapéuticos."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "indicar": [
@@ -162761,6 +162917,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-81",
       "Artículo 81. Estructura formal del plan hidrológico de "
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
     ]
   ],
   "internet": [
@@ -166081,6 +166243,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-72",
       "Artículo 72. Inspección de Seguros."
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title3",
+      "articulo-decimo-delimitacion-del-medio-fundamental-de-vida-a",
+      "Artículo décimo. Delimitación del medio fundamental de "
     ]
   ],
   "interposicion": [
@@ -172061,6 +172229,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-9",
       "Artículo 9. Estructura de las secciones y subsecciones."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-5",
+      "Artículo 5. Información."
     ]
   ],
   "insolvencia": [
@@ -174439,6 +174613,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-17",
       "Artículo 17. Cartografía inscribible."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title2",
+      "art-11-ter",
+      "Artículo 11 ter. Anulación por laudo de acuerdos societ"
     ]
   ],
   "ingrese": [
@@ -174807,6 +174987,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-83",
       "Artículo 83. Extinción automática de sanciones."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
     ]
   ],
   "incumplido": [
@@ -177767,6 +177953,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
     ]
   ],
   "interactuar": [
@@ -179407,6 +179599,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "instaladas": [
@@ -181131,6 +181329,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-43",
       "Artículo 43. Procedimiento de votación."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title14",
+      "art-60",
+      "Artículo 60. Elecciones de los órganos colegiales."
     ]
   ],
   "introduzcan": [
@@ -182425,6 +182629,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-91",
       "Artículo 91. Competencia."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title1",
+      "art-3",
+      "Artículo 3. Constitución."
     ]
   ],
   "independientes": [
@@ -185413,6 +185623,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-3",
       "Artículo 3. Secretaría General de Turismo."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-28",
+      "Artículo 28. Estadística forestal española."
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title1",
+      "art-2",
+      "Artículo 2. Centro de Información y Red de Creación de "
     ]
   ],
   "informaticas": [
@@ -188527,6 +188755,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-segundo-modificacion-del-reglamento-general-sobre-c",
       "Artículo segundo. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitud de declaración de utilidad públic"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-44",
+      "Artículo 44. Programa de fomento del empleo para el año"
     ]
   ],
   "incurso": [
@@ -189393,6 +189633,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-28",
       "Artículo 28. Examen y resolución de las oposiciones."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
     ]
   ],
   "interdicciones": [
@@ -193597,6 +193843,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-12",
       "Artículo 12. Cálculo de la incidencia de la utilización"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48",
+      "Artículo 48. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-vigesimo-contratacion-a-plazo-de-energia-electrica",
+      "Artículo vigésimo. Contratación a plazo de energía eléc"
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "induzca": [
@@ -194695,6 +194959,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-126",
+      "Artículo 126. Modificación de la Ley 4/1989, de 27 de m"
     ]
   ],
   "incorpore": [
@@ -196319,6 +196589,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-5",
       "Artículo 5. Extensión de la cobertura."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-96",
+      "Artículo 96. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-67",
+      "Artículo 67. Modificación de la Ley de Contratos de las"
+    ],
+    [
+      "BOE-A-2003-23191",
+      "title2",
+      "art-10",
+      "Artículo 10. Importe de la compensación económica."
     ]
   ],
   "investigadoras": [
@@ -196735,6 +197023,30 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos y deberes de los abogados."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-7",
+      "Artículo 7. Profesores ayudantes doctores."
+    ],
+    [
+      "BOE-A-2004-1303",
+      "title1",
+      "art-9",
+      "Artículo 9. Causas de suspensión y revocación de la hom"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title5",
+      "art-55",
+      "Artículo 55. Investigación forestal."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-53",
+      "Artículo 53. Integración del personal del Instituto de "
     ]
   ],
   "investigadora": [
@@ -200969,6 +201281,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición del Pleno de la Comisión."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-14",
+      "Artículo 14. Alcance."
     ]
   ],
   "instara": [
@@ -201637,6 +201955,36 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-7",
       "Artículo 7. Utilización de los sistemas de organización"
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento de declaración de utilidad pú"
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de rendición de cuentas de la"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title1",
+      "art-3",
+      "Artículo 3. Constitución."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title1",
+      "art-7",
+      "Artículo 7. Supervisión."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-4-2000-de-1",
+      "Artículo segundo. Modificación de la Ley Orgánica 4/200"
     ]
   ],
   "interponerlos": [
@@ -204449,6 +204797,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-62",
+      "Artículo 62. Organizaciones interprofesionales de produ"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-118",
+      "Artículo 118. Modificación de la Ley 2/2000, de 7 de en"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-119",
+      "Artículo 119. Modificación de la Ley 38/1994, de 30 de "
     ]
   ],
   "interpretacion": [
@@ -215307,6 +215673,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-100",
       "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-97",
+      "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-44",
+      "Artículo 44. Programa de fomento del empleo para el año"
     ]
   ],
   "incumpla": [
@@ -217505,6 +217883,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-53",
+      "Artículo 53. Integración del personal del Instituto de "
     ]
   ],
   "indefinida": [
@@ -220723,6 +221107,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-66",
       "Artículo 66. Reordenación de efectivos."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
     ]
   ],
   "indicaciones": [
@@ -223619,6 +224009,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-1",
       "Artículo 1. Inembargabilidad de ingresos mínimos famili"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-11",
+      "Artículo 11. Montes públicos y montes privados."
     ]
   ],
   "inembargable": [
@@ -228267,6 +228663,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligación de informar sobre las liberacio"
     ]
   ],
   "iniciados": [
@@ -229435,6 +229837,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-3",
       "Artículo 3. Reglas para el disfrute de los permisos a t"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-17",
+      "Artículo 17. Pensión de viudedad."
     ]
   ],
   "inexcusable": [
@@ -230833,6 +231241,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-53",
       "Artículo 53. Trabajo."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
     ]
   ],
   "incrementara": [
@@ -232099,6 +232513,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-78",
       "Artículo 78. Sobrecostes y derecho al pleno resarcimien"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title1",
+      "art-2",
+      "Artículo 2. Materias objeto de arbitraje."
     ]
   ],
   "informado": [
@@ -235635,6 +236055,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-13",
       "Artículo 13. Proyecto de las líneas."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-4",
+      "Artículo 4. Alcance."
     ]
   ],
   "informadas": [
@@ -237941,6 +238367,30 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-7",
       "Artículo 7. Tanteo y retracto."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-27-bis",
+      "Artículo 27 bis. Montes de socios."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-69",
+      "Artículo 69. Modificación de la Ley 26/1999, de 9 de ju"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title1",
+      "articulo-primero-cuenta-ahorro-empresa",
+      "Artículo primero. Cuenta ahorro-empresa."
     ]
   ],
   "indicado": [
@@ -242903,6 +243353,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-28",
       "Artículo 28. Inspecciones, sanciones y transmisión de l"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 41/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 55/1999, de 29 de d"
     ]
   ],
   "interrumpida": [
@@ -243355,6 +243823,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-69",
       "Artículo 69. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-19",
+      "Artículo 19. Características jurídicas de los montes pa"
     ]
   ],
   "ininterrumpidas": [
@@ -244183,6 +244657,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-19",
       "Artículo 19. Convivencia con otra persona, familia o gr"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "introdujo": [
@@ -244289,6 +244769,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-7",
       "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-24",
+      "Artículo 24. Faltas. Su clasificación y prescripción."
     ]
   ],
   "injustificadas": [
@@ -244597,6 +245083,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-17",
       "Artículo 17. Criterios de asignación."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title15",
+      "art-62",
+      "Artículo 62. Ejercicio de los cargos e incompatibilidad"
     ]
   ],
   "intermedios": [
@@ -252275,6 +252767,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-54",
       "Artículo 54. Vigilancia y seguridad."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-44",
+      "Artículo 44. Prevención de los incendios forestales."
     ]
   ],
   "indirectas": [
@@ -252961,6 +253459,30 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-6",
       "Artículo 6. Daños excluidos."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-37",
+      "Artículo 37. Modificaciones del texto refundido de la L"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-41",
+      "Artículo 41. Modificaciones del texto refundido de la L"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-91",
+      "Artículo 91. Modificación de la Ley 54/1997, de 27 de n"
     ]
   ],
   "intervenir": [
@@ -256425,6 +256947,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-55",
       "Artículo 55. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-20",
+      "Artículo 20. Investigación y recuperación posesoria de "
+    ],
+    [
+      "BOE-A-2003-10288",
+      "title2",
+      "art-8",
+      "Artículo 8. Fines de la información obtenida."
     ]
   ],
   "instruir": [
@@ -257887,6 +258421,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-3",
       "Artículo 3. Regla de la exclusividad."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-67",
+      "Artículo 67. Modificación de la Ley de Contratos de las"
     ]
   ],
   "integre": [
@@ -258687,6 +259227,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-20",
       "Artículo 20. Contabilidad y deber de consolidación."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title1",
+      "art-8",
+      "Artículo 8. Constancia registral."
     ]
   ],
   "inhibicion": [
@@ -266325,6 +266871,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-25",
       "Artículo 25. Estatutos, pólizas y tarifas."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 55/1999, de 29 de d"
     ]
   ],
   "indemnizado": [
@@ -266609,6 +267161,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-20",
       "Artículo 20. Prestaciones en beneficio de la comunidad."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
     ]
   ],
   "instruyan": [
@@ -267441,6 +267999,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-20",
       "Artículo 20. Autoridad competente para la acogida de bu"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "intradministrativos": [
@@ -270223,6 +270787,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-28",
       "Artículo 28. El Consejo General y sus funciones."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones."
     ]
   ],
   "inmuebles": [
@@ -271685,6 +272255,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-25",
       "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "insular": [
@@ -272539,6 +273127,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
       "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-50-bis",
+      "Artículo 50 bis. Trabajos de restauración forestal y me"
     ]
   ],
   "internamente": [
@@ -273257,6 +273851,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones del Bibliotecario y de los Deleg"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-28",
+      "Artículo 28. Estadística forestal española."
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "interpuestos": [
@@ -273853,6 +274459,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-50",
       "Artículo 50. Inscripciones en el Registro de diseños."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title13",
+      "art-57",
+      "Artículo 57. Actos de los órganos colegiales."
     ]
   ],
   "interponiendo": [
@@ -273903,6 +274515,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-4",
       "Artículo 4. Disponibilidad de instalaciones portuarias "
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones."
     ]
   ],
   "interministerial": [
@@ -279045,6 +279663,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-73",
       "Artículo 73. Garantías cuyo coste es objeto de reembols"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "incurra": [
@@ -280711,6 +281335,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-19",
       "Artículo 19. Convivencia con otra persona, familia o gr"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-88",
+      "Artículo 88. Riesgos derivados del comportamiento desfa"
     ]
   ],
   "instrumentales": [
@@ -286673,6 +287303,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2004-1848",
+      "title6",
+      "art-16",
+      "Artículo 16. Comités de seguridad y salud."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-17",
+      "Artículo 17. Planificación territorial."
     ]
   ],
   "interadministrativa": [
@@ -287535,6 +288177,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-80",
+      "Artículo 80. Modificación de la disposición adicional 6"
+    ],
+    [
+      "BOE-A-2003-18743",
+      "title1",
+      "art-10",
+      "Artículo 10. Participación y colaboración con la comisi"
     ]
   ],
   "incompatible": [
@@ -291683,6 +292337,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-4",
       "Artículo 4. Circunstancias determinantes de la califica"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-46",
+      "Artículo 46. Modificación del texto refundido de la Ley"
     ]
   ],
   "inhumanos": [
@@ -292497,6 +293157,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-69",
       "Artículo 69. Extensión de las resoluciones económico-ad"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-63",
+      "Artículo 63. Modificación de la Ley 13/1994, de 1 de ju"
     ]
   ],
   "incrementados": [
@@ -293401,6 +294067,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-4",
       "Artículo 4. Certificado de conformidad de contenedores "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-80",
+      "Artículo 80. Modificación de la disposición adicional 6"
     ]
   ],
   "intervenidos": [
@@ -295829,6 +296501,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-40",
       "Artículo 40. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-113",
+      "Artículo 113. Actualización de las inscripciones en el "
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "introduce": [
@@ -302801,6 +303485,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-5",
       "Artículo 5. Procedimiento de instrumentación del princi"
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-7",
+      "Artículo 7. Agente financiero."
     ]
   ],
   "indivisible": [
@@ -302935,6 +303625,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-17",
       "Artículo 17. Enriquecimiento del patrimonio documental."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "inculpacion": [
@@ -305895,6 +306591,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-60",
       "Artículo 60. Competencias en la aplicación del Reglamen"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-10",
+      "Artículo 10. Decano."
     ]
   ],
   "inserso": [
@@ -306429,6 +307131,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-10",
       "Artículo 10. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los particulares y entes pú"
     ]
   ],
   "integrales": [
@@ -307953,6 +308661,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-5",
       "Artículo 5. Períodos mínimos de cotización."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-46",
+      "Artículo 46. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-8",
+      "Artículo 8. Sustitución y anulación del pasaporte."
     ]
   ],
   "interpretada": [
@@ -309167,6 +309887,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-3",
       "Artículo 3. Secretaría General de Turismo."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades autónomas."
+    ],
+    [
+      "BOE-A-2003-11266",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de información sanitaria en materia"
     ]
   ],
   "intermunicipal": [
@@ -310495,6 +311227,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "intrusismo": [
@@ -310923,6 +311661,42 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-49",
       "Artículo 49. Clases de faltas."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-38",
+      "Artículo 38. Los decanos de las demarcaciones."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-10",
+      "Artículo 10. Decano."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-24",
+      "Artículo 24. Faltas. Su clasificación y prescripción."
     ]
   ],
   "incentivacion": [
@@ -312833,6 +313607,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-25",
       "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-51",
+      "Artículo 51. Modificaciones del texto articulado de la "
     ]
   ],
   "incorporadas": [
@@ -315679,6 +316471,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-90",
       "Artículo 90. Participaciones sociales y acciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-26",
+      "Artículo 26. Límite a la segregación de montes."
     ]
   ],
   "interoperable": [
@@ -316189,6 +316987,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-27",
       "Artículo 27. Competencia."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-113",
+      "Artículo 113. Actualización de las inscripciones en el "
     ]
   ],
   "instrumentar": [
@@ -317195,6 +317999,30 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones no "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-40",
+      "Artículo 40. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title2",
+      "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
+      "Artículo tercero. Régimen fiscal de entidades dedicadas"
     ]
   ],
   "instrumentaran": [
@@ -317335,6 +318163,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-92",
       "Artículo 92. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-89",
+      "Artículo 89. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-6",
+      "Artículo 6. Datos de carácter personal."
     ]
   ],
   "indicandole": [
@@ -318133,6 +318973,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-4",
       "Artículo 4. Pólizas con recargo obligatorio a favor del"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-21",
+      "Artículo 21. Personal del sector público estatal someti"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "inscribiran": [
@@ -321395,6 +322253,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
       "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-87",
+      "Artículo 87. Modificación del texto refundido de la Ley"
     ]
   ],
   "invertira": [
@@ -321427,6 +322297,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-87",
+      "Artículo 87. Modificación del texto refundido de la Ley"
     ]
   ],
   "invertir": [
@@ -322077,6 +322953,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "incluyendose": [
@@ -322475,6 +323357,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-22",
       "Artículo 22. Funciones del Director."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-128",
+      "Artículo 128. Modificación de la Ley 10/1998, de 21 de "
     ]
   ],
   "inviertan": [
@@ -323711,6 +324599,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-6",
       "Artículo 6. Resolución de discrepancias sobre la clase "
+    ],
+    [
+      "BOE-A-2004-1848",
+      "title5",
+      "art-14",
+      "Artículo 14. Funciones de la persona o las personas enc"
     ]
   ],
   "intercambios": [
@@ -329211,6 +330105,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-3",
       "Artículo 3. Reglas para el disfrute de los permisos a t"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-16",
+      "Artículo 16. Comprobación por el órgano competente."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones previas en situaciones de emerg"
     ]
   ],
   "inscriba": [
@@ -329943,6 +330855,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-38",
       "Artículo 38. Principios inspiradores del procedimiento."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "iniciando": [
@@ -330799,6 +331717,60 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-45",
       "Artículo 45. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-6",
+      "Artículo 6. Datos de carácter personal."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-19",
+      "Artículo 19. Prestaciones familiares de la Seguridad So"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones del Código Civil en materia "
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-5",
+      "Artículo 5. Validez del pasaporte."
     ]
   ],
   "inflacion": [
@@ -331715,6 +332687,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-16",
       "Artículo 16. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de declaración de utilidad pú"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-11",
+      "Artículo 11. De las incorporaciones de crédito y limita"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-44",
+      "Artículo 44. Programa de fomento del empleo para el año"
     ]
   ],
   "individualizadamente": [
@@ -332001,6 +332991,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-41",
       "Artículo 41. Modificación de la Ley 14/1986, de 25 de a"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
     ]
   ],
   "indicandose": [
@@ -332321,6 +333317,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los titulares de explotació"
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
     ]
   ],
   "inscribir": [
@@ -333333,6 +334335,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-4",
       "Artículo 4. Primer responsable."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-54",
+      "Artículo 54. Integración del personal del Instituto de "
     ]
   ],
   "invertiran": [
@@ -342627,6 +343635,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-34",
       "Artículo 34. Elaboración del análisis de riesgos medioa"
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-8",
+      "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación del Código de Comercio, publ"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-107",
+      "Artículo 107. Modificación del texto refundido de la Le"
     ]
   ],
   "introduciendo": [
@@ -343173,6 +344199,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2004-1848",
+      "title2",
+      "art-4",
+      "Artículo 4. Deber de cooperación."
     ]
   ],
   "infravaloracion": [
@@ -343591,6 +344623,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-11",
       "Artículo 11. Solicitud de autorización de agrupación de"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos de inscripción."
     ]
   ],
   "intervendra": [
@@ -343887,6 +344925,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-10",
       "Artículo 10. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-71",
+      "Artículo 71. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title1",
+      "art-7",
+      "Artículo 7. Intervención judicial."
     ]
   ],
   "invirtiendo": [
@@ -345855,6 +346905,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
       "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones del Código Civil en materia "
     ]
   ],
   "indicador": [
@@ -347507,6 +348563,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-22-ter",
       "Artículo 22 ter. Evaluación de la adquisición de partic"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "invitaciones": [
@@ -350379,6 +351441,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-9",
       "Artículo 9. Conferencia sobre Desarrollo Sostenible."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-20",
+      "Artículo 20. Exigencia de estar al corriente de pago pa"
+    ],
+    [
+      "BOE-A-2003-18096",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de funcionamiento."
     ]
   ],
   "interpone": [
@@ -351757,6 +352831,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-31",
+      "Artículo 31. Planes de ordenación de los recursos fores"
     ]
   ],
   "indeterminadas": [
@@ -351965,6 +353045,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
       "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-48",
+      "Artículo 48. Confidencialidad."
     ]
   ],
   "influencias": [
@@ -358377,6 +359463,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-1",
       "Artículo 1. Cobertura de la responsabilidad civil por d"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title4",
+      "art-62",
+      "Artículo 62. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title4",
+      "art-63",
+      "Artículo 63. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento."
     ]
   ],
   "incrementada": [
@@ -359475,6 +360579,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-7",
       "Artículo 7. Deber de vigilancia y responsabilidades der"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title3",
+      "art-21",
+      "Artículo 21. Responsabilidad de los árbitros y de las i"
     ]
   ],
   "incautacion": [
@@ -359933,6 +361043,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos y procedimiento."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-112",
+      "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
     ]
   ],
   "invitando": [
@@ -361475,6 +362591,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-6",
+      "Artículo 6. Restricciones a las medidas obligatorias."
     ]
   ],
   "innovadoras": [
@@ -362515,6 +363637,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-37",
       "Artículo 37. Objetivos medioambientales menos rigurosos"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "inadecuadas": [
@@ -362921,6 +364049,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-5",
       "Artículo 5. Extensión de la cobertura."
+    ],
+    [
+      "BOE-A-2003-10288",
+      "title2",
+      "art-11",
+      "Artículo 11. Responsabilidad patrimonial de los miembro"
     ]
   ],
   "incurran": [
@@ -364719,6 +365853,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-6",
       "Artículo 6. Funcionamiento."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y composición de la Comisión Nac"
     ]
   ],
   "innovadores": [
@@ -365093,6 +366233,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones en la ejecución de las obras."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-48",
+      "Artículo 48. Confidencialidad."
     ]
   ],
   "invite": [
@@ -367487,6 +368633,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-21",
       "Artículo 21. Cuentas consolidadas de los grupos consoli"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-100",
+      "Artículo 100. Modificación de la Ley 13/1985, de 25 de "
     ]
   ],
   "inequivoca": [
@@ -368965,6 +370117,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación y evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title6",
+      "art-38",
+      "Artículo 38. Terminación de las actuaciones."
     ]
   ],
   "instarse": [
@@ -369907,6 +371065,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "inhabilitadas": [
@@ -370675,6 +371839,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-21",
       "Artículo 21. Variaciones del presupuesto."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title5",
+      "art-46",
+      "Artículo 46. Deuda Pública."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-25",
+      "Artículo 25. Zonas de Protección Acústica Especial."
     ]
   ],
   "invitaran": [
@@ -370921,6 +372097,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-41",
       "Artículo 41. Sistema Español de Farmacovigilancia de me"
+    ],
+    [
+      "BOE-A-2003-10185",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 6/1998, de 13 de abr"
     ]
   ],
   "inundaciones": [
@@ -371667,6 +372849,36 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-17",
       "Artículo 17. Notificación de incidentes y accidentes en"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-13",
+      "Artículo 13. Montes catalogados de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión de montes catalogados de utilidad "
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-41",
+      "Artículo 41. Plan Nacional de Actuaciones Prioritarias "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "introdujeran": [
@@ -371699,6 +372911,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-98",
       "Artículo 98. Tramitación de los proyectos."
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
     ]
   ],
   "infructuosas": [
@@ -372507,6 +373725,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-10",
       "Artículo 10. Tramitación y aprobación del estudio infor"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación de la Ley 31/1985, de 2 de a"
     ]
   ],
   "incidirse": [
@@ -374153,6 +375377,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-100",
       "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-97",
+      "Artículo 97. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "incorrectas": [
@@ -374233,6 +375463,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-4",
       "Artículo 4. Circunstancias determinantes de la califica"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "intentara": [
@@ -374379,6 +375615,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "incurrira": [
@@ -375071,6 +376313,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-10",
       "Artículo 10. Inicio de la ejecución."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "interino": [
@@ -375484,6 +376732,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2003-23935",
       "title3",
       "art-20",
       "Artículo 20. Oferta de empleo público."
@@ -376483,6 +377737,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-13",
       "Artículo 13. Aprobación de los proyectos. Expropiación."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-21",
+      "Artículo 21. Deslinde de montes de titularidad pública."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-22",
+      "Artículo 22. Asientos registrales de montes privados."
     ]
   ],
   "indivisas": [
@@ -377369,6 +378635,72 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-quinto-modificacion-del-real-decreto-ley-1-1998-de-",
       "Artículo quinto. Modificación del Real Decreto-Ley 1/19"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title3",
+      "art-4",
+      "Artículo 4. Colegiados."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title5",
+      "art-11",
+      "Artículo 11. Requisitos para el ejercicio de la profesi"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title9",
+      "art-40",
+      "Artículo 40. Los servicios de la sede central."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title9",
+      "art-41",
+      "Artículo 41. Los servicios de las demarcaciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-53",
+      "Artículo 53. Integración del personal del Instituto de "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-54",
+      "Artículo 54. Integración del personal del Instituto de "
+    ],
+    [
+      "BOE-A-2003-19626",
+      "title1",
+      "art-2",
+      "Artículo 2. Declaración de equivalencia."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-1",
+      "Artículo 1. Constitución."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-4",
+      "Artículo 4. Alcance."
     ]
   ],
   "influyan": [
@@ -378271,6 +379603,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-46",
       "Artículo 46. Suspensión por el tribunal económico-admin"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title2",
+      "art-9",
+      "Artículo 9. Forma y contenido del convenio arbitral."
     ]
   ],
   "instado": [
@@ -378657,6 +379995,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-47",
       "Artículo 47. Resolución final del procedimiento."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "inicia": [
@@ -380315,6 +381665,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-30",
       "Artículo 30. Normativa de funcionamiento interno."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-67",
+      "Artículo 67. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-4",
+      "Artículo 4. Destino de los recursos del fondo."
     ]
   ],
   "incorporal": [
@@ -380999,6 +382361,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "indio": [
@@ -381045,6 +382419,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-62",
       "Artículo 62. Registro de los valores."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "indisociable": [
@@ -382425,6 +383805,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-8",
       "Artículo 8. Categorización."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-12",
+      "Artículo 12. Clasificación."
     ]
   ],
   "interpretes": [
@@ -382901,6 +384287,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "ingenieros": [
@@ -384387,6 +385779,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "incobrable": [
@@ -384527,6 +385931,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "inservibles": [
@@ -386221,6 +387637,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-15",
       "Artículo 15. Infracción tributaria por presentar incorr"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
     ]
   ],
   "inmovilizado": [
@@ -389463,6 +390885,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-del-impuesto-so",
       "Artículo primero. Modificación del Reglamento del Impue"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "ingresadas": [
@@ -393721,6 +395149,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-25",
       "Artículo 25. Falta de comparecencia de las partes."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title6",
+      "art-24",
+      "Artículo 24. Cese de los beneficios de la protección te"
     ]
   ],
   "intergubernamentales": [
@@ -394515,6 +395949,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title5",
+      "art-28",
+      "Artículo 28. Idioma del arbitraje."
     ]
   ],
   "instadas": [
@@ -394963,6 +396403,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-5",
       "Artículo 5. Excepciones a las garantías que deben prese"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-44",
+      "Artículo 44. Prevención de los incendios forestales."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "interceptadas": [
@@ -395197,6 +396649,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-15",
       "Artículo 15. Infracción tributaria por presentar incorr"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
     ]
   ],
   "informandole": [
@@ -398103,6 +399573,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-73",
       "Artículo 73. Suspensión de la licencia de empresa ferro"
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de revocación de la declaraci"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-27-bis",
+      "Artículo 27 bis. Montes de socios."
     ]
   ],
   "involucrados": [
@@ -399003,6 +400485,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-44",
+      "Artículo 44. Programa de fomento del empleo para el año"
     ]
   ],
   "internacionalizacion": [
@@ -400081,6 +401569,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-5",
       "Artículo 5. Autorizaciones y requisitos."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza del pasaporte ordinario y funcio"
     ]
   ],
   "indocumentacion": [
@@ -403929,6 +405423,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipos de identificadores obtenidos a partir"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "interrumpa": [
@@ -405661,6 +407161,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-96",
       "Artículo 96. Plazos de prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-4-2000-de-1",
+      "Artículo segundo. Modificación de la Ley Orgánica 4/200"
     ]
   ],
   "intervinieren": [
@@ -406047,6 +407553,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-10",
       "Artículo 10. Instrucción, resolución y pago."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-23",
+      "Artículo 23. Responsabilidad disciplinaria."
     ]
   ],
   "incumbe": [
@@ -406385,6 +407897,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-25",
       "Artículo 25. Secretario General."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones."
     ]
   ],
   "influidos": [
@@ -407509,6 +409027,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-76",
       "Artículo 76. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-72",
+      "Artículo 72. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-73",
+      "Artículo 73. Entregas a cuenta."
     ]
   ],
   "interpretativos": [
@@ -407931,6 +409461,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-49",
       "Artículo 49. Personal inspector."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones."
     ]
   ],
   "ingresen": [
@@ -408311,6 +409847,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificaciones de la Ley sobre Infraccione"
     ]
   ],
   "insuperable": [
@@ -410159,6 +411707,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-38",
       "Artículo 38. Medidas de garantía de la solvencia futura"
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones previas en situaciones de emerg"
     ]
   ],
   "introducira": [
@@ -410443,6 +411997,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-43",
       "Artículo 43. Procedimiento de votación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 29/1987, de 18 de di"
     ]
   ],
   "incapacidades": [
@@ -412529,6 +414089,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-3",
       "Artículo 3. Aprobación."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-32",
+      "Artículo 32. La gestión forestal sostenible. Directrice"
     ]
   ],
   "intensa": [
@@ -412890,6 +414456,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2003-23935",
       "title3",
       "art-20",
       "Artículo 20. Oferta de empleo público."
@@ -413781,6 +415353,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-35",
       "Artículo 35. Cuantía de la reclamación."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
     ]
   ],
   "intranet": [
@@ -414667,6 +416245,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-9",
       "Artículo 9. Oficina Económica del Presidente del Gobier"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo."
     ]
   ],
   "incoados": [
@@ -415205,6 +416789,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-100",
       "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-97",
+      "Artículo 97. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "incentiven": [
@@ -415511,6 +417101,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos del Fondo y principios que lo ins"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "influiran": [
@@ -415867,6 +417463,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-15",
       "Artículo 15. Multas coercitivas y ejecución subsidiaria"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-72",
+      "Artículo 72. Responsabilidad penal."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-78",
+      "Artículo 78. Multas coercitivas y ejecución subsidiaria"
     ]
   ],
   "ineficacia": [
@@ -416683,6 +418291,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title2",
+      "art-11",
+      "Artículo 11. Convenio arbitral y demanda en cuanto al f"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title7",
+      "art-42",
+      "Artículo 42. Procedimiento."
     ]
   ],
   "informatizada": [
@@ -418423,6 +420043,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-13",
       "Artículo 13. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-14",
+      "Artículo 14. Régimen jurídico de los montes demaniales."
     ]
   ],
   "inalienables": [
@@ -418509,6 +420135,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-13",
       "Artículo 13. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-14",
+      "Artículo 14. Régimen jurídico de los montes demaniales."
     ]
   ],
   "inflamables": [
@@ -419401,6 +421033,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-2",
       "Artículo 2. Centros de enseñanzas artísticas superiores"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "insertado": [
@@ -420655,6 +422293,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title1",
+      "articulo-primero-cuenta-ahorro-empresa",
+      "Artículo primero. Cuenta ahorro-empresa."
     ]
   ],
   "incumplidas": [
@@ -420771,6 +422421,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-83",
       "Artículo 83. Extinción automática de sanciones."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title4",
+      "art-30",
+      "Artículo 30. Potestad sancionadora."
     ]
   ],
   "incurridos": [
@@ -421313,6 +422969,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-9",
+      "Artículo 9. Efectos de los informes."
     ]
   ],
   "incumplida": [
@@ -422977,6 +424639,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-15",
       "Artículo 15. Infracción tributaria por presentar incorr"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
     ]
   ],
   "indeterminada": [
@@ -424331,6 +426005,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-50",
       "Artículo 50. Notificaciones."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title1",
+      "art-5",
+      "Artículo 5. Notificaciones, comunicaciones y cómputo de"
     ]
   ],
   "incrementando": [
@@ -424735,6 +426415,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-81",
       "Artículo 81. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "inalambrico": [
@@ -425359,6 +427045,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2004-1848",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de la coordinación."
+    ],
+    [
+      "BOE-A-2004-1848",
+      "title5",
+      "art-13",
+      "Artículo 13. Designación de una o más personas encargad"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimientos simplificado."
     ]
   ],
   "introducen": [
@@ -426365,6 +428069,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-63",
+      "Artículo 63. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-44",
+      "Artículo 44. Programa de fomento del empleo para el año"
     ]
   ],
   "inteligentes": [
@@ -426615,6 +428331,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "internalizacion": [
@@ -428785,6 +430507,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-3",
       "Artículo 3. Calificación unitaria de la infracción."
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de rendición de cuentas de la"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-4-2000-de-1",
+      "Artículo segundo. Modificación de la Ley Orgánica 4/200"
     ]
   ],
   "interejercitos": [
@@ -429245,6 +430979,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-18",
       "Artículo 18. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title4",
+      "art-64",
+      "Artículo 64. Obligación de reponer, multas coercitivas "
     ]
   ],
   "investigadas": [
@@ -429697,6 +431437,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-16",
+      "Artículo 16. Catálogo de Montes de Utilidad Pública."
     ]
   ],
   "intencional": [
@@ -429765,6 +431511,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-389",
       "Artículo 389. Aseguramiento obligatorio."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-48",
+      "Artículo 48. Confidencialidad."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación del Código Civil en materia d"
     ]
   ],
   "inhalacion": [
@@ -430743,6 +432501,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-24",
       "Artículo 24. Transferencia de responsabilidad."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-47",
+      "Artículo 47. Modificaciones en la actividad."
     ]
   ],
   "international": [
@@ -431381,6 +433145,30 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y siglas."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title2",
+      "art-4",
+      "Artículo 4. Información que debe remitirse a la Adminis"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-8",
+      "Artículo 8. Lugares a los que se debe facilitar el acce"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-9",
+      "Artículo 9. Lugares adicionales a los que se debe facil"
     ]
   ],
   "internalizadores": [
@@ -432299,6 +434087,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-50",
       "Artículo 50. Salidas y permisos de menores en internami"
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-18",
+      "Artículo 18. Intervención administrativa sobre los emis"
     ]
   ],
   "incluirlas": [
@@ -432541,6 +434335,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-14",
       "Artículo 14. Socios."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 55/1999, de 29 de d"
     ]
   ],
   "innecesario": [
@@ -432807,6 +434607,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de los Estatutos sociales."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-46",
+      "Artículo 46. Organización de la extinción de los incend"
     ]
   ],
   "intentado": [
@@ -434317,6 +436123,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-77",
       "Artículo 77. Deber de colaboración con los Estados miem"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-51",
+      "Artículo 51. Obligación de información."
     ]
   ],
   "innecesarios": [
@@ -435959,6 +437771,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-58",
       "Artículo 58. Obtención de las muestras."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de expedición."
     ]
   ],
   "insertas": [
@@ -436767,6 +438585,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-24",
       "Artículo 24. Sanciones."
+    ],
+    [
+      "BOE-A-2004-2123",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "interuniversitarias": [
@@ -437175,6 +438999,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-59",
       "Artículo 59. Situaciones hidrológicas extremas."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "inundados": [
@@ -438955,6 +440785,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimocuarto-fomento-del-aprovechamiento-termico-o-",
+      "Artículo decimocuarto. Fomento del aprovechamiento térm"
     ]
   ],
   "intrusiones": [
@@ -438999,6 +440841,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-41",
+      "Artículo 41. Plan Nacional de Actuaciones Prioritarias "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "infiltracion": [
@@ -439449,6 +441303,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-31",
       "Artículo 31. Modificación de la Ley 37/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-18",
+      "Artículo 18. Intervención administrativa sobre los emis"
     ]
   ],
   "intradiario": [
@@ -441131,6 +442991,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-16",
       "Artículo 16. Entidades beneficiarias del mecenazgo."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 49/2002, de 23 de di"
     ]
   ],
   "invalido": [
@@ -441357,6 +443223,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-9",
       "Artículo 9. Actualización de balances."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-15",
+      "Artículo 15. Revisión de las pensiones de incapacidad p"
     ]
   ],
   "incapacitado": [
@@ -441659,6 +443531,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-9",
       "Artículo 9. Subsidio por necesidades educativas especia"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-15",
+      "Artículo 15. Revisión de las pensiones de incapacidad p"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-19",
+      "Artículo 19. Prestaciones familiares de la Seguridad So"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación del Código Civil en materia d"
     ]
   ],
   "inutilidad": [
@@ -442105,6 +443995,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación e incentivos a la cont"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "inversamente": [
@@ -442509,6 +444405,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-10",
       "Artículo 10. Beneficiarios."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones del Código Civil en materia "
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación del Código Civil en materia d"
     ]
   ],
   "incierta": [
@@ -443047,6 +444955,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-4",
       "Artículo 4. Seguimiento de los ingresos y fondos pendie"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-44",
+      "Artículo 44. Programa de fomento del empleo para el año"
     ]
   ],
   "ingresando": [
@@ -443175,6 +445089,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-4",
       "Artículo 4. Planes de calidad de servicio."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title3",
+      "articulo-decimo-delimitacion-del-medio-fundamental-de-vida-a",
+      "Artículo décimo. Delimitación del medio fundamental de "
     ]
   ],
   "intervenirse": [
@@ -443219,6 +445145,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-19",
       "Artículo 19. Comiso y enajenación cautelar."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
     ]
   ],
   "ingresa": [
@@ -443239,6 +445171,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-14",
       "Artículo 14. Límites a los importes destinados a la rea"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
     ]
   ],
   "invertirse": [
@@ -443313,6 +445251,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-53",
       "Artículo 53. Liquidez."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-27-bis",
+      "Artículo 27 bis. Montes de socios."
     ]
   ],
   "indemnizatorio": [
@@ -443375,6 +445319,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-52",
       "Artículo 52. Suspensión del procedimiento."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-18",
+      "Artículo 18. Intervención administrativa sobre los emis"
     ]
   ],
   "infringirse": [
@@ -444049,6 +445999,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-58",
       "Artículo 58. Obtención de las muestras."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones del Código Civil en materia "
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho a la obtención del pasaporte ordina"
     ]
   ],
   "incrementandose": [
@@ -444165,6 +446127,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-82",
       "Artículo 82. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-71",
+      "Artículo 71. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-79",
+      "Artículo 79. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-19",
+      "Artículo 19. Prestaciones familiares de la Seguridad So"
     ]
   ],
   "indemnizadas": [
@@ -445315,6 +447295,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-17",
       "Artículo 17. Exención de fiscalización previa."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-72",
+      "Artículo 72. Modificación de la Ley 11/2002, de 6 de ma"
     ]
   ],
   "informatizado": [
@@ -446507,6 +448493,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title9",
       "art-332",
       "Artículo 332. Exclusión de la responsabilidad solidaria"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "inalterabilidad": [
@@ -446655,6 +448647,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "instituyan": [
@@ -446919,6 +448917,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-50",
       "Artículo 50. Instrucción del expediente sancionador."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title2",
+      "art-11",
+      "Artículo 11. Convenio arbitral y demanda en cuanto al f"
     ]
   ],
   "informatizadas": [
@@ -447211,6 +449215,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-24",
+      "Artículo 24. Faltas. Su clasificación y prescripción."
     ]
   ],
   "ingresarse": [
@@ -447483,6 +449493,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2003-23191",
+      "title2",
+      "art-10",
+      "Artículo 10. Importe de la compensación económica."
     ]
   ],
   "incoen": [
@@ -447769,6 +449785,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-14",
       "Artículo 14. Legitimados para instar el procedimiento d"
+    ],
+    [
+      "BOE-A-2003-10185",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 6/1998, de 13 de abr"
     ]
   ],
   "inadmisible": [
@@ -451547,6 +453569,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-1303",
+      "title1",
+      "art-9",
+      "Artículo 9. Causas de suspensión y revocación de la hom"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones del Código Civil en materia "
     ]
   ],
   "inhibiere": [
@@ -452337,6 +454371,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-32",
       "Artículo 32. Normas generales de liquidación."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title5",
+      "art-56",
+      "Artículo 56. Redes temáticas, parcelas de seguimiento y"
     ]
   ],
   "interesara": [
@@ -452849,6 +454889,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbitos objetivo y subjetivo."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-69",
+      "Artículo 69. Modificación de la Ley 26/1999, de 9 de ju"
     ]
   ],
   "indicare": [
@@ -453685,6 +455731,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
     ]
   ],
   "instarlo": [
@@ -453783,6 +455835,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "internada": [
@@ -454317,6 +456375,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-14",
+      "Artículo 14. Actividades a realizar durante los accesos"
     ]
   ],
   "inutil": [
@@ -454563,6 +456627,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-6",
+      "Artículo 6. Mesa de coordinación de adjudicaciones."
     ]
   ],
   "interconectada": [
@@ -456781,6 +458851,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-12",
       "Artículo 12. Retirada del distintivo público de confian"
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-20",
+      "Artículo 20. Edificaciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-112",
+      "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
     ]
   ],
   "inducidas": [
@@ -456795,6 +458877,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-46",
       "Artículo 46. Ayudas a la Comunidad Autónoma de Canarias"
+    ],
+    [
+      "BOE-A-2004-2123",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "instale": [
@@ -458961,6 +461049,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-unico-suspension-temporal-de-la-aplicacion-de-deter",
       "Artículo único. Suspensión temporal de la aplicación de"
+    ],
+    [
+      "BOE-A-2003-13983",
+      "title1",
+      "art-2",
+      "Artículo 2. Información obligatoria del etiquetado."
     ]
   ],
   "industrialmente": [
@@ -461225,6 +463319,48 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-25",
       "Artículo 25. Cumplimiento de los valores límite de inmi"
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-5",
+      "Artículo 5. Información."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title2",
+      "art-8",
+      "Artículo 8. Fijación de objetivos de calidad acústica."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title2",
+      "art-12",
+      "Artículo 12. Valores límite de inmisión y emisión."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-20",
+      "Artículo 20. Edificaciones."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-23",
+      "Artículo 23. Fines y contenido de los planes."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-25",
+      "Artículo 25. Zonas de Protección Acústica Especial."
     ]
   ],
   "inutilizable": [
@@ -461301,6 +463437,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-59",
       "Artículo 59. Licencia de empresa ferroviaria."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación del Código Civil en materia d"
     ]
   ],
   "iniciarla": [
@@ -461363,6 +463505,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-83",
       "Artículo 83. Determinación de condiciones de ejercicio."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "informantes": [
@@ -461515,6 +463663,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-15",
       "Artículo 15. Mención Internacional en el título de Doct"
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento de declaración de utilidad pú"
     ]
   ],
   "interurbanos": [
@@ -464519,6 +466673,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-16",
       "Artículo 16. Retribución de las actividades y funciones"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-vigesimo-contratacion-a-plazo-de-energia-electrica",
+      "Artículo vigésimo. Contratación a plazo de energía eléc"
     ]
   ],
   "intradiarias": [
@@ -465269,6 +467429,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios inspiradores de la ejecución de "
+    ],
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-7",
+      "Artículo 7. Autonomía pedagógica de los centros."
     ]
   ],
   "intrinsecas": [
@@ -465483,6 +467649,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-13",
       "Artículo 13. Red de Colecciones del Programa Nacional."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "inmunologicos": [
@@ -468955,6 +471127,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-3",
       "Artículo 3. Excepciones por tratamientos terapéuticos."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "incorporarlas": [
@@ -469463,6 +471641,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-51",
       "Artículo 51. Tramitación de solicitudes."
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de revocación de la declaraci"
     ]
   ],
   "interautonomicos": [
@@ -469721,6 +471905,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-5",
       "Artículo 5. Modo de llevar a cabo las soluciones extraj"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones del Código Civil en materia "
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 1/2000, de 7 de ene"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "indiciaria": [
@@ -470093,6 +472295,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-42",
       "Artículo 42. Derecho de defensa."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "incardinado": [
@@ -471221,6 +473429,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-79",
       "Artículo 79. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title7",
+      "art-42",
+      "Artículo 42. Procedimiento."
     ]
   ],
   "instructoras": [
@@ -471377,6 +473591,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-28",
+      "Artículo 28. Definiciones."
     ]
   ],
   "infrarrepresentacion": [
@@ -473825,6 +476045,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-6",
       "Artículo 6. Daños excluidos."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-41",
+      "Artículo 41. Plan Nacional de Actuaciones Prioritarias "
     ]
   ],
   "informadores": [
@@ -473953,6 +476179,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-30",
       "Artículo 30. Funciones de la Agencia Estatal de Evaluac"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "indisociables": [
@@ -475169,6 +477401,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-5",
       "Artículo 5. Consejo de Aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "inyectan": [
@@ -475802,6 +478040,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title5",
+      "art-53",
+      "Artículo 53. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2003-23935",
       "title5",
       "art-53",
       "Artículo 53. Reembolsos del Estado al Instituto de Créd"
@@ -477035,6 +479279,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-211",
       "Artículo 211. Tramitación del procedimiento sancionador"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-40",
+      "Artículo 40. Modificaciones del texto refundido de la L"
     ]
   ],
   "insignificantes": [
@@ -478373,6 +480623,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-13",
       "Artículo 13. Otras obligaciones específicas para la pro"
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas adoptadas por el Ministerio de San"
+    ],
+    [
+      "BOE-A-2004-511",
+      "title4",
+      "art-20",
+      "Artículo 20. Sistema estatal de comunicación de acciden"
     ]
   ],
   "indiscriminada": [
@@ -478545,6 +480807,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-7",
       "Artículo 7. Protección individual."
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "instrumentarlos": [
@@ -478841,6 +481109,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-19",
       "Artículo 19. Ordenación, vigilancia y control del tráfi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-61",
+      "Artículo 61. Modificación de la Ley 17/1999, de 18 de m"
     ]
   ],
   "insuficientemente": [
@@ -479159,6 +481433,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-2",
       "Artículo 2. Aplicación a miembros de la familia del ciu"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones del Código Civil en materia "
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "intuitiva": [
@@ -479471,6 +481757,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title9",
       "art-136",
       "Artículo 136. Acción de responsabilidad."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-45",
+      "Artículo 45. Trazabilidad."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-50",
+      "Artículo 50. Etiquetado."
     ]
   ],
   "interbancario": [
@@ -480975,6 +483273,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-6",
       "Artículo 6. Declaraciones de inaplicabilidad."
+    ],
+    [
+      "BOE-A-2003-10185",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 6/1998, de 13 de abr"
     ]
   ],
   "intransmisibles": [
@@ -481545,6 +483849,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-71",
       "Artículo 71. Procedimiento ordinario: inicio."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "inadmitirla": [
@@ -481635,6 +483945,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title1",
+      "art-5",
+      "Artículo 5. Notificaciones, comunicaciones y cómputo de"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimoquinto-acceso-de-las-personas-discapacitadas-",
+      "Artículo decimoquinto. Acceso de las personas discapaci"
     ]
   ],
   "inesperada": [
@@ -482579,6 +484901,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-11",
       "Artículo 11. Servicios interoperables de información ge"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones del Código Civil en materia "
     ]
   ],
   "insalud": [
@@ -483837,6 +486165,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-22",
       "Artículo 22. Inscripción en el Catastro Inmobiliario."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-27-bis",
+      "Artículo 27 bis. Montes de socios."
     ]
   ],
   "incial": [
@@ -484173,6 +486507,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title9",
       "art-60",
       "Artículo 60. Actuaciones contra acuerdos colegiales."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-32",
+      "Artículo 32. Regulación del régimen jurídico de los act"
     ]
   ],
   "inferidas": [
@@ -485699,6 +488039,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-11",
+      "Artículo 11. Montes públicos y montes privados."
     ]
   ],
   "inoponibilidad": [
@@ -487745,6 +490091,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación de la Tasa por Inspecciones y"
     ]
   ],
   "intrasectorial": [
@@ -488777,6 +491129,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-17",
       "Artículo 17. Autorización de emisiones."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "introdujeron": [
@@ -488897,6 +491255,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-22",
       "Artículo 22. Publicación de la oferta por el oferente."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 41/1998, de 9 de dic"
     ]
   ],
   "industrializadas": [
@@ -490377,6 +492741,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-19",
       "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
     ]
   ],
   "incrementables": [
@@ -490405,6 +492775,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-9",
       "Artículo 9. Bolsa de denominaciones sociales con reserv"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "incrementales": [
@@ -490627,6 +493009,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-20",
       "Artículo 20. Ingresos por acceso a las colecciones y ce"
+    ],
+    [
+      "BOE-A-2003-21539",
+      "title5",
+      "art-18",
+      "Artículo 18. Ingresos por acceso a las colecciones y ce"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificaciones de la Ley sobre Infraccione"
     ]
   ],
   "ingresandola": [
@@ -490653,6 +493047,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificaciones de la Ley sobre Infraccione"
     ]
   ],
   "inserciones": [
@@ -490745,6 +493145,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-27",
       "Artículo 27. Inserciones gratuitas y de pago."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimientos simplificado."
     ]
   ],
   "intensificarse": [
@@ -493385,6 +495791,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-16",
+      "Artículo 16. Comprobación por el órgano competente."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento."
     ]
   ],
   "infecciosas": [
@@ -495391,6 +497809,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "insectos": [
@@ -496097,6 +498521,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "articulo-doscientos-diez-bis",
       "Artículo doscientos diez bis."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title15",
+      "art-62",
+      "Artículo 62. Ejercicio de los cargos e incompatibilidad"
     ]
   ],
   "inelegible": [
@@ -496181,6 +498611,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "articulo-cuarenta-y-nueve",
       "Artículo cuarenta y nueve"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title14",
+      "art-60",
+      "Artículo 60. Elecciones de los órganos colegiales."
     ]
   ],
   "injuria": [
@@ -496457,6 +498893,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-7",
+      "Artículo 7. Constitución."
     ]
   ],
   "intermediando": [
@@ -496737,6 +499179,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-10",
       "Artículo 10. Inalienabilidad, imprescriptibilidad e ine"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-11",
+      "Artículo 11. Montes públicos y montes privados."
     ]
   ],
   "inspirandose": [
@@ -498571,6 +501019,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-7",
       "Artículo 7. El Patronato."
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title1",
+      "art-3",
+      "Artículo 3. Vocales."
     ]
   ],
   "indce": [
@@ -498697,6 +501151,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-4",
       "Artículo 4. El procedimiento de búsqueda diligente."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimientos simplificado."
     ]
   ],
   "incentivarse": [
@@ -501227,6 +503687,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-59",
       "Artículo 59. Asignación de fecha de presentación y exam"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto y delimitación."
     ]
   ],
   "incluiria": [
@@ -501809,6 +504275,30 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-216",
       "Artículo 216. Derecho de designación del puerto."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title1",
+      "art-3",
+      "Artículo 3. Evaluación de la seguridad de un producto."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas administrativas de reacción para g"
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-12",
+      "Artículo 12. Puesta en práctica de estas medidas."
     ]
   ],
   "intuitivo": [
@@ -502493,6 +504983,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-7",
       "Artículo 7. Servidumbre acústica."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "inorganicas": [
@@ -502953,6 +505449,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title25",
       "art-986",
       "Artículo 986."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title2",
+      "art-10",
+      "Artículo 10. Arbitraje testamentario."
     ]
   ],
   "invocase": [
@@ -504607,6 +507109,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-123",
       "Artículo 123. Creación y adquisición de participaciones"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-97",
+      "Artículo 97. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "incrementarlas": [
@@ -505717,6 +508225,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-10",
       "Artículo 10. Concesión del título de Académico Correspo"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-14",
+      "Artículo 14. Actividades a realizar durante los accesos"
     ]
   ],
   "inundan": [
@@ -506593,6 +509107,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-unico-aprobacion-de-los-estatutos-de-la-real-academ",
       "Artículo único. Aprobación de los Estatutos de la Real "
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los Estatutos."
     ]
   ],
   "instalan": [
@@ -508107,6 +510627,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-11",
       "Artículo 11. La solicitud de mediación."
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de declaración de utilidad pú"
     ]
   ],
   "initiative": [
@@ -508523,6 +511049,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-50",
+      "Artículo 50. Mantenimiento y restauración del carácter "
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-50-bis",
+      "Artículo 50 bis. Trabajos de restauración forestal y me"
     ]
   ],
   "incendiada": [
@@ -508601,6 +511139,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "articulo-treinta-y-seis",
       "Artículo treinta y seis."
+    ],
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "inspiradoras": [
@@ -509941,6 +512485,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-52",
+      "Artículo 52. Protección de los montes contra agentes no"
     ]
   ],
   "inclinadas": [
@@ -510287,6 +512837,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "instalarlos": [
@@ -510579,6 +513135,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-14",
       "Artículo 14. Guardias de seguridad."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones."
     ]
   ],
   "insuperables": [
@@ -510741,6 +513303,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-27",
       "Artículo 27. Paternidad, incapacidad temporal y extinci"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title11",
+      "art-53",
+      "Artículo 53. Prescripción de faltas y sanciones."
     ]
   ],
   "invencible": [
@@ -510903,6 +513471,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title15",
       "art-173",
       "Artículo 173."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "indujere": [
@@ -511711,6 +514285,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-167",
       "Artículo 167"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-14",
+      "Artículo 14. Actividades a realizar durante los accesos"
     ]
   ],
   "interpelar": [
@@ -511879,6 +514459,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title10",
       "art-172",
       "Artículo 172. Guía de circulación."
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-6",
+      "Artículo 6. Personas excluidas en las copias del censo "
     ]
   ],
   "indicandola": [
@@ -512621,6 +515207,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-90",
       "Artículo 90. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-24",
+      "Artículo 24. Faltas. Su clasificación y prescripción."
     ]
   ],
   "inadvertencia": [
@@ -512831,6 +515423,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-7",
       "Artículo 7. Consejo de Relaciones Laborales y de Negoci"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "invidente": [
@@ -513927,6 +516525,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-3",
       "Artículo 3. Trazabilidad, exactitud e incertidumbre de "
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "inscribio": [
@@ -513979,6 +516583,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "insatisfactorio": [
@@ -514175,6 +516785,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-44",
+      "Artículo 44. Prevención de los incendios forestales."
     ]
   ],
   "inmaduras": [
@@ -514189,6 +516805,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "infovi": [
@@ -515453,6 +518075,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "incontinencia": [
@@ -515607,6 +518235,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-59",
       "Artículo 59. Objeto, ámbito de aplicación y dotación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-120",
+      "Artículo 120. Normativa Básica sobre Regímenes de Ayuda"
     ]
   ],
   "intacta": [
@@ -516107,6 +518741,140 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-22",
       "Artículo 22. Constitución de la garantía."
+    ]
+  ],
+  "indicarlas": [
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas administrativas de reacción para g"
+    ]
+  ],
+  "interesandoles": [
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de revocación de la declaraci"
+    ]
+  ],
+  "inem": [
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-95",
+      "Artículo 95. Transferencias a comunidades autónomas cor"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "inspect": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "ince": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "invest": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "inspec": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "investig": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "ing": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "inas": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "inform": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "instituc": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "integr": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "interrogarle": [
+    [
+      "BOE-A-2003-23646",
+      "title5",
+      "art-32",
+      "Artículo 32. Nombramiento de peritos por los árbitros."
+    ]
+  ],
+  "instigadores": [
+    [
+      "BOE-A-2003-19714",
+      "title4",
+      "art-12",
+      "Artículo 12. Denegación."
+    ]
+  ],
+  "infraautonomicos": [
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial de los colegios."
     ]
   ]
 };

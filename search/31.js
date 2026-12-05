@@ -62,5 +62,19 @@ window.BOE_SEARCH_SHARDS["31"] = {
       "art-6-2",
       "Artículo 6. Intensidad de campo máxima permitida."
     ]
+  ],
+  "313g": [
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ]
   ]
 };

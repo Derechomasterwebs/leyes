@@ -9189,6 +9189,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-14",
       "Artículo 14. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title1",
+      "art-6",
+      "Artículo 6. Renuncia tácita a las facultades de impugna"
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title6",
+      "art-24",
+      "Artículo 24. Cese de los beneficios de la protección te"
     ]
   ],
   "tablon": [
@@ -12985,6 +12997,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-22",
       "Artículo 22. Competencias de inspección y sanción."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-69",
+      "Artículo 69. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "tarifaria": [
@@ -15069,6 +15099,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-11",
       "Artículo 11. Plataforma Nacional de Notificación y Segu"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimientos simplificado."
     ]
   ],
   "tasados": [
@@ -18411,6 +18447,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos básicos comunes y especificaciones té"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "talones": [
@@ -18503,6 +18545,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-49",
       "Artículo 49. Presidente."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "tafia": [
@@ -20213,6 +20261,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-97",
+      "Artículo 97. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "tarjeta": [
@@ -22087,6 +22141,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-61",
+      "Artículo 61. Cooperativas, empresas e industrias forest"
     ]
   ],
   "tara": [
@@ -23899,6 +23959,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Tanteo y retracto."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-25",
+      "Artículo 25. Derecho de adquisición preferente. Tanteo "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-69",
+      "Artículo 69. Modificación de la Ley 26/1999, de 9 de ju"
     ]
   ],
   "tangible": [
@@ -24469,6 +24541,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "taximetro": [
@@ -26849,6 +26927,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "taibilla": [
@@ -26893,6 +26983,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Exención de las exacciones relativas a la d"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-16",
+      "Artículo 16. Recursos propios de la Mancomunidad de los"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "tarifaran": [
@@ -27323,6 +27425,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos para la importación y exportació"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "tachaduras": [
@@ -27415,6 +27523,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-22",
       "Artículo 22. Radiobalizas de localización de siniestros"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "talon": [
@@ -27713,6 +27827,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-3-2013-de-4-de-junio",
       "Artículo tercero. Modificación de la Ley 3/2013, de 4 d"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-23",
+      "Artículo 23. Modificación de la Ley de Procedimiento La"
     ]
   ],
   "tasarse": [
@@ -28217,6 +28337,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-112",
+      "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
     ]
   ],
   "tallas": [
@@ -29267,6 +29393,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "tabulado": [
@@ -29371,6 +29503,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tabulados": [
@@ -29481,6 +29619,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tabulacion": [
@@ -29585,6 +29729,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "talavera": [
@@ -30709,6 +30859,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "talas": [
@@ -30771,6 +30927,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "tablero": [
@@ -30859,6 +31021,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title17",
       "art-28-10",
       "Artículo 28. Masas de agua sobre las que se plantean nu"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "taurus": [
@@ -32383,6 +32551,46 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "tacs": [
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ]
+  ],
+  "taqu": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "taquilleras": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "talarn": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "tarascon": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ]
 };

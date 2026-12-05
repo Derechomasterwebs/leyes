@@ -2345,6 +2345,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de los proyectos."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-19",
+      "Artículo 19. Prestaciones familiares de la Seguridad So"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-21",
+      "Artículo 21. De los colegios."
     ]
   ],
   "lugares": [
@@ -5133,6 +5145,84 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-5",
+      "Artículo 5. Rendición anual de cuentas de las entidades"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 49/2002, de 23 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-37",
+      "Artículo 37. Modificaciones del texto refundido de la L"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-46",
+      "Artículo 46. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 40/1998, de 9 de di"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 43/1995, de 27 de d"
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-para-la-aplicacion-",
+      "Artículo único. Aprobación del Reglamento para la aplic"
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-1",
+      "Artículo 1. Opción por la aplicación del régimen fiscal"
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-2",
+      "Artículo 2. Aplicación del régimen fiscal especial a ef"
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-3",
+      "Artículo 3. Memoria económica."
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-4",
+      "Artículo 4. Acreditación a efectos de la exclusión de l"
     ]
   ],
   "luchar": [
@@ -5919,6 +6009,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "luz": [
@@ -6689,6 +6785,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos para la realización de activida"
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-6",
+      "Artículo 6. Zonas y períodos de navegación."
     ]
   ],
   "lucrativas": [
@@ -8085,6 +8193,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-18",
       "Artículo 18. Potestad normativa. Regulación del tráfico"
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de seguridad."
     ]
   ],
   "lumbreras": [
@@ -8385,6 +8499,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-9",
       "Artículo 9. Formas de admisión a las enseñanzas univers"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lubricar": [
@@ -8693,6 +8813,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "lucrare": [

@@ -3883,6 +3883,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-29",
       "Artículo 29. Designación de los oficiales y suboficiale"
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title2",
+      "art-8",
+      "Artículo 8. Vocales."
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias."
     ]
   ],
   "brigadas": [
@@ -4601,6 +4619,36 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-75",
       "Artículo 75. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-70",
+      "Artículo 70. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-72",
+      "Artículo 72. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-78",
+      "Artículo 78. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-22",
+      "Artículo 22. Del Consejo Superior."
     ]
   ],
   "bruta": [
@@ -5311,6 +5359,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-22",
       "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title2",
+      "art-18",
+      "Artículo 18. Agencia Estatal de Administración Tributar"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 43/1995, de 27 de d"
     ]
   ],
   "brinda": [
@@ -5577,6 +5643,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-47",
+      "Artículo 47. Trabajos de extinción."
     ]
   ],
   "brinden": [
@@ -5899,6 +5971,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 43/1995, de 27 de d"
     ]
   ],
   "brazoladas": [
@@ -7887,6 +7965,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "brujuelo": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

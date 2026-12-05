@@ -4179,6 +4179,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Articulo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones previas en situaciones de emerg"
     ]
   ],
   "hundimiento": [
@@ -11529,6 +11535,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-septimo-la-gestion-de-la-deuda-externa-y-la-coopera",
       "Artículo séptimo. La gestión de la deuda externa y la c"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 29/1987, de 18 de di"
     ]
   ],
   "huevos": [
@@ -12011,6 +12023,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación de la Tasa por Inspecciones y"
     ]
   ],
   "humanidades": [
@@ -12231,6 +12249,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-19",
       "Artículo 19. Condiciones."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title3",
+      "art-10",
+      "Artículo 10. Procedimiento de evacuación."
     ]
   ],
   "humanitario": [
@@ -12491,6 +12515,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-69",
+      "Artículo 69. Modificación de la Ley 26/1999, de 9 de ju"
     ]
   ],
   "humanidad": [
@@ -12679,6 +12709,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title4",
+      "art-12",
+      "Artículo 12. Denegación."
     ]
   ],
   "humillen": [
@@ -12821,6 +12857,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "humedales": [
@@ -13057,6 +13099,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "huerfanos": [
@@ -13635,6 +13683,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-19",
+      "Artículo 19. Prestaciones familiares de la Seguridad So"
     ]
   ],
   "humanizacion": [
@@ -14419,6 +14485,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
     ]
   ],
   "huerfanas": [
@@ -15105,6 +15177,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-9",
       "Artículo 9. Información contenida en la inscripción de "
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones de los titulares del pasaporte"
     ]
   ],
   "huelva": [
@@ -15745,6 +15823,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Rentas irregulares."
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "humillante": [
@@ -15807,6 +15891,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-28",
+      "Artículo 28. Definiciones."
     ]
   ],
   "huertas": [
@@ -16009,6 +16099,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "hurones": [
@@ -16557,6 +16653,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "huso": [
@@ -17195,6 +17297,22 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "huete": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "huido": [
+    [
+      "BOE-A-2003-19714",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición de desplazado."
     ]
   ]
 };

@@ -4197,6 +4197,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-75",
+      "Artículo 75. Modificación de la Ley 50/1998, de 30 de d"
     ]
   ],
   "ostentada": [
@@ -5943,6 +5949,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-38",
+      "Artículo 38. Los decanos de las demarcaciones."
     ]
   ],
   "ostentando": [
@@ -6377,6 +6389,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-11",
       "Artículo 11. Daños sufridos accidentalmente por los con"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title5",
+      "art-12",
+      "Artículo 12. Actuaciones del colegio y propiedad de los"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones."
     ]
   ],
   "ostentaria": [
@@ -6881,6 +6905,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-5",
       "Artículo 5. Matrícula de los buques y embarcaciones."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-9",
+      "Artículo 9. Características y descripción del pasaporte"
     ]
   ],
   "ostentarse": [
@@ -7701,6 +7731,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-53",
       "Artículo 53. Resoluciones del Consejo de la Comisión Na"
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de expedición."
     ]
   ],
   "ostracismo": [
@@ -7905,6 +7941,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "osor": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

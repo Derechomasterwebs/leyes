@@ -7347,6 +7347,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-32",
       "Artículo 32. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-7",
+      "Artículo 7. Agente financiero."
     ]
   ],
   "atribuciones": [
@@ -8365,6 +8371,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-64",
       "Artículo 64. Criterios para la determinación del import"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "atender": [
@@ -10915,6 +10927,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "atienden": [
@@ -13565,6 +13583,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-9",
       "Artículo 9. Retribución."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "atribuir": [
@@ -14449,6 +14473,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Grupos de trabajo."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-4",
+      "Artículo 4. Atribuciones competenciales."
     ]
   ],
   "atribuyendose": [
@@ -14819,6 +14849,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-31",
       "Artículo 31. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "atribuira": [
@@ -15427,6 +15463,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Reparto de la prima de emisión."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación del Código Civil en materia d"
     ]
   ],
   "atribuyen": [
@@ -16739,6 +16781,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-60",
       "Artículo 60. Principios de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "atendera": [
@@ -19091,6 +19139,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-9",
       "Artículo 9. Subsidio por necesidades educativas especia"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title2",
+      "art-15",
+      "Artículo 15. Competencias específicas en materia de tra"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación del Código Civil en materia d"
     ]
   ],
   "atribuirle": [
@@ -20309,6 +20375,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-55",
       "Artículo 55. Medios de contención."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title6",
+      "art-38",
+      "Artículo 38. Terminación de las actuaciones."
     ]
   ],
   "atmosferico": [
@@ -20455,6 +20527,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-4",
+      "Artículo 4. Multifuncionalidad de los montes."
     ]
   ],
   "atestigua": [
@@ -23225,6 +23303,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-64",
       "Artículo 64. Criterios para la determinación del import"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "atribuible": [
@@ -23875,6 +23959,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
       "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-72",
+      "Artículo 72. Participación de los municipios en los tri"
     ]
   ],
   "atribuyera": [
@@ -25381,6 +25471,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-10",
       "Artículo 10. Valores límite de emisión en caso de modif"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimotercero-fomento-de-energias-renovables",
+      "Artículo decimotercero. Fomento de energías renovables."
     ]
   ],
   "athos": [
@@ -25711,6 +25807,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title4",
+      "art-17",
+      "Artículo 17. Infracciones."
     ]
   ],
   "aterrizar": [
@@ -25827,6 +25935,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-53",
       "Artículo 53. Modificación de la Ley 21/2003, de 7 de ju"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "atraviesa": [
@@ -26631,6 +26745,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Cesión de datos."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-10",
+      "Artículo 10. Profesores asociados."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title11",
+      "art-50",
+      "Artículo 50. Responsabilidad y función disciplinaria."
     ]
   ],
   "atribuyese": [
@@ -27731,6 +27857,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-86-bis",
       "Artículo 86 bis. Agencias de suscripción."
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-3",
+      "Artículo 3. Instrumentos de actuación."
     ]
   ],
   "atribuyendoles": [
@@ -28013,6 +28145,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas para evitar actos violentos, racist"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-24",
+      "Artículo 24. Faltas. Su clasificación y prescripción."
     ]
   ],
   "atendran": [
@@ -28465,6 +28603,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguridad y accesos."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-128",
+      "Artículo 128. Modificación de la Ley 10/1998, de 21 de "
     ]
   ],
   "atenuando": [
@@ -30143,6 +30287,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-28",
+      "Artículo 28. Definiciones."
     ]
   ],
   "atane": [
@@ -30675,6 +30825,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "atlantic": [
@@ -30867,6 +31023,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Incapacidad permanente."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-13",
+      "Artículo 13. Incapacidad permanente."
     ]
   ],
   "atracciones": [
@@ -32469,6 +32631,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-43",
       "Artículo 43. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "atenderlas": [
@@ -33251,6 +33419,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-8",
       "Artículo 8. Colaboración financiera."
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title3",
+      "art-8",
+      "Artículo 8. Colaboración financiera."
     ]
   ],
   "aterrizaje": [
@@ -33625,6 +33799,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-68",
       "Artículo 68. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-78",
+      "Artículo 78. Modificación de la Ley 53/2002, de 30 de d"
     ]
   ],
   "atacar": [
@@ -33806,6 +33986,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2004-5823",
+      "title3",
+      "art-8",
+      "Artículo 8. Colaboración financiera."
+    ],
+    [
+      "BOE-A-2003-22863",
       "title3",
       "art-8",
       "Artículo 8. Colaboración financiera."
@@ -34667,6 +34853,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-10",
       "Artículo 10. Extensión de los períodos de actividad de "
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aterrice": [
@@ -35363,6 +35555,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "atentara": [
@@ -35588,6 +35786,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title3",
+      "art-31",
+      "Artículo 31. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2003-23935",
       "title3",
       "art-31",
       "Artículo 31. Prohibición de ingresos atípicos."
@@ -36677,6 +36881,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title15",
       "art-512",
       "Artículo 512. Carácter obligatorio del reglamento de la"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-16",
+      "Artículo 16. Catálogo de Montes de Utilidad Pública."
     ]
   ],
   "atenido": [
@@ -37139,6 +37349,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-13",
+      "Artículo 13. Montes catalogados de utilidad pública."
     ]
   ],
   "aterramientos": [
@@ -37363,6 +37579,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-53",
+      "Artículo 53. Obligaciones de los titulares de los monte"
     ]
   ],
   "atestaciones": [
@@ -38547,6 +38769,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-2",
       "Artículo 2. Naturaleza, régimen jurídico y competencia."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
     ]
   ],
   "atravesando": [
@@ -38555,6 +38783,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-67",
+      "Artículo 67. Tipificación de las infracciones."
     ]
   ],
   "atentatorias": [

@@ -995,6 +995,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-recomp",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-9",
+      "Artículo 9. Características y descripción del pasaporte"
     ]
   ],
   "rotacion": [
@@ -3289,6 +3295,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "rotura": [
@@ -3787,6 +3799,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-30",
       "Artículo 30. Sanciones tributarias no pecuniarias."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "rollos": [
@@ -5635,6 +5653,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-6",
       "Artículo 6. Daños excluidos."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-13",
+      "Artículo 13. Montes catalogados de utilidad pública."
     ]
   ],
   "roj": [
@@ -6393,6 +6417,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-16",
       "Artículo 16. Defectos específicos importantes de los co"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "rotos": [
@@ -6487,6 +6523,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "robotizacion": [
@@ -6607,6 +6655,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "rotara": [
@@ -7981,6 +8035,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
     ]
   ],
   "rodeen": [
@@ -8097,6 +8157,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-2",
       "Artículo 2. Actuación de la Policía Judicial."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de expedición."
     ]
   ],
   "roturadas": [
@@ -8581,6 +8647,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "romareda": [
@@ -8877,6 +8949,28 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "roquedos": [
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
+    ]
+  ],
+  "romanones": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

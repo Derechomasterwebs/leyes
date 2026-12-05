@@ -895,6 +895,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title7",
       "art-97",
       "Artículo 97. Aplicación de la garantía de financiación "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-67",
+      "Artículo 67. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "ive": [
@@ -997,6 +1003,14 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ]
+  ],
+  "ivars": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

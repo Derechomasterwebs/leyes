@@ -337,6 +337,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title4",
       "art-94",
       "Artículo 94. Límite de responsabilidad."
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title3",
+      "articulo-sexto-exoneracion-de-cuotas-de-la-seguridad-social-",
+      "Artículo sexto. Exoneración de cuotas de la Seguridad S"
     ]
   ],
   "iprem": [
@@ -1099,6 +1105,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-72",
       "Artículo 72. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-69",
+      "Artículo 69. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipp": [
@@ -1203,6 +1215,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-80",
       "Artículo 80. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ipsi": [

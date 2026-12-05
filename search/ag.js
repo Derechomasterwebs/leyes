@@ -6137,6 +6137,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-43",
       "Artículo 43. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "agencias": [
@@ -7967,6 +7973,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-50",
+      "Artículo 50. Mantenimiento y restauración del carácter "
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-54-bis",
+      "Artículo 54 bis. Acceso público."
     ]
   ],
   "agricolas": [
@@ -11237,6 +11255,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-20",
       "Artículo 20. Diversificación Económica."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-118",
+      "Artículo 118. Modificación de la Ley 2/2000, de 7 de en"
     ]
   ],
   "agrario": [
@@ -13757,6 +13781,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y composición de la Comisión Nac"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-62",
+      "Artículo 62. Organizaciones interprofesionales de produ"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-119",
+      "Artículo 119. Modificación de la Ley 38/1994, de 30 de "
     ]
   ],
   "agricola": [
@@ -14805,6 +14853,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-31",
       "Artículo 31. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title3",
+      "art-4",
+      "Artículo 4. Colegiados."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-7",
+      "Artículo 7. Constitución."
     ]
   ],
   "agilidad": [
@@ -17215,6 +17275,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-40",
       "Artículo 40. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-21",
+      "Artículo 21. Deslinde de montes de titularidad pública."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title3",
+      "art-7",
+      "Artículo 7. Duración."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-32",
+      "Artículo 32. Regulación del régimen jurídico de los act"
     ]
   ],
   "agrupacion": [
@@ -18905,6 +18983,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-9",
       "Artículo 9. El contrato en prácticas."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title2",
+      "art-5",
+      "Artículo 5. Deberes de los distribuidores."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-44",
+      "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-6",
+      "Artículo 6. Datos de carácter personal."
     ]
   ],
   "agota": [
@@ -19309,6 +19405,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-9",
       "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-28",
+      "Artículo 28. Recursos."
     ]
   ],
   "agrupadas": [
@@ -22749,6 +22851,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-21",
       "Artículo 21. Oficina Española de Aseguradores de Automó"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-14",
+      "Artículo 14. Alcance."
     ]
   ],
   "agenda": [
@@ -27023,6 +27131,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "agresor": [
@@ -27273,6 +27387,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-40",
       "Artículo 40. Comunicaciones y visitas de familiares y d"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "agotaren": [
@@ -28075,6 +28195,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-61",
       "Artículo 61. Recursos corporativos."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-14",
+      "Artículo 14. Supuestos en que la competencia correspond"
     ]
   ],
   "agregarla": [
@@ -28489,6 +28615,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-14",
       "Artículo 14. Información a la Comisión Europea."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-4",
+      "Artículo 4. Atribuciones competenciales."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title2",
+      "art-14",
+      "Artículo 14. Identificación de los mapas de ruido."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-23",
+      "Artículo 23. Fines y contenido de los planes."
     ]
   ],
   "agregar": [
@@ -28727,6 +28877,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Actividades sanitarias de los servicios de "
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "agilizar": [
@@ -31691,6 +31847,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2004-1848",
+      "title2",
+      "art-4",
+      "Artículo 4. Deber de cooperación."
     ]
   ],
   "agravado": [
@@ -31905,6 +32067,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-43",
       "Artículo 43. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-15",
+      "Artículo 15. Revisión de las pensiones de incapacidad p"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "agotar": [
@@ -32255,6 +32429,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-9",
       "Artículo 9. El contrato en prácticas."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-85",
+      "Artículo 85. Modificación de la Ley 53/2002, de 30 de d"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 40/1998, de 9 de di"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 43/1995, de 27 de d"
     ]
   ],
   "agricultora": [
@@ -34489,6 +34681,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-16",
       "Artículo 16. Atención a las diferencias individuales."
+    ],
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-7",
+      "Artículo 7. Autonomía pedagógica de los centros."
     ]
   ],
   "agilice": [
@@ -34837,6 +35035,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Secretaría General de Comercio Exterior."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-118",
+      "Artículo 118. Modificación de la Ley 2/2000, de 7 de en"
     ]
   ],
   "agrifish": [
@@ -35567,6 +35771,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-64",
       "Artículo 64. Criterios para la determinación del import"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "agonistas": [
@@ -35881,6 +36091,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Pólizas con recargo obligatorio a favor del"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "agotando": [
@@ -36002,6 +36218,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title5",
+      "art-53",
+      "Artículo 53. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2003-23935",
       "title5",
       "art-53",
       "Artículo 53. Reembolsos del Estado al Instituto de Créd"
@@ -36819,6 +37041,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-100",
       "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-97",
+      "Artículo 97. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "aglutina": [
@@ -37145,6 +37373,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2004-1848",
+      "title2",
+      "art-4",
+      "Artículo 4. Deber de cooperación."
     ]
   ],
   "agronomia": [
@@ -37315,6 +37549,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-8",
       "Artículo 8. Dispensa de la obligación de consolidar por"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial de los colegios."
     ]
   ],
   "aga226": [
@@ -37351,6 +37591,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title15",
       "art-14-4",
       "Artículo 14. Otras reservas."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "agropecuario": [
@@ -37983,6 +38229,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-40",
       "Artículo 40. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title3",
+      "articulo-quinto-reduccion-en-la-base-de-cotizacion-para-los-",
+      "Artículo quinto. Reducción en la base de cotización par"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title3",
+      "articulo-octavo-ampliacion-de-la-proteccion-por-incapacidad-",
+      "Artículo octavo. Ampliación de la protección por incapa"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title3",
+      "articulo-noveno-cotizacion-de-los-trabajadores-por-cuenta-pr",
+      "Artículo noveno. Cotización de los trabajadores por cue"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title3",
+      "articulo-undecimo-efecto-de-las-cotizaciones-superpuestas-en",
+      "Artículo undécimo. Efecto de las cotizaciones superpues"
     ]
   ],
   "agustin": [
@@ -39201,6 +39471,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "agravando": [
@@ -39687,6 +39963,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "agrar": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "agr": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "aguila": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

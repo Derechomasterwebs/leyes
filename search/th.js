@@ -137,6 +137,12 @@ window.BOE_SEARCH_SHARDS["th"] = {
       "title1",
       "art-2",
       "Artículo 2. Otorgamiento de la garantía del Estado a la"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "thomas": [

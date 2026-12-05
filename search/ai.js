@@ -2947,6 +2947,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title7",
       "art-88",
       "Artículo 88. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-85",
+      "Artículo 85. Subvenciones a las Entidades locales por s"
     ]
   ],
   "aislada": [
@@ -5105,6 +5111,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title2",
+      "art-6",
+      "Artículo 6. Otros deberes de productores y distribuidor"
     ]
   ],
   "aires": [
@@ -5747,6 +5759,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "aislara": [
@@ -6171,6 +6189,14 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "aisna": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ]
 };

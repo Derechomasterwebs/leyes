@@ -6829,6 +6829,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-7",
       "Artículo 7. Gastos complementarios."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title4",
+      "art-64",
+      "Artículo 64. Obligación de reponer, multas coercitivas "
     ]
   ],
   "dato": [
@@ -11015,6 +11021,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-47",
       "Artículo 47. Consejo Tributario."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 55/1999, de 29 de d"
     ]
   ],
   "dada": [
@@ -14047,6 +14059,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-100",
       "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title13",
+      "art-56",
+      "Artículo 56. Disposiciones colegiales y actas de las se"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-44",
+      "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-5",
+      "Artículo 5. Iniciación."
     ]
   ],
   "darles": [
@@ -15989,6 +16025,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-84",
       "Artículo 84. Responsabilidad civil."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-24",
+      "Artículo 24. Faltas. Su clasificación y prescripción."
     ]
   ],
   "danada": [
@@ -16267,6 +16309,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "danina": [
@@ -16327,6 +16375,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-33",
+      "Artículo 33. Proyectos de ordenación de montes y planes"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-52",
+      "Artículo 52. Protección de los montes contra agentes no"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-63",
+      "Artículo 63. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-67",
+      "Artículo 67. Tipificación de las infracciones."
     ]
   ],
   "dades": [
@@ -17473,6 +17551,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "dalt": [
@@ -17597,6 +17681,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-2",
       "Artículo 2. Actuación de la Policía Judicial."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido."
     ]
   ],
   "dancistico": [
@@ -17913,6 +18003,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-31",
       "Artículo 31. Insignias."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "damasco": [
@@ -17935,6 +18031,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-24-bis",
+      "Artículo 24 bis. Gestión de montes protectores."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-33",
+      "Artículo 33. Proyectos de ordenación de montes y planes"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-36",
+      "Artículo 36. Aprovechamientos forestales."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-37",
+      "Artículo 37. Aprovechamientos maderables y leñosos."
     ]
   ],
   "daciones": [

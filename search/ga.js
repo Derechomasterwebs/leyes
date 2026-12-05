@@ -6309,6 +6309,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "garantizan": [
@@ -7001,6 +7007,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-9",
       "Artículo 9. Cuantificación de las ayudas."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title4",
+      "art-55",
+      "Artículo 55. Agentes de la autoridad."
     ]
   ],
   "garantizara": [
@@ -11283,6 +11295,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-10",
+      "Artículo 10. Órganos de coordinación y participación de"
     ]
   ],
   "garantizando": [
@@ -25743,6 +25761,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificaciones de la cobertura durante la v"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-100",
+      "Artículo 100. Modificación de la Ley 13/1985, de 25 de "
     ]
   ],
   "garantes": [
@@ -26443,6 +26467,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-80",
       "Artículo 80. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-69",
+      "Artículo 69. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "gasoleos": [
@@ -26883,6 +26925,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-80",
       "Artículo 80. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-69",
+      "Artículo 69. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "garajes": [
@@ -27149,6 +27209,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-3",
       "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title2",
+      "articulo-cuarto-tipo-del-impuesto-sobre-el-valor-anadido-apl",
+      "Artículo cuarto. Tipo del Impuesto sobre el Valor Añadi"
     ]
   ],
   "galvanicos": [
@@ -27183,6 +27249,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-79",
       "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "gabinete": [
@@ -28297,6 +28369,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-37-1992-de-28-de-dic",
       "Artículo segundo. Modificación de la Ley 37/1992, de 28"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title2",
+      "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
+      "Artículo tercero. Régimen fiscal de entidades dedicadas"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title2",
+      "articulo-cuarto-tipo-del-impuesto-sobre-el-valor-anadido-apl",
+      "Artículo cuarto. Tipo del Impuesto sobre el Valor Añadi"
     ]
   ],
   "gaseosas": [
@@ -29167,6 +29251,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-96",
+      "Artículo 96. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-121",
+      "Artículo 121. Fondo de apoyo a la acuicultura en Galici"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial de los colegios."
     ]
   ],
   "gallego": [
@@ -29987,6 +30089,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-57",
       "Artículo 57. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-57",
+      "Artículo 57. Coeficientes de actualización del valor de"
     ]
   ],
   "gama": [
@@ -30265,6 +30373,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-4",
       "Artículo 4. Homogeneidad."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title1",
+      "art-3",
+      "Artículo 3. Evaluación de la seguridad de un producto."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-9",
+      "Artículo 9. Características y descripción del pasaporte"
     ]
   ],
   "gananciales": [
@@ -33349,6 +33469,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "galvanica": [
@@ -34389,6 +34515,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "garitas": [
@@ -36129,6 +36261,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de expedición."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de seguridad."
     ]
   ],
   "galisancho": [
@@ -37073,6 +37217,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "gallardos": [
@@ -37153,6 +37303,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "galdiano": [
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ]
+  ],
+  "gafarrons": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "gai": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

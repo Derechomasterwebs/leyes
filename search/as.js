@@ -6807,6 +6807,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-25",
       "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "asistencia": [
@@ -9447,6 +9453,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-83",
       "Artículo 83. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-80",
+      "Artículo 80. Determinación de las entregas a cuenta."
     ]
   ],
   "asignados": [
@@ -13915,6 +13933,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Colectivos asegurados a través de regímenes"
+    ],
+    [
+      "BOE-A-2003-10185",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 6/1998, de 13 de abr"
     ]
   ],
   "aseguradas": [
@@ -25957,6 +25981,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-68",
       "Artículo 68. Documentación justificativa de la competen"
+    ],
+    [
+      "BOE-A-2003-23191",
+      "title2",
+      "art-10",
+      "Artículo 10. Importe de la compensación económica."
     ]
   ],
   "asistencial": [
@@ -39847,6 +39877,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-20",
       "Artículo 20. Acreditación del nombramiento de las perso"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "asumiendo": [
@@ -44347,6 +44383,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-81",
       "Artículo 81. Terminación."
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias."
     ]
   ],
   "asumira": [
@@ -49543,6 +49591,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-22",
       "Artículo 22. Funciones del Director."
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-37",
+      "Artículo 37. El Presidente del colegio."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-38",
+      "Artículo 38. Los decanos de las demarcaciones."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-12",
+      "Artículo 12. Junta General."
     ]
   ],
   "asunto": [
@@ -54981,6 +55059,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Justificación y última remesa de fondos."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 1/2000, de 7 de ene"
     ]
   ],
   "asistenciales": [
@@ -60757,6 +60841,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-33",
       "Artículo 33. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-33",
+      "Artículo 33. Otras normas comunes."
     ]
   ],
   "ascensores": [
@@ -62448,6 +62544,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2003-23935",
       "title3",
       "art-25",
       "Artículo 25. Retribuciones de los funcionarios del Esta"
@@ -66651,6 +66753,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General de Política Energética y"
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title1",
+      "art-2",
+      "Artículo 2. Centro de Información y Red de Creación de "
     ]
   ],
   "asociarse": [
@@ -69447,6 +69555,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del Consejo."
     ]
   ],
   "asamblearios": [
@@ -75437,6 +75551,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-30",
       "Artículo 30. Adopción simple o no plena legalmente cons"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title4",
+      "art-9",
+      "Artículo 9. Derechos."
     ]
   ],
   "asignable": [
@@ -75469,6 +75589,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-75",
       "Artículo 75. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-72",
+      "Artículo 72. Participación de los municipios en los tri"
     ]
   ],
   "asignarsele": [
@@ -76891,6 +77017,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
     ]
   ],
   "asimilaran": [
@@ -77909,6 +78041,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para la obtención de ayudas."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-84",
+      "Artículo 84. Participación de las Ciudades de Ceuta y d"
     ]
   ],
   "asilados": [
@@ -78707,6 +78845,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-56",
       "Artículo 56. Fondo para la concesión de microcréditos p"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la concesión de microcréditos p"
     ]
   ],
   "astillado": [
@@ -79281,6 +79425,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-7",
+      "Artículo 7. Mutuas de Accidentes de Trabajo y Enfermeda"
     ]
   ],
   "asentadas": [
@@ -79361,6 +79511,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "asta": [
@@ -80125,6 +80281,66 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-18",
       "Artículo 18. Derecho de asilo."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title3",
+      "art-8",
+      "Artículo 8. Actuaciones previas en situaciones de emerg"
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title4",
+      "art-11",
+      "Artículo 11. Resolución del Ministro del Interior."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title4",
+      "art-13",
+      "Artículo 13. Registro."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title5",
+      "art-14",
+      "Artículo 14. Libertad de circulación y residencia. Medi"
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title5",
+      "art-16",
+      "Artículo 16. Permiso de residencia."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title5",
+      "art-20",
+      "Artículo 20. Ayudas sociales."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title5",
+      "art-21",
+      "Artículo 21. Reagrupación familiar."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title5",
+      "art-22",
+      "Artículo 22. Solicitud del estatuto de refugiado."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title6",
+      "art-24",
+      "Artículo 24. Cese de los beneficios de la protección te"
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title6",
+      "art-25",
+      "Artículo 25. Revocación del beneficio de protección tem"
     ]
   ],
   "ascendiente": [
@@ -80463,6 +80679,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-1",
       "Artículo 1. Condiciones de la familia numerosa."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones del Código Civil en materia "
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "asegurarles": [
@@ -82051,6 +82291,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-10",
       "Artículo 10. Convocatoria, constitución y régimen de ad"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-22",
+      "Artículo 22. Régimen de funcionamiento del Consejo Gene"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-126",
+      "Artículo 126. Modificación de la Ley 4/1989, de 27 de m"
+    ],
+    [
+      "BOE-A-2003-18743",
+      "title1",
+      "art-6",
+      "Artículo 6. La Comisión Permanente."
     ]
   ],
   "asistieren": [
@@ -82531,6 +82789,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-47",
       "Artículo 47. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-21",
+      "Artículo 21. De los colegios."
     ]
   ],
   "ascienda": [
@@ -82647,6 +82911,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Beneficiarios."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
     ]
   ],
   "ascender": [
@@ -84473,6 +84743,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-57",
       "Artículo 57. Delegados provinciales, territoriales o in"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones."
     ]
   ],
   "asumiendolas": [
@@ -86579,6 +86855,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-41",
+      "Artículo 41. Plan Nacional de Actuaciones Prioritarias "
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-6",
+      "Artículo 6. Restricciones a las medidas obligatorias."
     ]
   ],
   "asalariado": [
@@ -86969,6 +87263,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Asesoramiento jurídico."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title5",
+      "art-32",
+      "Artículo 32. Nombramiento de peritos por los árbitros."
     ]
   ],
   "asignandoseles": [
@@ -87817,6 +88117,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "asistent": [
@@ -88009,6 +88327,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10",
       "Artículo 10. Compromisos de gastos en materia de vivien"
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "asincronamente": [
@@ -88391,6 +88715,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "ascendente": [
@@ -88639,6 +88969,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "asemejarse": [
@@ -89597,6 +89933,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Comercio e Inversiones"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 49/2002, de 23 de di"
     ]
   ],
   "astillero": [
@@ -90182,6 +90524,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title1",
+      "art-4",
+      "Artículo 4. De la financiación de los créditos aprobado"
+    ],
+    [
+      "BOE-A-2003-23935",
       "title1",
       "art-4",
       "Artículo 4. De la financiación de los créditos aprobado"
@@ -91371,6 +91719,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-53",
       "Artículo 53. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title5",
+      "art-53",
+      "Artículo 53. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "asimilar": [
@@ -91499,6 +91853,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "ascendiendo": [
@@ -91681,6 +92041,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-99",
       "Artículo 99. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-96",
+      "Artículo 96. Fondos de Compensación Interterritorial."
     ]
   ],
   "asociativos": [
@@ -91931,6 +92303,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-135",
+      "Artículo 135. Modificación del texto refundido de la Le"
     ]
   ],
   "asesorarle": [
@@ -92121,6 +92499,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-7",
       "Artículo 7. Requisitos."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-27",
+      "Artículo 27. Agrupación de montes."
     ]
   ],
   "asesoraran": [
@@ -92281,6 +92665,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-16",
       "Artículo 16. Método de asignación."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "asimilen": [
@@ -92683,6 +93073,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-174",
       "Artículo 174."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "asbestos": [

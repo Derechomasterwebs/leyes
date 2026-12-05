@@ -3067,6 +3067,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title2",
+      "art-5",
+      "Artículo 5. Información que debe remitirse a la Adminis"
     ]
   ],
   "optimas": [
@@ -11477,6 +11483,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-29",
       "Artículo 29. Régimen opcional de neutralización de otra"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-120",
+      "Artículo 120. Normativa Básica sobre Regímenes de Ayuda"
     ]
   ],
   "operadores": [
@@ -17815,6 +17827,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-79",
       "Artículo 79. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-72",
+      "Artículo 72. Participación de los municipios en los tri"
     ]
   ],
   "optara": [
@@ -21287,6 +21305,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-100",
       "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-97",
+      "Artículo 97. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "opte": [
@@ -23073,6 +23097,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Mesa general: composición y funciones."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title18",
+      "art-65",
+      "Artículo 65. Contenidos del Boletín de Información, de "
     ]
   ],
   "oportunidad": [
@@ -32065,6 +32095,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title14",
+      "art-60",
+      "Artículo 60. Elecciones de los órganos colegiales."
     ]
   ],
   "optase": [
@@ -32569,6 +32605,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-104",
       "Artículo 104. Rótulo."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title2",
+      "art-9",
+      "Artículo 9. Forma y contenido del convenio arbitral."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title6",
+      "art-37",
+      "Artículo 37. Plazo, forma, contenido y notificación del"
     ]
   ],
   "opalo": [
@@ -33343,6 +33391,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-68",
       "Artículo 68. Normas aplicables."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-19",
+      "Artículo 19. Bases y coordinación de la planificación g"
     ]
   ],
   "oponga": [
@@ -34119,6 +34173,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-27",
       "Artículo 27. Disolución."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-27-bis",
+      "Artículo 27 bis. Montes de socios."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title6",
+      "art-38",
+      "Artículo 38. Terminación de las actuaciones."
     ]
   ],
   "oponen": [
@@ -34655,6 +34727,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-17",
       "Artículo 17. Contenido de las convocatorias."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title10",
+      "art-43",
+      "Artículo 43. Ingresos del colegio."
     ]
   ],
   "opositor": [
@@ -35615,6 +35693,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-53",
       "Artículo 53. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title5",
+      "art-53",
+      "Artículo 53. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-112",
+      "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
     ]
   ],
   "operatividad": [
@@ -38425,6 +38515,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-5",
+      "Artículo 5. Copias del censo electoral."
     ]
   ],
   "opuestas": [
@@ -38469,6 +38565,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title4",
+      "art-22",
+      "Artículo 22. Potestad de los árbitros para decidir sobr"
     ]
   ],
   "opone": [
@@ -41781,6 +41883,38 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-11",
       "Artículo 11. Métodos de ensayo."
+    ]
+  ],
+  "opti": [
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ]
+  ],
+  "ope": [
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ]
+  ],
+  "oper": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "oponerlas": [
+    [
+      "BOE-A-2003-23646",
+      "title4",
+      "art-22",
+      "Artículo 22. Potestad de los árbitros para decidir sobr"
     ]
   ]
 };

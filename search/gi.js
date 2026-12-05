@@ -453,6 +453,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-6",
       "Artículo 6. Límites de cobertura."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-67",
+      "Artículo 67. Modificación de la Ley de Contratos de las"
     ]
   ],
   "girar": [
@@ -703,6 +709,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "gitana": [
@@ -869,6 +881,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-386",
       "Artículo 386."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title10",
+      "art-48",
+      "Artículo 48. Recaudación de ingresos."
     ]
   ],
   "girarse": [
@@ -1711,6 +1729,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-7",
       "Artículo 7. Coordinación internacional."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ginecologicas": [
@@ -1969,6 +1993,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "giran": [
@@ -2713,6 +2743,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-26",
       "Artículo 26. Modificación del artículo 29 de la Ley 24/"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "gigahertzios": [
@@ -2821,6 +2857,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "gido": [
@@ -2963,6 +3005,14 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "gineta": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

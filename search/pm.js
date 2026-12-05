@@ -335,6 +335,12 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title6",
       "art-12",
       "Artículo 12. Registro de matrículas y documentación de "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "pmp": [
@@ -383,6 +389,14 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title3",
       "art-11",
       "Artículo 11. Determinación del coste de los servicios d"
+    ]
+  ],
+  "pmm": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ]
 };

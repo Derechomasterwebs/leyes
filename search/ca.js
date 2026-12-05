@@ -889,6 +889,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-126",
+      "Artículo 126. Modificación de la Ley 4/1989, de 27 de m"
     ]
   ],
   "carga": [
@@ -6903,6 +6909,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-12",
       "Artículo 12. Bonificaciones por la utilización de línea"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-109",
+      "Artículo 109. Modificación de la Ley 27/1992, de 24 de "
     ]
   ],
   "canarias": [
@@ -9761,6 +9779,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-79",
       "Artículo 79. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación del Código de Comercio, publ"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-135",
+      "Artículo 135. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de informes."
     ]
   ],
   "casos": [
@@ -19037,6 +19085,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-24",
       "Artículo 24. Procedimiento de actuación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-113",
+      "Artículo 113. Actualización de las inscripciones en el "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "cargadores": [
@@ -26503,6 +26563,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-17",
       "Artículo 17. Notificación de incidentes y accidentes en"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "cautelar": [
@@ -36847,6 +36913,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title10",
       "art-187",
       "Artículo 187. Carga y descarga."
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-9",
+      "Artículo 9. Efectos de los informes."
     ]
   ],
   "carecer": [
@@ -47619,6 +47691,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación de la Tasa por Inspecciones y"
     ]
   ],
   "caprina": [
@@ -48427,6 +48505,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-8",
       "Artículo 8. Obligaciones del coordinador de seguridad."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido."
     ]
   ],
   "canas": [
@@ -48833,6 +48917,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-9",
       "Artículo 9. Compensación por riesgo de tipo de interés."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasas por servicios prestados por el Regis"
     ]
   ],
   "campanas": [
@@ -51065,6 +51155,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-78",
       "Artículo 78. Iniciación."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "cancelaran": [
@@ -51469,6 +51565,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-43",
       "Artículo 43. Renuncia al diseño registrado."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-71",
+      "Artículo 71. Modificación del texto articulado de la Le"
     ]
   ],
   "categoria": [
@@ -53575,6 +53677,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-40",
       "Artículo 40. Comunicaciones y visitas de familiares y d"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-46",
+      "Artículo 46. Modificación del texto refundido de la Ley"
     ]
   ],
   "cargan": [
@@ -58125,6 +58233,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-49",
       "Artículo 49. Convocatoria de concursos específicos para"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "calificaciones": [
@@ -68151,6 +68271,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-21",
       "Artículo 21. Desarrollo."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación de la Ley 42/1994, de 30 de "
     ]
   ],
   "cancer": [
@@ -69873,6 +69999,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6",
       "Artículo 6. Daños excluidos."
+    ],
+    [
+      "BOE-A-2003-11266",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "causante": [
@@ -74345,6 +74477,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-15",
       "Artículo 15. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-135",
+      "Artículo 135. Modificación del texto refundido de la Le"
     ]
   ],
   "caducara": [
@@ -74947,6 +75097,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos y procedimiento."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-135",
+      "Artículo 135. Modificación del texto refundido de la Le"
     ]
   ],
   "catastrofes": [
@@ -75573,6 +75729,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-11",
       "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-11",
+      "Artículo 11. De las incorporaciones de crédito y limita"
     ]
   ],
   "candidatura": [
@@ -80217,6 +80379,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimientos simplificado."
     ]
   ],
   "causalidad": [
@@ -80417,6 +80585,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-44",
+      "Artículo 44. Prevención de los incendios forestales."
     ]
   ],
   "capitulos": [
@@ -82513,6 +82687,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-60",
       "Artículo 60. Recurso de anulación."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "carpetas": [
@@ -86909,6 +87089,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-97",
       "Artículo 97. Obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los gastos, actividades u ope"
     ]
   ],
   "cajeros": [
@@ -87789,6 +87975,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-13",
       "Artículo 13. Fusión de cajas de ahorros."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title2",
+      "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
+      "Artículo tercero. Régimen fiscal de entidades dedicadas"
     ]
   ],
   "carta": [
@@ -88951,6 +89149,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-16",
       "Artículo 16. Obligaciones y derechos relativos al Libro"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title4",
+      "art-19",
+      "Artículo 19. Red de alerta."
     ]
   ],
   "camara": [
@@ -93621,6 +93831,72 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-26",
       "Artículo 26. Normas particulares de la zona de protecci"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-47",
+      "Artículo 47. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-67",
+      "Artículo 67. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los Estatutos."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title3",
+      "art-4",
+      "Artículo 4. Colegiados."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title3",
+      "art-5",
+      "Artículo 5. Requisitos de inscripción."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title5",
+      "art-11",
+      "Artículo 11. Requisitos para el ejercicio de la profesi"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-28",
+      "Artículo 28. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title9",
+      "art-40",
+      "Artículo 40. Los servicios de la sede central."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title9",
+      "art-41",
+      "Artículo 41. Los servicios de las demarcaciones."
     ]
   ],
   "caza": [
@@ -94445,6 +94721,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-28",
+      "Artículo 28. Estadística forestal española."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación de la Tasa por Inspecciones y"
     ]
   ],
   "cajas": [
@@ -95673,6 +95967,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6",
       "Artículo 6. Presidencia de la Comisión Interadministrat"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial de los colegios."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-11",
+      "Artículo 11. Junta de Gobierno."
     ]
   ],
   "carmesi": [
@@ -97927,6 +98233,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-21",
+      "Artículo 21. Deslinde de montes de titularidad pública."
     ]
   ],
   "calificarse": [
@@ -99199,6 +99511,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "catastral": [
@@ -104645,6 +104969,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-81",
       "Artículo 81. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-118",
+      "Artículo 118. Modificación de la Ley 2/2000, de 7 de en"
     ]
   ],
   "cancelado": [
@@ -104965,6 +105295,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-30",
       "Artículo 30. Publicación de la resolución de las oposic"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-71",
+      "Artículo 71. Modificación del texto articulado de la Le"
     ]
   ],
   "calculen": [
@@ -105203,6 +105539,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-32",
       "Artículo 32. Deber legal de presentación a inscripción."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title3",
+      "art-21",
+      "Artículo 21. Responsabilidad de los árbitros y de las i"
     ]
   ],
   "carencias": [
@@ -110179,6 +110521,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. Cartas de garantía."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title2",
+      "art-9",
+      "Artículo 9. Forma y contenido del convenio arbitral."
     ]
   ],
   "calculado": [
@@ -111521,6 +111869,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-34",
+      "Artículo 34. Ámbito de aplicación de la Sección 3.a"
     ]
   ],
   "calificaran": [
@@ -111949,6 +112309,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-23",
       "Artículo 23. Consideración urbanística de las zonas de "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-126",
+      "Artículo 126. Modificación de la Ley 4/1989, de 27 de m"
     ]
   ],
   "cautelares": [
@@ -114577,6 +114949,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Valores límite de emisión y Plan nacional d"
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-20",
+      "Artículo 20. Edificaciones."
     ]
   ],
   "capitalizar": [
@@ -116337,6 +116715,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-41",
       "Artículo 41. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación del Código de Comercio, publ"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-135",
+      "Artículo 135. Modificación del texto refundido de la Le"
     ]
   ],
   "caracterizacion": [
@@ -117611,6 +118001,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-79",
       "Artículo 79. Documentación catastral."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-53",
+      "Artículo 53. Integración del personal del Instituto de "
     ]
   ],
   "cancelar": [
@@ -118417,6 +118813,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-42",
       "Artículo 42. Cancelación y modificación de la inscripci"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-88",
+      "Artículo 88. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title14",
+      "art-60",
+      "Artículo 60. Elecciones de los órganos colegiales."
     ]
   ],
   "canalizaciones": [
@@ -120015,6 +120423,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-8",
       "Artículo 8. Aprobación de contenedores existentes que n"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-27-bis",
+      "Artículo 27 bis. Montes de socios."
     ]
   ],
   "cancelen": [
@@ -122985,6 +123399,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-24",
       "Artículo 24. Resolución del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-69",
+      "Artículo 69. Modificación de la Ley 26/1999, de 9 de ju"
     ]
   ],
   "calificada": [
@@ -125905,6 +126325,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "camping": [
@@ -127060,6 +127486,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2012-15656",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-13983",
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
@@ -129087,6 +129519,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones del Bibliotecario y de los Deleg"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
     ]
   ],
   "calendarios": [
@@ -129575,6 +130013,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos para que el acreedor pueda exigi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "carton": [
@@ -129733,6 +130177,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Mesas sectoriales: composición y funciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "capturas": [
@@ -130275,6 +130731,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6-bis",
       "Artículo 6 bis. Uso de los sistemas de identificación a"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-112",
+      "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
     ]
   ],
   "capturaron": [
@@ -131701,6 +132163,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "cargada": [
@@ -132149,6 +132623,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Sede."
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-2",
+      "Artículo 2. Datos disponibles para consulta."
     ]
   ],
   "caldera": [
@@ -133245,6 +133725,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "cartulinas": [
@@ -134799,6 +135291,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-88",
       "Artículo 88. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-85",
+      "Artículo 85. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
     ]
   ],
   "castellana": [
@@ -137135,6 +137645,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Devolución a origen de especímenes CITES vi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-121",
+      "Artículo 121. Fondo de apoyo a la acuicultura en Galici"
     ]
   ],
   "casados": [
@@ -138409,6 +138925,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-31",
       "Artículo 31. Cofinanciación de las viviendas de promoci"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación del Código de Comercio, publ"
     ]
   ],
   "castigado": [
@@ -140113,6 +140635,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-102",
       "Artículo 102. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title4",
+      "art-12",
+      "Artículo 12. Denegación."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-30",
+      "Artículo 30. Disolución."
     ]
   ],
   "cardinal": [
@@ -141845,6 +142379,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2003-10288",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoridad competente española."
     ]
   ],
   "catedratico": [
@@ -142677,6 +143229,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte en ferrocarril metropolitano."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "cautelas": [
@@ -142943,6 +143501,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-97-bis",
       "Artículo 97 bis. Fundamentos de los sistemas de informa"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title1",
+      "art-7",
+      "Artículo 7. Supervisión."
     ]
   ],
   "carecera": [
@@ -143779,6 +144343,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-23",
       "Artículo 23. Cuantía y ejecución de la garantía."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-113",
+      "Artículo 113. Actualización de las inscripciones en el "
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de seguridad."
     ]
   ],
   "cartografico": [
@@ -144039,6 +144615,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-37",
       "Artículo 37. Secretaría Técnica."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "catastrales": [
@@ -147745,6 +148327,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-17",
       "Artículo 17. Cotitularidad."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 29/1987, de 18 de di"
     ]
   ],
   "cambian": [
@@ -150069,6 +150657,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-71",
+      "Artículo 71. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "canones": [
@@ -151393,6 +151993,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-27",
       "Artículo 27. Entrega y cancelación de derechos de emisi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-59",
+      "Artículo 59. Modificación del texto refundido de la Ley"
     ]
   ],
   "campeonato": [
@@ -152691,6 +153297,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-77",
       "Artículo 77. Caducidad."
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de revocación de la declaraci"
     ]
   ],
   "capitalizandolas": [
@@ -153203,6 +153815,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-3",
       "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "captaciones": [
@@ -153805,6 +154423,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-13",
+      "Artículo 13. Montes catalogados de utilidad pública."
     ]
   ],
   "capten": [
@@ -155173,6 +155797,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-15",
       "Artículo 15. Motivos de denegación de registro."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
     ]
   ],
   "calculando": [
@@ -155259,6 +155895,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Instalaciones equipadas con caldera mixta."
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "camino": [
@@ -157623,6 +158265,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos básicos comunes y especificaciones té"
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitud de declaración de utilidad públic"
     ]
   ],
   "cambien": [
@@ -157787,6 +158435,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Licencia de estación de barco (LEB)."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
     ]
   ],
   "catalogada": [
@@ -159143,6 +159797,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación de la Tasa por Inspecciones y"
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado obligatorio."
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-5",
+      "Artículo 5. Trazabilidad."
     ]
   ],
   "callejeras": [
@@ -159503,6 +160175,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "calas": [
@@ -161207,6 +161885,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "calentamiento": [
@@ -163187,6 +163871,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-19",
       "Artículo 19. Comiso y enajenación cautelar."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-126",
+      "Artículo 126. Modificación de la Ley 4/1989, de 27 de m"
+    ],
+    [
+      "BOE-A-2003-15893",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1449-2000-de-",
+      "Artículo primero. Modificación del Real Decreto 1449/20"
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "cargoso": [
@@ -163301,6 +164003,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-85-bis",
       "Artículo 85 bis. Sistemas de información para apoyo a l"
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-8",
+      "Artículo 8. Principios generales."
     ]
   ],
   "calentadas": [
@@ -163593,6 +164301,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Envasado, etiquetado, presentación y public"
+    ],
+    [
+      "BOE-A-2003-13983",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-13983",
+      "title1",
+      "art-2",
+      "Artículo 2. Información obligatoria del etiquetado."
     ]
   ],
   "caracteristicos": [
@@ -163769,6 +164489,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "cajetilla": [
@@ -164809,6 +165535,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-71",
+      "Artículo 71. Modificación del texto articulado de la Le"
     ]
   ],
   "catenaria": [
@@ -166769,6 +167501,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Comité de designación de centros, servicios"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-53",
+      "Artículo 53. Integración del personal del Instituto de "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-54",
+      "Artículo 54. Integración del personal del Instituto de "
     ]
   ],
   "categorizadas": [
@@ -167229,6 +167979,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-10",
+      "Artículo 10. Profesores asociados."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title5",
+      "art-58",
+      "Artículo 58. Extensión, policía y guardería forestal."
     ]
   ],
   "catalogacion": [
@@ -168115,6 +168877,102 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-9",
+      "Artículo 9. Administración local."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-13",
+      "Artículo 13. Montes catalogados de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-15",
+      "Artículo 15. Régimen de usos en el dominio público fore"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-16",
+      "Artículo 16. Catálogo de Montes de Utilidad Pública."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-17",
+      "Artículo 17. Desafectación de montes demaniales."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-18",
+      "Artículo 18. Efectos jurídicos de la inclusión de los m"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-20",
+      "Artículo 20. Investigación y recuperación posesoria de "
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-21",
+      "Artículo 21. Deslinde de montes de titularidad pública."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-22",
+      "Artículo 22. Asientos registrales de montes privados."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-31",
+      "Artículo 31. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-33",
+      "Artículo 33. Proyectos de ordenación de montes y planes"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión de montes catalogados de utilidad "
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-38",
+      "Artículo 38. Fondo de mejoras en montes catalogados."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-39",
+      "Artículo 39. Delimitación del uso forestal en el planea"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-50",
+      "Artículo 50. Mantenimiento y restauración del carácter "
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-63",
+      "Artículo 63. Disposiciones generales."
     ]
   ],
   "catalizadores": [
@@ -169051,6 +169909,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
       "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación del Código Civil en materia d"
     ]
   ],
   "cardiovasculares": [
@@ -169585,6 +170449,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-39",
       "Artículo 39. Tarifas para instalaciones de la categoría"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "calorificos": [
@@ -169865,6 +170735,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Mesas sectoriales: composición y funciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-10",
+      "Artículo 10. Funcionamiento de la Comisión."
     ]
   ],
   "cartucheria": [
@@ -170635,6 +171511,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General de Política Energética y"
+    ],
+    [
+      "BOE-A-2003-18743",
+      "title1",
+      "art-1",
+      "Artículo 1. Departamentos ministeriales competentes."
     ]
   ],
   "cantabrico": [
@@ -171335,6 +172217,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
     ]
   ],
   "camineros": [
@@ -171532,6 +172420,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2003-23935",
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables durante el año"
@@ -171921,6 +172815,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-65",
       "Artículo 65. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-22",
+      "Artículo 22. Asientos registrales de montes privados."
     ]
   ],
   "castigo": [
@@ -173735,6 +174635,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-77",
       "Artículo 77. Suspensión de las sanciones recurridas."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "califica": [
@@ -173941,6 +174847,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "canada": [
@@ -173979,6 +174891,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "castor": [
@@ -174415,6 +175333,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-1848",
+      "title5",
+      "art-13",
+      "Artículo 13. Designación de una o más personas encargad"
     ]
   ],
   "canjearse": [
@@ -176853,6 +177777,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de informes."
     ]
   ],
   "calzado": [
@@ -180181,6 +181111,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
     ]
   ],
   "caballeros": [
@@ -180375,6 +181311,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
     ]
   ],
   "capitalizaciones": [
@@ -181005,6 +181947,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "caudillo": [
@@ -181161,6 +182115,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "cargamentos": [
@@ -181667,6 +182627,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "carbones": [
@@ -181999,6 +182965,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-13",
+      "Artículo 13. Montes catalogados de utilidad pública."
     ]
   ],
   "careciesen": [
@@ -182177,6 +183149,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-126",
+      "Artículo 126. Modificación de la Ley 4/1989, de 27 de m"
     ]
   ],
   "cacle": [
@@ -183625,6 +184603,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-75",
       "Artículo 75. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "catodos": [
@@ -183633,6 +184623,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-75",
       "Artículo 75. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "catodo": [
@@ -183641,6 +184643,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-75",
       "Artículo 75. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "cambiador": [
@@ -184849,6 +185863,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "cansancio": [
@@ -185753,6 +186773,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-35",
       "Artículo 35. Símbolos y elementos contrarios a la memor"
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-3",
+      "Artículo 3. Listas de votación."
     ]
   ],
   "carrero": [
@@ -187903,6 +188929,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "carraixet": [
@@ -187919,6 +188951,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title15",
       "art-21-11",
       "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "caroch": [
@@ -188111,6 +189149,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-16",
+      "Artículo 16. Catálogo de Montes de Utilidad Pública."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-18",
+      "Artículo 18. Efectos jurídicos de la inclusión de los m"
     ]
   ],
   "capte": [
@@ -190015,6 +191065,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Mesas sectoriales: composición y funciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "cayendo": [
@@ -190043,6 +191099,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title22",
       "art-466",
       "Art. 466."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "cambiarlo": [
@@ -190381,6 +191443,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-14",
       "Artículo 14. Financiación de la recogida y gestión de l"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "cateto": [
@@ -190465,6 +191533,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "campoo": [
@@ -190499,6 +191573,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "canillas": [
@@ -190579,6 +191659,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-40",
       "Artículo 40. Requisitos y modo de utilización de la cam"
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de seguridad."
     ]
   ],
   "caed": [
@@ -192679,6 +193765,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title12",
       "art-299",
       "Art. 299."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "calentadores": [
@@ -194023,6 +195115,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-21",
+      "Artículo 21. Deslinde de montes de titularidad pública."
     ]
   ],
   "castana": [
@@ -194031,6 +195129,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-61",
+      "Artículo 61. Cooperativas, empresas e industrias forest"
     ]
   ],
   "capturaran": [
@@ -194697,6 +195801,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-43",
       "Artículo 43. Pruebas a realizar."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "cadavericas": [
@@ -194785,6 +195895,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Maestros de Taller y asimilados, en régimen"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "calentamientos": [
@@ -195347,6 +196463,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "calvi": [
@@ -195515,6 +196637,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "cantoria": [
@@ -195667,6 +196795,174 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-13",
       "Artículo 13. Fusión de cajas de ahorros."
+    ]
+  ],
+  "cab": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "categ": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "calcador": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "calculad": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "can": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "calc": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "carrascosa": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "cairos": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "calvia": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "castellbo": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "campdor": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "cabre": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "casicas": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "canaveras": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "casablanca": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "caya": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "castillnonroy": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "cardenete": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "campolugar": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "calvache": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "cabrillas": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ]
 };

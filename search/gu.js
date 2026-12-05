@@ -1491,6 +1491,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-28",
       "Artículo 28. Competencia para la imposición de sancione"
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title6",
+      "art-24",
+      "Artículo 24. Cese de los beneficios de la protección te"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-4-2000-de-1",
+      "Artículo segundo. Modificación de la Ley Orgánica 4/200"
     ]
   ],
   "guias": [
@@ -7909,6 +7927,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-8",
       "Artículo 8. Adaptaciones y ajustes razonables."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-70",
+      "Artículo 70. Comercialización de juegos de titularidad "
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title1",
+      "art-3",
+      "Artículo 3. Arbitraje internacional."
     ]
   ],
   "guie": [
@@ -10199,6 +10235,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-34",
       "Artículo 34. Nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "guarderia": [
@@ -10363,6 +10411,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title5",
+      "art-58",
+      "Artículo 58. Extensión, policía y guardería forestal."
     ]
   ],
   "gubernamental": [
@@ -10927,6 +10981,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias de los cursos de formación pa"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-135",
+      "Artículo 135. Modificación del texto refundido de la Le"
     ]
   ],
   "gubernativos": [
@@ -11043,6 +11103,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-109",
       "Artículo 109. Relaciones con las Administraciones Públi"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones."
     ]
   ],
   "guardias": [
@@ -12867,6 +12933,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-general-sobre-i",
       "Artículo primero. Modificación del Reglamento general s"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "guinovart": [
@@ -13005,6 +13077,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-10",
       "Artículo 10. Subvenciones para facilitar la movilidad g"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimotercero-fomento-de-energias-renovables",
+      "Artículo decimotercero. Fomento de energías renovables."
     ]
   ],
   "guarismos": [
@@ -13463,6 +13541,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "guadalquivir": [
@@ -13945,6 +14029,30 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitación del ámbito territorial de las "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-124",
+      "Artículo 124. Régimen transitorio de la transferencia d"
     ]
   ],
   "guardan": [
@@ -14149,6 +14257,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "guardado": [
@@ -15483,6 +15597,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "guiando": [
@@ -15529,6 +15649,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-revision-y-actualizacion-de-",
       "Artículo único. Aprobación de la revisión y actualizaci"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "guardarlos": [
@@ -16045,6 +16177,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "guarroman": [
@@ -16069,6 +16207,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "gurullon": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

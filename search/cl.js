@@ -12417,6 +12417,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-12",
+      "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-5",
+      "Artículo 5. Trazabilidad."
     ]
   ],
   "clases": [
@@ -16539,6 +16557,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-55",
       "Artículo 55. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Ayuda al Desarrollo."
     ]
   ],
   "climatica": [
@@ -19931,6 +19955,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro general de explotaciones ganaderas"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "clemencia": [
@@ -20865,6 +20895,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Del ámbito de actuación y funciones del Cen"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal del Cuerpo Naci"
     ]
   ],
   "clasificado": [
@@ -25435,6 +25471,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-40",
       "Artículo 40. Comités de transfusión."
+    ],
+    [
+      "BOE-A-2003-11266",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de indicación y prioridad clínica"
     ]
   ],
   "cliches": [
@@ -28451,6 +28493,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-42",
       "Artículo 42. Recuperación del coste de los servicios de"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "climaticamente": [
@@ -29465,6 +29513,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-25",
       "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "climaticos": [
@@ -30301,6 +30355,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-30",
       "Artículo 30. Normativa de funcionamiento interno."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48",
+      "Artículo 48. Planificación para la prevención y defensa"
     ]
   ],
   "clarificar": [
@@ -30883,6 +30943,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title9",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "clausurar": [
@@ -31025,6 +31091,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "cl2020m": [
@@ -31087,6 +31159,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-69",
       "Artículo 69. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-66",
+      "Artículo 66. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "cltp": [
@@ -31107,6 +31185,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-77",
       "Artículo 77. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-74",
+      "Artículo 74. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "climatologicos": [
@@ -31263,6 +31347,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title34",
       "art-21-9",
       "Artículo 21. Medidas relativas a los aprovechamientos d"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-8",
+      "Artículo 8. Lugares a los que se debe facilitar el acce"
     ]
   ],
   "climatologico": [
@@ -32249,6 +32345,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-71",
       "Artículo 71. Clausura o cierre del biobanco."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-8",
+      "Artículo 8. Lugares a los que se debe facilitar el acce"
     ]
   ],
   "climate": [
@@ -32435,6 +32543,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-41",
+      "Artículo 41. Plan Nacional de Actuaciones Prioritarias "
     ]
   ],
   "cl2012m": [

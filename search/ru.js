@@ -1877,6 +1877,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-29",
       "Artículo 29. Prescripciones relativas al mantenimiento."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "ruct": [
@@ -2891,6 +2897,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-86",
       "Artículo 86. Sustitución por el farmacéutico."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-6",
+      "Artículo 6. Datos de carácter personal."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-tercero-modificacion-del-codigo-civil",
+      "Artículo tercero. Modificación del Código Civil."
     ]
   ],
   "rurales": [
@@ -4097,6 +4121,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-25",
       "Artículo 25. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-69",
+      "Artículo 69. Modificación de la Ley 26/1999, de 9 de ju"
     ]
   ],
   "ruptura": [
@@ -4709,6 +4739,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-75",
       "Artículo 75. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-72",
+      "Artículo 72. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-10185",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 6/1998, de 13 de abr"
     ]
   ],
   "rusticos": [
@@ -5203,6 +5245,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-63",
       "Artículo 63. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-60",
+      "Artículo 60. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "ruedas": [
@@ -5829,6 +5877,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "rubi": [
@@ -6767,6 +6821,60 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-28",
       "Artículo 28. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-4",
+      "Artículo 4. Atribuciones competenciales."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-5",
+      "Artículo 5. Información."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title2",
+      "art-10",
+      "Artículo 10. Zonas de servidumbre acústica."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title2",
+      "art-14",
+      "Artículo 14. Identificación de los mapas de ruido."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title2",
+      "art-15",
+      "Artículo 15. Fines y contenido de los mapas."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title2",
+      "art-16",
+      "Artículo 16. Revisión de los mapas."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-22",
+      "Artículo 22. Identificación de los planes."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title4",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "rumores": [
@@ -7261,6 +7369,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-5",
       "Artículo 5. Cambios en la estructura de la CNAE-2009."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title2",
+      "art-15",
+      "Artículo 15. Competencias específicas en materia de tra"
     ]
   ],
   "ruidos": [
@@ -7431,6 +7545,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-65",
+      "Artículo 65. Incentivos por las externalidades ambienta"
     ]
   ],
   "rumania": [
@@ -7925,6 +8051,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimoquinto-acceso-de-las-personas-discapacitadas-",
+      "Artículo decimoquinto. Acceso de las personas discapaci"
     ]
   ],
   "rutinarios": [
@@ -8083,6 +8215,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-75",
       "Artículo 75. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "ruminal": [
@@ -8527,6 +8671,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-7",
       "Artículo 7. Investigación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-54",
+      "Artículo 54. Integración del personal del Instituto de "
     ]
   ],
   "ruices": [

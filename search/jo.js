@@ -3633,6 +3633,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "jornales": [
@@ -3757,6 +3763,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "joiosa": [
@@ -3823,6 +3835,22 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title3",
       "art-17",
       "Artículo 17. Operaciones de UAS en categoría «específic"
+    ]
+  ],
+  "jordi": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "jodar": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

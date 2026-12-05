@@ -7993,6 +7993,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2003-18743",
+      "title1",
+      "art-1",
+      "Artículo 1. Departamentos ministeriales competentes."
     ]
   ],
   "vigilar": [
@@ -22365,6 +22371,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-19",
       "Artículo 19. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación del Código Civil en materia d"
     ]
   ],
   "vinculada": [
@@ -27411,6 +27423,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-42",
       "Artículo 42. Trazabilidad."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-6",
+      "Artículo 6. Zonas y períodos de navegación."
     ]
   ],
   "vinculos": [
@@ -32891,6 +32909,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-36",
       "Artículo 36. Elecciones."
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "vigesimoquinta": [
@@ -33813,6 +33837,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-94",
       "Artículo 94. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-91",
+      "Artículo 91. Retenciones a practicar a las Entidades lo"
     ]
   ],
   "violacion": [
@@ -37857,6 +37887,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-22",
       "Artículo 22. Funciones del Director."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-36",
+      "Artículo 36. Competencias de las Juntas Rectoras."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title11",
+      "art-51",
+      "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones."
     ]
   ],
   "vinculo": [
@@ -41215,6 +41269,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-100",
       "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2004-1303",
+      "title1",
+      "art-6",
+      "Artículo 6. Homologación en el supuesto de modificación"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-40",
+      "Artículo 40. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-97",
+      "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-44",
+      "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-22",
+      "Artículo 22. Régimen de la asistencia sanitaria de los "
     ]
   ],
   "videoconferencia": [
@@ -43361,6 +43445,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "vial": [
@@ -44439,6 +44529,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "vicepresidentes": [
@@ -46721,6 +46817,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Subsecretaría de Industria, Turismo y Come"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "vicepresidencia": [
@@ -49577,6 +49679,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Pólizas con recargo obligatorio a favor del"
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-11",
+      "Artículo 11. Profesores eméritos."
     ]
   ],
   "vincula": [
@@ -52381,6 +52489,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Entrada."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title4",
+      "art-9",
+      "Artículo 9. Derechos."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-36",
+      "Artículo 36. Competencias de las Juntas Rectoras."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title3",
+      "art-10",
+      "Artículo 10. Procedimiento de evacuación."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title4",
+      "art-13",
+      "Artículo 13. Registro."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title5",
+      "art-21",
+      "Artículo 21. Reagrupación familiar."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-29",
+      "Artículo 29. Tramitación de trabajos."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido."
     ]
   ],
   "viniese": [
@@ -52593,6 +52743,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2003-23191",
+      "title1",
+      "art-6",
+      "Artículo 6. Cuantía de las pensiones objeto de integrac"
     ]
   ],
   "viables": [
@@ -53147,6 +53303,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-53",
       "Artículo 53. Servicios adicionales."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-18",
+      "Artículo 18. Intervención administrativa sobre los emis"
     ]
   ],
   "vincular": [
@@ -53707,6 +53869,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-25",
       "Artículo 25. Cumplimiento de los valores límite de inmi"
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-4",
+      "Artículo 4. Atribuciones competenciales."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title2",
+      "art-12",
+      "Artículo 12. Valores límite de inmisión y emisión."
     ]
   ],
   "visitas": [
@@ -56201,6 +56375,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-3",
+      "Artículo 3. Técnicas que dan lugar a una modificación g"
     ]
   ],
   "viaductos": [
@@ -57599,6 +57779,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-36",
       "Artículo 36. Obras e instalaciones permitidas."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-54-bis",
+      "Artículo 54 bis. Acceso público."
     ]
   ],
   "viajero": [
@@ -59827,6 +60013,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-16",
       "Artículo 16. Ingresos por acceso a las colecciones y ce"
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-12",
+      "Artículo 12. Profesores visitantes."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-22",
+      "Artículo 22. Retribuciones de los profesores visitantes"
+    ],
+    [
+      "BOE-A-2003-21539",
+      "title5",
+      "art-18",
+      "Artículo 18. Ingresos por acceso a las colecciones y ce"
     ]
   ],
   "visuales": [
@@ -60263,6 +60467,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-12",
       "Artículo 12. Derechos y deberes del tutor académico de "
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-6",
+      "Artículo 6. Zonas y períodos de navegación."
     ]
   ],
   "videojuegos": [
@@ -60549,6 +60759,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Mesas sectoriales: composición y funciones."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "videomagneticos": [
@@ -63203,6 +63431,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-3",
+      "Artículo 3. Listas de votación."
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos en las listas de votación."
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-5",
+      "Artículo 5. Copias del censo electoral."
     ]
   ],
   "violencias": [
@@ -64651,6 +64897,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-41",
       "Artículo 41. Usuarios de la información."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title5",
+      "art-48",
+      "Artículo 48. Información de la evolución de la Deuda de"
     ]
   ],
   "vinieren": [
@@ -65261,6 +65513,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-24",
       "Artículo 24. Procedimiento de actuación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-124",
+      "Artículo 124. Régimen transitorio de la transferencia d"
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-5",
+      "Artículo 5. Copias del censo electoral."
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-vigesimo-contratacion-a-plazo-de-energia-electrica",
+      "Artículo vigésimo. Contratación a plazo de energía eléc"
     ]
   ],
   "vinculaciones": [
@@ -65801,6 +66077,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Sindicato de cuotapartícipes."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-9",
+      "Artículo 9. Efectos de los informes."
     ]
   ],
   "viese": [
@@ -65851,6 +66139,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Expedientes de regulación temporal de emple"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "vigilaran": [
@@ -66451,6 +66745,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "virus": [
@@ -66807,6 +67107,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-3",
+      "Artículo 3. Técnicas que dan lugar a una modificación g"
     ]
   ],
   "visibilidad": [
@@ -67631,6 +67937,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-6",
+      "Artículo 6. Zonas y períodos de navegación."
     ]
   ],
   "viario": [
@@ -67963,6 +68275,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-7",
       "Artículo 7. Servidumbre acústica."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title2",
+      "art-10",
+      "Artículo 10. Zonas de servidumbre acústica."
     ]
   ],
   "vialidad": [
@@ -68537,6 +68861,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-31",
       "Artículo 31. Garantías de información."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title18",
+      "art-65",
+      "Artículo 65. Contenidos del Boletín de Información, de "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "vicesecretaria": [
@@ -69099,6 +69435,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Componentes del Inventario Español del Patr"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title1",
+      "art-5",
+      "Artículo 5. Administración."
     ]
   ],
   "videos": [
@@ -69485,6 +69833,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los gastos, actividades u ope"
     ]
   ],
   "victimizacion": [
@@ -70497,6 +70851,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "vierte": [
@@ -71003,6 +71363,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
       "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 19/1991, de 6 de jun"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-69",
+      "Artículo 69. Modificación de la Ley 26/1999, de 9 de ju"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-17",
+      "Artículo 17. Pensión de viudedad."
     ]
   ],
   "videollamada": [
@@ -72119,6 +72497,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación del Código Civil en materia d"
     ]
   ],
   "viuda": [
@@ -72316,6 +72700,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2003-23935",
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de los complementos para la"
@@ -73105,6 +73495,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vientos": [
@@ -73287,6 +73683,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los particulares y entes pú"
     ]
   ],
   "vigesimoprimera": [
@@ -73331,6 +73739,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-261",
       "Artículo 261. Memoria abreviada."
+    ],
+    [
+      "BOE-A-2003-10185",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 27/1992, de 24 de no"
     ]
   ],
   "vierta": [
@@ -73425,6 +73839,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-4",
       "Artículo 4. Fines y funciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "vitaminas": [
@@ -73693,6 +74113,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-86",
       "Artículo 86. Acceso a los servicios de transporte de vi"
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-5",
+      "Artículo 5. Validez del pasaporte."
     ]
   ],
   "virgen": [
@@ -73827,6 +74253,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "vivero": [
@@ -74393,6 +74825,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-71",
       "Artículo 71. Verificación de la variedad."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-38",
+      "Artículo 38. Plazo de validez."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title4",
+      "art-60",
+      "Artículo 60. Competencias sancionadoras."
     ]
   ],
   "vid": [
@@ -74551,6 +74995,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "visitados": [
@@ -75429,6 +75879,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title2",
+      "art-14",
+      "Artículo 14. Identificación de los mapas de ruido."
     ]
   ],
   "vigesimocuarta": [
@@ -77457,6 +77919,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "vigesimosegunda": [
@@ -78073,6 +78541,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-40",
       "Artículo 40. Comunicaciones y visitas de familiares y d"
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "viceconsejeria": [
@@ -78185,6 +78659,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-22",
       "Artículo 22. Entrega de piezas de caza por los cazadore"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación de la Tasa por Inspecciones y"
     ]
   ],
   "vianda": [
@@ -78929,6 +79409,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-13",
+      "Artículo 13. Montes catalogados de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "viticultoras": [
@@ -79219,6 +79711,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "vinicolas": [
@@ -79909,6 +80413,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "viejo": [
@@ -80333,6 +80843,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-22",
       "Artículo 22. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-44",
+      "Artículo 44. Programa de fomento del empleo para el año"
     ]
   ],
   "viejos": [
@@ -80353,6 +80869,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos adicionales en comarcas o unida"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "visara": [
@@ -80997,6 +81525,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "vilafranca": [
@@ -81139,6 +81673,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "viguetas": [
@@ -81595,6 +82135,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
     [
       "BOE-A-2006-1916",
       "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
     ]
@@ -84049,6 +84595,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "villagonzalo": [
@@ -84057,6 +84609,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "viole": [
@@ -84587,6 +85145,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "articulo-cuarenta-y-cuatro",
       "Artículo cuarenta y cuatro."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-19",
+      "Artículo 19. Órganos y cargos."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-29",
+      "Artículo 29. La Junta de Decanos."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-38",
+      "Artículo 38. Los decanos de las demarcaciones."
     ]
   ],
   "vicedecano": [
@@ -84835,6 +85411,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-34",
+      "Artículo 34. Las Juntas Rectoras de las demarcaciones."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-35",
+      "Artículo 35. Miembros y régimen de funcionamiento de la"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-11",
+      "Artículo 11. Junta de Gobierno."
     ]
   ],
   "vigesimosexta": [
@@ -85421,6 +86015,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-113",
       "Artículo 113. Gastos previsibles de asistencia sanitari"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "vitrina": [
@@ -86261,6 +86861,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "villamayor": [
@@ -86333,6 +86939,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "villarquemado": [
@@ -86653,6 +87265,70 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "villegas": [
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ]
+  ],
+  "viv": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "vig": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "vincamet": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "vinyals": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "vincament": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "vilasec": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "vinteun": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ]
 };

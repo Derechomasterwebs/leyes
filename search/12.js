@@ -72,5 +72,13 @@ window.BOE_SEARCH_SHARDS["12"] = {
       "art-5",
       "Artículo 5. Concesión de un crédito extraordinario en e"
     ]
+  ],
+  "121bis": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
+    ]
   ]
 };

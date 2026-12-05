@@ -859,6 +859,12 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title3",
       "art-11",
       "Artículo 11. Aprobación y difusión de la carta de servi"
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-5",
+      "Artículo 5. Iniciación."
     ]
   ],
   "wwwx": [

@@ -741,6 +741,18 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-11265",
+      "title1",
+      "art-1",
+      "Artículo 1. Toma de muestras para el control oficial."
+    ],
+    [
+      "BOE-A-2003-11265",
+      "title1",
+      "art-2",
+      "Artículo 2. Preparación de muestras y métodos de anális"
     ]
   ]
 };

@@ -10349,6 +10349,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-13",
       "Artículo 13. El Ejército de Tierra, la Armada y el Ejér"
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title1",
+      "art-3",
+      "Artículo 3. Vocales."
     ]
   ],
   "localizarse": [
@@ -11333,6 +11339,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-27",
       "Artículo 27. Disolución."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "logisticas": [
@@ -12023,6 +12035,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-33",
       "Artículo 33. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-70",
+      "Artículo 70. Comercialización de juegos de titularidad "
     ]
   ],
   "logopedas": [
@@ -14121,6 +14145,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto de la ley y definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "longitud": [
@@ -15725,6 +15755,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-10-7",
       "Artículo 10. Obligaciones de las usuarias y usuarios."
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "lo3": [
@@ -16215,6 +16251,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-10",
       "Artículo 10. Mutuas y cooperativas a prima variable."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title2",
+      "art-6",
+      "Artículo 6. Otros deberes de productores y distribuidor"
     ]
   ],
   "logo": [
@@ -16731,6 +16773,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-14",
       "Artículo 14. Primera venta."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-112",
+      "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
     ]
   ],
   "logrono": [
@@ -17029,6 +17077,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "localmente": [
@@ -18151,6 +18205,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "loreto": [
@@ -18897,6 +18957,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "loco": [
@@ -19235,6 +19301,14 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "loranca": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

@@ -11357,6 +11357,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-55",
       "Artículo 55. Realización del ensayo de identificación."
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitud de declaración de utilidad públic"
     ]
   ],
   "multidisciplinares": [
@@ -16459,6 +16465,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-19",
+      "Artículo 19. Prestaciones familiares de la Seguridad So"
     ]
   ],
   "muerte": [
@@ -22337,6 +22355,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-47",
+      "Artículo 47. Trabajos de extinción."
     ]
   ],
   "multilaterales": [
@@ -27767,6 +27791,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
     ]
   ],
   "mutual": [
@@ -29697,6 +29727,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-18",
       "Artículo 18. Fondo de garantía."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-62",
+      "Artículo 62. Tasas."
     ]
   ],
   "multimedia": [
@@ -29837,6 +29873,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Datos objeto de conservación."
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title1",
+      "art-2",
+      "Artículo 2. Centro de Información y Red de Creación de "
     ]
   ],
   "murales": [
@@ -30633,6 +30675,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Instalaciones equipadas con caldera mixta."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-72",
+      "Artículo 72. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-85",
+      "Artículo 85. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-94",
+      "Artículo 94. Aplicación de las garantías de financiació"
     ]
   ],
   "mutilacion": [
@@ -31157,6 +31217,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "mutualismo": [
@@ -35371,6 +35449,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-101",
       "Artículo 101. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-98",
+      "Artículo 98. Cotización a las Mutualidades Generales de"
     ]
   ],
   "mutilaciones": [
@@ -35993,6 +36077,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-101",
       "Artículo 101. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-98",
+      "Artículo 98. Cotización a las Mutualidades Generales de"
     ]
   ],
   "multiplicara": [
@@ -36985,6 +37075,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-75",
       "Artículo 75. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-72",
+      "Artículo 72. Participación de los municipios en los tri"
     ]
   ],
   "multigrupo": [
@@ -37215,6 +37317,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación del Código de Comercio, publ"
     ]
   ],
   "multado": [
@@ -37659,6 +37767,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "muelle": [
@@ -38641,6 +38755,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "multiplicados": [
@@ -39975,6 +40095,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2004-2123",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "museisticos": [
@@ -40085,6 +40211,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. La colección."
+    ],
+    [
+      "BOE-A-2003-21539",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico y autonomía."
     ]
   ],
   "museistico": [
@@ -40147,6 +40279,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-2",
       "Artículo 2. Objetivos, fines y funciones."
+    ],
+    [
+      "BOE-A-2003-21539",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y fines."
     ]
   ],
   "museograficos": [
@@ -40503,6 +40641,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo quinto. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title2",
+      "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
+      "Artículo tercero. Régimen fiscal de entidades dedicadas"
     ]
   ],
   "mutilados": [
@@ -40814,6 +40958,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title4",
+      "art-45",
+      "Artículo 45. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-37",
+      "Artículo 37. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2003-23935",
       "title4",
       "art-45",
       "Artículo 45. Pensiones no concurrentes del extinguido S"
@@ -42859,6 +43015,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimoquinto-acceso-de-las-personas-discapacitadas-",
+      "Artículo decimoquinto. Acceso de las personas discapaci"
     ]
   ],
   "muestrarios": [
@@ -43113,6 +43275,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Empleos."
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title2",
+      "art-8",
+      "Artículo 8. Vocales."
     ]
   ],
   "muestreos": [
@@ -43271,6 +43439,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-14",
       "Artículo 14. Control según el artículo VI del Convenio "
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-11",
+      "Artículo 11. Muestreos ambientales específicos."
     ]
   ],
   "mudas": [
@@ -43979,6 +44153,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "multiprovincial": [
@@ -44481,6 +44661,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-28",
       "Artículo 28. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "multidisciplinario": [
@@ -44953,6 +45139,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Protección del patrimonio cinematográfico y"
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title2",
+      "art-6",
+      "Artículo 6. Juntas Superiores."
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title2",
+      "art-8",
+      "Artículo 8. Vocales."
     ]
   ],
   "multipropiedad": [
@@ -45423,6 +45621,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-40",
       "Artículo 40. Cuerpo de Músicas Militares."
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title2",
+      "art-8",
+      "Artículo 8. Vocales."
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias."
     ]
   ],
   "multiusuario": [
@@ -45821,6 +46031,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades del contrato territorial."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-60",
+      "Artículo 60. Fundaciones y asociaciones de carácter for"
     ]
   ],
   "multirriesgo": [
@@ -46547,6 +46763,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-4",
+      "Artículo 4. Multifuncionalidad de los montes."
     ]
   ],
   "multilingue": [
@@ -46757,6 +46985,22 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "munpal": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "mur": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

@@ -673,6 +673,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-34",
+      "Artículo 34. Requisitos para la determinación o modific"
     ]
   ],
   "evaluacion": [
@@ -7625,6 +7631,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-129",
       "Artículo 129. Objeto y estructura."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión de montes catalogados de utilidad "
     ]
   ],
   "evaluara": [
@@ -11115,6 +11127,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-3",
       "Artículo 3. Pérdida de beneficios."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-48",
+      "Artículo 48. Confidencialidad."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-6",
+      "Artículo 6. Zonas y períodos de navegación."
     ]
   ],
   "evaluado": [
@@ -11999,6 +12023,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Funcionarios de carrera de Cuerpos docentes"
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-8",
+      "Artículo 8. Principios generales."
     ]
   ],
   "evaluativo": [
@@ -14409,6 +14439,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-37",
       "Artículo 37. Fases del proceso selectivo."
+    ],
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-8",
+      "Artículo 8. Evaluación."
     ]
   ],
   "evaluaciones": [
@@ -16525,6 +16561,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-29",
       "Artículo 29. Procedimiento de otorgamiento de las autor"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-71",
+      "Artículo 71. Modificación del texto articulado de la Le"
     ]
   ],
   "evaluen": [
@@ -18199,6 +18241,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones del Bibliotecario y de los Deleg"
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de revocación de la declaraci"
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-9",
+      "Artículo 9. Efectos de los informes."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición de desplazado."
     ]
   ],
   "evacuara": [
@@ -18345,6 +18405,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-21",
       "Artículo 21. Informes del Consejo de Universidades."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-135",
+      "Artículo 135. Modificación del texto refundido de la Le"
     ]
   ],
   "evidente": [
@@ -18785,6 +18851,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-66",
       "Artículo 66. Sanción de separación."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title2",
+      "art-4",
+      "Artículo 4. Información que debe remitirse a la Adminis"
     ]
   ],
   "evaporada": [
@@ -20519,6 +20591,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-13",
+      "Artículo 13. Montes catalogados de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimotercero-fomento-de-energias-renovables",
+      "Artículo decimotercero. Fomento de energías renovables."
     ]
   ],
   "evitarse": [
@@ -25127,6 +25211,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones que entraña la autorización."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 16/2001, de 21 de n"
     ]
   ],
   "evacuarse": [
@@ -25921,6 +26011,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-24",
       "Artículo 24. Comercialización de carne de reses lidiada"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación de la Tasa por Inspecciones y"
     ]
   ],
   "evaluativos": [
@@ -27043,6 +27139,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-46",
       "Artículo 46. Tarifas de acceso a la red postal por los "
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas administrativas de reacción para g"
     ]
   ],
   "eventulaes": [

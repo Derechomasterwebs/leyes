@@ -655,6 +655,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General de Política de la Pequeñ"
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title1",
+      "art-2",
+      "Artículo 2. Centro de Información y Red de Creación de "
     ]
   ],
   "pymes": [
@@ -1203,6 +1209,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-2",
       "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-94",
+      "Artículo 94. Modificación de la Ley 55/1999, de 29 de d"
     ]
   ],
   "pygmaeus": [

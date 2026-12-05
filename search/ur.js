@@ -5521,6 +5521,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-46",
       "Artículo 46. Ejercicio del voto y escrutinio."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title14",
+      "art-60",
+      "Artículo 60. Elecciones de los órganos colegiales."
     ]
   ],
   "urbano": [
@@ -9749,6 +9755,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2003-10185",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 6/1998, de 13 de abr"
     ]
   ],
   "urbanisticos": [
@@ -11823,6 +11835,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-9",
+      "Artículo 9. Administración local."
     ]
   ],
   "urbanas": [
@@ -14125,6 +14143,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "urgell": [
@@ -14139,6 +14163,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "uranio": [
@@ -14249,6 +14279,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "articulo-vigesimo-quinto-fondo-para-la-financiacion-de-las-a",
       "Artículo vigésimo quinto. Fondo para la financiación de"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title2",
+      "art-4",
+      "Artículo 4. Información que debe remitirse a la Adminis"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-8",
+      "Artículo 8. Lugares a los que se debe facilitar el acce"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-9",
+      "Artículo 9. Lugares adicionales a los que se debe facil"
     ]
   ],
   "urola": [
@@ -14467,6 +14521,14 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "urgellet": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

@@ -6597,6 +6597,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-5",
       "Artículo 5. Seguimiento de los buques que penetren en l"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones."
     ]
   ],
   "sector": [
@@ -9087,6 +9093,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito geográfico de competencias de las Ca"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-16",
+      "Artículo 16. Acceso controlado."
     ]
   ],
   "seran": [
@@ -37501,6 +37513,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-80",
       "Artículo 80. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13983",
+      "title1",
+      "art-2",
+      "Artículo 2. Información obligatoria del etiquetado."
     ]
   ],
   "separar": [
@@ -46617,6 +46641,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-79",
       "Artículo 79. Documentación catastral."
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "seguras": [
@@ -47009,6 +47039,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "secundarias": [
@@ -47361,6 +47397,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Publicidad de la calificación de las pelícu"
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
     ]
   ],
   "septiembre": [
@@ -51961,6 +52003,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-11",
+      "Artículo 11. Profesores eméritos."
     ]
   ],
   "serie": [
@@ -56081,6 +56129,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "semestral": [
@@ -62137,6 +62191,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-70",
       "Artículo 70. Necesidad de procedimientos sancionadores."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-21",
+      "Artículo 21. Información y actuaciones en caso de accid"
     ]
   ],
   "secreto": [
@@ -63407,6 +63467,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "secretos": [
@@ -64255,6 +64321,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-15",
       "Artículo 15. Dirección efectiva de las entidades asegur"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 41/1998, de 9 de dic"
     ]
   ],
   "setecientos": [
@@ -67505,6 +67577,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-9",
+      "Artículo 9. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido."
     ]
   ],
   "seguros": [
@@ -74265,6 +74349,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-11",
       "Artículo 11. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title9",
+      "art-41",
+      "Artículo 41. Los servicios de las demarcaciones."
     ]
   ],
   "selectivas": [
@@ -78577,6 +78667,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-15",
       "Artículo 15. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-21539",
+      "title5",
+      "art-17",
+      "Artículo 17. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "seleccionan": [
@@ -79927,6 +80029,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-24",
       "Artículo 24. Transformación, fusión, escisión y agrupac"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title7",
+      "art-41",
+      "Artículo 41. Motivos."
     ]
   ],
   "separase": [
@@ -80935,6 +81043,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-63",
       "Artículo 63. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-34",
+      "Artículo 34. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-25",
+      "Artículo 25. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-60",
+      "Artículo 60. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-61",
+      "Artículo 61. Modificación de la Ley 17/1999, de 18 de m"
     ]
   ],
   "sextuplo": [
@@ -89711,6 +89843,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-6",
       "Artículo 6. Trabajadores destinados al enclave."
+    ],
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad."
+    ],
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
     ]
   ],
   "sensibilidad": [
@@ -90037,6 +90187,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title2",
+      "art-8",
+      "Artículo 8. Fijación de objetivos de calidad acústica."
     ]
   ],
   "senalaran": [
@@ -90339,6 +90495,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Proyecto de la instalación de almacenamient"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48",
+      "Artículo 48. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title5",
+      "art-30",
+      "Artículo 30. Forma de las actuaciones arbitrales."
     ]
   ],
   "serian": [
@@ -90545,6 +90719,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-17-bis",
       "Artículo 17 bis. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-8",
+      "Artículo 8. Órgano gestor del Fondo."
     ]
   ],
   "segregacion": [
@@ -91417,6 +91597,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-47",
       "Artículo 47. Solicitud y procedimiento."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-18-bis",
+      "Artículo 18 bis. Segregación de fincas parcialmente afe"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-26",
+      "Artículo 26. Límite a la segregación de montes."
     ]
   ],
   "secundario": [
@@ -93375,6 +93567,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-56",
       "Artículo 56. Fondo para la concesión de microcréditos p"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title5",
+      "art-55",
+      "Artículo 55. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title5",
+      "art-56",
+      "Artículo 56. Fondo para la concesión de microcréditos p"
     ]
   ],
   "sensibles": [
@@ -94139,6 +94343,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "separables": [
@@ -95539,6 +95749,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-37",
       "Artículo 37. Régimen general de funcionamiento de los ó"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-31",
+      "Artículo 31. El Comité de Deontología."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-32",
+      "Artículo 32. La Comisión de Admisión."
     ]
   ],
   "senalamiento": [
@@ -98825,6 +99047,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-42",
       "Artículo 42. Trazabilidad."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-47",
+      "Artículo 47. Trabajos de extinción."
     ]
   ],
   "serviran": [
@@ -99349,6 +99577,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-69",
       "Artículo 69. Suministro de información a la Dirección G"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title10",
+      "art-47",
+      "Artículo 47. Fondos de reserva."
     ]
   ],
   "secuencia": [
@@ -99669,6 +99903,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-2",
       "Artículo 2. El sistema de información del Ministerio Fi"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-48",
+      "Artículo 48. Confidencialidad."
     ]
   ],
   "seleccionadas": [
@@ -100415,6 +100655,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-93-bis",
       "Artículo 93 bis. Sistema de precios seleccionados."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-44",
+      "Artículo 44. Prevención de los incendios forestales."
     ]
   ],
   "segundas": [
@@ -104073,6 +104319,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-24",
       "Artículo 24. Circulación comunitaria e importación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "secado": [
@@ -105299,6 +105557,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "separador": [
@@ -105585,6 +105849,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Estructura y contenido de las cartas de ser"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "selladas": [
@@ -107205,6 +107475,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-50",
       "Artículo 50. Examen de fondo."
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-10",
+      "Artículo 10. Certificaciones del consorcio o del órgano"
     ]
   ],
   "seminaristas": [
@@ -107895,6 +108171,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-2",
       "Artículo 2. Retribuciones especiales por sustituciones "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
     ]
   ],
   "servidos": [
@@ -109727,6 +110009,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-66",
       "Artículo 66. Organización del biobanco."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-31",
+      "Artículo 31. El Comité de Deontología."
     ]
   ],
   "seleccionaran": [
@@ -110489,6 +110777,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-13",
       "Artículo 13. Intensidad del daño."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "segreguen": [
@@ -110559,6 +110853,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-18-bis",
+      "Artículo 18 bis. Segregación de fincas parcialmente afe"
     ]
   ],
   "segregarse": [
@@ -110665,6 +110965,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. Los Colegios Profesionales. Ámbito territor"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-85",
+      "Artículo 85. Modificación de la Ley 53/2002, de 30 de d"
     ]
   ],
   "segregue": [
@@ -110823,6 +111129,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2004-511",
+      "title2",
+      "art-5",
+      "Artículo 5. Deberes de los distribuidores."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title2",
+      "art-6",
+      "Artículo 6. Otros deberes de productores y distribuidor"
     ]
   ],
   "semejante": [
@@ -111137,6 +111455,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-74",
       "Artículo 74. Infracciones."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title1",
+      "art-5",
+      "Artículo 5. Notificaciones, comunicaciones y cómputo de"
     ]
   ],
   "sectorialmente": [
@@ -112225,6 +112549,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title5",
+      "art-57",
+      "Artículo 57. Formación y divulgación forestal."
     ]
   ],
   "seittsa": [
@@ -114381,6 +114717,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-92",
       "Artículo 92. Declaración de situación excepcional por s"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "sequia": [
@@ -116679,6 +117021,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-10",
       "Artículo 10. Recogida de los residuos de pilas y acumul"
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-8",
+      "Artículo 8. Emisión de informes."
     ]
   ],
   "servidor": [
@@ -120305,6 +120653,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de reclamación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-54",
+      "Artículo 54. Integración del personal del Instituto de "
     ]
   ],
   "sensato": [
@@ -120967,6 +121321,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-19",
       "Artículo 19. Principios generales."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimientos simplificado."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-48",
+      "Artículo 48. Confidencialidad."
     ]
   ],
   "senior": [
@@ -121975,6 +122347,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial de los colegios."
     ]
   ],
   "senas": [
@@ -122477,6 +122855,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la disposición adicional se"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-121",
+      "Artículo 121. Fondo de apoyo a la acuicultura en Galici"
     ]
   ],
   "secundara": [
@@ -122565,6 +122955,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-39",
       "Artículo 39. Tarifas para instalaciones de la categoría"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-41",
+      "Artículo 41. Plan Nacional de Actuaciones Prioritarias "
     ]
   ],
   "segmentacion": [
@@ -124381,6 +124777,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-61",
       "Artículo 61. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-59",
+      "Artículo 59. Pago fraccionado del Impuesto sobre Socied"
     ]
   ],
   "segrega": [
@@ -125025,6 +125427,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-121",
+      "Artículo 121. Fondo de apoyo a la acuicultura en Galici"
     ]
   ],
   "segregaren": [
@@ -125267,6 +125675,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title41",
       "art-24-6",
       "Artículo 24. Cálculo de las distancias de seguridad."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento."
     ]
   ],
   "seguridades": [
@@ -125367,6 +125781,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-156",
       "Artículo 156."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "severas": [
@@ -125853,6 +126273,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "seu": [
@@ -125867,6 +126293,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "senalizaciones": [
@@ -126789,6 +127221,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "semigratuita": [
@@ -128003,6 +128441,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "segarra": [
@@ -128119,6 +128563,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Carácter de la Orden de las Artes y las Let"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "serral": [
@@ -128265,6 +128715,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-61",
+      "Artículo 61. Cooperativas, empresas e industrias forest"
     ]
   ],
   "semiconfinado": [
@@ -129669,6 +130125,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-67",
       "Artículo 67. El operador público de suelo SEPES."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "secularizado": [
@@ -130429,6 +130891,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "semiconstruida": [
@@ -130565,6 +131033,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48",
+      "Artículo 48. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-52",
+      "Artículo 52. Protección de los montes contra agentes no"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-65",
+      "Artículo 65. Incentivos por las externalidades ambienta"
     ]
   ],
   "selecta": [
@@ -133261,6 +133747,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "serna": [
@@ -133277,6 +133775,70 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "semiaridas": [
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-41",
+      "Artículo 41. Plan Nacional de Actuaciones Prioritarias "
+    ]
+  ],
+  "sent": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "serv": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "secret": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "senpa": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "sem": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "seg": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "segales": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

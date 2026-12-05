@@ -4523,6 +4523,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-36",
       "Artículo 36. Operaciones previas a la carga o la descar"
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "etc": [
@@ -7257,6 +7263,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-15",
       "Artículo 15. Declaraciones y estadísticas."
+    ],
+    [
+      "BOE-A-2003-18743",
+      "title1",
+      "art-1",
+      "Artículo 1. Departamentos ministeriales competentes."
     ]
   ],
   "etico": [
@@ -9439,6 +9451,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-33",
+      "Artículo 33.Consejo para la Eliminación de la Discrimin"
     ]
   ],
   "etnicidad": [
@@ -9599,6 +9617,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-1303",
+      "title1",
+      "art-9",
+      "Artículo 9. Causas de suspensión y revocación de la hom"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "etanol": [
@@ -9651,6 +9681,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-50",
+      "Artículo 50. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "etiquetar": [
@@ -10521,6 +10563,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "etologicas": [
@@ -10629,6 +10677,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado común."
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-5",
+      "Artículo 5. Trazabilidad."
     ]
   ],
   "etu": [
@@ -10911,6 +10965,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-36",
       "Artículo 36. Tratamiento de potabilización."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "etilvainillina": [
@@ -11299,6 +11359,14 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "etnologia": [
+    [
+      "BOE-A-2004-2123",
+      "title1",
+      "art-2",
+      "Artículo 2. La colección."
     ]
   ]
 };

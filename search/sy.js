@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["sy"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema de Referencia Geodésico."
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
     ]
   ],
   "symbols": [

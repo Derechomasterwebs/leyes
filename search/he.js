@@ -5263,6 +5263,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-15",
       "Artículo 15. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-21539",
+      "title5",
+      "art-17",
+      "Artículo 17. Recursos económicos."
     ]
   ],
   "helipuertos": [
@@ -5727,6 +5733,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-5",
       "Artículo 5. Alcance de la inspección aeronáutica."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-77",
+      "Artículo 77. Modificación de la Ley 4/1990, de 29 de ju"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-78",
+      "Artículo 78. Modificación de la Ley 53/2002, de 30 de d"
     ]
   ],
   "hemerotecas": [
@@ -8263,6 +8281,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-2",
       "Artículo 2. El sistema de información del Ministerio Fi"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-31",
+      "Artículo 31. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48-bis",
+      "Artículo 48 bis. Actuaciones estatales de apoyo a los s"
     ]
   ],
   "herencia": [
@@ -10221,6 +10251,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-47",
       "Artículo 47. Permisos extraordinarios."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 1/2000, de 7 de ene"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "hepatitis": [
@@ -10577,6 +10625,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-9",
       "Artículo 9. Subsidio por necesidades educativas especia"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones del Código Civil en materia "
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "heligoland": [
@@ -12319,6 +12379,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los notarios."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-3",
+      "Artículo 3. Técnicas que dan lugar a una modificación g"
     ]
   ],
   "heredera": [
@@ -14567,6 +14633,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "henares": [
@@ -14641,6 +14713,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "herrera": [
@@ -14661,6 +14739,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "hembra": [
@@ -15551,6 +15635,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "herrerias": [
@@ -15579,6 +15669,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-42",
       "Artículo 42. Descripción de la práctica de cubiertas ve"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "heterogeneo": [
@@ -16299,6 +16395,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
     ]
   ],
   "henificado": [
@@ -17067,6 +17169,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "helitransportadas": [
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48-bis",
+      "Artículo 48 bis. Actuaciones estatales de apoyo a los s"
     ]
   ]
 };

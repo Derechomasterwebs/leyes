@@ -3807,6 +3807,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-58",
       "Artículo 58. Ensayos clínicos."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-109",
+      "Artículo 109. Modificación de la Ley 27/1992, de 24 de "
     ]
   ],
   "anchura": [
@@ -8265,6 +8271,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
       "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-21",
+      "Artículo 21. De los colegios."
+    ],
+    [
+      "BOE-A-2003-18920",
+      "title1",
+      "art-22",
+      "Artículo primero. Modificación del artículo 22.2 de la "
     ]
   ],
   "anuales": [
@@ -14281,6 +14305,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-113",
+      "Artículo 113. Actualización de las inscripciones en el "
     ]
   ],
   "anulacion": [
@@ -15981,6 +16011,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
       "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-44",
+      "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-12",
+      "Artículo 12. Junta General."
     ]
   ],
   "analizar": [
@@ -18899,6 +18941,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Comercio e Inversiones"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-121",
+      "Artículo 121. Fondo de apoyo a la acuicultura en Galici"
     ]
   ],
   "anticipar": [
@@ -19537,6 +19585,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-37",
       "Artículo 37. Anticipo de gastos de liquidación y satisf"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-88",
+      "Artículo 88. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "animales": [
@@ -21775,6 +21829,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Transferencia de fondos de los servicios de"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "anomalias": [
@@ -24615,6 +24675,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-39",
       "Artículo 39. Medidas de control especial."
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "anotadas": [
@@ -24917,6 +24983,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-16",
       "Artículo 16. Infracción tributaria por incumplir obliga"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-71",
+      "Artículo 71. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "anuncio": [
@@ -33475,6 +33553,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-42",
       "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-80",
+      "Artículo 80. Modificación de la disposición adicional 6"
     ]
   ],
   "anulabilidad": [
@@ -33675,6 +33765,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-58",
       "Artículo 58. Anulabilidad de los actos."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title13",
+      "art-58",
+      "Artículo 58. Nulidad y anulabilidad de los actos de los"
     ]
   ],
   "aneja": [
@@ -33985,6 +34081,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6-2",
       "Artículo 6. Intensidad de campo máxima permitida."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "anormal": [
@@ -41935,6 +42037,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-39",
       "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title3",
+      "articulo-septimo-epigrafes-de-cotizacion-por-contingencias-p",
+      "Artículo séptimo. Epígrafes de cotización por contingen"
+    ],
+    [
+      "BOE-A-2003-18743",
+      "title1",
+      "art-1",
+      "Artículo 1. Departamentos ministeriales competentes."
     ]
   ],
   "antiguo": [
@@ -42618,6 +42738,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
     ],
     [
       "BOE-A-2004-2124",
+      "title1",
+      "art-2",
+      "Artículo 2. La colección."
+    ],
+    [
+      "BOE-A-2004-2123",
       "title1",
       "art-2",
       "Artículo 2. La colección."
@@ -44891,6 +45017,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-33",
       "Artículo 33. Beneficios de la liquidación."
+    ],
+    [
+      "BOE-A-2003-21539",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "analogo": [
@@ -47939,6 +48071,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "anticipo": [
@@ -51535,6 +51673,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title20",
       "art-367-quinquies",
       "Artículo 367 quinquies."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-69",
+      "Artículo 69. Modificación de la Ley 26/1999, de 9 de ju"
     ]
   ],
   "anulables": [
@@ -51711,6 +51855,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-58",
       "Artículo 58. Anulabilidad de los actos."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title13",
+      "art-58",
+      "Artículo 58. Nulidad y anulabilidad de los actos de los"
     ]
   ],
   "anormalmente": [
@@ -56109,6 +56259,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-32",
       "Artículo 32. Anticuario."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivo y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "anuarios": [
@@ -56659,6 +56821,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-33",
       "Artículo 33. Beneficios de la liquidación."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación del Código Civil en materia d"
     ]
   ],
   "anticipadas": [
@@ -58063,6 +58231,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-20",
       "Artículo 20. Contabilidad y deber de consolidación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación del Código de Comercio, publ"
     ]
   ],
   "anatomia": [
@@ -58919,6 +59093,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8. Indemnización por costes de cobro."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación de venta."
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-2",
+      "Artículo 2. Recursos y su destino."
     ]
   ],
   "anadirla": [
@@ -60957,6 +61149,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-3",
       "Artículo 3. Control del estado de tramitación de los di"
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
     ]
   ],
   "antiguos": [
@@ -61373,6 +61571,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-28",
       "Artículo 28. El Consejo General y sus funciones."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones."
     ]
   ],
   "andalucia": [
@@ -62807,6 +63017,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-26",
       "Artículo 26. Evaluaciones y proceso selectivo para el a"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-11",
+      "Artículo 11. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-12",
+      "Artículo 12. Junta General."
     ]
   ],
   "anuncie": [
@@ -64485,6 +64707,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-decimoquinto-efectos-sobre-las-garantias",
       "Artículo decimoquinto. Efectos sobre las garantías."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido."
     ]
   ],
   "ancianidad": [
@@ -66851,6 +67079,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Designación de los vocales representantes d"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "anularlos": [
@@ -66987,6 +67221,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "anomalas": [
@@ -67311,6 +67551,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-19",
+      "Artículo 19. Prestaciones familiares de la Seguridad So"
     ]
   ],
   "anatomica": [
@@ -67807,6 +68053,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Sistemas registradores de datos de la trav"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-26",
+      "Artículo 26. Resolución."
     ]
   ],
   "anticipaciones": [
@@ -68533,6 +68785,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-17",
       "Artículo 17. Documentos originales en soporte informáti"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "anadiendo": [
@@ -68781,6 +69039,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "antieconomicos": [
@@ -69549,6 +69813,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-93",
       "Artículo 93. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-90",
+      "Artículo 90. Información a suministrar por las corporac"
     ]
   ],
   "analcoholica": [
@@ -70257,6 +70527,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "anclajes": [
@@ -71995,6 +72271,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-38",
       "Artículo 38. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y composición de la Comisión Nac"
     ]
   ],
   "anestesia": [
@@ -73423,6 +73705,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Líneas de fondeo."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
     ]
   ],
   "anonimizada": [
@@ -73893,6 +74181,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-83-quater",
       "Artículo 83 quater. Elaboración y aprobación de los pla"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-12",
+      "Artículo 12. Junta General."
     ]
   ],
   "anada": [
@@ -74463,6 +74757,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "anzuelos": [
@@ -74874,6 +75174,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
     ],
     [
       "BOE-A-2004-2124",
+      "title1",
+      "art-2",
+      "Artículo 2. La colección."
+    ],
+    [
+      "BOE-A-2004-2123",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2004-2123",
       "title1",
       "art-2",
       "Artículo 2. La colección."
@@ -75783,6 +76095,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-75",
       "Artículo 75. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "anchos": [
@@ -76009,6 +76333,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "antedicha": [
@@ -76191,6 +76521,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-99",
       "Artículo 99. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-96",
+      "Artículo 96. Fondos de Compensación Interterritorial."
     ]
   ],
   "analogias": [
@@ -76441,6 +76777,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitud de autorización para el uso de pi"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-32",
+      "Artículo 32. Solicitud de autorización."
     ]
   ],
   "antropizacion": [
@@ -76985,6 +77333,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-10-1988-de-3-de-mayo",
       "Artículo segundo. Modificación de la Ley 10/1988, de 3 "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "anticipe": [
@@ -77111,6 +77465,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-22",
       "Artículo 22. Resultado de las intervenciones."
+    ],
+    [
+      "BOE-A-2004-2123",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "anomalos": [
@@ -77265,6 +77625,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos."
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
     ]
   ],
   "antepondra": [
@@ -77475,6 +77841,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "anticlinal": [
@@ -79407,6 +79779,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-17",
       "Artículo 17. Atribuciones."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-24",
+      "Artículo 24. Faltas. Su clasificación y prescripción."
     ]
   ],
   "antieconomico": [
@@ -80965,6 +81343,38 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ]
+  ],
+  "anciano": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "anep": [
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-83",
+      "Artículo 83. Modificación de la Ley 13/1986, de 14 de a"
+    ]
+  ],
+  "antirreglamentaria": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-112",
+      "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
+    ]
+  ],
+  "andevalo": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ]
 };

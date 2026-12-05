@@ -5107,6 +5107,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "usados": [
@@ -7213,6 +7219,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-7",
+      "Artículo 7. Autonomía pedagógica de los centros."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "usando": [
@@ -8225,6 +8243,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-86",
       "Artículo 86. Falta de presentación de declaraciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 19/1991, de 6 de jun"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación del Código Civil en materia d"
     ]
   ],
   "usualmente": [
@@ -10595,6 +10625,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-92",
       "Artículo 92. El título de transporte."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivo y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
     ]
   ],
   "usual": [
@@ -11953,6 +11995,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-60",
       "Artículo 60. Utilización del dominio público marítimo-t"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-19",
+      "Artículo 19. Características jurídicas de los montes pa"
     ]
   ],
   "usuj": [

@@ -761,6 +761,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Comercio e Inversiones"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-2",
+      "Artículo 2. Recursos y su destino."
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-4",
+      "Artículo 4. Operaciones de activo que formen parte de l"
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-7",
+      "Artículo 7. Agente financiero."
     ]
   ],
   "icom": [
@@ -1179,6 +1203,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Turismo y Comercio."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
     ]
   ],
   "icts": [
@@ -1645,6 +1675,30 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title7",
       "art-79",
       "Artículo 79. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-67",
+      "Artículo 67. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-68",
+      "Artículo 68. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-75",
+      "Artículo 75. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "icei": [
@@ -2303,6 +2357,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "articulo-noveno",
       "Artículo noveno."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "icae": [

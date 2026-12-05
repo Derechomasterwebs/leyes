@@ -439,6 +439,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "rias": [
@@ -1621,6 +1627,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "riesgo": [
@@ -2989,6 +3001,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-8",
       "Artículo 8. Relaciones laborales en el enclave."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-60",
+      "Artículo 60. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "rinones": [
@@ -6981,6 +6999,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-80",
       "Artículo 80. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-98",
+      "Artículo 98. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title1",
+      "art-7",
+      "Artículo 7. Intervención judicial."
     ]
   ],
   "riego": [
@@ -8965,6 +8995,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de riesgos y control interno."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "rigiendo": [
@@ -9657,6 +9693,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-13",
+      "Artículo 13. Montes catalogados de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión de montes catalogados de utilidad "
     ]
   ],
   "rivales": [
@@ -9853,6 +9901,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-12",
+      "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "riberas": [
@@ -9951,6 +10011,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-29",
       "Artículo 29. Costes cubiertos."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-50-bis",
+      "Artículo 50 bis. Trabajos de restauración forestal y me"
     ]
   ],
   "rio": [
@@ -10727,6 +10793,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "riberenos": [
@@ -10929,6 +11013,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-81",
       "Artículo 81. Estructura formal del plan hidrológico de "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "rieles": [
@@ -11631,6 +11721,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-7",
+      "Artículo 7. Autonomía pedagógica de los centros."
     ]
   ],
   "rindan": [
@@ -11693,6 +11789,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-7",
       "Artículo 7. Requisitos Generales."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-7",
+      "Artículo 7. Constitución."
     ]
   ],
   "rinv": [
@@ -13131,6 +13233,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial de los colegios."
     ]
   ],
   "rico": [
@@ -13207,6 +13321,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-29",
       "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2003-10185",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 6/1998, de 13 de abr"
     ]
   ],
   "rioseco": [
@@ -13573,6 +13693,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-17",
       "Artículo 17. Otros aspectos técnicos."
+    ],
+    [
+      "BOE-A-2003-18743",
+      "title1",
+      "art-1",
+      "Artículo 1. Departamentos ministeriales competentes."
     ]
   ],
   "rivera": [
@@ -13863,6 +13989,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "riberena": [
@@ -14197,6 +14329,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-118",
       "Artículo 118. Declaración de interés general de obras h"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "rigiese": [
@@ -14551,6 +14689,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "ripollet": [
@@ -14599,6 +14743,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "rindieron": [
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento de rendición de cuentas de la"
+    ]
+  ],
+  "ritatajada": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "riera": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

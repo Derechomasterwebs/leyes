@@ -20191,6 +20191,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-10-bis",
       "Artículo 10 bis. Comunicación por parte de los matadero"
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-4",
+      "Artículo 4. Etiquetado obligatorio."
     ]
   ],
   "sacrificio": [
@@ -30837,6 +30849,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-40",
       "Artículo 40. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-63",
+      "Artículo 63. Modificación de la Ley 13/1994, de 1 de ju"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 40/1998, de 9 de di"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-27",
+      "Artículo 27. Tramitación del expediente sancionador."
     ]
   ],
   "satisfaga": [
@@ -31679,6 +31709,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Duración de la cobertura."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal de la Seguridad"
     ]
   ],
   "satisfechas": [
@@ -35909,6 +35945,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-35",
       "Artículo 35. Plan de liquidación."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-22",
+      "Artículo 22. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "sancionarse": [
@@ -36525,6 +36573,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5-2",
       "Artículo 5. Emplazamiento de las estaciones transmisora"
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-9",
+      "Artículo 9. Advertencias y requerimientos."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-126",
+      "Artículo 126. Modificación de la Ley 4/1989, de 27 de m"
     ]
   ],
   "sancionaran": [
@@ -42687,6 +42747,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-12",
       "Artículo 12. Bonificaciones por la utilización de línea"
+    ],
+    [
+      "BOE-A-2003-21539",
+      "title5",
+      "art-20",
+      "Artículo 20. Régimen económico-financiero."
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "satisfacerlas": [
@@ -43491,6 +43563,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-5",
       "Artículo 5. Condiciones generales para el cumplimiento "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 41/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
     ]
   ],
   "satisfagan": [
@@ -45181,6 +45265,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title3",
+      "art-19",
+      "Artículo 19. Falta o imposibilidad de ejercicio de las "
     ]
   ],
   "salgan": [
@@ -45573,6 +45663,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "sake": [
@@ -46679,6 +46775,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-13",
       "Artículo 13. Infracción tributaria por determinar o acr"
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-8",
+      "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "satisfara": [
@@ -47453,6 +47567,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "salvoconductos": [
@@ -47479,6 +47605,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-12",
       "Artículo 12. Expedición de salvoconducto a nacionales d"
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title3",
+      "art-10",
+      "Artículo 10. Procedimiento de evacuación."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title5",
+      "art-21",
+      "Artículo 21. Reagrupación familiar."
     ]
   ],
   "san": [
@@ -49217,6 +49355,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-34",
       "Artículo 34. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-28",
+      "Artículo 28. Competencias de la Junta de Gobierno."
     ]
   ],
   "sabados": [
@@ -49575,6 +49719,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-13",
       "Artículo 13. Faltas y sanciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-48",
+      "Artículo 48. Incremento de la multa a imponer a quien e"
     ]
   ],
   "saliente": [
@@ -49919,6 +50069,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "salientes": [
@@ -50787,6 +50943,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Fines esenciales."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-31",
+      "Artículo 31. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-43",
+      "Artículo 43. Libre circulación y cláusula de salvaguard"
     ]
   ],
   "salubridad": [
@@ -51619,6 +51787,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-90",
       "Artículo 90. Deducciones por inversiones y creación de "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "sasemar": [
@@ -51687,6 +51861,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "saludable": [
@@ -52603,6 +52783,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "saludables": [
@@ -53419,6 +53605,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "saturacion": [
@@ -53577,6 +53769,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "saca": [
@@ -53621,6 +53819,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-67",
+      "Artículo 67. Tipificación de las infracciones."
     ]
   ],
   "santander": [
@@ -55189,6 +55399,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-segundo-objeto",
       "Artículo segundo. Objeto."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title1",
+      "art-3",
+      "Artículo 3. Constitución."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title1",
+      "art-5",
+      "Artículo 5. Administración."
     ]
   ],
   "sabores": [
@@ -55367,6 +55589,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-39",
       "Artículo 39. Gestión de los sucesos de tráfico ilícito."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title2",
+      "art-4",
+      "Artículo 4. Información que debe remitirse a la Adminis"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title2",
+      "art-5",
+      "Artículo 5. Información que debe remitirse a la Adminis"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-8",
+      "Artículo 8. Lugares a los que se debe facilitar el acce"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-12",
+      "Artículo 12. Notificación de los accesos complementario"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-13",
+      "Artículo 13. Condicionantes para el acceso."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-14",
+      "Artículo 14. Actividades a realizar durante los accesos"
     ]
   ],
   "saborizantes": [
@@ -57055,6 +57325,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-5",
       "Artículo 5. Servicio activo."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-61",
+      "Artículo 61. Modificación de la Ley 17/1999, de 18 de m"
     ]
   ],
   "sat": [
@@ -57111,6 +57387,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "saldra": [
@@ -57551,6 +57833,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-37",
       "Artículo 37. Publicación de las convocatorias."
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "sancionandose": [
@@ -57601,6 +57889,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Faltas leves."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "sarias": [
@@ -58259,6 +58553,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "salamanca": [
@@ -58501,6 +58801,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "satisfaciendose": [
@@ -59387,6 +59693,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "sahagun": [
@@ -60343,6 +60655,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-47",
       "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de seguridad."
     ]
   ],
   "salio": [
@@ -62537,6 +62855,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "sagra": [
@@ -63679,6 +64003,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-17",
       "Artículo 17. Protección de datos."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title5",
+      "art-21",
+      "Artículo 21. Reagrupación familiar."
     ]
   ],
   "sandach": [
@@ -64457,6 +64787,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "sadurnino": [
@@ -64745,6 +65081,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "salit": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "sarrion": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "salmeroncillos": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

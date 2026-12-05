@@ -965,6 +965,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial de los colegios."
     ]
   ],
   "overa": [
@@ -991,6 +997,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "ovinos": [
@@ -1217,6 +1229,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title13",
       "art-160",
       "Artículo 160."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación de la Tasa por Inspecciones y"
     ]
   ],
   "ovocitos": [

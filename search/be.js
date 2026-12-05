@@ -6147,6 +6147,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2004-2123",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y funciones."
     ]
   ],
   "beneficas": [
@@ -6449,6 +6455,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title10",
       "art-62",
       "Artículo 62. Disolución del colegio."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-112",
+      "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
     ]
   ],
   "benefico": [
@@ -8153,6 +8165,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-70",
       "Artículo 70. Otorgamiento de la licencia de empresa fer"
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title4",
+      "art-13",
+      "Artículo 13. Registro."
     ]
   ],
   "bebidas": [
@@ -10627,6 +10645,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title4",
+      "art-61",
+      "Artículo 61. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
     ]
   ],
   "beneficencia": [
@@ -10713,6 +10743,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-14",
       "Artículo 14. Distribución del caudal hereditario."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "bebida": [
@@ -11057,6 +11093,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-65",
       "Artículo 65. Actualización de los tipos impositivos esp"
+    ],
+    [
+      "BOE-A-2003-13983",
+      "title1",
+      "art-2",
+      "Artículo 2. Información obligatoria del etiquetado."
     ]
   ],
   "belico": [
@@ -11253,6 +11295,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-4",
+      "Artículo 4. Multifuncionalidad de los montes."
     ]
   ],
   "becada": [
@@ -11533,6 +11581,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Área de influencia socioeconómica."
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-2",
+      "Artículo 2. Solicitud de declaración de utilidad públic"
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento de declaración de utilidad pú"
     ]
   ],
   "benefician": [
@@ -13617,6 +13677,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-48",
       "Artículo 48. Prestación de la colaboración."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-7",
+      "Artículo 7. Profesores ayudantes doctores."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "bev": [
@@ -13927,6 +13999,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "belenes": [
@@ -14499,6 +14577,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-67",
       "Art. 67."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "bei": [
@@ -14963,6 +15047,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "ber": [
@@ -15069,6 +15159,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Entidades beneficiaras y requisitos."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title5",
+      "art-22",
+      "Artículo 22. Solicitud del estatuto de refugiado."
     ]
   ],
   "becerradas": [
@@ -15653,6 +15749,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "berga": [
@@ -15869,6 +15971,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "belgica": [
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "beteta": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "bedmar": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

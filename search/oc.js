@@ -1781,6 +1781,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-32",
       "Artículo 32. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2003-18096",
+      "title1",
+      "art-1",
+      "Artículo 1. Comisión Interministerial de Investigación "
+    ],
+    [
+      "BOE-A-2003-18096",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "ocasionados": [
@@ -3471,6 +3483,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-69",
+      "Artículo 69. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-3",
+      "Artículo 3. Memoria económica."
     ]
   ],
   "octubre": [
@@ -4951,6 +4975,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-11",
+      "Artículo 11. Junta de Gobierno."
     ]
   ],
   "ocasion": [
@@ -6509,6 +6539,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-10",
       "Artículo 10. Cálculo de la incidencia de la ocultación."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title4",
+      "art-28",
+      "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-67",
+      "Artículo 67. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-15893",
+      "title1",
+      "articulo-segundo-actuaciones-del-observatorio-de-seguimiento",
+      "Artículo segundo. Actuaciones del Observatorio de segui"
     ]
   ],
   "ocupada": [
@@ -7081,6 +7129,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2003-10185",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 27/1992, de 24 de no"
     ]
   ],
   "ocasione": [
@@ -8081,6 +8135,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Capitalización de prestaciones por desemple"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-46",
+      "Artículo 46. Modificación del texto refundido de la Ley"
     ]
   ],
   "ocupacional": [
@@ -8461,6 +8521,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-53",
       "Artículo 53. Trabajo."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-29",
+      "Artículo 29. Ámbito de aplicación de la Sección 2.ª"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-33",
+      "Artículo 33.Consejo para la Eliminación de la Discrimin"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-34",
+      "Artículo 34. Ámbito de aplicación de la Sección 3.a"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-46",
+      "Artículo 46. Modificación del texto refundido de la Ley"
     ]
   ],
   "ocupaciones": [
@@ -12685,6 +12769,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-21",
       "Artículo 21. Planes de acogida de buques necesitados de"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-11",
+      "Artículo 11. Junta de Gobierno."
     ]
   ],
   "ocupe": [
@@ -19077,6 +19167,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-4",
       "Artículo 4. Operaciones prohibidas y sanción de nulidad"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-20",
+      "Artículo 20. Planes de emergencia."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-44",
+      "Artículo 44. Prevención de los incendios forestales."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-28",
+      "Artículo 28. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-38",
+      "Artículo 38. Modificaciones de la Ley 13/1982, de 7 de "
     ]
   ],
   "ocurridas": [
@@ -20221,6 +20335,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-5",
       "Artículo 5. Servicio activo."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-71",
+      "Artículo 71. Modificación del texto articulado de la Le"
     ]
   ],
   "oculten": [
@@ -22425,6 +22545,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "occitano": [
@@ -23291,6 +23417,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Daños excluidos."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-59",
+      "Artículo 59. Modificación del texto refundido de la Ley"
     ]
   ],
   "ocultas": [
@@ -23723,6 +23855,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-47",
       "Artículo 47. Capacidad de infraestructura ferroviaria."
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title3",
+      "articulo-decimo-delimitacion-del-medio-fundamental-de-vida-a",
+      "Artículo décimo. Delimitación del medio fundamental de "
     ]
   ],
   "octiesdecies": [
@@ -24811,6 +24949,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Contrato entre el centro especial de empleo"
+    ],
+    [
+      "BOE-A-2003-21539",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "ocuparen": [
@@ -25615,6 +25759,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-38",
+      "Artículo 38. Modificaciones de la Ley 13/1982, de 7 de "
     ]
   ],
   "ocasionada": [
@@ -26049,6 +26199,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title15",
+      "art-62",
+      "Artículo 62. Ejercicio de los cargos e incompatibilidad"
     ]
   ],
   "ocultando": [
@@ -26843,6 +26999,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-11",
       "Artículo 11. Investigación de accidentes."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-49",
+      "Artículo 49. Modificación de la Ley 14/2000, de 29 de d"
     ]
   ],
   "ocean": [
@@ -28717,6 +28879,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-5",
       "Artículo 5. Fases preliminares de actuación al tratamie"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-14",
+      "Artículo 14. Actividades a realizar durante los accesos"
     ]
   ],
   "oceano": [
@@ -28969,6 +29137,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-6",
+      "Artículo 6. Zonas y períodos de navegación."
     ]
   ],
   "oceanografica": [
@@ -30743,6 +30917,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-7",
       "Artículo 7. Contenido."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido."
     ]
   ],
   "oceanicos": [
@@ -30935,6 +31115,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-7",
       "Artículo 7. Propuesta de nivel de retribución de refere"
+    ]
+  ],
+  "oceonografia": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ]
 };

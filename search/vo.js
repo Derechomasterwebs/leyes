@@ -12263,6 +12263,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-84",
       "Artículo 84. Prescripción de faltas y sanciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-80",
+      "Artículo 80. Prescripción de las sanciones."
     ]
   ],
   "votado": [
@@ -14017,6 +14023,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-7",
       "Artículo 7. Secretaría."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-47",
+      "Artículo 47. Modificación de la Ley Orgánica 1/2002, de"
     ]
   ],
   "vocalias": [
@@ -15193,6 +15205,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-31",
+      "Artículo 31. Planes de ordenación de los recursos fores"
     ]
   ],
   "volcanicas": [
@@ -16283,6 +16301,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-45",
       "Artículo 45. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title5",
+      "art-18",
+      "Artículo 18. Acogida en territorio nacional."
     ]
   ],
   "voluntarios": [
@@ -20633,6 +20669,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y composición de la Comisión Nac"
     ]
   ],
   "voluminosos": [
@@ -20999,6 +21041,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-26",
       "Artículo 26. Recepción fuera de plazo."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title14",
+      "art-60",
+      "Artículo 60. Elecciones de los órganos colegiales."
     ]
   ],
   "voluntades": [
@@ -21639,6 +21687,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Visados obligatorios."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-21",
+      "Artículo 21. De los colegios."
     ]
   ],
   "volcarlos": [

@@ -14095,6 +14095,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title10",
+      "art-46",
+      "Artículo 46. Fondo de compensación interterritorial."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "dotaran": [
@@ -14505,6 +14523,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-98",
       "Artículo 98. Transferencias a Comunidades Autónomas cor"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-95",
+      "Artículo 95. Transferencias a comunidades autónomas cor"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-118",
+      "Artículo 118. Modificación de la Ley 2/2000, de 7 de en"
     ]
   ],
   "doctorado": [
@@ -15311,6 +15341,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-6",
+      "Artículo 6. Ayudantes."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-11",
+      "Artículo 11. Profesores eméritos."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-23",
+      "Artículo 23. Retribuciones adicionales por méritos doce"
     ]
   ],
   "dominar": [
@@ -16365,6 +16413,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-7",
+      "Artículo 7. Profesores ayudantes doctores."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-23",
+      "Artículo 23. Retribuciones adicionales por méritos doce"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-53",
+      "Artículo 53. Integración del personal del Instituto de "
+    ],
+    [
+      "BOE-A-2003-19626",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "doctora": [
@@ -22095,6 +22173,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-79",
       "Artículo 79. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "domingos": [
@@ -24247,6 +24331,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-5",
       "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-99",
+      "Artículo 99. Modificación de la Ley 26/2003, de 17 de j"
     ]
   ],
   "dota": [
@@ -24555,6 +24645,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-89",
       "Artículo 89. Compensación a los Ayuntamientos de los be"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-86",
+      "Artículo 86. Compensación a los ayuntamientos de los be"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificaciones de la Ley sobre Infraccione"
     ]
   ],
   "dotada": [
@@ -31725,6 +31827,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Mandato y cese."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-24",
+      "Artículo 24. Faltas. Su clasificación y prescripción."
     ]
   ],
   "dominadas": [
@@ -34393,6 +34501,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-85-ter",
       "Artículo 85 ter. Exclusión de la prestación farmacéutic"
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-9",
+      "Artículo 9. Efectos de los informes."
     ]
   ],
   "documentada": [
@@ -35567,6 +35681,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-por-el-que-se-",
       "Artículo undécimo. Modificación del Reglamento por el q"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "donativos": [
@@ -35899,6 +36019,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-43",
       "Artículo 43. Otras fuentes de financiación."
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-6",
+      "Artículo 6. Certificación y declaración informativa de "
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-21",
+      "Artículo 21. De los colegios."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-22",
+      "Artículo 22. Del Consejo Superior."
     ]
   ],
   "documenten": [
@@ -37705,6 +37843,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-6",
+      "Artículo 6. Certificación y declaración informativa de "
     ]
   ],
   "domestica": [
@@ -38055,6 +38199,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-28",
       "Artículo 28. Cancelación de inscripciones de sentencias"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-44",
+      "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "domicilios": [
@@ -38621,6 +38777,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Toma de declaraciones y realización de veri"
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de declaración de utilidad pú"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title1",
+      "art-3",
+      "Artículo 3. Arbitraje internacional."
     ]
   ],
   "doctrinal": [
@@ -40799,6 +40967,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "articulo-vigesimo-tercero-modificacion-de-los-limites-maximo",
       "Artículo vigésimo tercero. Modificación de los límites "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2003-10185",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 6/1998, de 13 de abr"
     ]
   ],
   "dominada": [
@@ -40927,6 +41107,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-77",
       "Artículo 77. Deber de colaboración con los Estados miem"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación del Código de Comercio, publ"
     ]
   ],
   "doctorados": [
@@ -41159,6 +41351,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-7",
+      "Artículo 7. Profesores ayudantes doctores."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-9",
+      "Artículo 9. Profesores contratados doctores."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-18",
+      "Artículo 18. Retribuciones de los ayudantes y profesore"
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-19",
+      "Artículo 19. Retribuciones de los profesores contratado"
     ]
   ],
   "doctoras": [
@@ -41403,6 +41619,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-87",
       "Artículo 87. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title11",
+      "art-51",
+      "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "domesticos": [
@@ -42623,6 +42851,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-15",
       "Artículo 15. La Dirección Técnica."
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-6",
+      "Artículo 6. Certificación y declaración informativa de "
     ]
   ],
   "donado": [
@@ -42691,6 +42925,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo primero. Modificación de las letras b) y c), a"
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-6",
+      "Artículo 6. Certificación y declaración informativa de "
     ]
   ],
   "donataria": [
@@ -42705,6 +42945,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Aportaciones, donaciones, operaciones asimi"
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-6",
+      "Artículo 6. Certificación y declaración informativa de "
     ]
   ],
   "doblemente": [
@@ -43155,6 +43401,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-15",
       "Artículo 15. Medidas por razones de orden público, segu"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-21",
+      "Artículo 21. Consentimiento del interesado a efectos de"
     ]
   ],
   "dominicales": [
@@ -43713,6 +43965,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title4",
+      "art-27",
+      "Artículo 27. Inspección."
     ]
   ],
   "domina": [
@@ -44841,6 +45099,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-86",
       "Artículo 86. Sustitución por el farmacéutico."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-132",
+      "Artículo 132. Modificación de la Ley 25/1990, de 20 de "
     ]
   ],
   "domesticas": [
@@ -45047,6 +45311,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title4",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "donantes": [
@@ -45547,6 +45823,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Consentimiento de los progenitores para la "
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-6",
+      "Artículo 6. Certificación y declaración informativa de "
     ]
   ],
   "dote": [
@@ -47467,6 +47749,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
     ]
   ],
   "documenta": [
@@ -48341,6 +48629,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección General de Telecomunicaciones y T"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-36",
+      "Artículo 36. Aprovechamientos forestales."
     ]
   ],
   "dorso": [
@@ -48841,6 +49135,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-92",
       "Artículo 92. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-70",
+      "Artículo 70. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-73",
+      "Artículo 73. Entregas a cuenta."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-78",
+      "Artículo 78. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-80",
+      "Artículo 80. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-89",
+      "Artículo 89. Normas de gestión presupuestaria de determ"
     ]
   ],
   "dotan": [
@@ -48957,6 +49281,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-99",
       "Artículo 99. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-96",
+      "Artículo 96. Fondos de Compensación Interterritorial."
     ]
   ],
   "donasen": [
@@ -49051,6 +49381,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "domiciliaciones": [
@@ -50711,6 +51047,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-80",
       "Artículo 80. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-66",
+      "Artículo 66. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-67",
+      "Artículo 67. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-68",
+      "Artículo 68. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-69",
+      "Artículo 69. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-74",
+      "Artículo 74. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-75",
+      "Artículo 75. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "dosificaciones": [

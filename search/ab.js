@@ -627,6 +627,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-28",
       "Artículo 28. Inspecciones, sanciones y transmisión de l"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-112",
+      "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
     ]
   ],
   "abril": [
@@ -18413,6 +18419,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
     ]
   ],
   "abandonar": [
@@ -19219,6 +19231,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-13",
       "Artículo 13. Notificación de mercancías peligrosas o co"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48",
+      "Artículo 48. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title2",
+      "art-2",
+      "Artículo 2. Definición de desplazado."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho a la obtención del pasaporte ordina"
     ]
   ],
   "abuso": [
@@ -23579,6 +23609,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "abogacia": [
@@ -26399,6 +26435,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-4",
       "Artículo 4. Reglas generales."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-107",
+      "Artículo 107. Modificación del texto refundido de la Le"
     ]
   ],
   "abiotica": [
@@ -28997,6 +29039,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-11",
       "Artículo 11. Excepción de venta de bienes del caudal he"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación del Código Civil en materia d"
     ]
   ],
   "absoluto": [
@@ -31371,6 +31419,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-66",
       "Artículo 66. Ampliación de prestaciones."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-5",
+      "Artículo 5. Información."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-28",
+      "Artículo 28. Recursos."
     ]
   ],
   "abran": [
@@ -32859,6 +32919,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
       "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
     ]
   ],
   "abonables": [
@@ -33479,6 +33551,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-19",
+      "Artículo 19. Prestaciones familiares de la Seguridad So"
     ]
   ],
   "abstractos": [
@@ -33737,6 +33821,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-46",
       "Artículo 46. Efectos del pase a la situación de reserva"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación del Código Civil en materia d"
     ]
   ],
   "absorben": [
@@ -34417,6 +34507,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-79",
       "Artículo 79. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-107",
+      "Artículo 107. Modificación del texto refundido de la Le"
     ]
   ],
   "abusivo": [
@@ -35391,6 +35487,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-16",
       "Artículo 16. Medidas de fomento de la convivencia y la "
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title1",
+      "art-3",
+      "Artículo 3. Constitución."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "abstendra": [
@@ -37355,6 +37463,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-8",
       "Artículo 8. Condiciones del edificio."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title2",
+      "art-6",
+      "Artículo 6. Otros deberes de productores y distribuidor"
     ]
   ],
   "abstracta": [
@@ -38301,6 +38415,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-5",
       "Artículo 5. Valores límite de emisión y Plan nacional d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-31",
+      "Artículo 31. Planes de ordenación de los recursos fores"
     ]
   ],
   "abreviados": [
@@ -39185,6 +39305,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-24",
       "Artículo 24. Registro de zonas protegidas."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "abajo": [
@@ -39645,6 +39771,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-17",
       "Artículo 17. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
     ]
   ],
   "abuelas": [
@@ -39665,6 +39797,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificación del texto refundido de la Ley"
     ]
   ],
   "abuelos": [
@@ -39757,6 +39895,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Beneficiarios."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificación del texto refundido de la Ley"
     ]
   ],
   "abastecimientos": [
@@ -40321,6 +40465,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Financiación."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48",
+      "Artículo 48. Planificación para la prevención y defensa"
     ]
   ],
   "abogadas": [
@@ -41945,6 +42095,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Contaminación de las aguas subterráneas."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-63",
+      "Artículo 63. Disposiciones generales."
     ]
   ],
   "absolvire": [
@@ -42945,6 +43101,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-24",
       "Artículo 24. Transformación, fusión, escisión y agrupac"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "abandonaron": [
@@ -43581,6 +43749,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial de los colegios."
     ]
   ],
   "abe": [
@@ -45395,6 +45569,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-41",
       "Artículo 41. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-41",
+      "Artículo 41. Pensiones no revalorizables durante el año"
     ]
   ],
   "abocadas": [
@@ -46051,6 +46231,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "abonarlos": [
@@ -46340,6 +46526,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
     ],
     [
       "BOE-A-2007-18475",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-18593",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -46729,6 +46921,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-15",
       "Artículo 15. Exención del canon de regulación y de la t"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "abaran": [
@@ -48157,6 +48355,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "abastec": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "abstenidos": [
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-12",
+      "Artículo 12. Junta General."
+    ]
+  ],
+  "abarcase": [
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-32",
+      "Artículo 32. Regulación del régimen jurídico de los act"
     ]
   ]
 };

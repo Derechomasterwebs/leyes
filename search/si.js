@@ -21745,6 +21745,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "silvestres": [
@@ -27645,6 +27651,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title2",
+      "art-4",
+      "Artículo 4. Información que debe remitirse a la Adminis"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title2",
+      "art-5",
+      "Artículo 5. Información que debe remitirse a la Adminis"
     ]
   ],
   "sincronicas": [
@@ -29935,6 +29959,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 16/2001, de 21 de n"
     ]
   ],
   "significativa": [
@@ -32839,6 +32875,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-14",
       "Artículo 14. Movimientos en los fondos de reserva."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-37",
+      "Artículo 37. Modificaciones del texto refundido de la L"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-39",
+      "Artículo 39. Modificaciones de la Ley 45/1999, de 29 de"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "sindicacion": [
@@ -33467,6 +33521,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-12",
       "Artículo 12. Expediente personal del menor en la ejecuc"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-6",
+      "Artículo 6. Datos de carácter personal."
     ]
   ],
   "simultanearse": [
@@ -34089,6 +34149,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-87",
       "Artículo 87. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-67",
+      "Artículo 67. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 29/1998, de 13 de j"
     ]
   ],
   "siniestros": [
@@ -41059,6 +41131,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-9",
       "Artículo 9. Personal del Museo Nacional del Prado."
+    ],
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-7",
+      "Artículo 7. Autonomía pedagógica de los centros."
     ]
   ],
   "situa": [
@@ -41639,6 +41717,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "sirva": [
@@ -46839,6 +46923,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-9",
       "Artículo 9. Cláusulas y prácticas abusivas."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "simbolico": [
@@ -47013,6 +47109,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión de montes catalogados de utilidad "
     ]
   ],
   "sindic": [
@@ -47793,6 +47895,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-75",
       "Artículo 75. Deber de secreto profesional."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "simplificados": [
@@ -54147,6 +54255,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-16",
       "Artículo 16. Infracción tributaria por incumplir obliga"
+    ],
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-5",
+      "Artículo 5. Áreas."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "simples": [
@@ -54797,6 +54917,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-85",
       "Artículo 85. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasas por servicios prestados por el Regis"
     ]
   ],
   "sirvieron": [
@@ -57413,6 +57539,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "sillas": [
@@ -57499,6 +57637,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-12",
       "Artículo 12. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "silla": [
@@ -57997,6 +58141,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-10",
       "Artículo 10. Disposiciones comunes a las operaciones in"
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-23",
+      "Artículo 23. Retribuciones adicionales por méritos doce"
     ]
   ],
   "simbologia": [
@@ -58751,6 +58901,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "signifique": [
@@ -59271,6 +59433,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-74",
       "Artículo 74. Sustituciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48",
+      "Artículo 48. Planificación para la prevención y defensa"
     ]
   ],
   "singularizada": [
@@ -59375,6 +59543,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Tipos de construcciones en los bienes inmue"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48",
+      "Artículo 48. Planificación para la prevención y defensa"
     ]
   ],
   "sistematicamente": [
@@ -60515,6 +60689,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-83-quater",
       "Artículo 83 quater. Elaboración y aprobación de los pla"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "sindrome": [
@@ -61787,6 +61967,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Sanidad."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-71",
+      "Artículo 71. Modificación del texto articulado de la Le"
     ]
   ],
   "sistemica": [
@@ -62841,6 +63027,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-54",
       "Artículo 54. Ensayos de identificación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "siembras": [
@@ -63363,6 +63555,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-63",
       "Artículo 63. Faltas graves."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-46",
+      "Artículo 46. Modificación del texto refundido de la Ley"
     ]
   ],
   "simultaneos": [
@@ -63467,6 +63665,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Aplicación a miembros de la familia del ciu"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación del Código Civil en materia d"
     ]
   ],
   "siguio": [
@@ -64775,6 +64979,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-51",
+      "Artículo 51. Obligación de información."
     ]
   ],
   "silvicola": [
@@ -64956,6 +65172,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2003-23935",
       "title4",
       "art-39",
       "Artículo 39. Limitación del señalamiento inicial de las"
@@ -65227,6 +65449,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1991-de-6-de-junio-",
       "Artículo único. Modificación de la Ley 19/1991, de 6 de"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "sinonimos": [
@@ -65297,6 +65525,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "articulo-vigesimo-tercero-modificacion-de-los-limites-maximo",
       "Artículo vigésimo tercero. Modificación de los límites "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-91",
+      "Artículo 91. Modificación de la Ley 54/1997, de 27 de n"
     ]
   ],
   "situara": [
@@ -66121,6 +66355,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-noveno-modificacion-de-la-disposicion-transitoria-c",
       "Artículo noveno. Modificación de la disposición transit"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-7",
+      "Artículo 7. Administración General del Estado."
     ]
   ],
   "sistematicas": [
@@ -69269,6 +69509,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Mesas sectoriales: composición y funciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "singularizan": [
@@ -69567,6 +69819,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-61",
+      "Artículo 61. Cooperativas, empresas e industrias forest"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "silicatos": [
@@ -69965,6 +70229,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "sintomatologia": [
@@ -70603,6 +70873,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-44",
       "Artículo 44. Sesiones académicas Públicas."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-21",
+      "Artículo 21. De los colegios."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-22",
+      "Artículo 22. Del Consejo Superior."
     ]
   ],
   "sismorresistentes": [
@@ -71403,6 +71685,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de calificación efectuado por"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title18",
+      "art-65",
+      "Artículo 65. Contenidos del Boletín de Información, de "
     ]
   ],
   "situaren": [
@@ -72969,6 +73257,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-9",
       "Artículo 9. Elementos de seguridad."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de seguridad."
     ]
   ],
   "siegue": [
@@ -73657,6 +73951,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title12",
       "art-10-3",
       "Artículo 10. Redes de drenaje."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "situandola": [
@@ -73697,6 +73997,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "sinergista": [
@@ -73967,6 +74273,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "siderase": [
+    [
+      "BOE-A-2004-511",
+      "title4",
+      "art-18",
+      "Artículo 18. Comunicación ordinaria de las medidas adop"
+    ]
+  ],
+  "sima": [
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ]
+  ],
+  "silo": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ]
 };

@@ -547,6 +547,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-74",
       "Artículo 74. Determinación del coste de las garantías p"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "historico": [
@@ -9765,6 +9771,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "hierbas": [
@@ -13749,6 +13761,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-78",
       "Artículo 78. Contenidos y elaboración del estudio gener"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "hidricos": [
@@ -14339,6 +14369,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-88",
       "Artículo 88. Aspectos objeto de seguimiento específico."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-65",
+      "Artículo 65. Incentivos por las externalidades ambienta"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-124",
+      "Artículo 124. Régimen transitorio de la transferencia d"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "hidraulico": [
@@ -16985,6 +17039,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-13",
+      "Artículo 13. Montes catalogados de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "hipotecarios": [
@@ -17881,6 +17947,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-32",
       "Artículo 32. Normas generales de liquidación."
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimoseptimo-modificacion-de-la-ley-2-1994-de-30-d",
+      "Artículo decimoséptimo. Modificación de la Ley 2/1994, "
     ]
   ],
   "hidrologicos": [
@@ -18747,6 +18819,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "hicieron": [
@@ -21425,6 +21503,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-25",
       "Artículo 25. Estatutos, pólizas y tarifas."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-20",
+      "Artículo 20. Planes de emergencia."
     ]
   ],
   "hipotecados": [
@@ -24693,6 +24777,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-112",
+      "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
     ]
   ],
   "hicieren": [
@@ -24959,6 +25049,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title12",
       "art-428",
       "Artículo 428. Intervención."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title3",
+      "art-21",
+      "Artículo 21. Responsabilidad de los árbitros y de las i"
     ]
   ],
   "hicieran": [
@@ -25303,6 +25399,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Acceso a la formación en especialidades de "
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-tercero-modificacion-del-codigo-civil",
+      "Artículo tercero. Modificación del Código Civil."
     ]
   ],
   "hitos": [
@@ -26797,6 +26899,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-12",
       "Artículo 12. Resolución."
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-6",
+      "Artículo 6. Subsanación."
     ]
   ],
   "hipocarbonicos": [
@@ -29313,6 +29421,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hidrogeologica": [
@@ -31637,6 +31751,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-23",
       "Artículo 23. Instalaciones híbridas."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-3",
+      "Artículo 3. Técnicas que dan lugar a una modificación g"
     ]
   ],
   "hibridas": [
@@ -32943,6 +33063,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "higienica": [
@@ -34767,6 +34899,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-9",
+      "Artículo 9. Administración local."
     ]
   ],
   "hilados": [
@@ -38443,6 +38581,62 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "hibridomas": [
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto y delimitación."
+    ]
+  ],
+  "hidrodin": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "hidrogr": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "hidrog": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "hig": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "hidrograf": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "hinojares": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

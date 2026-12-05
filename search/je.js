@@ -2351,6 +2351,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-53",
       "Artículo 53. Incompetencia territorial y jerárquica."
+    ],
+    [
+      "BOE-A-2004-1848",
+      "title5",
+      "art-13",
+      "Artículo 13. Designación de una o más personas encargad"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-33",
+      "Artículo 33.Consejo para la Eliminación de la Discrimin"
     ]
   ],
   "jerarquicamente": [
@@ -2809,6 +2821,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos y deberes de los funcionarios en "
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y composición de la Comisión Nac"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title9",
+      "art-41",
+      "Artículo 41. Los servicios de las demarcaciones."
     ]
   ],
   "jerarquico": [
@@ -3627,6 +3651,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-71",
       "Artículo 71. Procedimiento ordinario: inicio."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
     ]
   ],
   "jefatura": [

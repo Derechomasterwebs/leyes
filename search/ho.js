@@ -1217,6 +1217,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title4",
+      "art-9",
+      "Artículo 9. Derechos."
     ]
   ],
   "homologacion": [
@@ -2985,6 +2991,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Artículo 7. Contratos."
+    ],
+    [
+      "BOE-A-2004-1303",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de evaluación y acreditación "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-118",
+      "Artículo 118. Modificación de la Ley 2/2000, de 7 de en"
     ]
   ],
   "hospital": [
@@ -3389,6 +3407,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-82",
       "Artículo 82. Estructuras de soporte para el uso raciona"
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title2",
+      "art-8",
+      "Artículo 8. Vocales."
     ]
   ],
   "hora": [
@@ -6457,6 +6481,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-52",
       "Artículo 52. Examen técnico."
+    ],
+    [
+      "BOE-A-2003-11266",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "homogeneidad": [
@@ -16887,6 +16917,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-12",
       "Artículo 12. Funciones del ponente."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-31",
+      "Artículo 31. Planes de ordenación de los recursos fores"
     ]
   ],
   "homogenea": [
@@ -17621,6 +17657,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-71",
       "Artículo 71. Verificación de la variedad."
+    ],
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-7",
+      "Artículo 7. Autonomía pedagógica de los centros."
+    ],
+    [
+      "BOE-A-2003-11266",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de información sanitaria en materia"
     ]
   ],
   "homogeneizar": [
@@ -18547,6 +18595,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "homofobia": [
@@ -22179,6 +22233,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title4",
+      "art-20",
+      "Artículo 20. Sistema estatal de comunicación de acciden"
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title2",
+      "art-15",
+      "Artículo 15. Fines y contenido de los mapas."
     ]
   ],
   "horizontal": [
@@ -25547,6 +25613,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Secretaría General de Comercio Exterior."
+    ],
+    [
+      "BOE-A-2004-2223",
+      "title1",
+      "art-1",
+      "Artículo 1. Designación de la autoridad de coordinación"
     ]
   ],
   "hospedaje": [
@@ -27079,6 +27151,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Bases mínimas de cotización de los regímene"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-25",
+      "Artículo 25. Zonas de Protección Acústica Especial."
     ]
   ],
   "honorifica": [
@@ -28901,6 +28985,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-84",
       "Artículo 84. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-80",
+      "Artículo 80. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-81",
+      "Artículo 81. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title2",
+      "art-8",
+      "Artículo 8. Fijación de objetivos de calidad acústica."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-20",
+      "Artículo 20. Edificaciones."
     ]
   ],
   "hospederia": [
@@ -29377,6 +29491,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-9",
       "Artículo 9. Empleos honoríficos."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-11",
+      "Artículo 11. Profesores eméritos."
     ]
   ],
   "homologo": [
@@ -29643,6 +29763,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "homologa": [
@@ -29681,6 +29807,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2004-1303",
+      "title1",
+      "art-5",
+      "Artículo 5. Homologación del título."
     ]
   ],
   "homologar": [
@@ -30247,6 +30379,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-10",
       "Artículo 10. Exigencias básicas de seguridad estructura"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "homopolar": [
@@ -30529,6 +30667,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-12",
       "Artículo 12. Medios personales y materiales."
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-11",
+      "Artículo 11. Junta de Gobierno."
     ]
   ],
   "horquillas": [
@@ -32179,6 +32335,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-20",
       "Artículo 20. Relación nacional de productores y laborat"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "homologandolo": [
@@ -32685,6 +32847,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-26",
       "Artículo 26. Tipos de instalaciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "hostias": [
@@ -33699,6 +33867,14 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "hospedador": [
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-3",
+      "Artículo 3. Técnicas que dan lugar a una modificación g"
     ]
   ]
 };

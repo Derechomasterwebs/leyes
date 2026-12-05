@@ -3627,6 +3627,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-42",
       "Artículo 42. El Comité Econòmic i Social."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "economicas": [
@@ -8269,6 +8275,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-8",
       "Artículo 8. Exclusión, suspensión y minoración de las a"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-92",
+      "Artículo 92. Modificación de la Ley 34/1998, de 7 de oc"
     ]
   ],
   "ecologicas": [
@@ -8559,6 +8571,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-24-bis",
+      "Artículo 24 bis. Gestión de montes protectores."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-31",
+      "Artículo 31. Planes de ordenación de los recursos fores"
     ]
   ],
   "ecologicos": [
@@ -10607,6 +10637,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-1",
       "Artículo 1. Objetivos y criterios de la planificación h"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "ecorregiones": [
@@ -10627,6 +10663,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-6",
       "Artículo 6. Ecorregiones y tipos de masas de agua super"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "eclipses": [
@@ -12169,6 +12211,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Suelos contaminados."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-77",
+      "Artículo 77. Reparación del daño e indemnización."
     ]
   ],
   "ecr": [
@@ -12935,6 +12983,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-69",
       "Artículo 69. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-66",
+      "Artículo 66. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivam": [
@@ -13039,6 +13093,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-70",
       "Artículo 70. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-67",
+      "Artículo 67. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "eciiee": [
@@ -13455,6 +13515,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-80",
       "Artículo 80. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-68",
+      "Artículo 68. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-69",
+      "Artículo 69. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "ecirpfp": [
@@ -13559,6 +13643,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-77",
       "Artículo 77. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-74",
+      "Artículo 74. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "ecivap": [
@@ -13663,6 +13753,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-78",
       "Artículo 78. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-75",
+      "Artículo 75. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "ecd": [

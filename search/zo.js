@@ -2133,6 +2133,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "articulo-tercero-consecuencias-del-incumplimiento-de-la-cali",
       "Artículo tercero. Consecuencias del incumplimiento de l"
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-4",
+      "Artículo 4. Atribuciones competenciales."
     ]
   ],
   "zonificacion": [
@@ -2375,6 +2381,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-10",
       "Artículo 10. Instrumentos de programación y planificaci"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-31",
+      "Artículo 31. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48-bis",
+      "Artículo 48 bis. Actuaciones estatales de apoyo a los s"
     ]
   ],
   "zonificaran": [
@@ -2457,6 +2475,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-24",
       "Artículo 24. Valores límite de inmisión de ruido aplica"
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-25",
+      "Artículo 25. Zonas de Protección Acústica Especial."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-26",
+      "Artículo 26. Zonas de Situación Acústica Especial."
     ]
   ],
   "zoonosis": [
@@ -3683,6 +3713,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-38",
       "Artículo 38. Modificación de la Ley 8/2003, de 24 de ab"
+    ],
+    [
+      "BOE-A-2003-18743",
+      "title1",
+      "art-1",
+      "Artículo 1. Departamentos ministeriales competentes."
     ]
   ],
   "zoosanitario": [

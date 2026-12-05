@@ -947,6 +947,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title8",
       "art-83",
       "Artículo 83. Fomento de la actividad investigadora del "
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-20",
+      "Artículo 20. Planes de emergencia."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-21",
+      "Artículo 21. Información y actuaciones en caso de accid"
     ]
   ],
   "epigrafes": [
@@ -2933,6 +2945,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48",
+      "Artículo 48. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-67",
+      "Artículo 67. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones."
     ]
   ],
   "epidemiologicas": [
@@ -3795,6 +3831,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title8",
       "art-41",
       "Artículo 41. Sistema de hemovigilancia."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-20",
+      "Artículo 20. Planes de emergencia."
     ]
   ],
   "epresa": [

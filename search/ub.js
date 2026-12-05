@@ -5161,6 +5161,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro general de explotaciones ganaderas"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-9",
+      "Artículo 9. Lugares adicionales a los que se debe facil"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-133",
+      "Artículo 133. Modificación de la Ley 16/2003, de 28 de "
     ]
   ],
   "ubica": [
@@ -5655,6 +5667,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-34",
       "Artículo 34. Elaboración del análisis de riesgos medioa"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-69",
+      "Artículo 69. Modificación de la Ley 26/1999, de 9 de ju"
     ]
   ],
   "ubicada": [
@@ -6681,6 +6699,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-25",
       "Artículo 25. Normas particulares de la zona de dominio "
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
     ]
   ],
   "ubicado": [
@@ -8043,6 +8067,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "ubicandose": [

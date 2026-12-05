@@ -6759,6 +6759,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-58",
       "Artículo 58. Informe técnico sobre el resultado de los "
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios y fines de la Seguridad Social."
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
     ]
   ],
   "futuro": [
@@ -7915,6 +7927,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "funcionarios": [
@@ -25385,6 +25403,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-26",
       "Artículo 26. Inadmisión y desistimiento de la oposición"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title5",
+      "art-29",
+      "Artículo 29. Demanda y contestación."
     ]
   ],
   "funcionalmente": [
@@ -33811,6 +33835,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-2003-21539",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias."
     ]
   ],
   "fuesen": [
@@ -35969,6 +35999,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-12",
       "Artículo 12. Libertad de reunión y de asociación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-135",
+      "Artículo 135. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title5",
+      "art-30",
+      "Artículo 30. Forma de las actuaciones arbitrales."
     ]
   ],
   "funcionaria": [
@@ -40965,6 +41007,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-recomp",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-5",
+      "Artículo 5. Iniciación."
     ]
   ],
   "funerales": [
@@ -41463,6 +41511,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "fumigacion": [
@@ -42611,6 +42671,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-30",
       "Artículo 30. Los tribunales económico-administrativos r"
+    ],
+    [
+      "BOE-A-2003-15893",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1449-2000-de-",
+      "Artículo primero. Modificación del Real Decreto 1449/20"
     ]
   ],
   "fundamentaran": [
@@ -44113,6 +44179,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-80",
       "Artículo 80. Criterios para la formulación de la propue"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "fundarse": [
@@ -45761,6 +45833,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Productos de gran consumo no alimentarios."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title1",
+      "art-5",
+      "Artículo 5. Administración."
     ]
   ],
   "fusiones": [
@@ -46273,6 +46351,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-22-bis",
       "Artículo 22 bis. Obligaciones relativas a las participa"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title2",
+      "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
+      "Artículo tercero. Régimen fiscal de entidades dedicadas"
     ]
   ],
   "funcionariado": [
@@ -46895,6 +46979,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-80",
       "Artículo 80. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-69",
+      "Artículo 69. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "fueloleo": [
@@ -49087,6 +49189,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-260",
       "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title1",
+      "articulo-primero-cuenta-ahorro-empresa",
+      "Artículo primero. Cuenta ahorro-empresa."
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
     ]
   ],
   "fusione": [
@@ -51737,6 +51851,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "fundaba": [
@@ -52377,6 +52497,22 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "fuentenueva": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "fuentenovilla": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

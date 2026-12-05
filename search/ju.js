@@ -26773,6 +26773,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title9",
+      "art-40",
+      "Artículo 40. Los servicios de la sede central."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title9",
+      "art-41",
+      "Artículo 41. Los servicios de las demarcaciones."
     ]
   ],
   "justifique": [
@@ -29077,6 +29089,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-72",
       "Artículo 72. Conservación de eficacia de la licencia de"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
     ]
   ],
   "justificado": [
@@ -30431,6 +30449,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-7",
       "Artículo 7. Reivindicación de prioridad unionista."
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-12",
+      "Artículo 12. Aplicación del régimen de mecenazgo priori"
     ]
   ],
   "juntas": [
@@ -34663,6 +34687,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Índices de ruido y su aplicación."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-1",
+      "Artículo 1. Procedimiento de consulta del censo elector"
     ]
   ],
   "justificados": [
@@ -35975,6 +36011,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-5",
       "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-112",
+      "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
     ]
   ],
   "jueces": [
@@ -38495,6 +38537,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-10",
       "Artículo 10. Concesión del título de Académico Correspo"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-46",
+      "Artículo 46. Organización de la extinción de los incend"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-16",
+      "Artículo 16. Funcionamiento."
     ]
   ],
   "juvenil": [
@@ -40571,6 +40625,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-29",
       "Artículo 29. Juramento o promesa y toma de posesión."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title5",
+      "art-28",
+      "Artículo 28. Idioma del arbitraje."
     ]
   ],
   "juventud": [
@@ -42079,6 +42139,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-7",
       "Artículo 7. Expropiaciones."
+    ],
+    [
+      "BOE-A-2003-10185",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 6/1998, de 13 de abr"
     ]
   ],
   "judicialmente": [
@@ -43613,6 +43679,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Solicitudes de participación en el régimen "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-89",
+      "Artículo 89. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "justificandose": [
@@ -46317,6 +46395,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. Niveles genéricos de referencia."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-34",
+      "Artículo 34. Procedimiento."
     ]
   ],
   "jurado": [
@@ -47299,6 +47383,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Número de ovocitos."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title2",
+      "art-6",
+      "Artículo 6. Otros deberes de productores y distribuidor"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "justificaciones": [
@@ -48027,6 +48123,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-58",
       "Artículo 58. Acceso a la actividad de las entidades rea"
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-7",
+      "Artículo 7. Instrucción."
     ]
   ],
   "justificase": [
@@ -50393,6 +50495,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-3",
       "Artículo 3. Consultas y dictámenes."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-18",
+      "Artículo 18. Efectos jurídicos de la inclusión de los m"
     ]
   ],
   "jubilados": [
@@ -50725,6 +50833,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-1",
       "Artículo 1. Condiciones de la familia numerosa."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-11",
+      "Artículo 11. Profesores eméritos."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-20",
+      "Artículo 20. El Consejo General."
     ]
   ],
   "jurista": [
@@ -50823,6 +50943,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
       "Artículo único. Modificación de la Ley 60/2003, de 23 d"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title3",
+      "art-15",
+      "Artículo 15. Nombramiento de los árbitros."
     ]
   ],
   "juro": [
@@ -51109,6 +51235,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-18",
       "Artículo 18. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title5",
+      "art-21",
+      "Artículo 21. Reagrupación familiar."
     ]
   ],
   "juzgar": [
@@ -51655,6 +51787,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-28",
       "Artículo 28. Funciones del Secretario."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
     ]
   ],
   "juzguen": [
@@ -51927,6 +52065,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-18",
       "Artículo 18. Resolución."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-17",
+      "Artículo 17. Información de riesgos y derecho a la info"
     ]
   ],
   "jurados": [
@@ -52351,6 +52495,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "jubilaciones": [
@@ -52871,6 +53021,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title7",
+      "art-43",
+      "Artículo 43. Cosa juzgada y revisión de laudos."
     ]
   ],
   "juzgador": [
@@ -53741,6 +53897,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "judicatura": [
@@ -54173,6 +54335,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "jubilada": [
@@ -55013,6 +55181,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "jurasico": [
@@ -55479,6 +55653,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "juramos": [
@@ -55763,6 +55943,22 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "juli": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "jui": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

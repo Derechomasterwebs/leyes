@@ -14897,6 +14897,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación requerida para las ayudas a "
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-9",
+      "Artículo 9. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido."
     ]
   ],
   "licencia": [
@@ -17297,6 +17309,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-15",
       "Artículo 15. Exenciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-121",
+      "Artículo 121. Fondo de apoyo a la acuicultura en Galici"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-6",
+      "Artículo 6. Datos de carácter personal."
     ]
   ],
   "libertades": [
@@ -26375,6 +26399,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-9",
       "Artículo 9. Adjudicación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-54-bis",
+      "Artículo 54 bis. Acceso público."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-5",
+      "Artículo 5. Validez del pasaporte."
     ]
   ],
   "librar": [
@@ -26937,6 +26973,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-46",
+      "Artículo 46. Organización de la extinción de los incend"
     ]
   ],
   "litigios": [
@@ -28377,6 +28419,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-5",
       "Artículo 5. Bases mínimas de cotización de los regímene"
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-8",
+      "Artículo 8. Profesores colaboradores."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-97",
+      "Artículo 97. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "limiten": [
@@ -29865,6 +29919,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-quinto-contenido-de-los-acuerdos-de-compensacion-co",
       "Artículo quinto. Contenido de los acuerdos de compensac"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 40/1998, de 9 de di"
     ]
   ],
   "liquidado": [
@@ -30329,6 +30389,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-28",
       "Artículo 28. Liquidación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "limitativo": [
@@ -31123,6 +31189,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-21",
       "Artículo 21. Variaciones del presupuesto."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones."
     ]
   ],
   "limitara": [
@@ -36893,6 +36971,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-21",
       "Artículo 21. Planes de acogida de buques necesitados de"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "literarias": [
@@ -37123,6 +37207,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 41/1998, de 9 de dic"
     ]
   ],
   "licuados": [
@@ -38581,6 +38671,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-77",
       "Artículo 77. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-66",
+      "Artículo 66. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-74",
+      "Artículo 74. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "liquidadores": [
@@ -40579,6 +40687,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas administrativas de reacción para g"
     ]
   ],
   "licitacion": [
@@ -43491,6 +43605,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-20",
       "Artículo 20. Acreditación del nombramiento de las perso"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title4",
+      "art-23",
+      "Artículo 23. Potestad de los árbitros de adoptar medida"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title6",
+      "art-36",
+      "Artículo 36. Laudo por acuerdo de las partes."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title6",
+      "art-38",
+      "Artículo 38. Terminación de las actuaciones."
     ]
   ],
   "ligada": [
@@ -44123,6 +44255,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-40",
       "Artículo 40. Comunicaciones y visitas de familiares y d"
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title5",
+      "art-21",
+      "Artículo 21. Reagrupación familiar."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "licitaciones": [
@@ -45673,6 +45817,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-61",
       "Artículo 61. Mecanismos de solución de conflictos."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos."
     ]
   ],
   "licitadoras": [
@@ -47107,6 +47263,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General de Política Energética y"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title20",
+      "art-68",
+      "Artículo 68. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
     ]
   ],
   "liberales": [
@@ -47213,6 +47381,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "literarios": [
@@ -49213,6 +49387,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-17",
+      "Artículo 17. Retribuciones del personal docente e inves"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48",
+      "Artículo 48. Planificación para la prevención y defensa"
     ]
   ],
   "lingotes": [
@@ -49263,6 +49455,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "liquido": [
@@ -50901,6 +51105,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-100",
       "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-97",
+      "Artículo 97. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "lienzos": [
@@ -52427,6 +52637,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-12",
       "Artículo 12. Mapas estratégicos de ruido limítrofes."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial de los colegios."
     ]
   ],
   "limitados": [
@@ -53041,6 +53263,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos de los menores durante la ejecució"
+    ],
+    [
+      "BOE-A-2004-511",
+      "title4",
+      "art-18",
+      "Artículo 18. Comunicación ordinaria de las medidas adop"
+    ],
+    [
+      "BOE-A-2004-511",
+      "title4",
+      "art-19",
+      "Artículo 19. Red de alerta."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "limitativas": [
@@ -53445,6 +53685,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-42",
       "Artículo 42. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-39",
+      "Artículo 39. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-42",
+      "Artículo 42. Limitación del importe de la revalorizació"
     ]
   ],
   "liquidatorios": [
@@ -53543,6 +53795,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
     ]
   ],
   "limitandose": [
@@ -55709,6 +55967,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-83",
       "Artículo 83. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-80",
+      "Artículo 80. Determinación de las entregas a cuenta."
     ]
   ],
   "liquidas": [
@@ -56329,6 +56593,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-66",
+      "Artículo 66. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-74",
+      "Artículo 74. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-5",
+      "Artículo 5. Resoluciones judiciales."
     ]
   ],
   "liberado": [
@@ -56727,6 +57009,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-octavo-formalidades",
       "Artículo octavo. Formalidades."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-21",
+      "Artículo 21. Información y actuaciones en caso de accid"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligación de informar sobre las liberacio"
     ]
   ],
   "libramientos": [
@@ -57897,6 +58197,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-58",
       "Artículo 58. Empresa ferroviaria."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-121",
+      "Artículo 121. Fondo de apoyo a la acuicultura en Galici"
     ]
   ],
   "limpias": [
@@ -60553,6 +60859,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-13",
       "Artículo 13. Infracción tributaria por determinar o acr"
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 40/1998, de 9 de di"
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
     ]
   ],
   "liquidaran": [
@@ -62411,6 +62729,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-12",
+      "Artículo 12. Responsabilidad por cotizaciones y otros r"
     ]
   ],
   "liquidatorias": [
@@ -62461,6 +62797,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-34",
       "Artículo 34. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2003-23191",
+      "title2",
+      "art-11",
+      "Artículo 11. Naturaleza de las aportaciones económicas."
     ]
   ],
   "litigiosidad": [
@@ -62933,6 +63275,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Vocales."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-22",
+      "Artículo 22. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-51",
+      "Artículo 51. Obligación de información."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-44",
+      "Artículo 44. Programa de fomento del empleo para el año"
     ]
   ],
   "limito": [
@@ -64031,6 +64391,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Adjudicación del contrato de apertura y ges"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "liar": [
@@ -66781,6 +67153,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-57",
       "Artículo 57. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-57",
+      "Artículo 57. Coeficientes de actualización del valor de"
     ]
   ],
   "liberaliza": [
@@ -67283,6 +67661,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "lituania": [
@@ -69383,6 +69767,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-91",
       "Artículo 91. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-88",
+      "Artículo 88. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "libretas": [
@@ -70037,6 +70427,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-61",
       "Artículo 61. Conversión de estados financieros en moned"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "lince": [
@@ -70653,6 +71049,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-68",
+      "Artículo 68. Clasificación de las infracciones."
     ]
   ],
   "liso": [
@@ -70679,6 +71081,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de expedición."
     ]
   ],
   "limpiaran": [
@@ -70857,6 +71265,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-75",
       "Artículo 75. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "liquidarian": [
@@ -71835,6 +72255,60 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de las Administraciones públic"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-24",
+      "Artículo 24. Presentación de la solicitud de autorizaci"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-27",
+      "Artículo 27. Obligación de informar sobre las liberacio"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimientos simplificado."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-30",
+      "Artículo 30. Concepto."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-32",
+      "Artículo 32. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-49",
+      "Artículo 49. Información al público."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-51",
+      "Artículo 51. Obligación de información."
     ]
   ],
   "librilla": [
@@ -71921,6 +72395,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Explotación bajo una sola linde."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-25",
+      "Artículo 25. Derecho de adquisición preferente. Tanteo "
     ]
   ],
   "lisimetricas": [
@@ -72371,6 +72851,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto de Tauromaquia."
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación de venta."
     ]
   ],
   "ligamento": [
@@ -72805,6 +73297,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "liechtenstein": [
@@ -73955,6 +74453,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "lig": [
@@ -74149,6 +74653,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "liendo": [
@@ -74173,6 +74683,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lirico": [
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ]
+  ],
+  "linden": [
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "lietor": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

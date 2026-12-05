@@ -1799,6 +1799,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-16",
       "Artículo 16. Defectos específicos importantes de los co"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "isla": [
@@ -3577,6 +3583,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title8",
       "art-101",
       "Artículo 101. Cotización a las Mutualidades Generales d"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-98",
+      "Artículo 98. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificación del texto refundido de la Ley"
     ]
   ],
   "isciii": [
@@ -3883,6 +3901,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-48",
       "Artículo 48. Radiofármacos."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "israel": [
@@ -4021,6 +4045,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "isoconductividad": [
@@ -4168,6 +4198,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
     ],
     [
       "BOE-A-2011-15723",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-18593",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -4885,6 +4921,20 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "isotopico": [
+    [
+      "BOE-A-2003-18593",
+      "title2",
+      "art-4",
+      "Artículo 4. Información que debe remitirse a la Adminis"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-8",
+      "Artículo 8. Lugares a los que se debe facilitar el acce"
     ]
   ]
 };

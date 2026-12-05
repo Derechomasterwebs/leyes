@@ -2709,6 +2709,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-87",
       "Artículo 87. El título de transporte."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-107",
+      "Artículo 107. Modificación del texto refundido de la Le"
     ]
   ],
   "omitido": [
@@ -3149,6 +3155,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title7",
       "art-49",
       "Artículo 49. Examen y resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "omitida": [
@@ -3989,6 +4001,60 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-24",
       "Artículo 24. Mención “natural” en el etiquetado de los "
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y composición de la Comisión Nac"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-21",
+      "Artículo 21. Información y actuaciones en caso de accid"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-24",
+      "Artículo 24. Presentación de la solicitud de autorizaci"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-33",
+      "Artículo 33. Presentación de la solicitud de autorizaci"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-35",
+      "Artículo 35. Intervención del Consejo interministerial "
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-40",
+      "Artículo 40. Presentación de la solicitud de renovación"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-46",
+      "Artículo 46. Informaciones adicionales."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title4",
+      "art-60",
+      "Artículo 60. Competencias sancionadoras."
     ]
   ],
   "omitidas": [

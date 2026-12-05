@@ -8121,6 +8121,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-17",
       "Artículo 17. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2003-19626",
+      "title1",
+      "art-2",
+      "Artículo 2. Declaración de equivalencia."
     ]
   ],
   "equivalentes": [
@@ -11149,6 +11155,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-14",
       "Artículo 14. El Sistema Español de Bibliotecas."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-106",
+      "Artículo 106. Modificación del Código de Comercio, publ"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-107",
+      "Artículo 107. Modificación del texto refundido de la Le"
     ]
   ],
   "equilibrio": [
@@ -12502,6 +12526,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2003-23935",
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de los complementos para la"
@@ -14043,6 +14079,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-2",
       "Artículo 2. Retribuciones básicas."
+    ],
+    [
+      "BOE-A-2003-19626",
+      "title1",
+      "art-5",
+      "Artículo 5. Registro de equivalencias."
     ]
   ],
   "equiparable": [
@@ -15135,6 +15177,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-33",
       "Artículo 33. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-124",
+      "Artículo 124. Régimen transitorio de la transferencia d"
     ]
   ],
   "equitativos": [
@@ -15847,6 +15895,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Jubilación."
+    ],
+    [
+      "BOE-A-2003-19626",
+      "title1",
+      "art-2",
+      "Artículo 2. Declaración de equivalencia."
     ]
   ],
   "equipare": [
@@ -16647,6 +16701,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-67",
       "Artículo 67. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2003-19626",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento general. Requisitos del títul"
     ]
   ],
   "eqf": [
@@ -16981,6 +17041,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-31",
       "Artículo 31. Condiciones de trabajo justas y equitativa"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title14",
+      "art-60",
+      "Artículo 60. Elecciones de los órganos colegiales."
     ]
   ],
   "equivaldria": [
@@ -18711,6 +18777,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-41",
       "Artículo 41. Derecho a una buena administración."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-17",
+      "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-29",
+      "Artículo 29. Tramitación de trabajos."
     ]
   ],
   "equitacion": [

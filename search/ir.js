@@ -3047,6 +3047,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title15",
+      "art-62",
+      "Artículo 62. Ejercicio de los cargos e incompatibilidad"
     ]
   ],
   "irretroactividad": [
@@ -5329,6 +5335,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-22",
       "Artículo 22. Constitución de la garantía."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title3",
+      "articulo-noveno-cotizacion-de-los-trabajadores-por-cuenta-pr",
+      "Artículo noveno. Cotización de los trabajadores por cue"
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-6",
+      "Artículo 6. Certificación y declaración informativa de "
     ]
   ],
   "irse": [
@@ -6987,6 +7011,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-77",
       "Artículo 77. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-66",
+      "Artículo 66. Cesión de rendimientos recaudatorios del I"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-74",
+      "Artículo 74. Cesión de rendimientos recaudatorios del I"
     ]
   ],
   "irrogase": [
@@ -7513,6 +7549,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-73",
       "Artículo 73. Tasas y precios públicos por servicios pre"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "irrealizable": [
@@ -7841,6 +7883,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-22-bis",
       "Artículo 22 bis. Creación, objeto y dirección del Depar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-80",
+      "Artículo 80. Modificación de la disposición adicional 6"
     ]
   ],
   "irlanda": [
@@ -7861,6 +7909,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-99",
       "Artículo 99. Autorización para que la Sociedad Estatal "
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "irrumpir": [
@@ -8143,6 +8197,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "iryda": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ]
 };

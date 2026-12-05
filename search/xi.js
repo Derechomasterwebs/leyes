@@ -721,6 +721,30 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-6",
       "Artículo 6. Límites de cobertura."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title1",
+      "articulo-primero-cuenta-ahorro-empresa",
+      "Artículo primero. Cuenta ahorro-empresa."
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title2",
+      "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
+      "Artículo tercero. Régimen fiscal de entidades dedicadas"
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la disposi"
     ]
   ],
   "xiv": [
@@ -1167,6 +1191,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title6",
       "art-130",
       "Artículo 130. La Sección de licencias de empresa ferrov"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title4",
+      "art-17",
+      "Artículo 17. Infracciones."
     ]
   ],
   "xiii": [
@@ -1721,6 +1751,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title6",
       "art-130",
       "Artículo 130. La Sección de licencias de empresa ferrov"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "xiphias": [
@@ -1905,6 +1941,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "xinzo": [

@@ -2851,6 +2851,30 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-7",
+      "Artículo 7. Profesores ayudantes doctores."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-23",
+      "Artículo 23. Retribuciones adicionales por méritos doce"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "ayudar": [
@@ -3321,6 +3345,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-19",
       "Artículo 19. Medidas relativas a los incidentes o accid"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title8",
+      "art-39",
+      "Artículo 39. Las instituciones del colegio."
     ]
   ],
   "ayuntamiento": [
@@ -4627,6 +4657,42 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-5",
       "Artículo 5. Bases mínimas de cotización de los regímene"
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-6",
+      "Artículo 6. Ayudantes."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-7",
+      "Artículo 7. Profesores ayudantes doctores."
+    ],
+    [
+      "BOE-A-2004-1369",
+      "title1",
+      "art-18",
+      "Artículo 18. Retribuciones de los ayudantes y profesore"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-97",
+      "Artículo 97. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-54",
+      "Artículo 54. Integración del personal del Instituto de "
     ]
   ],
   "ayudarse": [
@@ -4839,6 +4905,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-23",
       "Artículo 23. Infracciones de otros sujetos."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title4",
+      "art-13",
+      "Artículo 13. Registro."
     ]
   ],
   "ayude": [
@@ -5201,6 +5273,22 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ayudarlos": [
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad."
+    ]
+  ],
+  "ayud": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ]
 };

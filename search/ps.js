@@ -637,6 +637,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-62",
       "Artículo 62. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "psicologicos": [
@@ -1941,6 +1947,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-59",
       "Artículo 59. Fundamento y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title1",
+      "art-2",
+      "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "psicologos": [
@@ -2643,6 +2667,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "psiquicamente": [
@@ -5141,6 +5177,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-83",
       "Artículo 83. Determinación de las entregas a cuenta."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-80",
+      "Artículo 80. Determinación de las entregas a cuenta."
     ]
   ],
   "psicosocial": [

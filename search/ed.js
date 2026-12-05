@@ -8569,6 +8569,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-4",
       "Artículo 4. Otras retribuciones e indemnizaciones."
+    ],
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-7",
+      "Artículo 7. Autonomía pedagógica de los centros."
     ]
   ],
   "edificio": [
@@ -13977,6 +13983,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-132",
       "Artículo 132. Tasas."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-28",
+      "Artículo 28. Competencias de la Junta de Gobierno."
     ]
   ],
   "edificado": [
@@ -14579,6 +14591,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-4",
       "Artículo 4. Actuación del equipo técnico."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "ede": [
@@ -14911,6 +14929,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-67",
       "Artículo 67. Obligaciones de información, de auditoría "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-132",
+      "Artículo 132. Modificación de la Ley 25/1990, de 20 de "
     ]
   ],
   "edim": [
@@ -15367,6 +15391,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title9",
       "art-57",
       "Artículo 57. Beneficiarios."
+    ],
+    [
+      "BOE-A-2004-1848",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "edifico": [
@@ -15725,6 +15755,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "edars": [
@@ -15883,6 +15919,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-14",
       "Artículo 14. El número de depósito legal en las publica"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "educarlos": [

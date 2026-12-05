@@ -713,6 +713,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-revision-y-actualizacion-de-",
       "Artículo único. Aprobación de la revisión y actualizaci"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "odontologica": [
@@ -737,6 +743,14 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ode": [
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-5",
+      "Artículo 5. Retribuciones de los administradores nombra"
     ]
   ]
 };

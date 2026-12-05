@@ -1701,6 +1701,24 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-15",
       "Artículo 15. Cuotas participativas de asociación de la "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-98",
+      "Artículo 98. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-99",
+      "Artículo 99. Modificación de la Ley 26/2003, de 17 de j"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación de la Ley 31/1985, de 2 de a"
     ]
   ],
   "ahorradores": [

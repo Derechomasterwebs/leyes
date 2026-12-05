@@ -3929,6 +3929,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-8",
       "Artículo 8. Consejo de Defensa Nacional."
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios y beneficiarios."
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-6",
+      "Artículo 6. Mesa de coordinación de adjudicaciones."
     ]
   ],
   "goce": [
@@ -6133,6 +6145,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-31",
+      "Artículo 31. El Comité de Deontología."
     ]
   ],
   "gocen": [
@@ -9261,6 +9279,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
       "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-15",
+      "Artículo 15. Actividades adicionales en los accesos com"
     ]
   ],
   "gorgojo": [
@@ -9625,6 +9655,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title22",
       "art-24-5",
       "Artículo 24. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "golpearse": [
@@ -10039,6 +10075,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-10",
       "Artículo 10. Zonas y períodos permitidos de navegación."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-6",
+      "Artículo 6. Zonas y períodos de navegación."
     ]
   ],
   "gomez": [
@@ -10247,6 +10289,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "golpeara": [
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ]
 };

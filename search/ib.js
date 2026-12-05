@@ -557,6 +557,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
       "Artículo vigésimo segundo. Creación del Mercado Ibérico"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-91",
+      "Artículo 91. Modificación de la Ley 54/1997, de 27 de n"
     ]
   ],
   "ibericas": [
@@ -995,6 +1001,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "ibc": [
@@ -1215,6 +1227,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title4",
       "art-42",
       "Artículo 42. Denominación de las secciones."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "iberoamerica": [
@@ -1415,6 +1433,24 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Comercio e Inversiones"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-7",
+      "Artículo 7. Agente financiero."
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-10",
+      "Artículo 10. Evaluación."
     ]
   ],
   "iberoamericana": [
@@ -1531,6 +1567,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title5",
       "art-15",
       "Artículo 15. La cooperación bibliotecaria."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "iberoamericanas": [

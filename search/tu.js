@@ -3103,6 +3103,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-4",
       "Artículo 4. Normas del patrimonio histórico español."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación del Código Civil en materia d"
     ]
   ],
   "tuviere": [
@@ -10325,6 +10331,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-3",
       "Artículo 3. Convocatorias ordinarias con reserva de pla"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-37",
+      "Artículo 37. Aprovechamientos maderables y leñosos."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-11",
+      "Artículo 11. Junta de Gobierno."
     ]
   ],
   "tuviese": [
@@ -13825,6 +13849,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title4",
+      "art-43",
+      "Artículo 43. Reconocimiento de complementos para mínimo"
     ]
   ],
   "tuviesen": [
@@ -14643,6 +14673,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-8",
       "Artículo 8. Aprobación de contenedores existentes que n"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-53",
+      "Artículo 53. Integración del personal del Instituto de "
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title3",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 40/1998, de 9 de di"
     ]
   ],
   "tutelado": [
@@ -14891,6 +14933,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-19",
       "Artículo 19. Capacidad del adoptando y consentimientos "
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones del Código Civil en materia "
     ]
   ],
   "tudela": [
@@ -18741,6 +18789,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "tutorias": [
@@ -21637,6 +21691,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "turis": [
@@ -21767,6 +21827,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-36",
       "Artículo 36. Informes de actuación."
+    ],
+    [
+      "BOE-A-2003-19626",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos del centro solicitante de la equ"
     ]
   ],
   "tuberculina": [
@@ -22569,6 +22635,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-6",
       "Artículo 6. Daños excluidos."
+    ]
+  ],
+  "turisticamente": [
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos de los gastos, actividades u ope"
     ]
   ]
 };

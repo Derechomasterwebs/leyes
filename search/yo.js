@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["yo"] = {
       "title1",
       "art-6",
       "Artículo 6. Autoridades competentes y competencias."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title9",
+      "art-46",
+      "Artículo 46. Carácter extranjero del laudo. Normas apli"
     ]
   ],
   "yodada": [

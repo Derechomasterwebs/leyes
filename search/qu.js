@@ -8747,6 +8747,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11266",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de información sanitaria en materia"
     ]
   ],
   "quinientos": [
@@ -9007,6 +9013,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-5",
       "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-17",
+      "Artículo 17. Pensión de viudedad."
     ]
   ],
   "quorum": [
@@ -9771,6 +9783,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-36",
       "Artículo 36. Elecciones."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-11",
+      "Artículo 11. Junta de Gobierno."
     ]
   ],
   "quejas": [
@@ -13647,6 +13665,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-39",
       "Artículo 39. Ámbito de aplicación del capítulo."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-27-bis",
+      "Artículo 27 bis. Montes de socios."
     ]
   ],
   "queja": [
@@ -15949,6 +15973,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-36",
       "Artículo 36. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title20",
+      "art-68",
+      "Artículo 68. Procedimiento."
     ]
   ],
   "quieran": [
@@ -16611,6 +16641,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-3",
+      "Artículo 3. Legitimación."
     ]
   ],
   "quebrantos": [
@@ -18297,6 +18333,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-39",
       "Artículo 39. Resultado negativo de las ofertas voluntar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificación del texto refundido de la Ley"
     ]
   ],
   "quirofano": [
@@ -19489,6 +19531,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-79",
       "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-81",
+      "Artículo 81. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "quinientas": [
@@ -21195,6 +21249,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-36",
       "Artículo 36. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-4",
+      "Artículo 4. Destino de los recursos del fondo."
     ]
   ],
   "quisiera": [
@@ -24499,6 +24559,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "quiebra": [
@@ -25173,6 +25245,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-75",
       "Artículo 75. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-72",
+      "Artículo 72. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-132",
+      "Artículo 132. Modificación de la Ley 25/1990, de 20 de "
     ]
   ],
   "quincena": [
@@ -25519,6 +25603,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Especialidades de Enfermería."
+    ],
+    [
+      "BOE-A-2003-11266",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de información sanitaria en materia"
+    ],
+    [
+      "BOE-A-2003-11266",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de indicación y prioridad clínica"
     ]
   ],
   "quirurgicas": [
@@ -25671,6 +25767,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Otras ayudas y resarcimiento de gastos."
+    ],
+    [
+      "BOE-A-2003-11266",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-11266",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de información sanitaria en materia"
+    ],
+    [
+      "BOE-A-2003-11266",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de indicación y prioridad clínica"
+    ],
+    [
+      "BOE-A-2003-11266",
+      "title1",
+      "art-5",
+      "Artículo 5. Garantías de información sobre demoras máxi"
     ]
   ],
   "queriendo": [
@@ -26593,6 +26713,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-26",
       "Artículo 26. Normas particulares de la zona de protecci"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-47",
+      "Artículo 47. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-48",
+      "Artículo 48. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-67",
+      "Artículo 67. Tipificación de las infracciones."
     ]
   ],
   "quieren": [
@@ -26691,6 +26829,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-20",
       "Artículo 20. Documentación."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación del Código Civil en materia d"
     ]
   ],
   "quemador": [
@@ -26799,6 +26943,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-37",
       "Artículo 37. Resolución."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-18",
+      "Artículo 18. Admisión."
     ]
   ],
   "quirurgico": [
@@ -26897,6 +27047,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-11266",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de indicación y prioridad clínica"
     ]
   ],
   "quedaria": [
@@ -26971,6 +27127,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-9",
       "Artículo 9. Compensación por riesgo de tipo de interés."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "quemar": [
@@ -28255,6 +28417,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Importe máximo de endeudamiento."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "quehaceres": [
@@ -28405,6 +28573,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-35",
       "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "quebrantaren": [
@@ -28647,6 +28821,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title15",
       "art-529-quater-2",
       "Artículo 529 quaterdecies. Comisión de auditoría."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "quemados": [
@@ -28953,6 +29133,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-13",
       "Artículo 13. Actuaciones de restauración forestal y med"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-50",
+      "Artículo 50. Mantenimiento y restauración del carácter "
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-50-bis",
+      "Artículo 50 bis. Trabajos de restauración forestal y me"
     ]
   ],
   "quemas": [
@@ -29613,6 +29805,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Envasado, etiquetado, presentación y public"
+    ],
+    [
+      "BOE-A-2003-13983",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-13983",
+      "title1",
+      "art-2",
+      "Artículo 2. Información obligatoria del etiquetado."
     ]
   ],
   "quintales": [
@@ -29673,6 +29877,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "quel": [

@@ -11525,6 +11525,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-1303",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los planes de estudios."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "ajusten": [
@@ -14105,6 +14117,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-87",
       "Artículo 87. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title7",
+      "art-41",
+      "Artículo 41. Motivos."
+    ],
+    [
+      "BOE-A-2003-21847",
+      "title1",
+      "art-9",
+      "Artículo 9. Efectos de los informes."
     ]
   ],
   "ajeno": [
@@ -14923,6 +14947,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-8",
       "Artículo 8. Vínculos estrechos."
+    ],
+    [
+      "BOE-A-2004-1848",
+      "title5",
+      "art-13",
+      "Artículo 13. Designación de una o más personas encargad"
     ]
   ],
   "ajuar": [

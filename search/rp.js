@@ -211,6 +211,18 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-78",
       "Artículo 78. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-67",
+      "Artículo 67. Cesión de la recaudación líquida por IVA: "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-75",
+      "Artículo 75. Cesión de la recaudación líquida por IVA: "
     ]
   ],
   "rpiiee": [
@@ -621,6 +633,30 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-80",
       "Artículo 80. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-68",
+      "Artículo 68. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-69",
+      "Artículo 69. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-76",
+      "Artículo 76. Cesión de la recaudación líquida por Impue"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-77",
+      "Artículo 77. Cesión de la recaudación líquida por Impue"
     ]
   ],
   "rpm": [
@@ -749,6 +785,12 @@ window.BOE_SEARCH_SHARDS["rp"] = {
       "title7",
       "art-82",
       "Artículo 82. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-72",
+      "Artículo 72. Participación de los municipios en los tri"
     ]
   ],
   "rpcpge": [

@@ -3929,6 +3929,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-61",
       "Artículo 61. Embarcaciones dedicadas a regatas náuticas"
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-6",
+      "Artículo 6. Zonas y períodos de navegación."
     ]
   ],
   "navegaciones": [
@@ -4399,6 +4417,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-19",
       "Artículo 19. Personal militar que participe en navegaci"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-109",
+      "Artículo 109. Modificación de la Ley 27/1992, de 24 de "
     ]
   ],
   "nacionales": [
@@ -6053,6 +6077,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title5",
+      "art-49",
+      "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-109",
+      "Artículo 109. Modificación de la Ley 27/1992, de 24 de "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-113",
+      "Artículo 113. Actualización de las inscripciones en el "
     ]
   ],
   "naviera": [
@@ -6825,6 +6873,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-11",
       "Artículo 11. Obligaciones de la entidad organizadora y "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "naturaleza": [
@@ -7903,6 +7957,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
       "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "naviero": [
@@ -9693,6 +9753,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-6",
       "Artículo 6. Uso de los sistemas de identificación autom"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-6",
+      "Artículo 6. Zonas y períodos de navegación."
     ]
   ],
   "naval": [
@@ -11793,6 +11871,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-17",
       "Artículo 17. Notificación de incidentes y accidentes en"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-113",
+      "Artículo 113. Actualización de las inscripciones en el "
     ]
   ],
   "nacimiento": [
@@ -14175,6 +14259,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-28",
+      "Artículo 28. Estadística forestal española."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-32",
+      "Artículo 32. La gestión forestal sostenible. Directrice"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-50-bis",
+      "Artículo 50 bis. Trabajos de restauración forestal y me"
     ]
   ],
   "nacera": [
@@ -14585,6 +14687,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-4",
       "Artículo 4. Operaciones prohibidas y sanción de nulidad"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title3",
+      "articulo-octavo-ampliacion-de-la-proteccion-por-incapacidad-",
+      "Artículo octavo. Ampliación de la protección por incapa"
     ]
   ],
   "navidad": [
@@ -15415,6 +15523,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-20",
       "Artículo 20. Hijos que dan derecho a la prestación."
+    ],
+    [
+      "BOE-A-2003-23402",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nacion": [
@@ -16811,6 +16925,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-5",
       "Artículo 5. El Real Patronato."
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title1",
+      "art-3",
+      "Artículo 3. Vocales."
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2004-1067",
+      "title2",
+      "art-8",
+      "Artículo 8. Vocales."
+    ],
+    [
+      "BOE-A-2003-21539",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-20",
+      "Artículo 20. El Consejo General."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-80",
+      "Artículo 80. Modificación de la disposición adicional 6"
     ]
   ],
   "nauticos": [
@@ -17053,6 +17209,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-48",
       "Artículo 48. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-6",
+      "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen sancionador."
     ]
   ],
   "naciones": [
@@ -19199,6 +19385,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-10",
       "Artículo 10. Consultas sobre antecedentes penales."
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-2",
+      "Artículo 2. Datos disponibles para consulta."
     ]
   ],
   "nacientes": [
@@ -20231,6 +20423,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Cambios en la estructura de la CNAE-2009."
+    ],
+    [
+      "BOE-A-2003-23191",
+      "title1",
+      "art-2",
+      "Artículo 2. Incorporación de los activos."
     ]
   ],
   "navegado": [
@@ -20565,6 +20763,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-94",
       "Artículo 94. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-91",
+      "Artículo 91. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "nave": [
@@ -21295,6 +21505,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Ley aplicable. Regla general."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-19",
+      "Artículo 19. Prestaciones familiares de la Seguridad So"
     ]
   ],
   "nacionalizado": [
@@ -21663,6 +21879,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-3",
+      "Artículo 3. Técnicas que dan lugar a una modificación g"
     ]
   ],
   "nazcan": [
@@ -22515,6 +22737,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
     ]
   ],
   "navegada": [
@@ -23271,6 +23499,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los particulares y entes pú"
     ]
   ],
   "nazantini": [
@@ -24629,6 +24863,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "narraciones": [
@@ -24767,6 +25007,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-21",
       "Artículo 21. Marcas en la obra muerta del buque."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-6",
+      "Artículo 6. Zonas y períodos de navegación."
     ]
   ],
   "nascencia": [
@@ -25067,6 +25313,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-13",
       "Artículo 13. Transferencias al Tesoro Público."
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios y beneficiarios."
     ]
   ],
   "nas": [
@@ -25163,6 +25421,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "nagusia": [

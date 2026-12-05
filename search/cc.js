@@ -313,6 +313,18 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title2",
       "art-5",
       "Artículo 5. Tramitación del Documento Único Electrónico"
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-5",
+      "Artículo 5. Trámites que pueden ser realizados con el d"
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
     ]
   ],
   "ccir": [

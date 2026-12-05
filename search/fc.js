@@ -439,6 +439,12 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title2",
       "art-14",
       "Artículo 14. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "fcas": [
@@ -573,6 +579,50 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "title3",
       "art-9",
       "Artículo 9. Determinación del coste de producción de la"
+    ]
+  ],
+  "fcm": [
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-2",
+      "Artículo 2. Recursos y su destino."
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-3",
+      "Artículo 3. Instrumentos de actuación."
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-4",
+      "Artículo 4. Operaciones de activo que formen parte de l"
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-7",
+      "Artículo 7. Agente financiero."
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-8",
+      "Artículo 8. Órgano gestor del Fondo."
+    ],
+    [
+      "BOE-A-2003-14321",
+      "title1",
+      "art-9",
+      "Artículo 9. Seguimiento."
     ]
   ]
 };

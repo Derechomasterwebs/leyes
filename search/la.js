@@ -5895,6 +5895,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-64",
       "Artículo 64. Exenciones en los arrendamientos de vivien"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "laboratorios": [
@@ -7453,6 +7459,108 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-50",
       "Artículo 50. Inscripciones en el Registro de diseños."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title1",
+      "art-8",
+      "Artículo 8. Tribunales competentes para las funciones d"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title2",
+      "art-11-ter",
+      "Artículo 11 ter. Anulación por laudo de acuerdos societ"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title3",
+      "art-18",
+      "Artículo 18. Procedimiento de recusación."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title4",
+      "art-22",
+      "Artículo 22. Potestad de los árbitros para decidir sobr"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title5",
+      "art-31",
+      "Artículo 31. Falta de comparecencia de las partes."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title6",
+      "art-36",
+      "Artículo 36. Laudo por acuerdo de las partes."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title6",
+      "art-37",
+      "Artículo 37. Plazo, forma, contenido y notificación del"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title6",
+      "art-38",
+      "Artículo 38. Terminación de las actuaciones."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title6",
+      "art-39",
+      "Artículo 39. Corrección, aclaración, complemento y extr"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title7",
+      "art-40",
+      "Artículo 40. Acción de anulación del laudo."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title7",
+      "art-41",
+      "Artículo 41. Motivos."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title7",
+      "art-42",
+      "Artículo 42. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title7",
+      "art-43",
+      "Artículo 43. Cosa juzgada y revisión de laudos."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title8",
+      "art-45",
+      "Artículo 45. Suspensión, sobreseimiento y reanudación d"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title9",
+      "art-46",
+      "Artículo 46. Carácter extranjero del laudo. Normas apli"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-6",
+      "Artículo 6. Fines y funciones."
     ]
   ],
   "laudos": [
@@ -7845,6 +7953,54 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-28",
       "Artículo 28. Forma, contenido y notificación del laudo."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title1",
+      "art-8",
+      "Artículo 8. Tribunales competentes para las funciones d"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title4",
+      "art-23",
+      "Artículo 23. Potestad de los árbitros de adoptar medida"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title5",
+      "art-28",
+      "Artículo 28. Idioma del arbitraje."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title6",
+      "art-37",
+      "Artículo 37. Plazo, forma, contenido y notificación del"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title7",
+      "art-43",
+      "Artículo 43. Cosa juzgada y revisión de laudos."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title8",
+      "art-44",
+      "Artículo 44. Normas aplicables."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title9",
+      "art-46",
+      "Artículo 46. Carácter extranjero del laudo. Normas apli"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-11",
+      "Artículo 11. Junta de Gobierno."
     ]
   ],
   "lactancia": [
@@ -9353,6 +9509,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones generales de aplicación del pea"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title1",
+      "art-5",
+      "Artículo 5. Notificaciones, comunicaciones y cómputo de"
     ]
   ],
   "labores": [
@@ -10815,6 +10977,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "lagunas": [
@@ -12291,6 +12459,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "lactantes": [
@@ -12639,6 +12813,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación de la Tasa por Inspecciones y"
     ]
   ],
   "laminas": [
@@ -13965,6 +14145,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "laminados": [
@@ -14605,6 +14791,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-52",
       "Artículo 52. Examen técnico."
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimoquinto-acceso-de-las-personas-discapacitadas-",
+      "Artículo decimoquinto. Acceso de las personas discapaci"
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-6",
+      "Artículo 6. Zonas y períodos de navegación."
     ]
   ],
   "largas": [
@@ -14939,6 +15137,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-34",
       "Artículo 34. La línea límite de edificación."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-9",
+      "Artículo 9. Características y descripción del pasaporte"
     ]
   ],
   "lapso": [
@@ -15113,6 +15317,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-2",
       "Artículo 2. El sistema de información del Ministerio Fi"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-78",
+      "Artículo 78. Multas coercitivas y ejecución subsidiaria"
     ]
   ],
   "laboratoriales": [
@@ -15907,6 +16117,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro general de explotaciones ganaderas"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación de la Tasa por Inspecciones y"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-116",
+      "Artículo 116. Responsabilidad del pago de la tasa suple"
     ]
   ],
   "largos": [
@@ -16377,6 +16605,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-117",
+      "Artículo 117. Autorización de cesión de datos sobre la "
     ]
   ],
   "lactea": [
@@ -16553,6 +16787,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-116",
+      "Artículo 116. Responsabilidad del pago de la tasa suple"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-117",
+      "Artículo 117. Autorización de cesión de datos sobre la "
     ]
   ],
   "lastre": [
@@ -17105,6 +17357,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title31",
       "art-1575",
       "Artículo 1575."
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-3",
+      "Artículo 3. Obligaciones de los particulares y entes pú"
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-4",
+      "Artículo 4. Prospecciones."
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas obligatorias."
     ]
   ],
   "largando": [
@@ -17762,6 +18038,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title3",
+      "art-32",
+      "Artículo 32. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2003-23935",
       "title3",
       "art-32",
       "Artículo 32. Recompensas, cruces, medallas y pensiones "
@@ -18951,6 +19233,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-4",
       "Artículo 4.º"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "labrantias": [
@@ -19073,6 +19361,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title9",
       "art-39",
       "Artículo 39. Limpieza de los equipos de tratamiento."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "lasesa": [
@@ -20283,6 +20577,38 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "lazaro": [
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ]
+  ],
+  "lab": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "laborantes": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "landete": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

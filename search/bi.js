@@ -5213,6 +5213,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-31",
+      "Artículo 31. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-50-bis",
+      "Artículo 50 bis. Trabajos de restauración forestal y me"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-61",
+      "Artículo 61. Cooperativas, empresas e industrias forest"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title6",
+      "art-65",
+      "Artículo 65. Incentivos por las externalidades ambienta"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimotercero-fomento-de-energias-renovables",
+      "Artículo decimotercero. Fomento de energías renovables."
     ]
   ],
   "biologica": [
@@ -5959,6 +5995,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-4",
+      "Artículo 4. Multifuncionalidad de los montes."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-13",
+      "Artículo 13. Montes catalogados de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-28",
+      "Artículo 28. Estadística forestal española."
     ]
   ],
   "bilaterales": [
@@ -12275,6 +12335,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-28",
       "Artículo 28. Designación de adjuntos y coordinadores."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "bibliografico": [
@@ -12645,6 +12711,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones del Bibliotecario y de los Deleg"
+    ],
+    [
+      "BOE-A-2004-1303",
+      "title1",
+      "art-9",
+      "Artículo 9. Causas de suspensión y revocación de la hom"
     ]
   ],
   "biometricos": [
@@ -13323,6 +13395,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-9",
       "Artículo 9. Ayuda a la diversificación."
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimotercero-fomento-de-energias-renovables",
+      "Artículo decimotercero. Fomento de energías renovables."
     ]
   ],
   "bingo": [
@@ -13505,6 +13583,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-83",
       "Artículo 83. Fomento de la actividad investigadora del "
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y composición de la Comisión Nac"
     ]
   ],
   "bidireccional": [
@@ -13773,6 +13857,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-18",
       "Artículo 18. Normas relacionadas con el medio ambiente."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y composición de la Comisión Nac"
     ]
   ],
   "bim": [
@@ -14763,6 +14853,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title3",
+      "art-31",
+      "Artículo 31. Planes de ordenación de los recursos fores"
     ]
   ],
   "bibliografia": [
@@ -15095,6 +15191,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Planes de fomento de la lectura."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud de autorización."
     ]
   ],
   "bibliotecarios": [
@@ -15292,6 +15394,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
     ],
     [
       "BOE-A-2004-21688",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2003-23935",
       "title4",
       "art-36",
       "Artículo 36. Determinación inicial de las pensiones del"
@@ -15591,6 +15699,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimotercero-fomento-de-energias-renovables",
+      "Artículo decimotercero. Fomento de energías renovables."
     ]
   ],
   "biocombustibles": [
@@ -15889,6 +16003,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimotercero-fomento-de-energias-renovables",
+      "Artículo decimotercero. Fomento de energías renovables."
     ]
   ],
   "biogas": [
@@ -16239,6 +16359,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-46",
       "Artículo 46. Instalaciones de co-combustión de biomasa "
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimotercero-fomento-de-energias-renovables",
+      "Artículo decimotercero. Fomento de energías renovables."
     ]
   ],
   "biodegradable": [
@@ -16903,6 +17029,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-47",
       "Artículo 47. Medicamentos de terapia avanzada."
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimotercero-fomento-de-energias-renovables",
+      "Artículo decimotercero. Fomento de energías renovables."
     ]
   ],
   "biorresiduos": [
@@ -18705,6 +18837,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-31",
       "Artículo 31. Composición de la Comisión de Protección d"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimientos simplificado."
     ]
   ],
   "biopsicosocial": [
@@ -19683,6 +19821,138 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de las Administraciones públic"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y composición de la Comisión Nac"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-10",
+      "Artículo 10. Funcionamiento de la Comisión."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-12",
+      "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-15",
+      "Artículo 15. Presentación de las comunicaciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-17",
+      "Artículo 17. Ejecución de las actividades comunicadas a"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-19",
+      "Artículo 19. Resolución y notificación de las autorizac"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-21",
+      "Artículo 21. Información y actuaciones en caso de accid"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-24",
+      "Artículo 24. Presentación de la solicitud de autorizaci"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-26",
+      "Artículo 26. Resolución."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-33",
+      "Artículo 33. Presentación de la solicitud de autorizaci"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-35",
+      "Artículo 35. Intervención del Consejo interministerial "
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-37",
+      "Artículo 37. Contenido de la autorización."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-40",
+      "Artículo 40. Presentación de la solicitud de renovación"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-41",
+      "Artículo 41. Procedimiento de renovación de la autoriza"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-42",
+      "Artículo 42. Seguimiento."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-44",
+      "Artículo 44. Modificación de las condiciones de la come"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-46",
+      "Artículo 46. Informaciones adicionales."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-49",
+      "Artículo 49. Información al público."
     ]
   ],
   "bifobico": [
@@ -20637,6 +20907,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial de los colegios."
     ]
   ],
   "bibliometricos": [
@@ -23803,6 +24079,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-19",
       "Artículo 19. Modificación del Real Decreto 178/2004, de"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title4",
+      "art-60",
+      "Artículo 60. Competencias sancionadoras."
     ]
   ],
   "bimotores": [
@@ -23933,6 +24215,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "binissalem": [
@@ -23957,6 +24245,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "bigues": [
@@ -23973,6 +24267,14 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "bibl": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ]
 };

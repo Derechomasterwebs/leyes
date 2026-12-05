@@ -5819,6 +5819,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-62",
+      "Artículo 62. Tasas."
     ]
   ],
   "europa": [
@@ -7217,6 +7223,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eurogrupo": [
@@ -8277,6 +8289,22 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "eucariotica": [
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto y delimitación."
+    ]
+  ],
+  "europeu": [
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 49/2002, de 23 de di"
     ]
   ]
 };

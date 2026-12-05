@@ -6797,6 +6797,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-4",
       "Artículo 4. Actuación del equipo técnico."
+    ],
+    [
+      "BOE-A-2003-15893",
+      "title1",
+      "articulo-primero-modificacion-del-real-decreto-1449-2000-de-",
+      "Artículo primero. Modificación del Real Decreto 1449/20"
     ]
   ],
   "elaboracion": [
@@ -27705,6 +27711,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-20",
+      "Artículo 20. El Consejo General."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-21",
+      "Artículo 21. La Mesa del Consejo General."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-31",
+      "Artículo 31. El Comité de Deontología."
     ]
   ],
   "electorales": [
@@ -29023,6 +29047,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-22",
+      "Artículo 22. Identificación de los planes."
     ]
   ],
   "electoral": [
@@ -33167,6 +33197,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title4",
+      "art-9",
+      "Artículo 9. Derechos."
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-2",
+      "Artículo 2. Datos disponibles para consulta."
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos en las listas de votación."
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-5",
+      "Artículo 5. Copias del censo electoral."
     ]
   ],
   "elige": [
@@ -34023,6 +34077,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title14",
+      "art-60",
+      "Artículo 60. Elecciones de los órganos colegiales."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title15",
+      "art-62",
+      "Artículo 62. Ejercicio de los cargos e incompatibilidad"
     ]
   ],
   "electronicamente": [
@@ -35245,6 +35311,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Administración del Fondo para Inversiones e"
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title3",
+      "art-5",
+      "Artículo 5. Declaración general del Consejo de la Unión"
     ]
   ],
   "eluda": [
@@ -37255,6 +37327,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-19",
       "Artículo 19. Formación de las comisiones."
+    ],
+    [
+      "BOE-A-2003-21539",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "els": [
@@ -37281,6 +37359,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "elijan": [
@@ -39215,6 +39299,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-15",
       "Artículo 15. Exenciones."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title1",
+      "art-3",
+      "Artículo 3. Evaluación de la seguridad de un producto."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title2",
+      "art-17",
+      "Artículo 17. Aplicación de remanentes de tesorería en e"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title10",
+      "art-46",
+      "Artículo 46. Fondo de compensación interterritorial."
+    ],
+    [
+      "BOE-A-2003-18743",
+      "title1",
+      "art-2",
+      "Artículo 2. La Comisión para la coordinación del transp"
     ]
   ],
   "eleven": [
@@ -39379,6 +39487,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-9",
       "Artículo 9. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-119",
+      "Artículo 119. Modificación de la Ley 38/1994, de 30 de "
     ]
   ],
   "elegible": [
@@ -39969,6 +40083,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-21",
       "Artículo 21. Régimen Electoral de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title4",
+      "art-9",
+      "Artículo 9. Derechos."
     ]
   ],
   "elevaran": [
@@ -40601,6 +40721,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-37",
       "Artículo 37. Comité Científico para la Seguridad Transf"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ],
   "elevado": [
@@ -42355,6 +42487,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
       "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-16",
+      "Artículo 16. Funcionamiento."
     ]
   ],
   "elaborarlo": [
@@ -42625,6 +42763,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "electrica": [
@@ -44975,6 +45119,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-11",
       "Artículo 11. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "elegidas": [
@@ -45379,6 +45529,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-19",
       "Artículo 19. Formación de las comisiones."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title2",
+      "art-9",
+      "Artículo 9. Forma y contenido del convenio arbitral."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title6",
+      "art-34",
+      "Artículo 34. Normas aplicables al fondo de la controver"
     ]
   ],
   "elevados": [
@@ -45981,6 +46143,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-5",
       "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-4",
+      "Artículo 4. Destino de los recursos del fondo."
     ]
   ],
   "elevando": [
@@ -46247,6 +46415,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Subcomisión Técnica de Seguimiento."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title7",
+      "art-30",
+      "Artículo 30. Competencias de la Junta de Decanos."
     ]
   ],
   "electas": [
@@ -46861,6 +47035,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen jurídico de la contratación en el "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "electrico": [
@@ -52215,6 +52395,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-54",
+      "Artículo 54. Integración del personal del Instituto de "
     ]
   ],
   "electromecanicos": [
@@ -52647,6 +52833,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-28",
       "Artículo 28. Examen y resolución de las oposiciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto y delimitación."
     ]
   ],
   "electrodomesticos": [
@@ -53035,6 +53227,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasas."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-62",
+      "Artículo 62. Tasas."
     ]
   ],
   "electromagneticas": [
@@ -53441,6 +53639,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-21",
       "Artículo 21. Cuentas consolidadas de los grupos consoli"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-100",
+      "Artículo 100. Modificación de la Ley 13/1985, de 25 de "
     ]
   ],
   "eligiendo": [
@@ -54707,6 +54911,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "elx": [
@@ -56625,6 +56835,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "electromecanicas": [

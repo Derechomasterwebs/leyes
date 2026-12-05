@@ -284,5 +284,13 @@ window.BOE_SEARCH_SHARDS["ea"] = {
       "art-25",
       "Artículo 25. Seguimiento del cumplimiento de la polític"
     ]
+  ],
+  "eatim": [
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos en las listas de votación."
+    ]
   ]
 };

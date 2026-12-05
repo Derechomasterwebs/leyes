@@ -12321,6 +12321,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-3",
       "Artículo 3. Calificación unitaria de la infracción."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-segundo-modificacion-de-la-ley-organica-4-2000-de-1",
+      "Artículo segundo. Modificación de la Ley Orgánica 4/200"
     ]
   ],
   "tiempos": [
@@ -13603,6 +13615,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-32",
       "Artículo 32. Actuaciones en supuestos de los delitos pr"
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title4",
+      "art-28",
+      "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "titulados": [
@@ -14759,6 +14783,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-9",
       "Artículo 9. Proveedores de servicios de instalación."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title19",
+      "art-67",
+      "Artículo 67. Adaptación de los estatutos por imperativo"
     ]
   ],
   "tipificacion": [
@@ -15259,6 +15289,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-24",
       "Artículo 24. Resolución del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-67",
+      "Artículo 67. Tipificación de las infracciones."
     ]
   ],
   "tipicidad": [
@@ -15419,6 +15455,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-18",
       "Artículo 18. Potestad normativa. Regulación del tráfico"
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title4",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "tir": [
@@ -15993,6 +16035,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 8/1991, de 25 de ma"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-102",
+      "Artículo 102. Modificación de la Ley 42/1994, de 30 de "
     ]
   ],
   "tiendas": [
@@ -16537,6 +16597,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-47",
+      "Artículo 47. Modificación de la Ley Orgánica 1/2002, de"
     ]
   ],
   "ticu": [
@@ -20817,6 +20883,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-13",
+      "Artículo 13. Montes catalogados de utilidad pública."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-41",
+      "Artículo 41. Plan Nacional de Actuaciones Prioritarias "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "tirada": [
@@ -22029,6 +22113,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-42",
       "Artículo 42. Responsabilidad de los que ejercen cargos "
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-68",
+      "Artículo 68. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-46",
+      "Artículo 46. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-112",
+      "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
     ]
   ],
   "tie": [
@@ -22671,6 +22773,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
       "Artículo único. Modificación de la Ley 60/2003, de 23 d"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title6",
+      "art-39",
+      "Artículo 39. Corrección, aclaración, complemento y extr"
     ]
   ],
   "tipograficos": [
@@ -22703,6 +22811,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-9",
+      "Artículo 9. Características y descripción del pasaporte"
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido."
     ]
   ],
   "titulado": [
@@ -24949,6 +25069,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "tirajana": [
@@ -25583,6 +25709,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento de declaración de utilidad pú"
     ]
   ],
   "tiva": [
@@ -26375,6 +26507,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "tit": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "tirs": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "tiscar": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

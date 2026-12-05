@@ -13265,6 +13265,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-10",
       "Artículo 10. Reclamaciones de indemnización de daños de"
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-3",
+      "Artículo 3. Memoria económica."
     ]
   ],
   "ampliaciones": [
@@ -14289,6 +14295,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-20",
       "Artículo 20. Memorias y cuentas anuales de los Fondos."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-88",
+      "Artículo 88. Riesgos derivados del comportamiento desfa"
     ]
   ],
   "ambulancias": [
@@ -14503,6 +14515,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-14",
       "Artículo 14. Aplicación a las entidades locales."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title1",
+      "art-8",
+      "Artículo 8. Comunidades autónomas."
     ]
   ],
   "amplien": [
@@ -14625,6 +14643,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-25",
       "Artículo 25. Especialidades en la tramitación separada "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
     ]
   ],
   "amarillo": [
@@ -16005,6 +16029,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-58",
       "Artículo 58. Informe técnico sobre el resultado de los "
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-41",
+      "Artículo 41. Procedimiento de renovación de la autoriza"
+    ],
+    [
+      "BOE-A-2003-10288",
+      "title2",
+      "art-9",
+      "Artículo 9. Ampliación del ámbito de actuación."
     ]
   ],
   "amortizacion": [
@@ -18035,6 +18071,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-10",
       "Artículo 10. Cálculo de los costes arancelarios."
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimoseptimo-modificacion-de-la-ley-2-1994-de-30-d",
+      "Artículo decimoséptimo. Modificación de la Ley 2/1994, "
     ]
   ],
   "ambulancia": [
@@ -19049,6 +19091,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-60",
       "Artículo 60. Coeficiente de corrección monetaria."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title5",
+      "art-48",
+      "Artículo 48. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-57",
+      "Artículo 57. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-58",
+      "Artículo 58. Coeficiente de corrección monetaria."
     ]
   ],
   "ampliada": [
@@ -24169,6 +24235,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-67",
       "Artículo 67. Resolución."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-21",
+      "Artículo 21. Deslinde de montes de titularidad pública."
     ]
   ],
   "amarres": [
@@ -25979,6 +26051,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-78",
       "Artículo 78. Contenido de la licencia de empresa ferrov"
+    ],
+    [
+      "BOE-A-2004-511",
+      "title2",
+      "art-6",
+      "Artículo 6. Otros deberes de productores y distribuidor"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "amortizadas": [
@@ -26227,6 +26323,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-12",
       "Artículo 12. Supuestos de amortización."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-54",
+      "Artículo 54. Integración del personal del Instituto de "
     ]
   ],
   "amparadas": [
@@ -29465,6 +29567,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Comercio e Inversiones"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 49/2002, de 23 de di"
     ]
   ],
   "amperios": [
@@ -31935,6 +32043,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-75",
       "Artículo 75. Armonización de la normativa del Impuesto "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "amaxn": [
@@ -33463,6 +33583,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title34",
       "art-573-bis",
       "Artículo 573 bis."
+    ],
+    [
+      "BOE-A-2003-18088",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
+      "Artículo primero. Modificación de la Ley Orgánica 10/19"
     ]
   ],
   "amperaje": [
@@ -34115,6 +34241,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "amunt": [

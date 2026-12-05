@@ -2321,6 +2321,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-71",
       "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-78",
+      "Artículo 78. Modificación de la Ley 53/2002, de 30 de d"
     ]
   ],
   "aereas": [
@@ -6249,6 +6255,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-25",
       "Artículo 25. Cumplimiento de los valores límite de inmi"
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title1",
+      "art-4",
+      "Artículo 4. Atribuciones competenciales."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title2",
+      "art-12",
+      "Artículo 12. Valores límite de inmisión y emisión."
     ]
   ],
   "aespj": [
@@ -15073,6 +15091,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-6",
       "Artículo 6. Vocales."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-77",
+      "Artículo 77. Modificación de la Ley 4/1990, de 29 de ju"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-78",
+      "Artículo 78. Modificación de la Ley 53/2002, de 30 de d"
     ]
   ],
   "aede": [
@@ -16095,6 +16131,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-18",
       "Artículo 18. De los interesados en las actuaciones de i"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "aeronautico": [
@@ -16787,6 +16829,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "aeronavegabilidad": [
@@ -19611,6 +19659,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ]
+  ],
+  "aeci": [
+    [
+      "BOE-A-2003-23935",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ]
+  ],
+  "aeroes": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "aer": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ]
 };

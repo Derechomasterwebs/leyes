@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["79"] = {
       "title6",
       "art-24-bis",
       "Artículo 24 bis. Base imponible para ciertas operacione"
+    ],
+    [
+      "BOE-A-2003-21845",
+      "title1",
+      "art-1",
+      "Artículo segundo. Modificaciones del Reglamento del Imp"
     ]
   ]
 };

@@ -241,6 +241,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-3",
       "Artículo 3. Calificación unitaria de la infracción."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-23",
+      "Artículo 23. Fines y contenido de los planes."
     ]
   ],
   "globales": [
@@ -2751,6 +2757,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-8",
       "Artículo 8. Áreas."
+    ],
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-5",
+      "Artículo 5. Áreas."
+    ],
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-7",
+      "Artículo 7. Autonomía pedagógica de los centros."
     ]
   ],
   "gloton": [
@@ -2937,6 +2955,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-29",
       "Artículo 29. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-2221",
+      "title1",
+      "art-6",
+      "Artículo 6. Elementos del currículo."
     ]
   ],
   "glicerina": [

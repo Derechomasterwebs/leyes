@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2003-23715 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2003-23715"] = {
+  "idBoe": "BOE-A-2003-23715",
+  "titulo": "Real Decreto 1799/2003, de 26 de diciembre, por el que se regula el contenido de las listas electorales y de las copias del censo electoral.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20031226",
+  "fechaPublicacion": "20031227",
+  "fechaVigencia": "20031228",
+  "fechaActualizacionBoe": "20251218T200439Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2003/12/26/1799",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Procedimiento de consulta del censo electoral para rectificación en período electoral.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-23715/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Datos disponibles para consulta.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-23715/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Listas de votación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-23715/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Datos en las listas de votación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-23715/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Copias del censo electoral.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-23715/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Personas excluidas en las copias del censo electoral.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-23715/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

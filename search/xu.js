@@ -40,5 +40,13 @@ window.BOE_SEARCH_SHARDS["xu"] = {
       "art-2",
       "Artículo 2. La colección."
     ]
+  ],
+  "xulo": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
   ]
 };

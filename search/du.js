@@ -5935,6 +5935,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-47",
       "Artículo 47. Equipamiento radioeléctrico prescrito para"
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-5",
+      "Artículo 5. Validez del pasaporte."
     ]
   ],
   "duda": [
@@ -8675,6 +8681,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-27",
       "Artículo 27. Traslado y contestación a las oposiciones "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-71",
+      "Artículo 71. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-5",
+      "Artículo 5. Validez del pasaporte."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-8",
+      "Artículo 8. Sustitución y anulación del pasaporte."
     ]
   ],
   "duodecimo": [
@@ -9521,6 +9545,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-septimo-modificacion-del-real-decreto-2392-2004-de-",
       "Artículo séptimo. Modificación del Real Decreto 2392/20"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-83",
+      "Artículo 83. Modificación de la Ley 13/1986, de 14 de a"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "duplicadas": [
@@ -10347,6 +10383,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "duchas": [
@@ -11889,6 +11931,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-108",
       "Artículo 108. Homologación."
+    ],
+    [
+      "BOE-A-2003-19714",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "durase": [
@@ -12121,6 +12169,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "dunares": [
@@ -12919,6 +12979,48 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-6",
       "Artículo 6. Comunicación de modificaciones por las Admi"
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la disposi"
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title1",
+      "art-2",
+      "Artículo 2. Centro de Información y Red de Creación de "
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title1",
+      "art-3",
+      "Artículo 3. Puntos de asesoramiento e inicio de tramita"
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-4",
+      "Artículo 4. Naturaleza y contenido del DUE."
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-5",
+      "Artículo 5. Trámites que pueden ser realizados con el d"
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-7",
+      "Artículo 7. Comunicación de modificaciones por las Admi"
     ]
   ],
   "dudan": [
@@ -13573,6 +13675,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ducado": [
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

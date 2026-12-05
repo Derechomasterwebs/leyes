@@ -541,6 +541,24 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-4",
       "Artículo 4. Integración de estructuras."
+    ],
+    [
+      "BOE-A-2003-18096",
+      "title1",
+      "art-1",
+      "Artículo 1. Comisión Interministerial de Investigación "
+    ],
+    [
+      "BOE-A-2003-18096",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2003-18096",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "ief": [

@@ -15941,6 +15941,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos exigibles a los contratistas y s"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-30",
+      "Artículo 30. Concepto."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title2",
+      "art-4",
+      "Artículo 4. Información que debe remitirse a la Adminis"
     ]
   ],
   "utiliza": [
@@ -17197,6 +17209,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2003-10828",
+      "title1",
+      "art-4",
+      "Artículo 4. Destino de los recursos del fondo."
     ]
   ],
   "utilizable": [
@@ -17343,6 +17361,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos para la crianza de los pollos."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title7",
+      "art-67",
+      "Artículo 67. Tipificación de las infracciones."
     ]
   ],
   "utilizaciones": [
@@ -17627,6 +17651,48 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de los proyectos."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos para la realización de activida"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-14",
+      "Artículo 14. Comunicación previa a la Administración."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-17",
+      "Artículo 17. Ejecución de las actividades comunicadas a"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-19",
+      "Artículo 19. Resolución y notificación de las autorizac"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-51",
+      "Artículo 51. Obligación de información."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "uti": [
@@ -18077,6 +18143,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ],
   "utilizaria": [
@@ -18365,6 +18437,20 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "utilizaban": [
+    [
+      "BOE-A-2003-18593",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title3",
+      "art-8",
+      "Artículo 8. Lugares a los que se debe facilitar el acce"
     ]
   ]
 };

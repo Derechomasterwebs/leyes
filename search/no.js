@@ -13159,6 +13159,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-22-ter",
       "Artículo 22 ter. Evaluación de la adquisición de partic"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-129",
+      "Artículo 129. Modificación del texto refundido de la Le"
     ]
   ],
   "notorio": [
@@ -13877,6 +13883,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-16",
       "Artículo 16. Competencias del Consejo de Administración"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title14",
+      "art-60",
+      "Artículo 60. Elecciones de los órganos colegiales."
     ]
   ],
   "notificado": [
@@ -24759,6 +24771,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-45",
       "Artículo 45. Indisponibilidad de las aportaciones."
+    ],
+    [
+      "BOE-A-2003-23191",
+      "title1",
+      "art-2",
+      "Artículo 2. Incorporación de los activos."
     ]
   ],
   "notificar": [
@@ -27925,6 +27943,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-30",
       "Artículo 30. Normativa de funcionamiento interno."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title2",
+      "art-11",
+      "Artículo 11. Determinación de los índices acústicos."
     ]
   ],
   "noche": [
@@ -35349,6 +35373,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Del ámbito de actuación y funciones del Cen"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-31",
+      "Artículo 31. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "nombraran": [
@@ -35687,6 +35723,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-30",
       "Artículo 30. Los tribunales económico-administrativos r"
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title3",
+      "art-15",
+      "Artículo 15. Nombramiento de los árbitros."
     ]
   ],
   "nominativas": [
@@ -36783,6 +36825,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Nomenclatura y autorización para disponer d"
+    ],
+    [
+      "BOE-A-2003-18091",
+      "title1",
+      "articulo-unico-nomenclatura-y-catalogo",
+      "Artículo único. Nomenclatura y catálogo."
     ]
   ],
   "normativos": [
@@ -38817,6 +38865,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-22",
       "Artículo 22. Funciones del Director."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-27-bis",
+      "Artículo 27 bis. Montes de socios."
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimoseptimo-modificacion-de-la-ley-2-1994-de-30-d",
+      "Artículo decimoséptimo. Modificación de la Ley 2/1994, "
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimoctavo-aranceles-registrales-y-notariales",
+      "Artículo decimoctavo. Aranceles registrales y notariale"
     ]
   ],
   "nombrarle": [
@@ -42283,6 +42349,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-40",
       "Artículo 40. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title12",
+      "art-55",
+      "Artículo 55. Distinciones y premios colegiales."
     ]
   ],
   "notificarlo": [
@@ -43975,6 +44047,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-97",
+      "Artículo 97. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "nominados": [
@@ -44301,6 +44379,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-17",
       "Artículo 17. Admisión de las solicitudes."
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
     ]
   ],
   "notoriamente": [
@@ -46805,6 +46889,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial de los colegios."
     ]
   ],
   "noches": [
@@ -48675,6 +48777,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-noveno-modificacion-de-la-disposicion-transitoria-c",
       "Artículo noveno. Modificación de la disposición transit"
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-5",
+      "Artículo 5. Copias del censo electoral."
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title3",
+      "articulo-noveno-cotizacion-de-los-trabajadores-por-cuenta-pr",
+      "Artículo noveno. Cotización de los trabajadores por cue"
     ]
   ],
   "nonies": [
@@ -49017,6 +49131,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-6",
       "Artículo 6. Coordinación."
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title3",
+      "art-7",
+      "Artículo 7. Coordinación."
     ]
   ],
   "notorias": [
@@ -52159,6 +52279,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-47",
       "Artículo 47. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title3",
+      "art-15",
+      "Artículo 15. Nombramiento de los árbitros."
     ]
   ],
   "nominas": [
@@ -54133,6 +54259,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-6",
       "Artículo 6. Coordinación."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title3",
+      "art-8",
+      "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-52",
+      "Artículo 52. Protección de los montes contra agentes no"
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title4",
+      "art-53",
+      "Artículo 53. Obligaciones de los titulares de los monte"
+    ],
+    [
+      "BOE-A-2003-22863",
+      "title3",
+      "art-7",
+      "Artículo 7. Coordinación."
     ]
   ],
   "notifica": [
@@ -54327,6 +54477,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-39",
       "Artículo 39. Suspensión cautelar de la vigencia del per"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-122",
+      "Artículo 122. Modificación del texto refundido de la Le"
     ]
   ],
   "notificante": [
@@ -54815,6 +54971,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-57",
       "Artículo 57. Instrucción y resolución en la primera fas"
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-48",
+      "Artículo 48. Confidencialidad."
+    ],
+    [
+      "BOE-A-2004-511",
+      "title4",
+      "art-19",
+      "Artículo 19. Red de alerta."
     ]
   ],
   "noalcanzara": [
@@ -55245,6 +55413,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Ley aplicable. Reglas especiales."
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimoseptimo-modificacion-de-la-ley-2-1994-de-30-d",
+      "Artículo decimoséptimo. Modificación de la Ley 2/1994, "
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimoctavo-aranceles-registrales-y-notariales",
+      "Artículo decimoctavo. Aranceles registrales y notariale"
     ]
   ],
   "notoriedad": [
@@ -55585,6 +55765,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-64",
       "Artículo 64. Actualización de las tarifas por transmisi"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-61",
+      "Artículo 61. Actualización de las tarifas por transmisi"
     ]
   ],
   "novaciones": [
@@ -55665,6 +55851,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-11",
       "Artículo 11. Bonificación de derechos arancelarios"
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimoseptimo-modificacion-de-la-ley-2-1994-de-30-d",
+      "Artículo decimoséptimo. Modificación de la Ley 2/1994, "
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimoctavo-aranceles-registrales-y-notariales",
+      "Artículo decimoctavo. Aranceles registrales y notariale"
     ]
   ],
   "nomina": [
@@ -56081,6 +56279,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Autorización de la nómina."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title3",
+      "art-26",
+      "Artículo 26. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-59",
+      "Artículo 59. Modificación del texto refundido de la Ley"
     ]
   ],
   "notifico": [
@@ -56439,6 +56661,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Constancia registral de los protocolos."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title6",
+      "art-37",
+      "Artículo 37. Plazo, forma, contenido y notificación del"
     ]
   ],
   "notificase": [
@@ -56975,6 +57203,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8",
       "Artículo 8. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-48",
+      "Artículo 48. Confidencialidad."
     ]
   ],
   "nociva": [
@@ -57297,6 +57531,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-18",
+      "Artículo 18. Intervención administrativa sobre los emis"
     ]
   ],
   "novedad": [
@@ -57527,6 +57767,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-1",
       "Artículo 1. Contenido de la solicitud de registro."
+    ],
+    [
+      "BOE-A-2003-20695",
+      "title4",
+      "articulo-decimoquinto-acceso-de-las-personas-discapacitadas-",
+      "Artículo decimoquinto. Acceso de las personas discapaci"
     ]
   ],
   "novedosas": [
@@ -57785,6 +58031,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos de la RAMPE."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial de los colegios."
     ]
   ],
   "nocturna": [
@@ -58209,6 +58461,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Zonas marítimas españolas."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito territorial de los colegios."
     ]
   ],
   "nomenclaturas": [
@@ -58781,6 +59039,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-100",
       "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-97",
+      "Artículo 97. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "noia": [
@@ -60905,6 +61169,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "nonnato": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "nogueras": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "noguera": [
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
     ]
   ]
 };

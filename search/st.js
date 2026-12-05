@@ -1107,6 +1107,24 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title2",
       "art-6",
       "Artículo 6. Comunicación de modificaciones por las Admi"
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title1",
+      "art-2",
+      "Artículo 2. Centro de Información y Red de Creación de "
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-7",
+      "Artículo 7. Comunicación de modificaciones por las Admi"
     ]
   ],
   "stanag": [

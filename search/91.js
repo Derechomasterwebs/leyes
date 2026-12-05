@@ -33,6 +33,18 @@ window.BOE_SEARCH_SHARDS["91"] = {
       "title7",
       "art-89",
       "Artículo 89. Otras subvenciones a las Entidades Locales"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-87",
+      "Artículo 87. Otras subvenciones a las entidades locales"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-89",
+      "Artículo 89. Normas de gestión presupuestaria de determ"
     ]
   ],
   "912a": [
@@ -47,6 +59,26 @@ window.BOE_SEARCH_SHARDS["91"] = {
       "title7",
       "art-91",
       "Artículo 91. Participación de las Provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-72",
+      "Artículo 72. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-78",
+      "Artículo 78. Determinación de las entregas a cuenta."
+    ]
+  ],
+  "911b": [
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-92",
+      "Artículo 92. Entregas a cuenta del Fondo de suficiencia"
     ]
   ]
 };

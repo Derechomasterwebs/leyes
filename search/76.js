@@ -1,0 +1,12 @@
+// Fragmento de índice invertido (76).
+window.BOE_SEARCH_SHARDS = window.BOE_SEARCH_SHARDS || {};
+window.BOE_SEARCH_SHARDS["76"] = {
+  "762b": [
+    [
+      "BOE-A-2003-23935",
+      "title5",
+      "art-53",
+      "Artículo 53. Reembolsos del Estado al Instituto de Créd"
+    ]
+  ]
+};

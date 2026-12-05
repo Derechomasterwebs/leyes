@@ -815,6 +815,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title6",
       "art-66",
       "Artículo 66. Tasas."
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-62",
+      "Artículo 62. Tasas."
     ]
   ],
   "azucares": [
@@ -1129,6 +1135,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-7",
       "Artículo 7. Manipulaciones prohibidas."
+    ],
+    [
+      "BOE-A-2003-15481",
+      "title1",
+      "articulo-unico-aprobacion-de-la-reglamentacion-tecnico-sanit",
+      "Artículo único. Aprobación de la Reglamentación técnico"
     ]
   ],
   "azul": [
@@ -2089,6 +2101,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-23",
       "Artículo 23. Bienes inmuebles de características especi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "azur": [
@@ -2529,6 +2547,14 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "azafatas": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ]
 };

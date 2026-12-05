@@ -23053,6 +23053,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-59",
       "Artículo 59. Fundamento y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-20976",
+      "title3",
+      "art-19",
+      "Artículo 19. Autocontrol de las emisiones acústicas."
     ]
   ],
   "automatico": [
@@ -27089,6 +27095,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2003-13978",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de expedición."
     ]
   ],
   "autos": [
@@ -33581,6 +33593,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-40",
       "Artículo 40. Solicitud de suspensión."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-22",
+      "Artículo 22. Tasas por servicios prestados por el Regis"
     ]
   ],
   "aulas": [
@@ -36563,6 +36581,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-2",
       "Artículo 2. Retribuciones especiales por sustituciones "
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-115",
+      "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
     ]
   ],
   "ausentarse": [
@@ -40803,6 +40827,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-93",
       "Artículo 93. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2004-615",
+      "title1",
+      "art-5",
+      "Artículo 5. Rendición anual de cuentas de las entidades"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-90",
+      "Artículo 90. Información a suministrar por las corporac"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title10",
+      "art-45",
+      "Artículo 45. Presupuesto."
     ]
   ],
   "autoricen": [
@@ -43279,6 +43321,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-16",
       "Artículo 16. Ordenación del ejercicio profesional."
+    ],
+    [
+      "BOE-A-2003-19571",
+      "title2",
+      "art-6",
+      "Artículo 6. Certificación y declaración informativa de "
     ]
   ],
   "autentican": [
@@ -45423,6 +45471,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-56",
       "Artículo 56. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title5",
+      "art-28",
+      "Artículo 28. Idioma del arbitraje."
+    ],
+    [
+      "BOE-A-2003-23646",
+      "title5",
+      "art-30",
+      "Artículo 30. Forma de las actuaciones arbitrales."
     ]
   ],
   "autorizante": [
@@ -45959,6 +46019,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-40",
       "Artículo 40. Contenido de la información."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title1",
+      "art-8",
+      "Artículo 8. Constancia registral."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones del Código Civil en materia "
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-4",
+      "Artículo 4. Naturaleza y contenido del DUE."
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-6",
+      "Artículo 6. Tramitación del documento único electrónico"
     ]
   ],
   "auditados": [
@@ -49775,6 +49859,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "articulo-trigesimo-primero-excepcion-a-la-obligacion-de-acce",
       "Artículo trigésimo primero. Excepción a la obligación d"
+    ],
+    [
+      "BOE-A-2003-18593",
+      "title2",
+      "art-5",
+      "Artículo 5. Información que debe remitirse a la Adminis"
     ]
   ],
   "auditores": [
@@ -52391,6 +52481,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-23",
       "Artículo 23. Bienes inmuebles de características especi"
+    ],
+    [
+      "BOE-A-2003-18091",
+      "title1",
+      "articulo-unico-nomenclatura-y-catalogo",
+      "Artículo único. Nomenclatura y catálogo."
     ]
   ],
   "autoconsumo": [
@@ -53645,6 +53741,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-87",
       "Artículo 87. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title4",
+      "art-71",
+      "Artículo 71. Modificación del texto articulado de la Le"
     ]
   ],
   "audio": [
@@ -54639,6 +54741,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-19",
       "Artículo 19. Infracción tributaria por incumplir la obl"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-5",
+      "Artículo 5. Recaudación en período voluntario y en vía "
     ]
   ],
   "autoturismos": [
@@ -56219,6 +56327,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-21",
       "Artículo 21. Variaciones del presupuesto."
+    ],
+    [
+      "BOE-A-2003-21339",
+      "title2",
+      "art-25",
+      "Artículo 25. Derecho de adquisición preferente. Tanteo "
     ]
   ],
   "autorizo": [
@@ -56551,6 +56665,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-49",
       "Artículo 49. Comunicación de la suspensión del régimen "
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los Estatutos."
     ]
   ],
   "ausentado": [
@@ -56961,6 +57081,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "articulo-cuarenta-y-siete",
       "Artículo cuarenta y siete."
+    ],
+    [
+      "BOE-A-2003-21053",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificaciones del Código Civil en materia "
     ]
   ],
   "auditoras": [
@@ -58451,6 +58577,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-74",
       "Artículo 74. Sustituciones."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 29/1987, de 18 de di"
     ]
   ],
   "autorizare": [
@@ -59563,6 +59695,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-15",
       "Artículo 15. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title2",
+      "art-14",
+      "Artículo 14. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos."
     ]
   ],
   "auditada": [
@@ -60751,6 +60895,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-36",
       "Artículo 36. Creación del Sistema nacional para la segu"
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title8",
+      "art-39",
+      "Artículo 39. Las instituciones del colegio."
+    ],
+    [
+      "BOE-A-2003-19457",
+      "title10",
+      "art-45",
+      "Artículo 45. Presupuesto."
     ]
   ],
   "automatizacion": [
@@ -60939,6 +61095,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-111",
+      "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-123",
+      "Artículo 123. Declaración de urgente ocupación de deter"
     ]
   ],
   "autofinanciacion": [
@@ -62355,6 +62523,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Valores límite de emisión en caso de modif"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-97",
+      "Artículo 97. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "auna": [
@@ -63199,6 +63373,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuantificación de la tasa por reserva del "
     ]
   ],
   "autorizarlas": [
@@ -63699,6 +63879,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Clases de licencia de conducción y edad req"
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-5",
+      "Artículo 5. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-6",
+      "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2003-15477",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen sancionador."
     ]
   ],
   "autocaravanas": [
@@ -63761,6 +63965,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title1",
+      "art-12",
+      "Artículo 12. Impuesto General Indirecto Canario y Arbit"
     ]
   ],
   "autoliquidadas": [
@@ -63987,6 +64197,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title1",
+      "art-2",
+      "Artículo 2. Centro de Información y Red de Creación de "
     ]
   ],
   "autoliquidada": [
@@ -64159,6 +64375,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-32",
       "Artículo 32. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title4",
+      "art-61",
+      "Artículo 61. Criterios de graduación."
     ]
   ],
   "ausentes": [
@@ -64503,6 +64725,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-34",
       "Artículo 34. Elección de cargos directivos."
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-3",
+      "Artículo 3. Listas de votación."
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-4",
+      "Artículo 4. Datos en las listas de votación."
+    ],
+    [
+      "BOE-A-2003-23715",
+      "title1",
+      "art-5",
+      "Artículo 5. Copias del censo electoral."
+    ],
+    [
+      "BOE-A-2003-19628",
+      "title2",
+      "art-12",
+      "Artículo 12. Junta General."
     ]
   ],
   "autoproductores": [
@@ -64559,6 +64805,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "articulo-vigesimo-segundo-creacion-del-mercado-iberico-de-la",
       "Artículo vigésimo segundo. Creación del Mercado Ibérico"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title5",
+      "art-91",
+      "Artículo 91. Modificación de la Ley 54/1997, de 27 de n"
     ]
   ],
   "autorizandose": [
@@ -66509,6 +66761,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Comunicación de modificaciones por las Admi"
+    ],
+    [
+      "BOE-A-2003-22716",
+      "title1",
+      "art-6",
+      "Artículo 6. Datos de carácter personal."
+    ],
+    [
+      "BOE-A-2003-11611",
+      "title2",
+      "art-7",
+      "Artículo 7. Comunicación de modificaciones por las Admi"
     ]
   ],
   "autocontratacion": [
@@ -67699,6 +67963,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-93",
       "Artículo 93. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title7",
+      "art-90",
+      "Artículo 90. Información a suministrar por las corporac"
     ]
   ],
   "autoliquidado": [
@@ -67935,6 +68205,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-100",
       "Artículo 100. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2003-23935",
+      "title8",
+      "art-97",
+      "Artículo 97. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "autoliquidando": [
@@ -69247,6 +69523,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-58",
       "Artículo 58. Lugar de realización de las pruebas de con"
+    ],
+    [
+      "BOE-A-2003-18091",
+      "title1",
+      "articulo-unico-nomenclatura-y-catalogo",
+      "Artículo único. Nomenclatura y catálogo."
     ]
   ],
   "autopromocion": [
@@ -72663,6 +72945,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-26",
+      "Artículo 26. Resolución."
     ]
   ],
   "autorizasen": [
@@ -73665,6 +73953,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen especial de las embarcaciones de re"
+    ],
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "aumentandolo": [
@@ -73851,6 +74145,28 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. Instalaciones cuyas emisiones puedan afect"
+    ]
+  ],
+  "autoclonacion": [
+    [
+      "BOE-A-2004-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2004-1850",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto y delimitación."
+    ]
+  ],
+  "auton": [
+    [
+      "BOE-A-2003-23936",
+      "title3",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ]
 };
