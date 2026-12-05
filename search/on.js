@@ -2125,6 +2125,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-72",
+      "Artículo 72. Adquisiciones onerosas."
     ]
   ],
   "onzas": [
@@ -2405,6 +2411,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de esta ley."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-146",
+      "Artículo 146. Adquisiciones derivativas condicionadas."
     ]
   ],
   "onomastica": [
@@ -2621,6 +2633,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
     ]
   ],
   "onr": [
@@ -3493,6 +3517,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-7",
       "Artículo 7. Notificación."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "onobrychis": [
@@ -3679,6 +3709,14 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-2",
       "Artículo 2. Cumplimentación y presentación de la solici"
+    ]
+  ],
+  "ondearan": [
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-40",
+      "Artículo 40. Honores fúnebres a los miembros de las Fue"
     ]
   ]
 };

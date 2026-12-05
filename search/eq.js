@@ -6723,6 +6723,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación del nivel mínimo de protección a"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-348-bis",
+      "Artículo 348 bis. Derecho de separación en caso de falt"
     ]
   ],
   "eqar": [
@@ -10969,6 +10975,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-3",
       "Artículo 3. El Sistema Español de Archivos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-262",
+      "Artículo 262. Contenido del informe de gestión."
     ]
   ],
   "equilibrio": [
@@ -12271,6 +12283,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "equitativo": [
@@ -13895,6 +13913,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas consideradas equivalentes."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-495",
+      "Artículo 495. Concepto de sociedad cotizada y ámbito de"
     ]
   ],
   "equiparado": [
@@ -14482,6 +14506,54 @@ window.BOE_SEARCH_SHARDS["eq"] = {
     ],
     [
       "BOE-A-2010-15357",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-8069",
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
@@ -17400,6 +17472,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
     ],
     [
       "BOE-A-2011-6236",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-9270",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."

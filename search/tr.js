@@ -1407,6 +1407,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos exigidos a los tripulantes y per"
     ]
   ],
   "transporte": [
@@ -3687,6 +3693,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-179",
+      "Artículo 179. Normas generales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-193",
+      "Artículo 193. Vehículos."
     ]
   ],
   "trabajo": [
@@ -16915,6 +16933,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-174",
+      "Artículo 174. Competencias."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-175",
+      "Artículo 175. Paradas."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-178",
+      "Artículo 178. Competencias."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-190",
+      "Artículo 190. Competencias."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-194",
+      "Artículo 194. Helicópteros."
     ]
   ],
   "transmita": [
@@ -17655,6 +17703,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-70",
       "Artículo 70. Rentas exentas."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-56",
+      "Artículo 56. Cantidades máximas permitidas."
     ]
   ],
   "tripulacion": [
@@ -26451,6 +26511,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-173",
+      "Artículo 173. Regulación."
     ]
   ],
   "transito": [
@@ -29969,6 +30041,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-192",
+      "Artículo 192. Zona de carga y descarga."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-193",
+      "Artículo 193. Vehículos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-194",
+      "Artículo 194. Helicópteros."
     ]
   ],
   "traspasar": [
@@ -51903,6 +51993,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Actualización de los importes máximos de fi"
+    ],
+    [
+      "BOE-A-2010-10154",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantías básicas de la prestación de inter"
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-5",
+      "Artículo 5. Tramitación y resolución."
     ]
   ],
   "transcurridos": [
@@ -53505,6 +53607,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Baremos de indemnización."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-306",
+      "Artículo 306. Transmisión del derecho de preferencia."
     ]
   ],
   "trasladara": [
@@ -59481,6 +59589,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Tratamiento de la información e inteligenci"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-524-bis",
+      "Artículo 524 bis. Disposiciones comunes a la transmisió"
     ]
   ],
   "transmisor": [
@@ -65719,6 +65839,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "trabajasen": [
@@ -66211,6 +66343,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-49",
       "Artículo 49. Limitación de tamaño de la SAREB."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-159",
+      "Artículo 159. Disposiciones generales."
     ]
   ],
   "trasladen": [
@@ -66489,6 +66627,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-27",
       "Artículo 27. Creación del Registro."
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title4",
+      "art-9",
+      "Artículo 9. Comunicación, incorporación y actualización"
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title5",
+      "art-11",
+      "Artículo 11. Acceso a la información."
     ]
   ],
   "tradicion": [
@@ -68114,6 +68264,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-4",
+      "Artículo 4. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
@@ -71161,6 +71335,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-35",
       "Artículo 35. Participaciones indirectas."
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación exigible."
     ]
   ],
   "transgresion": [
@@ -71633,6 +71813,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Organización y contenido del Registro estat"
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación y orientación del personal a carg"
     ]
   ],
   "tracto": [
@@ -73939,6 +74125,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-8",
       "Artículo 8. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-333",
+      "Artículo 333. Derecho estatutario de oposición."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "tratan": [
@@ -74117,6 +74315,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-77",
       "Artículo 77. Las asambleas de trabajadores."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-28",
+      "Artículo 28. Sistema de calidad farmacéutica."
     ]
   ],
   "tratarse": [
@@ -79577,6 +79781,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Contrato para el fomento de la contratación"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-3",
+      "Artículo 3. Contrato de fomento de la contratación inde"
     ]
   ],
   "transformarse": [
@@ -80193,6 +80409,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-10",
       "Artículo 10. Bonificaciones de cuotas por la contrataci"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title3",
+      "art-10",
+      "Artículo 10. Bonificaciones de cuotas por la contrataci"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "transformada": [
@@ -82555,6 +82789,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "transborden": [
@@ -82955,6 +83201,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-cuarto-informacion-y-documentacion",
       "Artículo cuarto. Información y documentación."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-11",
+      "Artículo 11. Traslado forzoso."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-56",
+      "Artículo 56. Cantidades máximas permitidas."
     ]
   ],
   "tratados": [
@@ -84048,6 +84306,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title3",
+      "art-10",
+      "Artículo 10. Bonificaciones de cuotas por la contrataci"
+    ],
+    [
+      "BOE-A-2010-9542",
       "title3",
       "art-10",
       "Artículo 10. Bonificaciones de cuotas por la contrataci"
@@ -89647,6 +89911,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-141",
+      "Artículo 141. Amortización o enajenación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-332",
+      "Artículo 332. Exclusión de la responsabilidad solidaria"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-500",
+      "Artículo 500. Emisión de acciones rescatables."
     ]
   ],
   "traslada": [
@@ -92419,6 +92701,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos exigibles a los servicios técnic"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-20",
+      "Artículo 20. Vacante y sustitución del director técnico"
     ]
   ],
   "transaccion": [
@@ -94785,6 +95085,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Real Decreto Ley 8/2010, d"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title5",
+      "art-10",
+      "Artículo 10. Excepciones a la aplicación de las deducci"
     ]
   ],
   "transferido": [
@@ -97409,6 +97721,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-31",
       "Artículo 31. Obtención de copias."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-346",
+      "Artículo 346. Causas legales de separación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-461",
+      "Artículo 461. Protección de los socios."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-462",
+      "Artículo 462. Protección de los acreedores."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-497",
+      "Artículo 497. Derecho a conocer la identidad de los acc"
     ]
   ],
   "traducidas": [
@@ -97857,6 +98193,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-26",
       "Artículo 26. Traslados de expedientes."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "traspasando": [
@@ -98787,6 +99129,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-27",
       "Artículo 27. Información a intercambiar entre las admin"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title9",
+      "art-57",
+      "Artículo 57. Condiciones para la importación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-497-bis",
+      "Artículo 497 bis. Derecho a identificar a los beneficia"
     ]
   ],
   "tributen": [
@@ -99971,6 +100325,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-22",
       "Artículo 22. Registro de profesionales del sector pesqu"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-7",
+      "Artículo 7. Comité de Evaluación. Fases."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-9",
+      "Artículo 9. Comité de Evaluación. Informes propuesta de"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-13",
+      "Artículo 13. Evaluación de los periodos de ejercicio pr"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-14",
+      "Artículo 14. Trámite de audiencia y resolución del proc"
     ]
   ],
   "trayectorias": [
@@ -100433,6 +100811,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "transmitido": [
@@ -101095,6 +101479,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-13",
+      "Artículo 13. Publicidad de la unipersonalidad."
     ]
   ],
   "transparentes": [
@@ -103785,6 +104175,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-238",
+      "Artículo 238. Acción social de responsabilidad."
     ]
   ],
   "traspasa": [
@@ -104653,6 +105049,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Tratamiento de la información e inteligenci"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-107",
+      "Artículo 107. Régimen de la transmisión voluntaria por "
     ]
   ],
   "transmitirse": [
@@ -104967,6 +105369,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Sistema de Indicadores."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-34",
+      "Artículo 34. Intransmisibilidad de participaciones y ac"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-120",
+      "Artículo 120. Transmisión de acciones."
     ]
   ],
   "tributacion": [
@@ -106441,6 +106855,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-18",
       "Artículo 18. Contenido mínimo del plan de asistencia a "
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title3",
+      "art-9",
+      "Artículo 9. Mapas de riesgo de inundación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-114",
+      "Artículo 114. Datos que deben figurar en el artículo, e"
     ]
   ],
   "transformados": [
@@ -106797,6 +107223,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Contrato para el fomento de la contratación"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-3",
+      "Artículo 3. Contrato de fomento de la contratación inde"
     ]
   ],
   "transportaron": [
@@ -108223,6 +108655,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "tratantes": [
@@ -111129,6 +111567,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Manipulaciones prohibidas."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras excepciones para fabricantes, import"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
     ]
   ],
   "transmitiesen": [
@@ -111741,6 +112197,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Protección de datos."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "transfronterizo": [
@@ -114999,6 +115461,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tramitadas": [
@@ -115585,6 +116053,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Protección de datos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias administrativas."
     ]
   ],
   "transitado": [
@@ -116017,6 +116491,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación la Ley 33/2003, de 3 de noviem"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-duodecimo-modificacion-del-real-decreto-888-2006-de",
+      "Artículo duodécimo. Modificación del Real Decreto 888/2"
     ]
   ],
   "tramitador": [
@@ -116829,6 +117309,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-27",
       "Artículo 27. Tránsito de personas por territorio españo"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-26",
+      "Artículo 26. Cumplimiento de las normas de correcta fab"
     ]
   ],
   "trae": [
@@ -117473,6 +117959,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "tramitan": [
@@ -117855,6 +118347,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-65",
       "Artículo 65. Tributación de los socios o partícipes de "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-140",
+      "Artículo 140. Adquisiciones derivativas permitidas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-508",
+      "Artículo 508. Entrega de las acciones en los aumentos d"
     ]
   ],
   "transcribirse": [
@@ -117893,6 +118397,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito."
     ]
   ],
   "tramitandose": [
@@ -120393,6 +120903,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-27",
       "Artículo 27. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "transcurrida": [
@@ -121243,6 +121759,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-55",
       "Artículo 55. Ajustes al valor inicial de la participaci"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-497",
+      "Artículo 497. Derecho a conocer la identidad de los acc"
     ]
   ],
   "traigan": [
@@ -122075,6 +122597,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-150",
       "Artículo 150. Obligaciones de información sobre la ejec"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-497-bis",
+      "Artículo 497 bis. Derecho a identificar a los beneficia"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-520-ter",
+      "Artículo 520 ter. Transmisión de información de los ben"
     ]
   ],
   "trasladarlas": [
@@ -122835,6 +123369,78 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-80",
       "Artículo 80. Escala por transmisiones y rehabilitacione"
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido básico de los planes de estudios "
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido básico de los planes de estudios "
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido básico de los planes de estudios "
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido básico de los planes de estudios "
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido básico de los planes de estudios "
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido básico de los planes de estudios "
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
     ]
   ],
   "trasposicion": [
@@ -124739,6 +125345,54 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-16",
       "Artículo 16. Transmisibilidad de permisos de investigac"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-27",
+      "Artículo 27. Ventajas de los fundadores de las sociedad"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-113",
+      "Artículo 113. Representación mediante títulos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-114",
+      "Artículo 114. Título de la acción."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-123",
+      "Artículo 123. Restricciones a la libre transmisibilidad"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-124",
+      "Artículo 124. Transmisiones mortis causa."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-530",
+      "Artículo 530. Pactos parasociales en sociedad cotizada."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-531",
+      "Artículo 531. Publicidad de los pactos parasociales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-540",
+      "Artículo 540. Informe anual de gobierno corporativo."
     ]
   ],
   "traspasen": [
@@ -125291,6 +125945,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-consideracion-como-genero-prohibido-de-determ",
       "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-85",
+      "Artículo 85. Responsabilidad en la transmisión de accio"
     ]
   ],
   "traiga": [
@@ -126733,6 +127393,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5-bis",
       "Artículo 5 bis. Excepciones a la provisión obligatoria "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "tropa": [
@@ -128723,6 +129389,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "trazadores": [
@@ -129505,6 +130177,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-475",
+      "Artículo 475. Certificación de los expertos."
     ]
   ],
   "tranvias": [
@@ -130395,6 +131073,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "trabajase": [
@@ -132133,6 +132817,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "transgresiones": [
@@ -132845,6 +133535,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-28",
       "Artículo 28. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-102",
+      "Artículo 102. Vehículos que transportan artificios de p"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-179",
+      "Artículo 179. Normas generales."
     ]
   ],
   "transbordando": [
@@ -133787,6 +134489,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Programa excepcional de empleo para la tran"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-24",
+      "Artículo 24. Alteraciones en el entorno."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-79",
+      "Artículo 79. Alteraciones en el entorno."
     ]
   ],
   "traumatologia": [
@@ -134585,6 +135299,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Regularización de la sociedad cooperativa e"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-459",
+      "Artículo 459. Discordancia entre domicilio registral y "
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-4",
+      "Artículo 4. Iniciación, instrucción e impulso del proce"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-14",
+      "Artículo 14. Trámite de audiencia y resolución del proc"
     ]
   ],
   "trascendental": [
@@ -134894,6 +135626,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
@@ -135723,6 +136461,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "triplicado": [
@@ -135893,6 +136643,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title27",
       "art-12-5",
       "Artículo 12. Inspecciones y pruebas."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-48",
+      "Artículo 48. Toma de muestras."
     ]
   ],
   "transmitiera": [
@@ -137053,6 +137809,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-167",
       "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
     ]
   ],
   "traccionando": [
@@ -137480,6 +138242,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title10",
+      "art-173",
+      "Artículo 173. Regulación."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title10",
       "art-173",
       "Artículo 173. Regulación."
@@ -139311,6 +140079,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 30/2007, de 30 octu"
     ]
   ],
   "transmisoras": [
@@ -139753,6 +140533,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-10",
       "Artículo 10. Importes garantizados."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-412",
+      "Artículo 412. Representación de las obligaciones."
     ]
   ],
   "traduzcan": [
@@ -140823,6 +141609,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "transportador": [
@@ -141167,6 +141959,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title18",
       "art-2-14",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-undecimo-modificacion-del-real-decreto-365-2005-de-",
+      "Artículo undécimo. Modificación del Real Decreto 365/20"
     ]
   ],
   "traumatismos": [
@@ -143561,6 +144359,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-163",
+      "Artículo 163. Transferencia directa."
     ]
   ],
   "trigo": [
@@ -144415,6 +145219,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-20",
       "Artículo 20. Control y revocación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-520-bis",
+      "Artículo 520 bis. Transmisión de información de la soci"
     ]
   ],
   "trfn": [
@@ -144675,6 +145485,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-4",
       "Artículo 4. Procedimiento de intercambio de información"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "transmitirsela": [
@@ -145069,6 +145885,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-125",
       "Artículo 125. Libros de actas de los Colegios Oficiales"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-16",
+      "Artículo 16. Contratación del socio único con la socied"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-34",
+      "Artículo 34. Registro de inspecciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-90",
+      "Artículo 90. Registro de inspecciones."
     ]
   ],
   "tranjeros": [
@@ -145147,6 +145981,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-3",
       "Artículo 3. Función pública de secretaría."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-396",
+      "Artículo 396. Cancelación de los asientos registrales."
     ]
   ],
   "tradicionalista": [
@@ -145711,6 +146551,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-15",
       "Artículo 15. Actuaciones del farmacéutico de oficina de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-47",
+      "Artículo 47. Convocatoria de la junta constituyente."
     ]
   ],
   "trasmitiran": [
@@ -145725,6 +146571,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-524-bis",
+      "Artículo 524 bis. Disposiciones comunes a la transmisió"
     ]
   ],
   "traslativos": [
@@ -145877,6 +146729,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "trasladare": [
@@ -145888,6 +146746,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -145911,6 +146775,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title30",
       "art-399",
       "Artículo 399."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "transportaren": [
@@ -145993,6 +146863,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "traficando": [
@@ -146009,6 +146885,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title30",
       "art-392",
       "Artículo 392."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "trivialicen": [
@@ -147311,6 +148193,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-191",
       "Artículo 191. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-191",
+      "Artículo 191. Disposiciones generales."
     ]
   ],
   "triticum": [
@@ -147429,6 +148317,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "truenos": [
@@ -147437,6 +148331,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-127",
       "Artículo 127. Venta al público de artículos pirotécnico"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-127",
+      "Artículo 127. Venta y puesta a disposición del público "
     ]
   ],
   "trasladarles": [
@@ -147829,6 +148729,22 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-15",
       "Artículo 15. Áreas de descanso y otras instalaciones."
+    ]
+  ],
+  "transcritos": [
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-16",
+      "Artículo 16. Contratación del socio único con la socied"
+    ]
+  ],
+  "transfiriese": [
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-145",
+      "Artículo 145. Depósito reglamentario."
     ]
   ]
 };

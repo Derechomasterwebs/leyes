@@ -2009,6 +2009,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-25",
+      "Artículo 25. Normas generales en los actos militares."
     ]
   ],
   "uso": [
@@ -7075,6 +7081,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title8",
+      "art-141",
+      "Artículo 141. Uso de los artículos pirotécnicos de las "
     ]
   ],
   "usando": [
@@ -7239,6 +7257,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-14",
       "Artículo 14. Simuladores."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "usufructo": [
@@ -8003,6 +8027,54 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-4",
       "Artículo 4. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-121",
+      "Artículo 121. Constitución de derechos reales limitados"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-127",
+      "Artículo 127. Usufructo de participaciones sociales o d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-128",
+      "Artículo 128. Reglas de liquidación del usufructo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-129",
+      "Artículo 129. Usufructo y derechos de preferencia."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-130",
+      "Artículo 130. Usufructo de acciones no liberadas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-131",
+      "Artículo 131. Pago de compensaciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-502",
+      "Artículo 502. Cálculo del valor de nuevas acciones some"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-532",
+      "Artículo 532. Legitimación para publicidad de los pacto"
     ]
   ],
   "usualmente": [
@@ -9001,6 +9073,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
     ]
   ],
   "usen": [
@@ -9743,6 +9821,48 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-67",
       "Artículo 67. Deducción por inversión en vivienda habitu"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-121",
+      "Artículo 121. Constitución de derechos reales limitados"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-127",
+      "Artículo 127. Usufructo de participaciones sociales o d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-128",
+      "Artículo 128. Reglas de liquidación del usufructo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-129",
+      "Artículo 129. Usufructo y derechos de preferencia."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-130",
+      "Artículo 130. Usufructo de acciones no liberadas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-131",
+      "Artículo 131. Pago de compensaciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-502",
+      "Artículo 502. Cálculo del valor de nuevas acciones some"
     ]
   ],
   "usufructos": [
@@ -10543,6 +10663,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "usa": [
@@ -11197,6 +11323,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Ayudas excepcionales por daños materiales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-305",
+      "Artículo 305. Plazo para el ejercicio del derecho de pr"
     ]
   ],
   "usufructuarias": [
@@ -11499,6 +11631,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title19",
       "art-498",
       "Artículo 498."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-128",
+      "Artículo 128. Reglas de liquidación del usufructo."
     ]
   ],
   "usufructuado": [
@@ -11575,6 +11713,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-29-1994-de-24-de-nov",
       "Artículo primero. Modificación de la Ley 29/1994, de 24"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "usurpado": [
@@ -11621,6 +11765,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title30",
       "art-401",
       "Artículo 401."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "usase": [
@@ -11632,6 +11782,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -11699,6 +11855,14 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-4",
       "Artículo 4. Información sobre los documentos susceptibl"
+    ]
+  ],
+  "usurpe": [
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ]
 };

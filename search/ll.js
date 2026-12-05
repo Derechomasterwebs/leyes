@@ -5297,6 +5297,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-18",
       "Artículo 18. Pluralidad de mediadores."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-7",
+      "Artículo 7. Comité de Evaluación. Fases."
     ]
   ],
   "llevarse": [
@@ -7703,6 +7709,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "llevando": [
@@ -9057,6 +9069,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-59",
       "Artículo 59. Moneda funcional."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "llamamiento": [
@@ -10423,6 +10441,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-155",
+      "Artículo 155. Notificación."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "llevadas": [
@@ -13711,6 +13741,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-540",
+      "Artículo 540. Informe anual de gobierno corporativo."
     ]
   ],
   "llegado": [
@@ -14409,6 +14445,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-7",
       "Artículo 7. Accidente durante el transporte."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivo de la evaluación preliminar del ri"
     ]
   ],
   "llevaron": [
@@ -14453,6 +14495,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-bis",
+      "Artículo 529 bis. Carácter necesario del consejo de adm"
     ]
   ],
   "lleguen": [
@@ -15019,6 +15067,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a la propiedad de los envíos posta"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-152",
+      "Artículo 152. Consecuencias de la infracción."
     ]
   ],
   "llegaren": [
@@ -15293,6 +15347,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "llengua": [
@@ -15477,6 +15537,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Cómputo de los derechos de voto."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-318",
+      "Artículo 318. El acuerdo de reducción del capital socia"
     ]
   ],
   "llamada": [
@@ -16037,6 +16103,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-10",
+      "Artículo 529 duovicies. Aprobación de las operaciones v"
     ]
   ],
   "llamamientos": [
@@ -17159,6 +17231,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-2",
       "Artículo 2. Definición y clasificación de reservistas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-5",
+      "Artículo 529 septdecies. Remuneración de los consejeros"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "llamando": [
@@ -18049,6 +18133,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title16",
       "art-177-bis",
       "Artículo 177 bis."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "llegaran": [
@@ -18201,6 +18291,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-84",
       "Artículo 84. Información segmentada."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-128",
+      "Artículo 128. Reglas de liquidación del usufructo."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "llevarlos": [
@@ -18757,6 +18859,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "llull": [
@@ -19135,6 +19243,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-64",
       "Artículo 64. Determinación de la retribución de las act"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-535-quater",
+      "Artículo 535 quater. Especialidades de las sociedades c"
     ]
   ],
   "llano": [
@@ -19587,6 +19701,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "llevo": [
@@ -19631,6 +19751,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-11",
       "Artículo 11. Solicitud y nacimiento del derecho a la pr"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-16",
+      "Artículo 16. Prescripción de las sanciones."
     ]
   ],
   "llama": [
@@ -19795,6 +19921,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-62",
       "Artículo 62. Descripción de las condecoraciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
     ]
   ],
   "llegase": [
@@ -19881,6 +20013,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-47",
+      "Artículo 47. Cooperación con las autoridades sanitarias"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-9",
+      "Artículo 9. Recepción y despedida."
     ]
   ],
   "llegarse": [
@@ -20011,6 +20155,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-27",
       "Artículo 27. Participación de socios externos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-18",
+      "Artículo 18. Catalogación de otras materias reglamentad"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-145",
+      "Artículo 145. Depósito reglamentario."
     ]
   ],
   "llubi": [
@@ -20264,6 +20420,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title5",
+      "art-110",
+      "Artículo 110. Envases y embalajes vacíos."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title5",
       "art-110",
       "Artículo 110. Envases y embalajes vacíos."
@@ -21147,6 +21309,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title10",
       "art-167",
       "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
     ]
   ],
   "llantas": [
@@ -21517,6 +21685,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "llevarselas": [
@@ -21533,6 +21707,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguimiento y notificación adicional del se"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido mínimo de la evaluación prelimina"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios rectores y objetivos."
     ]
   ],
   "llima": [

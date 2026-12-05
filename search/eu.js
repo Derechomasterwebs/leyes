@@ -5681,6 +5681,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-61",
       "Artículo 61. Conversión de estados financieros en moned"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-4",
+      "Artículo 4. Capital social mínimo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
     ]
   ],
   "europa": [
@@ -6565,6 +6577,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-6",
       "Artículo 6. Protección de datos."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito."
     ]
   ],
   "euromediterranea": [

@@ -30299,6 +30299,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de los convenios colectivos."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
     ]
   ],
   "juntas": [
@@ -34429,6 +34435,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-13",
+      "Artículo 13. Solicitudes de catalogación de artículos p"
     ]
   ],
   "justificados": [
@@ -38063,6 +38087,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-13",
       "Artículo 13. Funcionamiento del Consejo de Orientación "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-181",
+      "Artículo 181. Autorización para asistir."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-31",
+      "Artículo 31. Propuesta y resolución."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-37",
+      "Artículo 37. Fase de prueba."
     ]
   ],
   "juvenil": [
@@ -40091,6 +40133,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-12",
       "Artículo 12. Formación de aspirantes para adquirir la c"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-12",
+      "Artículo 12. Honores al Heredero de la Corona."
     ]
   ],
   "juventud": [
@@ -43049,6 +43097,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-123",
       "Artículo 123. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-474",
+      "Artículo 474. Transformación de una sociedad anónima ex"
+    ],
+    [
+      "BOE-A-2010-6368",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de inspección de las entidades y lo"
     ]
   ],
   "justificandose": [
@@ -43541,6 +43601,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos previos y solicitud."
     ]
   ],
   "justificante": [
@@ -45705,6 +45771,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-50",
+      "Artículo 50. Cerramiento y vigilancia de los talleres."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-59",
+      "Artículo 59. Cerramiento y vigilancia de los talleres."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-93",
+      "Artículo 93. Cerramiento y vigilancia de los depósitos."
     ]
   ],
   "jurado": [
@@ -46639,6 +46723,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-13",
+      "Artículo 13. Limitaciones de acceso público a los datos"
     ]
   ],
   "justificaciones": [
@@ -47277,6 +47367,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido del Registro."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-30",
+      "Artículo 30. Iniciación."
     ]
   ],
   "justificase": [
@@ -49995,6 +50091,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-504",
+      "Artículo 504. Régimen de exclusión del derecho de suscr"
     ]
   ],
   "jubilarse": [
@@ -50883,6 +50985,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-12",
       "Artículo 12. Informes."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-28",
+      "Artículo 28. Autonomía de la voluntad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-42",
+      "Artículo 42. Programa de fundación."
     ]
   ],
   "jurados": [
@@ -51185,6 +51299,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "juan": [
@@ -52165,6 +52285,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-121",
+      "Artículo 121. Edades mínimas para la venta y puesta a d"
     ]
   ],
   "justos": [
@@ -52979,6 +53111,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-8",
       "Artículo 8. Indicaciones facultativas para las bebidas "
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "jubilada": [
@@ -53009,6 +53147,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-373",
+      "Artículo 373. Intervención del Gobierno en las sociedad"
     ]
   ],
   "jugueteria": [
@@ -54427,6 +54571,14 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. Pérdida y suspensión de la garantía."
+    ]
+  ],
+  "julios": [
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

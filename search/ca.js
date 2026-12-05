@@ -865,6 +865,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-32",
       "Artículo 32. Vertido de desechos u otras materias desde"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "carga": [
@@ -9617,6 +9623,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-15",
       "Artículo 15. Definición."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-6",
+      "Artículo 6. Comité de Evaluación. Funciones."
     ]
   ],
   "casos": [
@@ -23449,6 +23461,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "canales": [
@@ -25861,6 +25897,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8",
       "Artículo 8. Control e inspecciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-185",
+      "Artículo 185. Condiciones generales."
     ]
   ],
   "cautelar": [
@@ -27891,6 +27933,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-77",
       "Artículo 77."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "capitanias": [
@@ -28229,6 +28277,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-2",
+      "Artículo 2. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-12",
+      "Artículo 12. Seguimiento y control."
     ]
   ],
   "canal": [
@@ -34011,6 +34071,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Nivel mínimo de recuperación de vapores de "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "caducados": [
@@ -35631,6 +35697,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-124",
+      "Artículo 124. Personas autorizadas para la venta y pues"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-125",
+      "Artículo 125. Personas autorizadas para la venta y pues"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-196",
+      "Artículo 196. Infracciones graves."
     ]
   ],
   "caracteristico": [
@@ -35941,6 +36025,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-187",
+      "Artículo 187. Carga y descarga."
     ]
   ],
   "carecer": [
@@ -44249,6 +44339,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "capa": [
@@ -46357,6 +46459,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-21",
       "Artículo 21. El ejercicio del sufragio activo mediante "
+    ],
+    [
+      "BOE-A-2010-11183",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "carnicos": [
@@ -46581,6 +46695,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Articulo 3. Registro."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "caprina": [
@@ -47245,6 +47377,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-29",
       "Artículo 29. Presidencia del Consejo General."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
     ]
   ],
   "canas": [
@@ -49811,6 +49955,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-129",
       "Artículo 129. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-396",
+      "Artículo 396. Cancelación de los asientos registrales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-398",
+      "Artículo 398. Activo sobrevenido."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios de graduación de sanciones."
     ]
   ],
   "cancelaran": [
@@ -52033,6 +52195,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-9",
       "Artículo 9. De la dispensación farmacéutica en la recet"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
     ]
   ],
   "cargan": [
@@ -53983,6 +54151,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title36",
       "art-613",
       "Artículo 613."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "capturar": [
@@ -54497,6 +54671,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Cancelación en el Registro Nacional de Infr"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios de graduación de sanciones."
     ]
   ],
   "campos": [
@@ -69885,6 +70065,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1136/2008, de"
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "carezca": [
@@ -70903,6 +71089,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-146",
+      "Artículo 146. Adquisiciones derivativas condicionadas."
     ]
   ],
   "causadas": [
@@ -72937,6 +73129,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen especial de las embarcaciones de re"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-205",
+      "Artículo 205. Caducidad de la acción de impugnación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-222",
+      "Artículo 222. Caducidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-495",
+      "Artículo 495. Concepto de sociedad cotizada y ámbito de"
     ]
   ],
   "catastrofes": [
@@ -85329,6 +85539,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-117",
+      "Artículo 117. Sustitución de títulos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-407",
+      "Artículo 407. Escritura pública."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-425",
+      "Artículo 425. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-535-quater",
+      "Artículo 535 quater. Especialidades de las sociedades c"
     ]
   ],
   "carta": [
@@ -88681,6 +88915,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-bis",
+      "Artículo 529 bis. Carácter necesario del consejo de adm"
     ]
   ],
   "casinos": [
@@ -89291,6 +89531,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-174",
+      "Artículo 174. Competencias."
     ]
   ],
   "carreteras": [
@@ -91631,6 +91877,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-103",
+      "Artículo 103. Almacenamiento en armerías, empresas de s"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
     ]
   ],
   "cajas": [
@@ -94813,6 +95089,66 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-7",
+      "Artículo 7. Elaboración de la evaluación preliminar del"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title3",
+      "art-10",
+      "Artículo 10. Disposiciones comunes a la cartografía de "
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title2",
+      "art-6",
+      "Artículo 6. Normas a cumplir en el establecimiento de i"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-14",
+      "Artículo 14. Condiciones de acceso a los servicios de i"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-17",
+      "Artículo 17. El Sistema Cartográfico Nacional."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-18",
+      "Artículo 18. Producción de la información geográfica y "
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-19",
+      "Artículo 19. El Consejo Superior Geográfico."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-21",
+      "Artículo 21. Relaciones internacionales."
     ]
   ],
   "calificarse": [
@@ -100207,6 +100543,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-13",
       "Artículo 13. Comités de Coordinación Aeroportuaria"
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "capitalizacion": [
@@ -101611,6 +101953,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "calculen": [
@@ -101843,6 +102191,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-14",
       "Artículo 14. Responsabilidad de los mediadores."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-32",
+      "Artículo 32. Deber legal de presentación a inscripción."
     ]
   ],
   "carencias": [
@@ -103019,6 +103373,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-61",
       "Artículo 61. Conversión de estados financieros en moned"
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación exigible."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
     ]
   ],
   "carteras": [
@@ -104241,6 +104619,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-44",
       "Artículo 44. Bajas."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "campana": [
@@ -106241,6 +106625,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-66",
       "Artículo 66. Informe sobre la situación de las víctimas"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
     ]
   ],
   "cartas": [
@@ -106645,6 +107035,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-16",
       "Artículo 16. Responsabilidades del proveedor designado "
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-24",
+      "Artículo 24. Honores a los jefes de representación dipl"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-30",
+      "Artículo 30. Guardia de honor."
     ]
   ],
   "calculado": [
@@ -108343,6 +108751,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-1-2",
       "Artículo 1. Grupo de sociedades."
+    ],
+    [
+      "BOE-A-2010-5983",
+      "title1",
+      "art-4",
+      "Artículo 4. Incumplimientos."
     ]
   ],
   "cautelares": [
@@ -112057,6 +112471,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones de las Administraciones pública"
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos exigibles a los servicios técnic"
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title3",
+      "art-7",
+      "Artículo 7. Secciones."
     ]
   ],
   "calificara": [
@@ -112491,6 +112917,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-280",
+      "Artículo 280. Calificación registral."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-12",
+      "Artículo 12. Características y organización de las prue"
     ]
   ],
   "caracterizacion": [
@@ -113243,6 +113687,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. Tramitación de concesiones de almacenamien"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-48",
+      "Artículo 48. Toma de muestras."
     ]
   ],
   "capacitados": [
@@ -113341,6 +113791,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-17",
       "Artículo 17. Sistemas de ascenso."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title6",
+      "art-15",
+      "Artículo 15. Funcionarios con habilitación de carácter "
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
     ]
   ],
   "causales": [
@@ -114271,6 +114733,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-129",
       "Artículo 129. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-433",
+      "Artículo 433. Cancelación de garantías."
     ]
   ],
   "canalizaciones": [
@@ -115803,6 +116271,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-107",
+      "Artículo 107. Envases y embalajes."
     ]
   ],
   "cancelen": [
@@ -118635,6 +119109,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-14",
       "Artículo 14. El número de depósito legal en las publica"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "calificada": [
@@ -119369,6 +119849,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Ayudas excepcionales por daños materiales."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-25",
+      "Artículo 25. Información de la concurrencia de otras in"
     ]
   ],
   "carbon": [
@@ -121127,6 +121613,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "caravanas": [
@@ -122717,6 +123209,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Especialidades."
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "caritativo": [
@@ -123487,6 +123985,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-2201-1995-de-2",
+      "Artículo quinto. Modificación del Real Decreto 2201/199"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-sexto-modificacion-del-real-decreto-1427-1997-de-15",
+      "Artículo sexto. Modificación del Real Decreto 1427/1997"
     ]
   ],
   "catalogos": [
@@ -124173,6 +124683,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-21",
       "Artículo 21. Ámbito."
+    ],
+    [
+      "BOE-A-2010-7796",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "calendarios": [
@@ -125649,6 +126165,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones del servicio de dirección en la "
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "cargado": [
@@ -126135,6 +126657,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-56",
+      "Artículo 56. Cantidades máximas permitidas."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-104",
+      "Artículo 104. Carga y recarga de cartuchería por partic"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-179",
+      "Artículo 179. Normas generales."
     ]
   ],
   "cartones": [
@@ -126583,6 +127129,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-502",
+      "Artículo 502. Cálculo del valor de nuevas acciones some"
     ]
   ],
   "cargada": [
@@ -126705,6 +127257,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-185",
+      "Artículo 185. Condiciones generales."
     ]
   ],
   "calle": [
@@ -126989,6 +127547,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitud de las subvenciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-128",
+      "Artículo 128. Establecimientos permanentes."
     ]
   ],
   "caldera": [
@@ -127427,6 +127991,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "cafeterias": [
@@ -132545,6 +133115,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-bis",
+      "Artículo 529 bis. Carácter necesario del consejo de adm"
     ]
   ],
   "capitalizable": [
@@ -134527,6 +135103,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-21",
+      "Artículo 21. Abstención y recusación."
     ]
   ],
   "cardinal": [
@@ -136193,6 +136775,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-133",
       "Artículo 133. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "catedratico": [
@@ -137177,6 +137765,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-217",
+      "Artículo 217. Remuneración de los administradores."
     ]
   ],
   "carecera": [
@@ -137839,6 +138433,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Del nombre e indicativo de matrícula de la "
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-7",
+      "Artículo 7. Asignación de señales identificativas."
     ]
   ],
   "cartografico": [
@@ -137919,6 +138525,54 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title3",
+      "art-10",
+      "Artículo 10. Disposiciones comunes a la cartografía de "
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-8",
+      "Artículo 8. Puesta en común de los datos geográficos y "
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-17",
+      "Artículo 17. El Sistema Cartográfico Nacional."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-18",
+      "Artículo 18. Producción de la información geográfica y "
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-19",
+      "Artículo 19. El Consejo Superior Geográfico."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-20",
+      "Artículo 20. Difusión de la información geográfica."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-21",
+      "Artículo 21. Relaciones internacionales."
     ]
   ],
   "catastrales": [
@@ -138659,6 +139313,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-77",
       "Artículo 77. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "carpeta": [
@@ -140745,6 +141405,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-32",
       "Artículo 32. Retribuciones del personal estatutario y d"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "careciera": [
@@ -141769,6 +142435,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-68",
       "Artículo 68. Modificación de la Ley 22/1973, de 21 de j"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-17",
+      "Artículo 17. El Sistema Cartográfico Nacional."
     ]
   ],
   "campus": [
@@ -144561,6 +145233,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación cartográfica."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-17",
+      "Artículo 17. El Sistema Cartográfico Nacional."
     ]
   ],
   "capacitismo": [
@@ -144769,6 +145453,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-38",
+      "Artículo 38. Caducidad de las autorizaciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-75",
+      "Artículo 75. Caducidad de las autorizaciones."
     ]
   ],
   "campeonato": [
@@ -144967,6 +145663,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
     ]
   ],
   "catalogar": [
@@ -145061,6 +145763,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos para la obtención de los permis"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-530",
+      "Artículo 530. Pactos parasociales en sociedad cotizada."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-531",
+      "Artículo 531. Publicidad de los pactos parasociales."
     ]
   ],
   "cantado": [
@@ -145911,6 +146625,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-42",
       "Artículo 42. Denegación solicitud de colegiación."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-46",
+      "Artículo 46. Caducidad."
     ]
   ],
   "capitalizandolas": [
@@ -146959,6 +147679,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-15",
       "Artículo 15. Control oficial."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "capten": [
@@ -148269,6 +148995,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-131",
+      "Artículo 131. Pago de compensaciones."
     ]
   ],
   "camino": [
@@ -148811,6 +149543,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-197",
+      "Artículo 197. Infracciones muy graves."
     ]
   ],
   "calculadas": [
@@ -150513,6 +151251,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-7",
+      "Artículo 7. Asignación de señales identificativas."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-31",
+      "Artículo 31. Propuesta y resolución."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-201",
+      "Artículo 201. Procedimiento sancionador."
     ]
   ],
   "cambien": [
@@ -151175,6 +151931,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-64",
+      "Artículo 64. Almacenes superficiales y semienterrados."
     ]
   ],
   "capitalistas": [
@@ -151455,6 +152217,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Donación y obtención de tejidos y células e"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
     ]
   ],
   "canerias": [
@@ -151521,6 +152295,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-127",
       "Artículo 127. Venta al público de artículos pirotécnico"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-127",
+      "Artículo 127. Venta y puesta a disposición del público "
     ]
   ],
   "carnes": [
@@ -152156,6 +152936,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
@@ -153089,6 +153875,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-140",
       "Artículo 140. Seguridad del producto."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title7",
+      "art-140",
+      "Artículo 140. Seguridad del producto."
     ]
   ],
   "cartuchos": [
@@ -153247,6 +154045,84 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-5",
       "Artículo 5. Características de la receta médica oficial"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorizaciones de taller."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-29",
+      "Artículo 29. Modificaciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-53",
+      "Artículo 53. Obligaciones relativas a los depósitos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-54",
+      "Artículo 54. Aprovisionamiento."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-56",
+      "Artículo 56. Cantidades máximas permitidas."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-64",
+      "Artículo 64. Almacenes superficiales y semienterrados."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-104",
+      "Artículo 104. Carga y recarga de cartuchería por partic"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-163",
+      "Artículo 163. Transferencia directa."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
     ]
   ],
   "carroceria": [
@@ -154283,6 +155159,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-204",
+      "Artículo 204. Acuerdos impugnables."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "calcularla": [
@@ -155081,6 +155969,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-120",
+      "Artículo 120. Transmisión de acciones."
     ]
   ],
   "categoricamente": [
@@ -155681,6 +156575,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de inclusión de productos dietéti"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-103",
+      "Artículo 103. Almacenamiento en armerías, empresas de s"
     ]
   ],
   "capsula": [
@@ -156131,6 +157031,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento del intercambio de energía e"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-64",
+      "Artículo 64. Almacenes superficiales y semienterrados."
     ]
   ],
   "cajetillas": [
@@ -158125,6 +159031,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-55",
       "Artículo 55. Comunicación de información a la Comisión "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "card": [
@@ -159485,6 +160397,54 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-24",
       "Artículo 24. Bibliotecario."
+    ],
+    [
+      "BOE-A-2010-7796",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-10",
+      "Artículo 10. Catálogo."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-12",
+      "Artículo 12. Catalogación de artículos pirotécnicos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-13",
+      "Artículo 13. Solicitudes de catalogación de artículos p"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de catalogación de artículos"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-18",
+      "Artículo 18. Catalogación de otras materias reglamentad"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras excepciones para fabricantes, import"
     ]
   ],
   "catalogados": [
@@ -159733,6 +160693,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-23",
       "Artículo 23. Tipo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-11",
+      "Artículo 11. Catálogo público."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-12",
+      "Artículo 12. Catalogación de artículos pirotécnicos."
     ]
   ],
   "catalizadores": [
@@ -159927,6 +160899,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title40",
       "art-66-2",
       "Artículo 66. Seguimiento del Plan Hidrológico."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Definiciones."
     ]
   ],
   "canalizadas": [
@@ -161737,6 +162715,306 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Visados obligatorios."
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-articulos-pirote",
+      "Artículo único. Aprobación del Reglamento de artículos "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre las empresas "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidades colaboradoras de la Administració"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-7",
+      "Artículo 7. Divisiones de riesgo."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras excepciones para fabricantes, import"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-22",
+      "Artículo 22. Talleres de fabricación de artículos pirot"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-25",
+      "Artículo 25. Solicitud de autorización de taller."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-29",
+      "Artículo 29. Modificaciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-40",
+      "Artículo 40. Registros de artículos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-53",
+      "Artículo 53. Obligaciones relativas a los depósitos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-55",
+      "Artículo 55. Funcionamiento."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-59",
+      "Artículo 59. Cerramiento y vigilancia de los talleres."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-68",
+      "Artículo 68. Autorización de depósitos de productos ter"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-69",
+      "Artículo 69. Solicitudes."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-73",
+      "Artículo 73. Autorización de un depósito de productos t"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-77",
+      "Artículo 77. Registros."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-103",
+      "Artículo 103. Almacenamiento en armerías, empresas de s"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-104",
+      "Artículo 104. Carga y recarga de cartuchería por partic"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-107",
+      "Artículo 107. Envases y embalajes."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-117",
+      "Artículo 117. Información."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-125",
+      "Artículo 125. Personas autorizadas para la venta y pues"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-126",
+      "Artículo 126. Prohibiciones a la venta."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title7",
+      "art-137",
+      "Artículo 137. Competencia para la realización del contr"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title7",
+      "art-140",
+      "Artículo 140. Seguridad del producto."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title8",
+      "art-141",
+      "Artículo 141. Uso de los artículos pirotécnicos de las "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-144",
+      "Artículo 144. Circulación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-145",
+      "Artículo 145. Depósito reglamentario."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-146",
+      "Artículo 146. Registro oficial de importadores."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-147",
+      "Artículo 147. Permiso previo de circulación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-148",
+      "Artículo 148. Exenciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-149",
+      "Artículo 149. Guía de circulación para cartuchería metá"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-150",
+      "Artículo 150. Autorización de exportación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-163",
+      "Artículo 163. Transferencia directa."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-164",
+      "Artículo 164. Transferencia inversa."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-165",
+      "Artículo 165. Transferencias sin autorización."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-166",
+      "Artículo 166. Regulación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-168",
+      "Artículo 168. Inspección."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-171",
+      "Artículo 171. Documentación requerida."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-172",
+      "Artículo 172. Guía de circulación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-173",
+      "Artículo 173. Regulación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-187",
+      "Artículo 187. Carga y descarga."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-203",
+      "Artículo 203. Cartuchería incautada."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-205",
+      "Artículo 205. Medidas cautelares."
     ]
   ],
   "cantabrico": [
@@ -162697,6 +163975,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "cabida": [
@@ -163233,6 +164517,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title3",
+      "art-10",
+      "Artículo 10. Disposiciones comunes a la cartografía de "
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title4",
+      "art-12",
+      "Artículo 12. Ámbito territorial de los planes de gestió"
     ]
   ],
   "categorizacion": [
@@ -163385,6 +164681,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Nomenclatura normalizada en la clasificació"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
     ]
   ],
   "canamo": [
@@ -165097,6 +166399,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
     ]
   ],
   "canjearse": [
@@ -166317,6 +167631,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-21",
       "Artículo 21. Marcas en la obra muerta del buque."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title3",
+      "art-8",
+      "Artículo 8. Mapas de peligrosidad por inundación."
     ]
   ],
   "cautivos": [
@@ -166453,6 +167773,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "calzadas": [
@@ -167633,6 +168959,90 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-3",
+      "Artículo 3. Perfil profesional del título."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso y vinculación a otros estudios."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title4",
+      "art-16",
+      "Artículo 16. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-46",
+      "Artículo 46. Personal, señalización y locales de trabaj"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-58",
+      "Artículo 58. Personal y edificios del taller."
     ]
   ],
   "canjeados": [
@@ -168533,6 +169943,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2010-11414",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11414",
+      "title1",
+      "art-2",
+      "Artículo 2. Alcance y condiciones de la cesión. Atribuc"
     ]
   ],
   "cantabros": [
@@ -169043,6 +170465,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-10",
       "Artículo 10. Documento de transporte."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-104",
+      "Artículo 104. Carga y recarga de cartuchería por partic"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-173",
+      "Artículo 173. Regulación."
     ]
   ],
   "cardumenes": [
@@ -169313,6 +170753,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title13",
       "art-37",
       "Artículo 37. Gestión, ordenación y funcionamiento del R"
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza."
     ]
   ],
   "carretes": [
@@ -171487,6 +172933,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-15",
       "Artículo 15. Agentes."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-bis",
+      "Artículo 529 bis. Carácter necesario del consejo de adm"
     ]
   ],
   "canela": [
@@ -171806,6 +173258,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2012-15647",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -172259,6 +173717,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "cacle": [
@@ -172432,6 +173896,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title10",
+      "art-192",
+      "Artículo 192. Zona de carga y descarga."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title10",
       "art-192",
       "Artículo 192. Zona de carga y descarga."
@@ -172659,6 +174129,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-55",
       "Artículo 55. Decisión de entrega condicionada."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "castigaran": [
@@ -172853,6 +174329,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "castigadas": [
@@ -173011,6 +174493,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "cambiados": [
@@ -175475,6 +176963,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title47",
       "art-813",
       "Artículo 813."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "caracterizarse": [
@@ -175797,6 +177291,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación y orientación del personal a carg"
     ]
   ],
   "cazadores": [
@@ -177817,6 +179317,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-129",
       "Artículo 129. Establecimientos temporales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-129",
+      "Artículo 129. Establecimientos temporales."
     ]
   ],
   "captandose": [
@@ -178507,6 +180013,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Técnico Superior."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ],
   "case": [
@@ -178542,6 +180054,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -179135,6 +180653,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-29",
       "Artículo 29. Estudios previos."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "cabanas": [
@@ -180087,6 +181617,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "calcadores": [
@@ -180871,6 +182407,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "carnal": [
@@ -180888,6 +182430,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -180942,6 +182490,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -181007,6 +182561,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "calumniosas": [
@@ -181537,6 +183097,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "capipota": [
@@ -181981,6 +183547,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-22",
       "Artículo 22. Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "calatrava": [
@@ -182378,6 +183950,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-7333",
       "title6",
       "art-136",
       "Artículo 136. Adquisición de cartuchería."
@@ -183023,6 +184607,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-18",
       "Artículo 18. Catalogación de otras materias reglamentad"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-18",
+      "Artículo 18. Catalogación de otras materias reglamentad"
     ]
   ],
   "cazoleta": [
@@ -183455,6 +185045,160 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ]
+  ],
+  "cam": [
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ]
+  ],
+  "cargarlos": [
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación y orientación del personal a carg"
+    ]
+  ],
+  "canonazos": [
+    [
+      "BOE-A-2010-8188",
+      "title2",
+      "art-2",
+      "Artículo 2. Gradación de los honores."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-4",
+      "Artículo 4. Honores."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-6",
+      "Artículo 6. Ceremonial en buques de la Armada."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-7",
+      "Artículo 7. Homenaje a la Bandera."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-8",
+      "Artículo 8. Honores al titular de la Corona."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-10",
+      "Artículo 10. Embarque en buque de la Armada."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-12",
+      "Artículo 12. Honores al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-15",
+      "Artículo 15. Honores al Presidente del Gobierno."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-17",
+      "Artículo 17. Honores al Ministro de Defensa."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-19",
+      "Artículo 19. Honores al Jefe de Estado Mayor de la Defe"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-20",
+      "Artículo 20. Honores a oficiales generales."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-21",
+      "Artículo 21. Honores a autoridades extranjeras."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-23",
+      "Artículo 23. Honores a los jefes de representación dipl"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-24",
+      "Artículo 24. Honores a los jefes de representación dipl"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-33",
+      "Artículo 33. Devolución del saludo a la voz y al cañón."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-34",
+      "Artículo 34. Saludos entre buques de la Armada y plazas"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-37",
+      "Artículo 37. Honores fúnebres."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ]
+  ],
+  "canonazo": [
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-10",
+      "Artículo 10. Embarque en buque de la Armada."
+    ]
+  ],
+  "capilla": [
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
     ]
   ]
 };

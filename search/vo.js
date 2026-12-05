@@ -11913,6 +11913,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho de separación de los socios en caso"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-461",
+      "Artículo 461. Protección de los socios."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-468",
+      "Artículo 468. Derecho de separación de los accionistas."
     ]
   ],
   "volviendo": [
@@ -12185,6 +12197,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-459",
+      "Artículo 459. Discordancia entre domicilio registral y "
     ]
   ],
   "votado": [
@@ -12709,6 +12727,72 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
       "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-74",
+      "Artículo 74. Legitimación para el ejercicio de la acció"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-123",
+      "Artículo 123. Restricciones a la libre transmisibilidad"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-206",
+      "Artículo 206. Legitimación para impugnar."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-346",
+      "Artículo 346. Causas legales de separación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-348",
+      "Artículo 348. Ejercicio del derecho de separación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-348-bis",
+      "Artículo 348 bis. Derecho de separación en caso de falt"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-352",
+      "Artículo 352. Procedimiento de exclusión."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-390",
+      "Artículo 390. Balance final de liquidación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-473",
+      "Artículo 473. Protección de los socios de las sociedade"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-535-ter",
+      "Artículo 535 ter. Mecanismos de reembolso de los accion"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "vote": [
@@ -12849,6 +12933,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-370",
+      "Artículo 370. Reactivación de la sociedad disuelta."
     ]
   ],
   "votada": [
@@ -15935,6 +16025,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title10",
       "art-17",
       "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-15",
+      "Artículo 15. Prescripción de las faltas."
     ]
   ],
   "voluntarios": [
@@ -17285,6 +17381,54 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-21",
       "Artículo 21. El ejercicio del sufragio activo mediante "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-48",
+      "Artículo 48. Junta constituyente."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-49",
+      "Artículo 49. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-93",
+      "Artículo 93. Derechos del socio."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-186",
+      "Artículo 186. Solicitud pública de representación en la"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-515",
+      "Artículo 515. Plazo de convocatoria de las juntas gener"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-517",
+      "Artículo 517. Contenido del anuncio de convocatoria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-522-bis",
+      "Artículo 522 bis. Facilitación por las entidades interm"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-523",
+      "Artículo 523. Conflicto de intereses del representante."
     ]
   ],
   "votarse": [
@@ -17341,6 +17485,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-11",
       "Artículo 11. Desarrollo de las sesiones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-197-bis",
+      "Artículo 197 bis. Votación separada por asuntos."
     ]
   ],
   "votaran": [
@@ -17507,6 +17657,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-5",
       "Artículo 5. Consejeros generales elegidos en representa"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-186",
+      "Artículo 186. Solicitud pública de representación en la"
     ]
   ],
   "votaron": [
@@ -20055,6 +20211,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-51",
       "Artículo 51. Sustitución de las medidas."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "vocacional": [
@@ -20441,6 +20603,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "vota": [
@@ -20461,6 +20629,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-36",
       "Artículo 36. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-521",
+      "Artículo 521. Participación a distancia."
     ]
   ],
   "volviese": [
@@ -20747,6 +20921,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-5",
       "Artículo 5. Comercialización y registro."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
     ]
   ],
   "volframio": [
@@ -21623,6 +21803,86 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-5",
       "Artículo 5. Banda de frecuencias de 1.800 MHz"
+    ]
+  ],
+  "voces": [
+    [
+      "BOE-A-2010-8188",
+      "title2",
+      "art-2",
+      "Artículo 2. Gradación de los honores."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-4",
+      "Artículo 4. Honores."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-6",
+      "Artículo 6. Ceremonial en buques de la Armada."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-8",
+      "Artículo 8. Honores al titular de la Corona."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-12",
+      "Artículo 12. Honores al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-15",
+      "Artículo 15. Honores al Presidente del Gobierno."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-17",
+      "Artículo 17. Honores al Ministro de Defensa."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-19",
+      "Artículo 19. Honores al Jefe de Estado Mayor de la Defe"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-20",
+      "Artículo 20. Honores a oficiales generales."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-23",
+      "Artículo 23. Honores a los jefes de representación dipl"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-31",
+      "Artículo 31. Saludos a la voz y al cañón."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-33",
+      "Artículo 33. Devolución del saludo a la voz y al cañón."
     ]
   ]
 };

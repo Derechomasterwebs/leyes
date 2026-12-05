@@ -6225,6 +6225,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
     ]
   ],
   "garantizan": [
@@ -6833,6 +6839,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-4",
+      "Artículo 4. Iniciación, instrucción e impulso del proce"
     ]
   ],
   "garantizara": [
@@ -11061,6 +11073,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-14",
       "Artículo 14. Políticas de empleo y Agencias de colocaci"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-13",
+      "Artículo 13. Limitaciones de acceso público a los datos"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title4",
+      "art-14",
+      "Artículo 14. Agencias de colocación."
     ]
   ],
   "garantizando": [
@@ -20287,6 +20311,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-103",
+      "Artículo 103. Almacenamiento en armerías, empresas de s"
     ]
   ],
   "ganaderia": [
@@ -21212,6 +21242,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
@@ -24817,6 +24853,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-50",
       "Artículo 50. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-407",
+      "Artículo 407. Escritura pública."
     ]
   ],
   "garante": [
@@ -25407,6 +25449,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-407",
+      "Artículo 407. Escritura pública."
     ]
   ],
   "garantes": [
@@ -28495,6 +28549,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2010-11411",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11411",
+      "title1",
+      "art-2",
+      "Artículo 2. Alcance y condiciones de la cesión. Atribuc"
     ]
   ],
   "gallego": [
@@ -29527,6 +29593,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-106",
       "Artículo 106. Mecanismos de organización y control inte"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "gananciales": [
@@ -29931,6 +30003,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-13",
       "Artículo 13. Reconocimiento del derecho a la compensaci"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-decies",
+      "Artículo 527 decies. Transmisiones de las acciones por "
     ]
   ],
   "gastronomia": [
@@ -29957,6 +30035,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "ganados": [
@@ -31317,6 +31401,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-9",
       "Artículo 9. Criterios adicionales para arsénico, cadmio"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ganada": [
@@ -31649,6 +31739,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
     ]
   ],
   "gasista": [
@@ -34727,6 +34823,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-9-5",
       "Artículo 9. Inspección visual."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "gamas": [
@@ -34749,6 +34851,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-19",
       "Artículo 19. Promoción turística."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "gana": [
@@ -34796,6 +34916,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
     ],
     [
       "BOE-A-2010-15123",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11183",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -35061,6 +35187,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-379",
       "Artículo 379."
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para la crianza de los pollos."
     ]
   ],
   "gaita": [
@@ -35173,6 +35305,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title22",
       "art-239",
       "Artículo 239."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "gaste": [
@@ -35280,6 +35418,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
     ],
     [
       "BOE-A-2010-15123",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11183",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -35431,6 +35575,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Código distintivo del marcado de los huevos"
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para la crianza de los pollos."
     ]
   ],
   "garrafas": [
@@ -35543,6 +35705,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-19",
       "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2010-11183",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-11183",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11183",
+      "title1",
+      "art-3",
+      "Artículo 3. Indemnización por sacrificio obligatorio."
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gasteropodos": [
@@ -35675,6 +35861,48 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Indemnización de daños en producciones e in"
+    ]
+  ],
+  "gallopavo": [
+    [
+      "BOE-A-2010-11183",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "gastronomicas": [
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "gastadores": [
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-9",
+      "Artículo 9. Recepción y despedida."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-28",
+      "Artículo 28. Recibimientos y despedidas."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
     ]
   ]
 };

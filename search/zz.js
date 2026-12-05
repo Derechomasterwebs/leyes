@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["zz"] = {
       "title5",
       "art-18",
       "Artículo 18. Número y placas de matrícula."
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title3",
+      "art-8",
+      "Artículo 8. Número de identificación."
     ]
   ],
   "zzzz": [

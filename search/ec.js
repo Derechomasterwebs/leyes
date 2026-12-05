@@ -7001,6 +7001,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Organización de la formación doctoral."
+    ],
+    [
+      "BOE-A-2010-11426",
+      "title1",
+      "art-3",
+      "Artículo 3. Acreditación de la cualificación específica"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso y vinculación a otros estudios."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso y vinculación a otros estudios."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title4",
+      "art-14",
+      "Artículo 14. Acceso y vinculación a otros estudios."
     ]
   ],
   "ecologia": [
@@ -10341,6 +10365,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "economizando": [
@@ -10485,6 +10515,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title8",
       "art-52",
       "Artículo 52. Suspensión del suministro."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "ecologistas": [
@@ -10749,6 +10785,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-20",
       "Artículo 20. Requisitos para la incorporación."
+    ],
+    [
+      "BOE-A-2010-11426",
+      "title1",
+      "art-4",
+      "Artículo 4. Formación pedagógica y didáctica."
+    ],
+    [
+      "BOE-A-2010-11426",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de formación para ejercer funci"
     ]
   ],
   "ecotipo": [
@@ -14040,6 +14088,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidades colaboradoras de la Administració"
+    ],
+    [
+      "BOE-A-2010-7333",
       "title2",
       "art-6",
       "Artículo 6. Entidades colaboradoras de la Administració"

@@ -2795,6 +2795,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "rurales": [
@@ -4171,6 +4177,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-6",
       "Artículo 6. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "ruinosas": [
@@ -5529,6 +5541,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rubi": [
@@ -6107,6 +6125,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
     ]
   ],
   "rumores": [
@@ -6142,6 +6172,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
     ],
     [
       "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -6553,6 +6589,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-79",
       "Artículo 79. Cuenta de pérdidas y ganancias consolidada"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ruidos": [
@@ -6675,6 +6717,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-15",
       "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "rumania": [

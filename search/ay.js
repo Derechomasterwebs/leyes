@@ -3273,6 +3273,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-12",
       "Artículo 12. Remisión de oficio por parte del Reino de "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ayuntamiento": [
@@ -4501,6 +4507,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "ayudarse": [
@@ -4995,6 +5007,14 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-41",
       "Artículo 41. Del Tesorero."
+    ]
+  ],
+  "ayudados": [
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

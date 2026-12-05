@@ -21657,6 +21657,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-11",
       "Artículo 11. Identificación y ámbitos de las políticas "
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "autonomicos": [
@@ -31981,6 +31993,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "audiovisual": [
@@ -36409,6 +36433,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-44",
       "Artículo 44. Derechos de carácter laboral y de segurida"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "automatizados": [
@@ -36879,6 +36909,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-15",
       "Artículo 15. Contenido."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "automaticamente": [
@@ -45239,6 +45275,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-30",
       "Artículo 30. Forma y contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-44",
+      "Artículo 44. Suscripción y desembolso de acciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-62",
+      "Artículo 62. Acreditación de la realidad de las aportac"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-114",
+      "Artículo 114. Título de la acción."
     ]
   ],
   "auditados": [
@@ -45544,6 +45598,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
@@ -47635,6 +47695,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-26",
       "Artículo 26. Obligación de llevanza de contabilidad ana"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de los laboratorios farmacéut"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-264",
+      "Artículo 264. Nombramiento por la junta general."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-265",
+      "Artículo 265. Competencia para el nombramiento de audit"
     ]
   ],
   "automoviles": [
@@ -48423,6 +48501,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aumentos": [
@@ -48791,6 +48875,66 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-3",
       "Artículo 3. Regla de gasto de las administraciones públ"
+    ],
+    [
+      "BOE-A-2010-11086",
+      "title6",
+      "art-7",
+      "Artículo 7. Régimen fiscal."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-67",
+      "Artículo 67. Informe del experto."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-199",
+      "Artículo 199. Mayoría legal reforzada."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-297",
+      "Artículo 297. Delegación en los administradores."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-298",
+      "Artículo 298. Aumento con prima."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-304",
+      "Artículo 304. Derecho de preferencia."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-312",
+      "Artículo 312. El desembolso en los aumentos del capital"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-401",
+      "Artículo 401. Sociedad emisora."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-505",
+      "Artículo 505. Determinación del precio y demás condicio"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-508",
+      "Artículo 508. Entrega de las acciones en los aumentos d"
     ]
   ],
   "auditores": [
@@ -52711,6 +52855,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-16",
       "Artículo 16. Inserción de comunicación comercial que no"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-182-bis",
+      "Artículo 182 bis. Junta exclusivamente telemática."
     ]
   ],
   "autoliquidaciones": [
@@ -54091,6 +54241,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-26",
       "Artículo 26. Escritura reguladora."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-71",
+      "Artículo 71. Publicidad de los informes."
     ]
   ],
   "autorizase": [
@@ -54851,6 +55007,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-32",
       "Artículo 32. Vertido de desechos u otras materias desde"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-5",
+      "Artículo 5. Prohibición de capital inferior al mínimo l"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-68",
+      "Artículo 68. Autorización de depósitos de productos ter"
     ]
   ],
   "autorizo": [
@@ -55715,6 +55883,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-39",
       "Artículo 39. Extinción de la autorización o revocación "
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title3",
+      "art-7",
+      "Artículo 7. Secciones."
     ]
   ],
   "autocar": [
@@ -56399,6 +56573,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-19",
       "Artículo 19. Derechos a la información y presentación d"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
+      "Artículo noveno. Modificación del Real Decreto 837/2003"
     ]
   ],
   "aumentandose": [
@@ -56505,6 +56691,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-21",
       "Artículo 21. Inspección."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-43",
+      "Artículo 43. Aspectos generales de las inspecciones."
     ]
   ],
   "ausente": [
@@ -57455,6 +57647,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades del contrato territorial."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "autorizan": [
@@ -57943,6 +58141,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-18",
       "Artículo 18. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "auditada": [
@@ -58557,6 +58761,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-32",
       "Artículo 32. Auditoría de inversiones"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-267",
+      "Artículo 267. Remuneración del auditor."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-quater-2",
+      "Artículo 529 quaterdecies. Comisión de auditoría."
     ]
   ],
   "aumentando": [
@@ -59235,6 +59451,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "autofinanciacion": [
@@ -59285,6 +59519,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-20",
       "Artículo 20. Incentivos económicos regionales."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-8",
+      "Artículo 8. Puesta en común de los datos geográficos y "
     ]
   ],
   "auditivas": [
@@ -60059,6 +60299,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-230",
+      "Artículo 230. Régimen de imperatividad y dispensa."
     ]
   ],
   "autocartera": [
@@ -60103,6 +60349,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-44",
       "Artículo 44. Contenido de las acciones de gestión de in"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-509",
+      "Artículo 509. Límite máximo de la autocartera."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-535-quinquies",
+      "Artículo 535 quinquies. Otras especialidades de las soc"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-540",
+      "Artículo 540. Informe anual de gobierno corporativo."
     ]
   ],
   "aumente": [
@@ -60483,6 +60747,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-302",
+      "Artículo 302. Aumento por conversión de obligaciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-363",
+      "Artículo 363. Causas de disolución."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-411",
+      "Artículo 411. Reducción del capital y reservas."
     ]
   ],
   "auna": [
@@ -63025,6 +63313,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-61",
       "Artículo 61. Mínimo personal y familiar."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-311",
+      "Artículo 311. Aumento incompleto en las sociedades anón"
     ]
   ],
   "autenticos": [
@@ -63075,6 +63369,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "austria": [
@@ -65039,6 +65339,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-47",
       "Artículo 47. Procedimiento para continuar en servicio a"
+    ],
+    [
+      "BOE-A-2010-11426",
+      "title1",
+      "art-6",
+      "Artículo 6. Profesorado de apoyo."
     ]
   ],
   "autosuficiente": [
@@ -65097,6 +65403,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-263",
+      "Artículo 263. Auditor de cuentas."
     ]
   ],
   "automatizadas": [
@@ -65375,6 +65687,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos generales que deben cumplir los "
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
+      "Artículo noveno. Modificación del Real Decreto 837/2003"
     ]
   ],
   "autenticadas": [
@@ -65479,6 +65797,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-129",
+      "Artículo 129. Usufructo y derechos de preferencia."
     ]
   ],
   "aumentado": [
@@ -65607,6 +65931,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-22",
       "Artículo 22. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-43",
+      "Artículo 43. Aspectos generales de las inspecciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-296",
+      "Artículo 296. El acuerdo de aumento."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-303",
+      "Artículo 303. Aumento con cargo a reservas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-310",
+      "Artículo 310. Aumento incompleto en las sociedades de r"
     ]
   ],
   "autoliquidando": [
@@ -68057,6 +68405,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title27",
       "art-319",
       "Artículo 319."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "autentificacion": [
@@ -68425,6 +68779,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "autologas": [
@@ -68947,6 +69307,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
     ]
   ],
   "automovilisticos": [
@@ -69355,6 +69721,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-147",
       "Artículo 147. Inscripción y registro interno de agentes"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-190",
+      "Artículo 190. Conflicto de intereses."
     ]
   ],
   "autosuficientes": [
@@ -69520,6 +69892,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
@@ -69851,6 +70229,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-instruccion-tecnica-comple",
       "Artículo sexto. Modificación de la instrucción técnica "
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
     ]
   ],
   "autopropulsada": [
@@ -69865,6 +70249,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-instruccion-tecnica-compl",
       "Artículo quinto. Modificación de la Instrucción técnica"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
+      "Artículo noveno. Modificación del Real Decreto 837/2003"
     ]
   ],
   "autorizandola": [
@@ -70721,6 +71111,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-55",
       "Artículo 55. Ajustes al valor inicial de la participaci"
+    ]
+  ],
+  "autoinspeccion": [
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-36",
+      "Artículo 36. Autoinspección."
+    ]
+  ],
+  "autoinspecciones": [
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-36",
+      "Artículo 36. Autoinspección."
+    ]
+  ],
+  "autodesplegable": [
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
     ]
   ]
 };

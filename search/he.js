@@ -9099,6 +9099,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-6",
       "Artículo 6. Otras medidas para la asistencia de las víc"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "herbicidas": [
@@ -9813,6 +9819,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-83",
       "Artículo 83. Partes vinculadas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-231",
+      "Artículo 231. Personas vinculadas a los administradores"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-523",
+      "Artículo 523. Conflicto de intereses del representante."
     ]
   ],
   "hepatitis": [
@@ -10145,6 +10163,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-10",
       "Artículo 10. Deducciones de la renta familiar."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "heligoland": [
@@ -11287,6 +11311,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-143",
       "Artículo 143. Procedimiento para la transmisión mortis "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-110",
+      "Artículo 110. Régimen de la transmisión mortis causa."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-124",
+      "Artículo 124. Transmisiones mortis causa."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-12",
+      "Artículo 12. Honores al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
     ]
   ],
   "hereditarias": [
@@ -11507,6 +11561,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-141",
       "Artículo 141. Transmisión de las concesiones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-110",
+      "Artículo 110. Régimen de la transmisión mortis causa."
     ]
   ],
   "hereditario": [
@@ -11975,6 +12035,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos generales."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "hereditarios": [
@@ -13209,6 +13275,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-9",
       "Artículo 9. Estudios aeronáuticos de seguridad."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-194",
+      "Artículo 194. Helicópteros."
     ]
   ],
   "hemoterapia": [

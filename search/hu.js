@@ -9407,6 +9407,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "humanistico": [
@@ -10060,6 +10066,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title2",
       "art-9",
       "Artículo 9. Clasificación de la cartuchería."
@@ -10751,6 +10769,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "huelgas": [
@@ -10885,6 +10909,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-6",
       "Artículo 6. Pérdida y suspensión de la garantía."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "humanitarias": [
@@ -11609,6 +11639,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2010-11183",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "humanidades": [
@@ -11805,6 +11841,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-58",
       "Artículo 58. Entrega de la persona reclamada."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "humanitario": [
@@ -12217,6 +12259,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-27",
       "Artículo 27. Modificación de la Ley 1/2004, de 21 de di"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "humillen": [
@@ -13053,6 +13101,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-42",
       "Artículo 42. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title5",
+      "art-10",
+      "Artículo 10. Excepciones a la aplicación de las deducci"
     ]
   ],
   "humanizacion": [
@@ -13159,6 +13213,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Estructura."
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ],
   "humanistica": [
@@ -13227,6 +13287,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Perfil profesional del título de Graduado o"
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ],
   "humedas": [
@@ -14397,6 +14469,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-17",
       "Artículo 17. Renovación o nueva expedición del certific"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "huelva": [
@@ -14923,6 +15001,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-18",
       "Artículo 18. Plazo de presentación y recepción de solic"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "hurtados": [
@@ -14993,6 +15077,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "hundimientos": [
@@ -16037,6 +16127,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "hurtada": [
@@ -16263,6 +16359,14 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-370",
       "Artículo 370. Obligación de notificación."
+    ]
+  ],
+  "hurtado": [
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ]
 };

@@ -12155,6 +12155,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Envasado, etiquetado, presentación y public"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-31",
+      "Artículo 31. Documentación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-113",
+      "Artículo 113. Garantía del etiquetado."
     ]
   ],
   "legitimo": [
@@ -13413,6 +13431,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-203",
+      "Artículo 203. Acta notarial."
     ]
   ],
   "lenguaje": [
@@ -15485,6 +15509,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-497-bis",
+      "Artículo 497 bis. Derecho a identificar a los beneficia"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-520-bis",
+      "Artículo 520 bis. Transmisión de información de la soci"
     ]
   ],
   "lesiona": [
@@ -18743,6 +18779,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-15-bis",
       "Artículo 15 bis. Dispensación de recetas extendidas en "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-65",
+      "Artículo 65. Aportación de derecho de crédito."
     ]
   ],
   "legitimacion": [
@@ -20319,6 +20361,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Legitimación para la negociación de los con"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-204",
+      "Artículo 204. Acuerdos impugnables."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-266",
+      "Artículo 266. Revocación del auditor."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-520-ter",
+      "Artículo 520 ter. Transmisión de información de los ben"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-522-bis",
+      "Artículo 522 bis. Facilitación por las entidades interm"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-524",
+      "Artículo 524. Delegación de la representación y ejercic"
     ]
   ],
   "legitima": [
@@ -21871,6 +21943,114 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-11",
       "Artículo 11. Colaboración entre el Registro estatal y l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-190",
+      "Artículo 190. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-227",
+      "Artículo 227. Deber de lealtad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-228",
+      "Artículo 228. Obligaciones básicas derivadas del deber "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-230",
+      "Artículo 230. Régimen de imperatividad y dispensa."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-231-bis",
+      "Artículo 231 bis. Operaciones intragrupo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-232",
+      "Artículo 232. Acciones derivadas de la infracción del d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-239",
+      "Artículo 239. Legitimación de la minoría."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-249-bis",
+      "Artículo 249 bis. Facultades indelegables."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-518",
+      "Artículo 518. Información general previa a la junta."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-ter",
+      "Artículo 527 ter. Previsión estatutaria de acciones con"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-quater",
+      "Artículo 527 quater. Mayorías necesarias para su aproba"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-quinquies",
+      "Artículo 527 quinquies. Cómputo del voto por lealtad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-sexies",
+      "Artículo 527 sexies. Cláusula de extinción y eliminació"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-septies",
+      "Artículo 527 septies. Libro registro especial de accion"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-octies",
+      "Artículo 527 octies. Voto doble por lealtad en sociedad"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-2",
+      "Artículo 527 nonies. Cómputo y acreditación del período"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-decies",
+      "Artículo 527 decies. Transmisiones de las acciones por "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-undecies",
+      "Artículo 527 undecies. Beneficiario último de las accio"
     ]
   ],
   "legislativas": [
@@ -25341,6 +25521,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-59",
       "Artículo 59. Medidas de vigilancia y seguridad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-103",
+      "Artículo 103. Modificaciones estatutarias lesivas."
     ]
   ],
   "lenguas": [
@@ -30675,6 +30861,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimiento."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos previos y solicitud."
     ]
   ],
   "lege": [
@@ -31067,6 +31259,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-50",
       "Artículo 50. Fase de valoración económica de las oferta"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-195",
+      "Artículo 195. Prórroga de las sesiones."
     ]
   ],
   "lenas": [
@@ -31689,6 +31887,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-21",
       "Artículo 21. Régimen de participaciones significativas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-129",
+      "Artículo 129. Usufructo y derechos de preferencia."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-206",
+      "Artículo 206. Legitimación para impugnar."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-352",
+      "Artículo 352. Procedimiento de exclusión."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-532",
+      "Artículo 532. Legitimación para publicidad de los pacto"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "leyendas": [
@@ -31879,6 +32107,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "leche": [
@@ -32933,6 +33167,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-15",
       "Artículo 15. Contenido."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
     ]
   ],
   "lectora": [
@@ -34377,6 +34617,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-9",
       "Artículo 9. Subcontratación de actividades por parte de"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "lesa": [
@@ -34451,6 +34697,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-23",
       "Artículo 23. Continuidad de la inmunidad respecto de lo"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "letrado": [
@@ -36897,6 +37149,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "lesionen": [
@@ -37067,6 +37331,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-204",
+      "Artículo 204. Acuerdos impugnables."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-241",
+      "Artículo 241. Acción individual de responsabilidad."
     ]
   ],
   "legitime": [
@@ -37111,6 +37387,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-146",
       "Artículo 146. Tratamiento de los datos personales duran"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-156",
+      "Artículo 156. Persona interpuesta."
     ]
   ],
   "legado": [
@@ -38449,6 +38731,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-521",
+      "Artículo 521. Participación a distancia."
     ]
   ],
   "legatarios": [
@@ -41291,6 +41579,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
       "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-53",
+      "Artículo 53. Obligaciones anteriores a la inscripción."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "legitiman": [
@@ -41771,6 +42071,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-143",
       "Artículo 143. Procedimiento para la transmisión mortis "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-110",
+      "Artículo 110. Régimen de la transmisión mortis causa."
     ]
   ],
   "leidas": [
@@ -42809,6 +43115,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ],
   "lecto": [
@@ -42927,6 +43239,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-43",
       "Artículo 43. Empleo de la fuerza."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-236",
+      "Artículo 236. Presupuestos y extensión subjetiva de la "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-237",
+      "Artículo 237. Carácter solidario de la responsabilidad."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "lecciones": [
@@ -43167,6 +43497,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-41",
       "Artículo 41. Solicitud de ingreso."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-16",
+      "Artículo 16. Contratación del socio único con la socied"
     ]
   ],
   "lex": [
@@ -43561,6 +43897,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-497",
+      "Artículo 497. Derecho a conocer la identidad de los acc"
     ]
   ],
   "legamente": [
@@ -44405,6 +44747,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-32",
       "Artículo 32. Acciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-103",
+      "Artículo 103. Modificaciones estatutarias lesivas."
     ]
   ],
   "letristas": [
@@ -44987,6 +45335,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "lejias": [
@@ -45927,6 +46287,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-352",
       "Artículo 352. Legitimación para solicitar el nombramien"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-43",
+      "Artículo 43. Depósito del programa."
     ]
   ],
   "legitimante": [
@@ -47441,6 +47807,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "legitimadora": [
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-179",
+      "Artículo 179. Derecho de asistencia."
     ]
   ]
 };

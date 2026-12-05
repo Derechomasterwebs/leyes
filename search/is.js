@@ -1715,6 +1715,24 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos exigibles a los servicios técnic"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-6368",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "isla": [

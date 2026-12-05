@@ -3741,6 +3741,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Cómputo de los derechos de voto."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-192",
+      "Artículo 192. Zona de carga y descarga."
     ]
   ],
   "aisladas": [
@@ -4919,6 +4925,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-128",
+      "Artículo 128. Establecimientos permanentes."
     ]
   ],
   "aires": [
@@ -5226,6 +5238,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title4",
+      "art-98",
+      "Artículo 98. Almacenes auxiliares asociados a talleres."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title4",
       "art-98",
       "Artículo 98. Almacenes auxiliares asociados a talleres."

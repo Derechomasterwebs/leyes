@@ -357,6 +357,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title5",
       "art-27",
       "Artículo 27. Información a intercambiar entre las admin"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "xviii": [
@@ -467,6 +473,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación requerida para el abanderami"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ]
 };

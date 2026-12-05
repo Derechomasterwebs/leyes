@@ -5201,6 +5201,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-13",
+      "Artículo 13. Limitaciones de acceso público a los datos"
+    ],
+    [
+      "BOE-A-2010-5983",
+      "title1",
+      "art-4",
+      "Artículo 4. Incumplimientos."
     ]
   ],
   "necesario": [
@@ -11415,6 +11433,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-11",
       "Artículo 11. Motivos para no comunicar información o in"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title4",
+      "art-18",
+      "Artículo 18. Adaptación de la legislación sobre infracc"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-126",
+      "Artículo 126. Prohibiciones a la venta."
     ]
   ],
   "negra": [
@@ -11519,6 +11549,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
     ]
   ],
   "negro": [
@@ -12525,6 +12585,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-348-bis",
+      "Artículo 348 bis. Derecho de separación en caso de falt"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-365",
+      "Artículo 365. Deber de convocatoria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-367",
+      "Artículo 367. Responsabilidad solidaria por las deudas "
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "necrofaga": [
@@ -13071,6 +13155,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-9",
       "Artículo 9. Comisión de Becas y Ayudas al Estudio y Ren"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-147",
+      "Artículo 147. Permiso previo de circulación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-150",
+      "Artículo 150. Autorización de exportación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-151",
+      "Artículo 151. Autorización de tránsito de origen extrac"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-154",
+      "Artículo 154. Autorización de tránsito de origen comuni"
     ]
   ],
   "negociados": [
@@ -13925,6 +14033,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-50",
       "Artículo 50. Diversificación del riesgo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-69",
+      "Artículo 69. Excepciones a la exigencia del informe."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "negociadora": [
@@ -17019,6 +17139,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-6",
       "Artículo 6. Organizaciones autorizadas."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones de la Dirección General del Inst"
     ]
   ],
   "negociar": [
@@ -22639,6 +22765,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "negocian": [
@@ -23201,6 +23333,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-79",
       "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-540",
+      "Artículo 540. Informe anual de gobierno corporativo."
     ]
   ],
   "neta": [
@@ -28007,6 +28145,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido mínimo de la evaluación prelimina"
     ]
   ],
   "negare": [
@@ -28529,6 +28685,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-6",
       "Artículo 6. Educación, promoción y publicidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-215",
+      "Artículo 215. Inscripción del nombramiento."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "negar": [
@@ -29029,6 +29197,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-57",
       "Artículo 57. Prohibición de la eliminación de residuos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527",
+      "Artículo 527. Cláusulas limitativas del derecho de voto"
     ]
   ],
   "nes": [
@@ -29329,6 +29503,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-37",
       "Artículo 37. Provisión de fondos para pagos."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "negros": [
@@ -31203,6 +31383,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-38",
       "Artículo 38. Acceso o uso de las redes de comunicacione"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-bis",
+      "Artículo 529 bis. Carácter necesario del consejo de adm"
     ]
   ],
   "necesitado": [
@@ -33311,6 +33497,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "neorrestauracion": [
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ]
 };

@@ -295,6 +295,18 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-5",
       "Artículo 5. Control de la veracidad de los productos pr"
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos exigibles a los servicios técnic"
+    ],
+    [
+      "BOE-A-2010-6368",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "iet": [

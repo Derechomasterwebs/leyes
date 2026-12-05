@@ -4409,6 +4409,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
     ]
   ],
   "medio": [
@@ -35321,6 +35333,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
       "Artículo único. Modificación de la Ley 60/2003, de 23 d"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "mejorara": [
@@ -40461,6 +40479,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-9",
       "Artículo 9. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-11-quater",
+      "Artículo 11 quáter. Comunicaciones por medios electróni"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-182-bis",
+      "Artículo 182 bis. Junta exclusivamente telemática."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ],
   "meces": [
@@ -42391,6 +42433,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title11",
       "art-128",
       "Artículo 128. Menciones honoríficas y títulos."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
     ]
   ],
   "mediacion": [
@@ -43829,6 +43883,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-43",
       "Artículo 43. Acta de inspección."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-368",
+      "Artículo 368. Disolución por mero acuerdo de la junta g"
     ]
   ],
   "mensuales": [
@@ -51135,6 +51195,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-48",
       "Artículo 48. Activación e incorporación de reservistas "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-81",
+      "Artículo 81. Los desembolsos pendientes."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-177",
+      "Artículo 177. Segunda convocatoria."
     ]
   ],
   "meteorologicos": [
@@ -51437,6 +51509,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Ayudas excepcionales por daños materiales."
+    ],
+    [
+      "BOE-A-2010-5983",
+      "title1",
+      "art-2",
+      "Artículo 2. Garantía en la prestación de servicios de t"
     ]
   ],
   "mesas": [
@@ -52305,6 +52383,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-21",
       "Artículo 21. Régimen de participaciones significativas."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-49",
+      "Artículo 49. Suspensión e inejecución de la sanción."
     ]
   ],
   "meras": [
@@ -52827,6 +52911,78 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-55",
+      "Artículo 55. Funcionamiento."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-103",
+      "Artículo 103. Almacenamiento en armerías, empresas de s"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-104",
+      "Artículo 104. Carga y recarga de cartuchería por partic"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-149",
+      "Artículo 149. Guía de circulación para cartuchería metá"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-168",
+      "Artículo 168. Inspección."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-171",
+      "Artículo 171. Documentación requerida."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-172",
+      "Artículo 172. Guía de circulación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-173",
+      "Artículo 173. Regulación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-187",
+      "Artículo 187. Carga y descarga."
     ]
   ],
   "medicion": [
@@ -53761,6 +53917,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-123",
+      "Artículo 123. Restricciones a la libre transmisibilidad"
     ]
   ],
   "merindades": [
@@ -56985,6 +57147,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-15",
       "Artículo 15. Áreas de descanso y otras instalaciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "metropolitanas": [
@@ -59373,6 +59541,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Factores que deben tenerse en cuenta en la"
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos exigidos a los tripulantes y per"
     ]
   ],
   "meteorologia": [
@@ -62877,6 +63051,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-17-2",
       "Artículo 17. Módulo H1: Conformidad basada en el pleno "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-42",
+      "Artículo 42. Programa de fundación."
     ]
   ],
   "medir": [
@@ -63443,6 +63623,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-31",
       "Artículo 31. Pérdida del control."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "menoscabar": [
@@ -63703,6 +63889,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-ter",
+      "Artículo 529 ter. Facultades indelegables."
     ]
   ],
   "meramente": [
@@ -68031,6 +68223,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para la crianza de los pollos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-64",
+      "Artículo 64. Almacenes superficiales y semienterrados."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "merezca": [
@@ -68135,6 +68357,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8",
       "Artículo 8. Comité de seguimiento y control del Fondo p"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-49",
+      "Artículo 49. Análisis de las muestras."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
     ]
   ],
   "mediando": [
@@ -68341,6 +68581,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "mencionar": [
@@ -68529,6 +68775,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones generales de puesta a disposici"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-148",
+      "Artículo 148. Régimen de las acciones propias y de las "
     ]
   ],
   "mensurables": [
@@ -68561,6 +68813,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
     ]
   ],
   "mejorada": [
@@ -69341,6 +69629,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-17-2",
       "Artículo 17. Módulo H1: Conformidad basada en el pleno "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-43",
+      "Artículo 43. Depósito del programa."
     ]
   ],
   "mecanica": [
@@ -70219,6 +70513,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-114",
+      "Artículo 114. Título de la acción."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "metalico": [
@@ -74833,6 +75139,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Perfil profesional del título de Graduado o"
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ],
   "medias": [
@@ -75267,6 +75579,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-106",
       "Artículo 106. Participación de los municipios en los tr"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
     ]
   ],
   "menguadas": [
@@ -75987,6 +76305,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "medalla": [
@@ -76511,6 +76835,48 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-34",
       "Artículo 34. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2010-8191",
+      "title1",
+      "art-1",
+      "Artículo 1. Distinciones."
+    ],
+    [
+      "BOE-A-2010-8191",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2010-8191",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos inherentes."
+    ],
+    [
+      "BOE-A-2010-8191",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento."
+    ],
+    [
+      "BOE-A-2010-8191",
+      "title1",
+      "art-5",
+      "Artículo 5. Órgano competente para su concesión."
+    ],
+    [
+      "BOE-A-2010-8191",
+      "title1",
+      "art-6",
+      "Artículo 6. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2010-8191",
+      "title1",
+      "art-7",
+      "Artículo 7. Del Registro de Condecoraciones."
     ]
   ],
   "merecer": [
@@ -77507,6 +77873,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "mediadora": [
@@ -78197,6 +78569,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-47",
       "Artículo 47. Régimen jurídico de las sociedades gestora"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
+    ],
+    [
+      "BOE-A-2010-5983",
+      "title1",
+      "art-2",
+      "Artículo 2. Garantía en la prestación de servicios de t"
     ]
   ],
   "merman": [
@@ -78599,6 +78983,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-5983",
+      "title1",
+      "art-4",
+      "Artículo 4. Incumplimientos."
     ]
   ],
   "medioambiente": [
@@ -81645,6 +82041,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-3",
       "Artículo 3. Formatos y datos comunes de las recetas méd"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title8",
+      "art-141",
+      "Artículo 141. Uso de los artículos pirotécnicos de las "
     ]
   ],
   "mentoria": [
@@ -85551,6 +85953,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
     ]
   ],
   "metal": [
@@ -86139,6 +86553,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
       "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-42",
+      "Artículo 42. Programa de fundación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
     ]
   ],
   "meros": [
@@ -86345,6 +86771,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-duodecies",
+      "Artículo 529 duodecies. Categorías de consejeros."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-539",
+      "Artículo 539. Instrumentos especiales de información."
     ]
   ],
   "menoscabara": [
@@ -86991,6 +87429,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. Criterios de evaluación."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "mentol": [
@@ -87647,6 +88091,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-29",
       "Artículo 29. Contenido de las autorizaciones."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-20",
+      "Artículo 20. Difusión de la información geográfica."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-44",
+      "Artículo 44. Suscripción y desembolso de acciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-46",
+      "Artículo 46. Boletín de suscripción."
     ]
   ],
   "mejorarla": [
@@ -88053,6 +88515,54 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones en relación con la Infraestructur"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-9",
+      "Artículo 9. La descripción de los datos y servicios geo"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-10",
+      "Artículo 10. Plazo para la creación de los metadatos."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicios interoperables de información ge"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-12",
+      "Artículo 12. Interoperación de los servicios de informa"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title4",
+      "art-15",
+      "Artículo 15. Geoportal de la Infraestructura de Informa"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-20",
+      "Artículo 20. Difusión de la información geográfica."
     ]
   ],
   "mecu": [
@@ -89917,6 +90427,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Equivalencias y exenciones."
+    ],
+    [
+      "BOE-A-2010-5983",
+      "title1",
+      "art-4",
+      "Artículo 4. Incumplimientos."
     ]
   ],
   "medible": [
@@ -90117,6 +90633,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-16",
       "Artículo 16. Beneficiarios de las ayudas. Régimen de pr"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-44",
+      "Artículo 44. Devolución del expediente al instructor."
     ]
   ],
   "mede": [
@@ -92273,6 +92795,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-25",
       "Artículo 25. Requisitos de información alimentaria y de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-114",
+      "Artículo 114. Título de la acción."
     ]
   ],
   "metanfetaminas": [
@@ -92473,6 +93001,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de buenas prácticas para el sector"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "menu": [
@@ -93441,6 +93975,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-20",
       "Artículo 20. Revocación."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-28",
+      "Artículo 28. Procedimientos incoados a funcionarios de "
     ]
   ],
   "metanol": [
@@ -94951,6 +95491,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title12",
       "art-11-3",
       "Artículo 11. Instrumentación y dispositivos de segurida"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "metral": [
@@ -95305,6 +95851,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "mendaz": [
@@ -95815,6 +96367,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-168",
+      "Artículo 168. Inspección."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-173",
+      "Artículo 173. Regulación."
     ]
   ],
   "megaelectronvoltio": [
@@ -96243,6 +96807,22 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "medium": [
+    [
+      "BOE-A-2010-11183",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "meleagris": [
+    [
+      "BOE-A-2010-11183",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

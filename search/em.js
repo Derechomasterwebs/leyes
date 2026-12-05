@@ -8217,6 +8217,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-19",
       "Artículo 19. Formación inicial."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-269",
+      "Artículo 269. Informe del auditor."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-418",
+      "Artículo 418. Conversión."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimientos incoados a funcionarios de "
     ]
   ],
   "emitir": [
@@ -17325,6 +17343,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-14",
       "Artículo 14. Evaluación y defensa de la tesis doctoral."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-bis",
+      "Artículo 527 bis. Confirmación de votos."
+    ],
+    [
+      "BOE-A-2010-6368",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "empleados": [
@@ -18415,6 +18445,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen especial de las embarcaciones de re"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-31",
+      "Artículo 31. Saludos a la voz y al cañón."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-183",
+      "Artículo 183. Custodia."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-193",
+      "Artículo 193. Vehículos."
     ]
   ],
   "embarque": [
@@ -20773,6 +20821,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-191",
+      "Artículo 191. Disposiciones generales."
     ]
   ],
   "empleabilidad": [
@@ -22151,6 +22211,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones de los trabajadores autónomos"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title4",
+      "art-14",
+      "Artículo 14. Convalidaciones y exenciones."
     ]
   ],
   "emprendedoras": [
@@ -23531,6 +23603,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-14",
       "Artículo 14. Políticas de empleo y Agencias de colocaci"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title4",
+      "art-14",
+      "Artículo 14. Agencias de colocación."
     ]
   ],
   "empresarios": [
@@ -25357,6 +25435,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-26",
       "Artículo 26. Modificación del certificado."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "empleen": [
@@ -26085,6 +26169,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-10",
       "Artículo 10. Ejercicio de los derechos de propiedad int"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-6",
+      "Artículo 6. Formación y orientación del personal a carg"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
     ]
   ],
   "empleadas": [
@@ -28709,6 +28811,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-6",
       "Artículo 6. Duración, compromisos y contraprestaciones "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-517",
+      "Artículo 517. Contenido del anuncio de convocatoria."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-25",
+      "Artículo 25. Solicitud de autorización de taller."
     ]
   ],
   "emplean": [
@@ -28939,6 +29059,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "empleado": [
@@ -30323,6 +30449,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-61",
       "Artículo 61. Competencias específicas de los Colegios O"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "empleara": [
@@ -31087,6 +31219,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-34",
       "Artículo 34. Adquisición del control sin transferir con"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "emitidos": [
@@ -33283,6 +33421,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Solicitudes de información e inteligencia."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "emitio": [
@@ -36691,6 +36841,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
     ]
   ],
   "embriaguez": [
@@ -36735,6 +36897,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-106",
       "Artículo 106. Infracciones."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "empate": [
@@ -39533,6 +39707,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-23",
+      "Artículo 23. Honores a los jefes de representación dipl"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-24",
+      "Artículo 24. Honores a los jefes de representación dipl"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-30",
+      "Artículo 30. Guardia de honor."
     ]
   ],
   "embarcados": [
@@ -39697,6 +39889,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "emita": [
@@ -43377,6 +43575,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Técnico Superior."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "emprendedores": [
@@ -45383,6 +45599,72 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-106",
+      "Artículo 106. Acondicionamiento de las materias reglame"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-107",
+      "Artículo 107. Envases y embalajes."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-108",
+      "Artículo 108. Homologación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-110",
+      "Artículo 110. Envases y embalajes vacíos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-114",
+      "Artículo 114. Datos que deben figurar en el artículo, e"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-117",
+      "Artículo 117. Información."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-144",
+      "Artículo 144. Circulación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-152",
+      "Artículo 152. Solicitud de autorización de tránsito de "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-181",
+      "Artículo 181. Competencias en transporte marítimo."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-190",
+      "Artículo 190. Competencias."
     ]
   ],
   "emplazamientos": [
@@ -46075,6 +46357,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-78",
+      "Artículo 78. Emplazamientos de los almacenes."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-96",
+      "Artículo 96. Emplazamientos de los almacenes auxiliares"
+    ],
+    [
+      "BOE-A-2010-6368",
+      "title1",
+      "art-4",
+      "Artículo 4. Declaración responsable de las entidades y "
     ]
   ],
   "empieza": [
@@ -46367,6 +46667,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos de titulación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-407",
+      "Artículo 407. Escritura pública."
     ]
   ],
   "embargables": [
@@ -52745,6 +53051,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-19",
       "Artículo 19. Enrole en categoría superior."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-10",
+      "Artículo 10. Embarque en buque de la Armada."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-23",
+      "Artículo 23. Honores a los jefes de representación dipl"
     ]
   ],
   "embarquen": [
@@ -53749,6 +54067,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Otras medidas para la asistencia de las víc"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title7",
+      "art-18",
+      "Artículo 18. Acción del Sector Público Estatal en el ex"
     ]
   ],
   "empresaria": [
@@ -54437,6 +54761,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-29",
       "Artículo 29. Clases de votaciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "emancipadas": [
@@ -55791,6 +56121,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Emblemas y distintivos."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "emblema": [
@@ -56801,6 +57137,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-180",
+      "Artículo 180. Regulación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-188",
+      "Artículo 188. Competencias en transporte fluvial y emba"
     ]
   ],
   "embalse": [
@@ -57375,6 +57729,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-220",
       "Artículo 220. Competencias de la Administración General"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-188",
+      "Artículo 188. Competencias en transporte fluvial y emba"
     ]
   ],
   "embalsadas": [
@@ -57885,6 +58245,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2010-10154",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantías básicas de la prestación de inter"
+    ],
+    [
+      "BOE-A-2010-10154",
+      "title1",
+      "art-6",
+      "Artículo 6. Tratamiento de datos y protección de la int"
     ]
   ],
   "empadronado": [
@@ -58637,6 +59009,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-27",
       "Artículo 27. Junta Rectora Autonómica o Territorial."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-35",
+      "Artículo 35. Actuaciones iniciales."
     ]
   ],
   "emplazaran": [
@@ -58871,6 +59249,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-30",
       "Artículo 30. Sistemas de organización y sistemas de trá"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "emplazara": [
@@ -59089,6 +59473,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-35",
+      "Artículo 35. Actuaciones iniciales."
     ]
   ],
   "emplazandolas": [
@@ -59229,6 +59619,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-69",
       "Artículo 69. Bienes inscribibles."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-109",
+      "Artículo 109. Régimen de la transmisión forzosa."
     ]
   ],
   "embargada": [
@@ -59581,6 +59977,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-8",
       "Artículo 8. Acreditación de la identidad de los ciudada"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-213",
+      "Artículo 213. Prohibiciones."
     ]
   ],
   "emplazando": [
@@ -59669,6 +60071,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-11",
       "Artículo 11. Exclusión de instalaciones que emiten meno"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-407",
+      "Artículo 407. Escritura pública."
     ]
   ],
   "emitieron": [
@@ -60579,6 +60987,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Dependencia de las Oficinas de Extranjeros."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ema": [
@@ -62653,6 +63067,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-56",
       "Artículo 56. Cantidades máximas permitidas."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-56",
+      "Artículo 56. Cantidades máximas permitidas."
     ]
   ],
   "embalsamamiento": [
@@ -62775,6 +63195,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-47",
       "Art. 47. Grupos de compatibilidad."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "emanaciones": [
@@ -62881,6 +63307,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-10",
+      "Artículo 10. Embarque en buque de la Armada."
     ]
   ],
   "emocion": [
@@ -63425,6 +63857,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-96",
       "Artículo 96. Zona de limitación a la edificabilidad."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
     ]
   ],
   "embutidas": [
@@ -63799,6 +64237,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-231-bis",
+      "Artículo 231 bis. Operaciones intragrupo."
     ]
   ],
   "emolumento": [
@@ -63845,6 +64289,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-102",
       "Artículo 102. Embargo de los restantes bienes muebles y"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-109",
+      "Artículo 109. Régimen de la transmisión forzosa."
     ]
   ],
   "emanasen": [
@@ -64039,6 +64489,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "empujar": [
@@ -64143,6 +64599,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-20",
       "Artículo 20. Marcado CE."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "embriogenesis": [
@@ -64190,6 +64652,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -64747,6 +65215,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-111",
       "Artículo 111. Separación de mercancías peligrosas."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-111",
+      "Artículo 111. Separación de mercancías peligrosas."
     ]
   ],
   "emp": [
@@ -64825,6 +65299,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-297",
       "Artículo 297. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-10",
+      "Artículo 10. Embarque en buque de la Armada."
     ]
   ],
   "embrionarias": [
@@ -64967,6 +65447,28 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-6",
       "Artículo 6. Proyectos de investigación y actividades su"
+    ]
+  ],
+  "embriagarse": [
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ]
+  ],
+  "emission": [
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

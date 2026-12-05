@@ -2183,6 +2183,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Notificación previa a la llegada a puerto d"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-184",
+      "Artículo 184. Jurisdicción de las aguas."
     ]
   ],
   "soberania": [
@@ -11925,6 +11931,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-237",
+      "Artículo 237. Carácter solidario de la responsabilidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-401",
+      "Artículo 401. Sociedad emisora."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-404",
+      "Artículo 404. Garantías de la emisión."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-411",
+      "Artículo 411. Reducción del capital y reservas."
     ]
   ],
   "solicitudes": [
@@ -17351,6 +17381,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title31",
       "art-425",
       "Artículo 425."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "solicitar": [
@@ -18603,6 +18639,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
     ]
   ],
   "solidos": [
@@ -24905,6 +24953,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. El Servicio Público de Empleo Estatal."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-bis",
+      "Artículo 529 bis. Carácter necesario del consejo de adm"
     ]
   ],
   "solicitantes": [
@@ -32057,6 +32111,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligaciones de las asociaciones de criador"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones generales."
     ]
   ],
   "software": [
@@ -32717,6 +32777,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-9",
       "Artículo 9. Procedimiento para el nombramiento de los v"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-421",
+      "Artículo 421. Comisario."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-432",
+      "Artículo 432. Reembolso."
     ]
   ],
   "solicitada": [
@@ -36389,6 +36461,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones específicas para las empresas "
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-10",
+      "Artículo 10. Reconocimiento y transferencia de créditos"
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-10",
+      "Artículo 10. Reconocimiento y transferencia de créditos"
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-10",
+      "Artículo 10. Reconocimiento y transferencia de créditos"
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-10",
+      "Artículo 10. Reconocimiento y transferencia de créditos"
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-10",
+      "Artículo 10. Reconocimiento y transferencia de créditos"
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-10",
+      "Artículo 10. Reconocimiento y transferencia de créditos"
     ]
   ],
   "solidez": [
@@ -43243,6 +43351,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-15",
       "Artículo 15. Prelación en la asignación de destinos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-129",
+      "Artículo 129. Establecimientos temporales."
     ]
   ],
   "sola": [
@@ -44711,6 +44825,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación requerida para el abanderami"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-44",
+      "Artículo 44. Inspecciones para la autorización de labor"
     ]
   ],
   "solucionado": [
@@ -45120,6 +45240,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de los convenios colectivos."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title2",
       "art-6",
       "Artículo 6. Contenido de los convenios colectivos."
@@ -45929,6 +46055,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-8",
       "Artículo 8. Normas procedimentales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-489",
+      "Artículo 489. Operaciones sometidas a autorización prev"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-10",
+      "Artículo 10. Vigilancia de la salud."
     ]
   ],
   "soportar": [
@@ -46489,6 +46627,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-37",
       "Artículo 37. Autorización de fusiones cuando al menos u"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "soportes": [
@@ -49451,6 +49595,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-26",
       "Artículo 26. Escritura reguladora."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorizaciones de taller."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-73",
+      "Artículo 73. Autorización de un depósito de productos t"
     ]
   ],
   "sobreseimiento": [
@@ -50335,6 +50491,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-22",
       "Artículo 22. Fecha de efectividad, fecha de cese y tiem"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-201",
+      "Artículo 201. Procedimiento sancionador."
     ]
   ],
   "soivre": [
@@ -52603,6 +52765,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Vocales representantes de las infraestructu"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-213",
+      "Artículo 213. Prohibiciones."
     ]
   ],
   "sordera": [
@@ -55423,6 +55591,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-10-bis",
       "Artículo 10 bis. Filmoteca Española."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras excepciones para fabricantes, import"
     ]
   ],
   "someterla": [
@@ -56039,6 +56213,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-65",
       "Artículo 65. Tributación de los socios o partícipes de "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-540",
+      "Artículo 540. Informe anual de gobierno corporativo."
     ]
   ],
   "societarias": [
@@ -56521,6 +56701,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-14",
       "Artículo 14. Reordenación de la actividad de Loterías y"
+    ],
+    [
+      "BOE-A-2010-11086",
+      "title6",
+      "art-7",
+      "Artículo 7. Régimen fiscal."
     ]
   ],
   "soportaran": [
@@ -57187,6 +57373,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Perfil profesional del título de Graduado o"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "socavar": [
@@ -58649,6 +58841,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición del umbral de exclusión."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-398",
+      "Artículo 398. Activo sobrevenido."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-399",
+      "Artículo 399. Pasivo sobrevenido."
     ]
   ],
   "sobrevaloracion": [
@@ -60025,6 +60229,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-62",
       "Artículo 62. Conversión a euros de cuentas anuales con "
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-47",
+      "Artículo 47. Ejecución de la sanción."
     ]
   ],
   "sobrepasara": [
@@ -61965,6 +62181,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-9",
       "Artículo 9. Documentación requerida para el abanderamie"
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos exigibles a los servicios técnic"
     ]
   ],
   "societarios": [
@@ -62774,6 +62996,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
@@ -63629,6 +63857,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-8",
       "Artículo 8. Evaluación de los proyectos de investigació"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-124",
+      "Artículo 124. Transmisiones mortis causa."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-158",
+      "Artículo 158. Medidas de seguridad."
     ]
   ],
   "sondeos": [
@@ -63934,6 +64174,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
@@ -64415,6 +64661,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-20",
       "Artículo 20. Asignación de destinos en ausencia de peti"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones de la Dirección General del Inst"
     ]
   ],
   "solar": [
@@ -66677,6 +66929,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-57",
       "Artículo 57. Responsabilidad solidaria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-171",
+      "Artículo 171. Convocatoria en casos especiales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-233",
+      "Artículo 233. Atribución del poder de representación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-377",
+      "Artículo 377. Cobertura de vacantes."
     ]
   ],
   "soportarlo": [
@@ -66993,6 +67263,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-32",
       "Artículo 32. Vertido de desechos u otras materias desde"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "soporto": [
@@ -67981,6 +68257,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "solemne": [
@@ -68163,6 +68445,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-17",
       "Artículo 17. Sesión inicial."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-29",
+      "Artículo 29. Visitas a unidades."
     ]
   ],
   "solemnes": [
@@ -70121,6 +70409,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-15",
       "Artículo 15. Junta Plenaria."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-151",
+      "Artículo 151. Autorización de tránsito de origen extrac"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-154",
+      "Artículo 154. Autorización de tránsito de origen comuni"
     ]
   ],
   "soberanas": [
@@ -71649,6 +71949,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2010-7796",
+      "title1",
+      "art-10",
+      "Artículo 10. Director del Museo."
     ]
   ],
   "sobrepasarse": [
@@ -72523,6 +72829,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ],
   "sobreexplotados": [
@@ -75589,6 +75907,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-17",
       "Artículo 17. Régimen del personal directivo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-57",
+      "Artículo 57. Efectos de la declaración de nulidad."
     ]
   ],
   "sospechas": [
@@ -76305,6 +76629,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-20",
       "Artículo 20. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-6",
+      "Artículo 6. Ceremonial en buques de la Armada."
     ]
   ],
   "socioeducativo": [
@@ -77043,6 +77373,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Contratación de personas jóvenes que realiz"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-348-bis",
+      "Artículo 348 bis. Derecho de separación en caso de falt"
     ]
   ],
   "sobrerrepresentacion": [
@@ -78271,6 +78607,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. Confidencialidad y protección de datos pers"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-14",
+      "Artículo 14. Medidas cautelares."
     ]
   ],
   "solicitandole": [
@@ -78763,6 +79105,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación requerida para el abanderami"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
     ]
   ],
   "soportarlos": [
@@ -78989,6 +79337,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
     ]
   ],
   "socioculturales": [
@@ -79081,6 +79441,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de la nacionalidad española por c"
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "solados": [
@@ -80949,6 +81321,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero-modificacion-del-codigo-de-comercio-aprobad",
       "Artículo primero. Modificación del Código de Comercio, "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "sometiendolas": [
@@ -82393,6 +82771,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
     ]
   ],
   "sobreembalajes": [
@@ -82463,6 +82847,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-15",
       "Artículo 15. Pruebas."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
     ]
   ],
   "somosierra": [
@@ -83463,6 +83853,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-8-8",
       "Artículo 8. Reparaciones."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
     ]
   ],
   "sopletes": [
@@ -84119,6 +84515,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Mantenimiento del poder adquisitivo de las "
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title2",
+      "art-4",
+      "Artículo 4. Suspensión de la revalorización de pensione"
     ]
   ],
   "solidum": [
@@ -85219,6 +85621,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-10",
       "Artículo 10. Pleno y Comisión Permanente."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-306",
+      "Artículo 306. Transmisión del derecho de preferencia."
     ]
   ],
   "sobreviniesen": [
@@ -85451,6 +85859,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-13-2",
       "Artículo 13. Operadores u operadoras de calderas."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "sometiendolo": [
@@ -85877,6 +86291,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitación de la exposición."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitación de exposición."
     ]
   ],
   "sorprendido": [
@@ -85909,6 +86329,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "sometiere": [
@@ -86537,6 +86963,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-497-bis",
+      "Artículo 497 bis. Derecho a identificar a los beneficia"
     ]
   ],
   "solidifican": [
@@ -86913,6 +87345,46 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Características mínimas."
+    ]
+  ],
+  "sopesarse": [
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-13",
+      "Artículo 13. Limitaciones de acceso público a los datos"
+    ]
+  ],
+  "sobrevivientes": [
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-110",
+      "Artículo 110. Régimen de la transmisión mortis causa."
+    ]
+  ],
+  "sofisticados": [
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "sonologia": [
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-4",
+      "Artículo 4. Título de Graduado o Graduada en Música y e"
+    ]
+  ],
+  "sordina": [
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
     ]
   ]
 };

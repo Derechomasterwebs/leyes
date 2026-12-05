@@ -831,6 +831,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitud de las subvenciones."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos previos y solicitud."
     ]
   ],
   "htm": [
@@ -839,6 +845,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title2",
       "art-17",
       "Artículo 17. Publicidad."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos previos y solicitud."
     ]
   ],
   "html": [

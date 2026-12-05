@@ -3923,6 +3923,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "operen": [
@@ -13163,6 +13181,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "opciones": [
@@ -15137,6 +15173,48 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-33",
       "Artículo 33. Del régimen ordinario."
+    ],
+    [
+      "BOE-A-2010-11426",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos para la impartición de ámbitos y"
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
     ]
   ],
   "oportuna": [
@@ -17407,6 +17485,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-27",
       "Artículo 27. Coste neto de las obligaciones de servicio"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title4",
+      "art-15",
+      "Artículo 15. Geoportal de la Infraestructura de Informa"
     ]
   ],
   "optara": [
@@ -22515,6 +22599,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Tratamiento de la información e inteligenci"
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "oportunidad": [
@@ -26679,6 +26769,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Operaciones en el espacio aéreo asociado al"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-496",
+      "Artículo 496. Representación de las acciones de socieda"
     ]
   ],
   "operar": [
@@ -30315,6 +30411,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Nomenclatura normalizada en la clasificació"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicios interoperables de información ge"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-22",
+      "Artículo 22. Talleres de fabricación de artículos pirot"
     ]
   ],
   "oponer": [
@@ -31177,6 +31285,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-19",
       "Articulo 19. Sustitución de penas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-169",
+      "Artículo 169. Competencia para la convocatoria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-422",
+      "Artículo 422. Facultad y obligación de convocar la asam"
     ]
   ],
   "optase": [
@@ -32317,6 +32437,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-41",
       "Artículo 41. Límite máximo de percepción y otros precep"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-28",
+      "Artículo 28. Autonomía de la voluntad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-204",
+      "Artículo 204. Acuerdos impugnables."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-375",
+      "Artículo 375. Los liquidadores."
     ]
   ],
   "oponga": [
@@ -32985,6 +33123,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-38",
       "Artículo 38. Adquisición de una sociedad dependiente qu"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-248",
+      "Artículo 248. Adopción de acuerdos por el consejo de ad"
     ]
   ],
   "oponen": [
@@ -33431,6 +33575,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "opositor": [
@@ -33537,6 +33705,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de La Ley 10/2012, de 20 de n"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-238",
+      "Artículo 238. Acción social de responsabilidad."
     ]
   ],
   "optimizar": [
@@ -34271,6 +34445,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-53",
       "Artículo 53. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-17",
+      "Artículo 17. El Sistema Cartográfico Nacional."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ],
   "operatividad": [
@@ -34714,6 +34906,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
     ],
     [
       "BOE-A-2011-6230",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones en relación con la Infraestructur"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones de la Dirección General del Inst"
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-12",
+      "Artículo 12. Los Consejos Artísticos."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-8068",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -35543,6 +35765,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Sujeción al Código de Buenas Prácticas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-141",
+      "Artículo 141. Amortización o enajenación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-331",
+      "Artículo 331. La responsabilidad solidaria de los socio"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-332",
+      "Artículo 332. Exclusión de la responsabilidad solidaria"
     ]
   ],
   "opondra": [
@@ -36173,6 +36413,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-20",
       "Artículo 20. Ejercicio, derechos, obligaciones y respon"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-237",
+      "Artículo 237. Carácter solidario de la responsabilidad."
     ]
   ],
   "optasen": [
@@ -36345,6 +36591,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-36",
       "Artículo 36. Régimen de la transmisión de activos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-16",
+      "Artículo 16. Contratación del socio único con la socied"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-29",
+      "Artículo 29. Pactos reservados."
     ]
   ],
   "opusiera": [
@@ -36793,6 +37051,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-26",
       "Artículo 26. Modificación del certificado."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-104",
+      "Artículo 104. Libro registro de socios."
     ]
   ],
   "opuestas": [
@@ -37049,6 +37313,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Oposición al traslado del domicilio a otro "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-464",
+      "Artículo 464. Oposición al traslado del domicilio a otr"
     ]
   ],
   "optare": [
@@ -37373,6 +37643,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-2-5",
       "Artículo 2. Términos y definiciones."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
     ]
   ],
   "opcionales": [
@@ -37672,6 +37960,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
     ],
     [
       "BOE-A-2010-15357",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-12",
+      "Artículo 12. Profesorado."
+    ],
+    [
+      "BOE-A-2010-8069",
       "title3",
       "art-12",
       "Artículo 12. Profesorado."
@@ -38117,6 +38429,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-190",
       "Artículo 190. Oponibilidad frente a terceros."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-205",
+      "Artículo 205. Caducidad de la acción de impugnación."
     ]
   ],
   "oponente": [
@@ -38337,6 +38655,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title35",
       "art-5-9",
       "Artículo 5. Emplazamientos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-224",
+      "Artículo 224. Supuestos especiales de cese de administr"
     ]
   ],
   "opi": [
@@ -38485,6 +38809,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-3",
       "Artículo 3. Alcance de la exigencia y criterios mínimos"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "opiaceos": [
@@ -38873,6 +39203,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-7",
       "Artículo 7. Contenido."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-8",
+      "Artículo 8. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-10",
+      "Artículo 10. Vigilancia de la salud."
     ]
   ],
   "optimistas": [

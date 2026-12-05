@@ -14189,6 +14189,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-18",
       "Artículo 18. Conservación y custodia de la receta médic"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-32",
+      "Artículo 32. Producción."
     ]
   ],
   "valorada": [
@@ -19069,6 +19075,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-16",
       "Artículo 16. Modificación de los períodos de actividad "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-353",
+      "Artículo 353. Valoración de las participaciones o de la"
     ]
   ],
   "variables": [
@@ -25559,6 +25571,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-decies",
+      "Artículo 529 decies. Nombramiento y reelección de conse"
     ]
   ],
   "valorando": [
@@ -26299,6 +26317,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "vagones": [
@@ -26724,6 +26760,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title10",
+      "art-178",
+      "Artículo 178. Competencias."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title10",
       "art-178",
       "Artículo 178. Competencias."
@@ -28653,6 +28695,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-17",
       "Artículo 17. Homogeneización valorativa."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
     ]
   ],
   "valoren": [
@@ -29657,6 +29705,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Servicios excluidos."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "valer": [
@@ -31283,6 +31343,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-108",
+      "Artículo 108. Cláusulas estatutarias prohibidas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-123",
+      "Artículo 123. Restricciones a la libre transmisibilidad"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-230",
+      "Artículo 230. Régimen de imperatividad y dispensa."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-520",
+      "Artículo 520. Ejercicio del derecho de información del "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-524-ter",
+      "Artículo 524 ter. No discriminación, proporcionalidad y"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
     ]
   ],
   "variantes": [
@@ -32015,6 +32111,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios de graduación de sanciones."
     ]
   ],
   "valorados": [
@@ -33573,6 +33675,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-28",
       "Artículo 28. Modificación del Real Decreto-ley 4/2001, "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "vaciados": [
@@ -33949,6 +34057,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "valencia": [
@@ -35243,6 +35357,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2010-11417",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11417",
+      "title1",
+      "art-2",
+      "Artículo 2. Alcance y condiciones de la cesión. Atribuc"
     ]
   ],
   "valenciano": [
@@ -35593,6 +35719,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-19",
       "Artículo 19. Códigos de conducta."
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
+      "Artículo primero. Modificación de la Ley 3/2004, de 29 "
     ]
   ],
   "valorarlo": [
@@ -36085,6 +36217,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-11",
       "Artículo 11. El Pleno."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-bis",
+      "Artículo 529 bis. Carácter necesario del consejo de adm"
     ]
   ],
   "valora": [
@@ -36481,6 +36619,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title8",
+      "art-52",
+      "Artículo 52. Importación de medicamentos autorizados."
     ]
   ],
   "variabilidad": [
@@ -37549,6 +37693,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title11",
       "art-51",
       "Artículo 51. Gestión de los envases vacíos y restos de "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-110",
+      "Artículo 110. Envases y embalajes vacíos."
     ]
   ],
   "variado": [
@@ -39199,6 +39349,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "variante": [
@@ -39318,6 +39474,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title3",
+      "art-30",
+      "Artículo 30. Talleres en desuso."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title3",
       "art-30",
       "Artículo 30. Talleres en desuso."
@@ -39985,6 +40147,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-77",
       "Artículo 77. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-23",
+      "Artículo 23. Instalaciones."
     ]
   ],
   "valorizar": [
@@ -40215,6 +40383,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-179",
       "Artículo 179. Normas generales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-179",
+      "Artículo 179. Normas generales."
     ]
   ],
   "vacias": [
@@ -40307,6 +40481,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "varian": [
@@ -40893,6 +41073,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "valorizable": [
@@ -42487,6 +42673,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-7",
+      "Artículo 529 novodecies. Aprobación de la política de r"
     ]
   ],
   "valide": [
@@ -42581,6 +42773,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-57",
       "Artículo 57. Certificado de niveles de exposición radio"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "valioso": [
@@ -44287,6 +44485,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-54",
+      "Artículo 54. Aprovisionamiento."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-55",
+      "Artículo 55. Funcionamiento."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-56",
+      "Artículo 56. Cantidades máximas permitidas."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-104",
+      "Artículo 104. Carga y recarga de cartuchería por partic"
     ]
   ],
   "vandalismo": [
@@ -44307,6 +44535,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-20",
       "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "vale": [
@@ -44879,6 +45113,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Información para las Administraciones públi"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "valles": [
@@ -46923,6 +47163,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title40",
       "art-20-7",
       "Artículo 20. Recipientes de almacenamiento."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "varar": [
@@ -47997,6 +48243,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "varamiento": [
@@ -48257,6 +48509,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
     ]
   ],
   "vaporice": [
@@ -48461,6 +48725,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones de las Administraciones pública"
+    ]
+  ],
+  "valorarlas": [
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-353",
+      "Artículo 353. Valoración de las participaciones o de la"
     ]
   ]
 };

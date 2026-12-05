@@ -15129,6 +15129,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-67",
       "Artículo 67. Deducción por inversión en vivienda habitu"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "organizativos": [
@@ -22033,6 +22051,54 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones de las Administraciones pública"
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-40",
+      "Artículo 40. Honores fúnebres a los miembros de las Fue"
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title3",
+      "art-7",
+      "Artículo 7. Secciones."
     ]
   ],
   "orientara": [
@@ -22969,6 +23035,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-9",
       "Artículo 9. Colectivos prioritarios."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-205",
+      "Artículo 205. Medidas cautelares."
     ]
   ],
   "orientada": [
@@ -23505,6 +23583,42 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de planificación en el medio mari"
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido básico de los planes de estudios "
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido básico de los planes de estudios "
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido básico de los planes de estudios "
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido básico de los planes de estudios "
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido básico de los planes de estudios "
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido básico de los planes de estudios "
     ]
   ],
   "organolepticas": [
@@ -23639,6 +23753,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Prácticas permitidas."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "ordena": [
@@ -24513,6 +24633,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-12",
       "Artículo 12. Formación profesional para el empleo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-282",
+      "Artículo 282. Cierre registral."
     ]
   ],
   "orientadores": [
@@ -24674,6 +24800,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title4",
+      "art-13",
+      "Artículo 13. Servicios Públicos de Empleo."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title4",
       "art-13",
       "Artículo 13. Servicios Públicos de Empleo."
@@ -28083,6 +28215,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-4",
       "Artículo 4. Cursos de formación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-22",
+      "Artículo 22. Contenido de la escritura de constitución."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-26",
+      "Artículo 26. Presidencia de actos militares."
     ]
   ],
   "organizarse": [
@@ -28349,6 +28493,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-9",
       "Artículo 9. Escuelas de Doctorado."
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title3",
+      "art-7",
+      "Artículo 7. Secciones."
     ]
   ],
   "organizan": [
@@ -35953,6 +36103,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-29-1998-de-13-de-jul",
       "Artículo tercero. Modificación de la Ley 29/1998, de 13"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-84",
+      "Artículo 84. Reintegración de la sociedad."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "origino": [
@@ -36725,6 +36887,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones de las Administraciones pública"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-26",
+      "Artículo 26. Presidencia de actos militares."
     ]
   ],
   "organicas": [
@@ -37489,6 +37657,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-28",
+      "Artículo 28. Procedimientos incoados a funcionarios de "
     ]
   ],
   "organicamente": [
@@ -38349,6 +38523,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Dependencia de las Oficinas de Extranjeros."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-26",
+      "Artículo 26. Presidencia de actos militares."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-7796",
+      "title1",
+      "art-11",
+      "Artículo 11. Director técnico."
     ]
   ],
   "ordenan": [
@@ -39223,6 +39415,78 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Dependencias provinciales de las Áreas de T"
+    ],
+    [
+      "BOE-A-2010-10154",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias de gestión y organización de l"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-5",
+      "Artículo 5. Acceso y pruebas de acceso."
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-5",
+      "Artículo 5. Acceso y pruebas de acceso."
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-5",
+      "Artículo 5. Acceso y prueba específica."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-5",
+      "Artículo 5. Acceso y prueba específica."
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-5",
+      "Artículo 5. Acceso y pruebas de acceso."
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-5",
+      "Artículo 5. Acceso y pruebas de acceso."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-38",
+      "Artículo 38. Organización de los actos."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "originaria": [
@@ -39837,6 +40101,84 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-50",
       "Artículo 50. Autoridad Nacional de Reglamentación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-104",
+      "Artículo 104. Libro registro de socios."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-135",
+      "Artículo 135. Adquisición originaria por la sociedad de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-136",
+      "Artículo 136. Adquisición originaria por la sociedad an"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-3099-1977-de-8-de",
+      "Artículo primero. Modificación Real Decreto 3099/1977, "
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-2291-1985-de-",
+      "Artículo segundo. Modificación del Real Decreto 2291/19"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1942-1993-de-",
+      "Artículo tercero. Modificación del Real Decreto 1942/19"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-septimo-modificacion-del-real-decreto-842-2002-de-2",
+      "Artículo séptimo. Modificación del Real Decreto 842/200"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
+      "Artículo noveno. Modificación del Real Decreto 837/2003"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-undecimo-modificacion-del-real-decreto-365-2005-de-",
+      "Artículo undécimo. Modificación del Real Decreto 365/20"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimoquinto-modificacion-del-real-decreto-223-2008",
+      "Artículo decimoquinto. Modificación del Real Decreto 22"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "organizativa": [
@@ -41203,6 +41545,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-10",
       "Artículo 10. Consejería delegada."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-217",
+      "Artículo 217. Remuneración de los administradores."
     ]
   ],
   "orientar": [
@@ -46757,6 +47105,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-35",
       "Artículo 35. Participaciones indirectas."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-8",
+      "Artículo 8. Puesta en común de los datos geográficos y "
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "organizado": [
@@ -47635,6 +47995,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8",
       "Artículo 8. Programas de doctorado."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-235",
+      "Artículo 235. Notificaciones a la sociedad."
     ]
   ],
   "orfandad": [
@@ -50301,6 +50667,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-38",
       "Artículo 38. Incautación de garantías mediante valores "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ordenaran": [
@@ -50675,6 +51047,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-3",
       "Artículo 3. Ordenación de las enseñanzas de Formación P"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ornamentacion": [
@@ -53405,6 +53783,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-12",
       "Artículo 12. Autorización para navegar con más de 12 pa"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "origina": [
@@ -53671,6 +54055,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-31",
       "Artículo 31. Pérdida del control."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-349",
+      "Artículo 349. Inscripción del acuerdo."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-201",
+      "Artículo 201. Procedimiento sancionador."
     ]
   ],
   "originarian": [
@@ -53709,6 +54105,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-537",
+      "Artículo 537. Deber de información complementaria."
     ]
   ],
   "originada": [
@@ -54613,6 +55015,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-80",
       "Artículo 80. Estado de cambios en el patrimonio neto co"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "orfebreria": [
@@ -55091,6 +55499,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-47",
       "Artículo 47. Conferencias o reuniones internacionales o"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras excepciones para fabricantes, import"
     ]
   ],
   "ordenante": [
@@ -55623,6 +56037,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-129",
       "Artículo 129. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ordinal": [
@@ -56021,6 +56441,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-129",
       "Artículo 129. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "originarias": [
@@ -57273,6 +57699,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2010-7796",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "orense": [
@@ -58593,6 +59031,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-70",
       "Artículo 70. Homogeneización, eliminaciones de resultad"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "ordenen": [
@@ -60139,6 +60583,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "ornamentales": [
@@ -61427,6 +61895,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-11",
       "Artículo 11. Organización básica."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-29",
+      "Artículo 29. Personal."
     ]
   ],
   "orquestas": [
@@ -62135,6 +62609,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-134",
       "Artículo 134. Gestión del SIGPAC."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-18",
+      "Artículo 18. Producción de la información geográfica y "
     ]
   ],
   "ortoimagenes": [
@@ -62149,6 +62629,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-94",
       "Artículo 94. Controles específicos adicionales relativo"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-18",
+      "Artículo 18. Producción de la información geográfica y "
     ]
   ],
   "ortofoto": [
@@ -62829,6 +63315,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-85",
+      "Artículo 85. Servicio contra incendios."
     ]
   ],
   "oran": [
@@ -63671,6 +64163,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title5",
+      "art-11",
+      "Artículo 11. Revisión de los precios de los productos s"
     ]
   ],
   "orofaringea": [
@@ -64306,6 +64804,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
     ],
     [
       "BOE-A-2010-15357",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-8068",
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
@@ -65111,6 +65627,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ordenaren": [
@@ -65621,6 +66143,14 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias específicas del título de Grad"
+    ]
+  ],
+  "organigramas": [
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-29",
+      "Artículo 29. Personal."
     ]
   ]
 };

@@ -1629,6 +1629,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2010-11086",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 13/1985, de 25 de ma"
     ]
   ],
   "ahorradores": [

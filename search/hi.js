@@ -7689,6 +7689,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-28",
       "Artículo 28. Solicitud de consulta de documentos de acc"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "historicos": [
@@ -8899,6 +8905,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-7",
+      "Artículo 7. Elaboración de la evaluación preliminar del"
     ]
   ],
   "hidraulicos": [
@@ -9501,6 +9519,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Distribución de vocales."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title5",
+      "art-14",
+      "Artículo 14. Coordinación con los planes hidrológicos d"
     ]
   ],
   "hierbas": [
@@ -10701,6 +10731,150 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title2",
+      "art-2",
+      "Artículo 2. Gradación de los honores."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-4",
+      "Artículo 4. Honores."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-7",
+      "Artículo 7. Homenaje a la Bandera."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-8",
+      "Artículo 8. Honores al titular de la Corona."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-9",
+      "Artículo 9. Recepción y despedida."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-11",
+      "Artículo 11. Honores a la Reina consorte o al consorte "
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-12",
+      "Artículo 12. Honores al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-13",
+      "Articulo 13. Honores a la Princesa o al Príncipe de Ast"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-14",
+      "Articulo 14. Honores a los Infantes de España."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-15",
+      "Artículo 15. Honores al Presidente del Gobierno."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-16",
+      "Artículo 16. Honores a autoridades del Estado."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-17",
+      "Artículo 17. Honores al Ministro de Defensa."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-18",
+      "Artículo 18. Honores a autoridades del Ministerio de De"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-19",
+      "Artículo 19. Honores al Jefe de Estado Mayor de la Defe"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-20",
+      "Artículo 20. Honores a oficiales generales."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-21",
+      "Artículo 21. Honores a autoridades extranjeras."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-22",
+      "Artículo 22. Honores a autoridades de organizaciones in"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-23",
+      "Artículo 23. Honores a los jefes de representación dipl"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-24",
+      "Artículo 24. Honores a los jefes de representación dipl"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-25",
+      "Artículo 25. Normas generales en los actos militares."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-28",
+      "Artículo 28. Recibimientos y despedidas."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title5",
+      "art-35",
+      "Artículo 35. Honores militares a rendir por la Guardia "
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-37",
+      "Artículo 37. Honores fúnebres."
     ]
   ],
   "historia": [
@@ -13275,6 +13449,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Condiciones para la realización de las infr"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "hidricos": [
@@ -16193,6 +16379,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido mínimo de la evaluación prelimina"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-7",
+      "Artículo 7. Elaboración de la evaluación preliminar del"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title3",
+      "art-10",
+      "Artículo 10. Disposiciones comunes a la cartografía de "
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title4",
+      "art-12",
+      "Artículo 12. Ámbito territorial de los planes de gestió"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title6",
+      "art-20",
+      "Artículo 20. Cooperación internacional."
     ]
   ],
   "hipotecarios": [
@@ -17619,6 +17841,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title5",
+      "art-14",
+      "Artículo 14. Coordinación con los planes hidrológicos d"
     ]
   ],
   "hicieron": [
@@ -17795,6 +18029,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-19",
       "Artículo 19. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-237",
+      "Artículo 237. Carácter solidario de la responsabilidad."
     ]
   ],
   "hipotecaria": [
@@ -21591,6 +21831,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-30",
       "Artículo 30. Historial militar."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
+      "Artículo noveno. Modificación del Real Decreto 837/2003"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios de graduación de sanciones."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-8",
+      "Artículo 8. Comité de Evaluación. Informes propuesta de"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-10",
+      "Artículo 10. Vigilancia de la salud."
     ]
   ],
   "hipotecar": [
@@ -22577,6 +22841,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 1/2000, de 7 de ener"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "hipotecarias": [
@@ -23645,6 +23915,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-14",
       "Artículo 14. Responsabilidad de los mediadores."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-428",
+      "Artículo 428. Intervención."
     ]
   ],
   "hicieran": [
@@ -23965,6 +24241,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-27-ter",
       "Artículo 27 ter. Asignación de destinos a las víctimas "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-273",
+      "Artículo 273. Aplicación del resultado."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-101",
+      "Artículo 101. Régimen."
     ]
   ],
   "hitos": [
@@ -25423,6 +25711,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-23",
       "Artículo 23. Pagos y recaudación de cuotas."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "hipocarbonicos": [
@@ -28671,6 +28965,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido mínimo de la evaluación prelimina"
     ]
   ],
   "hidroelectricas": [
@@ -31629,6 +31935,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-9",
       "Artículo 9. Requerimientos a los trabajadores para reco"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-10",
+      "Artículo 10. Vigilancia de la salud."
     ]
   ],
   "hincapie": [
@@ -32173,6 +32485,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-7",
       "Artículo 7. Dirección General para América del Norte, E"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title6",
+      "art-20",
+      "Artículo 20. Cooperación internacional."
     ]
   ],
   "hileras": [
@@ -34079,6 +34397,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-26",
       "Artículo 26. Reconocimiento inicial."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "hidricas": [
@@ -35475,6 +35799,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title11",
       "art-75",
       "Artículo 75. Medidas de apoyo del Instituto Geográfico "
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "hinchables": [
@@ -36111,6 +36441,14 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-62",
       "Artículo 62. Conversión a euros de cuentas anuales con "
+    ]
+  ],
+  "himnos": [
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-25",
+      "Artículo 25. Normas generales en los actos militares."
     ]
   ]
 };

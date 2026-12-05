@@ -6061,6 +6061,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Suspensión del contrato y reducción de jorn"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-7",
+      "Artículo 7. Suspensión del contrato y reducción de jorn"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación de la disposición final primer"
     ]
   ],
   "gestores": [
@@ -10585,6 +10597,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. De la Apostilla de documentos judiciales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-181",
+      "Artículo 181. Autorización para asistir."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-282",
+      "Artículo 282. Cierre registral."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-10",
+      "Artículo 10. Características y organización de los peri"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-11",
+      "Artículo 11. Características y organización de los peri"
     ]
   ],
   "geograficos": [
@@ -11157,6 +11193,84 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-9",
       "Artículo 9. Definición del buen estado ambiental."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title2",
+      "art-5",
+      "Artículo 5. Geoportal de la Infraestructura de Informac"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title2",
+      "art-6",
+      "Artículo 6. Normas a cumplir en el establecimiento de i"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title2",
+      "art-7",
+      "Artículo 7. Normas para asegurar la interoperabilidad."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-8",
+      "Artículo 8. Puesta en común de los datos geográficos y "
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-9",
+      "Artículo 9. La descripción de los datos y servicios geo"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicios interoperables de información ge"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-12",
+      "Artículo 12. Interoperación de los servicios de informa"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-13",
+      "Artículo 13. Limitaciones de acceso público a los datos"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-14",
+      "Artículo 14. Condiciones de acceso a los servicios de i"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title4",
+      "art-15",
+      "Artículo 15. Geoportal de la Infraestructura de Informa"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-17",
+      "Artículo 17. El Sistema Cartográfico Nacional."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
     ]
   ],
   "generar": [
@@ -20607,6 +20721,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-59",
       "Artículo 59. Moneda funcional."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "generador": [
@@ -24853,6 +24973,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Historia Clínica Digital."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "generalizado": [
@@ -26521,6 +26647,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "geotermicos": [
@@ -31225,6 +31363,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-26",
       "Artículo 26. Contaminación transfronteriza."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-47",
+      "Artículo 47. Convocatoria de la junta constituyente."
     ]
   ],
   "generica": [
@@ -31917,6 +32061,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de inclusión de productos dietéti"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-114",
+      "Artículo 114. Datos que deben figurar en el artículo, e"
     ]
   ],
   "generalmente": [
@@ -32801,6 +32951,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de la autorización."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-28",
+      "Artículo 28. Sistema de calidad farmacéutica."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-69",
+      "Artículo 69. Excepciones a la exigencia del informe."
     ]
   ],
   "gestione": [
@@ -34167,6 +34335,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title5",
+      "art-10",
+      "Artículo 10. Excepciones a la aplicación de las deducci"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-2201-1995-de-2",
+      "Artículo quinto. Modificación del Real Decreto 2201/199"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-sexto-modificacion-del-real-decreto-1427-1997-de-15",
+      "Artículo sexto. Modificación del Real Decreto 1427/1997"
     ]
   ],
   "geotecnico": [
@@ -34199,6 +34385,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title26",
       "art-8-5",
       "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
     ]
   ],
   "geometrica": [
@@ -37125,6 +37317,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Técnico Superior."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title5",
+      "art-10",
+      "Artículo 10. Excepciones a la aplicación de las deducci"
     ]
   ],
   "gestacion": [
@@ -38101,6 +38299,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-23",
       "Artículo 23. Continuidad de la inmunidad respecto de lo"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "generalidad": [
@@ -38385,6 +38589,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Aprobación del Plan de gestión del distrito"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "gerencias": [
@@ -38941,6 +39151,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicios interoperables de información ge"
     ]
   ],
   "gestoria": [
@@ -39143,6 +39359,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-5-2002-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 5/200"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "generaria": [
@@ -39393,6 +39627,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title4",
+      "art-15",
+      "Artículo 15. Geoportal de la Infraestructura de Informa"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "genericamente": [
@@ -39577,6 +39829,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones en relación con la Infraestructur"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title2",
+      "art-5",
+      "Artículo 5. Geoportal de la Infraestructura de Informac"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-8",
+      "Artículo 8. Puesta en común de los datos geográficos y "
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title4",
+      "art-15",
+      "Artículo 15. Geoportal de la Infraestructura de Informa"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones de la Dirección General del Inst"
     ]
   ],
   "generaliza": [
@@ -40141,6 +40429,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-17",
+      "Artículo 17. El Sistema Cartográfico Nacional."
     ]
   ],
   "geoespacial": [
@@ -40509,6 +40803,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. Concesión de almacenamiento."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "geologicos": [
@@ -40817,6 +41117,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-32",
       "Artículo 32. Vertido de desechos u otras materias desde"
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito."
     ]
   ],
   "geologico": [
@@ -44787,6 +45093,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "georreferenciada": [
@@ -45675,6 +45987,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "geltru": [
@@ -46063,6 +46381,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title2",
+      "art-6",
+      "Artículo 6. Normas a cumplir en el establecimiento de i"
     ]
   ],
   "geodiversidad": [
@@ -46247,6 +46571,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido mínimo de la evaluación prelimina"
     ]
   ],
   "gerencial": [
@@ -46759,6 +47089,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrucción y trámites para la concesión de"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "geriatricas": [
@@ -46829,6 +47165,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-9",
       "Artículo 9. Zona de policía."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "germoplasma": [
@@ -47957,6 +48299,20 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. Concesión de almacenamiento."
+    ]
+  ],
+  "geoportales": [
+    [
+      "BOE-A-2010-10707",
+      "title2",
+      "art-5",
+      "Artículo 5. Geoportal de la Infraestructura de Informac"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title4",
+      "art-15",
+      "Artículo 15. Geoportal de la Infraestructura de Informa"
     ]
   ]
 };

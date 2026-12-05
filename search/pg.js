@@ -21,6 +21,12 @@ window.BOE_SEARCH_SHARDS["pg"] = {
       "title2",
       "art-18",
       "Artículo 18. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "pgn": [

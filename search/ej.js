@@ -12725,6 +12725,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-48",
+      "Artículo 48. Ejecutividad de las sanciones."
     ]
   ],
   "ejes": [
@@ -21051,6 +21063,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-14",
       "Artículo 14. Reordenación de la actividad de Loterías y"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-129",
+      "Artículo 129. Usufructo y derechos de preferencia."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-307",
+      "Artículo 307. Derecho de preferencia de segundo grado."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-349",
+      "Artículo 349. Inscripción del acuerdo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-356",
+      "Artículo 356. Reembolso."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-502",
+      "Artículo 502. Cálculo del valor de nuevas acciones some"
     ]
   ],
   "ejercitarse": [
@@ -23011,6 +23053,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-27",
       "Artículo 27. Participación de socios externos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-202",
+      "Artículo 202. Acta de la junta."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-203",
+      "Artículo 203. Acta notarial."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ejecutivos": [
@@ -27589,6 +27649,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación de la Ley 39/2006, de 14 de d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-305",
+      "Artículo 305. Plazo para el ejercicio del derecho de pr"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-202",
+      "Artículo 202. Competencias."
     ]
   ],
   "ejecutoriedad": [
@@ -32043,6 +32115,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-21",
       "Artículo 21. Efectos"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ejecutarla": [
@@ -32933,6 +33011,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-24",
       "Artículo 24. Planes de mejora de calidad del aire."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-septimo-modificacion-del-real-decreto-842-2002-de-2",
+      "Artículo séptimo. Modificación del Real Decreto 842/200"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimoquinto-modificacion-del-real-decreto-223-2008",
+      "Artículo decimoquinto. Modificación del Real Decreto 22"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-47",
+      "Artículo 47. Ejecución de la sanción."
     ]
   ],
   "ejecutarlas": [
@@ -33867,6 +33969,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-12",
       "Artículo 12. Garantía financiera."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
     ]
   ],
   "ejerciendolos": [
@@ -34615,6 +34723,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-37",
       "Artículo 37. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-33",
+      "Artículo 33. Control de calidad."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ejercitadas": [
@@ -34899,6 +35019,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
+      "Artículo primero. Modificación de la Ley 3/2004, de 29 "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-426",
+      "Artículo 426. Acciones individuales."
     ]
   ],
   "ejercio": [
@@ -35323,6 +35455,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-14",
       "Artículo 14. Reordenación de la actividad de Loterías y"
+    ],
+    [
+      "BOE-A-2010-11086",
+      "title6",
+      "art-7",
+      "Artículo 7. Régimen fiscal."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-74",
+      "Artículo 74. Legitimación para el ejercicio de la acció"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-109",
+      "Artículo 109. Régimen de la transmisión forzosa."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-238",
+      "Artículo 238. Acción social de responsabilidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-240",
+      "Artículo 240. Legitimación subsidiaria de los acreedore"
     ]
   ],
   "ejerciten": [
@@ -35877,6 +36039,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-16",
       "Artículo 16. Derecho preferente a centro."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-182",
+      "Artículo 182. Asistencia telemática."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-182-bis",
+      "Artículo 182 bis. Junta exclusivamente telemática."
     ]
   ],
   "ejercerlo": [
@@ -35939,6 +36113,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-10",
       "Artículo 10. Advertencia sobre el derecho de desistimie"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-421",
+      "Artículo 421. Comisario."
     ]
   ],
   "ejecutables": [
@@ -36503,6 +36683,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios éticos profesionales."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-42",
+      "Artículo 42. Reducción de plazos."
     ]
   ],
   "ejercientes": [
@@ -37455,6 +37641,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-524",
+      "Artículo 524. Delegación de la representación y ejercic"
     ]
   ],
   "ejercitase": [
@@ -40615,6 +40807,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-11",
       "Artículo 11. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2010-7796",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "ejercieren": [

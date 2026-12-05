@@ -6759,6 +6759,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "asistencia": [
@@ -13639,6 +13645,72 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-14",
       "Artículo 14. Autocontroles."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-3099-1977-de-8-de",
+      "Artículo primero. Modificación Real Decreto 3099/1977, "
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-2291-1985-de-",
+      "Artículo segundo. Modificación del Real Decreto 2291/19"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1942-1993-de-",
+      "Artículo tercero. Modificación del Real Decreto 1942/19"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-septimo-modificacion-del-real-decreto-842-2002-de-2",
+      "Artículo séptimo. Modificación del Real Decreto 842/200"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
+      "Artículo noveno. Modificación del Real Decreto 837/2003"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-undecimo-modificacion-del-real-decreto-365-2005-de-",
+      "Artículo undécimo. Modificación del Real Decreto 365/20"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimoquinto-modificacion-del-real-decreto-223-2008",
+      "Artículo decimoquinto. Modificación del Real Decreto 22"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-11",
+      "Artículo 11. Características y organización de los peri"
     ]
   ],
   "aseguradas": [
@@ -25585,6 +25657,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias de los Delegados del Gobierno."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title4",
+      "art-14",
+      "Artículo 14. Agencias de colocación."
     ]
   ],
   "asistencial": [
@@ -36267,6 +36345,120 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-15",
       "Artículo 15. Protección de la maternidad durante la for"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-17",
+      "Artículo 17. Cualificación del director técnico."
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-10",
+      "Artículo 10. Reconocimiento y transferencia de créditos"
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-10",
+      "Artículo 10. Reconocimiento y transferencia de créditos"
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-10",
+      "Artículo 10. Reconocimiento y transferencia de créditos"
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-10",
+      "Artículo 10. Reconocimiento y transferencia de créditos"
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-10",
+      "Artículo 10. Reconocimiento y transferencia de créditos"
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-7",
+      "Artículo 7. Organización de las materias."
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-10",
+      "Artículo 10. Reconocimiento y transferencia de créditos"
     ]
   ],
   "asociadas": [
@@ -40095,6 +40287,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentos clínicos."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "ascendientes": [
@@ -47067,6 +47277,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-9",
       "Artículo 9. Convocatorias y puestos ofertados."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-488",
+      "Artículo 488. Asistencia de la dirección a las reunione"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "asamblea": [
@@ -48535,6 +48757,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Atribuciones del Presidente."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-25",
+      "Artículo 25. Normas generales en los actos militares."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-26",
+      "Artículo 26. Presidencia de actos militares."
     ]
   ],
   "asunto": [
@@ -52661,6 +52895,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-quater",
+      "Artículo 527 quater. Mayorías necesarias para su aproba"
     ]
   ],
   "asistentes": [
@@ -60867,6 +61107,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "asignen": [
@@ -63857,6 +64103,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-35",
       "Artículo 35. Descuentos y precios especiales a los usua"
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-8",
+      "Artículo 8. Vocalías."
     ]
   ],
   "asociativa": [
@@ -64351,6 +64603,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-6",
       "Artículo 6. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-8",
+      "Artículo 8. Vocalías."
     ]
   ],
   "asesora": [
@@ -69219,6 +69477,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-129",
+      "Artículo 129. Usufructo y derechos de preferencia."
     ]
   ],
   "asegurado": [
@@ -72065,6 +72329,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "aseguradores": [
@@ -74919,6 +75189,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-61",
       "Artículo 61. Mínimo personal y familiar."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
     ]
   ],
   "asimiladas": [
@@ -76963,6 +77239,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title2",
+      "art-3",
+      "Artículo 3. Reglas generales."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-40",
+      "Artículo 40. Honores fúnebres a los miembros de las Fue"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
     ]
   ],
   "asumirlas": [
@@ -76971,6 +77277,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales del fabricante, del "
     ]
   ],
   "asentamiento": [
@@ -77919,6 +78231,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-61",
       "Artículo 61. Mínimo personal y familiar."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-107",
+      "Artículo 107. Régimen de la transmisión voluntaria por "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-183",
+      "Artículo 183. Representación voluntaria en la junta gen"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-187",
+      "Artículo 187. Inaplicabilidad de las restricciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "asegurarles": [
@@ -79423,6 +79759,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-9",
       "Artículo 9. Asesoramiento a los miembros de la Comisión"
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-13",
+      "Artículo 13. El Consejo de la Música."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-14",
+      "Artículo 14. El Consejo del Teatro."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-15",
+      "Artículo 15. El Consejo de la Danza."
     ]
   ],
   "asistieren": [
@@ -81121,6 +81475,54 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-37",
       "Artículo 37. Régimen económico."
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-5",
+      "Artículo 5. Acceso y pruebas de acceso."
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-5",
+      "Artículo 5. Acceso y pruebas de acceso."
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-5",
+      "Artículo 5. Acceso y prueba específica."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-5",
+      "Artículo 5. Acceso y prueba específica."
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-5",
+      "Artículo 5. Acceso y pruebas de acceso."
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-5",
+      "Artículo 5. Acceso y pruebas de acceso."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-8",
+      "Artículo 8. Comité de Evaluación. Informes propuesta de"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-12",
+      "Artículo 12. Características y organización de las prue"
     ]
   ],
   "aspiren": [
@@ -81753,6 +82155,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-20",
       "Artículo 20. Buenas prácticas de distribución."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asequible": [
@@ -82907,6 +83315,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-11",
       "Artículo 11. Desarrollo de las sesiones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-quinquies",
+      "Artículo 527 quinquies. Cómputo del voto por lealtad."
     ]
   ],
   "asemejaran": [
@@ -83169,6 +83583,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-71",
       "Artículo 71. Derechos de los colegiados y de las socied"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-182",
+      "Artículo 182. Asistencia telemática."
     ]
   ],
   "asegurandose": [
@@ -85867,6 +86287,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Autoridad de protección portuaria."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
+      "Artículo noveno. Modificación del Real Decreto 837/2003"
     ]
   ],
   "aserrio": [
@@ -86387,6 +86813,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ascensor": [
@@ -87499,6 +87931,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-13",
       "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
     ]
   ],
   "aspiradoras": [
@@ -87627,6 +88065,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "asnal": [
@@ -90439,6 +90889,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "asfixiantes": [
@@ -90471,6 +90927,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "asegurarlas": [
@@ -91031,6 +91493,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-61",
       "Artículo 61. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-52",
+      "Artículo 52. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-61",
+      "Artículo 61. Normas relativas al desarrollo de la activ"
     ]
   ],
   "asemeje": [
@@ -91131,6 +91605,14 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ]
+  ],
+  "asimetrico": [
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-293",
+      "Artículo 293. La tutela colectiva de los derechos de lo"
     ]
   ]
 };

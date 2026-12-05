@@ -10901,6 +10901,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-14",
       "Artículo 14. Imputaciones de crédito."
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-4",
+      "Artículo 4. Título de Graduado o Graduada en Conservaci"
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-4",
+      "Artículo 4. Título de Graduado o Graduada en Arte dramá"
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-4",
+      "Artículo 4. Título de Graduado o Graduada en Música y e"
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-4",
+      "Artículo 4. Título de Graduado o Graduada en Danza y es"
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-4",
+      "Artículo 4. Título de Graduado o Graduada Artes Plástic"
     ]
   ],
   "anteproyecto": [
@@ -14119,6 +14149,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-150",
+      "Artículo 150. Asistencia financiera para la adquisición"
     ]
   ],
   "anulacion": [
@@ -15780,6 +15816,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title3",
+      "art-10",
+      "Artículo 10. Bonificaciones de cuotas por la contrataci"
+    ],
+    [
+      "BOE-A-2010-9542",
       "title3",
       "art-10",
       "Artículo 10. Bonificaciones de cuotas por la contrataci"
@@ -19177,6 +19219,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-122",
       "Artículo 122. Anticipos a favor de los Ayuntamientos po"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-143",
+      "Artículo 143. Negocios prohibidos a la sociedad de resp"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-150",
+      "Artículo 150. Asistencia financiera para la adquisición"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-162",
+      "Artículo 162. Concesión de créditos y garantías a socio"
     ]
   ],
   "animales": [
@@ -21391,6 +21451,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-134",
+      "Artículo 134. Registros."
     ]
   ],
   "anomalias": [
@@ -22011,6 +22077,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Autocontroles."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre las empresas "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-37",
+      "Artículo 37. Inspecciones en materia de seguridad ciuda"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-95",
+      "Artículo 95. Inspecciones en materia de seguridad ciuda"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-198",
+      "Artículo 198. Sanciones."
     ]
   ],
   "anuncios": [
@@ -24099,6 +24189,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-134",
+      "Artículo 134. Registros."
     ]
   ],
   "anotadas": [
@@ -25637,6 +25733,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-46",
       "Artículo 46. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-117",
+      "Artículo 117. Sustitución de títulos."
     ]
   ],
   "aneca": [
@@ -30283,6 +30385,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-14",
       "Artículo 14. Imputaciones de crédito."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-28",
+      "Artículo 28. Traslado de talleres."
     ]
   ],
   "anticipos": [
@@ -32803,6 +32911,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentos clínicos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-371",
+      "Artículo 371. Sociedad en liquidación."
     ]
   ],
   "anulabilidad": [
@@ -35487,6 +35601,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-24",
       "Artículo 24. Metodología para la fijación de la retribu"
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-segundo-seguimiento-de-la-evolucion-de-la-morosidad",
+      "Artículo segundo. Seguimiento de la evolución de la mor"
     ]
   ],
   "analogas": [
@@ -41649,6 +41769,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-84",
       "Artículo 84. Información segmentada."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
     ]
   ],
   "analoga": [
@@ -43859,6 +43985,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-47",
       "Artículo 47. Derechos específicos de los usuarios final"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-521",
+      "Artículo 521. Participación a distancia."
     ]
   ],
   "analogo": [
@@ -49917,6 +50049,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones del Registro estatal."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-33",
+      "Artículo 33. Frecuencia de las inspecciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-89",
+      "Artículo 89. Frecuencia de las inspecciones."
     ]
   ],
   "analizadas": [
@@ -50219,6 +50363,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Presunción de control."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-7",
+      "Artículo 7. Elaboración de la evaluación preliminar del"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title3",
+      "art-10",
+      "Artículo 10. Disposiciones comunes a la cartografía de "
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-33",
+      "Artículo 33. Control de calidad."
     ]
   ],
   "antieconomica": [
@@ -50427,6 +50589,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-47",
       "Artículo 47. Nulidad. Anulabilidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-491",
+      "Artículo 491. Impugnación de acuerdos de los órganos de"
     ]
   ],
   "anormalmente": [
@@ -50929,6 +51097,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Procedimiento para el nombramiento de los v"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-81",
+      "Artículo 81. Los desembolsos pendientes."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-117",
+      "Artículo 117. Sustitución de títulos."
     ]
   ],
   "anadido": [
@@ -52539,6 +52719,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Características mínimas."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-35",
+      "Artículo 35. Reclamaciones y retirada de medicamentos."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "anadirse": [
@@ -52751,6 +52943,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-77",
       "Artículo 77. Normas comunes al balance, la cuenta de pé"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-255",
+      "Artículo 255. Separación de partidas."
     ]
   ],
   "anunciados": [
@@ -53183,6 +53381,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-42",
+      "Artículo 42. Programa de fundación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-539",
+      "Artículo 539. Instrumentos especiales de información."
     ]
   ],
   "antecedente": [
@@ -53437,6 +53647,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-39",
       "Artículo 39. Prescripción y cancelación de infracciones"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-272",
+      "Artículo 272. Aprobación de las cuentas."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "anonimato": [
@@ -55435,6 +55657,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación del Real Decreto-ley 6/2012, d"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-49",
+      "Artículo 49. Análisis de las muestras."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de catalogación de artículos"
     ]
   ],
   "anadidos": [
@@ -57459,6 +57693,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-26",
       "Artículo 26. Obligación de llevanza de contabilidad ana"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-17",
+      "Artículo 17. Cualificación del director técnico."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "angulo": [
@@ -57593,6 +57839,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-5",
       "Artículo 5. Bienes de dominio público marítimo-terrestr"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "andorra": [
@@ -57679,6 +57931,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Estructura."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title6",
+      "art-20",
+      "Artículo 20. Cooperación internacional."
     ]
   ],
   "anularan": [
@@ -57785,6 +58043,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-23",
       "Artículo 23. Evaluación individual de las víctimas a fi"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "anotaran": [
@@ -58627,6 +58891,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. De la hoja de asiento."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-50",
+      "Artículo 50. Anotación y cancelación."
     ]
   ],
   "anotada": [
@@ -59105,6 +59375,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-33",
       "Artículo 33. Adquisición inversa."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-374",
+      "Artículo 374. Cese de los administradores."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-398",
+      "Artículo 398. Activo sobrevenido."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-399",
+      "Artículo 399. Pasivo sobrevenido."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-400",
+      "Artículo 400. Formalización de actos jurídicos tras la "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-28",
+      "Artículo 28. Traslado de talleres."
     ]
   ],
   "andalucia": [
@@ -60473,6 +60779,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-20",
       "Artículo 20. Asignación de destinos en ausencia de peti"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-177",
+      "Artículo 177. Segunda convocatoria."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-25",
+      "Artículo 25. Normas generales en los actos militares."
     ]
   ],
   "anuncie": [
@@ -60553,6 +60871,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-22",
       "Artículo 22. Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-535-ter",
+      "Artículo 535 ter. Mecanismos de reembolso de los accion"
     ]
   ],
   "anexion": [
@@ -61965,6 +62289,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-18",
       "Artículo 18. Conservación y custodia de la receta médic"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-50",
+      "Artículo 50. Anotación y cancelación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ancianidad": [
@@ -62667,6 +63003,54 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-6",
+      "Artículo 6. Comité de Evaluación. Funciones."
     ]
   ],
   "anticipen": [
@@ -64171,6 +64555,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-8",
       "Artículo 8. Tratamiento de los impuestos cubiertos ajus"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-117",
+      "Artículo 117. Sustitución de títulos."
     ]
   ],
   "anticresis": [
@@ -65619,6 +66009,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Complementos por mínimos en las pensiones d"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-165",
+      "Artículo 165. Transferencias sin autorización."
     ]
   ],
   "andamios": [
@@ -66651,6 +67047,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-33",
+      "Artículo 33. Control de calidad."
     ]
   ],
   "analcoholica": [
@@ -67727,6 +68129,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-15",
       "Artículo 15. Contenido."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-516",
+      "Artículo 516. Publicidad de la convocatoria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-9",
+      "Artículo 529 unvicies. Publicación de información sobre"
     ]
   ],
   "anunciadores": [
@@ -67815,6 +68229,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "anunciante": [
@@ -68881,6 +69301,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-26",
       "Artículo 26. Obligación de llevanza de contabilidad ana"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-49",
+      "Artículo 49. Análisis de las muestras."
     ]
   ],
   "anestesia": [
@@ -69257,6 +69683,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-33",
+      "Artículo 33. Control de calidad."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "antropologico": [
@@ -70941,6 +71379,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
       "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title3",
+      "art-9",
+      "Artículo 9. Mapas de riesgo de inundación."
     ]
   ],
   "ana": [
@@ -71169,6 +71613,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "anzuelos": [
@@ -72409,6 +72859,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "anodos": [
@@ -74339,6 +74795,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Elección de los miembros del Comité Científ"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "antiglicoproteina": [
@@ -75825,6 +76287,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "anunciare": [
@@ -75859,6 +76327,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "antipersona": [
@@ -75870,6 +76344,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -76743,6 +77223,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
     ]
   ],
   "anac": [
@@ -76931,6 +77417,22 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-14",
       "Artículo 14. Autocontroles."
+    ]
+  ],
+  "anegamiento": [
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "anexar": [
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-40-quinquies",
+      "Artículo 40 quinquies. Excepciones."
     ]
   ]
 };

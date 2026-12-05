@@ -15809,6 +15809,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-8",
+      "Artículo 8. Puesta en común de los datos geográficos y "
     ]
   ],
   "utiliza": [
@@ -16633,6 +16645,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-53",
       "Artículo 53. Homogeneización de la información."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-20-bis",
+      "Artículo 20 bis. Definiciones."
     ]
   ],
   "utilizandolas": [
@@ -16799,6 +16823,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-9",
       "Artículo 9. Criterios de valoración de activos que no c"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "utilidades": [
@@ -17085,6 +17115,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-101",
       "Artículo 101. Contabilidad de los recursos propios."
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para la crianza de los pollos."
     ]
   ],
   "utilizaciones": [
@@ -17791,6 +17833,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-282",
       "Artículo 282. Limitación de la responsabilidad por pérd"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "utilizare": [
@@ -17838,6 +17886,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"

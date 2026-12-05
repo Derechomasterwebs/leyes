@@ -7217,6 +7217,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas y entidades obligadas."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title5",
+      "art-39",
+      "Artículo 39. Procedimiento de autorización y requisitos"
     ]
   ],
   "nie": [
@@ -7549,6 +7561,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-15",
       "Artículo 15. Actuaciones del farmacéutico de oficina de"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
     ]
   ],
   "nietos": [
@@ -10107,6 +10131,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-28",
       "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-duodecimo-modificacion-del-real-decreto-888-2006-de",
+      "Artículo duodécimo. Modificación del Real Decreto 888/2"
     ]
   ],
   "niif": [
@@ -10267,6 +10297,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-duodecimo-modificacion-del-real-decreto-888-2006-de",
+      "Artículo duodécimo. Modificación del Real Decreto 888/2"
     ]
   ],
   "nivel3": [

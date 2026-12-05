@@ -5211,6 +5211,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-83",
       "Artículo 83. Adquisición y venta de acciones fuera de l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-117",
+      "Artículo 117. Sustitución de títulos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-430",
+      "Artículo 430. Rescate."
     ]
   ],
   "bolsas": [
@@ -5987,6 +5999,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-496",
+      "Artículo 496. Representación de las acciones de socieda"
     ]
   ],
   "bonificacion": [
@@ -7939,6 +7957,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "bosques": [
@@ -8713,6 +8737,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title21",
       "art-23-3",
       "Artículo 23. Recipientes móviles."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "borja": [
@@ -9305,6 +9341,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-66",
       "Artículo 66. Transformación de IIC existentes en IIC su"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-25",
+      "Artículo 25. Solicitud de autorización de taller."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-69",
+      "Artículo 69. Solicitudes."
     ]
   ],
   "bonificara": [
@@ -9352,6 +9400,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title3",
+      "art-11",
+      "Artículo 11. Bonificaciones de cuotas en los contratos "
+    ],
+    [
+      "BOE-A-2010-9542",
       "title3",
       "art-11",
       "Artículo 11. Bonificaciones de cuotas en los contratos "
@@ -10145,6 +10199,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-10",
       "Artículo 10. Bonificaciones de cuotas por la contrataci"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title3",
+      "art-10",
+      "Artículo 10. Bonificaciones de cuotas por la contrataci"
     ]
   ],
   "bombones": [
@@ -10675,6 +10735,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "borde": [
@@ -11417,6 +11483,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Impuesto sobre los Gases Fluorados de Efect"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-176",
+      "Artículo 176. Disposiciones generales."
     ]
   ],
   "boquillas": [
@@ -12055,6 +12127,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-40",
       "Artículo 40. Modificación del Real Decreto-ley 6/2000, "
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "bovino": [
@@ -12705,6 +12783,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "boyas": [
@@ -15507,6 +15591,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-5-bis",
       "Artículo 5 bis. Materiales de las superficies en contac"
+    ],
+    [
+      "BOE-A-2010-7714",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "bona": [
@@ -15545,6 +15635,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title11",
       "art-159",
       "Artículo 159. Anotación y cancelación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "borrase": [
@@ -15556,6 +15652,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"

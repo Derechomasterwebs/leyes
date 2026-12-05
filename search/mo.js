@@ -9671,6 +9671,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-56",
       "Artículo 56. Modificación de la participación."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "motor": [
@@ -10977,6 +10983,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-28",
+      "Artículo 28. Traslado de talleres."
     ]
   ],
   "motivo": [
@@ -20321,6 +20333,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "monitorizacion": [
@@ -20905,6 +20923,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-28",
+      "Artículo 28. Sistema de calidad farmacéutica."
     ]
   ],
   "modulos": [
@@ -31397,6 +31421,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-23",
       "Artículo 23. Pagos y recaudación de cuotas."
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
+      "Artículo primero. Modificación de la Ley 3/2004, de 29 "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-82",
+      "Artículo 82. Mora del accionista."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-83",
+      "Artículo 83. Efectos de la mora."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-84",
+      "Artículo 84. Reintegración de la sociedad."
     ]
   ],
   "motivaran": [
@@ -31768,6 +31816,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-4",
+      "Artículo 4. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
@@ -33333,6 +33393,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-12",
       "Artículo 12. Aplicación prevista en la Disposición adic"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-26",
+      "Artículo 26. Archivo de actuaciones."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-30",
+      "Artículo 30. Iniciación."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-33",
+      "Artículo 33. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-50",
+      "Artículo 50. Anotación y cancelación."
     ]
   ],
   "moderar": [
@@ -33743,6 +33827,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7. Atribuciones del Presidente."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "motivar": [
@@ -35579,6 +35669,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-74",
       "Artículo 74. Documentos que integran las cuentas anuale"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-23",
+      "Artículo 23. Prueba."
     ]
   ],
   "montante": [
@@ -36109,6 +36205,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-126",
       "Artículo 126. Financiación de instituciones del municip"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "modificarse": [
@@ -39161,6 +39263,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-19",
+      "Artículo 19. Inicio del procedimiento y derecho de defe"
     ]
   ],
   "mociones": [
@@ -40439,6 +40547,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "montes": [
@@ -45623,6 +45743,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-75",
       "Artículo 75. Regla de valoración en las reducciones de "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-69",
+      "Artículo 69. Excepciones a la exigencia del informe."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-70",
+      "Artículo 70. Informe sustitutivo de los administradores"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-92",
+      "Artículo 92. La acción como valor mobiliario."
     ]
   ],
   "motivados": [
@@ -46473,6 +46611,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-66",
       "Artículo 66. Enajenación u otra forma de disposición de"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-35",
+      "Artículo 35. Actuaciones iniciales."
     ]
   ],
   "movilizarlo": [
@@ -48029,6 +48179,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-65",
       "Artículo 65. Contabilidad de coberturas de transaccione"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-69",
+      "Artículo 69. Excepciones a la exigencia del informe."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-70",
+      "Artículo 70. Informe sustitutivo de los administradores"
     ]
   ],
   "mostrando": [
@@ -48175,6 +48337,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido mínimo de la evaluación prelimina"
     ]
   ],
   "montadas": [
@@ -48875,6 +49043,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-6",
       "Artículo 6. Importe máximo de endeudamiento."
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
+      "Artículo primero. Modificación de la Ley 3/2004, de 29 "
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-segundo-seguimiento-de-la-evolucion-de-la-morosidad",
+      "Artículo segundo. Seguimiento de la evolución de la mor"
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-30-2007-de-30-de-oct",
+      "Artículo tercero. Modificación de la Ley 30/2007, de 30"
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-cuarto-morosidad-de-las-administraciones-publicas",
+      "Artículo cuarto. Morosidad de las Administraciones Públ"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-84",
+      "Artículo 84. Reintegración de la sociedad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-262",
+      "Artículo 262. Contenido del informe de gestión."
     ]
   ],
   "motiven": [
@@ -52259,6 +52463,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-110",
+      "Artículo 110. Régimen de la transmisión mortis causa."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-124",
+      "Artículo 124. Transmisiones mortis causa."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-140",
+      "Artículo 140. Adquisiciones derivativas permitidas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-decies",
+      "Artículo 527 decies. Transmisiones de las acciones por "
     ]
   ],
   "motorizados": [
@@ -53722,6 +53950,42 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2010-15357",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-8069",
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
@@ -57149,6 +57413,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-17",
       "Artículo 17. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-42",
+      "Artículo 42. Programa de fundación."
     ]
   ],
   "modernizar": [
@@ -59201,6 +59471,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-23",
       "Artículo 23. Pagos y recaudación de cuotas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-83",
+      "Artículo 83. Efectos de la mora."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-84",
+      "Artículo 84. Reintegración de la sociedad."
     ]
   ],
   "moderacion": [
@@ -60131,6 +60413,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-404",
+      "Artículo 404. Garantías de la emisión."
     ]
   ],
   "molestia": [
@@ -60833,6 +61121,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-77",
       "Artículo 77. Normas comunes al balance, la cuenta de pé"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicios interoperables de información ge"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-254",
+      "Artículo 254. Contenido de las cuentas anuales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-256",
+      "Artículo 256. Agrupación de partidas."
+    ],
+    [
+      "BOE-A-2010-7796",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "monodosis": [
@@ -61221,6 +61533,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
     ]
   ],
   "modificarlo": [
@@ -62511,6 +62829,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "monetarios": [
@@ -63921,6 +64245,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-51",
       "Artículo 51. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicios interoperables de información ge"
     ]
   ],
   "morro": [
@@ -64051,6 +64381,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos aplicables."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
     ]
   ],
   "moridor": [
@@ -64343,6 +64679,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Empleos."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
     ]
   ],
   "monton": [
@@ -65547,6 +65889,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-22",
       "Artículo 22. Cálculo del coste social de los accidentes"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-30",
+      "Artículo 30. Guardia de honor."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-36",
+      "Artículo 36. Personalidades con derecho a honores fúneb"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
     ]
   ],
   "monomarentales": [
@@ -66683,6 +67055,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-27",
       "Artículo 27. Escudo."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "mota": [
@@ -66793,6 +67171,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-48",
+      "Artículo 48. Comunicación de accidentes."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-57",
+      "Artículo 57. Dirección del taller."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-86",
+      "Artículo 86. Comunicación de accidentes."
     ]
   ],
   "molturan": [
@@ -68011,6 +68407,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto de Tauromaquia."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "monografia": [
@@ -69127,6 +69535,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-13",
       "Artículo 13. Sistema monista."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-476",
+      "Artículo 476. Opción estatutaria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-477",
+      "Artículo 477. Sistema monista."
     ]
   ],
   "modificaren": [
@@ -69295,6 +69715,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos y actividades subvencionables."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-4",
+      "Artículo 4. Título de Graduado o Graduada en Diseño y e"
     ]
   ],
   "mollina": [
@@ -69355,6 +69799,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "monofasico": [
@@ -69461,6 +69911,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title33",
       "art-20-6",
       "Artículo 20. Cargaderos."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
     ]
   ],
   "modelling": [
@@ -70491,6 +70947,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Unidades con períodos de baja densidad de t"
+    ],
+    [
+      "BOE-A-2010-5983",
+      "title1",
+      "art-3",
+      "Artículo 3. Tiempo de actividad y descanso de los contr"
+    ]
+  ],
+  "moderadoras": [
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
+      "Artículo primero. Modificación de la Ley 3/2004, de 29 "
+    ]
+  ],
+  "modelista": [
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ]
+  ],
+  "monobloc": [
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
     ]
   ]
 };

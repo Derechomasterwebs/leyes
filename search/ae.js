@@ -2297,6 +2297,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-11",
       "Artículo 11. Concesión de servicios aeroportuarios."
+    ],
+    [
+      "BOE-A-2010-5983",
+      "title1",
+      "art-1",
+      "Artículo 1. Designación de proveedores civiles de servi"
     ]
   ],
   "aereas": [
@@ -10979,6 +10985,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-22",
       "Artículo 22. Funciones del personal AFIS."
+    ],
+    [
+      "BOE-A-2010-5983",
+      "title1",
+      "art-1",
+      "Artículo 1. Designación de proveedores civiles de servi"
     ]
   ],
   "aerodromos": [
@@ -13105,6 +13117,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-47",
       "Artículo 47. Operaciones de crédito autorizadas a Organ"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "aerotermica": [
@@ -13159,6 +13177,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-7",
       "Artículo 7. Contribución al objetivo transversal de sim"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "aemps": [
@@ -14287,6 +14311,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-13",
       "Artículo 13. Comités de Coordinación Aeroportuaria"
+    ],
+    [
+      "BOE-A-2010-5983",
+      "title1",
+      "art-1",
+      "Artículo 1. Designación de proveedores civiles de servi"
     ]
   ],
   "aede": [
@@ -18261,6 +18291,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
+      "Artículo noveno. Modificación del Real Decreto 837/2003"
     ]
   ],
   "aeeu": [
@@ -18492,6 +18534,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title4",
+      "art-98",
+      "Artículo 98. Almacenes auxiliares asociados a talleres."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title4",
       "art-98",
       "Artículo 98. Almacenes auxiliares asociados a talleres."

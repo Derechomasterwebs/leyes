@@ -895,6 +895,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-28",
+      "Artículo 28. Traslado de talleres."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-7",
+      "Artículo 7. Limitación de exposición."
     ]
   ],
   "vulnera": [
@@ -6923,6 +6935,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "vui": [
@@ -7359,6 +7377,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-23",
       "Artículo 23. De las modalidades procesales."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "vuelto": [

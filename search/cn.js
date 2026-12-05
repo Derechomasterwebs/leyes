@@ -607,6 +607,18 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito."
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido."
     ]
   ],
   "cnig": [

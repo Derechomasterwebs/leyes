@@ -22277,6 +22277,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-13",
       "Artículo 13. Profesorado."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
     ]
   ],
   "citara": [
@@ -27625,6 +27631,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-2",
       "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "cigarritos": [
@@ -30097,6 +30133,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-8",
+      "Artículo 8. Vocalías."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-12",
+      "Artículo 12. Los Consejos Artísticos."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-16",
+      "Artículo 16. El Consejo del Circo."
     ]
   ],
   "cibir": [
@@ -33985,6 +34039,60 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-124",
       "Artículo 124. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-38",
+      "Artículo 38. Organización de los actos."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos previos y solicitud."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-5",
+      "Artículo 5. El Comité de Evaluación. Creación, composic"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-6",
+      "Artículo 6. Comité de Evaluación. Funciones."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-7",
+      "Artículo 7. Comité de Evaluación. Fases."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-10",
+      "Artículo 10. Características y organización de los peri"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-11",
+      "Artículo 11. Características y organización de los peri"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-12",
+      "Artículo 12. Características y organización de las prue"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-13",
+      "Artículo 13. Evaluación de los periodos de ejercicio pr"
     ]
   ],
   "cinematograficas": [
@@ -35089,6 +35197,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-29",
+      "Artículo 29. Modificaciones."
     ]
   ],
   "cigarrillos": [
@@ -38481,6 +38595,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-16",
       "Artículo 16. Líneas preferenciales de crédito."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "cinegeticas": [
@@ -39075,6 +39195,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-9",
       "Artículo 9. De la dispensación farmacéutica en la recet"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title5",
+      "art-39",
+      "Artículo 39. Procedimiento de autorización y requisitos"
     ]
   ],
   "cios": [
@@ -40464,6 +40596,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
@@ -44061,6 +44199,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title10",
       "art-17",
       "Artículo 17. Modificación de la Ley 20/1991, de 7 de ju"
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos generales."
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para la crianza de los pollos."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
+      "Artículo noveno. Modificación del Real Decreto 837/2003"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-14",
+      "Artículo 14. Trámite de audiencia y resolución del proc"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-15",
+      "Artículo 15. Acreditación del reconocimiento y efectos."
     ]
   ],
   "cite": [
@@ -45959,6 +46127,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-14",
       "Artículo 14. Actuaciones derivadas de la resolución de "
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación exigible."
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-7",
+      "Artículo 7. Asignación de señales identificativas."
     ]
   ],
   "circunscribira": [
@@ -46693,6 +46873,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-146",
       "Artículo 146. Inscripción en el Registro territorial."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
     ]
   ],
   "circunscrito": [
@@ -48325,6 +48511,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-22",
       "Artículo 22 (1)."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-30",
+      "Artículo 30. Iniciación."
     ]
   ],
   "ciones": [
@@ -50503,6 +50695,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-9",
       "Artículo 9. Actuación del Servicio Técnico de Vehículos"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "cinemometros": [

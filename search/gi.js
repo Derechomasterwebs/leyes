@@ -1183,6 +1183,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-74",
       "Artículo 74. Certificado de idoneidad y puesta en march"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-31",
+      "Artículo 31. Certificado de idoneidad y puesta en march"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-74",
+      "Artículo 74. Certificado de idoneidad y puesta en march"
     ]
   ],
   "gimnasio": [
@@ -1271,6 +1283,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-4",
+      "Artículo 4. Iniciación, instrucción e impulso del proce"
     ]
   ],
   "ginecologia": [
@@ -1597,6 +1615,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ginecologicas": [

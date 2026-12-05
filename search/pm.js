@@ -237,6 +237,12 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title2",
       "art-10",
       "Artículo 10. Seguimiento y análisis."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "pmrs": [

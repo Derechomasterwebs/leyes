@@ -613,6 +613,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-4",
       "Artículo 4. Supresión de la Gerencia del Sector de la C"
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-segundo-seguimiento-de-la-evolucion-de-la-morosidad",
+      "Artículo segundo. Seguimiento de la evolución de la mor"
     ]
   ],
   "pymes": [

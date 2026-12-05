@@ -861,6 +861,72 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido mínimo de la evaluación prelimina"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-64",
+      "Artículo 64. Almacenes superficiales y semienterrados."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores límite de exposición."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-8",
+      "Artículo 8. Información y formación de los trabajadores"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-10",
+      "Artículo 10. Vigilancia de la salud."
     ]
   ],
   "artefacto": [
@@ -1061,6 +1127,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "arsenales": [
@@ -8785,6 +8857,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "articulacion": [
@@ -9309,6 +9387,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-8",
       "Artículo 8. Acceso de las personas usuarias a los servi"
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-8",
+      "Artículo 8. Vocalías."
     ]
   ],
   "articulara": [
@@ -9815,6 +9899,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Programas de doctorado."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title6",
+      "art-20",
+      "Artículo 20. Cooperación internacional."
     ]
   ],
   "articula": [
@@ -9961,6 +10051,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-17",
       "Artículo 17. Organización."
+    ],
+    [
+      "BOE-A-2010-7796",
+      "title1",
+      "art-12",
+      "Artículo 12. Estructura del Museo del Ejército."
     ]
   ],
   "articule": [
@@ -10017,6 +10113,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-33",
       "Artículo 33. Agencias de colocación."
+    ],
+    [
+      "BOE-A-2010-11086",
+      "title6",
+      "art-7",
+      "Artículo 7. Régimen fiscal."
+    ],
+    [
+      "BOE-A-2010-10154",
+      "title1",
+      "art-3",
+      "Artículo 3. Garantías básicas de la prestación de inter"
     ]
   ],
   "arbolada": [
@@ -10043,6 +10151,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-32",
+      "Artículo 32. Izado y arriado de estandartes e insignias"
     ]
   ],
   "arboles": [
@@ -12797,6 +12911,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Sistema de Indicadores."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title6",
+      "art-20",
+      "Artículo 20. Cooperación internacional."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-497",
+      "Artículo 497. Derecho a conocer la identidad de los acc"
     ]
   ],
   "arbitral": [
@@ -19513,6 +19639,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
       "Artículo único. Modificación de la Ley 60/2003, de 23 d"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "arbitro": [
@@ -28887,6 +29019,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias administrativas."
     ]
   ],
   "armonizada": [
@@ -31493,6 +31631,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Programas de armamento y material."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
     ]
   ],
   "aritmetico": [
@@ -39343,6 +39487,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-97",
       "Artículo 97. Tasas de la Propiedad Industrial: Diseño I"
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-9",
+      "Artículo 9. Funcionamiento."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-12",
+      "Artículo 12. Los Consejos Artísticos."
     ]
   ],
   "arroz": [
@@ -42199,6 +42367,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-90",
       "Artículo 90. Registro de inspecciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-34",
+      "Artículo 34. Registro de inspecciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-90",
+      "Artículo 90. Registro de inspecciones."
     ]
   ],
   "armado": [
@@ -42879,6 +43059,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-17",
       "Artículo 17. Excepciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title5",
+      "art-35",
+      "Artículo 35. Honores militares a rendir por la Guardia "
     ]
   ],
   "archivado": [
@@ -45963,6 +46161,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-48",
       "Artículo 48. Activos aptos para la inversión."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de la autorización."
     ]
   ],
   "articulen": [
@@ -46067,6 +46271,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-7",
+      "Artículo 7. Comité de Evaluación. Fases."
     ]
   ],
   "armonico": [
@@ -46667,6 +46877,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-34",
       "Artículo 34. Contenido de la cartografía catastral."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "arrastren": [
@@ -49367,6 +49583,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-47",
       "Artículo 47. Actuaciones sujetas a autorización."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-32",
+      "Artículo 32. Izado y arriado de estandartes e insignias"
     ]
   ],
   "arqueologicas": [
@@ -51879,6 +52101,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "arrojaren": [
@@ -52009,6 +52237,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-60-2003-de-23-de-dicie",
       "Artículo único. Modificación de la Ley 60/2003, de 23 d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-379",
+      "Artículo 379. Poder de representación."
     ]
   ],
   "aridas": [
@@ -53109,6 +53343,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-17",
       "Artículo 17. Factor de corrección por localización."
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-4",
+      "Artículo 4. Título de Graduado o Graduada en Conservaci"
     ]
   ],
   "arraigados": [
@@ -54197,6 +54437,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica de la Organización Cole"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
     ]
   ],
   "arrendar": [
@@ -55867,6 +56113,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-88",
       "Artículo 88. Prevención de conflictos de interés."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-2085-1994-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 2085/199"
     ]
   ],
   "archivistas": [
@@ -56277,6 +56529,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-40",
       "Artículo 40. Determinación inicial de las pensiones esp"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "armazon": [
@@ -56941,6 +57199,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
     ]
   ],
   "argentiferos": [
@@ -57991,6 +58255,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Categorización."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
     ]
   ],
   "arrendarse": [
@@ -58212,6 +58494,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title4",
+      "art-98",
+      "Artículo 98. Almacenes auxiliares asociados a talleres."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title4",
       "art-98",
       "Artículo 98. Almacenes auxiliares asociados a talleres."
@@ -58565,6 +58859,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
     ]
   ],
   "armeros": [
@@ -58645,6 +58957,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-167",
       "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-163",
+      "Artículo 163. Transferencia directa."
     ]
   ],
   "arma": [
@@ -58833,6 +59151,192 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title2",
+      "art-2",
+      "Artículo 2. Gradación de los honores."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-4",
+      "Artículo 4. Honores."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-7",
+      "Artículo 7. Homenaje a la Bandera."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-8",
+      "Artículo 8. Honores al titular de la Corona."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-11",
+      "Artículo 11. Honores a la Reina consorte o al consorte "
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-12",
+      "Artículo 12. Honores al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-13",
+      "Articulo 13. Honores a la Princesa o al Príncipe de Ast"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-14",
+      "Articulo 14. Honores a los Infantes de España."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-15",
+      "Artículo 15. Honores al Presidente del Gobierno."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-16",
+      "Artículo 16. Honores a autoridades del Estado."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-17",
+      "Artículo 17. Honores al Ministro de Defensa."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-18",
+      "Artículo 18. Honores a autoridades del Ministerio de De"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-19",
+      "Artículo 19. Honores al Jefe de Estado Mayor de la Defe"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-20",
+      "Artículo 20. Honores a oficiales generales."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-21",
+      "Artículo 21. Honores a autoridades extranjeras."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-22",
+      "Artículo 22. Honores a autoridades de organizaciones in"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-23",
+      "Artículo 23. Honores a los jefes de representación dipl"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-24",
+      "Artículo 24. Honores a los jefes de representación dipl"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-25",
+      "Artículo 25. Normas generales en los actos militares."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-29",
+      "Artículo 29. Visitas a unidades."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title5",
+      "art-35",
+      "Artículo 35. Honores militares a rendir por la Guardia "
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-37",
+      "Artículo 37. Honores fúnebres."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-33",
+      "Artículo 33. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
     ]
   ],
   "artificieros": [
@@ -62055,6 +62559,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-29",
       "Artículo 29. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "arribazones": [
@@ -62223,6 +62733,114 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-20",
+      "Artículo 20. Artículos pirotécnicos con una finalidad e"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-22",
+      "Artículo 22. Talleres de fabricación de artículos pirot"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligaciones relativas a los depósitos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-102",
+      "Artículo 102. Vehículos que transportan artificios de p"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-114",
+      "Artículo 114. Datos que deben figurar en el artículo, e"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-121",
+      "Artículo 121. Edades mínimas para la venta y puesta a d"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-122",
+      "Artículo 122. Venta y puesta a disposición de artículos"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-127",
+      "Artículo 127. Venta y puesta a disposición del público "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title8",
+      "art-141",
+      "Artículo 141. Uso de los artículos pirotécnicos de las "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title8",
+      "art-143",
+      "Artículo 143. Uso de artificios pirotécnicos no puestos"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-146",
+      "Artículo 146. Registro oficial de importadores."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-147",
+      "Artículo 147. Permiso previo de circulación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-195",
+      "Artículo 195. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-202",
+      "Artículo 202. Competencias."
     ]
   ],
   "arrendare": [
@@ -62239,6 +62857,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title22",
       "art-263",
       "Artículo 263."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "arrancarles": [
@@ -62275,6 +62899,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title36",
       "art-612",
       "Artículo 612."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "archivarla": [
@@ -62429,6 +63059,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-38",
       "Artículo 38. Personal mínimo."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title2",
+      "art-3",
+      "Artículo 3. Reglas generales."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-7",
+      "Artículo 7. Homenaje a la Bandera."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-32",
+      "Artículo 32. Izado y arriado de estandartes e insignias"
     ]
   ],
   "articuo": [
@@ -62653,6 +63301,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-103",
       "Artículo 103. Almacenamiento en armerías, empresas de s"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-103",
+      "Artículo 103. Almacenamiento en armerías, empresas de s"
     ]
   ],
   "armerias": [
@@ -62685,6 +63339,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-165",
       "Artículo 165. Otras transferencias."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-103",
+      "Artículo 103. Almacenamiento en armerías, empresas de s"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-165",
+      "Artículo 165. Transferencias sin autorización."
     ]
   ],
   "arrendarlo": [
@@ -62921,6 +63587,90 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Nomenclatura normalizada en la clasificació"
+    ]
+  ],
+  "arriandose": [
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-10",
+      "Artículo 10. Embarque en buque de la Armada."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-32",
+      "Artículo 32. Izado y arriado de estandartes e insignias"
+    ]
+  ],
+  "arbole": [
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-10",
+      "Artículo 10. Embarque en buque de la Armada."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-31",
+      "Artículo 31. Saludos a la voz y al cañón."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-32",
+      "Artículo 32. Izado y arriado de estandartes e insignias"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-33",
+      "Artículo 33. Devolución del saludo a la voz y al cañón."
+    ]
+  ],
+  "arbolaran": [
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-32",
+      "Artículo 32. Izado y arriado de estandartes e insignias"
+    ]
+  ],
+  "arriaran": [
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-32",
+      "Artículo 32. Izado y arriado de estandartes e insignias"
+    ]
+  ],
+  "ardiente": [
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
+    ]
+  ],
+  "armon": [
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
     ]
   ]
 };

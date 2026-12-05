@@ -2261,6 +2261,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-35",
+      "Artículo 35. Actuaciones iniciales."
     ]
   ],
   "edicto": [
@@ -8443,6 +8449,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-6",
       "Artículo 6. Jubilación parcial."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-121",
+      "Artículo 121. Edades mínimas para la venta y puesta a d"
     ]
   ],
   "edificio": [
@@ -13465,6 +13477,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-27",
       "Artículo 27. Valoración del suelo en régimen de equidis"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-24",
+      "Artículo 24. Alteraciones en el entorno."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-79",
+      "Artículo 79. Alteraciones en el entorno."
     ]
   ],
   "editando": [

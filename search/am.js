@@ -8141,6 +8141,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-13",
       "Artículo 13. Cese de actividad, incapacidad temporal, m"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-259",
+      "Artículo 259. Objeto de la memoria."
     ]
   ],
   "ambientales": [
@@ -10727,6 +10733,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-2201-1995-de-2",
+      "Artículo quinto. Modificación del Real Decreto 2201/199"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-sexto-modificacion-del-real-decreto-1427-1997-de-15",
+      "Artículo sexto. Modificación del Real Decreto 1427/1997"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-68",
+      "Artículo 68. Autorización de depósitos de productos ter"
     ]
   ],
   "ampliar": [
@@ -12917,6 +12941,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-32",
+      "Artículo 32. Inspecciones de los talleres."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-88",
+      "Artículo 88. Inspecciones de los depósitos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-152",
+      "Artículo 152. Solicitud de autorización de tránsito de "
     ]
   ],
   "ampliaciones": [
@@ -14125,6 +14167,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title6",
+      "art-14",
+      "Artículo 14. Aplicación a las entidades locales."
     ]
   ],
   "amplien": [
@@ -14731,6 +14779,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-13",
       "Artículo 13. Condiciones de prescripción."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-13",
+      "Artículo 13. Limitaciones de acceso público a los datos"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-172",
+      "Artículo 172. Guía de circulación."
     ]
   ],
   "ampliarse": [
@@ -17109,6 +17169,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Unidades con períodos de baja densidad de t"
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
+      "Artículo primero. Modificación de la Ley 3/2004, de 29 "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-535-bis",
+      "Artículo 535 bis. Sociedad cotizada con propósito para "
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de apoyo a la reducción de jornada."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-duodecimo-modificacion-del-real-decreto-888-2006-de",
+      "Artículo duodécimo. Modificación del Real Decreto 888/2"
     ]
   ],
   "amortizar": [
@@ -17369,6 +17453,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-20",
       "Artículo 20. Asignación de destinos en ausencia de peti"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-157",
+      "Artículo 157. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-342",
+      "Artículo 342. La obligación de amortizar."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-411",
+      "Artículo 411. Reducción del capital y reservas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-535-quater",
+      "Artículo 535 quater. Especialidades de las sociedades c"
     ]
   ],
   "ambulancia": [
@@ -20353,6 +20461,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-82",
       "Artículo 82. Memoria consolidada."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-40-ter",
+      "Artículo 40 ter. Aportaciones."
     ]
   ],
   "amplie": [
@@ -20645,6 +20759,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-48",
       "Artículo 48. Secuencia y reglas especiales de la recapi"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-84",
+      "Artículo 84. Reintegración de la sociedad."
     ]
   ],
   "amortizados": [
@@ -20815,6 +20935,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-6",
       "Artículo 6. Retribución de la actividad de transporte d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-496",
+      "Artículo 496. Representación de las acciones de socieda"
     ]
   ],
   "amueblados": [
@@ -21517,6 +21643,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-170",
+      "Artículo 170. Documentación exigida."
     ]
   ],
   "amparara": [
@@ -21839,6 +21971,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-424-ter",
+      "Artículo 424 ter. Derecho de voto."
     ]
   ],
   "ampliatorio": [
@@ -21987,6 +22125,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-10",
       "Artículo 10. Metas de rendimiento en materia de segurid"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title2",
+      "art-6",
+      "Artículo 6. Normas a cumplir en el establecimiento de i"
     ]
   ],
   "ampararan": [
@@ -22611,6 +22755,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Contratos temporales."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-1",
+      "Artículo 1. Contratos temporales."
     ]
   ],
   "amenazados": [
@@ -23225,6 +23375,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-127",
+      "Artículo 127. Venta y puesta a disposición del público "
     ]
   ],
   "amenazada": [
@@ -24599,6 +24755,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Permiso de investigación."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-7",
+      "Artículo 7. Tramitación y documentación."
     ]
   ],
   "amortizadas": [
@@ -24757,6 +24919,72 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-141",
+      "Artículo 141. Amortización o enajenación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-145",
+      "Artículo 145. Obligación de enajenar."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-157",
+      "Artículo 157. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-335",
+      "Artículo 335. Exclusión del derecho de oposición."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-341",
+      "Artículo 341. Bonos de disfrute."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-342",
+      "Artículo 342. La obligación de amortizar."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-357",
+      "Artículo 357. Protección de los acreedores de las socie"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-358",
+      "Artículo 358. Escritura pública de reducción del capita"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-422",
+      "Artículo 422. Facultad y obligación de convocar la asam"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-431",
+      "Artículo 431. Repetición de intereses."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-501",
+      "Artículo 501. Amortización de acciones rescatables."
     ]
   ],
   "amparadas": [
@@ -25418,6 +25646,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title2",
+      "art-10",
+      "Artículo 10. Catálogo."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title2",
       "art-10",
       "Artículo 10. Catálogo."
@@ -26174,6 +26408,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title3",
+      "art-47",
+      "Artículo 47. Tormentas."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-7333",
       "title3",
       "art-47",
       "Artículo 47. Tormentas."
@@ -27375,6 +27621,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-28",
       "Artículo 28. Funciones de la Administración General del"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "america": [
@@ -29705,6 +29957,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-9",
       "Artículo 9. Sistemas interactivos de información."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ampliandolas": [
@@ -30023,6 +30281,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Plazos de vigencia de la línea financiera."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-501",
+      "Artículo 501. Amortización de acciones rescatables."
     ]
   ],
   "amosita": [
@@ -30117,6 +30381,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ],
   "ambientacion": [
@@ -30243,6 +30513,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-duodecimo-modificacion-del-real-decreto-888-2006-de",
+      "Artículo duodécimo. Modificación del Real Decreto 888/2"
     ]
   ],
   "amamanten": [
@@ -31019,6 +31295,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-octavo",
       "Artículo octavo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-430",
+      "Artículo 430. Rescate."
     ]
   ],
   "american": [
@@ -31087,6 +31369,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Limitación a las amortizaciones fiscalmente"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-100",
+      "Artículo 100. Privilegio en caso de reducción de capita"
     ]
   ],
   "aminoracion": [
@@ -31161,6 +31449,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-95",
       "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-bis",
+      "Artículo 529 bis. Carácter necesario del consejo de adm"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "amaraje": [
@@ -31242,6 +31542,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -31801,6 +32107,38 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ]
+  ],
+  "amortizan": [
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-356",
+      "Artículo 356. Reembolso."
+    ]
+  ],
+  "amenazaran": [
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ]
+  ],
+  "amplification": [
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "amplificar": [
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

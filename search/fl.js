@@ -1731,6 +1731,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
     ]
   ],
   "flujos": [
@@ -4771,6 +4783,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-25",
       "Artículo 25. Objetivos de la Red de Áreas Marinas Prote"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-196",
+      "Artículo 196. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-197",
+      "Artículo 197. Infracciones muy graves."
     ]
   ],
   "flagrante": [
@@ -5525,6 +5561,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Condiciones para la realización de las infr"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-180",
+      "Artículo 180. Regulación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-188",
+      "Artículo 188. Competencias en transporte fluvial y emba"
     ]
   ],
   "flujo": [
@@ -6409,6 +6457,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-62",
       "Artículo 62. Conversión a euros de cuentas anuales con "
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title3",
+      "art-8",
+      "Artículo 8. Mapas de peligrosidad por inundación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-262",
+      "Artículo 262. Contenido del informe de gestión."
     ]
   ],
   "fluviales": [
@@ -6723,6 +6789,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-7",
       "Artículo 7. Entidades suscriptoras."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios rectores y objetivos."
     ]
   ],
   "fletamento": [
@@ -8411,6 +8483,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "flotacion": [
@@ -8587,6 +8665,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen especial de las embarcaciones de re"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "fluido": [
@@ -8907,6 +8991,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-4",
       "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "flexibilizarse": [
@@ -10837,6 +10927,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "flavescencia": [
@@ -11035,6 +11143,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "florida": [

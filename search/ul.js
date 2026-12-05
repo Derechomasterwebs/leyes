@@ -4653,6 +4653,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-73",
       "Artículo 73. Autorización de un depósito de productos t"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorizaciones de taller."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-73",
+      "Artículo 73. Autorización de un depósito de productos t"
     ]
   ],
   "ulteriores": [
@@ -5489,6 +5501,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-64",
       "Artículo 64. Supresión de la deducción por nacimiento o"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-7",
+      "Artículo 7. Prohibición de identidad."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title4",
+      "art-6",
+      "Artículo 6. Supresión de la deducción por nacimiento o "
     ]
   ],
   "ultimaran": [
@@ -6367,6 +6391,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-38",
+      "Artículo 38. Caducidad de las autorizaciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-75",
+      "Artículo 75. Caducidad de las autorizaciones."
     ]
   ],
   "ultraperiferica": [
@@ -6961,6 +6997,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title20",
       "art-484",
       "Artículo 484."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-44",
+      "Artículo 44. Devolución del expediente al instructor."
     ]
   ],
   "ultraactividad": [
@@ -7129,6 +7171,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-6",
       "Artículo 6. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ultrarrapidas": [
@@ -7249,6 +7297,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "ultimandose": [

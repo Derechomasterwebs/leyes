@@ -31131,6 +31131,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-49",
+      "Artículo 49. Análisis de las muestras."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de los convenios colectivos."
     ]
   ],
   "desarrollara": [
@@ -65713,6 +65731,48 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Contrato para el fomento de la contratación"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-43",
+      "Artículo 43. Depósito del programa."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-262",
+      "Artículo 262. Contenido del informe de gestión."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-282",
+      "Artículo 282. Cierre registral."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-283",
+      "Artículo 283. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-471",
+      "Artículo 471. Publicidad del proyecto de constitución."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-539",
+      "Artículo 539. Instrumentos especiales de información."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-3",
+      "Artículo 3. Contrato de fomento de la contratación inde"
     ]
   ],
   "determinen": [
@@ -68292,6 +68352,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title1",
+      "art-1",
+      "Artículo 1. Contratos temporales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-261",
+      "Artículo 261. Memoria abreviada."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title1",
       "art-1",
       "Artículo 1. Contratos temporales."
@@ -78353,6 +78431,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Intermediación laboral."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-174",
+      "Artículo 174. Competencias."
     ]
   ],
   "denominarse": [
@@ -78643,6 +78727,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-92",
+      "Artículo 92. La acción como valor mobiliario."
     ]
   ],
   "defender": [
@@ -80955,6 +81045,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-47",
+      "Artículo 47. Tormentas."
     ]
   ],
   "desarrollarlas": [
@@ -81005,6 +81101,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Lanzamiento de objetos o rociado, remolque,"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "debida": [
@@ -85931,6 +86033,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-129",
       "Artículo 129. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-83",
+      "Artículo 83. Efectos de la mora."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title6",
+      "art-14",
+      "Artículo 14. Aplicación a las entidades locales."
     ]
   ],
   "desempeno": [
@@ -96965,6 +97079,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-18",
       "Artículo 18. Compromiso inicial."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title2",
+      "art-3",
+      "Artículo 3. Reglas generales."
     ]
   ],
   "deliberada": [
@@ -97219,6 +97339,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-33",
       "Artículo 33. Incineración en el mar."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "detencion": [
@@ -98153,6 +98279,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desembarque": [
@@ -98713,6 +98845,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-6",
+      "Artículo 6. Ceremonial en buques de la Armada."
     ]
   ],
   "deficiente": [
@@ -102281,6 +102419,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-81",
       "Artículo 81. Conceptos y definiciones del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desempene": [
@@ -108309,6 +108453,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-262",
+      "Artículo 262. Contenido del informe de gestión."
     ]
   ],
   "desconocidos": [
@@ -111847,6 +112003,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-119",
       "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-49",
+      "Artículo 49. Análisis de las muestras."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-bis",
+      "Artículo 529 bis. Carácter necesario del consejo de adm"
     ]
   ],
   "destruidos": [
@@ -113051,6 +113219,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-21",
       "Artículo 21. Inspecciones."
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
+      "Artículo primero. Modificación de la Ley 3/2004, de 29 "
     ]
   ],
   "demanda": [
@@ -117029,6 +117203,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-14",
       "Artículo 14. Políticas de empleo y Agencias de colocaci"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-3",
+      "Artículo 3. Contrato de fomento de la contratación inde"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title3",
+      "art-10",
+      "Artículo 10. Bonificaciones de cuotas por la contrataci"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title3",
+      "art-11",
+      "Artículo 11. Bonificaciones de cuotas en los contratos "
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title4",
+      "art-14",
+      "Artículo 14. Agencias de colocación."
     ]
   ],
   "desarrollados": [
@@ -123067,6 +123271,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-13",
       "Artículo 13. Servicios Públicos de Empleo."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-3",
+      "Artículo 3. Contrato de fomento de la contratación inde"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de apoyo a la reducción de jornada."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title4",
+      "art-13",
+      "Artículo 13. Servicios Públicos de Empleo."
     ]
   ],
   "destinada": [
@@ -124151,6 +124373,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-32",
       "Artículo 32. Inspección, supervisión de actividades y m"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-135",
+      "Artículo 135. Inspecciones."
     ]
   ],
   "desagregados": [
@@ -133707,6 +133935,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "denominaciones": [
@@ -138121,6 +138361,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-16",
       "Artículo 16. Clases de colegiados."
+    ],
+    [
+      "BOE-A-2010-8191",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2010-7796",
+      "title1",
+      "art-7",
+      "Artículo 7. El Patronato."
     ]
   ],
   "destete": [
@@ -145367,6 +145619,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-224",
+      "Artículo 224. Supuestos especiales de cese de administr"
     ]
   ],
   "depende": [
@@ -152659,6 +152917,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Dispensa de la obligación de consolidar de "
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito."
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title5",
+      "art-11",
+      "Artículo 11. Acceso a la información."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "deudoras": [
@@ -153017,6 +153293,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Información."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
     ]
   ],
   "despejada": [
@@ -153477,6 +153759,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-12",
       "Artículo 12. Garantía financiera."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-192",
+      "Artículo 192. Zona de carga y descarga."
     ]
   ],
   "desea": [
@@ -160651,6 +160939,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-84",
       "Artículo 84. Información segmentada."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-249",
+      "Artículo 249. Delegación de facultades del consejo de a"
     ]
   ],
   "definitivo": [
@@ -164995,6 +165289,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-13",
       "Artículo 13. Límites de emisión de las cédulas de inter"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
     ]
   ],
   "democraticos": [
@@ -168915,6 +169215,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-22",
       "Artículo 22. Aportaciones procedentes de fuentes natura"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-20",
+      "Artículo 20. Artículos pirotécnicos con una finalidad e"
     ]
   ],
   "definirse": [
@@ -169103,6 +169409,54 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 54/1997, de 27 de no"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-29",
+      "Artículo 29. Personal."
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación de nuevas especialidades."
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación de nuevas especialidades."
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación de nuevas especialidades."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación de nuevas especialidades."
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación de nuevas especialidades"
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación de nuevas especialidades."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
     ]
   ],
   "desee": [
@@ -173435,6 +173789,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-11",
       "Artículo 11. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-10",
+      "Artículo 10. Prórrogas de los permisos."
     ]
   ],
   "desestimatoria": [
@@ -181303,6 +181663,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-15",
       "Artículo 15. Lugares de realización de las prácticas."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "deriven": [
@@ -183693,6 +184059,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-144",
       "Artículo 144. Conflictos de interés."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "dedicado": [
@@ -184469,6 +184841,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Relevos."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
     ]
   ],
   "desempenada": [
@@ -185631,6 +186009,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-217",
+      "Artículo 217. Remuneración de los administradores."
     ]
   ],
   "despedido": [
@@ -185741,6 +186125,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-10",
+      "Artículo 10. Embarque en buque de la Armada."
     ]
   ],
   "dejada": [
@@ -186189,6 +186579,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-18",
       "Artículo 18. Límites a las modificaciones de los períod"
+    ],
+    [
+      "BOE-A-2010-5983",
+      "title1",
+      "art-2",
+      "Artículo 2. Garantía en la prestación de servicios de t"
     ]
   ],
   "desistimiento": [
@@ -188123,6 +188519,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "articulo-cuarenta-limite-y-clase-de-la-autorizacion",
       "Artículo cuarenta. Límite y clase de la autorización."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desaparecer": [
@@ -191753,6 +192155,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "descanso": [
@@ -197351,6 +197765,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-38",
       "Artículo 38. Cometidos, funciones y atribuciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-82",
+      "Artículo 82. Mora del accionista."
     ]
   ],
   "decaigan": [
@@ -198255,6 +198675,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-18",
+      "Artículo 18. Producción de la información geográfica y "
     ]
   ],
   "descontara": [
@@ -201785,6 +202211,90 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Suspensión del contrato y reducción de jorn"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-234",
+      "Artículo 234. Ámbito del poder de representación."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-7",
+      "Artículo 7. Suspensión del contrato y reducción de jorn"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-3099-1977-de-8-de",
+      "Artículo primero. Modificación Real Decreto 3099/1977, "
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-2291-1985-de-",
+      "Artículo segundo. Modificación del Real Decreto 2291/19"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1942-1993-de-",
+      "Artículo tercero. Modificación del Real Decreto 1942/19"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-septimo-modificacion-del-real-decreto-842-2002-de-2",
+      "Artículo séptimo. Modificación del Real Decreto 842/200"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
+      "Artículo noveno. Modificación del Real Decreto 837/2003"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-undecimo-modificacion-del-real-decreto-365-2005-de-",
+      "Artículo undécimo. Modificación del Real Decreto 365/20"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimoquinto-modificacion-del-real-decreto-223-2008",
+      "Artículo decimoquinto. Modificación del Real Decreto 22"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-8",
+      "Artículo 8. Comité de Evaluación. Informes propuesta de"
     ]
   ],
   "deduce": [
@@ -201895,6 +202405,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-26",
+      "Artículo 26. Archivo de actuaciones."
     ]
   ],
   "delegada": [
@@ -202997,6 +203519,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
     ]
   ],
   "desaparezca": [
@@ -203191,6 +203719,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "definitivamente": [
@@ -204155,6 +204689,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. El informe de la Inspección de Trabajo y S"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
     ]
   ],
   "declara": [
@@ -205899,6 +206439,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-129",
       "Artículo 129. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desobediencia": [
@@ -206261,6 +206807,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-195",
+      "Artículo 195. Infracciones leves."
     ]
   ],
   "devengados": [
@@ -211791,6 +212349,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-21",
       "Artículo 21. Inspecciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "decaeran": [
@@ -212335,6 +212899,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-77",
       "Artículo 77. Normas comunes al balance, la cuenta de pé"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-308",
+      "Artículo 308. Exclusión del derecho de preferencia."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-417",
+      "Artículo 417. Supresión del derecho de suscripción pref"
     ]
   ],
   "desaparicion": [
@@ -216987,6 +217563,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-98",
       "Artículo 98. Requisitos para la delegación de funciones"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-189",
+      "Artículo 189. Especialidades en el ejercicio de los der"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-521",
+      "Artículo 521. Participación a distancia."
     ]
   ],
   "decline": [
@@ -217879,6 +218467,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title4",
+      "art-15",
+      "Artículo 15. Geoportal de la Infraestructura de Informa"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-297",
+      "Artículo 297. Delegación en los administradores."
     ]
   ],
   "debates": [
@@ -224663,6 +225263,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias de los titulares de otros órga"
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-12",
+      "Artículo 12. Los Consejos Artísticos."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "dependen": [
@@ -230303,6 +230921,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Patrimonio aeroportuario."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-535-bis",
+      "Artículo 535 bis. Sociedad cotizada con propósito para "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-541",
+      "Artículo 541. Informe anual sobre remuneraciones de los"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-14",
+      "Artículo 14. Extinción de la responsabilidad."
     ]
   ],
   "desequilibrio": [
@@ -235163,6 +235799,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-42",
       "Artículo 42. Obligaciones de los responsables de las in"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "derivaren": [
@@ -235383,6 +236025,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Presunción de control."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-424",
+      "Artículo 424. Competencia de la asamblea."
     ]
   ],
   "desembolsos": [
@@ -235661,6 +236309,48 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas de apoyo a la resolución de una en"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-44",
+      "Artículo 44. Suscripción y desembolso de acciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-54",
+      "Artículo 54. Responsabilidad de los promotores."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-62",
+      "Artículo 62. Acreditación de la realidad de las aportac"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-80",
+      "Artículo 80. Aportaciones no dinerarias aplazadas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-81",
+      "Artículo 81. Los desembolsos pendientes."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-83",
+      "Artículo 83. Efectos de la mora."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-385",
+      "Artículo 385. Cobro de los créditos y pago de las deuda"
     ]
   ],
   "deliberar": [
@@ -236065,6 +236755,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Estructura."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-23",
+      "Artículo 23. Estatutos sociales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-160",
+      "Artículo 160. Competencia de la junta."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-245",
+      "Artículo 245. Organización y funcionamiento del consejo"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-sexies",
+      "Artículo 529 sexies. Presidente del consejo de administ"
     ]
   ],
   "decisorio": [
@@ -239997,6 +240711,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-11",
       "Artículo 11. Motivos para no comunicar información o in"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "delictivas": [
@@ -240191,6 +240911,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Servicios de seguridad competentes."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desproporcionada": [
@@ -240511,6 +241237,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-10",
       "Artículo 10. Plazos para el suministro de información e"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "descritos": [
@@ -241721,6 +242453,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-12",
       "Artículo 12. Remisión de oficio por parte del Reino de "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios de graduación de sanciones."
     ]
   ],
   "degradantes": [
@@ -241831,6 +242575,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de los internos."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "decomisados": [
@@ -242097,6 +242853,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. La Delegación del Gobierno para el Plan Nac"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "demostrada": [
@@ -242345,6 +243107,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Articulo 4. Criterios para la acreditación de los verif"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "degusten": [
@@ -243257,6 +244025,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Instalaciones requeridas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-3",
+      "Artículo 529 quindecies. Comisión de nombramientos y re"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-8",
+      "Artículo 8. Comité de Evaluación. Informes propuesta de"
     ]
   ],
   "desigualdades": [
@@ -245069,6 +245849,108 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-23",
+      "Artículo 23. Estatutos sociales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-44",
+      "Artículo 44. Suscripción y desembolso de acciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-56",
+      "Artículo 56. Causas de nulidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-78",
+      "Artículo 78. El desembolso del valor nominal de las par"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-79",
+      "Artículo 79. El desembolso mínimo del valor nominal de "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-80",
+      "Artículo 80. Aportaciones no dinerarias aplazadas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-81",
+      "Artículo 81. Los desembolsos pendientes."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-84",
+      "Artículo 84. Reintegración de la sociedad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-129",
+      "Artículo 129. Usufructo y derechos de preferencia."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-132",
+      "Artículo 132. Prenda de participaciones o de acciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-137",
+      "Artículo 137. Adquisición realizada por persona interpu"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-299",
+      "Artículo 299. Aumento con cargo a aportaciones dinerari"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-307",
+      "Artículo 307. Derecho de preferencia de segundo grado."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-309",
+      "Artículo 309. Boletín de suscripción de acciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-310",
+      "Artículo 310. Aumento incompleto en las sociedades de r"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-312",
+      "Artículo 312. El desembolso en los aumentos del capital"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-502",
+      "Artículo 502. Cálculo del valor de nuevas acciones some"
     ]
   ],
   "depositaria": [
@@ -245887,6 +246769,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-146",
       "Artículo 146. Separación del depositario."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-310",
+      "Artículo 310. Aumento incompleto en las sociedades de r"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-407",
+      "Artículo 407. Escritura pública."
     ]
   ],
   "derogadas": [
@@ -247365,6 +248259,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-22",
       "Artículo 22. Principios y requisitos de la prestación d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-231",
+      "Artículo 231. Personas vinculadas a los administradores"
     ]
   ],
   "delictivos": [
@@ -247853,6 +248753,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "detenidos": [
@@ -252869,6 +253775,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-204",
+      "Artículo 204. Acuerdos impugnables."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-duodecimo-modificacion-del-real-decreto-888-2006-de",
+      "Artículo duodécimo. Modificación del Real Decreto 888/2"
     ]
   ],
   "demarcaciones": [
@@ -254667,6 +255585,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias administrativas."
     ]
   ],
   "debidos": [
@@ -255389,6 +256313,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-80",
       "Artículo 80. Estado de cambios en el patrimonio neto co"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title5",
+      "art-14",
+      "Artículo 14. Coordinación con los planes hidrológicos d"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title2",
+      "art-3",
+      "Artículo 3. Reglas generales."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-8",
+      "Artículo 8. Información y formación de los trabajadores"
     ]
   ],
   "deleguen": [
@@ -256631,6 +257573,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Dispensa de la obligación de consolidar de "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-36",
+      "Artículo 36. Paralización de la actividad."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-92",
+      "Artículo 92. Paralización de la actividad."
     ]
   ],
   "deslinde": [
@@ -257871,6 +258831,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-119",
       "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-243",
+      "Artículo 243. Sistema de representación proporcional."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-35",
+      "Artículo 35. Actuaciones iniciales."
     ]
   ],
   "democracia": [
@@ -258607,6 +259579,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-72",
       "Artículo 72. Diferencias entre el valor consolidado de "
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos generales."
     ]
   ],
   "despilfarro": [
@@ -261115,6 +262093,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "demograficas": [
@@ -262641,6 +263637,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "depositados": [
@@ -264313,6 +265315,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-65",
       "Artículo 65. Contabilidad de coberturas de transaccione"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desamparados": [
@@ -265303,6 +266317,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Unidades con períodos de baja densidad de t"
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para la crianza de los pollos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-175",
+      "Artículo 175. Paradas."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "delegarla": [
@@ -265353,6 +266391,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-87",
       "Artículo 87. Controles de entrada y salida"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-10",
+      "Artículo 529 duovicies. Aprobación de las operaciones v"
     ]
   ],
   "declaran": [
@@ -267013,6 +268057,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones generales."
     ]
   ],
   "decimales": [
@@ -268057,6 +269107,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-11",
       "Artículo 11. Supervisión y seguimiento del Doctorado."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-508",
+      "Artículo 508. Entrega de las acciones en los aumentos d"
     ]
   ],
   "desestimar": [
@@ -271475,6 +272531,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-142",
       "Artículo 142. Reglamento interno de conducta."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-186",
+      "Artículo 186. Solicitud pública de representación en la"
     ]
   ],
   "derechohabientes": [
@@ -272349,6 +273411,48 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Inviolabilidad de los envíos postales."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-8",
+      "Artículo 8. Puesta en común de los datos geográficos y "
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
     ]
   ],
   "designarse": [
@@ -273163,6 +274267,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-30",
       "Artículo 30. Retribuciones del personal del Cuerpo Naci"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "desviaciones": [
@@ -274579,6 +275689,114 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-100",
       "Artículo 100. Recursos propios."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-46",
+      "Artículo 46. Boletín de suscripción."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-56",
+      "Artículo 56. Causas de nulidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-57",
+      "Artículo 57. Efectos de la declaración de nulidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-78",
+      "Artículo 78. El desembolso del valor nominal de las par"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-79",
+      "Artículo 79. El desembolso mínimo del valor nominal de "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-98",
+      "Artículo 98. Creación o emisión."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-100",
+      "Artículo 100. Privilegio en caso de reducción de capita"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-101",
+      "Artículo 101. Privilegio en la cuota de liquidación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-113",
+      "Artículo 113. Representación mediante títulos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-129",
+      "Artículo 129. Usufructo y derechos de preferencia."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-275",
+      "Artículo 275. Distribución de dividendos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-296",
+      "Artículo 296. El acuerdo de aumento."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-309",
+      "Artículo 309. Boletín de suscripción de acciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-310",
+      "Artículo 310. Aumento incompleto en las sociedades de r"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-330",
+      "Artículo 330. Regla de la prorrata."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-363",
+      "Artículo 363. Causas de disolución."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-392",
+      "Artículo 392. El derecho a la cuota de liquidación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-407",
+      "Artículo 407. Escritura pública."
     ]
   ],
   "descontaran": [
@@ -276639,6 +277857,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-63",
+      "Artículo 63. Aportaciones no dinerarias."
     ]
   ],
   "decidida": [
@@ -276773,6 +277997,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-28",
       "Artículo 28. Modificación de la Ley 7/1996, de 15 de en"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-380",
+      "Artículo 380. Separación de los liquidadores."
     ]
   ],
   "deducidas": [
@@ -277441,6 +278671,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-124",
       "Artículo 124. Información a suministrar por las Corpora"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-277",
+      "Artículo 277. Cantidades a cuenta de dividendos."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title6",
+      "art-14",
+      "Artículo 14. Aplicación a las entidades locales."
     ]
   ],
   "defina": [
@@ -279117,6 +280359,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-25-bis",
       "Artículo 25 bis. Obligaciones de información periódica "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
     ]
   ],
   "dejen": [
@@ -281209,6 +282457,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Confección, edición y distribución."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-541",
+      "Artículo 541. Informe anual sobre remuneraciones de los"
     ]
   ],
   "deficitaria": [
@@ -282177,6 +283431,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-541",
+      "Artículo 541. Informe anual sobre remuneraciones de los"
     ]
   ],
   "destinaran": [
@@ -284917,6 +286177,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-114",
+      "Artículo 114. Título de la acción."
     ]
   ],
   "desglosados": [
@@ -285213,6 +286479,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-15",
       "Artículo 15. Pago de las tasas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-518",
+      "Artículo 518. Información general previa a la junta."
     ]
   ],
   "destinatario": [
@@ -286903,6 +288175,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-26",
       "Artículo 26. Protección física de los transportes."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-7",
+      "Artículo 529 novodecies. Aprobación de la política de r"
     ]
   ],
   "descripciones": [
@@ -287175,6 +288453,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-29",
+      "Artículo 29. Personal."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title4",
+      "art-15",
+      "Artículo 15. Geoportal de la Infraestructura de Informa"
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito."
     ]
   ],
   "describa": [
@@ -287507,6 +288815,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Información obligatoria."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorización de conjuntos funcionales."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-2201-1995-de-2",
+      "Artículo quinto. Modificación del Real Decreto 2201/199"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-sexto-modificacion-del-real-decreto-1427-1997-de-15",
+      "Artículo sexto. Modificación del Real Decreto 1427/1997"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "desvirtue": [
@@ -288249,6 +289581,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-190",
+      "Artículo 190. Conflicto de intereses."
     ]
   ],
   "desembolsados": [
@@ -288619,6 +289957,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "designando": [
@@ -288951,6 +290295,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-6",
       "Artículo 6. La Junta Electoral. Composición y funciones"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-22",
+      "Artículo 22. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-ter-2",
+      "Artículo 529 terdecies. Comisiones del consejo de admin"
     ]
   ],
   "describen": [
@@ -291061,6 +292417,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-21",
+      "Artículo 21. Honores a autoridades extranjeras."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-22",
+      "Artículo 22. Honores a autoridades de organizaciones in"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-23",
+      "Artículo 23. Honores a los jefes de representación dipl"
     ]
   ],
   "decisiva": [
@@ -292439,6 +293813,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-29",
       "Artículo 29. Inspección de buques pesqueros con pabelló"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-429",
+      "Artículo 429. Ejecución de garantías."
     ]
   ],
   "desindexacion": [
@@ -294635,6 +296015,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Solicitudes de información e inteligencia."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido mínimo de la evaluación prelimina"
     ]
   ],
   "desestimado": [
@@ -296669,6 +298055,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-32",
       "Artículo 32. Vertido de desechos u otras materias desde"
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos generales."
     ]
   ],
   "dedicar": [
@@ -297585,6 +298977,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-15",
       "Artículo 15. Contenido."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-262",
+      "Artículo 262. Contenido del informe de gestión."
     ]
   ],
   "detallara": [
@@ -298199,6 +299603,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-bis",
+      "Artículo 529 bis. Carácter necesario del consejo de adm"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorizaciones de taller."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-73",
+      "Artículo 73. Autorización de un depósito de productos t"
     ]
   ],
   "desglosada": [
@@ -298669,6 +300091,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-130",
       "Artículo 130. Transferencias a Comunidades Autónomas co"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-541",
+      "Artículo 541. Informe anual sobre remuneraciones de los"
     ]
   ],
   "desglosara": [
@@ -299771,6 +301199,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Sujetos obligados a constituir el depósito "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-396",
+      "Artículo 396. Cancelación de los asientos registrales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-204",
+      "Artículo 204. Artículos pirotécnicos incautados."
     ]
   ],
   "devuelta": [
@@ -300423,6 +301863,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-6",
       "Artículo 6. Obligación de consolidar."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-44",
+      "Artículo 44. Suscripción y desembolso de acciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-71",
+      "Artículo 71. Publicidad de los informes."
     ]
   ],
   "decretarse": [
@@ -301263,6 +302715,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-23",
       "Artículo 23. Oferta de empleo público u otro instrument"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-8",
+      "Artículo 8. Inspecciones técnicas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-234",
+      "Artículo 234. Ámbito del poder de representación."
     ]
   ],
   "descriptivo": [
@@ -301463,6 +302933,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-9",
       "Artículo 9. Obligaciones en relación con las sospechas "
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-9",
+      "Artículo 9. La descripción de los datos y servicios geo"
     ]
   ],
   "defectuoso": [
@@ -302419,6 +303895,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-22",
       "Artículo 22. Aportaciones procedentes de fuentes natura"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-138",
+      "Artículo 138. Exención de responsabilidad."
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación exigible."
     ]
   ],
   "desprendieran": [
@@ -306427,6 +307915,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-45",
       "Artículo 45. Fecha de efectividad de la fusión y fecha "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-56",
+      "Artículo 56. Causas de nulidad."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-33",
+      "Artículo 33. Medidas cautelares."
     ]
   ],
   "descartados": [
@@ -307317,6 +308817,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
     ]
   ],
   "demande": [
@@ -308671,6 +310177,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-297",
       "Artículo 297. Extinción del contrato."
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-30-2007-de-30-de-oct",
+      "Artículo tercero. Modificación de la Ley 30/2007, de 30"
     ]
   ],
   "demandada": [
@@ -309201,6 +310713,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-30-2007-de-30-de-oct",
+      "Artículo tercero. Modificación de la Ley 30/2007, de 30"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-207",
+      "Artículo 207. Procedimiento de impugnación."
     ]
   ],
   "desperdicio": [
@@ -310237,6 +311761,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Visados obligatorios."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "descompuestos": [
@@ -312807,6 +314337,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-35",
+      "Artículo 35. Reclamaciones y retirada de medicamentos."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-51",
+      "Artículo 51. Retiradas por problemas de calidad."
     ]
   ],
   "destinandose": [
@@ -313363,6 +314905,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-6",
       "Artículo 6. Publicación de vacantes."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-30",
+      "Artículo 30. Guardia de honor."
     ]
   ],
   "desistir": [
@@ -314993,6 +316541,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejercicio de la función de visado por los c"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-197",
+      "Artículo 197. Derecho de información en la sociedad anó"
     ]
   ],
   "devastacion": [
@@ -316861,6 +318415,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title13",
       "art-37",
       "Artículo 37. Gestión, ordenación y funcionamiento del R"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-23",
+      "Artículo 23. Honores a los jefes de representación dipl"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-31",
+      "Artículo 31. Saludos a la voz y al cañón."
     ]
   ],
   "dedujese": [
@@ -317635,6 +319201,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-79",
       "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-407",
+      "Artículo 407. Escritura pública."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "detalla": [
@@ -318357,6 +319935,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "devengar": [
@@ -319555,6 +321139,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-18",
       "Artículo 18. Derecho a la protección de los envíos no e"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
     ]
   ],
   "despegue": [
@@ -320705,6 +322295,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-541",
+      "Artículo 541. Informe anual sobre remuneraciones de los"
     ]
   ],
   "depositante": [
@@ -320989,6 +322585,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-13",
       "Artículo 13. Constitución del depósito de publicaciones"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-280",
+      "Artículo 280. Calificación registral."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "delincuencia": [
@@ -321827,6 +323435,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-2085-1994-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 2085/199"
     ]
   ],
   "desnaturalizado": [
@@ -322049,6 +323669,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title16",
       "art-177-bis",
       "Artículo 177 bis."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desecado": [
@@ -322122,6 +323748,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title4",
+      "art-79",
+      "Artículo 79. Alteraciones en el entorno."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-24",
+      "Artículo 24. Alteraciones en el entorno."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title4",
       "art-79",
       "Artículo 79. Alteraciones en el entorno."
@@ -323169,6 +324807,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "demostraciones": [
@@ -323357,6 +325007,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-20",
+      "Artículo 20. Artículos pirotécnicos con una finalidad e"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-114",
+      "Artículo 114. Datos que deben figurar en el artículo, e"
     ]
   ],
   "desgravacion": [
@@ -326389,6 +328051,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-14",
       "Artículo 14. Reordenación de la actividad de Loterías y"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimo-modificacion-del-real-decreto-2267-2004-de-3",
+      "Artículo décimo. Modificación del Real Decreto 2267/200"
     ]
   ],
   "debieran": [
@@ -326733,6 +328407,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-15",
       "Artículo 15. Indemnizaciones y reembolsos."
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación exigible."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios de graduación de sanciones."
     ]
   ],
   "debian": [
@@ -328207,6 +329893,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-125",
       "Artículo 125. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desratizacion": [
@@ -330665,6 +332357,42 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-13",
       "Artículo 13. Contribuciones financieras de los producto"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-518",
+      "Artículo 518. Información general previa a la junta."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-septies",
+      "Artículo 527 septies. Libro registro especial de accion"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-decies",
+      "Artículo 527 decies. Transmisiones de las acciones por "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-undecies",
+      "Artículo 527 undecies. Beneficiario último de las accio"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-bis",
+      "Artículo 529 bis. Carácter necesario del consejo de adm"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-decies",
+      "Artículo 529 decies. Nombramiento y reelección de conse"
     ]
   ],
   "desglosado": [
@@ -330985,6 +332713,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Informe mensual."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
     ]
   ],
   "deterioradas": [
@@ -331285,6 +333019,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-18",
       "Artículo 18. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-2291-1985-de-",
+      "Artículo segundo. Modificación del Real Decreto 2291/19"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-2085-1994-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 2085/199"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimoquinto-modificacion-del-real-decreto-223-2008",
+      "Artículo decimoquinto. Modificación del Real Decreto 22"
     ]
   ],
   "descuente": [
@@ -332833,6 +334591,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-10",
       "Artículo 10. Transformación de una sociedad cooperativa"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-46",
+      "Artículo 46. Boletín de suscripción."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-117",
+      "Artículo 117. Sustitución de títulos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-474",
+      "Artículo 474. Transformación de una sociedad anónima ex"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-531",
+      "Artículo 531. Publicidad de los pactos parasociales."
     ]
   ],
   "destrezas": [
@@ -333153,6 +334935,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias que debe adquirir la doctorand"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "decir": [
@@ -334855,6 +336643,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimiento."
+    ],
+    [
+      "BOE-A-2010-8322",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-8322",
+      "title1",
+      "art-2",
+      "Artículo 2. Acceso a las Fuerzas y Cuerpos de Seguridad"
+    ],
+    [
+      "BOE-A-2010-8322",
+      "title1",
+      "art-3",
+      "Artículo 3. Provisión de destinos en las Fuerzas y Cuer"
     ]
   ],
   "decimoctava": [
@@ -335247,6 +337053,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-67",
       "Artículo 67. Deducción por inversión en vivienda habitu"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
     ]
   ],
   "desempenaba": [
@@ -336115,6 +337927,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Contratos temporales."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "depender": [
@@ -336297,6 +338115,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-46",
       "Artículo 46. Adquisición de la condición de reservista "
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "dejarlos": [
@@ -336481,6 +338305,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-13-1985-de-25-de-may",
       "Artículo primero. Modificación de la Ley 13/1985, de 25"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
     ]
   ],
   "decimocuarto": [
@@ -336609,6 +338445,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-8",
       "Artículo 8. Las Comisiones de Garantía Electoral."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimocuarto-modificacion-del-real-decreto-1416-200",
+      "Artículo decimocuarto. Modificación del Real Decreto 14"
     ]
   ],
   "decimoquinto": [
@@ -336755,6 +338603,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-22",
       "Artículo 22. Fecha de efectividad, fecha de cese y tiem"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimoquinto-modificacion-del-real-decreto-223-2008",
+      "Artículo decimoquinto. Modificación del Real Decreto 22"
     ]
   ],
   "delimitaran": [
@@ -337639,6 +339499,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones, peso y talla de las capturas."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-10",
+      "Artículo 10. Embarque en buque de la Armada."
     ]
   ],
   "desplazarse": [
@@ -338103,6 +339969,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "desplegarse": [
@@ -342719,6 +344591,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-182",
+      "Artículo 182. Asistencia telemática."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-300",
+      "Artículo 300. Aumento con cargo a aportaciones no diner"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-7",
+      "Artículo 529 novodecies. Aprobación de la política de r"
     ]
   ],
   "denunciarse": [
@@ -343335,6 +345225,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-54",
       "Artículo 54. Procedimiento sancionador y documentación "
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-45",
+      "Artículo 45. Contenido de la resolución."
     ]
   ],
   "derivacion": [
@@ -344623,6 +346519,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-10",
       "Artículo 10. Modificación de la Ley 55/2003, de 16 de d"
+    ],
+    [
+      "BOE-A-2010-11426",
+      "title1",
+      "art-3",
+      "Artículo 3. Acreditación de la cualificación específica"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
     ]
   ],
   "desplazado": [
@@ -345457,6 +347365,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title11",
       "art-223",
       "Artículo 223. Ejecución de una orden europea de investi"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "detenido": [
@@ -346496,6 +348410,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de los convenios colectivos."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title2",
       "art-6",
       "Artículo 6. Contenido de los convenios colectivos."
@@ -348879,6 +350799,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-72",
       "Artículo 72. Diferencias entre el valor consolidado de "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-27",
+      "Artículo 27. Ventajas de los fundadores de las sociedad"
     ]
   ],
   "declinado": [
@@ -349507,6 +351433,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-370",
+      "Artículo 370. Reactivación de la sociedad disuelta."
     ]
   ],
   "declararan": [
@@ -350447,6 +352379,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-enjuiciamiento-crim",
       "Artículo único. Modificación de la Ley de Enjuiciamient"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "declinando": [
@@ -351021,6 +352959,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-404",
+      "Artículo 404. Garantías de la emisión."
     ]
   ],
   "desagregarse": [
@@ -351091,6 +353035,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-17",
       "Artículo 17. Inclusión de un tercero en la autorización"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-22",
+      "Artículo 22. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title5",
+      "art-39-bis",
+      "Artículo 39 bis. Inclusión del tercero en la autorizaci"
     ]
   ],
   "despachar": [
@@ -351587,6 +353543,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-95",
       "Artículo 95. Tasas de la Propiedad Industrial: Marcas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-109",
+      "Artículo 109. Régimen de la transmisión forzosa."
     ]
   ],
   "desvirtuadas": [
@@ -351693,6 +353655,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas y entidades obligadas."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "declinara": [
@@ -352095,6 +354063,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-32",
       "Artículo 32. Disponibilidad de la información."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-159",
+      "Artículo 159. Junta general."
     ]
   ],
   "desestime": [
@@ -352901,6 +354875,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-36",
+      "Artículo 36. Paralización de la actividad."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-92",
+      "Artículo 92. Paralización de la actividad."
     ]
   ],
   "decisoria": [
@@ -353045,6 +355037,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-15",
       "Artículo 15. Junta Plenaria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-47",
+      "Artículo 47. Convocatoria de la junta constituyente."
     ]
   ],
   "debiere": [
@@ -354079,6 +356077,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-22",
       "Artículo 22. Principios y requisitos de la prestación d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-123",
+      "Artículo 123. Restricciones a la libre transmisibilidad"
     ]
   ],
   "decretara": [
@@ -354785,6 +356789,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-36",
       "Artículo 36. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "desiertas": [
@@ -356393,6 +358403,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-45",
       "Artículo 45. Aprobación de las candidaturas."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "descuido": [
@@ -356509,6 +358525,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
     ]
   ],
   "decretadas": [
@@ -356547,6 +358569,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title28",
       "art-622",
       "Artículo 622."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-33",
+      "Artículo 33. Medidas cautelares."
     ]
   ],
   "definiendo": [
@@ -356747,6 +358775,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-21",
       "Artículo 21. Aplicación de las tecnologías de la inform"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "desestimatorio": [
@@ -357965,6 +359999,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-2201-1995-de-2",
+      "Artículo quinto. Modificación del Real Decreto 2201/199"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-sexto-modificacion-del-real-decreto-1427-1997-de-15",
+      "Artículo sexto. Modificación del Real Decreto 1427/1997"
     ]
   ],
   "demostrativo": [
@@ -358505,6 +360557,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Polizones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desconcentrados": [
@@ -359301,6 +361359,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-17",
       "Artículo 17. Formatos, prescripción y dispensación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidades colaboradoras de la Administració"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-10",
+      "Artículo 10. Vigilancia de la salud."
     ]
   ],
   "decimocuarta": [
@@ -359753,6 +361823,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-261",
+      "Artículo 261. Memoria abreviada."
     ]
   ],
   "demorarse": [
@@ -361745,6 +363827,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-14",
       "Artículo 14. Funciones de los miembros de la Junta de G"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-238",
+      "Artículo 238. Acción social de responsabilidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-249-bis",
+      "Artículo 249 bis. Facultades indelegables."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-526",
+      "Artículo 526. Ejercicio del derecho de voto por adminis"
     ]
   ],
   "descentralizarse": [
@@ -362745,6 +364845,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Contratos temporales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-1",
+      "Artículo 1. Contratos temporales."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "deseado": [
@@ -363373,6 +365491,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-13",
       "Artículo 13. Constitución del depósito de publicaciones"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-16",
+      "Artículo 16. Contratación del socio único con la socied"
     ]
   ],
   "declarativa": [
@@ -363721,6 +365845,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-31",
       "Artículo 31. Certificaciones."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-8",
+      "Artículo 8. Comité de Evaluación. Informes propuesta de"
     ]
   ],
   "declarante": [
@@ -365519,6 +367649,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-100",
       "Artículo 100. Devolución de la resolución de libertad v"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
     ]
   ],
   "desconocido": [
@@ -365749,6 +367885,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-82",
       "Artículo 82. Admisión a negociación en bolsa."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "descriptiva": [
@@ -366519,6 +368661,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-7",
       "Artículo 7. Obligaciones de las organizaciones autoriza"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-25",
+      "Artículo 25. Solicitud de autorización de taller."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-29",
+      "Artículo 29. Modificaciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-69",
+      "Artículo 69. Solicitudes."
     ]
   ],
   "descendente": [
@@ -367211,6 +369371,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-22",
       "Artículo 22. Información y orientación."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "descarbonizacion": [
@@ -367951,6 +370117,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "desigualdad": [
@@ -369187,6 +371359,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-199",
+      "Artículo 199. Mayoría legal reforzada."
     ]
   ],
   "deportividad": [
@@ -369569,6 +371753,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-72",
       "Artículo 72. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-195",
+      "Artículo 195. Infracciones leves."
     ]
   ],
   "delimitaciones": [
@@ -369631,6 +371827,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-67",
       "Artículo 67. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-17",
+      "Artículo 17. El Sistema Cartográfico Nacional."
     ]
   ],
   "delimite": [
@@ -370783,6 +372985,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "describir": [
@@ -371034,6 +373242,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
     ],
     [
       "BOE-A-2010-15357",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8069",
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
@@ -371391,6 +373611,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-119",
       "Artículo 119. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidades colaboradoras de la Administració"
     ]
   ],
   "demostrables": [
@@ -373983,6 +376209,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Inscripción y publicación de los actos rela"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-354",
+      "Artículo 354. Informe del experto independiente."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-457",
+      "Artículo 457. Inscripción y publicación de los actos re"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-203",
+      "Artículo 203. Cartuchería incautada."
     ]
   ],
   "desburocratizacion": [
@@ -375051,6 +377295,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "decanas": [
@@ -377653,6 +379903,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-12",
       "Artículo 12. Actuaciones en el dominio público hidráuli"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "desarrollarlos": [
@@ -377879,6 +380135,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title3",
+      "art-9",
+      "Artículo 9. Mapas de riesgo de inundación."
     ]
   ],
   "degradacion": [
@@ -380149,6 +382411,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-61",
       "Artículo 61. Mínimo personal y familiar."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-107",
+      "Artículo 107. Régimen de la transmisión voluntaria por "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-183",
+      "Artículo 183. Representación voluntaria en la junta gen"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-187",
+      "Artículo 187. Inaplicabilidad de las restricciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desconocian": [
@@ -380187,6 +382473,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-20",
       "Artículo 20. Ejercicio, derechos, obligaciones y respon"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-237",
+      "Artículo 237. Carácter solidario de la responsabilidad."
     ]
   ],
   "desviarse": [
@@ -381065,6 +383357,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-69",
       "Artículo 69. Reducción por arrendamiento de vivienda."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-261",
+      "Artículo 261. Memoria abreviada."
     ]
   ],
   "devendra": [
@@ -381275,6 +383579,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Jubilación."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "desempleado": [
@@ -382259,6 +384575,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-58",
       "Artículo 58. Pérdida de la condición de sociedad asocia"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-257",
+      "Artículo 257. Balance y estado de cambios en el patrimo"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-258",
+      "Artículo 258. Cuenta de pérdidas y ganancias abreviada."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-262",
+      "Artículo 262. Contenido del informe de gestión."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-263",
+      "Artículo 263. Auditor de cuentas."
     ]
   ],
   "desembarco": [
@@ -383725,6 +386065,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-45",
       "Artículo 45. Pensiones del extinguido Seguro Obligatori"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "definiendose": [
@@ -384773,6 +387119,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-42",
       "Artículo 42. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "destilador": [
@@ -385757,6 +388109,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "descubriere": [
@@ -385961,6 +388319,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desechables": [
@@ -388117,6 +390481,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Solicitudes de información e inteligencia."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desagregaran": [
@@ -388667,6 +391037,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "defraudada": [
@@ -388783,6 +391159,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "debiese": [
@@ -389089,6 +391471,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-64",
+      "Artículo 64. Almacenes superficiales y semienterrados."
     ]
   ],
   "desalojo": [
@@ -390307,6 +392695,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-190",
+      "Artículo 190. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-231-bis",
+      "Artículo 231 bis. Operaciones intragrupo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-10",
+      "Artículo 529 duovicies. Aprobación de las operaciones v"
     ]
   ],
   "decidirse": [
@@ -390869,6 +393275,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-280",
+      "Artículo 280. Calificación registral."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales del fabricante, del "
     ]
   ],
   "despojado": [
@@ -390963,6 +393381,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-70",
+      "Artículo 70. Informe sustitutivo de los administradores"
     ]
   ],
   "desprenderse": [
@@ -391167,6 +393591,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "devolverlo": [
@@ -391261,6 +393691,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desestimare": [
@@ -391761,6 +394197,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "desaloje": [
@@ -391929,6 +394371,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-34",
       "Artículo 34. Cesión de muestras biológicas de origen hu"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desistieran": [
@@ -393273,6 +395721,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-27",
       "Artículo 27. Suministros eventuales y de temporada."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
     ]
   ],
   "despachare": [
@@ -393599,6 +396053,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-19",
       "Artículo 19. Sesión constitutiva."
+    ],
+    [
+      "BOE-A-2010-11086",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 13/1985, de 25 de ma"
     ]
   ],
   "devolverle": [
@@ -393879,6 +396339,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas de apoyo a la resolución de una en"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desalojar": [
@@ -395617,6 +398083,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Líneas de investigación vinculadas a la sob"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "deep": [
@@ -397535,6 +400007,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
     ]
   ],
   "desmontes": [
@@ -400733,6 +403211,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "descriptores": [
@@ -401011,6 +403495,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-541",
+      "Artículo 541. Informe anual sobre remuneraciones de los"
     ]
   ],
   "desglosaran": [
@@ -401763,6 +404253,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-36",
       "Artículo 36. Participación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-224",
+      "Artículo 224. Supuestos especiales de cese de administr"
     ]
   ],
   "devolverlos": [
@@ -404127,6 +406623,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-38",
       "Artículo 38. Plan de acción."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-quater-2",
+      "Artículo 529 quaterdecies. Comisión de auditoría."
     ]
   ],
   "descriptivos": [
@@ -404725,6 +407227,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-32",
       "Artículo 32. Concepto, estatutos sociales, capital soci"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-124",
+      "Artículo 124. Transmisiones mortis causa."
     ]
   ],
   "desviado": [
@@ -405217,6 +407725,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-decimoseptimo-introduccion-de-una-disposicion-final",
       "Artículo decimoséptimo. Introducción de una disposición"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "derecha": [
@@ -405585,6 +408099,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-5",
       "Artículo 5. Características de la receta médica oficial"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
     ]
   ],
   "delacion": [
@@ -405829,6 +408349,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "deforestacion": [
@@ -406501,6 +409027,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación requerida para el abanderami"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
     ]
   ],
   "desprecintado": [
@@ -407567,6 +410099,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-46",
       "Artículo 46. Reconocimiento contractual de la recapital"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "descarbonizado": [
@@ -408939,6 +411477,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "desembolsa": [
@@ -409065,6 +411615,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-10",
       "Artículo 10. Admisión de la demanda."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-230",
+      "Artículo 230. Régimen de imperatividad y dispensa."
     ]
   ],
   "dema": [
@@ -409347,6 +411903,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9-2",
       "Artículo 9. Diseño y construcción."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-23",
+      "Artículo 23. Estatutos sociales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
     ]
   ],
   "desconfianza": [
@@ -409813,6 +412381,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Entidades adheridas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-42",
+      "Artículo 42. Programa de fundación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-57",
+      "Artículo 57. Efectos de la declaración de nulidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-136",
+      "Artículo 136. Adquisición originaria por la sociedad an"
     ]
   ],
   "destacables": [
@@ -410117,6 +412703,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desvirtuada": [
@@ -410143,6 +412735,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-11-ter",
+      "Artículo 11 ter. Publicaciones en la página web."
     ]
   ],
   "desprovistos": [
@@ -410207,6 +412805,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Reducción de cargas administrativas en los "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-333",
+      "Artículo 333. Derecho estatutario de oposición."
     ]
   ],
   "decisoras": [
@@ -410583,6 +413187,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-10",
       "Artículo 10. Modificación de la Ley 55/2003, de 16 de d"
+    ],
+    [
+      "BOE-A-2010-11086",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 13/1985, de 25 de ma"
     ]
   ],
   "desarrollase": [
@@ -410753,6 +413363,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-80",
       "Artículo 80. Concepto, capital social y obligaciones fr"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-84",
+      "Artículo 84. Reintegración de la sociedad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-118",
+      "Artículo 118. Representación mediante anotaciones en cu"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-146",
+      "Artículo 146. Adquisiciones derivativas condicionadas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-309",
+      "Artículo 309. Boletín de suscripción de acciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-500",
+      "Artículo 500. Emisión de acciones rescatables."
     ]
   ],
   "detracciones": [
@@ -410808,6 +413448,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
@@ -410957,6 +413603,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-67",
       "Artículo 67. Deducción por inversión en vivienda habitu"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "detraerse": [
@@ -411289,6 +413941,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-36",
       "Artículo 36. Normas de inversión."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-140",
+      "Artículo 140. Adquisiciones derivativas permitidas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-146",
+      "Artículo 146. Adquisiciones derivativas condicionadas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-147",
+      "Artículo 147. Consecuencias de la infracción."
     ]
   ],
   "desglosadas": [
@@ -412845,6 +415515,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-35",
       "Artículo 35. Colocación de materias sobre el fondo mari"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-30",
+      "Artículo 30. Talleres en desuso."
     ]
   ],
   "demorada": [
@@ -413717,6 +416393,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-232",
       "Artículo 232. Embarque de mercancías peligrosas."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-193",
+      "Artículo 193. Vehículos."
     ]
   ],
   "detraccion": [
@@ -413845,6 +416527,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-42",
       "Artículo 42. Aplicación de resultados."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-47",
+      "Artículo 47. Ejecución de la sanción."
     ]
   ],
   "deliberado": [
@@ -415113,6 +417801,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-decimoctavo",
       "Artículo decimoctavo."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "dedica": [
@@ -415229,6 +417923,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "desalentar": [
@@ -416733,6 +419433,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-122",
       "Artículo 122. Comercialización de artículos pirotécnico"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
     ]
   ],
   "destinandolas": [
@@ -417111,6 +419817,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-33",
       "Artículo 33. Pago de la ayuda a los beneficiarios."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "detrayendolo": [
@@ -417397,6 +420109,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "decomisada": [
@@ -417477,6 +420195,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-6",
       "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-31",
+      "Artículo 31. Documentación."
     ]
   ],
   "desfigure": [
@@ -417643,6 +420367,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desmontaren": [
@@ -417965,6 +420695,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-192",
+      "Artículo 192. Zona de carga y descarga."
     ]
   ],
   "despacharan": [
@@ -418405,6 +421141,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-8",
       "Artículo 8. Modalidades de puesta a disposición de los "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-187",
+      "Artículo 187. Carga y descarga."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-191",
+      "Artículo 191. Disposiciones generales."
     ]
   ],
   "destaros": [
@@ -421737,6 +424485,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "desapareceran": [
@@ -422201,6 +424961,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "desembocado": [
@@ -422657,6 +425423,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title20",
       "art-393",
       "Artículo 393."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
     ]
   ],
   "desenlace": [
@@ -424171,6 +426943,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "deslindados": [
@@ -424470,6 +427248,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title4",
+      "art-64",
+      "Artículo 64. Almacenes superficiales y semienterrados."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title4",
       "art-64",
       "Artículo 64. Almacenes superficiales y semienterrados."
@@ -425159,6 +427943,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "detector": [
@@ -425967,6 +428757,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "deteriorado": [
@@ -426569,6 +429365,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-259-quinquies",
       "Artículo 259 quinquies. Plan integral de gestión del si"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "desalinizadas": [
@@ -428193,6 +431001,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "demostrabilidad": [
@@ -428363,6 +431177,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-51",
       "Artículo 51. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "denominarlas": [
@@ -428511,6 +431331,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-22",
       "Artículo 22. Consultas tripartitas."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "devenida": [
@@ -428537,6 +431363,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-23",
       "Artículo 23. Bajas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-39",
+      "Artículo 39. Sociedad devenida irregular."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-40",
+      "Artículo 40. Derecho del socio a instar la disolución."
     ]
   ],
   "defenderle": [
@@ -428887,6 +431725,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "descargaran": [
@@ -429169,6 +432013,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-14",
       "Artículo 14. Servidumbre de limitación de actividades."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
     ]
   ],
   "deslizante": [
@@ -429597,6 +432447,42 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-101",
       "Artículo 101. Contabilidad de los recursos propios."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-73",
+      "Artículo 73. Responsabilidad solidaria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-82",
+      "Artículo 82. Mora del accionista."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-85",
+      "Artículo 85. Responsabilidad en la transmisión de accio"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-114",
+      "Artículo 114. Título de la acción."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-130",
+      "Artículo 130. Usufructo de acciones no liberadas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-310",
+      "Artículo 310. Aumento incompleto en las sociedades de r"
     ]
   ],
   "desustancias": [
@@ -429753,6 +432639,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Juramento o promesa ante la Bandera de Espa"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
     ]
   ],
   "demandara": [
@@ -429929,6 +432821,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-95",
       "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "devuelven": [
@@ -430303,6 +433201,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-67",
       "Artículo 67. Trámites especiales para el ejercicio de l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-206",
+      "Artículo 206. Legitimación para impugnar."
     ]
   ],
   "desconcentradamente": [
@@ -430445,6 +433349,66 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-43",
       "Artículo 43. Tramitación de expedientes."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-3099-1977-de-8-de",
+      "Artículo primero. Modificación Real Decreto 3099/1977, "
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-2291-1985-de-",
+      "Artículo segundo. Modificación del Real Decreto 2291/19"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1942-1993-de-",
+      "Artículo tercero. Modificación del Real Decreto 1942/19"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-septimo-modificacion-del-real-decreto-842-2002-de-2",
+      "Artículo séptimo. Modificación del Real Decreto 842/200"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
+      "Artículo noveno. Modificación del Real Decreto 837/2003"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-undecimo-modificacion-del-real-decreto-365-2005-de-",
+      "Artículo undécimo. Modificación del Real Decreto 365/20"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimoquinto-modificacion-del-real-decreto-223-2008",
+      "Artículo decimoquinto. Modificación del Real Decreto 22"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "descalzas": [
@@ -431165,6 +434129,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Establecimiento del tipo para la determinac"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-540",
+      "Artículo 540. Informe anual de gobierno corporativo."
     ]
   ],
   "desposeerles": [
@@ -431205,6 +434175,60 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-24",
       "Artículo 24. Incorporación y relevos."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-8",
+      "Artículo 8. Honores al titular de la Corona."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-9",
+      "Artículo 9. Recepción y despedida."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-11",
+      "Artículo 11. Honores a la Reina consorte o al consorte "
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-12",
+      "Artículo 12. Honores al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-13",
+      "Articulo 13. Honores a la Princesa o al Príncipe de Ast"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-15",
+      "Artículo 15. Honores al Presidente del Gobierno."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-28",
+      "Artículo 28. Recibimientos y despedidas."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
     ]
   ],
   "declarandole": [
@@ -431987,6 +435011,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Reserva de posibilidades de pesca."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-218",
+      "Artículo 218. Remuneración mediante participación en be"
     ]
   ],
   "degraden": [
@@ -432761,6 +435791,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-122",
       "Artículo 122. Régimen de recursos en relación con actos"
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ],
   "destituidas": [
@@ -434263,6 +437299,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "delarticulo": [
@@ -434445,6 +437487,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desvalida": [
@@ -434489,6 +437537,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-105",
       "Artículo 105."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "dedicare": [
@@ -434637,6 +437691,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "detrajere": [
@@ -434693,6 +437753,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "derriben": [
@@ -434737,6 +437803,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title29",
       "art-348",
       "Artículo 348."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "derramando": [
@@ -434877,6 +437949,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title36",
       "art-607-bis",
       "Artículo 607 bis."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "deportaran": [
@@ -434915,6 +437993,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-12",
       "Artículo 12. Destrucción del tabaco crudo aprehendido."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "desestimarla": [
@@ -435263,6 +438347,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-16",
       "Artículo 16. Reglas comunes a las declaraciones y comun"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "desguazadas": [
@@ -435676,6 +438766,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title4",
       "art-83",
       "Artículo 83. Almacenes de productos terminados."
@@ -436751,6 +439847,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-56",
       "Artículo 56. Cantidades máximas permitidas."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-56",
+      "Artículo 56. Cantidades máximas permitidas."
     ]
   ],
   "descriptor": [
@@ -437201,6 +440303,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Personal en las situaciones de servicio act"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-12",
+      "Artículo 12. Honores al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-25",
+      "Artículo 25. Normas generales en los actos militares."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-28",
+      "Artículo 28. Recibimientos y despedidas."
     ]
   ],
   "desempatar": [
@@ -438081,6 +441201,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "detonador": [
@@ -438289,6 +441415,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-136",
       "Artículo 136. Adquisición de cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-104",
+      "Artículo 104. Carga y recarga de cartuchería por partic"
     ]
   ],
   "descartada": [
@@ -438927,6 +442059,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-101",
       "Artículo 101. Contabilidad de los recursos propios."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-152",
+      "Artículo 152. Consecuencias de la infracción."
     ]
   ],
   "demandad": [
@@ -439119,6 +442257,158 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-17",
       "Artículo 17. Modificación de los períodos de actividad "
+    ]
+  ],
+  "derrubios": [
+    [
+      "BOE-A-2010-11184",
+      "title3",
+      "art-9",
+      "Artículo 9. Mapas de riesgo de inundación."
+    ]
+  ],
+  "desembolsen": [
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-46",
+      "Artículo 46. Boletín de suscripción."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-309",
+      "Artículo 309. Boletín de suscripción de acciones."
+    ]
+  ],
+  "descendiera": [
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-358",
+      "Artículo 358. Escritura pública de reducción del capita"
+    ]
+  ],
+  "deslucieren": [
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ]
+  ],
+  "decomisan": [
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ]
+  ],
+  "deteriorando": [
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ]
+  ],
+  "desplazando": [
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "descansada": [
+    [
+      "BOE-A-2010-8188",
+      "title2",
+      "art-2",
+      "Artículo 2. Gradación de los honores."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-20",
+      "Artículo 20. Honores a oficiales generales."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-25",
+      "Artículo 25. Normas generales en los actos militares."
+    ]
+  ],
+  "despedira": [
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-4",
+      "Artículo 4. Honores."
+    ]
+  ],
+  "desatracar": [
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-10",
+      "Artículo 10. Embarque en buque de la Armada."
+    ]
+  ],
+  "desfilara": [
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-25",
+      "Artículo 25. Normas generales en los actos militares."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-28",
+      "Artículo 28. Recibimientos y despedidas."
+    ]
+  ],
+  "despida": [
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
+    ]
+  ],
+  "desfila": [
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
+    ]
+  ],
+  "destemplados": [
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
+    ]
+  ],
+  "declarandolas": [
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-33",
+      "Artículo 33. Medidas cautelares."
+    ]
+  ],
+  "destruira": [
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-204",
+      "Artículo 204. Artículos pirotécnicos incautados."
     ]
   ]
 };

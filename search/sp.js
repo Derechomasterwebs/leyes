@@ -286,5 +286,13 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "art-4",
       "Artículo 4. Producción de patata de siembra."
     ]
+  ],
+  "spac": [
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-535-bis",
+      "Artículo 535 bis. Sociedad cotizada con propósito para "
+    ]
   ]
 };

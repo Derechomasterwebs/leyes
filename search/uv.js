@@ -429,6 +429,12 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "uve": [
@@ -437,6 +443,22 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title2",
       "art-4",
       "Artículo 4. Emblemas y distintivos."
+    ]
+  ],
+  "uvc": [
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "uvb": [
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

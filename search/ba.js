@@ -8305,6 +8305,90 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen especial de las embarcaciones de re"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title2",
+      "art-1",
+      "Artículo 1. Símbolos y personalidades con derecho a hon"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title2",
+      "art-3",
+      "Artículo 3. Reglas generales."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-4",
+      "Artículo 4. Honores."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-6",
+      "Artículo 6. Ceremonial en buques de la Armada."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-7",
+      "Artículo 7. Homenaje a la Bandera."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-9",
+      "Artículo 9. Recepción y despedida."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-27",
+      "Artículo 27. Revista a la fuerza."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-28",
+      "Artículo 28. Recibimientos y despedidas."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-30",
+      "Artículo 30. Guardia de honor."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-37",
+      "Artículo 37. Honores fúnebres."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
     ]
   ],
   "basico": [
@@ -13567,6 +13651,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-9",
       "Artículo 9. Definición del buen estado ambiental."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-8",
+      "Artículo 529 vicies. Definición de operaciones vinculad"
     ]
   ],
   "basicas": [
@@ -14519,6 +14609,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title11",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "basica": [
@@ -18041,6 +18137,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-2-2012-de-2",
       "Artículo primero. Modificación de la Ley Orgánica 2/201"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "bajas": [
@@ -19437,6 +19545,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-16",
       "Artículo 16. Derecho preferente a centro."
+    ],
+    [
+      "BOE-A-2010-11183",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-11183",
+      "title1",
+      "art-3",
+      "Artículo 3. Indemnización por sacrificio obligatorio."
     ]
   ],
   "bay": [
@@ -23197,6 +23317,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "barcos": [
@@ -23541,6 +23667,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-33",
+      "Artículo 33. Devolución del saludo a la voz y al cañón."
     ]
   ],
   "basa": [
@@ -24185,6 +24317,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-33",
       "Artículo 33. Adquisición inversa."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-10",
+      "Artículo 529 duovicies. Aprobación de las operaciones v"
     ]
   ],
   "bastaran": [
@@ -25541,6 +25679,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-8",
       "Artículo 8. Dispensa de la obligación de consolidar por"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-411",
+      "Artículo 411. Reducción del capital y reservas."
     ]
   ],
   "bancarias": [
@@ -27539,6 +27683,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-11",
       "Artículo 11. Programas de seguimiento."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title3",
+      "art-10",
+      "Artículo 10. Disposiciones comunes a la cartografía de "
     ]
   ],
   "bastantes": [
@@ -27819,6 +27969,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-19",
       "Artículo 19. Suspensión y revocación de la autorización"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-bis",
+      "Artículo 529 bis. Carácter necesario del consejo de adm"
     ]
   ],
   "bastante": [
@@ -28535,6 +28691,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Acreditación de la instalación de los equip"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "basen": [
@@ -30329,6 +30491,48 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-9",
+      "Artículo 9. Recepción y despedida."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-28",
+      "Artículo 28. Recibimientos y despedidas."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-31",
+      "Artículo 31. Saludos a la voz y al cañón."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-37",
+      "Artículo 37. Honores fúnebres."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
     ]
   ],
   "baremo": [
@@ -34937,6 +35141,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Articulo 4. Criterios para la acreditación de los verif"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "bateas": [
@@ -35675,6 +35885,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 39/2010, de 22 de di"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
     ]
   ],
   "bajada": [
@@ -36079,6 +36301,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
     ]
   ],
   "basura": [
@@ -36789,6 +37023,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos generales."
     ]
   ],
   "bar": [
@@ -37139,6 +37379,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-43",
       "Artículo 43. Infracciones."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "ballenera": [
@@ -38839,6 +39085,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen especial de las embarcaciones de re"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-40",
+      "Artículo 40. Honores fúnebres a los miembros de las Fue"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
     ]
   ],
   "balancin": [
@@ -41545,6 +41815,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación a presentar."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-8",
+      "Artículo 8. Inspecciones técnicas."
     ]
   ],
   "bajadas": [
@@ -42553,6 +42829,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-93",
       "Artículo 93. Contenido del estudio básico de dinámica l"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido mínimo de la evaluación prelimina"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-7",
+      "Artículo 7. Elaboración de la evaluación preliminar del"
     ]
   ],
   "balizarlos": [
@@ -42811,6 +43099,14 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Manipulaciones prohibidas."
+    ]
+  ],
+  "bayoneta": [
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
     ]
   ]
 };

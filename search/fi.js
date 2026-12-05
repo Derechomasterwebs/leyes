@@ -46269,6 +46269,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-82",
       "Artículo 82. Memoria consolidada."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-227",
+      "Artículo 227. Deber de lealtad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-229",
+      "Artículo 229. Deber de evitar situaciones de conflicto "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-254",
+      "Artículo 254. Contenido de las cuentas anuales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-256",
+      "Artículo 256. Agrupación de partidas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-262",
+      "Artículo 262. Contenido del informe de gestión."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-268",
+      "Artículo 268. Objeto de la auditoria."
     ]
   ],
   "finalizado": [
@@ -48615,6 +48651,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-13",
       "Artículo 13. Procedimiento para presentar listas de can"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-532",
+      "Artículo 532. Legitimación para publicidad de los pacto"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-173",
+      "Artículo 173. Regulación."
     ]
   ],
   "firmado": [
@@ -56463,6 +56511,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-8",
       "Artículo 8. Inaplicación del régimen económico primado "
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-septimo-modificacion-del-real-decreto-842-2002-de-2",
+      "Artículo séptimo. Modificación del Real Decreto 842/200"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-duodecimo-modificacion-del-real-decreto-888-2006-de",
+      "Artículo duodécimo. Modificación del Real Decreto 888/2"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-31",
+      "Artículo 31. Certificado de idoneidad y puesta en march"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-74",
+      "Artículo 74. Certificado de idoneidad y puesta en march"
     ]
   ],
   "finiquito": [
@@ -56883,6 +56955,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-18",
       "Artículo 18. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-44",
+      "Artículo 44. Suscripción y desembolso de acciones."
     ]
   ],
   "firmas": [
@@ -57605,6 +57683,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-13",
       "Artículo 13. Procedimiento para presentar listas de can"
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos generales."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-48",
+      "Artículo 48. Toma de muestras."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-43",
+      "Artículo 43. Depósito del programa."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-114",
+      "Artículo 114. Título de la acción."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-280",
+      "Artículo 280. Calificación registral."
     ]
   ],
   "finaliza": [
@@ -61247,6 +61361,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-21",
       "Artículo 21. Adopción de acuerdos. Acta del Consejo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-284",
+      "Artículo 284. Publicación."
     ]
   ],
   "financieramente": [
@@ -61411,6 +61531,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-16",
       "Artículo 16. Responsabilidades del proveedor designado "
+    ],
+    [
+      "BOE-A-2010-5983",
+      "title1",
+      "art-2",
+      "Artículo 2. Garantía en la prestación de servicios de t"
     ]
   ],
   "firmante": [
@@ -61893,6 +62019,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Colegio profesional competente para visar l"
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
+      "Artículo primero. Modificación de la Ley 3/2004, de 29 "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-48",
+      "Artículo 48. Junta constituyente."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-19",
+      "Artículo 19. Inicio del procedimiento y derecho de defe"
     ]
   ],
   "fiscalizacion": [
@@ -74043,6 +74187,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-521",
+      "Artículo 521. Participación a distancia."
     ]
   ],
   "financien": [
@@ -75067,6 +75217,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1991-de-6-de-junio-",
       "Artículo único. Modificación de la Ley 19/1991, de 6 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-175",
+      "Artículo 175. Lugar de celebración."
     ]
   ],
   "filial": [
@@ -76055,6 +76211,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Representantes de las asociaciones profesio"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-295",
+      "Artículo 295. Modalidades del aumento."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-296",
+      "Artículo 296. El acuerdo de aumento."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-351",
+      "Artículo 351. Causas estatutarias de exclusión de socio"
     ]
   ],
   "figurado": [
@@ -80859,6 +81033,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-75",
       "Artículo 75. Formulación de cuentas anuales."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidades del director técnico."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-250",
+      "Artículo 250. Acta del consejo de administración."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-270",
+      "Artículo 270. Plazo para la emisión del informe."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-279",
+      "Artículo 279. Depósito de las cuentas."
     ]
   ],
   "filatelico": [
@@ -83445,6 +83643,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-determinacion-del-numero-maximo-de-fiscales-d",
       "Artículo único. Determinación del número máximo de fisc"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "finalizare": [
@@ -83713,6 +83917,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Inviolabilidad de los envíos postales."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "ficticios": [
@@ -84033,6 +84243,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-15",
       "Artículo 15. Discrepancias."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-381",
+      "Artículo 381. Interventores."
     ]
   ],
   "fiscalizara": [
@@ -85349,6 +85565,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-17",
+      "Artículo 17. Cualificación del director técnico."
     ]
   ],
   "fisicoquimicas": [
@@ -93625,6 +93847,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "fisionable": [
@@ -94559,6 +94787,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ficticias": [
@@ -94578,6 +94812,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -95011,6 +95251,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-98",
+      "Artículo 98. Almacenes auxiliares asociados a talleres."
     ]
   ],
   "fig": [

@@ -3285,6 +3285,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para el reconocimiento de ADSG."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-256",
+      "Artículo 256. Agrupación de partidas."
     ]
   ],
   "agente": [
@@ -7895,6 +7901,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios rectores y objetivos."
     ]
   ],
   "agricolas": [
@@ -9069,6 +9081,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-77",
       "Artículo 77. Normas comunes al balance, la cuenta de pé"
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
+      "Artículo primero. Modificación de la Ley 3/2004, de 29 "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-102",
+      "Artículo 102. Otros derechos."
     ]
   ],
   "agroalimentaria": [
@@ -13553,6 +13577,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "agricola": [
@@ -14993,6 +15023,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-6",
       "Artículo 6. Organizaciones autorizadas."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-17",
+      "Artículo 17. Principios inspiradores del procedimiento."
     ]
   ],
   "agrupen": [
@@ -15493,6 +15529,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-6",
       "Artículo 6. Concepto y número mínimo de accionistas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-243",
+      "Artículo 243. Sistema de representación proporcional."
     ]
   ],
   "agoten": [
@@ -19449,6 +19491,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-5",
       "Artículo 5. Asociaciones de reservistas."
+    ],
+    [
+      "BOE-A-2010-11086",
+      "title6",
+      "art-7",
+      "Artículo 7. Régimen fiscal."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-243",
+      "Artículo 243. Sistema de representación proporcional."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-256",
+      "Artículo 256. Agrupación de partidas."
     ]
   ],
   "agregada": [
@@ -20847,6 +20907,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
     ]
   ],
   "agravamiento": [
@@ -23911,6 +23977,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-51",
       "Artículo 51. Criterios aplicables."
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido."
     ]
   ],
   "agropecuarios": [
@@ -26517,6 +26589,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "agotaren": [
@@ -27051,6 +27129,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-28",
       "Artículo 28. Concepto y motivos de las comisiones de se"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "agrupado": [
@@ -30641,6 +30725,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Ayudas excepcionales por daños materiales."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "agravado": [
@@ -32265,6 +32355,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "agregue": [
@@ -32811,6 +32907,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-11",
       "Artículo 11. El Pleno del Observatorio de la Cadena Ali"
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "agronomico": [
@@ -34981,6 +35083,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-ter-3",
+      "Artículo 529 tervicies. Reglas de cálculo."
     ]
   ],
   "agronomicos": [
@@ -35247,6 +35355,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
+      "Artículo primero. Modificación de la Ley 3/2004, de 29 "
     ]
   ],
   "aglutina": [
@@ -36779,6 +36893,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Titulares del derecho a obtener la tarjeta "
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
+      "Artículo noveno. Modificación del Real Decreto 837/2003"
     ]
   ],
   "agrado": [

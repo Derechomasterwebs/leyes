@@ -2215,6 +2215,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-6",
+      "Artículo 6. Ceremonial en buques de la Armada."
     ]
   ],
   "atribuido": [
@@ -8317,6 +8323,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-211",
       "Artículo 211. Tramitación del procedimiento sancionador"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-12",
+      "Artículo 12. Criterios de graduación de sanciones."
     ]
   ],
   "atender": [
@@ -10837,6 +10849,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-14",
       "Artículo 14. Políticas de empleo y Agencias de colocaci"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title4",
+      "art-14",
+      "Artículo 14. Agencias de colocación."
     ]
   ],
   "atienden": [
@@ -11103,6 +11121,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-7",
       "Artículo 7. Estudios comprendidos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-169",
+      "Artículo 169. Competencia para la convocatoria."
     ]
   ],
   "atiendan": [
@@ -11435,6 +11459,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ],
   "atribucion": [
@@ -13041,6 +13071,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-11",
       "Artículo 11. Publicación y reclamaciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-84",
+      "Artículo 84. Reintegración de la sociedad."
     ]
   ],
   "atenuar": [
@@ -13364,6 +13400,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-4",
+      "Artículo 4. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
@@ -14143,6 +14191,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de los convenios colectivos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-233",
+      "Artículo 233. Atribución del poder de representación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-341",
+      "Artículo 341. Bonos de disfrute."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-4",
+      "Artículo 4. Movilidad geográfica."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de los convenios colectivos."
     ]
   ],
   "atribuyendose": [
@@ -14459,6 +14537,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-14",
       "Artículo 14. Reordenación de la actividad de Loterías y"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-102",
+      "Artículo 102. Otros derechos."
     ]
   ],
   "atribuira": [
@@ -14995,6 +15079,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-34",
       "Artículo 34. Adquisición del control sin transferir con"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-106",
+      "Artículo 106. Acondicionamiento de las materias reglame"
     ]
   ],
   "atribuyen": [
@@ -16247,6 +16337,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-107",
+      "Artículo 107. Régimen de la transmisión voluntaria por "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-308",
+      "Artículo 308. Exclusión del derecho de preferencia."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-325",
+      "Artículo 325. Destino del excedente."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-341",
+      "Artículo 341. Bonos de disfrute."
     ]
   ],
   "atendera": [
@@ -18563,6 +18677,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-8",
       "Artículo 8. Financiación de las ayudas excepcionales po"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-218",
+      "Artículo 218. Remuneración mediante participación en be"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-229",
+      "Artículo 229. Deber de evitar situaciones de conflicto "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-273",
+      "Artículo 273. Aplicación del resultado."
     ]
   ],
   "atribuirle": [
@@ -19757,6 +19889,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "atmosferico": [
@@ -19949,6 +20087,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-506",
+      "Artículo 506. Delegación de la facultad de excluir el d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-511",
+      "Artículo 511. Delegación de la facultad de excluir el d"
     ]
   ],
   "atmosfera": [
@@ -22057,6 +22207,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Complementos para pensiones inferiores a la"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-422",
+      "Artículo 422. Facultad y obligación de convocar la asam"
     ]
   ],
   "atribuibles": [
@@ -22553,6 +22709,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "atribuible": [
@@ -23149,6 +23311,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-69",
       "Artículo 69. Diferencias temporarias en consolidación."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "atribuyera": [
@@ -25575,6 +25743,60 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title5",
+      "art-17",
+      "Artículo 17. Ejecución de los programas de medidas."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-25",
+      "Artículo 25. Normas generales en los actos militares."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-180",
+      "Artículo 180. Regulación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-189",
+      "Artículo 189. Regulación."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-10",
+      "Artículo 10. Características y organización de los peri"
     ]
   ],
   "atribuyese": [
@@ -25779,6 +26001,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-38",
       "Artículo 38. Transporte de productos fitosanitarios."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-175",
+      "Artículo 175. Paradas."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-179",
+      "Artículo 179. Normas generales."
     ]
   ],
   "atenderan": [
@@ -26837,6 +27071,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-113",
       "Artículo 113. Infracciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "atendran": [
@@ -27187,6 +27427,54 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1942-1993-de-",
+      "Artículo tercero. Modificación del Real Decreto 1942/19"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-9",
+      "Artículo 9. Comité de Evaluación. Informes propuesta de"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-10",
+      "Artículo 10. Características y organización de los peri"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-11",
+      "Artículo 11. Características y organización de los peri"
     ]
   ],
   "atenuando": [
@@ -28497,6 +28785,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-6",
       "Artículo 6. Criterios generales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-51",
+      "Artículo 51. Controles de entrada y salida."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-60",
+      "Artículo 60. Controles de entrada y salida."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-94",
+      "Artículo 94. Controles de entrada y salida."
     ]
   ],
   "atentar": [
@@ -29089,6 +29395,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-10",
+      "Artículo 10. Vigilancia de la salud."
     ]
   ],
   "atraviesen": [
@@ -31055,6 +31373,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title2",
+      "art-6",
+      "Artículo 6. Normas a cumplir en el establecimiento de i"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicios interoperables de información ge"
     ]
   ],
   "atendiendose": [
@@ -31299,6 +31629,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-8",
       "Artículo 8. Organización y contenido del Registro estat"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-210",
+      "Artículo 210. Modos de organizar la administración."
     ]
   ],
   "ataque": [
@@ -31475,6 +31811,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "aterrizaje": [
@@ -31961,6 +32303,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "atuneros": [
@@ -32203,6 +32551,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-168",
       "Artículo 168. Normas generales."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-23",
+      "Artículo 23. Honores a los jefes de representación dipl"
     ]
   ],
   "atracada": [
@@ -34631,6 +34985,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-512",
+      "Artículo 512. Carácter obligatorio del reglamento de la"
     ]
   ],
   "atenido": [
@@ -35086,6 +35446,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -35907,6 +36273,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "atenidas": [
@@ -35937,6 +36309,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title22",
       "art-242",
       "Artículo 242."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "atendieran": [
@@ -35948,6 +36326,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -36385,6 +36769,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-191",
       "Artículo 191. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-191",
+      "Artículo 191. Disposiciones generales."
     ]
   ],
   "atadas": [
@@ -36507,6 +36897,14 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-5",
       "Artículo 5. Características de la receta médica oficial"
+    ]
+  ],
+  "atentaren": [
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ]
 };

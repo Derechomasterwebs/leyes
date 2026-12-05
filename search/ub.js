@@ -4211,6 +4211,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-8",
       "Artículo 8. Criterios adicionales para las partículas P"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-16",
+      "Artículo 16. Director técnico."
     ]
   ],
   "ubiquen": [
@@ -5005,6 +5011,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-16",
       "Artículo 16. Líneas preferenciales de crédito."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-100",
+      "Artículo 100. Medidas de seguridad ciudadana."
     ]
   ],
   "ubica": [
@@ -5463,6 +5475,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-5",
       "Artículo 5. Situación legal de cese de actividad."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "ubicada": [
@@ -7235,6 +7253,66 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-17",
       "Artículo 17. Derecho preferente a localidad o ámbito te"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-20",
+      "Artículo 20. Vacante y sustitución del director técnico"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de los laboratorios farmacéut"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title5",
+      "art-39-bis",
+      "Artículo 39 bis. Inclusión del tercero en la autorizaci"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title8",
+      "art-52",
+      "Artículo 52. Importación de medicamentos autorizados."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-9",
+      "Artículo 9. La descripción de los datos y servicios geo"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-33",
+      "Artículo 33. Frecuencia de las inspecciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-48",
+      "Artículo 48. Comunicación de accidentes."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-57",
+      "Artículo 57. Dirección del taller."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-86",
+      "Artículo 86. Comunicación de accidentes."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-89",
+      "Artículo 89. Frecuencia de las inspecciones."
     ]
   ],
   "ubicaran": [

@@ -6477,6 +6477,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-16",
       "Artículo 16. Líneas preferenciales de crédito."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quedara": [
@@ -9603,6 +9609,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-83",
+      "Artículo 83. Efectos de la mora."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-193",
+      "Artículo 193. Constitución de la junta de la sociedad a"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-194",
+      "Artículo 194. Quórum de constitución reforzado en casos"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-364",
+      "Artículo 364. Acuerdo de disolución."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-380",
+      "Artículo 380. Separación de los liquidadores."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-512",
+      "Artículo 512. Carácter obligatorio del reglamento de la"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-quinquies",
+      "Artículo 527 quinquies. Cómputo del voto por lealtad."
     ]
   ],
   "quejas": [
@@ -16701,6 +16749,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-20",
+      "Artículo 20. Vacante y sustitución del director técnico"
     ]
   ],
   "quedado": [
@@ -19997,6 +20051,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-125",
       "Artículo 125. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-230",
+      "Artículo 230. Régimen de imperatividad y dispensa."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-23",
+      "Artículo 23. Prueba."
     ]
   ],
   "quaterdecies": [
@@ -20095,6 +20161,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-quater-2",
+      "Artículo 529 quaterdecies. Comisión de auditoría."
     ]
   ],
   "quinquiesdecies": [
@@ -20715,6 +20787,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-7",
       "Artículo 7. Solicitudes de información e inteligencia."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-107",
+      "Artículo 107. Régimen de la transmisión voluntaria por "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
     ]
   ],
   "quisiera": [
@@ -21331,6 +21415,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-de-enjuiciamiento-cr",
       "Artículo primero. Modificación de la Ley de Enjuiciamie"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quebrantamiento": [
@@ -21735,6 +21825,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quebrantado": [
@@ -21879,6 +21975,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quedaren": [
@@ -21955,6 +22057,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-quater",
+      "Artículo 527 quater. Mayorías necesarias para su aproba"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-sexies",
+      "Artículo 527 sexies. Cláusula de extinción y eliminació"
     ]
   ],
   "quitas": [
@@ -22901,6 +23015,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-3",
       "Artículo 3. Declaración y autorización de aprovechamien"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-17",
+      "Artículo 17. Cualificación del director técnico."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "quimico": [
@@ -23989,6 +24127,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-3",
+      "Artículo 529 quindecies. Comisión de nombramientos y re"
     ]
   ],
   "quintuplo": [
@@ -25697,6 +25841,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-31",
       "Artículo 31. Condiciones de diseño, equipamiento, const"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "querida": [
@@ -25749,6 +25899,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-14",
       "Artículo 14. Concurrencia de subvenciones."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-31",
+      "Artículo 31. Propuesta y resolución."
     ]
   ],
   "quirurgico": [
@@ -25909,6 +26065,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title26",
       "art-8-5",
       "Artículo 8. Cimentaciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-310",
+      "Artículo 310. Aumento incompleto en las sociedades de r"
     ]
   ],
   "quemar": [
@@ -27151,6 +27313,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quincenas": [
@@ -27255,6 +27423,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title32",
       "art-468",
       "Artículo 468."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quedados": [
@@ -27459,6 +27633,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-quater-2",
+      "Artículo 529 quaterdecies. Comisión de auditoría."
     ]
   ],
   "quemados": [
@@ -27933,6 +28113,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "quintuple": [
@@ -27998,6 +28184,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
     ],
     [
       "BOE-A-2019-2363",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -28271,6 +28463,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-61",
       "Artículo 61. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-52",
+      "Artículo 52. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-61",
+      "Artículo 61. Normas relativas al desarrollo de la activ"
     ]
   ],
   "quebrada": [
@@ -28292,6 +28496,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
   "quedandoles": [
     [
       "BOE-A-2015-12054",
+      "title3",
+      "art-54",
+      "Artículo 54. Aprovisionamiento."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title3",
       "art-54",
       "Artículo 54. Aprovisionamiento."

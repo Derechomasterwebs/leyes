@@ -745,6 +745,12 @@ window.BOE_SEARCH_SHARDS["ww"] = {
       "title1",
       "art-5",
       "Artículo 5. Comunicación de la inclusión."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos previos y solicitud."
     ]
   ],
   "wwwx": [

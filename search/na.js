@@ -2129,6 +2129,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos exigidos a los tripulantes y per"
     ]
   ],
   "nacional": [
@@ -9099,6 +9105,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-18",
+      "Artículo 18. Producción de la información geográfica y "
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos exigidos a los tripulantes y per"
     ]
   ],
   "naval": [
@@ -9983,6 +10001,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-133",
       "Artículo 133. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-32",
+      "Artículo 32. Izado y arriado de estandartes e insignias"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-34",
+      "Artículo 34. Saludos entre buques de la Armada y plazas"
     ]
   ],
   "navieros": [
@@ -10867,6 +10897,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-14",
       "Artículo 14. Actuaciones derivadas de la resolución de "
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicios interoperables de información ge"
     ]
   ],
   "navegabilidad": [
@@ -14557,6 +14593,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Traslado del domicilio a otro Estado miembr"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-334",
+      "Artículo 334. Derecho de oposición de los acreedores de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-462",
+      "Artículo 462. Protección de los acreedores."
     ]
   ],
   "nacion": [
@@ -15857,6 +15905,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1136/2008, de"
+    ],
+    [
+      "BOE-A-2010-7796",
+      "title1",
+      "art-7",
+      "Artículo 7. El Patronato."
     ]
   ],
   "nauticos": [
@@ -16045,6 +16099,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-127",
+      "Artículo 127. Venta y puesta a disposición del público "
     ]
   ],
   "naciones": [
@@ -18831,6 +18897,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-4",
       "Artículo 4. Ejercicio del sufragio activo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-206",
+      "Artículo 206. Legitimación para impugnar."
     ]
   ],
   "nace": [
@@ -20269,6 +20341,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-64",
       "Artículo 64. Supresión de la deducción por nacimiento o"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title4",
+      "art-6",
+      "Artículo 6. Supresión de la deducción por nacimiento o "
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title4",
+      "art-7",
+      "Artículo 7. Supresión de la prestación económica de pag"
     ]
   ],
   "naturalmente": [
@@ -22127,6 +22211,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "naufrague": [
@@ -22685,6 +22775,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General del Instituto de Turismo "
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "naturally": [
@@ -23493,6 +23589,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "nac": [
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ]
 };

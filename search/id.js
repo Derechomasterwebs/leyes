@@ -2627,6 +2627,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación espacial."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-33",
+      "Artículo 33. Control de calidad."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "identicas": [
@@ -3403,6 +3415,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Lista positiva de materias básicas."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-97",
+      "Artículo 97. Igualdad de trato."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
     ]
   ],
   "identificara": [
@@ -10439,6 +10475,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-25",
       "Artículo 25. Planes de acción a corto plazo."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "idioma": [
@@ -13645,6 +13687,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-134",
+      "Artículo 134. Registros."
     ]
   ],
   "ideas": [
@@ -15283,6 +15331,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-19",
       "Artículo 19. Convocatorias."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "identica": [
@@ -17197,6 +17251,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación requerida para el abanderami"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-46",
+      "Artículo 46. Personal, señalización y locales de trabaj"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-58",
+      "Artículo 58. Personal y edificios del taller."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-84",
+      "Artículo 84. Señalización."
     ]
   ],
   "idoneo": [
@@ -17691,6 +17763,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-8",
       "Artículo 8. De la prescripción en la receta médica elec"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-40",
+      "Artículo 40. Registros de artículos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-77",
+      "Artículo 77. Registros."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-103",
+      "Artículo 103. Almacenamiento en armerías, empresas de s"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-134",
+      "Artículo 134. Registros."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-192",
+      "Artículo 192. Zona de carga y descarga."
     ]
   ],
   "ideologicas": [
@@ -18825,6 +18927,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-115",
       "Artículo 115. Obligaciones."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "identifique": [
@@ -20077,6 +20191,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-14",
       "Artículo 14. El número de depósito legal en las publica"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-10",
+      "Artículo 10. Vigilancia de la salud."
     ]
   ],
   "idiomas": [
@@ -20937,6 +21069,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-18",
       "Artículo 18. Derecho de concurrencia."
+    ],
+    [
+      "BOE-A-2010-11426",
+      "title1",
+      "art-4",
+      "Artículo 4. Formación pedagógica y didáctica."
     ]
   ],
   "idea": [
@@ -21417,6 +21555,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-114",
+      "Artículo 114. Título de la acción."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-309",
+      "Artículo 309. Boletín de suscripción de acciones."
     ]
   ],
   "identificador": [
@@ -21905,6 +22061,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-7",
       "Artículo 7. Coordinación en el Sistema Nacional de Salu"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-497",
+      "Artículo 497. Derecho a conocer la identidad de los acc"
     ]
   ],
   "identificables": [
@@ -24333,6 +24495,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ideales": [
@@ -24637,6 +24805,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title3",
+      "art-8",
+      "Artículo 8. Número de identificación."
     ]
   ],
   "identification": [
@@ -24781,6 +24955,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-unico-consideracion-como-genero-prohibido-de-determ",
       "Artículo único. Consideración como género prohibido de "
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-7",
+      "Artículo 7. Asignación de señales identificativas."
     ]
   ],
   "idi": [
@@ -25083,6 +25263,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Servicios Sociales "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "identificarlas": [
@@ -25215,6 +25401,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-497",
+      "Artículo 497. Derecho a conocer la identidad de los acc"
     ]
   ],
   "ideacion": [
@@ -25327,6 +25519,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-39",
       "Artículo 39. Secreto de las comunicaciones."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "idem": [

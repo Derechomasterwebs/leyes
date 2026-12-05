@@ -391,6 +391,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-10",
       "Artículo 10. Protocolo de comunicación de activación de"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title3",
+      "art-8",
+      "Artículo 8. Mapas de peligrosidad por inundación."
     ]
   ],
   "rias": [
@@ -1411,6 +1417,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title6",
+      "art-20",
+      "Artículo 20. Cooperación internacional."
     ]
   ],
   "riesgo": [
@@ -2731,6 +2755,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-6",
       "Artículo 6. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-148",
+      "Artículo 148. Exenciones."
     ]
   ],
   "rinones": [
@@ -6639,6 +6669,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-3",
+      "Artículo 3. Régimen legal."
     ]
   ],
   "riego": [
@@ -7561,6 +7597,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-25",
       "Artículo 25. Régimen contable."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-25",
+      "Artículo 25. Normas generales en los actos militares."
     ]
   ],
   "rija": [
@@ -7947,6 +7989,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-9",
       "Artículo 9. Dispensa de la obligación de consolidar de "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-405",
+      "Artículo 405. De la emisión de obligaciones en el extra"
     ]
   ],
   "rite": [
@@ -9301,6 +9349,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "riberas": [
@@ -10103,6 +10157,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-10",
       "Artículo 10. Elementos de calidad para la clasificación"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "riberenos": [
@@ -10947,6 +11007,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-11",
       "Artículo 11. Horario."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "rindan": [
@@ -11393,6 +11465,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
     ]
   ],
   "ribadeo": [
@@ -11409,6 +11487,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-21",
+      "Artículo 21. Honores a autoridades extranjeras."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-25",
+      "Artículo 25. Normas generales en los actos militares."
     ]
   ],
   "rigurosamente": [
@@ -12303,6 +12393,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-113",
       "Artículo 113. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2010-11415",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11415",
+      "title1",
+      "art-2",
+      "Artículo 2. Alcance y condiciones de la cesión. Atribuc"
     ]
   ],
   "rico": [
@@ -12706,6 +12808,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title10",
+      "art-177",
+      "Artículo 177. Regulación."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title10",
       "art-177",
       "Artículo 177. Regulación."

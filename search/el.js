@@ -6713,6 +6713,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Actualización de los importes máximos de fi"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "elaboracion": [
@@ -19513,6 +19531,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-59",
       "Artículo 59. Moneda funcional."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title4",
+      "art-12",
+      "Artículo 12. Ámbito territorial de los planes de gestió"
     ]
   ],
   "elaborada": [
@@ -20343,6 +20367,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-tercero-funciones",
       "Artículo tercero. Funciones."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-7",
+      "Artículo 7. Elaboración de la evaluación preliminar del"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title9",
+      "art-57",
+      "Artículo 57. Condiciones para la importación."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-18",
+      "Artículo 18. Producción de la información geográfica y "
     ]
   ],
   "electronicas": [
@@ -25509,6 +25551,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-26",
       "Artículo 26. Contaminación transfronteriza."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-7",
+      "Artículo 7. Elaboración de la evaluación preliminar del"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title3",
+      "art-10",
+      "Artículo 10. Disposiciones comunes a la cartografía de "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-308",
+      "Artículo 308. Exclusión del derecho de preferencia."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-467",
+      "Artículo 467. Nombramiento de experto o expertos que ha"
     ]
   ],
   "elegir": [
@@ -26854,6 +26920,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
@@ -28519,6 +28603,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-6",
       "Artículo 6. Obligación de consolidar."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title3",
+      "art-10",
+      "Artículo 10. Disposiciones comunes a la cartografía de "
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios rectores y objetivos."
     ]
   ],
   "electoral": [
@@ -34549,6 +34645,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-30",
       "Artículo 30. Forma y contenido mínimo del contrato."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-504",
+      "Artículo 504. Régimen de exclusión del derecho de suscr"
     ]
   ],
   "eluda": [
@@ -34705,6 +34807,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-de-la-ley",
       "Artículo único. Modificación del Reglamento general de "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
     ]
   ],
   "elabora": [
@@ -36641,6 +36749,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-47",
       "Artículo 47. Régimen del reservista de especial disponi"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-48",
+      "Artículo 48. Junta constituyente."
     ]
   ],
   "eligen": [
@@ -38297,6 +38411,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-24",
       "Artículo 24. Planes de mejora de calidad del aire."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-308",
+      "Artículo 308. Exclusión del derecho de preferencia."
     ]
   ],
   "eleven": [
@@ -39557,6 +39683,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Órganos de asesoramiento."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title4",
+      "art-13",
+      "Artículo 13. Procedimiento de elaboración y aprobación "
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title6",
+      "art-14",
+      "Artículo 14. Funcionamiento."
     ]
   ],
   "elevado": [
@@ -43775,6 +43913,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "elegidas": [
@@ -44131,6 +44275,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-29",
       "Artículo 29. Comisión de retribuciones y nombramientos."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-16",
+      "Artículo 16. El Consejo del Circo."
     ]
   ],
   "elevados": [
@@ -44667,6 +44823,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-10",
       "Artículo 10. Evaluación de las concentraciones de ozono"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "elevando": [
@@ -44903,6 +45065,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-296",
+      "Artículo 296. El acuerdo de aumento."
     ]
   ],
   "electas": [
@@ -47475,6 +47643,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-23",
       "Artículo 23. Derechos de matrícula de los Centros Cultu"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "eliminen": [
@@ -48871,6 +49045,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-10",
+      "Artículo 10. El Pleno."
     ]
   ],
   "eliminarse": [
@@ -48993,6 +49173,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-42",
       "Artículo 42. Eliminación de resultados por operaciones "
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "elevandose": [
@@ -49254,6 +49440,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
     ],
     [
       "BOE-A-2012-11209",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-8069",
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
@@ -49575,6 +49767,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-27",
       "Artículo 27. Suministros eventuales y de temporada."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-septimo-modificacion-del-real-decreto-842-2002-de-2",
+      "Artículo séptimo. Modificación del Real Decreto 842/200"
     ]
   ],
   "electrodependencia": [
@@ -50111,6 +50309,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-55",
       "Artículo 55. Ajustes al valor inicial de la participaci"
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "eliminado": [
@@ -50659,6 +50863,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "elevarle": [
@@ -50853,6 +51063,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "electrodomesticos": [
@@ -51503,6 +51719,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos específicos para los productos d"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "electromovilidad": [
@@ -51589,6 +51823,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Criterios de selección de asistentes a los"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "eludiendo": [
@@ -51678,6 +51918,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9542",
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
@@ -52565,6 +52817,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
     ]
   ],
   "elenco": [
@@ -54401,6 +54659,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Acreditación de la instalación de los equip"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "eludidas": [

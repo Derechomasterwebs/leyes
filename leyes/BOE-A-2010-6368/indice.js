@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2010-6368 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2010-6368"] = {
+  "idBoe": "BOE-A-2010-6368",
+  "titulo": "Real Decreto 410/2010, de 31 de marzo, por el que se desarrollan los requisitos exigibles a las entidades de control de calidad de la edificación y a los laboratorios de ensayos para el control de calidad de la edificación, para el ejercicio de su actividad.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20100331",
+  "fechaPublicacion": "20100422",
+  "fechaVigencia": "20100423",
+  "fechaActualizacionBoe": "20251219T123703Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2010/03/31/410",
+  "actualizadoLocal": "2026-12-05",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-6368/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Definiciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-6368/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Requisitos exigibles a las entidades de control de calidad de la edificación y a los laboratorios de ensayos para el control de calidad de la edificación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-6368/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Declaración responsable de las entidades y los laboratorios.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-6368/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Régimen de inspección de las entidades y los laboratorios.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-6368/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Incumplimiento de los requisitos exigibles a las entidades y los laboratorios.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2010-6368/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

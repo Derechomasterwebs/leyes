@@ -3269,6 +3269,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-15",
       "Artículo 15. Colegiación. Ingresos. Traslados."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-duodecies",
+      "Artículo 529 duodecies. Categorías de consejeros."
     ]
   ],
   "piden": [
@@ -3769,6 +3775,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title42",
       "art-1926",
       "Artículo 1926."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-121",
+      "Artículo 121. Constitución de derechos reales limitados"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-132",
+      "Artículo 132. Prenda de participaciones o de acciones."
     ]
   ],
   "pidiendole": [
@@ -4207,6 +4225,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-130",
       "Artículo 130. Reutilización de activos custodiados."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-407",
+      "Artículo 407. Escritura pública."
     ]
   ],
   "pignorase": [
@@ -4367,6 +4391,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title31",
       "art-29-3",
       "Artículo 29. Recipientes."
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-7",
+      "Artículo 7. Asignación de señales identificativas."
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-4",
+      "Artículo 4. Título de Graduado o Graduada en Conservaci"
     ]
   ],
   "pinturas": [
@@ -5099,6 +5135,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title9",
       "art-418",
       "Artículo 418. Exclusión de algunos riesgos."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "pida": [
@@ -8211,6 +8253,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
     ]
   ],
   "pilas": [
@@ -9121,6 +9169,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-407",
+      "Artículo 407. Escritura pública."
     ]
   ],
   "pidiere": [
@@ -10090,6 +10144,108 @@ window.BOE_SEARCH_SHARDS["pi"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title10",
+      "art-168",
+      "Artículo 168. Inspección."
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title2",
+      "art-4",
+      "Artículo 4. Ámbito."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre las empresas "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-18",
+      "Artículo 18. Catalogación de otras materias reglamentad"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-20",
+      "Artículo 20. Artículos pirotécnicos con una finalidad e"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-22",
+      "Artículo 22. Talleres de fabricación de artículos pirot"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-41",
+      "Artículo 41. Obligación de comunicación de la producció"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligaciones relativas a los depósitos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-46",
+      "Artículo 46. Personal, señalización y locales de trabaj"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-50",
+      "Artículo 50. Cerramiento y vigilancia de los talleres."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-102",
+      "Artículo 102. Vehículos que transportan artificios de p"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-114",
+      "Artículo 114. Datos que deben figurar en el artículo, e"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-121",
+      "Artículo 121. Edades mínimas para la venta y puesta a d"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-122",
+      "Artículo 122. Venta y puesta a disposición de artículos"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-127",
+      "Artículo 127. Venta y puesta a disposición del público "
+    ],
+    [
+      "BOE-A-2010-7333",
       "title10",
       "art-168",
       "Artículo 168. Inspección."
@@ -11335,6 +11491,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "picadas": [
@@ -12413,6 +12599,324 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Visados obligatorios."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title1",
+      "articulo-unico-aprobacion-del-reglamento-de-articulos-pirote",
+      "Artículo único. Aprobación del Reglamento de artículos "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-3",
+      "Artículo 3. Disposiciones generales sobre las empresas "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales del fabricante, del "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidades colaboradoras de la Administració"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-7",
+      "Artículo 7. Divisiones de riesgo."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-10",
+      "Artículo 10. Catálogo."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-11",
+      "Artículo 11. Catálogo público."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-12",
+      "Artículo 12. Catalogación de artículos pirotécnicos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-13",
+      "Artículo 13. Solicitudes de catalogación de artículos p"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de catalogación de artículos"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-20",
+      "Artículo 20. Artículos pirotécnicos con una finalidad e"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras excepciones para fabricantes, import"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-22",
+      "Artículo 22. Talleres de fabricación de artículos pirot"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorizaciones de taller."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-29",
+      "Artículo 29. Modificaciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-40",
+      "Artículo 40. Registros de artículos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligaciones relativas a los depósitos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-68",
+      "Artículo 68. Autorización de depósitos de productos ter"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-73",
+      "Artículo 73. Autorización de un depósito de productos t"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-77",
+      "Artículo 77. Registros."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-105",
+      "Artículo 105. Artículos pirotécnicos de las categorías "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-107",
+      "Artículo 107. Envases y embalajes."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-109",
+      "Artículo 109. Frases obligatorias."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-110",
+      "Artículo 110. Envases y embalajes vacíos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-113",
+      "Artículo 113. Garantía del etiquetado."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-114",
+      "Artículo 114. Datos que deben figurar en el artículo, e"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-115",
+      "Artículo 115. Datos que deben figurar en las etiquetas."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-118",
+      "Artículo 118. Titulares de un depósito de productos ter"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-121",
+      "Artículo 121. Edades mínimas para la venta y puesta a d"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-122",
+      "Artículo 122. Venta y puesta a disposición de artículos"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-123",
+      "Artículo 123. Responsables de la venta y puesta a dispo"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-124",
+      "Artículo 124. Personas autorizadas para la venta y pues"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-126",
+      "Artículo 126. Prohibiciones a la venta."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-127",
+      "Artículo 127. Venta y puesta a disposición del público "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-128",
+      "Artículo 128. Establecimientos permanentes."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-129",
+      "Artículo 129. Establecimientos temporales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-130",
+      "Artículo 130. Solicitudes de autorización de establecim"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-131",
+      "Artículo 131. Solicitudes de autorización establecimien"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-132",
+      "Artículo 132. Resolución de autorización de establecimi"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-134",
+      "Artículo 134. Registros."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title7",
+      "art-137",
+      "Artículo 137. Competencia para la realización del contr"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title7",
+      "art-138",
+      "Artículo 138. Seguridad del producto."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title8",
+      "art-141",
+      "Artículo 141. Uso de los artículos pirotécnicos de las "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title8",
+      "art-142",
+      "Artículo 142. Artículos pirotécnicos de las categorías "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title8",
+      "art-143",
+      "Artículo 143. Uso de artificios pirotécnicos no puestos"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-144",
+      "Artículo 144. Circulación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-145",
+      "Artículo 145. Depósito reglamentario."
     ]
   ],
   "piscicidas": [
@@ -12657,6 +13161,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Visados obligatorios."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "piloso": [
@@ -13073,6 +13583,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-50",
       "Artículo 50. Operación de aeronaves civiles pilotadas p"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
     ]
   ],
   "piezometrica": [
@@ -14665,6 +15181,48 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-171",
       "Artículo 171. Documentación requerida."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-54",
+      "Artículo 54. Aprovisionamiento."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-103",
+      "Artículo 103. Almacenamiento en armerías, empresas de s"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-104",
+      "Artículo 104. Carga y recarga de cartuchería por partic"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-121",
+      "Artículo 121. Edades mínimas para la venta y puesta a d"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-171",
+      "Artículo 171. Documentación requerida."
     ]
   ],
   "piii": [
@@ -14749,6 +15307,54 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales del fabricante, del "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de catalogación de artículos"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-114",
+      "Artículo 114. Datos que deben figurar en el artículo, e"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title7",
+      "art-138",
+      "Artículo 138. Seguridad del producto."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title7",
+      "art-139",
+      "Artículo 139. Productos que entrañen riesgos graves."
     ]
   ],
   "pilotaje": [
@@ -14828,6 +15434,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -15141,6 +15753,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-18",
       "Artículo 18. Número y placas de matrícula."
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-7",
+      "Artículo 7. Asignación de señales identificativas."
     ]
   ],
   "piston": [
@@ -15158,6 +15776,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title4",
+      "art-104",
+      "Artículo 104. Carga y recarga de cartuchería por partic"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title4",
       "art-104",
       "Artículo 104. Carga y recarga de cartuchería por partic"
@@ -15213,6 +15843,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-11-2",
       "Artículo 11. Modificaciones."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "pintando": [
@@ -15340,6 +15976,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title2",
       "art-9",
       "Artículo 9. Clasificación de la cartuchería."
@@ -15713,6 +16361,40 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen especial de las embarcaciones de re"
+    ]
+  ],
+  "piquete": [
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-29",
+      "Artículo 29. Visitas a unidades."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-37",
+      "Artículo 37. Honores fúnebres."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ]
+  ],
+  "pitadas": [
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-31",
+      "Artículo 31. Saludos a la voz y al cañón."
     ]
   ]
 };

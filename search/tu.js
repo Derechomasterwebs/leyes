@@ -4835,6 +4835,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-5-bis",
       "Artículo 5 bis. Excepciones a la provisión obligatoria "
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title7",
+      "art-18",
+      "Artículo 18. Acción del Sector Público Estatal en el ex"
     ]
   ],
   "tuvieran": [
@@ -10169,6 +10181,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2010-5983",
+      "title1",
+      "art-2",
+      "Artículo 2. Garantía en la prestación de servicios de t"
+    ],
+    [
+      "BOE-A-2010-5983",
+      "title1",
+      "art-3",
+      "Artículo 3. Tiempo de actividad y descanso de los contr"
     ]
   ],
   "tuviese": [
@@ -12851,6 +12881,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-57",
       "Artículo 57. Responsabilidad solidaria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-23",
+      "Artículo 23. Estatutos sociales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-110",
+      "Artículo 110. Régimen de la transmisión mortis causa."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-251",
+      "Artículo 251. Impugnación de acuerdos del consejo de ad"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-491",
+      "Artículo 491. Impugnación de acuerdos de los órganos de"
     ]
   ],
   "tuvo": [
@@ -14349,6 +14403,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-33",
+      "Artículo 33. Frecuencia de las inspecciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-89",
+      "Artículo 89. Frecuencia de las inspecciones."
     ]
   ],
   "tutelado": [
@@ -14829,6 +14895,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de Cartera Básica de Ser"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "turistico": [
@@ -16145,6 +16217,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title8",
+      "art-53",
+      "Artículo 53. Importación de medicamentos no autorizados"
     ]
   ],
   "tumbas": [
@@ -16487,6 +16565,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-65",
+      "Artículo 65. Almacenes subterráneos."
     ]
   ],
   "turquesa": [
@@ -16881,6 +16965,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-16",
       "Artículo 16. Tutorías."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-10",
+      "Artículo 10. Características y organización de los peri"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-11",
+      "Artículo 11. Características y organización de los peri"
     ]
   ],
   "tutelando": [
@@ -17895,6 +17991,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-19-1994-de-6-de-julio-",
       "Artículo único. Modificación de la Ley 19/1994, de 6 de"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
     ]
   ],
   "tutorias": [
@@ -18623,6 +18725,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-129",
       "Artículo 129. Liquidación definitiva de los recursos de"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-12",
+      "Artículo 12. Suspensión y revocación de la autorización"
     ]
   ],
   "tutelante": [
@@ -19647,6 +19755,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-37",
       "Artículo 37. Acceso a las infraestructuras susceptibles"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "tur": [
@@ -19757,6 +19871,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-421",
+      "Artículo 421. Comisario."
     ]
   ],
   "turones": [
@@ -20393,6 +20513,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-11",
       "Artículo 11. Aplicación a las tierras, sin procesamient"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "tupidos": [
@@ -21341,6 +21467,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-26",
       "Artículo 26. Protección con espuma para productos de la"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "tunicados": [

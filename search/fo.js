@@ -439,6 +439,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-6",
+      "Artículo 6. Ceremonial en buques de la Armada."
     ]
   ],
   "fondeados": [
@@ -513,6 +519,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-11",
       "Artículo 11. Placa de Normas Básicas de Seguridad."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
     ]
   ],
   "forma": [
@@ -25989,6 +26007,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-25",
       "Artículo 25. Reconocimiento y valoración de los activos"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-541",
+      "Artículo 541. Informe anual sobre remuneraciones de los"
     ]
   ],
   "folletos": [
@@ -26333,6 +26357,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de las empresas inscritas en e"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "formados": [
@@ -26761,6 +26791,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-22",
+      "Artículo 22. Talleres de fabricación de artículos pirot"
     ]
   ],
   "foro": [
@@ -27513,6 +27549,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-539",
+      "Artículo 539. Instrumentos especiales de información."
     ]
   ],
   "fomentaran": [
@@ -38983,6 +39025,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-22",
       "Artículo 22. Aplicación del método de adquisición."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-535-bis",
+      "Artículo 535 bis. Sociedad cotizada con propósito para "
     ]
   ],
   "formalizarse": [
@@ -45583,6 +45631,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-14",
       "Artículo 14. Financiación, base y tipo de cotización."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-48",
+      "Artículo 48. Toma de muestras."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-119",
+      "Artículo 119. Modificación de las anotaciones en cuenta"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-535-bis",
+      "Artículo 535 bis. Sociedad cotizada con propósito para "
     ]
   ],
   "formularan": [
@@ -46401,6 +46467,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-77",
       "Artículo 77. Normas comunes al balance, la cuenta de pé"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-277",
+      "Artículo 277. Cantidades a cuenta de dividendos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-383",
+      "Artículo 383. Deber inicial de los liquidadores."
     ]
   ],
   "formulan": [
@@ -49027,6 +49105,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-11086",
+      "title6",
+      "art-7",
+      "Artículo 7. Régimen fiscal."
     ]
   ],
   "forestales": [
@@ -50683,6 +50767,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "foros": [
@@ -54925,6 +55015,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-11086",
+      "title6",
+      "art-7",
+      "Artículo 7. Régimen fiscal."
     ]
   ],
   "formalizaran": [
@@ -55383,6 +55479,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-11",
       "Artículo 11. Forma y contenido del contrato."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-44",
+      "Artículo 44. Suscripción y desembolso de acciones."
     ]
   ],
   "formulasen": [
@@ -55909,6 +56011,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5",
       "Artículo 5. Publicaciones excluidas del depósito legal."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-18",
+      "Artículo 18. Producción de la información geográfica y "
     ]
   ],
   "formularse": [
@@ -58693,6 +58801,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-58",
       "Artículo 58. Fondo de Cooperación para la Promoción del"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-15",
+      "Artículo 15. Decisiones del socio único."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title5",
+      "art-9",
+      "Artículo 9. Deducciones sobre las compras de los medica"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title6",
+      "art-14",
+      "Artículo 14. Aplicación a las entidades locales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-34",
+      "Artículo 34. Registro de inspecciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-90",
+      "Artículo 90. Registro de inspecciones."
     ]
   ],
   "forzoso": [
@@ -59481,6 +59619,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-4",
       "Artículo 4. Movilidad por razón de violencia de género."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-10",
+      "Artículo 10. Sanciones."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-11",
+      "Artículo 11. Traslado forzoso."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencia sancionadora."
     ]
   ],
   "fotocopias": [
@@ -60421,6 +60577,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "forzado": [
@@ -60507,6 +60687,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "fotografia": [
@@ -61331,6 +61517,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "forenses": [
@@ -62017,6 +62209,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "formasen": [
@@ -64953,6 +65151,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-28",
       "Artículo 28. Indemnización de la facultad de participar"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-104",
+      "Artículo 104. Libro registro de socios."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-125",
+      "Artículo 125. Transmisiones forzosas."
     ]
   ],
   "fotovoltaicas": [
@@ -65621,6 +65831,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-11-ter",
+      "Artículo 11 ter. Publicaciones en la página web."
     ]
   ],
   "forjado": [
@@ -67917,6 +68133,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-11",
       "Artículo 11. Justificación, liquidación del pago y rein"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-41",
+      "Artículo 41. Elevación del expediente."
     ]
   ],
   "foliados": [
@@ -68857,6 +69079,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "fol": [
@@ -69629,6 +69857,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-37",
       "Artículo 37. Zonas geográficas de UAS generales prohibi"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-31",
+      "Artículo 31. Documentación."
     ]
   ],
   "forros": [
@@ -69843,6 +70077,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "fotografica": [
@@ -69969,6 +70209,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-217",
       "Artículo 217. Muelle o lugar de carga."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-10",
+      "Artículo 10. Embarque en buque de la Armada."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-23",
+      "Artículo 23. Honores a los jefes de representación dipl"
     ]
   ],
   "fosos": [
@@ -70117,6 +70369,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "forrajeros": [
@@ -70513,6 +70771,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-25",
       "Artículo 25. Certificación y supervisión continuada."
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación exigible."
     ]
   ],
   "fosfatasa": [
@@ -71671,6 +71935,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-103",
       "Artículo 103. Almacenamiento en armerías, empresas de s"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-103",
+      "Artículo 103. Almacenamiento en armerías, empresas de s"
     ]
   ],
   "formalizan": [
@@ -71841,6 +72123,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-10-bis",
       "Artículo 10 bis. Filmoteca Española."
+    ]
+  ],
+  "fotosensibilizantes": [
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
     ]
   ]
 };

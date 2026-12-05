@@ -573,6 +573,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-15",
       "Artículo 15. Pago de las tasas."
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "abril": [
@@ -6893,6 +6899,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "abandono": [
@@ -8315,6 +8327,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Contratos temporales."
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
+      "Artículo primero. Modificación de la Ley 3/2004, de 29 "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-197",
+      "Artículo 197. Derecho de información en la sociedad anó"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-204",
+      "Artículo 204. Acuerdos impugnables."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-497",
+      "Artículo 497. Derecho a conocer la identidad de los acc"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-1",
+      "Artículo 1. Contratos temporales."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 30/2007, de 30 octu"
     ]
   ],
   "abono": [
@@ -14955,6 +15003,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-133",
       "Artículo 133. Cotización a derechos pasivos y a las Mut"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-131",
+      "Artículo 131. Pago de compensaciones."
     ]
   ],
   "abonara": [
@@ -18847,6 +18901,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-4",
       "Artículo 4. Movilidad por razón de violencia de género."
+    ],
+    [
+      "BOE-A-2010-11086",
+      "title4",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 13/1985, de 25 de ma"
     ]
   ],
   "abuso": [
@@ -20137,6 +20197,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-46",
+      "Artículo 46. Inspecciones a fabricantes y distribuidore"
     ]
   ],
   "abstenerse": [
@@ -21021,6 +21087,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title10",
       "art-145",
       "Artículo 145. Régimen específico de los conflictos de i"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title3",
+      "art-25",
+      "Artículo 25. Registro de empresas fabricantes, importad"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-228",
+      "Artículo 228. Obligaciones básicas derivadas del deber "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-229",
+      "Artículo 229. Deber de evitar situaciones de conflicto "
     ]
   ],
   "abstencion": [
@@ -22045,6 +22129,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title10",
       "art-145",
       "Artículo 145. Régimen específico de los conflictos de i"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "abstendran": [
@@ -23039,6 +23129,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-6",
       "Artículo 6. Acreditación de la situación legal de cese "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "abogacia": [
@@ -24255,6 +24351,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición y reserva de denominación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-6",
+      "Artículo 6. Indicación del tipo social."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-535-bis",
+      "Artículo 535 bis. Sociedad cotizada con propósito para "
     ]
   ],
   "absorbido": [
@@ -25775,6 +25883,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-8",
       "Artículo 8. Dispensa de la obligación de consolidar por"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-258",
+      "Artículo 258. Cuenta de pérdidas y ganancias abreviada."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-261",
+      "Artículo 261. Memoria abreviada."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-262",
+      "Artículo 262. Contenido del informe de gestión."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-279",
+      "Artículo 279. Depósito de las cuentas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-284",
+      "Artículo 284. Publicación."
     ]
   ],
   "abiotica": [
@@ -26097,6 +26241,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-29",
       "Artículo 29. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
+      "Artículo primero. Modificación de la Ley 3/2004, de 29 "
     ]
   ],
   "absolutos": [
@@ -28253,6 +28403,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-131",
+      "Artículo 131. Pago de compensaciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-318",
+      "Artículo 318. El acuerdo de reducción del capital socia"
     ]
   ],
   "absoluto": [
@@ -31983,6 +32145,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-24",
       "Artículo 24. Retribuciones de los Altos Cargos del Gobi"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "abonables": [
@@ -32101,6 +32269,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-12",
+      "Artículo 12. Características y organización de las prue"
     ]
   ],
   "abstenciones": [
@@ -32193,6 +32367,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-22",
       "Artículo 22. El escrutinio electrónico y el acta del mi"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-525",
+      "Artículo 525. Resultado de las votaciones."
     ]
   ],
   "abandonados": [
@@ -32531,6 +32711,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-19",
       "Artículo 19. Subsistencia de la responsabilidad por los"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-145",
+      "Artículo 145. Depósito reglamentario."
     ]
   ],
   "abstractos": [
@@ -32673,6 +32859,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Accidente durante el transporte."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "abancalamiento": [
@@ -32853,6 +33045,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title31",
       "art-438-bis",
       "Artículo 438 bis."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "abandonarlo": [
@@ -33319,6 +33517,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-257",
+      "Artículo 257. Balance y estado de cambios en el patrimo"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-261",
+      "Artículo 261. Memoria abreviada."
     ]
   ],
   "abusivo": [
@@ -33579,6 +33789,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-33",
       "Artículo 33. Modificación de la Ley 3/2004, de 29 de di"
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
+      "Artículo primero. Modificación de la Ley 3/2004, de 29 "
     ]
   ],
   "absolucion": [
@@ -34200,6 +34416,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9542",
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
@@ -34993,6 +35221,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-22",
       "Artículo 22. Fecha de efectividad, fecha de cese y tiem"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-201",
+      "Artículo 201. Procedimiento sancionador."
     ]
   ],
   "abstenga": [
@@ -36073,6 +36307,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos generales de las personas aspir"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "abastos": [
@@ -36215,6 +36455,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-17",
       "Artículo 17. Cese de actividad, incapacidad temporal, m"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-309",
+      "Artículo 309. Boletín de suscripción de acciones."
     ]
   ],
   "abonandose": [
@@ -36965,6 +37211,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-257",
+      "Artículo 257. Balance y estado de cambios en el patrimo"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-262",
+      "Artículo 262. Contenido del informe de gestión."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-536",
+      "Artículo 536. Prohibición de cuentas abreviadas."
     ]
   ],
   "absorbida": [
@@ -37177,6 +37441,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-69",
+      "Artículo 69. Excepciones a la exigencia del informe."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-468",
+      "Artículo 468. Derecho de separación de los accionistas."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "abreviaturas": [
@@ -37311,6 +37593,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación social."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-6",
+      "Artículo 6. Indicación del tipo social."
     ]
   ],
   "abrevadero": [
@@ -38153,6 +38441,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "articulo-cuarenta-beneficiarios-de-la-pension",
       "Artículo cuarenta. Beneficiarios de la pensión."
+    ],
+    [
+      "BOE-A-2010-11183",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "abuelos": [
@@ -38761,6 +39055,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios rectores y objetivos."
     ]
   ],
   "abogadas": [
@@ -39651,6 +39951,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-57",
+      "Artículo 57. Efectos de la declaración de nulidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-371",
+      "Artículo 371. Sociedad en liquidación."
     ]
   ],
   "abastecerse": [
@@ -39704,6 +40016,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title10",
+      "art-191",
+      "Artículo 191. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title10",
       "art-191",
       "Artículo 191. Disposiciones generales."
@@ -39829,6 +40147,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-24",
       "Artículo 24. Planes de mejora de calidad del aire."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-18",
+      "Artículo 18. Producción de la información geográfica y "
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-12",
+      "Artículo 12. Características y organización de las prue"
     ]
   ],
   "abrazaderas": [
@@ -40401,6 +40731,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
+      "Artículo primero. Modificación de la Ley 3/2004, de 29 "
     ]
   ],
   "abanico": [
@@ -40751,6 +41087,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-45",
       "Artículo 45. Otros documentos a bordo."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
     ]
   ],
   "abordando": [
@@ -41841,6 +42183,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "abe": [
@@ -42939,6 +43287,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "abandonada": [
@@ -43269,6 +43623,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Comprobación de las condiciones operativas "
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
     ]
   ],
   "abanderarlo": [
@@ -44167,6 +44527,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "abonarlos": [
@@ -44253,6 +44619,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title55",
       "art-988-bis",
       "Artículo 988 bis."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "aboca": [
@@ -44509,6 +44881,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1514-2007-de-",
       "Artículo primero. Modificación del Real Decreto 1514/20"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-536",
+      "Artículo 536. Prohibición de cuentas abreviadas."
     ]
   ],
   "abolidas": [
@@ -44613,6 +44991,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-15",
       "Artículo 15. Etiquetado."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-33",
+      "Artículo 33. Control de calidad."
     ]
   ],
   "abonaren": [
@@ -45143,6 +45527,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2010-11183",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "abuelo": [
@@ -45245,6 +45635,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title17",
       "art-178",
       "Artículo 178."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "abrasivos": [
@@ -45361,6 +45757,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-68",
       "Artículo 68. Escisión."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title5",
+      "art-11",
+      "Artículo 11. Revisión de los precios de los productos s"
     ]
   ],
   "abonarseles": [
@@ -45593,6 +45995,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title36",
       "art-611",
       "Artículo 611."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "abonarles": [
@@ -45900,6 +46308,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title10",
+      "art-185",
+      "Artículo 185. Condiciones generales."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title10",
       "art-185",
       "Artículo 185. Condiciones generales."

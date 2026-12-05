@@ -10441,6 +10441,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
+      "Artículo primero. Modificación de la Ley 3/2004, de 29 "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-232",
+      "Artículo 232. Acciones derivadas de la infracción del d"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
     ]
   ],
   "certificado": [
@@ -12955,6 +12973,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. El Servicio Público de Empleo Estatal."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 30/2007, de 30 octu"
     ]
   ],
   "cerdas": [
@@ -14555,6 +14579,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "cebo": [
@@ -18135,6 +18165,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Práctica de notificaciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-463",
+      "Artículo 463. Certificación previa al traslado."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-469",
+      "Artículo 469. Certificación relativa a la sociedad que "
     ]
   ],
   "certificar": [
@@ -19025,6 +19067,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-25",
       "Artículo 25. Certificación y supervisión continuada."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidades del director técnico."
     ]
   ],
   "celebradas": [
@@ -19405,6 +19453,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-24-1988-de-28-de-juli",
       "Artículo cuarto. Modificación de la Ley 24/1988, de 28 "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-182-bis",
+      "Artículo 182 bis. Junta exclusivamente telemática."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-231-bis",
+      "Artículo 231 bis. Operaciones intragrupo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-8",
+      "Artículo 529 vicies. Definición de operaciones vinculad"
     ]
   ],
   "cedidas": [
@@ -25307,6 +25373,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-201",
+      "Artículo 201. Procedimiento sancionador."
     ]
   ],
   "cesionaria": [
@@ -26618,6 +26690,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title4",
+      "art-15",
+      "Artículo 15. Adaptación de la legislación laboral a la "
+    ],
+    [
+      "BOE-A-2010-9542",
       "title4",
       "art-15",
       "Artículo 15. Adaptación de la legislación laboral a la "
@@ -28029,6 +28107,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-18",
       "Artículo 18. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-11-ter",
+      "Artículo 11 ter. Publicaciones en la página web."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-109",
+      "Artículo 109. Régimen de la transmisión forzosa."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-177",
+      "Artículo 177. Segunda convocatoria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-182-bis",
+      "Artículo 182 bis. Junta exclusivamente telemática."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-bis",
+      "Artículo 527 bis. Confirmación de votos."
     ]
   ],
   "cesar": [
@@ -29311,6 +29419,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-13",
       "Artículo 13. Asignación de destinos y ceses por necesid"
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title4",
+      "art-9",
+      "Artículo 9. Comunicación, incorporación y actualización"
     ]
   ],
   "cerradas": [
@@ -37871,6 +37985,66 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11423",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11424",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11411",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11412",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11413",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11414",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11415",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11416",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11417",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11418",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
     ]
   ],
   "certificaran": [
@@ -37963,6 +38137,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-18",
       "Artículo 18. Sello y certificación de los Traductores J"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-475",
+      "Artículo 475. Certificación de los expertos."
     ]
   ],
   "centrales": [
@@ -40325,6 +40505,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-50",
+      "Artículo 50. Anotación y cancelación."
     ]
   ],
   "centralizados": [
@@ -44679,6 +44865,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Situación legal de cese de actividad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-216",
+      "Artículo 216. Administradores suplentes."
     ]
   ],
   "cerramientos": [
@@ -44900,6 +45092,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2010-15357",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-11",
+      "Artículo 11. Espacios y equipamientos."
+    ],
+    [
+      "BOE-A-2010-8069",
       "title3",
       "art-11",
       "Artículo 11. Espacios y equipamientos."
@@ -45538,6 +45760,66 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2010-11422",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11423",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11424",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11411",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11412",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11413",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11414",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11415",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11416",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11417",
+      "title1",
+      "art-1",
+      "Artículo 1. Cesión de tributos."
+    ],
+    [
+      "BOE-A-2010-11418",
       "title1",
       "art-1",
       "Artículo 1. Cesión de tributos."
@@ -46355,6 +46637,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-67",
       "Artículo 67. Deducción por inversión en vivienda habitu"
+    ],
+    [
+      "BOE-A-2010-11426",
+      "title1",
+      "art-3",
+      "Artículo 3. Acreditación de la cualificación específica"
     ]
   ],
   "cesionarios": [
@@ -47821,6 +48109,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros de enseñanzas artísticas superiores"
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-4",
+      "Artículo 4. Título de Graduado o Graduada Artes Plástic"
     ]
   ],
   "certifiquen": [
@@ -49287,6 +49587,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Convenios de colaboración para las práctica"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-195",
+      "Artículo 195. Prórroga de las sesiones."
     ]
   ],
   "censal": [
@@ -50679,6 +50985,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-224",
+      "Artículo 224. Supuestos especiales de cese de administr"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-262",
+      "Artículo 262. Contenido del informe de gestión."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-374",
+      "Artículo 374. Cese de los administradores."
     ]
   ],
   "cervantes": [
@@ -50989,6 +51313,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-197",
+      "Artículo 197. Infracciones muy graves."
     ]
   ],
   "cesare": [
@@ -51042,6 +51372,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title3",
+      "art-61",
+      "Artículo 61. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-52",
+      "Artículo 52. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2010-7333",
       "title3",
       "art-61",
       "Artículo 61. Normas relativas al desarrollo de la activ"
@@ -53575,6 +53917,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-64",
       "Artículo 64. Facultades administrativas generales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-72",
+      "Artículo 72. Utilización de los depósitos de productos "
     ]
   ],
   "cercanas": [
@@ -54613,6 +54961,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-81",
       "Artículo 81. Conceptos y definiciones del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-173",
+      "Artículo 173. Regulación."
     ]
   ],
   "cervezas": [
@@ -55215,6 +55569,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-50",
+      "Artículo 50. Cerramiento y vigilancia de los talleres."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-59",
+      "Artículo 59. Cerramiento y vigilancia de los talleres."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-93",
+      "Artículo 93. Cerramiento y vigilancia de los depósitos."
     ]
   ],
   "cercarlo": [
@@ -56317,6 +56689,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-128",
       "Artículo 128. Establecimientos permanentes."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-50",
+      "Artículo 50. Cerramiento y vigilancia de los talleres."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-59",
+      "Artículo 59. Cerramiento y vigilancia de los talleres."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-93",
+      "Artículo 93. Cerramiento y vigilancia de los depósitos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-128",
+      "Artículo 128. Establecimientos permanentes."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones encaminadas a evitar o a redu"
     ]
   ],
   "certificadoras": [
@@ -56489,6 +56891,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "certificat": [
@@ -56757,6 +57165,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-83",
       "Artículo 83. Tasas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-bis",
+      "Artículo 529 bis. Carácter necesario del consejo de adm"
     ]
   ],
   "certificable": [
@@ -56961,6 +57375,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
     ]
   ],
   "centralidad": [
@@ -58227,6 +58653,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-16",
       "Artículo 16. Características del inversor."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "cebos": [
@@ -59733,6 +60165,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-167",
       "Artículo 167. Normas generales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
     ]
   ],
   "celo": [
@@ -59902,6 +60340,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title3",
+      "art-61",
+      "Artículo 61. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-52",
+      "Artículo 52. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2010-7333",
       "title3",
       "art-61",
       "Artículo 61. Normas relativas al desarrollo de la activ"
@@ -60361,6 +60811,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos exigibles a los servicios técnic"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
     ]
   ],
   "cept": [
@@ -60507,6 +60969,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-15",
       "Artículo 15. Alta en el Registro y comprobación de dato"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-49",
+      "Artículo 49. Análisis de las muestras."
     ]
   ],
   "centralmente": [
@@ -60933,6 +61401,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-15",
       "Artículo 15. Correspondencia de los módulos profesional"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title4",
+      "art-15",
+      "Artículo 15. Convalidaciones y exenciones."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title4",
+      "art-15",
+      "Artículo 15. Correspondencia de los módulos profesional"
     ]
   ],
   "censadas": [
@@ -61093,6 +61585,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-95",
       "Artículo 95. Polvorines auxiliares de distribución."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "cena": [
@@ -61213,6 +61711,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-ciento-treinta-y-dos",
       "Artículo ciento treinta y dos"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "censuradas": [
@@ -63813,6 +64317,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-56",
       "Artículo 56. Cantidades máximas permitidas."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-55",
+      "Artículo 55. Funcionamiento."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-56",
+      "Artículo 56. Cantidades máximas permitidas."
     ]
   ],
   "certera": [
@@ -64051,6 +64567,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Departamento de Protocolo."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-4",
+      "Artículo 4. Honores."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-6",
+      "Artículo 6. Ceremonial en buques de la Armada."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-25",
+      "Artículo 25. Normas generales en los actos militares."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-33",
+      "Artículo 33. Devolución del saludo a la voz y al cañón."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
     ]
   ],
   "censuales": [
@@ -64181,6 +64733,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cenazgo": [
@@ -64755,6 +65313,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-54",
       "Artículo 54. Aprovisionamiento."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-54",
+      "Artículo 54. Aprovisionamiento."
     ]
   ],
   "cebras": [
@@ -65169,6 +65733,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-72",
       "Artículo 72. Utilización de los depósitos de productos "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-72",
+      "Artículo 72. Utilización de los depósitos de productos "
     ]
   ],
   "celador": [
@@ -65471,6 +66041,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Escuelas de Doctorado."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios rectores y objetivos."
     ]
   ],
   "cereale": [
@@ -65503,6 +66079,14 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ]
+  ],
+  "centrandose": [
+    [
+      "BOE-A-2010-11184",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios rectores y objetivos."
     ]
   ]
 };

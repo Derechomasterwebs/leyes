@@ -1523,6 +1523,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-14",
       "Artículo 14. Órganos del sistema dual."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-186",
+      "Artículo 186. Solicitud pública de representación en la"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-476",
+      "Artículo 476. Opción estatutaria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-478",
+      "Artículo 478. Órganos del sistema dual."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-492",
+      "Artículo 492. Convocatoria de la junta general en el si"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-526",
+      "Artículo 526. Ejercicio del derecho de voto por adminis"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-540",
+      "Artículo 540. Informe anual de gobierno corporativo."
     ]
   ],
   "duelo": [
@@ -1549,6 +1585,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-15",
       "Artículo 15. Asistencia psicológica y financiera."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
     ]
   ],
   "dure": [
@@ -2609,6 +2651,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-3",
       "Artículo 3. El Sistema Español de Archivos."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-31",
+      "Artículo 31. Documentación."
     ]
   ],
   "duplicidad": [
@@ -2917,6 +2965,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-17",
+      "Artículo 17. El Sistema Cartográfico Nacional."
     ]
   ],
   "duplicidades": [
@@ -3413,6 +3467,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-13",
       "Artículo 13. Prohibición del pago de anticipos."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "dudas": [
@@ -4497,6 +4557,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-15",
       "Artículo 15. Disposiciones generales sobre la campaña e"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-85",
+      "Artículo 85. Responsabilidad en la transmisión de accio"
     ]
   ],
   "duradero": [
@@ -6267,6 +6333,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-6",
       "Artículo 6. Determinación concreta de las categorías de"
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-tercero-modificacion-de-la-ley-30-2007-de-30-de-oct",
+      "Artículo tercero. Modificación de la Ley 30/2007, de 30"
     ]
   ],
   "duren": [
@@ -7365,6 +7437,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-9",
+      "Artículo 529 unvicies. Publicación de información sobre"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-10",
+      "Artículo 529 duovicies. Aprobación de las operaciones v"
     ]
   ],
   "duodecies": [
@@ -7439,6 +7523,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-44-bis",
       "Artículo 44 bis. Pasivos admisibles para las entidades "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-duodecies",
+      "Artículo 529 duodecies. Categorías de consejeros."
     ]
   ],
   "duotricies": [
@@ -7497,6 +7587,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-12",
       "Artículo 12. Documentación a presentar en la Jefatura d"
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación exigible."
     ]
   ],
   "duplicado": [
@@ -8249,6 +8345,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-46",
+      "Artículo 46. Boletín de suscripción."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-84",
+      "Artículo 84. Reintegración de la sociedad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-309",
+      "Artículo 309. Boletín de suscripción de acciones."
     ]
   ],
   "duodecimo": [
@@ -8401,6 +8515,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-8",
       "Artículo 8. Las Comisiones de Garantía Electoral."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-duodecimo-modificacion-del-real-decreto-888-2006-de",
+      "Artículo duodécimo. Modificación del Real Decreto 888/2"
     ]
   ],
   "duraran": [
@@ -8987,6 +9113,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-261",
+      "Artículo 261. Memoria abreviada."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-bis",
+      "Artículo 529 bis. Carácter necesario del consejo de adm"
     ]
   ],
   "duplicadas": [
@@ -10291,6 +10435,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-35",
       "Artículo 35. Disolución y liquidación de los fondos de "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-394",
+      "Artículo 394. El pago de la cuota de liquidación."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "duplicaran": [
@@ -11229,6 +11385,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-10",
       "Artículo 10. Métodos aplicables."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-108",
+      "Artículo 108. Homologación."
     ]
   ],
   "durase": [
@@ -11757,6 +11919,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "articulo-setenta-y-ocho-impuesto-sobre-actividades-economica",
       "Artículo setenta y ocho. Impuesto sobre Actividades Eco"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "duelas": [
@@ -11882,6 +12050,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."

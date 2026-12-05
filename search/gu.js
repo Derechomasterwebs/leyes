@@ -1449,6 +1449,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-42",
       "Artículo 42. Suspensión de la incorporación."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "guias": [
@@ -5153,6 +5159,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-5",
       "Artículo 5. Consejeros generales elegidos en representa"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-104",
+      "Artículo 104. Carga y recarga de cartuchería por partic"
     ]
   ],
   "guardar": [
@@ -7681,6 +7693,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-44",
       "Artículo 44. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "guie": [
@@ -9833,6 +9851,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-14",
       "Artículo 14. El número de depósito legal en las publica"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "guarderia": [
@@ -9970,6 +9994,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
@@ -11803,6 +11833,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-41",
       "Artículo 41. Residuos y envases de productos fitosanita"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligaciones relativas a los depósitos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-53",
+      "Artículo 53. Obligaciones relativas a los depósitos."
     ]
   ],
   "guiara": [
@@ -12393,6 +12435,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
     ]
   ],
   "guinovart": [
@@ -15253,6 +15301,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-5",
       "Artículo 5. Deber de información."
+    ]
+  ],
+  "guarnicioneria": [
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ]
 };

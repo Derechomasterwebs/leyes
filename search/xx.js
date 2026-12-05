@@ -255,6 +255,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "xxiii": [
@@ -302,6 +308,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
     ],
     [
       "BOE-A-2011-5394",
+      "title1",
+      "art-2",
+      "Artículo 2. Sustitución parcial del Decreto 2484/1967, "
+    ],
+    [
+      "BOE-A-2010-7714",
       "title1",
       "art-2",
       "Artículo 2. Sustitución parcial del Decreto 2484/1967, "
@@ -367,6 +379,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Decreto 2484/1967, de 21 d"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "xxvi": [

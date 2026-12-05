@@ -860,5 +860,13 @@ window.BOE_SEARCH_SHARDS["rd"] = {
       "art-88",
       "Artículo 88. Definiciones."
     ]
+  ],
+  "rd1909": [
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ]
   ]
 };

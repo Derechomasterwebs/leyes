@@ -7963,6 +7963,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-21",
       "Artículo 21. Efectos"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title3",
+      "art-9",
+      "Artículo 9. Mapas de riesgo de inundación."
     ]
   ],
   "vigilar": [
@@ -8829,6 +8835,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-21",
       "Artículo 21. Inspecciones."
+    ],
+    [
+      "BOE-A-2010-5983",
+      "title1",
+      "art-2",
+      "Artículo 2. Garantía en la prestación de servicios de t"
     ]
   ],
   "vicepresidente": [
@@ -14605,6 +14617,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación de la Ley 34/2002, de 11 de ju"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-8",
+      "Artículo 8. Honores al titular de la Corona."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-12",
+      "Artículo 12. Honores al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-15",
+      "Artículo 15. Honores al Presidente del Gobierno."
     ]
   ],
   "visualizacion": [
@@ -14841,6 +14871,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicios interoperables de información ge"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-14",
+      "Artículo 14. Condiciones de acceso a los servicios de i"
     ]
   ],
   "violencia": [
@@ -27135,6 +27177,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 34/1998, de 7 de oct"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-187",
+      "Artículo 187. Carga y descarga."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-188",
+      "Artículo 188. Competencias en transporte fluvial y emba"
     ]
   ],
   "vinculos": [
@@ -33339,6 +33393,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-26",
       "Artículo 26. Acceso a la red de transporte y a los luga"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "violacion": [
@@ -34181,6 +34241,42 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-152",
+      "Artículo 152. Consecuencias de la infracción."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-232",
+      "Artículo 232. Acciones derivadas de la infracción del d"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "viii": [
@@ -39935,6 +40031,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-17",
       "Artículo séptimo. Modificación del artículo 17 de la Le"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-12",
+      "Artículo 12. Interoperación de los servicios de informa"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-421",
+      "Artículo 421. Comisario."
     ]
   ],
   "vinieran": [
@@ -42509,6 +42617,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Límites en la disponibilidad de frecuencias"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "vial": [
@@ -44405,6 +44519,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones de la Presidencia del Observatori"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-sexies",
+      "Artículo 529 sexies. Presidente del consejo de administ"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-16",
+      "Artículo 16. Honores a autoridades del Estado."
     ]
   ],
   "vinculan": [
@@ -48011,6 +48143,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-18",
+      "Artículo 18. Reglas básicas procedimentales."
     ]
   ],
   "viniendo": [
@@ -52177,6 +52315,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-11",
       "Artículo 11. Elaboración del Inventario."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-86",
+      "Artículo 86. Carácter estatutario."
     ]
   ],
   "violentamente": [
@@ -53651,6 +53795,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-42",
       "Artículo 42. Forma de elección."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-octies",
+      "Artículo 529 octies. Secretario del consejo de administ"
     ]
   ],
   "visado": [
@@ -56195,6 +56345,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-5",
       "Artículo 5. Características de la receta médica oficial"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "viajero": [
@@ -58563,6 +58719,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Sujetos obligados a solicitar el número de "
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "vistos": [
@@ -58815,6 +58977,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros de enseñanzas artísticas superiores"
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-4",
+      "Artículo 4. Título de Graduado o Graduada Artes Plástic"
     ]
   ],
   "videomagneticos": [
@@ -59131,6 +59305,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10",
       "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-182-bis",
+      "Artículo 182 bis. Junta exclusivamente telemática."
     ]
   ],
   "videocasetes": [
@@ -59287,6 +59467,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-8",
+      "Artículo 529 vicies. Definición de operaciones vinculad"
     ]
   ],
   "visualizaran": [
@@ -61861,6 +62047,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Tramitación de los convenios colectivos."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "vizcaya": [
@@ -62243,6 +62435,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-445",
       "Artículo 445. Vicios ocultos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-66",
+      "Artículo 66. Aportación de empresa."
     ]
   ],
   "viva": [
@@ -62665,6 +62863,78 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title2",
+      "art-2",
+      "Artículo 2. Gradación de los honores."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-4",
+      "Artículo 4. Honores."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-6",
+      "Artículo 6. Ceremonial en buques de la Armada."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-8",
+      "Artículo 8. Honores al titular de la Corona."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-12",
+      "Artículo 12. Honores al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-15",
+      "Artículo 15. Honores al Presidente del Gobierno."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-17",
+      "Artículo 17. Honores al Ministro de Defensa."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-19",
+      "Artículo 19. Honores al Jefe de Estado Mayor de la Defe"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-20",
+      "Artículo 20. Honores a oficiales generales."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-23",
+      "Artículo 23. Honores a los jefes de representación dipl"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-31",
+      "Artículo 31. Saludos a la voz y al cañón."
     ]
   ],
   "vinieren": [
@@ -63137,6 +63407,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-26",
       "Artículo 26. Modificación del certificado."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title4",
+      "art-6",
+      "Artículo 6. Supresión de la deducción por nacimiento o "
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-14",
+      "Artículo 14. Trámite de audiencia y resolución del proc"
     ]
   ],
   "vinculaciones": [
@@ -63247,6 +63535,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Vinculaciones con el orden jurisdiccional "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-228",
+      "Artículo 228. Obligaciones básicas derivadas del deber "
     ]
   ],
   "vinculandose": [
@@ -63635,6 +63929,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-425",
+      "Artículo 425. Adopción de acuerdos."
     ]
   ],
   "viese": [
@@ -65309,6 +65609,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Factores que deben tenerse en cuenta en la"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
     ]
   ],
   "viario": [
@@ -66143,6 +66449,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-14",
       "Artículo 14. Funciones del Consejo de Orientación Estra"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicios interoperables de información ge"
     ]
   ],
   "vicesecretaria": [
@@ -67659,6 +67971,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "articulo-quinto-consideracion-excepcional-como-situacion-asi",
       "Artículo quinto. Consideración excepcional como situaci"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-270",
+      "Artículo 270. Plazo para la emisión del informe."
     ]
   ],
   "vitalicios": [
@@ -68883,6 +69201,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-165",
+      "Artículo 165. Transferencias sin autorización."
     ]
   ],
   "viernes": [
@@ -70137,6 +70461,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-108",
+      "Artículo 108. Homologación."
     ]
   ],
   "vispera": [
@@ -70291,6 +70621,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "vientos": [
@@ -70499,6 +70835,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-91",
       "Artículo 91. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-261",
+      "Artículo 261. Memoria abreviada."
     ]
   ],
   "vierta": [
@@ -74021,6 +74369,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-11",
+      "Artículo 11. Honores a la Reina consorte o al consorte "
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-17",
+      "Artículo 17. Honores al Ministro de Defensa."
     ]
   ],
   "visillos": [
@@ -76853,6 +77213,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-24",
       "Artículo 24. Órganos penitenciarios competentes."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "viejos": [
@@ -79441,6 +79807,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-168",
+      "Artículo 168. Inspección."
     ]
   ],
   "virtudes": [
@@ -79653,6 +80025,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-22",
       "Artículo 22. Uso de videocámaras."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "viral": [
@@ -79786,6 +80170,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title2",
       "art-2",
       "Artículo 2. Competencias administrativas."
@@ -80087,6 +80477,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "videogramas": [
@@ -80285,6 +80681,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-146",
       "Artículo 146. Continuidad de cargos del Consejo de Admi"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-octies",
+      "Artículo 529 octies. Secretario del consejo de administ"
     ]
   ],
   "vigilante": [
@@ -80403,6 +80805,60 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-161",
       "Artículo 161. Dotaciones mínimas de seguridad."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-13",
+      "Articulo 13. Honores a la Princesa o al Príncipe de Ast"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-16",
+      "Artículo 16. Honores a autoridades del Estado."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-18",
+      "Artículo 18. Honores a autoridades del Ministerio de De"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-19",
+      "Artículo 19. Honores al Jefe de Estado Mayor de la Defe"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-20",
+      "Artículo 20. Honores a oficiales generales."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-21",
+      "Artículo 21. Honores a autoridades extranjeras."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-22",
+      "Artículo 22. Honores a autoridades de organizaciones in"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-23",
+      "Artículo 23. Honores a los jefes de representación dipl"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title5",
+      "art-35",
+      "Artículo 35. Honores militares a rendir por la Guardia "
     ]
   ],
   "visitadas": [
@@ -81019,6 +81475,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
       "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
     ]
   ],
   "viribus": [
@@ -81049,6 +81511,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title22",
       "art-239",
       "Artículo 239."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "viviesen": [
@@ -81807,6 +82275,22 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ]
+  ],
+  "vicealmirantes": [
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-20",
+      "Artículo 20. Honores a oficiales generales."
+    ]
+  ],
+  "visitasen": [
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-24",
+      "Artículo 24. Honores a los jefes de representación dipl"
     ]
   ]
 };

@@ -5587,6 +5587,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-186",
+      "Artículo 186. Solicitud pública de representación en la"
     ]
   ],
   "igp": [
@@ -6167,6 +6173,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title27",
       "art-1262",
       "Artículo 1262."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-278",
+      "Artículo 278. Restitución de dividendos."
     ]
   ],
   "ignorara": [

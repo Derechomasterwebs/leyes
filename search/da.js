@@ -4529,6 +4529,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-522",
+      "Artículo 522. La representación del accionista en la ju"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
     ]
   ],
   "datos": [
@@ -12559,6 +12577,90 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-7",
       "Artículo 7. Docencia en el Bachillerato."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros de enseñanzas artísticas superiores"
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-4",
+      "Artículo 4. Título de Graduado o Graduada en Danza y es"
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-5",
+      "Artículo 5. Acceso y prueba específica."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido básico de los planes de estudios "
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-10",
+      "Artículo 10. Reconocimiento y transferencia de créditos"
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-11",
+      "Artículo 11. Participación en Programas de movilidad de"
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-8",
+      "Artículo 8. Vocalías."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-12",
+      "Artículo 12. Los Consejos Artísticos."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-13",
+      "Artículo 13. El Consejo de la Música."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-15",
+      "Artículo 15. El Consejo de la Danza."
     ]
   ],
   "darsele": [
@@ -12863,6 +12965,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "dados": [
@@ -14093,6 +14201,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-25",
       "Artículo 25. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "danar": [
@@ -14322,6 +14436,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -15773,6 +15893,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de los convenios colectivos."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de los convenios colectivos."
     ]
   ],
   "data": [
@@ -16709,6 +16835,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "daci": [
@@ -16986,6 +17118,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
     ],
     [
       "BOE-A-2015-3439",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"

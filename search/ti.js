@@ -12261,6 +12261,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "tiempos": [
@@ -14331,6 +14337,54 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-11",
+      "Articulo 11. Participación en Programas de movilidad de"
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-11",
+      "Artículo 11. Participación en programas de movilidad de"
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-11",
+      "Artículo 11. Participación en Programas de movilidad de"
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-11",
+      "Artículo 11. Participación en Programas de movilidad de"
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-11",
+      "Artículo 11. Participación en Programas de movilidad de"
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-11",
+      "Artículo 11. Participación en Programas de movilidad de"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-septimo-modificacion-del-real-decreto-842-2002-de-2",
+      "Artículo séptimo. Modificación del Real Decreto 842/200"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
     ]
   ],
   "tituladas": [
@@ -15031,6 +15085,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-37",
       "Artículo 37. Tipificación de sanciones:"
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipificación de las reformas."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
     ]
   ],
   "tipicidad": [
@@ -15093,6 +15165,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title13",
       "art-121",
       "Artículo 121. Principio de tipicidad."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-17",
+      "Artículo 17. Principios inspiradores del procedimiento."
     ]
   ],
   "tipificar": [
@@ -15929,6 +16007,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1199-1999-de-9-",
       "Artículo único. Modificación del Real Decreto 1199/1999"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tiendan": [
@@ -20025,6 +20109,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-12",
       "Artículo 12. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-64",
+      "Artículo 64. Almacenes superficiales y semienterrados."
     ]
   ],
   "tirada": [
@@ -21111,6 +21201,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-62",
       "Artículo 62. Sanciones."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-31",
+      "Artículo 31. Propuesta y resolución."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-198",
+      "Artículo 198. Sanciones."
     ]
   ],
   "tie": [
@@ -22207,6 +22315,96 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación requerida para el abanderami"
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-7",
+      "Artículo 7. Tramitación y documentación."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-2291-1985-de-",
+      "Artículo segundo. Modificación del Real Decreto 2291/19"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-tercero-modificacion-del-real-decreto-1942-1993-de-",
+      "Artículo tercero. Modificación del Real Decreto 1942/19"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-cuarto-modificacion-del-real-decreto-2085-1994-de-2",
+      "Artículo cuarto. Modificación del Real Decreto 2085/199"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-2201-1995-de-2",
+      "Artículo quinto. Modificación del Real Decreto 2201/199"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-sexto-modificacion-del-real-decreto-1427-1997-de-15",
+      "Artículo sexto. Modificación del Real Decreto 1427/1997"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimo-modificacion-del-real-decreto-2267-2004-de-3",
+      "Artículo décimo. Modificación del Real Decreto 2267/200"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-duodecimo-modificacion-del-real-decreto-888-2006-de",
+      "Artículo duodécimo. Modificación del Real Decreto 888/2"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimoquinto-modificacion-del-real-decreto-223-2008",
+      "Artículo decimoquinto. Modificación del Real Decreto 22"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-25",
+      "Artículo 25. Solicitud de autorización de taller."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-29",
+      "Artículo 29. Modificaciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-69",
+      "Artículo 69. Solicitudes."
     ]
   ],
   "ticket": [
@@ -22565,6 +22763,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-30",
       "Artículo 30. Infracciones."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipificación de las reformas."
     ]
   ],
   "titularidades": [
@@ -23557,6 +23761,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-10",
       "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-103",
+      "Artículo 103. Almacenamiento en armerías, empresas de s"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
     ]
   ],
   "titeres": [
@@ -23885,6 +24107,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del título III de la Ley 34/19"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
     ]
   ],
   "tietar": [
@@ -24757,6 +24985,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-12",
+      "Artículo 12. Catalogación de artículos pirotécnicos."
     ]
   ],
   "tintos": [

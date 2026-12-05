@@ -18875,6 +18875,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-28",
       "Artículo 28. Concepto y motivos de las comisiones de se"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "termino": [
@@ -28589,6 +28595,78 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-17",
       "Artículo 17. Contenido de la evaluación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-129",
+      "Artículo 129. Usufructo y derechos de preferencia."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-308",
+      "Artículo 308. Exclusión del derecho de preferencia."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
+      "Artículo noveno. Modificación del Real Decreto 837/2003"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-undecimo-modificacion-del-real-decreto-365-2005-de-",
+      "Artículo undécimo. Modificación del Real Decreto 365/20"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimoquinto-modificacion-del-real-decreto-223-2008",
+      "Artículo decimoquinto. Modificación del Real Decreto 22"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-7",
+      "Artículo 7. Comité de Evaluación. Fases."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-8",
+      "Artículo 8. Comité de Evaluación. Informes propuesta de"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-12",
+      "Artículo 12. Características y organización de las prue"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-14",
+      "Artículo 14. Trámite de audiencia y resolución del proc"
     ]
   ],
   "testigos": [
@@ -31165,6 +31243,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title3",
+      "art-8",
+      "Artículo 8. Mapas de peligrosidad por inundación."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "ter": [
@@ -40381,6 +40489,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-14",
       "Artículo 14. Políticas de empleo y Agencias de colocaci"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación telemática de las solicitudes."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-22",
+      "Artículo 22. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title3",
+      "art-25",
+      "Artículo 25. Registro de empresas fabricantes, importad"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-539",
+      "Artículo 539. Instrumentos especiales de información."
     ]
   ],
   "temporalidad": [
@@ -41557,6 +41689,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Extinción del derecho a la protección."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-17",
+      "Artículo 17. Cualificación del director técnico."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ],
   "tematicamente": [
@@ -41813,6 +41963,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Nivel de Doctor."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones de la Dirección General del Inst"
     ]
   ],
   "tercio": [
@@ -44071,6 +44227,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección de tesis."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-18",
+      "Artículo 18. Producción de la información geográfica y "
     ]
   ],
   "tenido": [
@@ -50621,6 +50783,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Bases de datos."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "temas": [
@@ -56393,6 +56561,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-8",
+      "Artículo 8. Vocalías."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-11",
+      "Artículo 11. La Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-12",
+      "Artículo 12. Los Consejos Artísticos."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-14",
+      "Artículo 14. El Consejo del Teatro."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-16",
+      "Artículo 16. El Consejo del Circo."
     ]
   ],
   "telefericos": [
@@ -57619,6 +57817,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos de titulación."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title8",
+      "art-54",
+      "Artículo 54. Exportación y envío a otros Estados miembr"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-518",
+      "Artículo 518. Información general previa a la junta."
     ]
   ],
   "termales": [
@@ -59143,6 +59353,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-13",
       "Artículo 13. Servicios Públicos de Empleo."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title4",
+      "art-13",
+      "Artículo 13. Servicios Públicos de Empleo."
     ]
   ],
   "termina": [
@@ -59337,6 +59553,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-10",
       "Artículo 10. Plazo de validez de la receta médica elect"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-26",
+      "Artículo 26. Ejercicio social."
     ]
   ],
   "tercios": [
@@ -63617,6 +63839,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-182-bis",
+      "Artículo 182 bis. Junta exclusivamente telemática."
     ]
   ],
   "telematicamente": [
@@ -64123,6 +64351,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-13",
       "Artículo 13. Control del desarrollo del programa."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-18",
+      "Artículo 18. Producción de la información geográfica y "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-182",
+      "Artículo 182. Asistencia telemática."
     ]
   ],
   "tendencia": [
@@ -64311,6 +64551,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido mínimo de la evaluación prelimina"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "tendranla": [
@@ -65403,6 +65661,156 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-22",
+      "Artículo 22. Talleres de fabricación de artículos pirot"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-26",
+      "Artículo 26. Autorizaciones de taller."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligaciones relativas a los depósitos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-53",
+      "Artículo 53. Obligaciones relativas a los depósitos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-56",
+      "Artículo 56. Cantidades máximas permitidas."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-62",
+      "Artículo 62. Depósitos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-63",
+      "Artículo 63. Almacenes."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-64",
+      "Artículo 64. Almacenes superficiales y semienterrados."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-68",
+      "Artículo 68. Autorización de depósitos de productos ter"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-69",
+      "Artículo 69. Solicitudes."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-70",
+      "Artículo 70. Modificaciones materiales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-71",
+      "Artículo 71. Modificaciones sustanciales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-72",
+      "Artículo 72. Utilización de los depósitos de productos "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-73",
+      "Artículo 73. Autorización de un depósito de productos t"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-88",
+      "Artículo 88. Inspecciones de los depósitos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-89",
+      "Artículo 89. Frecuencia de las inspecciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-93",
+      "Artículo 93. Cerramiento y vigilancia de los depósitos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-95",
+      "Artículo 95. Inspecciones en materia de seguridad ciuda"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-118",
+      "Artículo 118. Titulares de un depósito de productos ter"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-119",
+      "Artículo 119. Comprobación de las condiciones de venta "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-122",
+      "Artículo 122. Venta y puesta a disposición de artículos"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-129",
+      "Artículo 129. Establecimientos temporales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-146",
+      "Artículo 146. Registro oficial de importadores."
     ]
   ],
   "tendrian": [
@@ -69915,6 +70323,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-67",
       "Artículo 67. Deducción por inversión en vivienda habitu"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-87",
+      "Artículo 87. Transporte en el interior del depósito."
     ]
   ],
   "tenedores": [
@@ -70283,6 +70697,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-25",
       "Artículo 25. Información sobre la estructura de capital"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-179",
+      "Artículo 179. Derecho de asistencia."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-382",
+      "Artículo 382. Intervención pública en la liquidación de"
     ]
   ],
   "telecomunicacion": [
@@ -72341,6 +72767,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-5",
       "Artículo 5. Características de la receta médica oficial"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-12",
+      "Artículo 12. Características y organización de las prue"
     ]
   ],
   "telex": [
@@ -72591,6 +73023,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-4",
+      "Artículo 4. Título de Graduado o Graduada en Conservaci"
     ]
   ],
   "tema": [
@@ -74977,6 +75415,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-15",
       "Artículo 15. Coordinación en la extensión de normas ent"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-ter-2",
+      "Artículo 529 terdecies. Comisiones del consejo de admin"
     ]
   ],
   "telefonos": [
@@ -75487,6 +75931,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-160",
       "Artículo 160. Libre circulación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-114",
+      "Artículo 114. Datos que deben figurar en el artículo, e"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-121",
+      "Artículo 121. Edades mínimas para la venta y puesta a d"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-122",
+      "Artículo 122. Venta y puesta a disposición de artículos"
     ]
   ],
   "tervicies": [
@@ -75507,6 +75981,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-tercero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo tercero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-ter-3",
+      "Artículo 529 tervicies. Reglas de cálculo."
     ]
   ],
   "temperaturas": [
@@ -80417,6 +80897,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-16",
       "Artículo 16. Líneas preferenciales de crédito."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-42",
+      "Artículo 42. Programa de fundación."
     ]
   ],
   "tenerlos": [
@@ -81531,6 +82017,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "telepresencia": [
@@ -81705,6 +82197,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Reserva de actividad."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "teletrabajo": [
@@ -82279,6 +82777,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-60",
       "Artículo 60. Grados y concesión."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "teatral": [
@@ -82571,6 +83075,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-20",
+      "Artículo 20. Honores a oficiales generales."
     ]
   ],
   "teruel": [
@@ -83833,6 +84349,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios marco para garantizar tiempos máx"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title4",
+      "art-11",
+      "Artículo 11. Principios rectores y objetivos."
     ]
   ],
   "teledeteccion": [
@@ -84187,6 +84709,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-9",
       "Artículo 9. Definición de referentes temáticos para los"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-9",
+      "Artículo 9. La descripción de los datos y servicios geo"
     ]
   ],
   "tensiones": [
@@ -84975,6 +85509,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Inscripción de la sociedad resultante de la"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-470",
+      "Artículo 470. Inscripción de la sociedad resultante de "
     ]
   ],
   "tenderse": [
@@ -87253,6 +87793,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-5",
       "Artículo 5. Características de la receta médica oficial"
+    ],
+    [
+      "BOE-A-2010-11426",
+      "title1",
+      "art-6",
+      "Artículo 6. Profesorado de apoyo."
     ]
   ],
   "terrazas": [
@@ -88359,6 +88905,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-46",
       "Artículo 46. Plan nacional transitorio."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "termotratamientos": [
@@ -89589,6 +90147,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-59",
       "Artículo 59. Deberes para con los otros profesionales d"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-23",
+      "Artículo 23. Prueba."
     ]
   ],
   "temporaneamente": [
@@ -92533,6 +93097,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Perfil profesional del título de Graduado o"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimoquinto-modificacion-del-real-decreto-223-2008",
+      "Artículo decimoquinto. Modificación del Real Decreto 22"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-12",
+      "Artículo 12. Características y organización de las prue"
     ]
   ],
   "teleformacion": [
@@ -92791,6 +93385,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-2",
+      "Artículo 2. Identificación."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-10",
+      "Artículo 10. Módulos profesionales."
     ]
   ],
   "tejas": [
@@ -94595,6 +95213,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Nivel de Máster."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-29",
+      "Artículo 29. Personal."
     ]
   ],
   "tempranamente": [
@@ -97751,6 +98375,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-42",
       "Artículo 42. Publicaciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-54",
+      "Artículo 54. Aprovisionamiento."
     ]
   ],
   "tenirlos": [
@@ -100993,6 +101623,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title10",
       "art-95",
       "Artículo 95. Faltas graves."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "termi": [
@@ -101721,6 +102357,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-40",
       "Artículo 40. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-cuarto-morosidad-de-las-administraciones-publicas",
+      "Artículo cuarto. Morosidad de las Administraciones Públ"
     ]
   ],
   "temperature": [
@@ -102119,6 +102761,22 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "tesauro": [
+    [
+      "BOE-A-2010-10707",
+      "title2",
+      "art-6",
+      "Artículo 6. Normas a cumplir en el establecimiento de i"
+    ]
+  ],
+  "tenaza": [
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ]
 };

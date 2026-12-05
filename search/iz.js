@@ -435,6 +435,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title3",
       "art-12",
       "Artículo 12. Preparación de los órganos humanos."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
     ]
   ],
   "izado": [
@@ -473,6 +479,18 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title2",
       "art-22",
       "Artículo 22. Exhibición del pabellón y submarinos."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-7",
+      "Artículo 7. Homenaje a la Bandera."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-32",
+      "Artículo 32. Izado y arriado de estandartes e insignias"
     ]
   ],
   "izada": [
@@ -487,6 +505,36 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title2",
       "art-25",
       "Art. 25. Señalización."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title2",
+      "art-3",
+      "Artículo 3. Reglas generales."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-31",
+      "Artículo 31. Saludos a la voz y al cañón."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
     ]
   ],
   "izar": [
@@ -569,6 +617,38 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title33",
       "art-20-6",
       "Artículo 20. Cargaderos."
+    ]
+  ],
+  "iza": [
+    [
+      "BOE-A-2010-8188",
+      "title2",
+      "art-3",
+      "Artículo 3. Reglas generales."
+    ]
+  ],
+  "izados": [
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-32",
+      "Artículo 32. Izado y arriado de estandartes e insignias"
+    ]
+  ],
+  "izaran": [
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-32",
+      "Artículo 32. Izado y arriado de estandartes e insignias"
+    ]
+  ],
+  "izara": [
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-32",
+      "Artículo 32. Izado y arriado de estandartes e insignias"
     ]
   ]
 };

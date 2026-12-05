@@ -2303,6 +2303,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-106-bis",
       "Artículo 106 bis. Gestión del riesgo."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "jerarquicamente": [
@@ -3471,6 +3483,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-60",
       "Artículo 60. Recursos, plazos y solicitudes."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title1",
+      "art-4",
+      "Artículo 4. Comunicación de infracciones."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title1",
+      "art-5",
+      "Artículo 5. Extensión de la responsabilidad."
     ]
   ],
   "jefatura": [
@@ -5577,6 +5601,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-5",
       "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "jefa": [
@@ -6151,6 +6187,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "jerez": [
@@ -6347,6 +6389,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-7",
       "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-29",
+      "Artículo 29. Personal."
     ]
   ],
   "jeringuillas": [

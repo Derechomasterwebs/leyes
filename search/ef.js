@@ -12147,6 +12147,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-130",
       "Artículo 130. Transferencias a Comunidades Autónomas co"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-31",
+      "Artículo 31. Saludos a la voz y al cañón."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-segundo-modificacion-del-real-decreto-2291-1985-de-",
+      "Artículo segundo. Modificación del Real Decreto 2291/19"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
+      "Artículo noveno. Modificación del Real Decreto 837/2003"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-128",
+      "Artículo 128. Establecimientos permanentes."
     ]
   ],
   "efectuara": [
@@ -18825,6 +18849,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimiento para la constitución telemáti"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-31",
+      "Artículo 31. Saludos a la voz y al cañón."
     ]
   ],
   "efectuadas": [
@@ -23447,6 +23477,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-3",
+      "Artículo 529 quindecies. Comisión de nombramientos y re"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "eficientes": [
@@ -24465,6 +24507,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-13",
       "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidades del director técnico."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencia general."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
     ]
   ],
   "efectuarlas": [
@@ -24587,6 +24647,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-39",
       "Artículo 39. Tramitación del cese."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-80",
+      "Artículo 80. Aportaciones no dinerarias aplazadas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-300",
+      "Artículo 300. Aumento con cargo a aportaciones no diner"
     ]
   ],
   "efectuaron": [
@@ -24975,6 +25047,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-125",
       "Artículo 125. Retenciones a practicar a las Entidades l"
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-7",
+      "Artículo 7. Tramitación y documentación."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-primero-modificacion-real-decreto-3099-1977-de-8-de",
+      "Artículo primero. Modificación Real Decreto 3099/1977, "
     ]
   ],
   "efluente": [
@@ -25351,6 +25435,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "efectuarle": [
@@ -25435,6 +25525,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "efe": [

@@ -3651,6 +3651,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-2",
       "Artículo 2. La dimensión local de la política de empleo"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "ajustadas": [
@@ -3881,6 +3887,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-9",
       "Artículo 9. Colectivos prioritarios."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-35",
+      "Artículo 35. Prescripciones obligatorias."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-91",
+      "Artículo 91. Prescripciones obligatorias."
     ]
   ],
   "ajena": [
@@ -11261,6 +11279,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-22",
       "Artículo 22. Medidas en caso de irregularidades signifi"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-421",
+      "Artículo 421. Comisario."
     ]
   ],
   "ajusten": [
@@ -14503,6 +14527,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-14",
       "Artículo 14. Autocontroles."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-48",
+      "Artículo 48. Junta constituyente."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ajuar": [
@@ -15134,6 +15170,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
   "ajustador": [
     [
       "BOE-A-2011-6230",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-9272",
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."

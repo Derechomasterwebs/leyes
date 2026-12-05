@@ -153,6 +153,12 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "title4",
       "art-18",
       "Artículo 18. Condiciones del personal AFIS."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-189",
+      "Artículo 189. Regulación."
     ]
   ],
   "oamr": [

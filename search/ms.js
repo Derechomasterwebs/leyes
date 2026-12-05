@@ -49,6 +49,12 @@ window.BOE_SEARCH_SHARDS["ms"] = {
       "title3",
       "art-9",
       "Artículo 9. Procedimiento."
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos previos y solicitud."
     ]
   ],
   "msv": [

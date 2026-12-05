@@ -12345,6 +12345,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-25",
       "Artículo 25. Autoridad laboral competente."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-258",
+      "Artículo 258. Cuenta de pérdidas y ganancias abreviada."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-262",
+      "Artículo 262. Contenido del informe de gestión."
     ]
   ],
   "domicilio": [
@@ -14259,6 +14271,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-130",
       "Artículo 130. Transferencias a Comunidades Autónomas co"
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title4",
+      "art-13",
+      "Artículo 13. Procedimiento de elaboración y aprobación "
     ]
   ],
   "doctorado": [
@@ -15017,6 +15035,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros de enseñanzas artísticas superiores"
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros de enseñanzas artísticas superiores"
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros de enseñanzas artísticas superiores"
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros de enseñanzas artísticas superiores"
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros de enseñanzas artísticas superiores"
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros de enseñanzas artísticas superiores"
     ]
   ],
   "dominar": [
@@ -15307,6 +15361,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Perfil profesional del título de Graduado o"
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ],
   "doctor": [
@@ -19371,6 +19431,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-12",
       "Artículo 12. Período de actividad aeronáutica matinal."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-quinquies",
+      "Artículo 527 quinquies. Cómputo del voto por lealtad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-sexies",
+      "Artículo 527 sexies. Cláusula de extinción y eliminació"
     ]
   ],
   "documental": [
@@ -21869,6 +21941,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-13",
       "Artículo 13. Lugar, horario y modo de cumplimiento."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "domingo": [
@@ -23659,6 +23737,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8",
       "Artículo 8. Financiación de las ayudas excepcionales po"
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación exigible."
     ]
   ],
   "dota": [
@@ -23931,6 +24015,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-131",
       "Artículo 131. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-107",
+      "Artículo 107. Envases y embalajes."
     ]
   ],
   "dotada": [
@@ -25293,6 +25383,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-10",
       "Artículo 10. Conservación del contrato de empleados de "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "doctrina": [
@@ -27071,6 +27167,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-277",
+      "Artículo 277. Cantidades a cuenta de dividendos."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-9",
+      "Artículo 9. Funcionamiento."
     ]
   ],
   "documentar": [
@@ -27577,6 +27685,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1136/2008, de"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de los laboratorios farmacéut"
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ],
   "domiciliado": [
@@ -28107,6 +28227,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
       "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-496",
+      "Artículo 496. Representación de las acciones de socieda"
     ]
   ],
   "domiciliados": [
@@ -29429,6 +29555,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-186",
+      "Artículo 186. Solicitud pública de representación en la"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-459",
+      "Artículo 459. Discordancia entre domicilio registral y "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-468",
+      "Artículo 468. Derecho de separación de los accionistas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-526",
+      "Artículo 526. Ejercicio del derecho de voto por adminis"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-540",
+      "Artículo 540. Informe anual de gobierno corporativo."
     ]
   ],
   "documentaran": [
@@ -29863,6 +30019,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-54",
       "Artículo 54. Procedimiento sancionador y documentación "
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de los laboratorios farmacéut"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title4",
+      "art-32",
+      "Artículo 32. Producción."
     ]
   ],
   "doloso": [
@@ -30579,6 +30747,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-15",
+      "Artículo 15. Prescripción de las faltas."
     ]
   ],
   "dominadas": [
@@ -33959,6 +34145,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
     ]
   ],
   "dotandola": [
@@ -36977,6 +37181,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-146",
       "Artículo 146. Separación del depositario."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title8",
+      "art-141",
+      "Artículo 141. Uso de los artículos pirotécnicos de las "
     ]
   ],
   "doctrinal": [
@@ -37907,6 +38117,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-131",
       "Artículo 131. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-19",
+      "Artículo 19. El Consejo Superior Geográfico."
     ]
   ],
   "dora": [
@@ -39531,6 +39747,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-21",
       "Artículo 21. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "domesticos": [
@@ -41267,6 +41489,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-duodecies",
+      "Artículo 529 duodecies. Categorías de consejeros."
     ]
   ],
   "documentes": [
@@ -41507,6 +41735,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-24",
       "Artículo 24. Transferencia de responsabilidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-349",
+      "Artículo 349. Inscripción del acuerdo."
     ]
   ],
   "dolosas": [
@@ -41765,6 +41999,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos específicos para la resolución d"
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ],
   "dosis": [
@@ -44985,6 +45225,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-123",
       "Artículo 123. Normas de gestión presupuestaria de deter"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "donadas": [
@@ -45129,6 +45375,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-10",
       "Artículo 10. Descripción del delito y de la pena."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-314",
+      "Artículo 314. La escritura de ejecución del aumento."
     ]
   ],
   "domos": [
@@ -46089,6 +46341,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-196",
+      "Artículo 196. Infracciones graves."
     ]
   ],
   "domicliaria": [
@@ -46517,6 +46775,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-465",
+      "Artículo 465. Participación de otras sociedades en la c"
     ]
   ],
   "domicilie": [
@@ -46573,6 +46837,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-11",
       "Artículo 11. Régimen aplicable a los sistemas de admini"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-476",
+      "Artículo 476. Opción estatutaria."
     ]
   ],
   "domiciliarse": [
@@ -48029,6 +48299,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
     ]
   ],
   "doto": [
@@ -48983,6 +49259,22 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-11",
       "Artículo 11. Supervisión y seguimiento del Doctorado."
+    ]
+  ],
+  "dotase": [
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-332",
+      "Artículo 332. Exclusión de la responsabilidad solidaria"
+    ]
+  ],
+  "dominen": [
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ]
 };

@@ -2609,6 +2609,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-59",
       "Artículo 59. Moneda funcional."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-7",
+      "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "fuera": [
@@ -22975,6 +22987,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "fundamento": [
@@ -31975,6 +31993,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-36",
       "Artículo 36. Segregación."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title3",
+      "art-11",
+      "Artículo 11. Servicios interoperables de información ge"
     ]
   ],
   "fumando": [
@@ -32443,6 +32467,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-81",
       "Artículo 81. Conceptos y definiciones del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-46",
+      "Artículo 46. Personal, señalización y locales de trabaj"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-58",
+      "Artículo 58. Personal y edificios del taller."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-109",
+      "Artículo 109. Frases obligatorias."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-167",
+      "Artículo 167. Normas generales."
     ]
   ],
   "funiculares": [
@@ -33175,6 +33223,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-9",
+      "Artículo 9. Funcionamiento."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-11",
+      "Artículo 11. Catálogo público."
     ]
   ],
   "fuesen": [
@@ -34965,6 +35025,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación de las normas de adapt"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-37",
+      "Artículo 37. Responsabilidad de la sociedad en formació"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-47",
+      "Artículo 47. Convocatoria de la junta constituyente."
     ]
   ],
   "fundar": [
@@ -35237,6 +35309,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Competencia administrativa."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "funcionaria": [
@@ -36037,6 +36115,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-17",
       "Artículo 17. Derecho preferente a localidad o ámbito te"
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-13",
+      "Artículo 13. El Consejo de la Música."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-14",
+      "Artículo 14. El Consejo del Teatro."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-15",
+      "Artículo 15. El Consejo de la Danza."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-16",
+      "Artículo 16. El Consejo del Circo."
     ]
   ],
   "funerario": [
@@ -36581,6 +36683,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ],
   "funde": [
@@ -37461,6 +37569,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimientos incoados a funcionarios de "
     ]
   ],
   "fundamente": [
@@ -37823,6 +37937,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación espacial."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-239",
+      "Artículo 239. Legitimación de la minoría."
     ]
   ],
   "fundacionales": [
@@ -39083,6 +39203,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-36",
+      "Artículo 36. Paralización de la actividad."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-92",
+      "Artículo 92. Paralización de la actividad."
     ]
   ],
   "funcionalidad": [
@@ -40213,6 +40345,96 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-11",
       "Artículo 11. Contenido de los estatutos sociales de las"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-21",
+      "Artículo 21. Otorgamiento de la escritura de constituci"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-27",
+      "Artículo 27. Ventajas de los fundadores de las sociedad"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-28",
+      "Artículo 28. Autonomía de la voluntad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-30",
+      "Artículo 30. Responsabilidad de los fundadores."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-31",
+      "Artículo 31. Legitimación para la solicitud de inscripc"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-32",
+      "Artículo 32. Deber legal de presentación a inscripción."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-40-ter",
+      "Artículo 40 ter. Aportaciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-40-quinquies",
+      "Artículo 40 quinquies. Excepciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-56",
+      "Artículo 56. Causas de nulidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-62",
+      "Artículo 62. Acreditación de la realidad de las aportac"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-73",
+      "Artículo 73. Responsabilidad solidaria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-77",
+      "Artículo 77. Responsabilidad solidaria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-136",
+      "Artículo 136. Adquisición originaria por la sociedad an"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-137",
+      "Artículo 137. Adquisición realizada por persona interpu"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "fundicion": [
@@ -41745,6 +41967,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-15",
       "Artículo 15. Solicitudes de emisiones."
+    ],
+    [
+      "BOE-A-2010-10154",
+      "title1",
+      "art-7",
+      "Artículo 7. Emisión de dictámenes preceptivos."
     ]
   ],
   "fundamentadas": [
@@ -41867,6 +42095,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Técnico Superior."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-519",
+      "Artículo 519. Derecho a completar el orden del día y a "
     ]
   ],
   "fundamentarlo": [
@@ -42841,6 +43075,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-14",
       "Artículo 14. Reordenación de la actividad de Loterías y"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "fundarse": [
@@ -44965,6 +45205,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-299",
       "Artículo 299."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
     ]
   ],
   "funebres": [
@@ -45009,6 +45255,60 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title18",
       "art-89",
       "Artículo 89. Vehículos excluidos."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title2",
+      "art-3",
+      "Artículo 3. Reglas generales."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-36",
+      "Artículo 36. Personalidades con derecho a honores fúneb"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-37",
+      "Artículo 37. Honores fúnebres."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-38",
+      "Artículo 38. Organización de los actos."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-40",
+      "Artículo 40. Honores fúnebres a los miembros de las Fue"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-44",
+      "Artículo 44. Honores fúnebres a los Infantes de España."
     ]
   ],
   "fueloleos": [
@@ -45816,6 +46116,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2010-9542",
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
@@ -47407,6 +47713,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-4",
       "Artículo 4. Grupos de representación en la asamblea gen"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-40-quinquies",
+      "Artículo 40 quinquies. Excepciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-56",
+      "Artículo 56. Causas de nulidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
     ]
   ],
   "fusione": [
@@ -47941,6 +48265,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-22",
       "Artículo 22. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "fundadora": [
@@ -48085,6 +48415,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Nombramiento de experto o expertos independ"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-467",
+      "Artículo 467. Nombramiento de experto o expertos que ha"
     ]
   ],
   "funcione": [
@@ -48215,6 +48551,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Certificación relativa a la sociedad que se"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-469",
+      "Artículo 469. Certificación relativa a la sociedad que "
     ]
   ],
   "furgoneta": [
@@ -49237,6 +49579,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimo-modificacion-del-real-decreto-2267-2004-de-3",
+      "Artículo décimo. Modificación del Real Decreto 2267/200"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-46",
+      "Artículo 46. Personal, señalización y locales de trabaj"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-52",
+      "Artículo 52. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-58",
+      "Artículo 58. Personal y edificios del taller."
     ]
   ],
   "furgones": [
@@ -49531,6 +49909,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-140",
       "Artículo 140. Seguridad del producto."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title7",
+      "art-140",
+      "Artículo 140. Seguridad del producto."
     ]
   ],
   "fundan": [
@@ -49633,6 +50023,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
     ]
   ],
   "furgon": [
@@ -49791,6 +50187,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-61",
       "Artículo 61. Fusión y escisión."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "fundos": [
@@ -49903,6 +50305,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-105",
       "Artículo 105. Procedimiento."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-26",
+      "Artículo 26. Archivo de actuaciones."
     ]
   ],
   "fua": [
@@ -50163,6 +50571,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Categorización."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-8",
+      "Artículo 8. Categorización."
     ]
   ],
   "fueraborda": [
@@ -50204,6 +50618,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
   "fumigeno": [
     [
       "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
@@ -50299,6 +50719,34 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Características mínimas."
+    ]
+  ],
+  "fusileria": [
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-37",
+      "Artículo 37. Honores fúnebres."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ]
+  ],
+  "funerala": [
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
     ]
   ]
 };

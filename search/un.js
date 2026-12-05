@@ -14215,6 +14215,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-19",
+      "Artículo 19. La constitución de las sociedades."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
     ]
   ],
   "unilaterales": [
@@ -14491,6 +14503,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-4-2",
       "Artículo 4. Sociedades multigrupo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-49",
+      "Artículo 49. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-393",
+      "Artículo 393. Contenido del derecho a la cuota de liqui"
     ]
   ],
   "uniendose": [
@@ -15407,6 +15431,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas y entidades obligadas."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "unanimemente": [
@@ -16257,6 +16287,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Áreas funcionales."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "universalmente": [
@@ -16457,6 +16493,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Reorganización de determinados organismos p"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "unanimidad": [
@@ -16723,6 +16765,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-10",
       "Artículo 10. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-178",
+      "Artículo 178. Junta universal."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-200",
+      "Artículo 200. Mayoría estatutaria reforzada."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-330",
+      "Artículo 330. Regla de la prorrata."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-333",
+      "Artículo 333. Derecho estatutario de oposición."
     ]
   ],
   "unidas": [
@@ -18311,6 +18377,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 35/2006, de 28 de no"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-260",
+      "Artículo 260. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title10",
+      "art-348-bis",
+      "Artículo 348 bis. Derecho de separación en caso de falt"
     ]
   ],
   "universalidad": [
@@ -21927,6 +22005,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-14",
       "Artículo 14. Modificación de la Ley 35/2006, de 28 de n"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-98",
+      "Artículo 98. Almacenes auxiliares asociados a talleres."
     ]
   ],
   "unido": [
@@ -23017,6 +23107,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-12",
+      "Artículo 12. Clases de sociedades de capital unipersona"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-17",
+      "Artículo 17. Especialidades de las sociedades uniperson"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-19",
+      "Artículo 19. La constitución de las sociedades."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "unspsc": [
@@ -24307,6 +24421,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-7",
       "Artículo 7. Obligaciones de las organizaciones autoriza"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-9",
+      "Artículo 9. Faltas leves."
     ]
   ],
   "univoca": [
@@ -24623,6 +24743,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-undecimo-modificacion-del-real-decreto-365-2005-de-",
+      "Artículo undécimo. Modificación del Real Decreto 365/20"
     ]
   ],
   "unifamiliares": [
@@ -25145,6 +25277,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-undecies",
+      "Artículo 527 undecies. Beneficiario último de las accio"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-undecies",
+      "Artículo 529 undecies. Duración del cargo."
     ]
   ],
   "unvicies": [
@@ -25177,6 +25321,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-sexto-modificacion-del-texto-refundido-de-la-ley-de",
       "Artículo sexto. Modificación del Texto Refundido de la "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-9",
+      "Artículo 529 unvicies. Publicación de información sobre"
     ]
   ],
   "untricies": [
@@ -26475,6 +26625,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-18",
       "Artículo 18. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "universales": [
@@ -28423,6 +28579,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-132",
       "Artículo 132. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-535-bis",
+      "Artículo 535 bis. Sociedad cotizada con propósito para "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
     ]
   ],
   "unificar": [
@@ -29021,6 +29189,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-70",
+      "Artículo 70. Informe sustitutivo de los administradores"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-decies",
+      "Artículo 529 decies. Nombramiento y reelección de conse"
     ]
   ],
   "unidos": [
@@ -30221,6 +30401,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-43",
       "Artículo 43. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-12",
+      "Artículo 12. Clases de sociedades de capital unipersona"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-13",
+      "Artículo 13. Publicidad de la unipersonalidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la unipersonalidad sobrevenida."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-15",
+      "Artículo 15. Decisiones del socio único."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-16",
+      "Artículo 16. Contratación del socio único con la socied"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-56",
+      "Artículo 56. Causas de nulidad."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "unifican": [
@@ -31629,6 +31851,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-203",
       "Artículo 203. Inscripción de la unipersonalidad sobreve"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-13",
+      "Artículo 13. Publicidad de la unipersonalidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la unipersonalidad sobrevenida."
     ]
   ],
   "universitarlo": [

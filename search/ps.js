@@ -499,6 +499,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-15",
       "Artículo 15. Actuaciones del farmacéutico de oficina de"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "psicologicos": [
@@ -1725,6 +1743,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
     ]
   ],
   "psicologos": [
@@ -2167,6 +2191,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-19",
       "Articulo 19. Sustitución de penas."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "psiquico": [
@@ -3637,6 +3673,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-21",
       "Artículo 21. Edad, aptitud psicofísica, competencia lin"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
     ]
   ],
   "psicofisicas": [
@@ -4735,6 +4777,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-12",
       "Artículo 12. Contratos formativos."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratos formativos."
     ]
   ],
   "psicofisico": [
@@ -5193,6 +5241,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-56",
       "Artículo 56. Formación y asignación de destinos."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
     ]
   ],
   "psicopedagogia": [
@@ -5273,6 +5327,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2010-11426",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de formación para ejercer funci"
     ]
   ],
   "psicomotriz": [
@@ -5583,6 +5643,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Formadores."
+    ],
+    [
+      "BOE-A-2010-11426",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de formación para ejercer funci"
     ]
   ],
   "psicofarmacos": [
@@ -6235,6 +6301,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-instruccion-tecnica-comp",
       "Artículo séptimo. Modificación de la instrucción técnic"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-noveno-modificacion-del-real-decreto-837-2003-de-27",
+      "Artículo noveno. Modificación del Real Decreto 837/2003"
     ]
   ],
   "psicometrico": [

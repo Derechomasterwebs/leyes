@@ -247,6 +247,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-25",
       "Artículo 25. Planes de acción a corto plazo."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "epoca": [
@@ -501,6 +507,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "epidemiologica": [
@@ -2991,6 +3003,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-7",
       "Artículo 7. Contenido del registro."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "epizootias": [

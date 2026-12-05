@@ -6937,6 +6937,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Ratios."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-46",
+      "Artículo 46. Personal, señalización y locales de trabaj"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-58",
+      "Artículo 58. Personal y edificios del taller."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-84",
+      "Artículo 84. Señalización."
     ]
   ],
   "nulo": [
@@ -7665,6 +7683,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-73",
       "Artículo 73. Reconocimiento posterior de activos fiscal"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-85",
+      "Artículo 85. Responsabilidad en la transmisión de accio"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-156",
+      "Artículo 156. Persona interpuesta."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-236",
+      "Artículo 236. Presupuestos y extensión subjetiva de la "
     ]
   ],
   "nula": [
@@ -8297,6 +8333,48 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-57",
+      "Artículo 57. Efectos de la declaración de nulidad."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-59",
+      "Artículo 59. Efectividad de la aportación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-135",
+      "Artículo 135. Adquisición originaria por la sociedad de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-146",
+      "Artículo 146. Adquisiciones derivativas condicionadas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-264",
+      "Artículo 264. Nombramiento por la junta general."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-333",
+      "Artículo 333. Derecho estatutario de oposición."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
     ]
   ],
   "nulas": [
@@ -8797,6 +8875,54 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
+      "Artículo primero. Modificación de la Ley 3/2004, de 29 "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-108",
+      "Artículo 108. Cláusulas estatutarias prohibidas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-123",
+      "Artículo 123. Restricciones a la libre transmisibilidad"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-140",
+      "Artículo 140. Adquisiciones derivativas permitidas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-522",
+      "Artículo 522. La representación del accionista en la ju"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-22",
+      "Artículo 22. Inmediación."
     ]
   ],
   "nulos": [
@@ -13707,6 +13833,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-10",
       "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-114",
+      "Artículo 114. Título de la acción."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-36",
+      "Artículo 36. Pliego de cargos."
     ]
   ],
   "numismatico": [
@@ -15109,6 +15247,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-21",
       "Artículo 21. Tramitación de la solicitud."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-401",
+      "Artículo 401. Sociedad emisora."
     ]
   ],
   "numericas": [
@@ -16931,6 +17075,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-7",
       "Artículo 7. Banco de Datos de la Naturaleza."
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title3",
+      "art-7",
+      "Artículo 7. Secciones."
     ]
   ],
   "num": [
@@ -17203,6 +17359,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Régimen de la sociedad cooperativa europea."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title14",
+      "art-455",
+      "Artículo 455. Régimen de la sociedad anónima europea."
     ]
   ],
   "nutren": [
@@ -17949,6 +18111,48 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-29",
       "Artículo 29. Condecoraciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-40-bis",
+      "Artículo 40 bis. Modelos electrónicos para la constituc"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-127",
+      "Artículo 127. Usufructo de participaciones sociales o d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-128",
+      "Artículo 128. Reglas de liquidación del usufructo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-129",
+      "Artículo 129. Usufructo y derechos de preferencia."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-130",
+      "Artículo 130. Usufructo de acciones no liberadas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-131",
+      "Artículo 131. Pago de compensaciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-502",
+      "Artículo 502. Cálculo del valor de nuevas acciones some"
     ]
   ],
   "numeral": [
@@ -20063,6 +20267,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-17",
       "Artículo 17. Recogida, transporte e identificación."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title3",
+      "art-5",
+      "Artículo 5. Modificación de la disposición final primer"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-41",
+      "Artículo 41. Elevación del expediente."
     ]
   ],
   "numeraran": [

@@ -6171,6 +6171,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title5",
+      "art-17",
+      "Artículo 17. El Sistema Cartográfico Nacional."
     ]
   ],
   "favorables": [
@@ -8541,6 +8547,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-37",
+      "Artículo 37. Responsabilidad de la sociedad en formació"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-42",
+      "Artículo 42. Programa de fundación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-297",
+      "Artículo 297. Delegación en los administradores."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-313",
+      "Artículo 313. Facultades de los administradores."
     ]
   ],
   "facultada": [
@@ -9077,6 +9107,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 9/2009, d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-424",
+      "Artículo 424. Competencia de la asamblea."
     ]
   ],
   "facturar": [
@@ -14179,6 +14215,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-36",
       "Artículo 36. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-529-septies",
+      "Artículo 529 septies. Separación de cargos."
+    ],
+    [
+      "BOE-A-2010-5983",
+      "title1",
+      "art-2",
+      "Artículo 2. Garantía en la prestación de servicios de t"
     ]
   ],
   "faciliten": [
@@ -25541,6 +25589,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Otras medidas para la asistencia de las víc"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-497",
+      "Artículo 497. Derecho a conocer la identidad de los acc"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-497-bis",
+      "Artículo 497 bis. Derecho a identificar a los beneficia"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-522-bis",
+      "Artículo 522 bis. Facilitación por las entidades interm"
     ]
   ],
   "factores": [
@@ -28172,6 +28238,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
     ],
     [
       "BOE-A-2010-14301",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-497",
+      "Artículo 497. Derecho a conocer la identidad de los acc"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9542",
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
@@ -31719,6 +31803,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-15",
       "Artículo 15. Actuaciones del farmacéutico de oficina de"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-2201-1995-de-2",
+      "Artículo quinto. Modificación del Real Decreto 2201/199"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-sexto-modificacion-del-real-decreto-1427-1997-de-15",
+      "Artículo sexto. Modificación del Real Decreto 1427/1997"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
     ]
   ],
   "facultadas": [
@@ -33459,6 +33561,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-cuarto-informacion-y-documentacion",
       "Artículo cuarto. Información y documentación."
+    ],
+    [
+      "BOE-A-2010-11184",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido mínimo de la evaluación prelimina"
+    ],
+    [
+      "BOE-A-2010-8550",
+      "title1",
+      "articulo-unico-autorizacion-para-el-otorgamiento-de-avales-a",
+      "Artículo único. Autorización para el otorgamiento de av"
     ]
   ],
   "falsa": [
@@ -35061,6 +35175,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-196",
+      "Artículo 196. Infracciones graves."
     ]
   ],
   "favorecida": [
@@ -40957,6 +41083,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-53",
       "Artículo 53. Facultades de la inspección y deber de col"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-520-bis",
+      "Artículo 520 bis. Transmisión de información de la soci"
     ]
   ],
   "favoreceran": [
@@ -41295,6 +41427,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-14",
       "Artículo 14. Autonomía de los centros."
+    ],
+    [
+      "BOE-A-2010-8959",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros de enseñanzas artísticas superiores"
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros de enseñanzas artísticas superiores"
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros de enseñanzas artísticas superiores"
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros de enseñanzas artísticas superiores"
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros de enseñanzas artísticas superiores"
+    ],
+    [
+      "BOE-A-2010-8958",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros de enseñanzas artísticas superiores"
     ]
   ],
   "fabricas": [
@@ -42717,6 +42885,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-15-bis",
       "Artículo 15 bis. Dispensación de recetas extendidas en "
+    ],
+    [
+      "BOE-A-2010-8189",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido."
     ]
   ],
   "favoritismo": [
@@ -46031,6 +46205,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-13",
       "Artículo 13. Condiciones para otorgar las concesiones d"
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "facilitadas": [
@@ -46411,6 +46591,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-18",
       "Artículo 18. Adaptación de la legislación sobre infracc"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-520",
+      "Artículo 520. Ejercicio del derecho de información del "
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title4",
+      "art-16",
+      "Artículo 16. Adaptación de la legislación de Seguridad "
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title4",
+      "art-18",
+      "Artículo 18. Adaptación de la legislación sobre infracc"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-51",
+      "Artículo 51. Controles de entrada y salida."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-60",
+      "Artículo 60. Controles de entrada y salida."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-94",
+      "Artículo 94. Controles de entrada y salida."
     ]
   ],
   "favorecera": [
@@ -46955,6 +47171,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-9",
       "Artículo 9. Contratación pública e incentivos."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos del solicitante de una autorizac"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-114",
+      "Artículo 114. Datos que deben figurar en el artículo, e"
     ]
   ],
   "fabricado": [
@@ -47371,6 +47611,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidades del director técnico."
     ]
   ],
   "facturacion": [
@@ -48353,6 +48599,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-15",
       "Artículo 15. Formalización conjunta de acuerdos marco p"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 30/2007, de 30 octu"
     ]
   ],
   "factoring": [
@@ -48525,6 +48777,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-39",
       "Artículo 39. Certificado de aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fabrica": [
@@ -50215,6 +50473,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-75",
       "Artículo 75. Formulación de cuentas anuales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-253",
+      "Artículo 253. Formulación."
     ]
   ],
   "facture": [
@@ -52239,6 +52503,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-8",
       "Artículo 8. Obligaciones generales de los almacenes may"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "favorezca": [
@@ -52571,6 +52847,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-256",
+      "Artículo 256. Agrupación de partidas."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificaciones sustanciales de las condicio"
     ]
   ],
   "falsificacion": [
@@ -52873,6 +53173,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-40-quinquies",
+      "Artículo 40 quinquies. Excepciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "factico": [
@@ -53913,6 +54225,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "falsas": [
@@ -54473,6 +54791,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Revocación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-116",
+      "Artículo 116. Libro-registro de acciones nominativas."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "farmaceuticas": [
@@ -54955,6 +55285,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-7",
       "Artículo 7. Coordinación en el Sistema Nacional de Salu"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos del solicitante de una autorizac"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de la autorización."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-17",
+      "Artículo 17. Cualificación del director técnico."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-22",
+      "Artículo 22. Procedimiento de autorización."
     ]
   ],
   "faltando": [
@@ -56749,6 +57103,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title13",
       "art-141",
       "Artículo 141. Régimen aplicable a los profesionales de "
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "facultativos": [
@@ -58111,6 +58471,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-42",
       "Artículo 42. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-39",
+      "Artículo 39. Normas de ejecución."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-40",
+      "Artículo 40. Honores fúnebres a los miembros de las Fue"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-41",
+      "Artículo 41. Homenaje anual a los miembros de las Fuerz"
     ]
   ],
   "falsedades": [
@@ -58290,6 +58668,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
     ],
     [
       "BOE-A-2012-15647",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
@@ -58547,6 +58931,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligación de disponer de autorización."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-197",
+      "Artículo 197. Derecho de información en la sociedad anó"
     ]
   ],
   "facilitan": [
@@ -58871,6 +59261,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
     ]
   ],
   "facilitador": [
@@ -59321,6 +59723,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-18",
       "Artículo 18. Condiciones del personal AFIS."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-43",
+      "Artículo 43. Dirección técnica."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-57",
+      "Artículo 57. Dirección del taller."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-80",
+      "Artículo 80. Dirección técnica."
     ]
   ],
   "farmacologicos": [
@@ -61669,6 +62089,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos del solicitante de una autorizac"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title8",
+      "art-55",
+      "Artículo 55. Exportación de medicamentos no autorizados"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras excepciones para fabricantes, import"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-25",
+      "Artículo 25. Solicitud de autorización de taller."
     ]
   ],
   "fabricarse": [
@@ -61752,6 +62208,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
@@ -62803,6 +63265,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de identidad y pureza de las mate"
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-3",
+      "Artículo 3. Documentación exigible."
     ]
   ],
   "fallido": [
@@ -63253,6 +63721,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Revocación de la autorización para la cons"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "fallezca": [
@@ -63555,6 +64029,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-253",
+      "Artículo 253. Formulación."
     ]
   ],
   "favorecidos": [
@@ -63651,6 +64131,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-10",
       "Artículo 10. Pensión de orfandad."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-42",
+      "Artículo 42. Honores fúnebres al titular de la Corona y"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-43",
+      "Artículo 43. Honores fúnebres al Heredero de la Corona."
     ]
   ],
   "facturaciones": [
@@ -65155,6 +65647,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "fabrique": [
@@ -65373,6 +65871,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "farmaceutico": [
@@ -66143,6 +66653,132 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-18",
       "Artículo 18. Conservación y custodia de la receta médic"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title1",
+      "art-3",
+      "Artículo 3. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos del solicitante de una autorizac"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-7",
+      "Artículo 7. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-9",
+      "Artículo 9. Evaluación del expediente, trámite de audie"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de la autorización."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-11",
+      "Artículo 11. Procedimiento para la modificación de las "
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-12",
+      "Artículo 12. Suspensión y revocación de la autorización"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-13",
+      "Artículo 13. Procedimiento de suspensión o revocación d"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-16",
+      "Artículo 16. Director técnico."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-22",
+      "Artículo 22. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title3",
+      "art-23",
+      "Artículo 23. Principios generales."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title5",
+      "art-37",
+      "Artículo 37. Laboratorio titular de la autorización de "
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-46",
+      "Artículo 46. Inspecciones a fabricantes y distribuidore"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-47",
+      "Artículo 47. Cooperación con las autoridades sanitarias"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-49",
+      "Artículo 49. Análisis de las muestras."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title8",
+      "art-52",
+      "Artículo 52. Importación de medicamentos autorizados."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title8",
+      "art-53",
+      "Artículo 53. Importación de medicamentos no autorizados"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title5",
+      "art-8",
+      "Artículo 8. Deducciones sobre los medicamentos dispensa"
     ]
   ],
   "farmacologia": [
@@ -66205,6 +66841,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-17",
+      "Artículo 17. Cualificación del director técnico."
     ]
   ],
   "fachhochschulen": [
@@ -66965,6 +67607,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-23",
       "Artículo 23. Inspecciones de farmacovigilancia."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-21",
+      "Artículo 21. Autorización."
     ]
   ],
   "farmacoepidemiologia": [
@@ -67553,6 +68201,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-434",
       "Artículo 434. Declaración de abandono."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidades colaboradoras de la Administració"
     ]
   ],
   "facilitandose": [
@@ -67671,6 +68325,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "favorecedora": [
@@ -68209,6 +68869,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-190",
+      "Artículo 190. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "facilitarlos": [
@@ -69335,6 +70007,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-87",
       "Artículo 87. Acceso a las comunicaciones electrónicas."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-8",
+      "Artículo 8. Inspecciones técnicas."
     ]
   ],
   "falaz": [
@@ -69809,6 +70487,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Perfil profesional del título de Graduado o"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-12",
+      "Artículo 12. Características y organización de las prue"
     ]
   ],
   "factibilidad": [
@@ -70377,6 +71061,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title6",
+      "art-36",
+      "Artículo 36. Personalidades con derecho a honores fúneb"
     ]
   ],
   "fallida": [
@@ -70887,6 +71577,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title9",
+      "art-57",
+      "Artículo 57. Condiciones para la importación."
     ]
   ],
   "farmacologos": [
@@ -71283,6 +71979,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-40",
       "Artículo 40. Constitución, autorización y funcionamient"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "fabrico": [
@@ -71565,6 +72267,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "fagot": [
@@ -71781,6 +72489,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Presentación de las canales."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
     ]
   ],
   "favorecieren": [
@@ -71829,6 +72543,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "fabricaren": [
@@ -71837,6 +72557,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title22",
       "art-249",
       "Artículo 249."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "falsearan": [
@@ -71845,6 +72571,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title22",
       "art-282-bis",
       "Artículo 282 bis."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "falsearen": [
@@ -71861,6 +72593,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title25",
       "art-313",
       "Artículo 313."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "fabricarlo": [
@@ -71909,6 +72647,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title30",
       "art-399",
       "Artículo 399."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "falsificadores": [
@@ -71937,6 +72681,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title30",
       "art-399-bis",
       "Artículo 399 bis."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "falseare": [
@@ -72435,6 +73185,22 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-50",
       "Artículo 50. Condicionamientos específicos para los ámb"
+    ]
+  ],
+  "farmacognosia": [
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-17",
+      "Artículo 17. Cualificación del director técnico."
+    ]
+  ],
+  "facilito": [
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-540",
+      "Artículo 540. Informe anual de gobierno corporativo."
     ]
   ]
 };

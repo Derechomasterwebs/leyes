@@ -421,6 +421,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-6",
+      "Artículo 6. Evaluación de los riesgos."
     ]
   ],
   "ilicitas": [
@@ -2199,6 +2205,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-38",
       "Artículo 38. Correspondencia entre infracciones y sanci"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ilicito": [
@@ -2933,6 +2945,36 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-56",
+      "Artículo 56. Causas de nulidad."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-135",
+      "Artículo 135. Inspecciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-197",
+      "Artículo 197. Infracciones muy graves."
     ]
   ],
   "ilegalidad": [
@@ -3255,6 +3297,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-4",
       "Artículo 4. Administración, representación y responsabi"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos de la unipersonalidad sobrevenida."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-252",
+      "Artículo 252. Administración de la sociedad comanditari"
     ]
   ],
   "ilegalidades": [
@@ -3439,6 +3493,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-17",
       "Artículo séptimo. Modificación del artículo 17 de la Le"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ilicitos": [
@@ -3825,6 +3885,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ilustrisima": [
@@ -5289,6 +5355,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-36",
       "Artículo 36. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "ilegitimamente": [
@@ -5753,6 +5831,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-63",
       "Artículo 63. Criterios para la graduación de sanciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
     ]
   ],
   "ilustrada": [
@@ -6027,6 +6111,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-11",
       "Artículo 11. Criterios generales de capitalización de l"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
     ]
   ],
   "iluminadores": [

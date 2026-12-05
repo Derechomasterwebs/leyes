@@ -5063,6 +5063,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Retribuciones."
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title4",
+      "art-25",
+      "Artículo 25. Normas generales en los actos militares."
     ]
   ],
   "situadas": [
@@ -11481,6 +11487,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Recursos humanos."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
+      "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-127",
+      "Artículo 127. Venta y puesta a disposición del público "
     ]
   ],
   "sindical": [
@@ -18681,6 +18699,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-13",
       "Artículo 13. Procedimiento para presentar listas de can"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title2",
+      "art-1",
+      "Artículo 1. Símbolos y personalidades con derecho a hon"
     ]
   ],
   "situarse": [
@@ -19163,6 +19187,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones de las Administraciones pública"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-23",
+      "Artículo 23. Instalaciones."
     ]
   ],
   "sitio": [
@@ -21385,6 +21415,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades del contrato territorial."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "silvestres": [
@@ -25679,6 +25715,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Nomenclatura normalizada en la clasificació"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "simultanea": [
@@ -27129,6 +27171,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-25",
       "Artículo 25. Reconocimiento y valoración de los activos"
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-quinto-modificacion-del-real-decreto-2201-1995-de-2",
+      "Artículo quinto. Modificación del Real Decreto 2201/199"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-sexto-modificacion-del-real-decreto-1427-1997-de-15",
+      "Artículo sexto. Modificación del Real Decreto 1427/1997"
     ]
   ],
   "sincronicas": [
@@ -32083,6 +32143,84 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-13",
       "Artículo 13. Procedimiento para presentar listas de can"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-265",
+      "Artículo 265. Competencia para el nombramiento de audit"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-381",
+      "Artículo 381. Interventores."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-403",
+      "Artículo 403. Condiciones de la emisión."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-407",
+      "Artículo 407. Escritura pública."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-409",
+      "Artículo 409. Suscripción."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-411",
+      "Artículo 411. Reducción del capital y reservas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-419",
+      "Artículo 419. Constitución del sindicato."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-420",
+      "Artículo 420. Gastos del sindicato."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-421",
+      "Artículo 421. Comisario."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-423",
+      "Artículo 423. Forma de convocatoria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-426",
+      "Artículo 426. Acciones individuales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-430",
+      "Artículo 430. Rescate."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-433",
+      "Artículo 433. Cancelación de garantías."
     ]
   ],
   "sindicacion": [
@@ -40481,6 +40619,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos de garantía."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-8",
+      "Artículo 8. Vocalías."
     ]
   ],
   "sirva": [
@@ -45519,6 +45663,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-13-1982-de-10",
       "Artículo único. Modificación de la Ley Orgánica 13/1982"
+    ],
+    [
+      "BOE-A-2010-10708",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-3-2004-de-29-de-dici",
+      "Artículo primero. Modificación de la Ley 3/2004, de 29 "
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "simbolico": [
@@ -50993,6 +51149,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-69",
+      "Artículo 69. Excepciones a la exigencia del informe."
     ]
   ],
   "sistematica": [
@@ -52533,6 +52695,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title6",
+      "art-190",
+      "Artículo 190. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-228",
+      "Artículo 228. Obligaciones básicas derivadas del deber "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-19",
+      "Artículo 19. Marcado CE."
+    ],
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-8",
+      "Artículo 8. Información y formación de los trabajadores"
     ]
   ],
   "simples": [
@@ -53153,6 +53339,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de inclusión de productos dietéti"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos del solicitante de una autorizac"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-53",
+      "Artículo 53. Obligaciones anteriores a la inscripción."
     ]
   ],
   "sirvieron": [
@@ -53599,6 +53797,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-20",
       "Artículo 20. Procedimiento de emisión de informe o cert"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title3",
+      "art-45",
+      "Artículo 45. Contenido de la resolución."
     ]
   ],
   "siga": [
@@ -56065,6 +56269,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Consecuencias de la inscripción."
+    ],
+    [
+      "BOE-A-2010-8957",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2010-8191",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto."
     ]
   ],
   "simbologia": [
@@ -56741,6 +56957,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Plan General de Contabilid"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-522",
+      "Artículo 522. La representación del accionista en la ju"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "signifique": [
@@ -57693,6 +57921,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-79",
       "Artículo 79. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-229",
+      "Artículo 229. Deber de evitar situaciones de conflicto "
     ]
   ],
   "simplificada": [
@@ -59059,6 +59293,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-6",
       "Artículo 6. Obligación de consolidar."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 26/2009, de 23 de di"
     ]
   ],
   "significa": [
@@ -61043,6 +61283,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos del contrato."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-343",
+      "Artículo 343. Reducción y aumento del capital simultáne"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title9",
+      "art-344",
+      "Artículo 344. Eficacia condicionada del acuerdo de redu"
     ]
   ],
   "siguio": [
@@ -63219,6 +63471,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-106-ter",
       "Artículo 106 ter. Gestión de la liquidez."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
     ]
   ],
   "simuladores": [
@@ -63323,6 +63581,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-14",
       "Artículo 14. Simuladores."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-9",
+      "Artículo 9. Clasificación de la cartuchería."
     ]
   ],
   "sistematizacion": [
@@ -63576,6 +63840,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title7",
+      "art-138",
+      "Artículo 138. Seguridad del producto."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title7",
       "art-138",
       "Artículo 138. Seguridad del producto."
@@ -66325,6 +66595,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-4",
       "Artículo 4. La obligación de igual retribución por trab"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "sisaad": [
@@ -68305,6 +68581,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-8188",
+      "title3",
+      "art-5",
+      "Artículo 5. Ceremonial para recibir y despedir a la Ban"
     ]
   ],
   "sinopsis": [
@@ -69369,6 +69651,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-30",
       "Artículo 30. Separación de aficiones de equipos contend"
+    ],
+    [
+      "BOE-A-2010-10707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo de aplicación."
     ]
   ],
   "siembre": [
@@ -69503,6 +69791,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "silenciado": [
@@ -69517,6 +69811,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title27",
       "art-329",
       "Artículo 329."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "simulare": [
@@ -70411,6 +70711,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Comunicación de la puesta en servicio de la"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-duodecimo-modificacion-del-real-decreto-888-2006-de",
+      "Artículo duodécimo. Modificación del Real Decreto 888/2"
     ]
   ],
   "sifonicos": [

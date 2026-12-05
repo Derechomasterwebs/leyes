@@ -3511,6 +3511,24 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-4",
       "Artículo 4. Entidades que pueden ser autorizadas como c"
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-7",
+      "Artículo 7. Tramitación y documentación."
+    ],
+    [
+      "BOE-A-2010-11154",
+      "title1",
+      "art-8",
+      "Artículo 8. Inspecciones técnicas."
     ]
   ],
   "items": [
@@ -3751,6 +3769,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-21",
       "Artículo 21. Inspecciones periódicas de las instalacion"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-septimo-modificacion-del-real-decreto-842-2002-de-2",
+      "Artículo séptimo. Modificación del Real Decreto 842/200"
     ]
   ],
   "itaca": [

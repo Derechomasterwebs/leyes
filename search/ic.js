@@ -2187,6 +2187,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "articulo-quinto-modificacion-del-reglamento-tecnico-de-distr",
       "Artículo quinto. Modificación del Reglamento técnico de"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
     ]
   ],
   "ich": [

@@ -12069,6 +12069,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-42",
       "Artículo 42. Suspensión de la incorporación."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "afinidad": [
@@ -16899,6 +16905,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "afirmen": [
@@ -17395,6 +17407,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-236",
       "Artículo 236. Privilegio del crédito por el flete."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-192",
+      "Artículo 192. Zona de carga y descarga."
     ]
   ],
   "afectaran": [
@@ -17997,6 +18015,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-70",
       "Artículo 70. Homogeneización, eliminaciones de resultad"
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title5",
+      "art-8",
+      "Artículo 8. Deducciones sobre los medicamentos dispensa"
     ]
   ],
   "afectiva": [
@@ -20245,6 +20269,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-9270",
+      "title3",
+      "art-9",
+      "Artículo 9. Objetivos generales."
     ]
   ],
   "afirmativos": [
@@ -22023,6 +22053,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 29/2006, de 26 de ju"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-29",
+      "Artículo 29. Modificaciones."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-70",
+      "Artículo 70. Modificaciones materiales."
     ]
   ],
   "afectarla": [
@@ -22293,6 +22335,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title21",
       "art-523",
       "Artículo 523."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-66",
+      "Artículo 66. Aportación de empresa."
     ]
   ],
   "afirmativas": [
@@ -22883,6 +22931,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de los convenios colectivos."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de los convenios colectivos."
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "afianzar": [
@@ -25318,6 +25378,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
     ],
     [
       "BOE-A-2015-12054",
+      "title4",
+      "art-83",
+      "Artículo 83. Almacenes de productos terminados."
+    ],
+    [
+      "BOE-A-2010-7333",
       "title4",
       "art-83",
       "Artículo 83. Almacenes de productos terminados."

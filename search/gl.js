@@ -2511,6 +2511,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title7",
       "art-105",
       "Artículo 105. Subvenciones a las Entidades locales por "
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimotercero-modificacion-del-real-decreto-919-200",
+      "Artículo decimotercero. Modificación del Real Decreto 9"
     ]
   ],
   "globos": [
@@ -3026,6 +3032,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
     ],
     [
       "BOE-A-2013-155",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2010-8068",
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"

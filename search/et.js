@@ -7059,6 +7059,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado de los disolventes de extracción"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-110",
+      "Artículo 110. Envases y embalajes vacíos."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-115",
+      "Artículo 115. Datos que deben figurar en las etiquetas."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-174",
+      "Artículo 174. Competencias."
     ]
   ],
   "etico": [
@@ -9053,6 +9071,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-5",
       "Artículo 5. Distribución y venta."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title5",
+      "art-113",
+      "Artículo 113. Garantía del etiquetado."
     ]
   ],
   "etnica": [
@@ -9401,6 +9425,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2010-8069",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones generales del fabricante, del "
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligaciones relativas a los depósitos."
     ]
   ],
   "etnia": [
@@ -9541,6 +9583,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-8",
       "Artículo 8. Acreditación de la identidad de los ciudada"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "etnicos": [
@@ -9615,6 +9663,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "etarias": [
@@ -9887,6 +9941,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-232",
       "Artículo 232. Embarque de mercancías peligrosas."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-48",
+      "Artículo 48. Toma de muestras."
     ]
   ],
   "eter": [

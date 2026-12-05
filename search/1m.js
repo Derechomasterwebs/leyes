@@ -28,5 +28,13 @@ window.BOE_SEARCH_SHARDS["1m"] = {
       "art-17",
       "Articulo 17. Sebos alimenticios."
     ]
+  ],
+  "1mm": [
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

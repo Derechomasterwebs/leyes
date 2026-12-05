@@ -1086,5 +1086,13 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
     ]
+  ],
+  "stimulated": [
+    [
+      "BOE-A-2010-6485",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

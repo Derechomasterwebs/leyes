@@ -4167,6 +4167,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-73",
+      "Artículo 73. Responsabilidad solidaria."
     ]
   ],
   "ostentada": [
@@ -4259,6 +4265,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-5",
+      "Artículo 5. Presidencia."
+    ],
+    [
+      "BOE-A-2010-8122",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretaría."
     ]
   ],
   "ostenta": [
@@ -6537,6 +6555,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-9",
       "Artículo 9. Requisitos para la obtención de órganos de "
+    ],
+    [
+      "BOE-A-2010-8322",
+      "title1",
+      "art-3",
+      "Artículo 3. Provisión de destinos en las Fuerzas y Cuer"
     ]
   ],
   "oscilara": [
@@ -6719,6 +6743,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-7",
       "Artículo 7. Del nombre e indicativo de matrícula de la "
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-7",
+      "Artículo 7. Asignación de señales identificativas."
     ]
   ],
   "ostentarse": [
@@ -7479,6 +7509,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen especial de las embarcaciones de re"
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-7",
+      "Artículo 7. Asignación de señales identificativas."
     ]
   ],
   "ostracismo": [

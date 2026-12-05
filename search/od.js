@@ -559,6 +559,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-13",
       "Artículo 13. Formación en protección radiológica."
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title1",
+      "art-3",
+      "Artículo 3. Incompatibilidades."
     ]
   ],
   "ods": [

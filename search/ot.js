@@ -9821,6 +9821,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-13",
       "Artículo 13. Cese temporal de la actividad y cierre de "
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-10",
+      "Artículo 10. Prórrogas de los permisos."
     ]
   ],
   "otorgaron": [
@@ -10215,6 +10221,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-40-quinquies",
+      "Artículo 40 quinquies. Excepciones."
     ]
   ],
   "otorgandole": [
@@ -10693,6 +10705,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley Hipotecaria, Texto R"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Constitución de sociedades en línea."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-51",
+      "Artículo 51. Escritura e inscripción en el Registro Mer"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-52",
+      "Artículo 52. Responsabilidad de los otorgantes."
     ]
   ],
   "otorgaran": [
@@ -13099,6 +13129,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 661/2007, de "
+    ],
+    [
+      "BOE-A-2010-9713",
+      "title1",
+      "art-10",
+      "Artículo 10. Prórrogas de los permisos."
     ]
   ],
   "otorgaren": [

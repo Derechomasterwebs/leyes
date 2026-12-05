@@ -577,6 +577,18 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title6",
       "art-85",
       "Artículo 85. Afectación de la recaudación de las tasas "
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title6",
+      "art-136",
+      "Artículo 136. Adquisición de cartuchería."
     ]
   ],
   "dnsh": [

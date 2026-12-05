@@ -98,5 +98,29 @@ window.BOE_SEARCH_SHARDS["tc"] = {
       "art-4",
       "Artículo 4. Sistema de seguimiento, verificación y noti"
     ]
+  ],
+  "tcp150": [
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "tcp287": [
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
+  ],
+  "tcp149": [
+    [
+      "BOE-A-2010-9272",
+      "title2",
+      "art-6",
+      "Artículo 6. Relación de cualificaciones y unidades de c"
+    ]
   ]
 };

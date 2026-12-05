@@ -17229,6 +17229,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-36",
       "Artículo 36. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-7",
+      "Artículo 7. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title11",
+      "art-196",
+      "Artículo 196. Infracciones graves."
     ]
   ],
   "obstaculizar": [
@@ -17627,6 +17639,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-8115",
+      "title2",
+      "art-8",
+      "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title9",
+      "art-160",
+      "Artículo 160. Libre circulación."
     ]
   ],
   "obligacion": [
@@ -30111,6 +30141,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-228",
+      "Artículo 228. Obligaciones básicas derivadas del deber "
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-229",
+      "Artículo 229. Deber de evitar situaciones de conflicto "
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "observados": [
@@ -30503,6 +30551,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8824",
+      "title1",
+      "art-7",
+      "Artículo 7. Control."
     ]
   ],
   "obrantes": [
@@ -33787,6 +33841,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentos clínicos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-94",
+      "Artículo 94. Diversidad de derechos."
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-septimo-modificacion-del-real-decreto-842-2002-de-2",
+      "Artículo séptimo. Modificación del Real Decreto 842/200"
     ]
   ],
   "obedezca": [
@@ -39881,6 +39947,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-27",
       "Artículo 27. Solución de conflictos."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias profesionales, personales y so"
     ]
   ],
   "obsta": [
@@ -40039,6 +40111,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-232",
+      "Artículo 232. Acciones derivadas de la infracción del d"
     ]
   ],
   "objetiva": [
@@ -42199,6 +42277,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido de los convenios colectivos."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de los convenios colectivos."
     ]
   ],
   "observado": [
@@ -42603,6 +42693,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Aplicación e interpretación del convenio co"
+    ],
+    [
+      "BOE-A-2010-8190",
+      "title1",
+      "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
+      "Artículo decimosexto. Modificación del Real Decreto 206"
     ]
   ],
   "obren": [
@@ -47103,6 +47199,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-55",
       "Artículo 55. Ajustes al valor inicial de la participaci"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones generales."
     ]
   ],
   "observara": [
@@ -47999,6 +48101,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-55",
       "Artículo 55. Lugar de realización de las actuaciones in"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title10",
+      "art-192",
+      "Artículo 192. Zona de carga y descarga."
     ]
   ],
   "observan": [
@@ -48575,6 +48683,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas consideradas equivalentes."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-156",
+      "Artículo 156. Persona interpuesta."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "observen": [
@@ -50191,6 +50311,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-28",
       "Artículo 28. Información al público."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title5",
+      "art-115",
+      "Artículo 115. Resguardos provisionales."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-37",
+      "Artículo 37. Inspecciones en materia de seguridad ciuda"
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-95",
+      "Artículo 95. Inspecciones en materia de seguridad ciuda"
     ]
   ],
   "objetivamente": [
@@ -51833,6 +51971,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2010-8228",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 30/2007, de 30 octu"
     ]
   ],
   "obliguen": [
@@ -53137,6 +53281,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "obstaculicen": [
@@ -53851,6 +54001,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "obedecieren": [
@@ -54181,6 +54337,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "obtuvieren": [
@@ -54915,6 +55077,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-octavo-modificacion-del-codigo-de-comercio",
       "Artículo octavo. Modificación del Código de Comercio."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title3",
+      "art-30",
+      "Artículo 30. Responsabilidad de los fundadores."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-73",
+      "Artículo 73. Responsabilidad solidaria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title4",
+      "art-77",
+      "Artículo 77. Responsabilidad solidaria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-234",
+      "Artículo 234. Ámbito del poder de representación."
     ]
   ],
   "observa": [
@@ -55213,6 +55399,132 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-3-2009-de-3-de-abril",
       "Artículo segundo. Modificación de la Ley 3/2009, de 3 d"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title8",
+      "art-265",
+      "Artículo 265. Competencia para el nombramiento de audit"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title11",
+      "art-381",
+      "Artículo 381. Interventores."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-403",
+      "Artículo 403. Condiciones de la emisión."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-404",
+      "Artículo 404. Garantías de la emisión."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-405",
+      "Artículo 405. De la emisión de obligaciones en el extra"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-406",
+      "Artículo 406. Competencia del órgano de administración."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-407",
+      "Artículo 407. Escritura pública."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-411",
+      "Artículo 411. Reducción del capital y reservas."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-418",
+      "Artículo 418. Conversión."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-419",
+      "Artículo 419. Constitución del sindicato."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-421",
+      "Artículo 421. Comisario."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-422",
+      "Artículo 422. Facultad y obligación de convocar la asam"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-423",
+      "Artículo 423. Forma de convocatoria."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-424",
+      "Artículo 424. Competencia de la asamblea."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-424-bis",
+      "Artículo 424 bis. Asistencia."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-425",
+      "Artículo 425. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-426",
+      "Artículo 426. Acciones individuales."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-427",
+      "Artículo 427. Impugnación de los acuerdos de la asamble"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-429",
+      "Artículo 429. Ejecución de garantías."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-430",
+      "Artículo 430. Rescate."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-433",
+      "Artículo 433. Cancelación de garantías."
     ]
   ],
   "obraran": [
@@ -55313,6 +55625,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-89",
       "Artículo 89. Criterios para la determinación de sancion"
+    ],
+    [
+      "BOE-A-2010-8954",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8955",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
+    ],
+    [
+      "BOE-A-2010-8956",
+      "title1",
+      "art-9",
+      "Artículo 9. Evaluación."
     ]
   ],
   "obtenciones": [
@@ -56437,6 +56767,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Suspensión del contrato y reducción de jorn"
+    ],
+    [
+      "BOE-A-2010-10827",
+      "title7",
+      "art-49",
+      "Artículo 49. Análisis de las muestras."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title1",
+      "art-2",
+      "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2010-9542",
+      "title2",
+      "art-7",
+      "Artículo 7. Suspensión del contrato y reducción de jorn"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-16",
+      "Artículo 16. Registro."
     ]
   ],
   "objetivadas": [
@@ -57583,6 +57937,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Programación y evaluación externa."
+    ],
+    [
+      "BOE-A-2010-9953",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
+      "Artículo único. Modificación de la Ley Orgánica 10/1995"
     ]
   ],
   "obstruir": [
@@ -57751,6 +58111,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2010-6960",
+      "title1",
+      "art-4",
+      "Artículo 4. Iniciación, instrucción e impulso del proce"
     ]
   ],
   "obstetricia": [
@@ -58881,6 +59247,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-45",
       "Artículo 45. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-409",
+      "Artículo 409. Suscripción."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-424-bis",
+      "Artículo 424 bis. Asistencia."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-424-ter",
+      "Artículo 424 ter. Derecho de voto."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title12",
+      "art-431",
+      "Artículo 431. Repetición de intereses."
     ]
   ],
   "obstaculiza": [
@@ -59055,6 +59445,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title3",
+      "art-24",
+      "Artículo 24. Alteraciones en el entorno."
+    ],
+    [
+      "BOE-A-2010-7333",
+      "title4",
+      "art-79",
+      "Artículo 79. Alteraciones en el entorno."
     ]
   ],
   "observo": [
@@ -60547,6 +60949,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-19",
       "Artículo 19. Tramitación."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title7",
+      "art-227",
+      "Artículo 227. Deber de lealtad."
     ]
   ],
   "observable": [

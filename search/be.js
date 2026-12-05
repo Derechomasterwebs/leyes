@@ -5973,6 +5973,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 1136/2008, de"
+    ],
+    [
+      "BOE-A-2010-7796",
+      "title1",
+      "art-7",
+      "Artículo 7. El Patronato."
     ]
   ],
   "beneficas": [
@@ -11429,6 +11435,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-27",
       "Artículo 27. Entidad puente."
+    ],
+    [
+      "BOE-A-2010-10544",
+      "title15",
+      "art-527-decies",
+      "Artículo 527 decies. Transmisiones de las acciones por "
     ]
   ],
   "beber": [
@@ -13621,6 +13633,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-8068",
+      "title2",
+      "art-8",
+      "Artículo 8. Prospectiva del título en el sector o secto"
     ]
   ],
   "beneficiase": [
@@ -14135,6 +14153,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title25",
       "art-902",
       "Artículo 902."
+    ],
+    [
+      "BOE-A-2010-8191",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento."
     ]
   ],
   "becarias": [
